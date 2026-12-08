@@ -3,7 +3,7 @@
 每日自動更新的賽程、賠率、模型預測、回測和 AI 賽前分析。網站會直接讀取 `data/data.json`。
 
 ## 自動更新
-GitHub Actions 每日運行兩次（香港時間 12:00 及 00:00），亦可在 Actions 頁按「Run workflow」手動運行。公開儲存庫的 Actions 免費。
+GitHub Actions 每小時運行一次（每小時第 17 分鐘左右，GitHub 繁忙時可能延遲），亦可在 Actions 頁按「Run workflow」手動運行。公開儲存庫的 Actions 免費。
 
 流程（`run.sh`）：
 1. `pipeline/update_sources.py`：football-data.co.uk 五大聯賽本季賽果和賠率、fixturedownload.com 賽程、ESPN NBA 本季賽果及收盤賠率。

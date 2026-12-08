@@ -1,8 +1,7 @@
-name: 每日數據更新
+name: 每小時數據更新
 on:
   schedule:
-    - cron: '0 4 * * *'    # 香港時間 12:00
-    - cron: '0 16 * * *'   # 香港時間 00:00
+    - cron: '17 * * * *'   # 每小時第 17 分鐘（避開整點高峰）
   workflow_dispatch: {}
 permissions:
   contents: write
