@@ -400,7 +400,7 @@ async function init(){
   let live=false;
   try{const r=await fetch(LIVE+'?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json();live=true;}
   catch(e){try{const r=await fetch('data.json');DATA=await r.json();}catch(e2){$('main').innerHTML='<div class="empty">數據載入失敗。</div>';return;}}
-  $('#stamp').textContent=(live?'自動更新於 ':'數據快照 ')+(ga?hkDate(hk(DATA.generated_at))+' '+hkTime(hk(DATA.generated_at)):DATA.generated);
+  $('#stamp').textContent=(live?'自動更新於 ':'數據快照 ')+(DATA.generated_at?hkDate(hk(DATA.generated_at))+' '+hkTime(hk(DATA.generated_at)):DATA.generated);
   $$('#tabs button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
   $$('#rec-seg button').forEach(b=>b.addEventListener('click',()=>{RS.sport=b.dataset.sport;$$('#rec-seg button').forEach(x=>x.classList.toggle('on',x===b));renderRec();}));
   $('#rec-mkt').addEventListener('change',e=>{RS.mkt=e.target.value;renderRec();});
