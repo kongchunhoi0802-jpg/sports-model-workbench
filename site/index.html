@@ -21,6 +21,8 @@
     <button data-tab="fixtures" class="on">賽程預測</button>
     <button data-tab="rec">投注建議</button>
     <button data-tab="review">賽果回顧</button>
+    <button data-tab="board">排行榜</button>
+    <button data-tab="lab">篩選測試</button>
     <button data-tab="backtest">模型戰績</button>
     <button data-tab="log">投注記錄</button>
     <button data-tab="about">說明</button>
@@ -63,6 +65,9 @@
       <div class="seg" id="rec-seg"><button data-sport="football" class="on">足球</button><button data-sport="nba">NBA</button></div>
       <label>盤口<select id="rec-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
       <label>檢視<select id="rec-view"><option value="match">按場次</option><option value="rank">期望值排行</option></select></label>
+      <label id="rec-lg-wrap">聯賽<select id="rec-lg"><option>全部</option><option>英超</option><option>西甲</option><option>意甲</option><option>德甲</option><option>法甲</option></select></label>
+      <label>最低勝率<select id="rec-min"><option value="0">不限</option><option value="0.5">50%</option><option value="0.55">55%</option><option value="0.6">60%</option><option value="0.65">65%</option><option value="0.7">70%</option></select></label>
+      <label>只顯示<select id="rec-only"><option value="all">全部選項</option><option value="top">勝率最高</option><option value="val">模型認為值博</option><option value="ai">AI 傾向</option><option value="odds">已開賠率</option></select></label>
     </div>
     <div class="honest"><b>先看這個：</b>以下每個盤口都是「多個模型的勝率」對比「莊家賠率」。我用過去幾千場滾動驗證過：單一模型下注全部虧損；融合模型（把莊家盤口和模型一起放進回歸）命中率只與盤口相當，模擬回報在正負幾個百分點之間浮動，沒有可靠的長期優勢。所以請把「勝率」當作參考機率，不是保證，也不要把「模型認為值博」當成必勝。</div>
     <p class="hint small">「單模型看好」= 有幾個單一模型各自覺得這一注期望值為正。回測中單一模型一向高估冷門（足球回報約 -4% 至 -11%），所以建議以融合模型的勝率和期望值為準；單模型看好但融合模型期望值為負，代表多數是模型偏差，不是真機會。</p>
@@ -78,17 +83,54 @@
         <button data-sport="football" class="on">足球</button>
         <button data-sport="nba">NBA</button>
       </div>
-      <label>模型
+      <label>檢視<select id="rv-view"><option value="ml">勝負回顧（各模型）</option><option value="mk">多盤口回顧（融合模型）</option><option value="tr">實盤追蹤（賽前凍結）</option></select></label>
+      <label id="rv-model-wrap">模型
         <select id="model-sel2"></select>
       </label>
+      <label id="rv-lg-wrap">聯賽<select id="rv-lg"><option>全部</option><option>英超</option><option>西甲</option><option>意甲</option><option>德甲</option><option>法甲</option></select></label>
+      <label id="rv-mkt-wrap">盤口<select id="rv-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
+      <label>結果<select id="rv-res"><option value="all">全部</option><option value="hit">命中</option><option value="miss">未中</option></select></label>
+      <label>最低勝率<select id="rv-min"><option value="0">不限</option><option value="0.5">50%</option><option value="0.55">55%</option><option value="0.6">60%</option><option value="0.65">65%</option><option value="0.7">70%</option></select></label>
     </div>
-    <p class="hint">本季賽果。每場預測都是用該場之前的數據滾動計算，不含賽後資訊。</p>
+    <p class="hint" id="rv-hint">本季賽果。每場預測都是用該場之前的數據滾動計算，不含賽後資訊。</p>
     <div class="cards" id="rv-cards"></div>
-    <div class="chart-box"><h3>近期滾動命中率（每 40 場）</h3><canvas id="rv-chart" height="110"></canvas></div>
+    <div class="chart-box" id="rv-chart-box"><h3>近期滾動命中率（每 40 場）</h3><canvas id="rv-chart" height="110"></canvas></div>
     <div id="rv-list"></div>
   </section>
 
   <!-- 模型戰績 -->
+
+  <!-- 排行榜 -->
+  <section id="tab-board" class="panel">
+    <div class="toolbar">
+      <div class="seg" id="bd-seg"><button data-sport="all" class="on">全部</button><button data-sport="football">足球</button><button data-sport="nba">NBA</button></div>
+      <label>盤口<select id="bd-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
+    </div>
+    <div class="chart-box"><h3>實盤追蹤排行</h3><p class="hint small" id="bd-tr-hint"></p><div id="bd-tr"></div></div>
+    <div class="chart-box"><h3>串關追蹤</h3><div id="bd-pl"></div></div>
+    <div class="chart-box"><h3>回測排行（各模型，滾動回測）</h3><p class="hint small">排名按對數損失（越低越準）；NBA 讓分和總分按平均誤差。注數和回報率是期望值 3% 或以上才下注的模擬，每注 1 單位，收盤賠率。</p><div id="bd-bt"></div></div>
+    <div class="chart-box"><h3>我的投注表現</h3><p class="hint small">只計已結算的投注；串關按整張注單計算。</p><div id="bd-me"></div></div>
+  </section>
+
+  <!-- 篩選測試 -->
+  <section id="tab-lab" class="panel">
+    <p class="hint">在歷史數據上測試一套選注條件，看看過去幾季如果照做會怎樣。只用融合模型的滾動預測和收盤賠率，每注 1 單位。條件越多越容易「湊出」好看的過去成績，所以請留意最新一季是否仍然成立。</p>
+    <div class="lab-form">
+      <div class="seg" id="lab-seg"><button data-sport="football" class="on">足球</button><button data-sport="nba">NBA</button></div>
+      <label>盤口<select id="lab-mkt"><option value="0">勝負</option><option value="1">讓球</option><option value="2">大小</option></select></label>
+      <label>方向<select id="lab-side"></select></label>
+      <label id="lab-lg-wrap">聯賽<select id="lab-lg"></select></label>
+      <label>每場取<select id="lab-pick"><option value="any">所有符合條件的選項</option><option value="top">只取模型勝率最高一項</option><option value="fav">只取莊家熱門</option></select></label>
+      <label>模型勝率 ≥<input type="number" id="lab-pmin" min="0" max="100" step="1" value="0"><span class="u">%</span></label>
+      <label>賠率 ≥<input type="number" id="lab-omin" min="1" step="0.05" value="1.01"></label>
+      <label>賠率 ≤<input type="number" id="lab-omax" min="1" step="0.05" value="20"></label>
+      <label>期望值 ≥<select id="lab-ev"><option value="-9">不限</option><option value="0">0%</option><option value="0.03">3%</option><option value="0.05">5%</option><option value="0.1">10%</option></select></label>
+      <label>勝率比莊家高 ≥<input type="number" id="lab-edge" min="-50" max="50" step="0.5" value="-50"><span class="u">個百分點</span></label>
+    </div>
+    <div class="presets"><span class="small mut">快速套用：</span><button data-p="hi">高勝率（≥ 65%）</button><button data-p="val">模型值博（EV ≥ 3%）</button><button data-p="fav">一律買莊家熱門</button><button data-p="leg">串關常用低賠（1.25–1.6）</button><button data-p="dog">冷門（賠率 ≥ 3）</button><button data-p="reset">重設</button></div>
+    <div id="lab-out"><div class="empty small">載入歷史數據中…</div></div>
+  </section>
+
   <section id="tab-backtest" class="panel">
     <div class="toolbar">
       <div class="seg" id="sport-seg3">
@@ -168,7 +210,14 @@
       <ul>
         <li><b>保本勝率</b> = 1 ÷ 賠率。賠率 1.25 需要勝率超過 80% 才不虧。</li>
         <li><b>淨優勢</b> = 模型勝率 − 保本勝率。為正才表示按模型有期望值。</li>
-        <li>回測的足球結果是：莊家賠率比所有自製模型準，模擬投注長期虧損。NBA 沒有取得歷史賠率，所以不能判斷是否勝過莊家。</li>
+        <li>回測結果：單一模型在足球和 NBA 所有盤口都長期虧損；融合模型（結合莊家賠率）的準確度與莊家相若，足球個別盤口的小幅正回報屬樣本雜訊範圍，NBA 則虧損。</li>
+      </ul>
+      <h2>回顧、排行榜與篩選測試</h2>
+      <ul>
+        <li><b>賽果回顧</b>有三種檢視：勝負回顧（各模型本季滾動預測）、多盤口回顧（融合模型在勝負、讓球、大小的首選，本季滾動回測），以及實盤追蹤（每次自動更新時保存開賽前最後一次預測，開賽後凍結，完場自動結算）。</li>
+        <li><b>排行榜</b>比較模型首選、模型值博、AI 傾向和莊家熱門的實盤追蹤成績，另列各模型的回測排名和你自己的投注表現（按項目、盤口、賠率區間）。</li>
+        <li><b>篩選測試</b>可以用約 9 萬個歷史選項測試選注條件。留意每季是否都成立；只在某一兩季賺錢的條件通常是運氣。</li>
+        <li>實盤追蹤由 2026-12-08 開始，初期樣本很少，排名要累積到數百注才有參考價值。</li>
       </ul>
       <h2>數據範圍與限制</h2>
       <ul>

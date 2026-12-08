@@ -228,4 +228,60 @@ Zp=np.c_[lg_(mkH),lg_(np.clip(Pf['Features-LR'],.01,.99))]
 # Features-LR in-sample for training blend uses OOS preds only where available
 okp=ho&~np.isnan(Pf['Features-LR']);lpF=LogisticRegression(max_iter=1000).fit(Zp[okp],Yml[okp])
 print('final sd',sd_fm,sd_ft,sdBMf,sdBTf)
+
+# ================= backtest rows for strategy tester / season review =================
+def _bt_rows():
+    out={}
+    I=lambda a,k:np.round(np.asarray(a,float)*k).astype(int)
+    # football
+    te=np.where(te_all)[0];curS=FBS
+    cur_ix=[i for i in te if D.season.values[i]==curS];mid={i:j for j,i in enumerate(cur_ix)}
+    R={k:[] for k in ('m','s','se','lg','ps','pm','o','pnl','ln','mi')};LG=list(LGN);SE=list(seasons)
+    def add(i,m,s_,ps,pm,o,pnl,ln=0):
+        if not(np.isfinite(ps) and np.isfinite(pm) and np.isfinite(o) and o>1): return
+        R['m'].append(m);R['s'].append(s_);R['se'].append(SE.index(D.season.values[i]));R['lg'].append(LG.index(D.lg.values[i]))
+        R['ps'].append(ps);R['pm'].append(pm);R['o'].append(o);R['pnl'].append(pnl);R['ln'].append(ln);R['mi'].append(mid.get(i,-1))
+    for i in te:
+        for k in range(3): add(i,0,k,ml_p['Blend'][i,k],mk[i,k],Bo3[i,k],(Bo3[i,k]-1) if y[i]==k else -1.)
+        if okOU[i]:
+            p=ou_p['Blend'][i];add(i,2,0,p,mOU[i],ovB[i],(ovB[i]-1) if yOU[i]==1 else -1.,2.5);add(i,2,1,1-p,1-mOU[i],unB[i],(unB[i]-1) if yOU[i]==0 else -1.,2.5)
+        if okAH[i]:
+            c=ah_c['Blend'][i];add(i,1,0,c,mAH[i],ahHB[i],profH[i],ahL[i]);add(i,1,1,1-c,1-mAH[i],ahAB[i],profA[i],-ahL[i])
+    def flags(R):
+        n=len(R['m']);t=[0]*n;f=[0]*n;i=0
+        while i<n:
+            j=i
+            while j+1<n and R['m'][j+1]==R['m'][i] and R['mi'][j+1]==R['mi'][i] and R['se'][j+1]==R['se'][i] and R['s'][j+1]>R['s'][j]: j+=1
+            g=range(i,j+1);a=max(g,key=lambda q:R['ps'][q]);b=max(g,key=lambda q:R['pm'][q]);t[a]=1;f[b]=1;i=j+1
+        R['t']=t;R['f']=f
+    flags(R)
+    fb={k:(I(v,1000).tolist() if k in('ps','pm','pnl') else I(v,100).tolist() if k=='o' else I(v,4).tolist() if k=='ln' else v) for k,v in R.items()}
+    fb['seasons']=['20'+x[:2]+'-'+x[2:] for x in SE];fb['lgs']=[LGN[x] for x in LG]
+    fb['matches']=[[str(D.date.values[i])[:10],LGN[D.lg.values[i]],D.HomeTeam.values[i],D.AwayTeam.values[i],int(HG[i]),int(AG[i])] for i in cur_ix]
+    out['football']=fb
+    # nba
+    idx=np.where(m_ev)[0];cur_ix=[i for i in idx if sn[i]==NBS];mid={i:j for j,i in enumerate(cur_ix)};SE=sorted(set(sn[idx].tolist()))
+    R={k:[] for k in ('m','s','se','ps','pm','o','pnl','ln','mi')}
+    def addn(i,m,s_,ps,pm,o,pnl,ln=0):
+        if not(np.isfinite(ps) and np.isfinite(pm) and np.isfinite(o) and o>1): return
+        for k,v in zip(('m','s','se','ps','pm','o','pnl','ln','mi'),(m,s_,SE.index(sn[i]),ps,pm,o,pnl,ln,mid.get(i,-1))): R[k].append(v)
+    h=AR['hline'];L=AR['total']
+    pwS,ppS,plS=cover(bM,sdv(sdBM),-np.nan_to_num(h));pwT,ppT,plT=cover(bT,sdv(sdBT),np.nan_to_num(L))
+    for i in idx:
+        p=bP[i]
+        if np.isfinite(p): addn(i,0,0,p,mkH[i],AR['hml'][i],(AR['hml'][i]-1) if Yml[i]==1 else -1.);addn(i,0,2,1-p,1-mkH[i],AR['aml'][i],(AR['aml'][i]-1) if Yml[i]==0 else -1.)
+        if np.isfinite(bM[i]):
+            d=MAR[i]+h[i];c=pwS[i]/max(pwS[i]+plS[i],1e-9);mm=(1/AR['hsp'][i])/(1/AR['hsp'][i]+1/AR['asp'][i])
+            addn(i,1,0,c,mm,AR['hsp'][i],(AR['hsp'][i]-1) if d>0 else -1. if d<0 else 0.,h[i]);addn(i,1,1,1-c,1-mm,AR['asp'][i],(AR['asp'][i]-1) if d<0 else -1. if d>0 else 0.,-h[i])
+        if np.isfinite(bT[i]):
+            d=TTL[i]-L[i];c=pwT[i]/max(pwT[i]+plT[i],1e-9);mm=(1/AR['over'][i])/(1/AR['over'][i]+1/AR['under'][i])
+            addn(i,2,0,c,mm,AR['over'][i],(AR['over'][i]-1) if d>0 else -1. if d<0 else 0.,L[i]);addn(i,2,1,1-c,1-mm,AR['under'][i],(AR['under'][i]-1) if d<0 else -1. if d>0 else 0.,L[i])
+    flags(R)
+    nb={k:(I(v,1000).tolist() if k in('ps','pm','pnl') else I(v,100).tolist() if k=='o' else I(v,4).tolist() if k=='ln' else v) for k,v in R.items()}
+    nb['seasons']=[f'{s-1}-{str(s)[2:]}' for s in SE]
+    nb['matches']=[[str(NP.date.values[i])[:10],'NBA',NP.home.values[i],NP.away.values[i],int(NP.hpts.values[i]),int(NP.apts.values[i])] for i in cur_ix]
+    out['nba']=nb;out['generated']=str(TODAY.date())
+    open('bt_rows.json','w').write(json.dumps(out,ensure_ascii=False,separators=(',',':')))
+    print('bt_rows',len(fb['m']),len(nb['m']),'cur matches',len(fb['matches']),len(nb['matches']))
+_bt_rows()
 exec(open('markets_live.py').read())
