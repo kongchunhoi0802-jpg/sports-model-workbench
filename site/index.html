@@ -20,6 +20,7 @@
   <nav class="tabs" id="tabs" role="tablist">
     <button data-tab="fixtures" class="on">賽程預測</button>
     <button data-tab="rec">投注建議</button>
+    <button data-tab="live">NBA 走地</button>
     <button data-tab="review">賽果回顧</button>
     <button data-tab="board">排行榜</button>
     <button data-tab="lab">篩選測試</button>
@@ -60,6 +61,19 @@
   </section>
 
   <!-- 投注建議 -->
+  <!-- NBA 走地 -->
+  <section id="tab-live" class="panel">
+    <div class="toolbar">
+      <div class="seg" id="lv-day"><button data-off="-1">上一日</button><button data-off="0" class="on">今日</button><button data-off="1">下一日</button></div>
+      <button type="button" id="lv-refresh" class="more">立即更新</button>
+      <span class="hint small" id="lv-stamp"></span>
+    </div>
+    <p class="hint small">按美國比賽日顯示（香港時間通常是翌日早上）。比分和球員數據來自 ESPN，網頁開着時每 30 秒更新；莊家走地賠率要自己輸入。</p>
+    <p class="bad small" id="lv-err"></p>
+    <div class="lv-wrap"><div id="lv-list" class="lv-list"></div><div id="lv-detail" class="lv-detail"></div></div>
+    <div class="chart-box"><h3>走地模型回測</h3><div id="lv-bt"></div></div>
+  </section>
+
   <section id="tab-rec" class="panel">
     <div class="toolbar">
       <div class="seg" id="rec-seg"><button data-sport="football" class="on">足球</button><button data-sport="nba">NBA</button></div>
@@ -212,6 +226,12 @@
         <li><b>淨優勢</b> = 模型勝率 − 保本勝率。為正才表示按模型有期望值。</li>
         <li>回測結果：單一模型在足球和 NBA 所有盤口都長期虧損；融合模型（結合莊家賠率）的準確度與莊家相若，足球個別盤口的小幅正回報屬樣本雜訊範圍，NBA 則虧損。</li>
       </ul>
+      <h2>NBA 走地</h2>
+      <ul>
+        <li>即時勝率按「現時分差 + 賽前讓分 × 剩餘時間比例」計算，參數用上季逐球紀錄擬合、本季測試；準確度與 ESPN 即時勝率相若。</li>
+        <li>命中率（手風）、近 5 分鐘走勢、犯規麻煩等因素已經回測，加入後都未能穩定改善預測，所以只顯示作參考。</li>
+        <li>莊家走地盤更新比這裏快，抽水通常亦較高；期望值為正只代表按模型有值博，不保證反超。</li>
+      </ul>
       <h2>回顧、排行榜與篩選測試</h2>
       <ul>
         <li><b>賽果回顧</b>有三種檢視：勝負回顧（各模型本季滾動預測）、多盤口回顧（融合模型在勝負、讓球、大小的首選，本季滾動回測），以及實盤追蹤（每次自動更新時保存開賽前最後一次預測，開賽後凍結，完場自動結算）。</li>
@@ -233,5 +253,6 @@
 <script>window.__API_BASE__='__PORT_8000__';</script>
 <script src="names.js"></script>
 <script src="app.js"></script>
+<script src="live.js"></script>
 </body>
 </html>
