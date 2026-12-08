@@ -7,6 +7,7 @@ const DBASE='https://raw.githubusercontent.com/kongchunhoi0802-jpg/sports-model-
 const zh=n=>(window.ZH&&ZH[n])||n;
 const pc=x=>(x*100).toFixed(1)+'%';
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MEM={};const store={get:k=>k in MEM?MEM[k]:null,set:(k,v)=>{MEM[k]=v;}};
 const L={M:null,D:null,sb:null,sel:null,sum:null,timer:null,last:0,dayOff:0,chart:null,err:''};
 
 function ncdf(x){const t=1/(1+0.2316419*Math.abs(x));const d=0.3989423*Math.exp(-x*x/2);const p=d*t*(0.3193815+t*(-0.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p;}
@@ -29,7 +30,7 @@ function ymd(off){const d=new Date(Date.now()-5*3600e3+off*86400e3);return d.toI
 
 /* 賽前讓分（主隊盤口，負數 = 主隊讓分）：先用賽前保存的，再用本站數據，最後用 ESPN */
 function preSpread(ev,sum){
-  const key='lv_sp_'+ev.id;const saved=localStorage.getItem(key);
+  const key='lv_sp_'+ev.id;const saved=store.get(key);
   const comp=ev.competitions[0];const st=comp.status.type.state;
   const H=comp.competitors.find(c=>c.homeAway==='home').team.displayName,A=comp.competitors.find(c=>c.homeAway==='away').team.displayName;
   let sp=null,src='';
@@ -42,7 +43,7 @@ function preSpread(ev,sum){
   }
   if(sp===null){const pcs=(sum&&sum.pickcenter)||[];const x=pcs.find(p=>p.spread!=null);if(x){sp=+x.spread;src='ESPN';}}
   if(sp===null){const o=(comp.odds||[])[0];if(o&&o.spread!=null){sp=+o.spread;src='ESPN';}}
-  if(sp!==null&&st==='pre')localStorage.setItem(key,String(sp));
+  if(sp!==null&&st==='pre')store.set(key,String(sp));
   return{sp,src};
 }
 
@@ -205,8 +206,8 @@ function renderDetail(){
     if(oa>1&&oh>1){const vig=1/oa+1/oh-1;out.push(`<p class="small mut">這個走地盤的抽水約 ${(vig*100).toFixed(1)}%。</p>`);}
     $('#lv-evout').innerHTML=out.join('')||'<p class="hint small">輸入賠率後顯示。</p>';
     $$('#lv-evout .lv-log').forEach(b=>b.addEventListener('click',()=>logBet(b.dataset.pick,b.dataset.o,A,H)));
-    localStorage.setItem('lv_o_'+ev.id,JSON.stringify([$('#lv-oa').value,$('#lv-oh').value]));};
-  try{const sv=JSON.parse(localStorage.getItem('lv_o_'+ev.id)||'null');if(sv){$('#lv-oa').value=sv[0];$('#lv-oh').value=sv[1];}}catch(e){}
+    store.set('lv_o_'+ev.id,JSON.stringify([$('#lv-oa').value,$('#lv-oh').value]));};
+  try{const sv=JSON.parse(store.get('lv_o_'+ev.id)||'null');if(sv){$('#lv-oa').value=sv[0];$('#lv-oh').value=sv[1];}}catch(e){}
   $('#lv-oa').addEventListener('input',evCalc);$('#lv-oh').addEventListener('input',evCalc);evCalc();
   drawChart(pi.series,mu,wpArr,sum);
 }
