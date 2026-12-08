@@ -342,7 +342,7 @@ function aiRow(m,l){const rs=m.mkts.filter(r=>r.m===l.m&&r.s===l.s&&(l.m!=='大�
 function aiBlock(m){const a=m.ai;if(!a)return '';
   const chips=a.lean.length?a.lean.map(l=>{const r=aiRow(m,l),p=aiP(m,l);const ev=r&&r.o&&p!=null?p*r.o-1:null;
     return `<span class="aichip"><b>${esc(l.m)}：${esc(recLabel(m,r||{m:l.m,s:l.s,line:a.ou&&a.ou.line}))}</b>　信心 ${esc(l.conf)}${p!=null?'　AI 參考勝率 '+fmtP(p):''}${ev!=null?'　以此計期望值 <span class="'+(ev>0?'pos':'neg')+'">'+(ev>0?'+':'')+(ev*100).toFixed(1)+'%</span>':''}</span>`;}).join(''):'<span class="aichip">這場沒有明確傾向</span>';
-  return `<div class="aiv"><div class="aih"><b>AI 分析</b><span class="mut">（${esc(DATA.markets.ai_asof||'')} 快照，不會自動更新）</span></div><p>${esc(a.summary)}</p><div class="aic">${chips}</div><p class="small mut">風險：${esc(a.risk)}</p><p class="small mut">資料來源：${a.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join('、')}</p></div>`;}
+  return `<div class="aiv"><div class="aih"><b>AI 分析</b><span class="mut">（${esc(a.asof||DATA.markets.ai_asof||'')}${a.by?'，'+esc(a.by):''}）</span></div><p>${esc(a.summary)}</p><div class="aic">${chips}</div><p class="small mut">風險：${esc(a.risk)}</p><p class="small mut">資料來源：${a.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join('、')}</p></div>`;}
 function allRecItems(){const now=Date.now(),out=[];['football','nba'].forEach(sp=>(DATA.markets[sp]||[]).forEach(m=>{if(hk(m.utc).getTime()>now-3*3600e3){m.sport=sp;out.push(m);}}));return out;}
 function parlayCard(title,note,legs,tag){
   const O=legs.reduce((a,l)=>a*l.r.o,1),P=legs.reduce((a,l)=>a*l.r.ps,1),EV=P*O-1;
@@ -362,7 +362,7 @@ function renderParlays(){
   pool.sort((a,b)=>b.r.ps-a.r.ps);
   const tiers=[['穩健 2 串','模型勝率最高的兩項，每場只取一項。',pool.slice(0,2)],['平衡 3 串','勝率最高的三項。',pool.slice(0,3)],['高賠 3 串','只在賠率 1.8 或以上的選項中，選勝率最高的三場。',(()=>{const q=[];items.forEach(m=>{const rs=m.mkts.filter(r=>r.o&&r.o>=1.8&&r.pb==='Blend');if(rs.length)q.push({m,r:rs.reduce((a,b)=>b.ps>a.ps?b:a)});});return q.sort((a,b)=>b.r.ps-a.r.ps).slice(0,3);})()]];
   tiers.forEach(([t,n,l])=>{if(l.length>=(t.startsWith('穩')?2:3))cards.push({html:parlayCard(t,n,l,'模型組合'),legs:l});});
-  el.innerHTML=`<div class="chart-box"><h3>串關建議</h3><p class="hint">串關把每一關的莊家水錢相乘，所以組合的期望值通常比單關更差，下面的數字也顯示這一點。AI 精選是我根據傷兵和賽前資料的主觀選擇，無法回測；模型組合只用融合模型的勝率，兩者都沒有證明能長期贏錢。只有未來 72 小時內、已開賠率、而且有融合模型的選項才會進入組合。</p>${cards.length?cards.map(c=>c.html).join(''):'<div class="empty small">目前沒有足夠已開賠率的場次組成串關。</div>'}</div>`;
+  el.innerHTML=`<div class="chart-box"><h3>串關建議</h3><p class="hint">串關把每一關的莊家水錢相乘，所以組合的期望值通常比單關更差，下面的數字也顯示這一點。AI 精選是我根據傷兵和賽前資料的主觀選擇，無法回測；模型組合只用融合模型的勝率，兩者都沒有證明能長期贏錢。只有未來 72 小時內、已開賠率、而且有融合模型的選項才會進入組合。</p>${DATA.markets.ai_enabled===false?'<p class="hint small">自動 AI 分析未啟用：在 GitHub 儲存庫加入 API key 後，每日會自動分析未來 36 小時內已開賠率的場次。目前顯示的是之前人手整理的分析。</p>':''}${cards.length?cards.map(c=>c.html).join(''):'<div class="empty small">目前沒有足夠已開賠率的場次組成串關。</div>'}</div>`;
   el.querySelectorAll('.pcard').forEach((pc,i)=>{pc.querySelector('.addpar').addEventListener('click',e=>{cards[i].legs.forEach(({m,r})=>BASKET.push({date:hkDate(hk(m.utc)),sport:m.sport==='nba'?'NBA':'足球',match:m.home+' vs '+m.away,pick:r.m+' '+recLabel(m,r).replace(zh(m.home),m.home).replace(zh(m.away),m.away),odds:r.o,status:'待定'}));e.target.textContent='已加入，請到投注記錄頁確認';});});
 }
 function modelTable(m){
@@ -396,9 +396,11 @@ function wireRec(el,items){
 
 /* ---------- Init ---------- */
 async function init(){
-  try{const r=await fetch('data.json');DATA=await r.json();}
-  catch(e){$('main').innerHTML='<div class="empty">數據載入失敗。</div>';return;}
-  $('#stamp').textContent='數據快照 '+DATA.generated;
+  const LIVE='https://raw.githubusercontent.com/kongchunhoi0802-jpg/sports-model-workbench/main/data/data.json';
+  let live=false;
+  try{const r=await fetch(LIVE+'?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json();live=true;}
+  catch(e){try{const r=await fetch('data.json');DATA=await r.json();}catch(e2){$('main').innerHTML='<div class="empty">數據載入失敗。</div>';return;}}
+  $('#stamp').textContent=(live?'自動更新於 ':'數據快照 ')+(ga?hkDate(hk(DATA.generated_at))+' '+hkTime(hk(DATA.generated_at)):DATA.generated);
   $$('#tabs button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
   $$('#rec-seg button').forEach(b=>b.addEventListener('click',()=>{RS.sport=b.dataset.sport;$$('#rec-seg button').forEach(x=>x.classList.toggle('on',x===b));renderRec();}));
   $('#rec-mkt').addEventListener('change',e=>{RS.mkt=e.target.value;renderRec();});
