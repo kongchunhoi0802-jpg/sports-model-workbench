@@ -1,3 +1,4 @@
+import os
 # ---------- live odds + recommendations ----------
 H_={'User-Agent':'Mozilla/5.0'};SS=requests.Session();SS.headers.update(H_)
 def gj(u):
@@ -63,7 +64,7 @@ NO={}
 for x in nres: NO[(x['home'],x['away'],etd(x['date']).strftime('%Y-%m-%d'))]=x
 print('espn nba events',len(nres),'with odds',sum(1 for x in nres if x['odds'] and x['odds']['h']))
 # injuries
-inj={}
+inj={};injraw={}
 ij=gj('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries')
 for t in (ij or {}).get('injuries',[]):
     nm=NMAP.get(t['displayName'],t['displayName']);L=[]
@@ -71,7 +72,82 @@ for t in (ij or {}).get('injuries',[]):
         st=q.get('status','');L.append(dict(n=q['athlete']['displayName'],st=st,d=(q.get('shortComment') or '')[:90],dt=(q.get('date') or '')[:10]))
     rank={'Out':0,'Doubtful':1,'Questionable':2,'Day-To-Day':3}
     L.sort(key=lambda z:rank.get(z['st'],4));inj[nm]=L[:8]
+    injraw[nm]=t.get('injuries',[])
 print('injury teams',len(inj))
+# ---------- 多莊家賠率 ----------
+def _f(x):
+    try:
+        v=float(x);return v if v>1 else None
+    except Exception: return None
+FXB={}
+try:
+    _fx=pd.read_csv('fixtures.csv',encoding='utf-8-sig')
+    for _,r in _fx[_fx.Div.isin(list(LGN))].iterrows():
+        g=lambda c:_f(r.get(c+'C') if pd.notna(r.get(c+'C')) else r.get(c)) if (c in r or c+'C' in r) else None
+        rows=[]
+        for c,nm in (('B365','Bet365'),('BW','Bet&Win'),('BV','BetVictor'),('BFD','Betfred'),('PP','Paddy Power'),('SKB','Sky Bet'),('PS','Pinnacle'),('BFE','Betfair 交易所'),('Max','最高價'),('Avg','平均價')):
+            ml=[g(c+'H'),g(c+'D'),g(c+'A')];row={'b':nm}
+            if all(ml): row['ml']=ml
+            ov,un=g(c+'>2.5'),g(c+'<2.5')
+            if ov and un: row['tot']=[2.5,ov,un]
+            ah=r.get('AHCh') if pd.notna(r.get('AHCh')) else r.get('AHh');hh,aa=g(c+'AHH'),g(c+'AHA')
+            if pd.notna(ah) and hh and aa: row['sp']=[float(ah),hh,aa]
+            if len(row)>1: rows.append(row)
+        if rows: FXB[(LGN[r.Div],r.HomeTeam,r.AwayTeam)]=rows
+except Exception as e: print('fixtures books error',e)
+print('football-data books for',len(FXB),'matches')
+OAPI={}
+try:
+    _oa=json.load(open('odds_api.json')) if os.path.exists('odds_api.json') else {'sports':{}}
+    _sk={'soccer_epl':'E0','soccer_spain_la_liga':'SP1','soccer_italy_serie_a':'I1','soccer_germany_bundesliga':'D1','soccer_france_ligue_one':'F1'}
+    for sk,v in _oa.get('sports',{}).items():
+        for e in v.get('events',[]):
+            if sk=='basketball_nba': key=('nba',NMAP.get(e['home'],e['home']),NMAP.get(e['away'],e['away']),etd(e['t']).strftime('%Y-%m-%d'))
+            else:
+                c=_sk.get(sk);h,a=(fmap(c,e['home']),fmap(c,e['away'])) if c else (None,None)
+                if not(h and a): continue
+                key=(LGN[c],h,a)
+            bks=[]
+            for b in e['books']:
+                b=dict(b)
+                if sk=='basketball_nba' and b.get('ml'): b['ml']=[b['ml'][0],b['ml'][2]]
+                if b.get('ml') and not all(b['ml']): b.pop('ml')
+                bks.append(b)
+            OAPI[key]=bks
+    OAPI_T={k:v.get('t') for k,v in _oa.get('sports',{}).items()};OAPI_REM=_oa.get('remaining')
+except Exception as e: print('odds api load error',e);OAPI_T={};OAPI_REM=None
+print('odds api events',len(OAPI))
+def espn_row(o,prov,nba=False):
+    if not o: return None
+    row={'b':prov or 'DraftKings'}
+    if nba and o.get('h') and o.get('a'): row['ml']=[o['h'],o['a']]
+    elif o.get('h') and o.get('d') and o.get('a'): row['ml']=[o['h'],o['d'],o['a']]
+    if o.get('hl') is not None and o.get('ho') and o.get('ao'): row['sp']=[o['hl'],o['ho'],o['ao']]
+    if o.get('tl') and o.get('oo') and o.get('uo'): row['tot']=[float(o['tl']),o['oo'],o['uo']]
+    return row if len(row)>1 else None
+AGG=('最高價','平均價')
+def net(b,o): return 1+(o-1)*.95 if b=='Betfair 交易所' else o   # 交易所扣 5% 佣金
+def sel_price(row,m,s,line,nba):
+    if m=='勝負' and row.get('ml'):
+        i={'主勝':0,'和':1,'客勝':2}[s]
+        if nba: i={0:0,2:1}.get(i)
+        return None if i is None or i>=len(row['ml']) else row['ml'][i]
+    if m=='大小' and row.get('tot') and line is not None and abs(row['tot'][0]-line)<1e-9: return row['tot'][1 if s=='大' else 2]
+    if m=='讓球' and row.get('sp') and line is not None:
+        hl=line if s=='主' else -line
+        if abs(row['sp'][0]-hl)<1e-9: return row['sp'][1 if s=='主' else 2]
+    return None
+def attach_books(rec,rows,nba=False):
+    rows=[r for r in rows if r];rec['books']=rows
+    fair_src=next((b for b in ('Pinnacle','Betfair 交易所','平均價') if any(r['b']==b for r in rows)),None);rec['fair_src']=fair_src
+    for x in rec['mkts']:
+        best=None
+        for row in rows:
+            if row['b'] in AGG: continue
+            p=sel_price(row,x['m'],x['s'],x.get('line'),nba)
+            if p and (best is None or net(row['b'],p)>best[0]): best=(net(row['b'],p),row['b'],p)
+        if best and (x.get('o') is None or best[0]>x['o']+.005):
+            x['ob']=round(best[2],3);x['bb']=best[1];pl=1-x['ps']-x['pp'];x['evb']=round(float(x['ps']*(best[0]-1)-pl),4)
 # ---------- entries ----------
 def entry(mkt,side,line,o,pm,models,pp=0.,primary='Blend'):
     ps=models.get(primary)
@@ -92,8 +168,11 @@ for f in fxo:
     o=FO.get((f['lg'],f['home'],f['away']));mkts=[]
     pr=dict(f['probs']);Hn,Dn,An=(o['h'],o['d'],o['a']) if o else (None,None,None)
     pmk=devig(Hn,Dn,An) if o and Hn and Dn and An else [None]*3
-    if pmk[0] is not None:
-        bl=fin_ml.predict_proba(np.array([np.r_[np.log(pmk),fv]]))[0];pr['Blend']=[float(v) for v in bl]
+    BK=FXB.get((f['lg'],f['home'],f['away']),[]);AVG=next((r for r in BK if r['b']=='平均價'),None)
+    pin=AVG['ml'] if AVG and AVG.get('ml') else None   # 融合模型以多莊家平均價作市場輸入（與訓練一致）
+    pbl=devig(*pin) if pin else pmk
+    if pbl[0] is not None:
+        bl=fin_ml.predict_proba(np.array([np.r_[np.log(pbl),fv[:5]]]))[0];pr['Blend']=[float(v) for v in bl]
     for i,(s,on) in enumerate([('主勝',Hn),('和',Dn),('客勝',An)]):
         mkts.append(entry('勝負',s,None,on,pmk[i],{k:v[i] for k,v in pr.items()}))
     L=(o or {}).get('tl') or 2.5;pw,pp_,pl_=over_probs(ptt,[L]);md={'Poisson':float(pw[0])}
@@ -101,7 +180,8 @@ for f in fxo:
     if abs(L-2.5)<1e-9:
         md['Goals-LR']=float(fin_goal.predict_proba(np.log([[xh,xa]]))[0,1])
         mo=pov((o or {}).get('oo'),(o or {}).get('uo'))
-        if mo is not None: md['Blend']=float(fin_ou.predict_proba(np.array([[lg_(mo),lg_(md['Poisson']),np.log(xh),np.log(xa)]]))[0,1])
+        mavg=pov(*(AVG['tot'][1:])) if AVG and AVG.get('tot') else mo
+        if mavg is not None: md['Blend']=float(fin_ou.predict_proba(np.array([[lg_(mavg),lg_(md['Poisson']),np.log(xh),np.log(xa)]]))[0,1])
     else: mo=pov((o or {}).get('oo'),(o or {}).get('uo'))
     oo,uo=(o or {}).get('oo'),(o or {}).get('uo');pp0=float(pp_[0])
     mkts.append(entry('大小','大',L,oo,mo,md,pp0));mkts.append(entry('大小','小',L,uo,None if mo is None else 1-mo,{k:1-v-pp0 for k,v in md.items()},pp0))
@@ -111,6 +191,7 @@ for f in fxo:
         mh={'Poisson':float(awh[0]),'Blend':cB*(1-ppu)};ma={'Poisson':float(alh[0]),'Blend':(1-cB)*(1-ppu)}
         mkts.append(entry('讓球','主',h,o['ho'],mH,mh,ppu));mkts.append(entry('讓球','客',-h,o['ao'],1-mH,ma,ppu))
     recF.append(dict(sport='football',utc=f['utc'],lg=f['lg'],home=f['home'],away=f['away'],xg=[round(float(xh),2),round(float(xa),2)],src=(o or {}).get('prov') or ('DraftKings' if o else None),mkts=mkts))
+    attach_books(recF[-1],[espn_row(o,(o or {}).get('prov'))]+BK+OAPI.get((f['lg'],f['home'],f['away']),[]))
 # ---------- NBA fixtures ----------
 def etutc(date,time):
     m=re.match(r'(\d+):(\d+)\s*([ap])',str(time).lower())
@@ -119,7 +200,10 @@ def etutc(date,time):
     t=pd.Timestamp(f'{date} {hh:02d}:{m.group(2)}').tz_localize(ET).tz_convert('UTC');return t.strftime('%Y-%m-%dT%H:%M:00Z')
 recN=[]
 for f in nfx:
-    fv=nb.feat(f['home'],f['away'],pd.Timestamp(f['date']),NBS);tv=ts.feat(f['home'],f['away'],NBS);g=np.array([fv+tv])
+    fv=nb.feat(f['home'],f['away'],pd.Timestamp(f['date']),NBS);tv=ts.feat(f['home'],f['away'],NBS)
+    mh_,m3h,dh=nba_avail.upcoming(AVS,f['home'],injraw.get(f['home'],[]));ma_,m3a,da=nba_avail.upcoming(AVS,f['away'],injraw.get(f['away'],[]))
+    g=np.array([fv+tv+[mh_-ma_,m3h-m3a]]);g0=np.array([fv+tv+[0.,0.]])
+    adj=float((fA.predict(g)[0]+fB.predict(g)[0])/2-(fA.predict(g0)[0]+fB.predict(g0)[0])/2)
     mM=float((fA.predict(g)[0]+fB.predict(g)[0])/2);mT=float((fC.predict(g)[0]+fD.predict(g)[0])/2);mR=float(fA.predict(g)[0])
     x=NO.get((f['home'],f['away'],f['date']));o=x['odds'] if x else None;f['utc']=(x and x['date'][:16]+':00Z') or etutc(f['date'],f['time'])
     pr=dict(f['probs']);pr['Margin-Ridge']=float(snorm.cdf(mR/sd_fm));mkts=[]
@@ -139,9 +223,10 @@ for f in nfx:
         mB=float(ltF.predict(np.array([[L,mT]]))[0]);mo['Blend']=float(cover(np.array([mB]),sdBTf,L)[0][0])
         mu_=devig(o['oo'],o['uo'])[0] if o['oo'] and o['uo'] else None
         mkts.append(entry('大小','大',L,o['oo'],mu_,mo,pp0));mkts.append(entry('大小','小',L,o['uo'],None if mu_ is None else 1-mu_,{k:1-v-pp0 for k,v in mo.items()},pp0))
-    recN.append(dict(sport='nba',utc=f['utc'],date=f['date'],home=f['home'],away=f['away'],pred=dict(margin=round(mM,1),total=round(mT,1)),src=(o or {}).get('prov') if o else None,inj=dict(home=inj.get(f['home'],[]),away=inj.get(f['away'],[])),mkts=mkts))
+    recN.append(dict(sport='nba',utc=f['utc'],date=f['date'],home=f['home'],away=f['away'],pred=dict(margin=round(mM,1),total=round(mT,1)),src=(o or {}).get('prov') if o else None,inj=dict(home=inj.get(f['home'],[]),away=inj.get(f['away'],[])),avail=dict(adj=round(adj,1),home=dict(v=round(mh_,1),d=dh[:5]),away=dict(v=round(ma_,1),d=da[:5])),mkts=mkts))
+    attach_books(recN[-1],[espn_row(o,(o or {}).get('prov'),True)]+OAPI.get(('nba',f['home'],f['away'],f['date']),[]),True)
 nba['fixtures']=nfx
-OUT['markets']=dict(backtest=BT,football=recF,nba=recN,injuries_date=str(TODAY.date()))
+OUT['markets']=dict(backtest=BT,football=recF,nba=recN,injuries_date=str(TODAY.date()),odds_api=dict(on=bool(OAPI_T),t=OAPI_T,remaining=OAPI_REM))
 open('data.json','w').write(json.dumps(OUT,ensure_ascii=False,default=float).replace('NaN','null'))
 print('rec football',len(recF),'nba',len(recN),'with odds nba',sum(1 for r in recN if len(r['mkts'])>2))
 print(json.dumps(recN[0],ensure_ascii=False)[:1800]);print(json.dumps(recF[0],ensure_ascii=False)[:1800])

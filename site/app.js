@@ -45,6 +45,7 @@ function setTab(t){
   if(t==='rec')renderRec();
   if(t==='board')renderBoard();
   if(t==='lab')renderLab();
+  if(t==='about')renderShop();
   window.scrollTo(0,0);
 }
 function setSport(sp){
@@ -337,12 +338,14 @@ function renderRec(){
     let info='';
     if(sp==='nba'){info=`<div class="pinfo">模型預測：${esc(zh(m.home))} ${m.pred.margin>0?'贏':'輸'} ${Math.abs(m.pred.margin).toFixed(1)} 分，總分約 ${m.pred.total.toFixed(1)}。${m.src?'盤口來源 '+esc(m.src)+'。':'<span class="mut">賠率未開出，ESPN 通常在開賽前一天內才有 NBA 盤口。</span>'}</div>`;
       const ij=t=>{const L=(m.inj[t]||[]).filter(x=>['Out','Doubtful','Questionable'].includes(x.st));return L.length?`<div><b>${esc(zh(t==='home'?m.home:m.away))}</b>：`+L.slice(0,6).map(x=>`${esc(x.n)}（${x.st==='Out'?'缺陣':x.st==='Doubtful'?'成疑':'存疑'}）`).join('、')+'</div>':'';};
-      const a=ij('home')+ij('away');if(a)info+=`<details class="inj"><summary>傷兵名單（模型未計入，賠率已反映）</summary>${a}</details>`;
+      const av=m.avail;if(av&&(av.home.d.length||av.away.d.length)){const w=x=>x.w>=1?'缺陣':x.w>=.75?'成疑':x.w>=.4?'存疑':'每日觀察';const side=t=>av[t].d.length?`${esc(zh(t==='home'?m.home:m.away))}：`+av[t].d.map(x=>`${esc(x.n)}（${w(x)}，價值 ${x.v}）`).join('、'):'';
+        info+=`<div class="pinfo avl">缺陣調整：模型讓分因傷病變動 <b class="mono ${av.adj>0?'pos':av.adj<0?'neg':''}">${av.adj>0?'+':''}${av.adj.toFixed(1)}</b> 分（以主隊計）。${[side('home'),side('away')].filter(Boolean).join('；')}</div>`;}
+      const a=ij('home')+ij('away');if(a)info+=`<details class="inj"><summary>ESPN 傷兵名單</summary>${a}</details>`;
     }else{info=`<div class="pinfo">模型預期入球：${esc(zh(m.home))} ${m.xg[0]}　${esc(zh(m.away))} ${m.xg[1]}。${m.src?'賠率來源 '+esc(m.src)+'。':'<span class="mut">暫無賠率。</span>'}</div>`;}
-    const det=`<details class="mdl"><summary>各模型勝率</summary>${modelTable(m)}</details>`;
+    const det=booksBlock(m)+`<details class="mdl"><summary>各模型勝率</summary>${modelTable(m)}</details>`;
     h+=`<article class="rc"><header><span class="rt-time">${hkTime(d)}</span><span class="lgchip">${sp==='nba'?'NBA':m.lg}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>${info}${aiBlock(m)}<div class="mgs">${groups}</div>${det}</article>`;
   });
-  el.innerHTML=h||'<div class="empty">沒有符合篩選的選項。</div>';wireRec(el,items);
+  el.innerHTML=h||'<div class="empty">沒有符合篩選的選項。</div>';wireRec(el,items);wireBooks(el,items);
 }
 
 /* ---------- Stage 4: AI view + parlays ---------- */
@@ -380,6 +383,32 @@ function modelTable(m){
   const ks=[...new Set(m.mkts.flatMap(r=>Object.keys(r.p)))];
   return `<div class="table-wrap"><table class="mini"><thead><tr><th>選項</th>${ks.map(k=>`<th>${MN[k]||k}</th>`).join('')}</tr></thead><tbody>`+m.mkts.map(r=>`<tr><td>${esc(r.m)} ${esc(recLabel(m,r))}</td>${ks.map(k=>`<td class="mono">${r.p[k]!=null?fmtP(r.p[k]):'—'}</td>`).join('')}</tr>`).join('')+'</tbody></table></div>';
 }
+/* ---------- 賠率比較 + 馬會賠率輸入 ---------- */
+function bkPrice(row,r,nba){
+  if(r.m==='勝負'&&row.ml){let i={'主勝':0,'和':1,'客勝':2}[r.s];if(nba)i=i===0?0:i===2?1:null;return i==null?null:row.ml[i];}
+  if(r.m==='大小'&&row.tot&&r.line!=null&&Math.abs(row.tot[0]-r.line)<1e-9)return row.tot[r.s==='大'?1:2];
+  if(r.m==='讓球'&&row.sp&&r.line!=null){const hl=r.s==='主'?r.line:-r.line;if(Math.abs(row.sp[0]-hl)<1e-9)return row.sp[r.s==='主'?1:2];}
+  return null;}
+function booksBlock(m){
+  const B=m.books||[],nba=m.sport==='nba';if(!B.length)return '';
+  const groups=['勝負','讓球','大小'].map(g=>{const rs=m.mkts.filter(r=>r.m===g);if(!rs.length)return '';
+    const rows=B.map(b=>{const ps=rs.map(r=>bkPrice(b,r,nba));if(ps.every(x=>x==null))return '';
+      const ov=ps.filter(Boolean).reduce((a,x)=>a+1/x,0);const full=ps.every(x=>x!=null);
+      return `<tr${b.b==='最高價'||b.b==='平均價'?' class="agg"':''}><td>${esc(b.b)}</td>${ps.map((x,i)=>{const best=rs[i].ob&&x&&Math.abs(x-rs[i].ob)<1e-6&&b.b===rs[i].bb;return `<td class="mono${best?' bestp':''}">${x?x.toFixed(2):'—'}</td>`;}).join('')}<td class="mono mut">${full?((ov-1)*100).toFixed(1)+'%':''}</td></tr>`;}).join('');
+    const fair=`<tr class="fair"><td>模型公平賠率</td>${rs.map(r=>`<td class="mono">${r.ps>0?(1+(1-r.ps-(r.pp||0))/r.ps).toFixed(2):'—'}</td>`).join('')}<td></td></tr>`;
+    const hk=`<tr class="hkrow"><td>馬會（自行輸入）</td>${rs.map((r,i)=>`<td><input type="number" step="0.01" min="1.01" inputmode="decimal" class="hkin" data-g="${g}" data-i="${i}" placeholder="—"><div class="hkev mono small"></div></td>`).join('')}<td></td></tr>`;
+    const head=rs.map(r=>esc(recLabel(m,r).replace(zh(m.home),'主').replace(zh(m.away),'客'))).join('</th><th>');
+    return `<div class="bkg"><h5>${g==='勝負'?(nba?'獨贏':'主客和'):g==='讓球'?(nba?'讓分':'讓球'):(nba?'總分大小':'大小球')}</h5><div class="tw"><table class="bk"><thead><tr><th>莊家</th><th>${head}</th><th>抽水</th></tr></thead><tbody>${rows}${fair}${hk}</tbody></table></div></div>`;}).join('');
+  const n=B.filter(b=>b.b!=='最高價'&&b.b!=='平均價').length;
+  return `<details class="books" data-k="${esc((nba?'N':'F')+m.utc+m.home+m.away)}"><summary>賠率比較（${n} 間莊家）＋ 馬會賠率計算</summary>${groups}<p class="small mut">綠色為最高賠率。「抽水」= 各選項隱含機率總和減 100%。輸入馬會賠率後，以融合模型勝率即時計算期望值。讓球及大小只會比較同一盤口線。</p></details>`;}
+function wireBooks(el,items){
+  el.querySelectorAll('details.books').forEach(d=>{const m=items.find(x=>(x.sport==='nba'?'N':'F')+x.utc+x.home+x.away===d.dataset.k);if(!m)return;
+    d.querySelectorAll('.hkin').forEach(inp=>inp.addEventListener('input',()=>{const rs=m.mkts.filter(r=>r.m===inp.dataset.g),r=rs[+inp.dataset.i],o=+inp.value,out=inp.nextElementSibling;
+      if(!(o>1)){out.textContent='';return;}const ev=r.ps*(o-1)-(1-r.ps-(r.pp||0));out.className='hkev mono small '+(ev>0?'pos':'neg');out.textContent='期望值 '+(ev>0?'+':'')+(ev*100).toFixed(1)+'%';}));});}
+function renderShop(){const el=$('#ab-shop');const S_=DATA&&DATA.markets&&DATA.markets.backtest&&DATA.markets.backtest.shop;if(!el||!S_)return;
+  const cols=['Bet365','平均價','最高價','Betfair 交易所','Pinnacle','馬會（估算）'];
+  const f=v=>v==null?'—':`<span class="${v>0?'pos':'neg'}">${v>0?'+':''}${(v*100).toFixed(1)}%</span>`;
+  el.innerHTML=`<table><thead><tr><th>盤口</th><th>選注條件</th>${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${S_.map(r=>`<tr><td>${esc(r.mkt)}</td><td>${esc(r.rule)}</td>${cols.map(c=>`<td class="mono" title="${r[c+'_n']||0} 注">${f(r[c])}<br><small class="mut">${r[c+'_n']||0} 注</small></td>`).join('')}</tr>`).join('')}</tbody></table>`;}
 function recRow(m,r,showMatch){
   const val=r.ev!=null&&r.ev>=0.03&&r.ag>=Math.ceil(r.n/2);
   const evc=r.ev==null?'':r.ev>0?'pos':'neg';
@@ -391,6 +420,7 @@ function recRow(m,r,showMatch){
     <div class="rn"><span class="k">莊家隱含</span><span class="mono">${r.pm!=null?fmtP(r.pm):'—'}</span></div>
     <div class="rn"><span class="k">${MN[r.pb]||r.pb}勝率</span><span class="mono amber">${fmtP(r.ps)}</span></div>
     <div class="rn"><span class="k">期望值</span><span class="mono ${evc}">${r.ev!=null?(r.ev>0?'+':'')+(r.ev*100).toFixed(1)+'%':'—'}</span></div>
+    ${r.ob?`<div class="rn"><span class="k" title="所有已收集莊家之中最高的賠率（交易所已扣 5% 佣金）">最佳價</span><span class="mono">${r.ob.toFixed(2)} <small class="mut">${esc(r.bb)}</small> <span class="${r.evb>0?'pos':'neg'}">${(r.evb>0?'+':'')+(r.evb*100).toFixed(1)}%</span></span></div>`:''}
     <div class="rn"><span class="k" title="單一模型各自算出的勝率，扣除賠率後期望值為正的數目。回測中這些單一模型長期虧損，所以只作參考">單模型看好</span><span class="mono">${r.ag!=null?r.ag+'/'+r.n:'—'}</span></div>
     <div class="ra">${r.o?'<button type="button" class="addrec">加入串關</button><button type="button" class="logrec">記錄此注</button>':''}</div>
   </div>`;

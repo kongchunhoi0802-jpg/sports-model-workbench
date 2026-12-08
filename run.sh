@@ -3,6 +3,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/pipeline"
 python update_sources.py
+python nba_box.py || echo 'nba box update failed (kept previous)'
+python odds_api.py || echo 'odds api skipped'
 python markets.py > ../data/build.log 2>&1 || { tail -50 ../data/build.log; exit 1; }
 python ai_analysis.py
 python track.py

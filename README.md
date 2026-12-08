@@ -20,3 +20,12 @@ GitHub Actions 每小時運行一次（每小時第 17 分鐘左右，GitHub 繁
 
 ## 注意
 回測顯示模型沒有證明能長期贏過莊家；AI 分析無法回測，只作參考。
+
+## 賠率來源與新數據
+
+- `nba_box.py`：收集 ESPN NBA 每場技術統計（2017-18 季起），按月份存於 `pipeline/nba_box/`。
+- `nba_avail.py`：計算缺陣球員價值，加入 NBA 讓分及總分模型；未來比賽按 ESPN 傷病狀態加權。
+- 足球特徵加入射門、射正、角球的近期平均（只用於特徵模型及 XGBoost，融合模型回測無改善所以不用）。
+- 推薦卡「賠率比較」：ESPN（DraftKings）＋ football-data.co.uk 賽前多莊家賠率＋可選 The Odds API。
+- 可選：在 Settings → Secrets and variables → Actions 加入 `ODDS_API_KEY`（[The Odds API](https://the-odds-api.com/) 免費版每月 500 credits）。預設 NBA 每 8 小時、五大聯賽每 48 小時取一次，約 434 credits/月；剩餘少於 30 自動停止。
+- 馬會沒有可供境外伺服器讀取的公開接口，馬會賠率需在推薦卡自行輸入，網站即時計算期望值。

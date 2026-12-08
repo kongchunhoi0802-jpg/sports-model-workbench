@@ -230,3 +230,18 @@ td.wrap{white-space:normal}
 .lv-plays{list-style:none;padding:0;margin:0;font-size:13px}.lv-plays li{padding:4px 0;border-top:1px solid var(--border)}
 #lv-bt h4{margin:14px 0 6px;font-size:13px}
 @media (max-width:900px){.lv-wrap{grid-template-columns:1fr}.lv-list{flex-direction:row;overflow-x:auto;padding-bottom:4px}.lv-g{min-width:230px}.lv-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.lv-pls{grid-template-columns:1fr}.lv-score b{font-size:26px}}
+
+/* 賠率比較 */
+details.books{margin-top:8px;border-top:1px solid var(--border);padding-top:6px}
+details.books summary{cursor:pointer;font-size:13px;color:var(--muted)}
+.bkg{margin-top:8px}.bkg h5{margin:4px 0;font-size:13px}
+.tw{overflow-x:auto}
+table.bk{border-collapse:collapse;font-size:12.5px;min-width:100%}
+table.bk th,table.bk td{padding:4px 5px;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+table.bk th:first-child,table.bk td:first-child{text-align:left;white-space:normal;min-width:64px;max-width:96px}
+table.bk tr.agg td{color:var(--muted)}
+table.bk tr.fair td{color:var(--warn)}
+table.bk td.bestp{color:var(--accent);font-weight:700}
+table.bk input.hkin{width:58px;padding:3px 4px;font:inherit;background:transparent;color:inherit;border:1px solid var(--border);border-radius:4px;text-align:right}
+.hkev{margin-top:2px}
+.pinfo.avl{font-size:13px}

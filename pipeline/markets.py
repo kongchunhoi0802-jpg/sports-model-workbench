@@ -76,7 +76,7 @@ sidx=D.season.values;ml_p={k:np.full((len(D),3),np.nan) for k in ['Market','Pois
 ou_p={k:np.full(len(D),np.nan) for k in ['Market','Poisson','Goals-LR','Blend']}
 ah_c={k:np.full(len(D),np.nan) for k in ['Market','Poisson','Blend']}
 mkp=lambda:make_pipeline(StandardScaler(),LogisticRegression(max_iter=3000,C=.5))
-XB=np.hstack([np.log(mk),X])
+XB=np.hstack([np.log(mk),X[:,:5]])  # 混合模型只用基本特徵（加入射門數據回測無改善）
 for s in seasons:
     te=(sidx==s);tr=(sidx<s)
     ml_p['Market'][te]=mk[te];ml_p['Poisson'][te]=PO[te]
@@ -109,6 +109,40 @@ for k,c in ah_c.items():
     nz=ya!=0;r=dict(model=k,n=int(m.sum()),acc=float(np.mean((cc[nz]>.5)==(ya[nz]>0))),logloss=float(lln(cc[nz],(ya[nz]>0).astype(int))))
     r['bets']=sim(pw,pp,pl,ahHB[m],ahAB[m],profH[m],profA[m]) if k!='Market' else []
     FBT['ah'].append(r)
+# ---- 賠率來源比較（line shopping）：同一批模型選注，用不同莊家價錢結算 ----
+def _shop():
+    ex=lambda o:1+(np.asarray(o,float)-1)*.95   # 交易所贏錢收 5% 佣金
+    out=[];HK=1.13   # 馬會主客和抽水約 13%（估算：按共識去水機率加回抽水）
+    def roi(sel,won,o,push=None):
+        o=np.asarray(o,float);ok=sel&np.isfinite(o)&(o>1);n=int(ok.sum())
+        if n==0: return None,0
+        pnl=np.where(won[ok],o[ok]-1,-1.)
+        if push is not None: pnl=np.where(push[ok],0.,pnl)
+        return float(pnl.mean()),n
+    # 主客和
+    O={k:pick(D,[k]).values for k in ('B365C','AvgC','MaxC','BFEC','PSC')}
+    fair=mk;hk=1/(fair*HK)
+    p=ml_p['Blend'];m=te_all[:,None]&np.isfinite(p)&np.isfinite(O['B365C'])
+    for tag,cond in (('EV>0（以 Bet365 價計）',m&(p*O['B365C']>1)),('EV>0 且勝率≥50%',m&(p*O['B365C']>1)&(p>=.5)),('勝率≥50% 全買',m&(p>=.5))):
+        won=(np.eye(3)[y]==1);r=dict(mkt='主客和',rule=tag)
+        for k,lab in (('B365C','Bet365'),('AvgC','平均價'),('MaxC','最高價'),('BFEC','Betfair 交易所'),('PSC','Pinnacle')):
+            v,n=roi(cond,won,ex(O[k]) if k=='BFEC' else O[k]);r[lab]=v;r[lab+'_n']=n
+        v,n=roi(cond,won,hk);r['馬會（估算）']=v;r['馬會（估算）_n']=n
+        out.append(r)
+    # 大小 2.5
+    def col(c): return num(c).values
+    pou=ou_p['Blend'];mm=te_all&okOU&np.isfinite(pou)
+    Ob={'Bet365':(col('B365C>2.5'),col('B365C<2.5')),'平均價':(col('AvgC>2.5'),col('AvgC<2.5')),'最高價':(col('MaxC>2.5'),col('MaxC<2.5')),'Betfair 交易所':(col('BFEC>2.5'),col('BFEC<2.5')),'Pinnacle':(col('PC>2.5'),col('PC<2.5'))}
+    b0o,b0u=Ob['Bet365'];selO=mm&(pou*b0o>1);selU=mm&((1-pou)*b0u>1)&~selO
+    for tag,so,su in (('EV>0（以 Bet365 價計）',selO,selU),('EV>0 且勝率≥50%',selO&(pou>=.5),selU&(pou<=.5))):
+        r=dict(mkt='大小 2.5',rule=tag)
+        for lab,(oo,uu) in Ob.items():
+            o=np.where(so,oo,uu);o=ex(o) if lab=='Betfair 交易所' else o;v,n=roi(so|su,np.where(so,yOU==1,yOU==0),o);r[lab]=v;r[lab+'_n']=n
+        fo=mOU;o=np.where(so,1/(fo*HK),1/((1-fo)*HK));v,n=roi(so|su,np.where(so,yOU==1,yOU==0),o);r['馬會（估算）']=v;r['馬會（估算）_n']=n
+        out.append(r)
+    return out
+SHOP=_shop()
+for r in SHOP: print('shop',r['mkt'],r['rule'],{k:(round(v,4) if isinstance(v,float) else v) for k,v in r.items() if k not in('mkt','rule')})
 print('football ml');[print(r['model'],round(r['acc'],4),round(r['logloss'],4),[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']]) for r in FBT['ml']]
 print('ou');[print(r['model'],r['n'],round(r['acc'],4),round(r['logloss'],4),[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']]) for r in FBT['ou']]
 print('ah');[print(r['model'],r['n'],round(r['acc'],4),round(r['logloss'],4),[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']]) for r in FBT['ah']]
@@ -135,6 +169,10 @@ G=np.hstack([F,np.array(T)]);MAR=(NP.hpts-NP.apts).values;TTL=(NP.hpts+NP.apts).
 NMAP={'LA Clippers':'Los Angeles Clippers'}
 ET=zoneinfo.ZoneInfo('America/New_York')
 def etd(s): return pd.Timestamp(s).tz_convert(ET).tz_localize(None).normalize()
+import nba_avail
+AVS,AVX,AVhit=nba_avail.build(NP,etd,NMAP)
+print('NBA 缺陣數據配對',int(AVhit.sum()),'/',len(NP))
+G=np.hstack([G,AVX])  # 加入缺陣球員價值（主減客）及前三主力缺陣數
 OD={}
 for l in open('nba_odds.jsonl'):
     j=json.loads(l)
@@ -215,7 +253,7 @@ for k,mu,sdd in [('Market',mkTot,None),('Ridge',muT['Ridge'],sdT),('XGBoost',muT
 for mk_,rows in NBT.items():
     print('NBA',mk_)
     for r in rows: print(r['model'],r['n'],{k:round(v,4) for k,v in r.items() if k in('acc','logloss','mae')},[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']])
-BT=dict(football=FBT,nba=NBT)
+BT=dict(football=FBT,nba=NBT,shop=SHOP)
 import pickle
 # ---- final NBA models
 fA,fB,fC,fD=fitreg(np.ones(len(NP),bool))

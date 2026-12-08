@@ -30,11 +30,12 @@ imp=1/M.values;mk=imp/imp.sum(1,keepdims=True)
 y=D['FTR'].map({'H':0,'D':1,'A':2}).values
 class FB:
     mu_h,mu_a=1.5,1.2
-    def __init__(s): s.elo={};s.att={};s.dfn={};s.last={};s.form={};s.prev={}
+    S0=np.array([12.,12.,4.2,4.2,5.,5.])
+    def __init__(s): s.elo={};s.att={};s.dfn={};s.last={};s.form={};s.prev={};s.sh={}
     def touch(s,k,season):
         s.elo.setdefault(k,1500.);s.att.setdefault(k,1.);s.dfn.setdefault(k,1.);s.form.setdefault(k,[])
         if s.prev.get(k)!=season:
-            if k in s.prev: s.elo[k]=1500+.7*(s.elo[k]-1500);s.att[k]=1+.7*(s.att[k]-1);s.dfn[k]=1+.7*(s.dfn[k]-1)
+            if k in s.prev: s.elo[k]=1500+.7*(s.elo[k]-1500);s.att[k]=1+.7*(s.att[k]-1);s.dfn[k]=1+.7*(s.dfn[k]-1);s.sh[k]=.7*s.sh.get(k,s.S0)+.3*s.S0
             s.prev[k]=season
     def feat(s,lg,h,a,date,season):
         kh,ka=(lg,h),(lg,a);s.touch(kh,season);s.touch(ka,season)
@@ -45,18 +46,25 @@ class FB:
         fh,gh=f5(kh);fa,ga=f5(ka)
         rs=lambda k:min((date-s.last[k]).days,14) if k in s.last else 7
         s.lx=(xh,xa)
-        return [ed,np.log(xh/xa),fh-fa,gh-ga,rs(kh)-rs(ka)],p
-    def update(s,lg,h,a,date,hg,ag,ftr,ed):
+        a=s.sh.get(kh,s.S0);b=s.sh.get(ka,s.S0)
+        # 射門數據（EWMA）：射門、射正、角球的進攻與失守差，及射正推算的雙方進攻強度
+        sx=[a[0]-b[0],a[1]-b[1],a[2]-b[2],a[3]-b[3],a[4]-b[4],a[5]-b[5],np.log(a[2]*b[3]),np.log(b[2]*a[3])]
+        return [ed,np.log(xh/xa),fh-fa,gh-ga,rs(kh)-rs(ka)]+sx,p
+    def update(s,lg,h,a,date,hg,ag,ftr,ed,sh=None):
         kh,ka=(lg,h),(lg,a);res={'H':1,'D':.5,'A':0}[ftr]
+        if sh is not None and np.all(np.isfinite(sh[:4])):
+            hs,as_,hst,ast,hc,ac_=[float(x) if np.isfinite(x) else 5. for x in sh];A_=s.sh.get(kh,s.S0);B_=s.sh.get(ka,s.S0)
+            s.sh[kh]=.92*A_+.08*np.array([hs,as_,hst,ast,hc,ac_]);s.sh[ka]=.92*B_+.08*np.array([as_,hs,ast,hst,ac_,hc])
         e=1/(1+10**(-(ed+60)/400));k=20*(1+np.log1p(abs(hg-ag)));s.elo[kh]+=k*(res-e);s.elo[ka]-=k*(res-e)
         al=.06;mh,ma=s.mu_h,s.mu_a
         s.att[kh]=(1-al)*s.att[kh]+al*(hg/mh)/max(s.dfn[ka],.3);s.att[ka]=(1-al)*s.att[ka]+al*(ag/ma)/max(s.dfn[kh],.3)
         s.dfn[kh]=(1-al)*s.dfn[kh]+al*(ag/ma)/max(s.att[ka],.3);s.dfn[ka]=(1-al)*s.dfn[ka]+al*(hg/mh)/max(s.att[kh],.3)
         s.form[kh].append((3 if hg>ag else 1 if hg==ag else 0,hg-ag));s.form[ka].append((3 if ag>hg else 1 if ag==hg else 0,ag-hg));s.last[kh]=s.last[ka]=date
+SH=np.c_[[pd.to_numeric(D[c],errors='coerce').values if c in D else np.full(len(D),np.nan) for c in ('HS','AS','HST','AST','HC','AC')]].T
 fb=FB();X=[];PO=[];LX=[]
 for i,r in D.iterrows():
     f,p=fb.feat(r.lg,r.HomeTeam,r.AwayTeam,r.date,r.season);X.append(f);PO.append(p);LX.append(fb.lx)
-    fb.update(r.lg,r.HomeTeam,r.AwayTeam,r.date,r.FTHG,r.FTAG,r.FTR,f[0])
+    fb.update(r.lg,r.HomeTeam,r.AwayTeam,r.date,r.FTHG,r.FTAG,r.FTR,f[0],SH[i])
 X=np.array(X);PO=np.array(PO);LX=np.array(LX)
 ll=lambda p,y:-np.mean(np.log(np.clip(p[np.arange(len(y)),y],1e-9,1)))
 br=lambda p,y:np.mean(((p-np.eye(3)[y])**2).sum(1));ac=lambda p,y:np.mean(p.argmax(1)==y)
