@@ -1,0 +1,106 @@
+"""AI 賽前分析（可選）。設定任一環境變數即啟用：
+PPLX_API_KEY（Perplexity，內建網上搜尋，推薦）/ OPENAI_API_KEY / GEMINI_API_KEY。
+可用 AI_MODEL 覆蓋預設模型，AI_HOURS 設定分析未來多少小時內的場次（預設 36），AI_MAX 每次最多分析場數（預設 12）。
+每場只分析一次並緩存於 ai_auto.json；結果寫回 data.json。"""
+import os,json,re,datetime as dt,requests
+NAMES_ZH={}
+P=[('PPLX_API_KEY','https://api.perplexity.ai/chat/completions','sonar-pro'),
+   ('OPENAI_API_KEY','https://api.openai.com/v1/chat/completions','gpt-4o-search-preview'),
+   ('GEMINI_API_KEY','https://generativelanguage.googleapis.com/v1beta/openai/chat/completions','gemini-2.5-flash')]
+prov=next(((k,u,m) for k,u,m in P if os.environ.get(k)),None)
+D=json.load(open('data.json'));M=D['markets']
+cache=json.load(open('ai_auto.json')) if os.path.exists('ai_auto.json') else {}
+now=dt.datetime.now(dt.timezone.utc);H=float(os.environ.get('AI_HOURS',36));MAX=int(os.environ.get('AI_MAX',12))
+def key(sp,m): return f"{sp}|{m['utc']}|{m['home']}|{m['away']}"
+def ts(m): return dt.datetime.fromisoformat(m['utc'].replace('Z','+00:00'))
+def pct(x): return 'NA' if x is None else f'{x*100:.1f}%'
+def brief(sp,m):
+    L=[f"賽事：{'NBA' if sp=='nba' else m.get('lg','')}　主隊 {m['home']} 對 客隊 {m['away']}，開賽 UTC {m['utc']}"]
+    if sp=='nba': L.append(f"本地模型（未計傷兵）：主隊淨勝 {m['pred']['margin']:+.1f} 分，總分 {m['pred']['total']:.1f}")
+    else: L.append(f"本地模型預期入球：主 {m['xg'][0]}　客 {m['xg'][1]}")
+    for r in m['mkts']:
+        if r.get('o'): L.append(f"- {r['m']} {r['s']} {'' if r['line'] is None else r['line']}：賠率 {r['o']}，莊家隱含 {pct(r.get('pm'))}，融合模型 {pct(r.get('ps'))}")
+    if sp=='nba' and m.get('inj'):
+        for side in('home','away'):
+            x=[f"{i['n']}({i['st']})" for i in m['inj'].get(side,[]) if i['st'] in('Out','Doubtful','Questionable')]
+            if x: L.append(f"ESPN 傷兵 {m[side]}：{'、'.join(x[:8])}")
+    return '\n'.join(L)
+SCHEMA_FB='"p3":[主勝,和,客勝]（三個 0-1 小數，總和 1）'
+SCHEMA_NBA='"ml":[主勝,客勝]（兩個 0-1 小數，總和 1）'
+def prompt(sp,m):
+    ou=next((r['line'] for r in m['mkts'] if r['m']=='大小' and r.get('o')),None)
+    return f"""你是審慎的體育數據分析員。請先上網查最新的傷兵、停賽、預計陣容和近況，再分析以下賽事。用香港繁體中文。
+{brief(sp,m)}
+
+要求：
+1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。
+2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。
+3. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。
+4. 只輸出一個 JSON 物件，不要其他文字：
+{{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"risk":"一句主要風險","src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
+def call(sp,m):
+    k,u,mdl=prov;mdl=os.environ.get('AI_MODEL',mdl)
+    body={'model':mdl,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':prompt(sp,m)}]}
+    if 'search-preview' not in mdl: body['temperature']=0.2
+    r=requests.post(u,headers={'Authorization':'Bearer '+os.environ[k],'Content-Type':'application/json'},json=body,timeout=180)
+    r.raise_for_status();j=r.json();txt=j['choices'][0]['message']['content']
+    txt=re.sub(r'<think>.*?</think>','',txt,flags=re.S);g=re.search(r'\{.*\}',txt,re.S)
+    v=json.loads(g.group(0))
+    cites=j.get('search_results') or [{'title':c,'url':c} for c in (j.get('citations') or [])]
+    src=[s for s in (v.get('src') or []) if isinstance(s,dict) and str(s.get('u','')).startswith('http')]
+    if cites:  # 以實際搜尋結果為準，避免模型自行生成網址
+        real={c.get('url') for c in cites}
+        src=[s for s in src if s['u'] in real] or [{'t':(c.get('title') or c.get('url'))[:40],'u':c.get('url')} for c in cites[:3]]
+    v['src']=src[:4];return v
+def clean(sp,m,v):
+    def norm(a,n):
+        try:
+            a=[max(0.0,float(x)) for x in a][:n];s=sum(a);return [round(x/s,3) for x in a] if len(a)==n and s>0 else None
+        except Exception: return None
+    out={'summary':str(v.get('summary',''))[:600],'risk':str(v.get('risk',''))[:200],'src':v.get('src',[]),
+         'p3':norm(v.get('p3'),3) if sp!='nba' else None,'ml':norm(v.get('ml'),2) if sp=='nba' else None,'lean':[],'auto':True,
+         'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'by':os.environ.get('AI_MODEL',prov[2])}
+    ou=v.get('ou') or {}
+    try: out['ou']={'line':float(ou['line']),'over':round(min(.95,max(.05,float(ou['over']))),3)}
+    except Exception: out['ou']=None
+    ok={(r['m'],r['s']) for r in m['mkts'] if r.get('o')}
+    for l in v.get('lean') or []:
+        if isinstance(l,dict) and (l.get('m'),l.get('s')) in ok: out['lean'].append({'m':l['m'],'s':l['s'],'conf':l.get('conf','低')})
+    return out
+n=0
+if prov:
+    for sp in('football','nba'):
+        for m in sorted(M[sp],key=lambda x:x['utc']):
+            k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
+            if k in cache or not (0<hrs<=H) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
+            try: cache[k]=clean(sp,m,call(sp,m));n+=1;print('AI ok',k)
+            except Exception as e: print('AI fail',k,repr(e)[:200])
+    json.dump(cache,open('ai_auto.json','w'),ensure_ascii=False,indent=1)
+else: print('AI: no API key set, skipped')
+# attach views (manual first, else auto)
+legs=[]
+for sp in('football','nba'):
+    for m in M[sp]:
+        v=cache.get(key(sp,m))
+        if not v: continue
+        m['ai']=v
+        for l in v.get('lean',[]):
+            if l['conf'] in('中','中至高','高'):
+                r=next((r for r in m['mkts'] if r['m']==l['m'] and r['s']==l['s'] and r.get('o')),None)
+                if r and (ts(m)-now).total_seconds()>0:
+                    p=(v.get('ml') if sp=='nba' else v.get('p3')) or []
+                    ap={'主勝':p[0] if p else None,'客勝':p[-1] if p else None,'和':p[1] if len(p)==3 else None}.get(l['s'],r['ps'])
+                    legs.append((ap or r['ps'],[m['home'],m['away'],l['m'],l['s']],ts(m)))
+legs.sort(key=lambda x:-x[0]);seen=set();uniq=[]
+for p,l,t in legs:
+    if (l[0],l[1]) in seen: continue
+    seen.add((l[0],l[1]));uniq.append(l)
+auto_p=[]
+if len(uniq)>=2: auto_p.append({'name':'AI 精選 2 串','note':'由 AI 分析中信心「中」或以上、AI 勝率最高的兩項自動組成。仍是負期望值居多，只作參考。','legs':uniq[:2]})
+if len(uniq)>=3: auto_p.append({'name':'AI 精選 3 串','note':'同上，取三項。關數越多，莊家水錢相乘越多。','legs':uniq[:3]})
+M['ai_parlays']=auto_p
+M['ai_asof']=max([v['asof'] for v in cache.values()],default='')
+M['ai_enabled']=bool(prov)
+D['generated_at']=now.strftime('%Y-%m-%dT%H:%M:%SZ')
+open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
+print('AI views attached',sum(1 for sp in('football','nba') for m in M[sp] if 'ai' in m),'parlays',len(M['ai_parlays']))

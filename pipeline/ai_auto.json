@@ -1,0 +1,233 @@
+{
+ "football|2026-12-09T19:00:00Z|Vallecano|Ath Bilbao": {
+  "summary": "兩隊都缺人：華列簡奴缺門將 Batalla 和後衛 Luiz Felipe，Camello 停賽完畢回歸；畢爾包缺 Vivian、Guruzeta、Sannadi、Eguiluz，Nico Williams 與 Sancet 的狀態各來源說法不一。多家預測傾向 1-1 低比分，與模型預期入球（1.43 對 1.18）一致。",
+  "p3": [
+   0.3,
+   0.3,
+   0.4
+  ],
+  "ou": {
+   "line": 2.5,
+   "over": 0.43
+  },
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低"
+   }
+  ],
+  "risk": "傷兵名單在不同來源之間互相矛盾，開賽前一小時看正式陣容再決定。",
+  "src": [
+   {
+    "t": "Sporting Report",
+    "u": "https://sportingreport.com/football/rayo-vallecano-vs-athletic-bilbao-prediction-and-preview-2506246/"
+   },
+   {
+    "t": "PreviaXI",
+    "u": "https://previaxi.com/en/rayo-vallecano-vs-athletic-club-preview-2026-12-09/"
+   }
+  ],
+  "asof": "2026-12-08 23:30 HKT",
+  "by": "Perplexity Computer（人手整理）"
+ },
+ "football|2026-12-11T19:30:00Z|Hamburg|Schalke 04": {
+  "summary": "漢堡只缺 Remberg、Muheim、Poulsen、Nadir，Lokonga 成疑，陣容大致完整；沙爾克缺 Wöber、Schallenberg、Vozar、Dina Ebimbe、Højlund 等七人，近 5 場有 4 場未進球，近 12 場只贏 1 場。方向偏向主隊，但賠率 2.25 已反映這一點，沒有價值空間。",
+  "p3": [
+   0.43,
+   0.27,
+   0.3
+  ],
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  },
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低至中"
+   }
+  ],
+  "risk": "沙爾克剛打完德比，士氣與傷兵變化大；大小球兩邊都不明確。",
+  "src": [
+   {
+    "t": "Bundesliga 官網 預計陣容",
+    "u": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+   },
+   {
+    "t": "Forebet 前瞻",
+    "u": "https://www.forebet.com/en/football-match-previews/32979-hamburger-sv-eye-rare-advantage-over-struggling-schalke-04"
+   }
+  ],
+  "asof": "2026-12-08 23:30 HKT",
+  "by": "Perplexity Computer（人手整理）"
+ },
+ "football|2026-12-11T19:45:00Z|Udinese|Frosinone": {
+  "summary": "烏甸尼斯缺 Davis、Piotrowski、Gueye、Bertola、Zanoli 五人；弗羅西諾內缺前鋒 Birligea 和 Kvernadze。大小球盤口開在 3.5 偏高，我的模型預期入球（1.44 對 1.97）可能高估弗羅西諾內，這場我不給方向。",
+  "p3": [
+   0.3,
+   0.26,
+   0.44
+  ],
+  "ou": {
+   "line": 3.5,
+   "over": 0.4
+  },
+  "lean": [],
+  "risk": "兩隊缺陣球員都影響進攻，結果隨機性大。",
+  "src": [
+   {
+    "t": "Stadiro 前瞻",
+    "u": "https://stadiro.com/news/serie-a/udinese-vs-frosinone-hosts-sit-level-on-points-with-safety-as-visitors-seek-an-away-win/"
+   },
+   {
+    "t": "Fantapazz",
+    "u": "https://news.fantapazz.com/udinese-frosinone-ebosse-in-recupero-sfida-ce53a810a2/"
+   }
+  ],
+  "asof": "2026-12-08 23:30 HKT",
+  "by": "Perplexity Computer（人手整理）"
+ },
+ "football|2026-12-11T19:45:00Z|Auxerre|Toulouse": {
+  "summary": "歐塞爾聯賽 13 場失 28 球，為聯賽最多，六場未贏，後衛 Tuanzebe 停賽、Danois、Faivre、Sy、Namaso 等缺陣；圖盧茲缺隊長中堅 Nicolaisen，其餘問題較小。傾向客隊不敗，但賠率 1.83 的價值有限。",
+  "p3": [
+   0.22,
+   0.26,
+   0.52
+  ],
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  },
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中"
+   }
+  ],
+  "risk": "圖盧茲失去隊長中堅，客場防守有漏洞；歐塞爾進球也少（13 場 15 球）。",
+  "src": [
+   {
+    "t": "Sporting Report",
+    "u": "https://sportingreport.com/football/auxerre-vs-toulouse-prediction-and-preview-2489585/"
+   },
+   {
+    "t": "Auxerre News",
+    "u": "https://auxerrenews.info/en/news/auxerre-recoit-toulouse-en-quete-dun-premier-succes"
+   }
+  ],
+  "asof": "2026-12-08 23:30 HKT",
+  "by": "Perplexity Computer（人手整理）"
+ },
+ "football|2026-12-11T20:00:00Z|Elche|Sevilla": {
+  "summary": "艾爾切排第 19 位，5 場輸 4 場，教練 Anselmi 剛被解僱由臨時主帥接手，Buonanotte 停賽；塞維利亞近四場 W-W-D-D，長期傷兵 Carmona、Alfon González、Sierra 與 Marcão 缺陣。多個預測給客隊 45% 至 56%，與我的融合模型 47% 接近。新帥上任的短期反彈是不確定因素。",
+  "p3": [
+   0.24,
+   0.27,
+   0.49
+  ],
+  "ou": {
+   "line": 2.5,
+   "over": 0.47
+  },
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "中"
+   }
+  ],
+  "risk": "臨時主帥通常有短暫反彈；塞維利亞客場戰績不穩。",
+  "src": [
+   {
+    "t": "Sporting Report",
+    "u": "https://sportingreport.com/football/elche-vs-sevilla-prediction-and-preview-2506328/"
+   },
+   {
+    "t": "Forebet 前瞻",
+    "u": "https://www.forebet.com/en/football-match-previews/33101-elche-start-post-anselmi-era-against-in-form-sevilla"
+   }
+  ],
+  "asof": "2026-12-08 23:30 HKT",
+  "by": "Perplexity Computer（人手整理）"
+ },
+ "nba|2026-12-09T00:00:00Z|Atlanta Hawks|Boston Celtics": {
+  "summary": "NBA 盃準決賽。老鷹五人缺陣，包括 Dort（肩傷）、McCollum（小腿），塞爾蒂克全員健康，上次交手老鷹 87 比 86 小勝。我的模型沒計傷兵，所以原本預測老鷹只輸 1 分，這個數字不可信；盤口開客隊讓 5.5 分已把傷兵計入。兩隊防守型，我略偏小分，但優勢很小。",
+  "p3": null,
+  "ml": [
+   0.34,
+   0.66
+  ],
+  "ou": {
+   "line": 217.5,
+   "over": 0.48
+  },
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "中"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低"
+   }
+  ],
+  "risk": "傷兵名單賽前仍可能變動；單場淘汰賽波動大。",
+  "src": [
+   {
+    "t": "ESPN 賽前資料",
+    "u": "https://www.espn.com/nba/preview/_/gameId/401937079"
+   },
+   {
+    "t": "The Spun 傷兵報告",
+    "u": "https://trending.thespun.com/nba/boston-celtics-vs-atlanta-hawks-injury-report-december-8-2026"
+   },
+   {
+    "t": "Fadeaway World",
+    "u": "https://fadeawayworld.net/nba/boston-celtics/hawks-and-celtics-battle-for-a-spot-in-the-nba-cup-final-injury-report-x-factors-and-prediction"
+   }
+  ],
+  "asof": "2026-12-08 23:30 HKT",
+  "by": "Perplexity Computer（人手整理）"
+ },
+ "nba|2026-12-09T02:30:00Z|Memphis Grizzlies|San Antonio Spurs": {
+  "summary": "NBA 盃準決賽。馬刺 19 勝 5 負，只缺 Harris 和 Quaintance；灰熊缺 Boozer、GG Jackson、Saunders，Jerome、Coward、Grant、Pippen 四人賽前才定出場與否。盤口讓 8.5 分已反映大部分缺陣。若 Jerome 和 Coward 都出場，讓分盤會偏向灰熊，反之偏向馬刺，所以我不在賽前給讓分方向。",
+  "p3": null,
+  "ml": [
+   0.22,
+   0.78
+  ],
+  "ou": {
+   "line": 219.5,
+   "over": 0.5
+  },
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "中"
+   }
+  ],
+  "risk": "四名存疑球員的最終名單會直接改變讓分盤，開賽前 90 分鐘左右看官方名單。",
+  "src": [
+   {
+    "t": "ClutchPoints 傷兵報告",
+    "u": "https://clutchpoints.com/nba/nba-stories/spurs-vs-grizzlies-injury-report-ty-jerome-among-4-key-memphis-players-questionable-nba-cup-semifinals"
+   },
+   {
+    "t": "Athlon Sports",
+    "u": "https://athlonsports.com/nba/memphis-grizzlies/san-antonio-spurs-vs-memphis-grizzlies-injury-report-december-8-2026"
+   },
+   {
+    "t": "OptimaGoal",
+    "u": "https://optimagoal.com/nba/memphis-grizzlies-vs-san-antonio-spurs-2026-12-08/"
+   }
+  ],
+  "asof": "2026-12-08 23:30 HKT",
+  "by": "Perplexity Computer（人手整理）"
+ }
+}

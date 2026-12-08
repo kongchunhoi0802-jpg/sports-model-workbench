@@ -1,0 +1,425 @@
+Date,Start (ET),Visitor/Neutral,PTS,Home/Neutral,PTS.1,id,stype
+"Tue, Oct 20, 2026",3:00p,Boston Celtics,113.0,Detroit Pistons,121.0,401909088,2
+"Tue, Oct 20, 2026",7:00p,Philadelphia 76ers,106.0,New York Knicks,100.0,401909089,2
+"Tue, Oct 20, 2026",9:50p,Oklahoma City Thunder,116.0,San Antonio Spurs,104.0,401909090,2
+"Wed, Oct 21, 2026",7:00p,Atlanta Hawks,132.0,Orlando Magic,125.0,401909834,2
+"Wed, Oct 21, 2026",7:00p,Milwaukee Bucks,116.0,Washington Wizards,128.0,401909835,2
+"Wed, Oct 21, 2026",7:30p,Minnesota Timberwolves,131.0,Miami Heat,106.0,401909091,2
+"Wed, Oct 21, 2026",7:30p,Charlotte Hornets,110.0,Brooklyn Nets,103.0,401909836,2
+"Wed, Oct 21, 2026",7:30p,Chicago Bulls,92.0,Toronto Raptors,135.0,401909837,2
+"Wed, Oct 21, 2026",8:00p,Utah Jazz,103.0,Memphis Grizzlies,123.0,401909838,2
+"Wed, Oct 21, 2026",8:00p,Indiana Pacers,123.0,New Orleans Pelicans,120.0,401909839,2
+"Wed, Oct 21, 2026",8:30p,Dallas Mavericks,110.0,Houston Rockets,128.0,401909840,2
+"Wed, Oct 21, 2026",10:00p,Golden State Warriors,105.0,Los Angeles Lakers,127.0,401909092,2
+"Wed, Oct 21, 2026",10:00p,Phoenix Suns,83.0,Portland Trail Blazers,124.0,401909841,2
+"Wed, Oct 21, 2026",10:30p,Sacramento Kings,96.0,Los Angeles Clippers,121.0,401909842,2
+"Thu, Oct 22, 2026",7:00p,Cleveland Cavaliers,106.0,Philadelphia 76ers,114.0,401909093,2
+"Thu, Oct 22, 2026",9:30p,Denver Nuggets,84.0,Oklahoma City Thunder,96.0,401909094,2
+"Fri, Oct 23, 2026",4:00p,Chicago Bulls,132.0,Milwaukee Bucks,125.0,401909848,2
+"Fri, Oct 23, 2026",7:00p,New York Knicks,103.0,Boston Celtics,107.0,401909095,2
+"Fri, Oct 23, 2026",7:00p,Atlanta Hawks,128.0,Charlotte Hornets,81.0,401909843,2
+"Fri, Oct 23, 2026",7:00p,Dallas Mavericks,121.0,Indiana Pacers,105.0,401909844,2
+"Fri, Oct 23, 2026",7:00p,Minnesota Timberwolves,115.0,Orlando Magic,93.0,401909845,2
+"Fri, Oct 23, 2026",7:00p,Toronto Raptors,112.0,Washington Wizards,102.0,401909846,2
+"Fri, Oct 23, 2026",8:00p,Detroit Pistons,128.0,Miami Heat,111.0,401909847,2
+"Fri, Oct 23, 2026",9:30p,Houston Rockets,114.0,San Antonio Spurs,110.0,401909096,2
+"Fri, Oct 23, 2026",9:30p,New Orleans Pelicans,119.0,Utah Jazz,120.0,401909849,2
+"Fri, Oct 23, 2026",10:00p,Memphis Grizzlies,111.0,Golden State Warriors,108.0,401909850,2
+"Fri, Oct 23, 2026",10:00p,Los Angeles Clippers,117.0,Los Angeles Lakers,125.0,401909851,2
+"Fri, Oct 23, 2026",10:00p,Portland Trail Blazers,128.0,Sacramento Kings,120.0,401909852,2
+"Sat, Oct 24, 2026",6:00p,Miami Heat,110.0,Charlotte Hornets,115.0,401909853,2
+"Sat, Oct 24, 2026",7:30p,Brooklyn Nets,121.0,Cleveland Cavaliers,125.0,401909854,2
+"Sat, Oct 24, 2026",7:30p,Milwaukee Bucks,116.0,Philadelphia 76ers,127.0,401909855,2
+"Sat, Oct 24, 2026",8:00p,Washington Wizards,124.0,Chicago Bulls,120.0,401909857,2
+"Sat, Oct 24, 2026",8:00p,San Antonio Spurs,122.0,Dallas Mavericks,106.0,401909858,2
+"Sat, Oct 24, 2026",8:30p,Houston Rockets,121.0,Atlanta Hawks,114.0,401909856,2
+"Sat, Oct 24, 2026",9:00p,New Orleans Pelicans,135.0,Denver Nuggets,141.0,401909859,2
+"Sat, Oct 24, 2026",10:00p,Golden State Warriors,122.0,Phoenix Suns,131.0,401909860,2
+"Sun, Oct 25, 2026",5:00p,Los Angeles Lakers,132.0,Utah Jazz,123.0,401909861,2
+"Sun, Oct 25, 2026",6:00p,Indiana Pacers,136.0,Brooklyn Nets,109.0,401909862,2
+"Sun, Oct 25, 2026",7:00p,Orlando Magic,111.0,New York Knicks,102.0,401909863,2
+"Sun, Oct 25, 2026",7:00p,Toronto Raptors,94.0,Minnesota Timberwolves,117.0,401909864,2
+"Sun, Oct 25, 2026",7:00p,Los Angeles Clippers,101.0,Oklahoma City Thunder,108.0,401909865,2
+"Sun, Oct 25, 2026",7:30p,Detroit Pistons,106.0,Philadelphia 76ers,93.0,401909866,2
+"Sun, Oct 25, 2026",9:00p,Memphis Grizzlies,123.0,Sacramento Kings,112.0,401909867,2
+"Mon, Oct 26, 2026",7:00p,Washington Wizards,103.0,Charlotte Hornets,110.0,401909868,2
+"Mon, Oct 26, 2026",7:00p,Minnesota Timberwolves,125.0,Cleveland Cavaliers,127.0,401909869,2
+"Mon, Oct 26, 2026",7:30p,Chicago Bulls,99.0,Boston Celtics,134.0,401909870,2
+"Mon, Oct 26, 2026",7:30p,Dallas Mavericks,113.0,Miami Heat,109.0,401909871,2
+"Mon, Oct 26, 2026",8:00p,Indiana Pacers,102.0,Milwaukee Bucks,110.0,401909872,2
+"Mon, Oct 26, 2026",8:00p,Phoenix Suns,114.0,Oklahoma City Thunder,125.0,401909873,2
+"Mon, Oct 26, 2026",8:30p,Atlanta Hawks,110.0,Houston Rockets,120.0,401909874,2
+"Mon, Oct 26, 2026",9:00p,Memphis Grizzlies,110.0,Utah Jazz,105.0,401909875,2
+"Mon, Oct 26, 2026",10:00p,Golden State Warriors,134.0,Denver Nuggets,114.0,401909876,2
+"Tue, Oct 27, 2026",7:30p,Brooklyn Nets,124.0,Boston Celtics,125.0,401909877,2
+"Tue, Oct 27, 2026",8:00p,Detroit Pistons,97.0,New York Knicks,111.0,401909878,2
+"Tue, Oct 27, 2026",8:00p,Sacramento Kings,103.0,San Antonio Spurs,130.0,401909879,2
+"Tue, Oct 27, 2026",11:00p,Portland Trail Blazers,136.0,Los Angeles Lakers,129.0,401909880,2
+"Wed, Oct 28, 2026",7:00p,Miami Heat,129.0,Atlanta Hawks,117.0,401909881,2
+"Wed, Oct 28, 2026",7:00p,Washington Wizards,111.0,Cleveland Cavaliers,121.0,401909882,2
+"Wed, Oct 28, 2026",7:00p,Charlotte Hornets,89.0,Detroit Pistons,97.0,401909883,2
+"Wed, Oct 28, 2026",7:00p,Philadelphia 76ers,114.0,Indiana Pacers,109.0,401909884,2
+"Wed, Oct 28, 2026",7:30p,Orlando Magic,99.0,Toronto Raptors,129.0,401909885,2
+"Wed, Oct 28, 2026",8:00p,New York Knicks,133.0,Chicago Bulls,127.0,401909886,2
+"Wed, Oct 28, 2026",8:00p,Houston Rockets,132.0,Milwaukee Bucks,100.0,401909887,2
+"Wed, Oct 28, 2026",8:00p,Golden State Warriors,119.0,Minnesota Timberwolves,114.0,401909888,2
+"Wed, Oct 28, 2026",8:00p,Denver Nuggets,104.0,New Orleans Pelicans,91.0,401909889,2
+"Wed, Oct 28, 2026",9:00p,San Antonio Spurs,117.0,Utah Jazz,111.0,401909890,2
+"Wed, Oct 28, 2026",9:30p,Oklahoma City Thunder,96.0,Dallas Mavericks,120.0,401909891,2
+"Wed, Oct 28, 2026",10:30p,Los Angeles Lakers,103.0,Los Angeles Clippers,87.0,401909892,2
+"Thu, Oct 29, 2026",8:00p,Cleveland Cavaliers,111.0,Atlanta Hawks,114.0,401909893,2
+"Thu, Oct 29, 2026",8:00p,Sacramento Kings,120.0,New Orleans Pelicans,132.0,401909894,2
+"Thu, Oct 29, 2026",10:00p,Memphis Grizzlies,124.0,Portland Trail Blazers,103.0,401909895,2
+"Fri, Oct 30, 2026",7:00p,Charlotte Hornets,79.0,Washington Wizards,95.0,401909277,2
+"Fri, Oct 30, 2026",7:30p,Chicago Bulls,111.0,Boston Celtics,125.0,401909278,2
+"Fri, Oct 30, 2026",7:30p,Detroit Pistons,110.0,Brooklyn Nets,94.0,401909279,2
+"Fri, Oct 30, 2026",7:30p,New York Knicks,93.0,Philadelphia 76ers,98.0,401909280,2
+"Fri, Oct 30, 2026",7:30p,Orlando Magic,121.0,Toronto Raptors,114.0,401909281,2
+"Fri, Oct 30, 2026",8:00p,Indiana Pacers,125.0,Miami Heat,145.0,401909282,2
+"Fri, Oct 30, 2026",8:00p,Houston Rockets,111.0,Dallas Mavericks,116.0,401909283,2
+"Fri, Oct 30, 2026",8:00p,Los Angeles Clippers,101.0,Minnesota Timberwolves,127.0,401909284,2
+"Fri, Oct 30, 2026",10:00p,Los Angeles Lakers,95.0,Golden State Warriors,112.0,401909285,2
+"Fri, Oct 30, 2026",10:00p,Denver Nuggets,127.0,Phoenix Suns,120.0,401909286,2
+"Sat, Oct 31, 2026",3:00p,Portland Trail Blazers,112.0,Utah Jazz,90.0,401909896,2
+"Sat, Oct 31, 2026",6:00p,Philadelphia 76ers,109.0,Charlotte Hornets,104.0,401909897,2
+"Sat, Oct 31, 2026",7:00p,Atlanta Hawks,99.0,New Orleans Pelicans,121.0,401909898,2
+"Sat, Oct 31, 2026",8:00p,Sacramento Kings,105.0,Memphis Grizzlies,136.0,401909899,2
+"Sat, Oct 31, 2026",8:00p,Cleveland Cavaliers,136.0,Milwaukee Bucks,111.0,401909900,2
+"Sat, Oct 31, 2026",8:00p,Minnesota Timberwolves,111.0,San Antonio Spurs,121.0,401909901,2
+"Sat, Oct 31, 2026",8:30p,Oklahoma City Thunder,98.0,Houston Rockets,119.0,401909902,2
+"Sun, Nov 01, 2026",3:30p,Boston Celtics,108.0,Orlando Magic,97.0,401909903,2
+"Sun, Nov 01, 2026",5:00p,Brooklyn Nets,98.0,Indiana Pacers,90.0,401909904,2
+"Sun, Nov 01, 2026",8:30p,Los Angeles Clippers,112.0,Golden State Warriors,124.0,401909905,2
+"Sun, Nov 01, 2026",9:00p,Toronto Raptors,125.0,Los Angeles Lakers,131.0,401909906,2
+"Mon, Nov 02, 2026",7:00p,Oklahoma City Thunder,117.0,Cleveland Cavaliers,112.0,401909907,2
+"Mon, Nov 02, 2026",7:30p,Detroit Pistons,124.0,Charlotte Hornets,91.0,401909908,2
+"Mon, Nov 02, 2026",7:30p,Atlanta Hawks,108.0,Indiana Pacers,104.0,401909909,2
+"Mon, Nov 02, 2026",7:30p,Brooklyn Nets,90.0,New York Knicks,103.0,401909910,2
+"Mon, Nov 02, 2026",7:30p,Washington Wizards,103.0,Orlando Magic,94.0,401909911,2
+"Mon, Nov 02, 2026",7:30p,Chicago Bulls,107.0,Philadelphia 76ers,126.0,401909912,2
+"Mon, Nov 02, 2026",8:00p,Sacramento Kings,115.0,Dallas Mavericks,100.0,401909913,2
+"Mon, Nov 02, 2026",8:00p,New Orleans Pelicans,135.0,Memphis Grizzlies,134.0,401909914,2
+"Mon, Nov 02, 2026",8:00p,Milwaukee Bucks,100.0,Minnesota Timberwolves,112.0,401909915,2
+"Mon, Nov 02, 2026",8:30p,Boston Celtics,93.0,Houston Rockets,109.0,401909916,2
+"Mon, Nov 02, 2026",8:30p,Utah Jazz,97.0,San Antonio Spurs,119.0,401909917,2
+"Mon, Nov 02, 2026",9:00p,Portland Trail Blazers,118.0,Denver Nuggets,110.0,401909918,2
+"Mon, Nov 02, 2026",10:00p,Phoenix Suns,113.0,Golden State Warriors,116.0,401909919,2
+"Mon, Nov 02, 2026",10:00p,Toronto Raptors,125.0,Los Angeles Clippers,118.0,401909920,2
+"Mon, Nov 02, 2026",10:00p,Miami Heat,117.0,Los Angeles Lakers,138.0,401909921,2
+"Wed, Nov 04, 2026",7:00p,Philadelphia 76ers,112.0,Detroit Pistons,106.0,401909922,2
+"Wed, Nov 04, 2026",7:00p,Atlanta Hawks,120.0,Washington Wizards,105.0,401909923,2
+"Wed, Nov 04, 2026",7:30p,Milwaukee Bucks,102.0,Boston Celtics,109.0,401909924,2
+"Wed, Nov 04, 2026",7:30p,Charlotte Hornets,104.0,Brooklyn Nets,114.0,401909925,2
+"Wed, Nov 04, 2026",7:30p,Chicago Bulls,105.0,New York Knicks,135.0,401909926,2
+"Wed, Nov 04, 2026",8:00p,Indiana Pacers,107.0,Memphis Grizzlies,103.0,401909927,2
+"Wed, Nov 04, 2026",8:00p,Utah Jazz,113.0,New Orleans Pelicans,120.0,401909928,2
+"Wed, Nov 04, 2026",8:00p,Cleveland Cavaliers,116.0,Oklahoma City Thunder,124.0,401909929,2
+"Wed, Nov 04, 2026",8:30p,Minnesota Timberwolves,117.0,Houston Rockets,107.0,401909930,2
+"Wed, Nov 04, 2026",9:00p,Toronto Raptors,109.0,Denver Nuggets,128.0,401909931,2
+"Wed, Nov 04, 2026",9:00p,Portland Trail Blazers,132.0,Phoenix Suns,119.0,401909932,2
+"Wed, Nov 04, 2026",9:30p,Dallas Mavericks,111.0,San Antonio Spurs,112.0,401909933,2
+"Wed, Nov 04, 2026",10:00p,Los Angeles Lakers,116.0,Sacramento Kings,103.0,401909934,2
+"Wed, Nov 04, 2026",10:30p,Miami Heat,117.0,Los Angeles Clippers,116.0,401909935,2
+"Thu, Nov 05, 2026",9:00p,Orlando Magic,104.0,Phoenix Suns,117.0,401909936,2
+"Thu, Nov 05, 2026",10:00p,Miami Heat,100.0,Golden State Warriors,120.0,401909937,2
+"Fri, Nov 06, 2026",7:00p,Washington Wizards,132.0,Atlanta Hawks,139.0,401909287,2
+"Fri, Nov 06, 2026",7:00p,Boston Celtics,119.0,Charlotte Hornets,80.0,401909288,2
+"Fri, Nov 06, 2026",7:30p,Philadelphia 76ers,95.0,Cleveland Cavaliers,119.0,401909289,2
+"Fri, Nov 06, 2026",8:00p,Utah Jazz,100.0,Dallas Mavericks,112.0,401909290,2
+"Fri, Nov 06, 2026",8:00p,Oklahoma City Thunder,128.0,Memphis Grizzlies,97.0,401909291,2
+"Fri, Nov 06, 2026",8:00p,Toronto Raptors,121.0,Milwaukee Bucks,107.0,401909292,2
+"Fri, Nov 06, 2026",8:00p,Minnesota Timberwolves,115.0,New Orleans Pelicans,109.0,401909293,2
+"Fri, Nov 06, 2026",10:00p,Portland Trail Blazers,118.0,Los Angeles Lakers,124.0,401909294,2
+"Fri, Nov 06, 2026",10:00p,San Antonio Spurs,124.0,Sacramento Kings,109.0,401909295,2
+"Sat, Nov 07, 2026",5:00p,Denver Nuggets,114.0,Indiana Pacers,102.0,401909938,2
+"Sat, Nov 07, 2026",7:30p,Brooklyn Nets,121.0,Atlanta Hawks,124.0,401909939,2
+"Sat, Nov 07, 2026",8:00p,New York Knicks,109.0,Cleveland Cavaliers,97.0,401909940,2
+"Sat, Nov 07, 2026",8:00p,Washington Wizards,75.0,Oklahoma City Thunder,114.0,401909941,2
+"Sat, Nov 07, 2026",8:30p,Orlando Magic,119.0,Golden State Warriors,126.0,401909942,2
+"Sat, Nov 07, 2026",9:00p,Houston Rockets,99.0,Phoenix Suns,102.0,401909943,2
+"Sat, Nov 07, 2026",10:00p,San Antonio Spurs,125.0,Portland Trail Blazers,103.0,401909944,2
+"Sun, Nov 08, 2026",3:30p,Philadelphia 76ers,127.0,Chicago Bulls,121.0,401909945,2
+"Sun, Nov 08, 2026",6:00p,Los Angeles Lakers,121.0,Detroit Pistons,116.0,401909946,2
+"Sun, Nov 08, 2026",7:00p,Utah Jazz,100.0,Minnesota Timberwolves,115.0,401909947,2
+"Sun, Nov 08, 2026",7:30p,Brooklyn Nets,93.0,Dallas Mavericks,130.0,401909948,2
+"Sun, Nov 08, 2026",8:00p,Boston Celtics,117.0,Milwaukee Bucks,97.0,401909949,2
+"Sun, Nov 08, 2026",9:00p,New Orleans Pelicans,123.0,Los Angeles Clippers,139.0,401909950,2
+"Sun, Nov 08, 2026",9:00p,Miami Heat,114.0,Sacramento Kings,108.0,401909951,2
+"Mon, Nov 09, 2026",7:00p,Los Angeles Lakers,124.0,Atlanta Hawks,114.0,401909952,2
+"Mon, Nov 09, 2026",7:00p,Cleveland Cavaliers,112.0,Charlotte Hornets,124.0,401909953,2
+"Mon, Nov 09, 2026",7:00p,Washington Wizards,111.0,Detroit Pistons,122.0,401909954,2
+"Mon, Nov 09, 2026",7:30p,Memphis Grizzlies,118.0,Toronto Raptors,102.0,401909955,2
+"Mon, Nov 09, 2026",8:00p,Indiana Pacers,122.0,Dallas Mavericks,125.0,401909956,2
+"Mon, Nov 09, 2026",8:30p,Denver Nuggets,100.0,Houston Rockets,110.0,401909957,2
+"Mon, Nov 09, 2026",9:00p,San Antonio Spurs,122.0,Phoenix Suns,96.0,401909958,2
+"Mon, Nov 09, 2026",10:00p,New Orleans Pelicans,87.0,Golden State Warriors,138.0,401909959,2
+"Tue, Nov 10, 2026",7:30p,Milwaukee Bucks,85.0,New York Knicks,117.0,401909960,2
+"Tue, Nov 10, 2026",8:00p,Boston Celtics,123.0,Philadelphia 76ers,101.0,401909961,2
+"Tue, Nov 10, 2026",9:00p,Los Angeles Clippers,110.0,Phoenix Suns,133.0,401909962,2
+"Tue, Nov 10, 2026",9:00p,Miami Heat,115.0,Utah Jazz,109.0,401909963,2
+"Tue, Nov 10, 2026",10:00p,Orlando Magic,107.0,Sacramento Kings,100.0,401909964,2
+"Tue, Nov 10, 2026",11:00p,Oklahoma City Thunder,103.0,Portland Trail Blazers,123.0,401909965,2
+"Wed, Nov 11, 2026",7:00p,Washington Wizards,101.0,Indiana Pacers,114.0,401909966,2
+"Wed, Nov 11, 2026",7:00p,Cleveland Cavaliers,115.0,New York Knicks,107.0,401909967,2
+"Wed, Nov 11, 2026",7:00p,Boston Celtics,98.0,Toronto Raptors,93.0,401909968,2
+"Wed, Nov 11, 2026",8:00p,San Antonio Spurs,124.0,Chicago Bulls,119.0,401909969,2
+"Wed, Nov 11, 2026",8:00p,Denver Nuggets,123.0,Memphis Grizzlies,118.0,401909970,2
+"Wed, Nov 11, 2026",8:00p,Los Angeles Lakers,123.0,Milwaukee Bucks,112.0,401909971,2
+"Wed, Nov 11, 2026",8:00p,Brooklyn Nets,145.0,New Orleans Pelicans,111.0,401909972,2
+"Wed, Nov 11, 2026",9:00p,Orlando Magic,123.0,Utah Jazz,108.0,401909973,2
+"Wed, Nov 11, 2026",9:30p,Golden State Warriors,108.0,Houston Rockets,115.0,401909974,2
+"Wed, Nov 11, 2026",10:00p,Oklahoma City Thunder,108.0,Portland Trail Blazers,118.0,401909975,2
+"Thu, Nov 12, 2026",7:00p,Toronto Raptors,112.0,Philadelphia 76ers,123.0,401909976,2
+"Thu, Nov 12, 2026",7:00p,Detroit Pistons,144.0,Washington Wizards,140.0,401909977,2
+"Thu, Nov 12, 2026",8:00p,Dallas Mavericks,94.0,Minnesota Timberwolves,133.0,401909978,2
+"Thu, Nov 12, 2026",9:00p,Charlotte Hornets,96.0,Phoenix Suns,101.0,401909979,2
+"Fri, Nov 13, 2026",7:00p,New York Knicks,104.0,Indiana Pacers,106.0,401909296,2
+"Fri, Nov 13, 2026",7:00p,Milwaukee Bucks,99.0,Orlando Magic,107.0,401909297,2
+"Fri, Nov 13, 2026",8:00p,Cleveland Cavaliers,121.0,Miami Heat,133.0,401909298,2
+"Fri, Nov 13, 2026",8:00p,Atlanta Hawks,117.0,Chicago Bulls,125.0,401909299,2
+"Fri, Nov 13, 2026",8:00p,Memphis Grizzlies,142.0,New Orleans Pelicans,111.0,401909300,2
+"Fri, Nov 13, 2026",8:30p,Utah Jazz,118.0,Houston Rockets,125.0,401909301,2
+"Fri, Nov 13, 2026",9:30p,Golden State Warriors,85.0,San Antonio Spurs,123.0,401909302,2
+"Fri, Nov 13, 2026",10:00p,Portland Trail Blazers,120.0,Sacramento Kings,107.0,401909303,2
+"Fri, Nov 13, 2026",10:30p,Oklahoma City Thunder,112.0,Los Angeles Clippers,113.0,401909304,2
+"Sat, Nov 14, 2026",7:00p,Denver Nuggets,116.0,New Orleans Pelicans,108.0,401909980,2
+"Sat, Nov 14, 2026",7:30p,Dallas Mavericks,117.0,Cleveland Cavaliers,127.0,401909981,2
+"Sat, Nov 14, 2026",8:00p,Detroit Pistons,117.0,Miami Heat,137.0,401909982,2
+"Sat, Nov 14, 2026",8:00p,Brooklyn Nets,110.0,Memphis Grizzlies,129.0,401909983,2
+"Sat, Nov 14, 2026",8:00p,Chicago Bulls,117.0,Minnesota Timberwolves,106.0,401909984,2
+"Sun, Nov 15, 2026",1:00p,Indiana Pacers,124.0,Philadelphia 76ers,131.0,401909985,2
+"Sun, Nov 15, 2026",4:00p,Los Angeles Lakers,131.0,Phoenix Suns,123.0,401909986,2
+"Sun, Nov 15, 2026",4:30p,Charlotte Hornets,105.0,Los Angeles Clippers,113.0,401909987,2
+"Sun, Nov 15, 2026",5:00p,San Antonio Spurs,110.0,Utah Jazz,102.0,401909988,2
+"Sun, Nov 15, 2026",6:00p,Dallas Mavericks,94.0,Boston Celtics,131.0,401909989,2
+"Sun, Nov 15, 2026",6:00p,New York Knicks,112.0,Toronto Raptors,108.0,401909990,2
+"Sun, Nov 15, 2026",7:00p,Houston Rockets,147.0,Washington Wizards,119.0,401909991,2
+"Sun, Nov 15, 2026",8:00p,Atlanta Hawks,113.0,Milwaukee Bucks,106.0,401909992,2
+"Sun, Nov 15, 2026",9:00p,Oklahoma City Thunder,125.0,Sacramento Kings,103.0,401909993,2
+"Mon, Nov 16, 2026",7:00p,Orlando Magic,115.0,Boston Celtics,105.0,401909994,2
+"Mon, Nov 16, 2026",7:00p,Chicago Bulls,115.0,Cleveland Cavaliers,126.0,401909995,2
+"Mon, Nov 16, 2026",7:00p,Memphis Grizzlies,136.0,Washington Wizards,120.0,401909996,2
+"Mon, Nov 16, 2026",7:30p,Philadelphia 76ers,135.0,Brooklyn Nets,123.0,401909997,2
+"Mon, Nov 16, 2026",7:30p,Houston Rockets,110.0,Miami Heat,128.0,401909998,2
+"Mon, Nov 16, 2026",8:00p,Portland Trail Blazers,98.0,Minnesota Timberwolves,106.0,401909999,2
+"Mon, Nov 16, 2026",8:00p,Golden State Warriors,94.0,New Orleans Pelicans,115.0,401910000,2
+"Mon, Nov 16, 2026",9:00p,Phoenix Suns,117.0,Denver Nuggets,105.0,401910001,2
+"Tue, Nov 17, 2026",7:30p,New York Knicks,111.0,Toronto Raptors,102.0,401910002,2
+"Tue, Nov 17, 2026",8:00p,Portland Trail Blazers,105.0,Minnesota Timberwolves,106.0,401910003,2
+"Tue, Nov 17, 2026",8:00p,Detroit Pistons,105.0,San Antonio Spurs,93.0,401910004,2
+"Tue, Nov 17, 2026",10:30p,Utah Jazz,132.0,Los Angeles Clippers,107.0,401910006,2
+"Tue, Nov 17, 2026",11:00p,Charlotte Hornets,114.0,Los Angeles Lakers,118.0,401910005,2
+"Wed, Nov 18, 2026",7:00p,Memphis Grizzlies,124.0,Cleveland Cavaliers,121.0,401910007,2
+"Wed, Nov 18, 2026",7:00p,Houston Rockets,119.0,Indiana Pacers,104.0,401910008,2
+"Wed, Nov 18, 2026",7:00p,Milwaukee Bucks,130.0,Miami Heat,137.0,401910009,2
+"Wed, Nov 18, 2026",7:00p,Philadelphia 76ers,121.0,Orlando Magic,116.0,401910010,2
+"Wed, Nov 18, 2026",7:30p,Chicago Bulls,137.0,Brooklyn Nets,107.0,401910011,2
+"Wed, Nov 18, 2026",7:30p,Washington Wizards,103.0,Toronto Raptors,99.0,401910012,2
+"Wed, Nov 18, 2026",8:00p,Detroit Pistons,122.0,New Orleans Pelicans,109.0,401910013,2
+"Wed, Nov 18, 2026",8:00p,Atlanta Hawks,117.0,Oklahoma City Thunder,112.0,401910014,2
+"Wed, Nov 18, 2026",8:00p,Golden State Warriors,94.0,Dallas Mavericks,116.0,401910016,2
+"Wed, Nov 18, 2026",9:30p,Boston Celtics,101.0,Denver Nuggets,105.0,401910015,2
+"Wed, Nov 18, 2026",10:00p,Utah Jazz,109.0,Los Angeles Lakers,97.0,401910017,2
+"Wed, Nov 18, 2026",10:00p,Phoenix Suns,128.0,Sacramento Kings,107.0,401910018,2
+"Thu, Nov 19, 2026",8:00p,Golden State Warriors,98.0,Memphis Grizzlies,126.0,401910019,2
+"Thu, Nov 19, 2026",8:00p,Portland Trail Blazers,124.0,Milwaukee Bucks,114.0,401910020,2
+"Thu, Nov 19, 2026",8:00p,New York Knicks,102.0,Minnesota Timberwolves,99.0,401910021,2
+"Thu, Nov 19, 2026",8:00p,Los Angeles Clippers,112.0,San Antonio Spurs,124.0,401910022,2
+"Fri, Nov 20, 2026",7:00p,Charlotte Hornets,97.0,Atlanta Hawks,111.0,401909305,2
+"Fri, Nov 20, 2026",7:30p,Orlando Magic,113.0,Brooklyn Nets,111.0,401909306,2
+"Fri, Nov 20, 2026",7:30p,Indiana Pacers,119.0,Cleveland Cavaliers,128.0,401909307,2
+"Fri, Nov 20, 2026",7:30p,Toronto Raptors,105.0,Detroit Pistons,102.0,401909308,2
+"Fri, Nov 20, 2026",8:00p,Washington Wizards,98.0,Chicago Bulls,94.0,401909309,2
+"Fri, Nov 20, 2026",8:00p,New Orleans Pelicans,120.0,Oklahoma City Thunder,126.0,401909310,2
+"Fri, Nov 20, 2026",9:30p,Phoenix Suns,111.0,Utah Jazz,101.0,401909311,2
+"Fri, Nov 20, 2026",10:00p,Houston Rockets,124.0,Denver Nuggets,133.0,401909312,2
+"Fri, Nov 20, 2026",10:00p,Sacramento Kings,104.0,Los Angeles Lakers,106.0,401909313,2
+"Sat, Nov 21, 2026",1:00p,Milwaukee Bucks,129.0,Philadelphia 76ers,132.0,401910023,2
+"Sat, Nov 21, 2026",7:30p,Portland Trail Blazers,96.0,New York Knicks,97.0,401910024,2
+"Sat, Nov 21, 2026",8:00p,Los Angeles Clippers,100.0,Dallas Mavericks,110.0,401910025,2
+"Sat, Nov 21, 2026",8:00p,Memphis Grizzlies,95.0,Minnesota Timberwolves,104.0,401910026,2
+"Sat, Nov 21, 2026",8:00p,New Orleans Pelicans,91.0,San Antonio Spurs,114.0,401910027,2
+"Sat, Nov 21, 2026",10:00p,Boston Celtics,96.0,Sacramento Kings,97.0,401910028,2
+"Sun, Nov 22, 2026",3:30p,Detroit Pistons,97.0,Atlanta Hawks,107.0,401910029,2
+"Sun, Nov 22, 2026",6:00p,Oklahoma City Thunder,113.0,Miami Heat,123.0,401910030,2
+"Sun, Nov 22, 2026",7:00p,Orlando Magic,96.0,Washington Wizards,116.0,401910031,2
+"Sun, Nov 22, 2026",7:00p,Denver Nuggets,151.0,Chicago Bulls,145.0,401910032,2
+"Sun, Nov 22, 2026",7:00p,Dallas Mavericks,116.0,Utah Jazz,114.0,401910033,2
+"Sun, Nov 22, 2026",8:00p,Indiana Pacers,106.0,New York Knicks,113.0,401910034,2
+"Sun, Nov 22, 2026",8:30p,Boston Celtics,87.0,Golden State Warriors,88.0,401910035,2
+"Mon, Nov 23, 2026",7:00p,Memphis Grizzlies,117.0,Charlotte Hornets,111.0,401910036,2
+"Mon, Nov 23, 2026",7:00p,Portland Trail Blazers,128.0,Philadelphia 76ers,111.0,401910037,2
+"Mon, Nov 23, 2026",7:30p,Oklahoma City Thunder,120.0,Indiana Pacers,125.0,401910038,2
+"Mon, Nov 23, 2026",7:30p,Milwaukee Bucks,116.0,Toronto Raptors,111.0,401910039,2
+"Mon, Nov 23, 2026",7:30p,Brooklyn Nets,116.0,Minnesota Timberwolves,142.0,401910040,2
+"Mon, Nov 23, 2026",8:00p,Cleveland Cavaliers,108.0,Chicago Bulls,122.0,401910041,2
+"Mon, Nov 23, 2026",8:00p,Phoenix Suns,123.0,New Orleans Pelicans,119.0,401910042,2
+"Mon, Nov 23, 2026",8:30p,Los Angeles Clippers,104.0,Houston Rockets,116.0,401910043,2
+"Mon, Nov 23, 2026",10:00p,Utah Jazz,94.0,Los Angeles Lakers,109.0,401910044,2
+"Mon, Nov 23, 2026",10:00p,San Antonio Spurs,123.0,Sacramento Kings,107.0,401910045,2
+"Tue, Nov 24, 2026",7:00p,Detroit Pistons,104.0,Orlando Magic,86.0,401909314,2
+"Tue, Nov 24, 2026",8:00p,Boston Celtics,131.0,Washington Wizards,116.0,401909315,2
+"Tue, Nov 24, 2026",10:00p,Dallas Mavericks,120.0,Denver Nuggets,101.0,401909316,2
+"Wed, Nov 25, 2026",5:00p,Miami Heat,104.0,Philadelphia 76ers,111.0,401909317,2
+"Wed, Nov 25, 2026",7:00p,Chicago Bulls,107.0,Charlotte Hornets,105.0,401909318,2
+"Wed, Nov 25, 2026",7:30p,Cleveland Cavaliers,102.0,New York Knicks,121.0,401909319,2
+"Wed, Nov 25, 2026",7:30p,Minnesota Timberwolves,113.0,Oklahoma City Thunder,106.0,401909320,2
+"Wed, Nov 25, 2026",8:00p,Los Angeles Clippers,97.0,Memphis Grizzlies,115.0,401909321,2
+"Wed, Nov 25, 2026",8:00p,Brooklyn Nets,104.0,Milwaukee Bucks,97.0,401909322,2
+"Wed, Nov 25, 2026",8:30p,Phoenix Suns,104.0,Houston Rockets,116.0,401909323,2
+"Wed, Nov 25, 2026",10:00p,Sacramento Kings,110.0,Golden State Warriors,129.0,401909324,2
+"Wed, Nov 25, 2026",10:00p,San Antonio Spurs,111.0,Portland Trail Blazers,116.0,401909325,2
+"Fri, Nov 27, 2026",7:00p,Miami Heat,108.0,New York Knicks,105.0,401909326,2
+"Fri, Nov 27, 2026",7:30p,Milwaukee Bucks,98.0,Detroit Pistons,113.0,401909327,2
+"Fri, Nov 27, 2026",7:30p,Philadelphia 76ers,111.0,Indiana Pacers,87.0,401909328,2
+"Fri, Nov 27, 2026",7:30p,Brooklyn Nets,100.0,Toronto Raptors,124.0,401909329,2
+"Fri, Nov 27, 2026",8:00p,Atlanta Hawks,87.0,Boston Celtics,86.0,401909330,2
+"Fri, Nov 27, 2026",8:30p,Memphis Grizzlies,114.0,Minnesota Timberwolves,109.0,401909331,2
+"Fri, Nov 27, 2026",9:00p,Dallas Mavericks,113.0,Phoenix Suns,109.0,401909332,2
+"Fri, Nov 27, 2026",9:30p,Los Angeles Lakers,96.0,San Antonio Spurs,99.0,401909333,2
+"Fri, Nov 27, 2026",9:30p,Denver Nuggets,120.0,Utah Jazz,107.0,401909334,2
+"Fri, Nov 27, 2026",9:30p,New Orleans Pelicans,105.0,Los Angeles Clippers,104.0,401909335,2
+"Fri, Nov 27, 2026",9:30p,Golden State Warriors,94.0,Portland Trail Blazers,116.0,401909336,2
+"Sat, Nov 28, 2026",5:00p,Orlando Magic,116.0,Washington Wizards,91.0,401910046,2
+"Sat, Nov 28, 2026",6:00p,Brooklyn Nets,118.0,Charlotte Hornets,116.0,401910047,2
+"Sat, Nov 28, 2026",8:00p,Indiana Pacers,107.0,Chicago Bulls,108.0,401910048,2
+"Sat, Nov 28, 2026",8:00p,Oklahoma City Thunder,111.0,Milwaukee Bucks,119.0,401910049,2
+"Sat, Nov 28, 2026",8:30p,Philadelphia 76ers,93.0,Houston Rockets,131.0,401910050,2
+"Sun, Nov 29, 2026",3:30p,Miami Heat,124.0,Cleveland Cavaliers,119.0,401910054,2
+"Sun, Nov 29, 2026",4:00p,Los Angeles Lakers,103.0,Memphis Grizzlies,95.0,401910051,2
+"Sun, Nov 29, 2026",4:00p,Boston Celtics,105.0,San Antonio Spurs,126.0,401910052,2
+"Sun, Nov 29, 2026",5:00p,Phoenix Suns,105.0,Utah Jazz,112.0,401910053,2
+"Sun, Nov 29, 2026",6:00p,Orlando Magic,108.0,Detroit Pistons,101.0,401910055,2
+"Sun, Nov 29, 2026",6:00p,Atlanta Hawks,132.0,New York Knicks,108.0,401910056,2
+"Sun, Nov 29, 2026",6:00p,Denver Nuggets,105.0,Toronto Raptors,118.0,401910057,2
+"Sun, Nov 29, 2026",6:00p,New Orleans Pelicans,109.0,Portland Trail Blazers,112.0,401910058,2
+"Sun, Nov 29, 2026",8:30p,Los Angeles Clippers,103.0,Golden State Warriors,105.0,401910059,2
+"Sun, Nov 29, 2026",9:00p,Minnesota Timberwolves,116.0,Sacramento Kings,98.0,401910060,2
+"Mon, Nov 30, 2026",7:00p,Washington Wizards,103.0,Charlotte Hornets,115.0,401910061,2
+"Mon, Nov 30, 2026",7:00p,Denver Nuggets,99.0,Detroit Pistons,112.0,401910062,2
+"Mon, Nov 30, 2026",7:30p,Oklahoma City Thunder,109.0,Brooklyn Nets,101.0,401910063,2
+"Mon, Nov 30, 2026",7:30p,Los Angeles Lakers,105.0,Houston Rockets,110.0,401910064,2
+"Mon, Nov 30, 2026",8:00p,Boston Celtics,125.0,Dallas Mavericks,101.0,401910065,2
+"Mon, Nov 30, 2026",8:00p,San Antonio Spurs,125.0,Milwaukee Bucks,132.0,401910066,2
+"Mon, Nov 30, 2026",10:00p,New Orleans Pelicans,113.0,Sacramento Kings,105.0,401910067,2
+"Tue, Dec 01, 2026",7:00p,Indiana Pacers,124.0,Cleveland Cavaliers,107.0,401910068,2
+"Tue, Dec 01, 2026",7:00p,Memphis Grizzlies,97.0,Philadelphia 76ers,103.0,401910069,2
+"Tue, Dec 01, 2026",7:30p,Atlanta Hawks,100.0,Miami Heat,105.0,401910070,2
+"Tue, Dec 01, 2026",8:00p,New York Knicks,117.0,Chicago Bulls,123.0,401910071,2
+"Tue, Dec 01, 2026",8:30p,Toronto Raptors,114.0,Houston Rockets,119.0,401910072,2
+"Tue, Dec 01, 2026",9:00p,Los Angeles Clippers,104.0,Phoenix Suns,94.0,401910073,2
+"Tue, Dec 01, 2026",10:00p,Utah Jazz,114.0,Golden State Warriors,110.0,401910075,2
+"Tue, Dec 01, 2026",11:00p,Minnesota Timberwolves,113.0,Portland Trail Blazers,104.0,401910074,2
+"Wed, Dec 02, 2026",7:00p,Memphis Grizzlies,89.0,Detroit Pistons,97.0,401910076,2
+"Wed, Dec 02, 2026",7:00p,Denver Nuggets,103.0,Philadelphia 76ers,119.0,401910077,2
+"Wed, Dec 02, 2026",7:30p,Charlotte Hornets,99.0,Boston Celtics,105.0,401910078,2
+"Wed, Dec 02, 2026",8:00p,Orlando Magic,104.0,Dallas Mavericks,96.0,401910079,2
+"Wed, Dec 02, 2026",8:00p,New York Knicks,103.0,Milwaukee Bucks,114.0,401910080,2
+"Wed, Dec 02, 2026",8:00p,Los Angeles Lakers,129.0,New Orleans Pelicans,123.0,401910081,2
+"Wed, Dec 02, 2026",8:00p,Brooklyn Nets,119.0,Oklahoma City Thunder,111.0,401910082,2
+"Wed, Dec 02, 2026",8:00p,Indiana Pacers,127.0,Atlanta Hawks,119.0,401910085,2
+"Wed, Dec 02, 2026",8:00p,Toronto Raptors,109.0,San Antonio Spurs,120.0,401910088,2
+"Wed, Dec 02, 2026",9:00p,Sacramento Kings,101.0,Phoenix Suns,116.0,401910083,2
+"Wed, Dec 02, 2026",10:30p,Minnesota Timberwolves,124.0,Los Angeles Clippers,122.0,401910084,2
+"Thu, Dec 03, 2026",7:30p,Washington Wizards,121.0,Miami Heat,125.0,401910086,2
+"Thu, Dec 03, 2026",8:00p,Cleveland Cavaliers,116.0,Chicago Bulls,104.0,401910087,2
+"Thu, Dec 03, 2026",10:00p,Utah Jazz,109.0,Portland Trail Blazers,118.0,401910089,2
+"Fri, Dec 04, 2026",7:00p,Philadelphia 76ers,98.0,Atlanta Hawks,107.0,401909450,2
+"Fri, Dec 04, 2026",9:30p,San Antonio Spurs,129.0,Dallas Mavericks,122.0,401909451,2
+"Sat, Dec 05, 2026",7:30p,Boston Celtics,117.0,Detroit Pistons,103.0,401909452,2
+"Sat, Dec 05, 2026",10:00p,Memphis Grizzlies,102.0,Portland Trail Blazers,88.0,401909453,2
+"Sun, Dec 06, 2026",3:30p,Phoenix Suns,110.0,Houston Rockets,121.0,401937096,2
+"Sun, Dec 06, 2026",5:00p,Milwaukee Bucks,109.0,Utah Jazz,136.0,401937097,2
+"Sun, Dec 06, 2026",6:00p,Orlando Magic,118.0,Cleveland Cavaliers,105.0,401937098,2
+"Sun, Dec 06, 2026",6:00p,Washington Wizards,115.0,New York Knicks,112.0,401937099,2
+"Sun, Dec 06, 2026",7:00p,Los Angeles Clippers,104.0,Minnesota Timberwolves,105.0,401937100,2
+"Sun, Dec 06, 2026",7:00p,Los Angeles Lakers,117.0,Oklahoma City Thunder,113.0,401937101,2
+"Sun, Dec 06, 2026",9:00p,Sacramento Kings,102.0,Denver Nuggets,115.0,401937102,2
+"Mon, Dec 07, 2026",7:00p,Miami Heat,110.0,Indiana Pacers,138.0,401937103,2
+"Mon, Dec 07, 2026",7:30p,Charlotte Hornets,111.0,Toronto Raptors,117.0,401937104,2
+"Mon, Dec 07, 2026",8:00p,Brooklyn Nets,118.0,Chicago Bulls,91.0,401937105,2
+"Mon, Dec 07, 2026",8:00p,Golden State Warriors,120.0,New Orleans Pelicans,119.0,401937106,2
+"Tue, Dec 08, 2026",7:00p,Boston Celtics,,Atlanta Hawks,,401937079,2
+"Tue, Dec 08, 2026",9:30p,San Antonio Spurs,,Memphis Grizzlies,,401937080,2
+"Thu, Dec 10, 2026",7:00p,New York Knicks,,Charlotte Hornets,,401937107,2
+"Thu, Dec 10, 2026",7:00p,Chicago Bulls,,Orlando Magic,,401937108,2
+"Thu, Dec 10, 2026",7:00p,Indiana Pacers,,Washington Wizards,,401937109,2
+"Thu, Dec 10, 2026",7:00p,Detroit Pistons,,Philadelphia 76ers,,401938680,2
+"Thu, Dec 10, 2026",7:30p,New Orleans Pelicans,,Brooklyn Nets,,401937110,2
+"Thu, Dec 10, 2026",7:30p,Cleveland Cavaliers,,Miami Heat,,401937111,2
+"Thu, Dec 10, 2026",8:00p,Toronto Raptors,,Milwaukee Bucks,,401937112,2
+"Thu, Dec 10, 2026",8:00p,Portland Trail Blazers,,Dallas Mavericks,,401938765,2
+"Thu, Dec 10, 2026",9:00p,Oklahoma City Thunder,,Phoenix Suns,,401937113,2
+"Thu, Dec 10, 2026",10:00p,Denver Nuggets,,Golden State Warriors,,401937114,2
+"Thu, Dec 10, 2026",10:00p,Utah Jazz,,Los Angeles Lakers,,401937115,2
+"Thu, Dec 10, 2026",10:00p,Minnesota Timberwolves,,Sacramento Kings,,401937116,2
+"Thu, Dec 10, 2026",10:30p,Houston Rockets,,Los Angeles Clippers,,401937117,2
+"Sat, Dec 12, 2026",5:00p,Milwaukee Bucks,,Memphis Grizzlies,,401910090,2
+"Sat, Dec 12, 2026",7:00p,Charlotte Hornets,,Washington Wizards,,401910091,2
+"Sat, Dec 12, 2026",7:30p,Orlando Magic,,Philadelphia 76ers,,401910092,2
+"Sat, Dec 12, 2026",8:00p,Golden State Warriors,,Cleveland Cavaliers,,401910093,2
+"Sat, Dec 12, 2026",8:30p,New York Knicks,,Miami Heat,,401910094,2
+"Sat, Dec 12, 2026",9:00p,Minnesota Timberwolves,,Phoenix Suns,,401910095,2
+"Sat, Dec 12, 2026",9:30p,Denver Nuggets,,Utah Jazz,,401910096,2
+"Sat, Dec 12, 2026",10:00p,Atlanta Hawks,,Portland Trail Blazers,,401910097,2
+"Sun, Dec 13, 2026",3:00p,Boston Celtics,,Brooklyn Nets,,401910098,2
+"Sun, Dec 13, 2026",3:30p,Toronto Raptors,,Oklahoma City Thunder,,401910099,2
+"Sun, Dec 13, 2026",5:00p,Detroit Pistons,,Indiana Pacers,,401910100,2
+"Sun, Dec 13, 2026",6:00p,Houston Rockets,,Chicago Bulls,,401910101,2
+"Sun, Dec 13, 2026",7:00p,Los Angeles Clippers,,San Antonio Spurs,,401910102,2
+"Sun, Dec 13, 2026",9:00p,New Orleans Pelicans,,Sacramento Kings,,401910103,2
+"Mon, Dec 14, 2026",7:00p,Toronto Raptors,,Charlotte Hornets,,401910104,2
+"Mon, Dec 14, 2026",7:00p,Brooklyn Nets,,Detroit Pistons,,401910105,2
+"Mon, Dec 14, 2026",7:00p,Philadelphia 76ers,,Orlando Magic,,401910106,2
+"Mon, Dec 14, 2026",7:30p,Washington Wizards,,Boston Celtics,,401910107,2
+"Mon, Dec 14, 2026",8:00p,Miami Heat,,Chicago Bulls,,401910108,2
+"Mon, Dec 14, 2026",8:00p,Milwaukee Bucks,,Dallas Mavericks,,401910109,2
+"Mon, Dec 14, 2026",8:00p,Golden State Warriors,,Memphis Grizzlies,,401910110,2
+"Mon, Dec 14, 2026",8:30p,New York Knicks,,Houston Rockets,,401910111,2
+"Mon, Dec 14, 2026",9:00p,Atlanta Hawks,,Phoenix Suns,,401910112,2
+"Mon, Dec 14, 2026",9:00p,Minnesota Timberwolves,,Utah Jazz,,401910113,2
+"Mon, Dec 14, 2026",10:00p,New Orleans Pelicans,,Los Angeles Lakers,,401910114,2
+"Tue, Dec 15, 2026",8:00p,San Antonio Spurs,,Cleveland Cavaliers,,401910115,2
+"Tue, Dec 15, 2026",11:00p,Denver Nuggets,,Portland Trail Blazers,,401910116,2
+"Wed, Dec 16, 2026",7:00p,Washington Wizards,,Boston Celtics,,401910117,2
+"Wed, Dec 16, 2026",7:00p,Los Angeles Clippers,,Charlotte Hornets,,401910118,2
+"Wed, Dec 16, 2026",7:00p,Phoenix Suns,,Detroit Pistons,,401910119,2
+"Wed, Dec 16, 2026",7:00p,Golden State Warriors,,Indiana Pacers,,401910120,2
+"Wed, Dec 16, 2026",7:00p,Cleveland Cavaliers,,Orlando Magic,,401910121,2
+"Wed, Dec 16, 2026",7:30p,Dallas Mavericks,,Brooklyn Nets,,401910122,2
+"Wed, Dec 16, 2026",7:30p,San Antonio Spurs,,Toronto Raptors,,401910123,2
+"Wed, Dec 16, 2026",8:00p,Utah Jazz,,Chicago Bulls,,401910124,2
+"Wed, Dec 16, 2026",8:00p,Miami Heat,,Memphis Grizzlies,,401910125,2
+"Wed, Dec 16, 2026",8:00p,New York Knicks,,New Orleans Pelicans,,401910126,2
+"Wed, Dec 16, 2026",8:00p,Sacramento Kings,,Oklahoma City Thunder,,401910127,2
+"Wed, Dec 16, 2026",8:30p,Milwaukee Bucks,,Houston Rockets,,401910128,2
+"Wed, Dec 16, 2026",9:30p,Los Angeles Lakers,,Minnesota Timberwolves,,401910129,2
+"Thu, Dec 17, 2026",7:00p,Portland Trail Blazers,,Indiana Pacers,,401910130,2
+"Thu, Dec 17, 2026",7:00p,Dallas Mavericks,,Philadelphia 76ers,,401910131,2
+"Thu, Dec 17, 2026",9:00p,Atlanta Hawks,,Denver Nuggets,,401910132,2
+"Fri, Dec 18, 2026",7:00p,Oklahoma City Thunder,,Charlotte Hornets,,401910133,2
+"Fri, Dec 18, 2026",7:00p,Los Angeles Clippers,,Miami Heat,,401910134,2
+"Fri, Dec 18, 2026",7:00p,New York Knicks,,Washington Wizards,,401910135,2
+"Fri, Dec 18, 2026",7:30p,Utah Jazz,,Boston Celtics,,401910136,2
+"Fri, Dec 18, 2026",7:30p,Orlando Magic,,Brooklyn Nets,,401910137,2
+"Fri, Dec 18, 2026",7:30p,Cleveland Cavaliers,,Detroit Pistons,,401910138,2
+"Fri, Dec 18, 2026",7:30p,Golden State Warriors,,Toronto Raptors,,401910139,2
+"Fri, Dec 18, 2026",8:00p,Houston Rockets,,Memphis Grizzlies,,401910140,2
+"Fri, Dec 18, 2026",8:00p,Phoenix Suns,,Milwaukee Bucks,,401910141,2
+"Fri, Dec 18, 2026",8:00p,Los Angeles Lakers,,Minnesota Timberwolves,,401910142,2
+"Fri, Dec 18, 2026",8:00p,Sacramento Kings,,New Orleans Pelicans,,401910143,2
+"Fri, Dec 18, 2026",8:00p,Chicago Bulls,,San Antonio Spurs,,401910144,2
+"Sat, Dec 19, 2026",6:00p,Portland Trail Blazers,,Charlotte Hornets,,401910145,2
+"Sat, Dec 19, 2026",7:00p,Orlando Magic,,Atlanta Hawks,,401910146,2
+"Sat, Dec 19, 2026",8:00p,Chicago Bulls,,Dallas Mavericks,,401910147,2
+"Sat, Dec 19, 2026",9:00p,Los Angeles Lakers,,Denver Nuggets,,401910148,2
+"Sun, Dec 20, 2026",3:00p,Washington Wizards,,Brooklyn Nets,,401910149,2
+"Sun, Dec 20, 2026",3:30p,Houston Rockets,,Toronto Raptors,,401910150,2
+"Sun, Dec 20, 2026",4:00p,Phoenix Suns,,Memphis Grizzlies,,401910151,2
+"Sun, Dec 20, 2026",6:00p,Utah Jazz,,Cleveland Cavaliers,,401910152,2
+"Sun, Dec 20, 2026",6:00p,Sacramento Kings,,Miami Heat,,401910153,2
+"Sun, Dec 20, 2026",7:00p,Oklahoma City Thunder,,Atlanta Hawks,,401910154,2
+"Sun, Dec 20, 2026",7:00p,San Antonio Spurs,,New Orleans Pelicans,,401910155,2
+"Sun, Dec 20, 2026",8:00p,Detroit Pistons,,Boston Celtics,,401910156,2
+"Sun, Dec 20, 2026",8:00p,Golden State Warriors,,Milwaukee Bucks,,401910157,2
+"Sun, Dec 20, 2026",10:00p,Indiana Pacers,,Los Angeles Clippers,,401910158,2

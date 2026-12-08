@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>賽事模型工作台</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-label="標誌"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15l4-4 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>賽事模型工作台</span>
+  </div>
+  <nav class="tabs" id="tabs" role="tablist">
+    <button data-tab="fixtures" class="on">賽程預測</button>
+    <button data-tab="rec">投注建議</button>
+    <button data-tab="review">賽果回顧</button>
+    <button data-tab="backtest">模型戰績</button>
+    <button data-tab="log">投注記錄</button>
+    <button data-tab="about">說明</button>
+  </nav>
+  <div class="stamp" id="stamp"></div>
+</header>
+
+<main>
+  <div class="warn-bar" id="warnbar">
+    <b>先講清楚：</b>回測顯示，足球模型的長期表現仍輸給莊家賠率，用模型優勢下注的模擬結果是虧損。本工具用來比較模型、核對賠率和記錄投注，不保證盈利。
+  </div>
+
+  <!-- 賽程預測 -->
+  <section id="tab-fixtures" class="panel on">
+    <div class="toolbar">
+      <div class="seg" id="sport-seg">
+        <button data-sport="football" class="on">足球</button>
+        <button data-sport="nba">NBA</button>
+      </div>
+      <label>模型
+        <select id="model-sel"></select>
+      </label>
+      <label id="lg-wrap">聯賽
+        <select id="lg-sel"></select>
+      </label>
+      <label>排序
+        <select id="sort-sel">
+          <option value="time">開賽時間</option>
+          <option value="conf">模型把握度</option>
+        </select>
+      </label>
+    </div>
+    <p class="hint" id="fx-hint"></p>
+    <div id="fx-list"></div>
+  </section>
+
+  <!-- 投注建議 -->
+  <section id="tab-rec" class="panel">
+    <div class="toolbar">
+      <div class="seg" id="rec-seg"><button data-sport="football" class="on">足球</button><button data-sport="nba">NBA</button></div>
+      <label>盤口<select id="rec-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
+      <label>檢視<select id="rec-view"><option value="match">按場次</option><option value="rank">期望值排行</option></select></label>
+    </div>
+    <div class="honest"><b>先看這個：</b>以下每個盤口都是「多個模型的勝率」對比「莊家賠率」。我用過去幾千場滾動驗證過：單一模型下注全部虧損；融合模型（把莊家盤口和模型一起放進回歸）命中率只與盤口相當，模擬回報在正負幾個百分點之間浮動，沒有可靠的長期優勢。所以請把「勝率」當作參考機率，不是保證，也不要把「模型認為值博」當成必勝。</div>
+    <p class="hint small">「單模型看好」= 有幾個單一模型各自覺得這一注期望值為正。回測中單一模型一向高估冷門（足球回報約 -4% 至 -11%），所以建議以融合模型的勝率和期望值為準；單模型看好但融合模型期望值為負，代表多數是模型偏差，不是真機會。</p>
+    <div class="chart-box"><h3>歷史驗證結果（滾動回測，只用賽前資料）</h3><div id="rec-sum"></div><p class="hint small">命中率 = 選勝率較高一邊的命中比例（不計走盤）。NBA 讓分與大小的盤口本身接近 50% 對半，所以沒有可比的命中率。模擬投注每注 1 單位，用收盤賠率。</p></div>
+    <div id="rec-parl"></div>
+    <div id="rec-body"></div>
+  </section>
+
+  <!-- 賽果回顧 -->
+  <section id="tab-review" class="panel">
+    <div class="toolbar">
+      <div class="seg" id="sport-seg2">
+        <button data-sport="football" class="on">足球</button>
+        <button data-sport="nba">NBA</button>
+      </div>
+      <label>模型
+        <select id="model-sel2"></select>
+      </label>
+    </div>
+    <p class="hint">本季賽果。每場預測都是用該場之前的數據滾動計算，不含賽後資訊。</p>
+    <div class="cards" id="rv-cards"></div>
+    <div class="chart-box"><h3>近期滾動命中率（每 40 場）</h3><canvas id="rv-chart" height="110"></canvas></div>
+    <div id="rv-list"></div>
+  </section>
+
+  <!-- 模型戰績 -->
+  <section id="tab-backtest" class="panel">
+    <div class="toolbar">
+      <div class="seg" id="sport-seg3">
+        <button data-sport="football" class="on">足球</button>
+        <button data-sport="nba">NBA</button>
+      </div>
+    </div>
+    <p class="hint" id="bt-hint"></p>
+    <div class="grid2">
+      <div class="chart-box"><h3>整體表現（越低越準：對數損失）</h3><div class="table-wrap"><table id="bt-sum"></table></div></div>
+      <div class="chart-box"><h3>每季命中率</h3><canvas id="bt-season" height="200"></canvas></div>
+    </div>
+    <div class="grid2">
+      <div class="chart-box"><h3 id="cal-title">校準：宣稱勝率 vs 實際命中</h3><canvas id="bt-cal" height="200"></canvas></div>
+      <div class="chart-box" id="bet-box"><h3>模擬投注（每注 1 單位，Bet365 賠率）</h3><div class="table-wrap"><table id="bt-bet"></table></div><p class="hint small">優勢門檻：模型勝率 x 賠率 - 1 大於門檻才下注。</p></div>
+    </div>
+  </section>
+
+  <!-- 投注記錄 -->
+  <section id="tab-log" class="panel">
+    <div class="cards" id="log-cards"></div>
+    <form id="bet-form" class="bet-form">
+      <label>日期<input type="date" id="b-date" required></label>
+      <label>項目
+        <select id="b-sport"><option value="足球">足球</option><option value="NBA">NBA</option></select>
+      </label>
+      <label class="wide">賽事<input type="text" id="b-match" placeholder="例：Arsenal vs Chelsea" required></label>
+      <label>選項<input type="text" id="b-pick" placeholder="主勝 / 和 / 客勝" required></label>
+      <label>注碼 (HK$)<input type="number" id="b-stake" min="0" step="any" required></label>
+      <label>賠率<input type="number" id="b-odds" min="1.01" step="any" required></label>
+      <label>結果
+        <select id="b-status"><option>待定</option><option>贏</option><option>輸</option><option>走盤</option></select>
+      </label>
+      <button type="submit" class="primary">新增</button>
+    </form>
+    <div class="parlay" id="parlay">
+      <h3>串關</h3>
+      <div id="pl-legs"></div>
+      <form id="leg-form" class="leg-form">
+        <select id="l-sport" aria-label="項目"><option value="足球">足球</option><option value="NBA">NBA</option></select>
+        <input type="text" id="l-match" placeholder="賽事" required>
+        <input type="text" id="l-pick" placeholder="選項" required>
+        <input type="number" id="l-odds" min="1.01" step="any" placeholder="賠率" required>
+        <button type="submit">加入一關</button>
+      </form>
+      <div class="pl-foot">
+        <label>日期<input type="date" id="pl-date"></label>
+        <label>注碼 (HK$)<input type="number" id="pl-stake" min="0" step="any"></label>
+        <div class="pl-k">合併賠率<b id="pl-odds">-</b></div>
+        <div class="pl-k">預計回報<b id="pl-ret">-</b></div>
+        <button type="button" class="primary" id="pl-create" disabled>建立串關（最少 2 關）</button>
+      </div>
+    </div>
+    <div class="log-actions">
+      <button id="exp-csv">匯出 CSV</button>
+      <label class="filebtn">匯入 CSV<input type="file" id="imp-csv" accept=".csv"></label>
+      <span class="hint small" id="store-note"></span>
+    </div>
+    <div class="chart-box"><h3>累計盈虧（已結算）</h3><canvas id="log-chart" height="100"></canvas></div>
+    <div class="table-wrap"><table id="log-table"></table></div>
+  </section>
+
+  <!-- 說明 -->
+  <section id="tab-about" class="panel">
+    <div class="prose">
+      <h2>這個工具做什麼</h2>
+      <p>列出未來兩週足球（五大聯賽）和 NBA 的賽程，用多個統計模型各自給出勝率並排比較，讓你核對賠率、記錄投注，並用歷史回測檢驗哪個模型較可靠。</p>
+      <h2>模型</h2>
+      <ul>
+        <li><b>Elo</b>：按球隊過往勝負更新實力分數，含主場優勢。</li>
+        <li><b>特徵邏輯迴歸</b>：加入近期狀態、淨勝球或淨勝分、休息日數（NBA 另有背靠背）。</li>
+        <li><b>XGBoost</b>：用同一批特徵的樹模型。</li>
+        <li><b>Poisson</b>（足球）：由攻防評級估計進球數，再算勝、和、負機率。</li>
+        <li><b>莊家賠率</b>（足球回測基準）：把賠率去水後換成勝率，用來檢驗自製模型有沒有真正的價值。</li>
+      </ul>
+      <h2>怎麼解讀</h2>
+      <ul>
+        <li><b>保本勝率</b> = 1 ÷ 賠率。賠率 1.25 需要勝率超過 80% 才不虧。</li>
+        <li><b>淨優勢</b> = 模型勝率 − 保本勝率。為正才表示按模型有期望值。</li>
+        <li>回測的足球結果是：莊家賠率比所有自製模型準，模擬投注長期虧損。NBA 沒有取得歷史賠率，所以不能判斷是否勝過莊家。</li>
+      </ul>
+      <h2>數據範圍與限制</h2>
+      <ul>
+        <li>賽果來自 football-data.co.uk 和 Basketball-Reference，賽程來自 fixturedownload.com。</li>
+        <li>這是 2026-12-08 的快照，不會自動更新。賽程預測沒有賠率、傷兵、陣容或 xG 數據。</li>
+        <li>足球賽程不含賠率，需要自己輸入賠率，才能計算淨優勢。</li>
+        <li>投注記錄存在伺服器資料庫，按瀏覽器分開保存。仍建議定期匯出 CSV 備份。</li>
+      </ul>
+      <p class="hint">投注有風險，請只用輸得起的金額。</p>
+    </div>
+  </section>
+</main>
+<script>window.__API_BASE__='__PORT_8000__';</script>
+<script src="names.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

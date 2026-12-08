@@ -1,0 +1,231 @@
+exec(open('build_data.py').read())
+import requests,zoneinfo
+from scipy.stats import norm as snorm
+from sklearn.linear_model import Ridge,LinearRegression
+from sklearn.preprocessing import StandardScaler
+from sklearn.pipeline import make_pipeline
+from concurrent.futures import ThreadPoolExecutor
+TH=[0,.03,.05,.10]
+lg_=lambda p:np.log(np.clip(p,1e-4,1-1e-4)/(1-np.clip(p,1e-4,1-1e-4)))
+def dec(a):
+    if a is None: return None
+    s=str(a).strip().upper()
+    if s in('EVEN','EV'): return 2.0
+    try: v=float(s)
+    except: return None
+    if abs(v)<100 and v!=0 and v>1 and s.find('+')<0 and s.find('-')<0: return v
+    return 1+v/100 if v>0 else 1+100/-v
+def sim(pw,pp,pl,oA,oB,profA,profB):
+    evA=pw*(oA-1)-pl;evB=pl*(oB-1)-pw;useA=evA>=evB;ev=np.where(useA,evA,evB);prof=np.where(useA,profA,profB);rows=[]
+    for th in TH:
+        s=ev>th;n=int(s.sum())
+        if n==0: continue
+        p=prof[s];nz=(p!=0).sum()
+        rows.append(dict(th=th,bets=n,hit=float((p>0).sum()/max(nz,1)),roi=float(p.mean()),profit=float(p.sum())))
+    return rows
+def sim3(p,O,Y3):
+    ev=p*O-1;rows=[]
+    for th in TH:
+        sel=ev>th;n=int(sel.sum())
+        if n==0: continue
+        oh=np.eye(3)[Y3];pnl=((oh*sel)*(O-1)).sum()-(sel&(oh==0)).sum()
+        rows.append(dict(th=th,bets=n,hit=float((oh*sel).sum()/n),roi=float(pnl/n),profit=float(pnl)))
+    return rows
+# ================= FOOTBALL: goal grids =================
+def grids(xh,xa,G=11):
+    g=np.arange(G);PH=poisson.pmf(g[None,:],xh[:,None]);PA=poisson.pmf(g[None,:],xa[:,None]);n=len(xh)
+    pdiff=np.zeros((n,2*G-1));ptot=np.zeros((n,2*G-1))
+    for i in range(G):
+        for j in range(G):
+            w=PH[:,i]*PA[:,j];pdiff[:,i-j+G-1]+=w;ptot[:,i+j]+=w
+    return pdiff/pdiff.sum(1,keepdims=True),ptot/ptot.sum(1,keepdims=True)
+def ah_probs(pdiff,line):
+    G=pdiff.shape[1]//2+1;ks=np.arange(-(G-1),G);line=np.asarray(line,float);q=np.round(line*4)%2==1
+    out=np.zeros((3,len(line)))
+    for h in (np.where(q,line-.25,line),np.where(q,line+.25,line)):
+        d=ks[None,:]+h[:,None];out[0]+=(pdiff*(d>1e-9)).sum(1)/2;out[1]+=(pdiff*(np.abs(d)<1e-9)).sum(1)/2;out[2]+=(pdiff*(d<-1e-9)).sum(1)/2
+    return out
+def ah_profit(diff,line,o):
+    line=np.asarray(line,float);q=np.round(line*4)%2==1;t=0
+    for h in (np.where(q,line-.25,line),np.where(q,line+.25,line)):
+        d=diff+h;t=t+np.where(d>1e-9,o-1,np.where(d<-1e-9,-1.,0.))/2
+    return t
+def over_probs(ptot,L):
+    L=np.asarray(L,float);ks=np.arange(ptot.shape[1]);pw=np.array([ptot[i][ks>L[i]+1e-9].sum() for i in range(len(L))]);pp=np.array([ptot[i][np.abs(ks-L[i])<1e-9].sum() for i in range(len(L))])
+    return pw,pp,1-pw-pp
+def num(c): return pd.to_numeric(D[c],errors='coerce') if c in D else pd.Series(np.nan,index=D.index)
+def first(*cs):
+    v=pd.Series(np.nan,index=D.index)
+    for c in cs: v=v.fillna(num(c))
+    return v.values
+ovM,unM=first('AvgC>2.5','Avg>2.5','B365C>2.5','B365>2.5'),first('AvgC<2.5','Avg<2.5','B365C<2.5','B365<2.5')
+ovB,unB=first('B365C>2.5','B365>2.5','AvgC>2.5','Avg>2.5'),first('B365C<2.5','B365<2.5','AvgC<2.5','Avg<2.5')
+ahL=first('AHCh','AHh');ahHM,ahAM=first('AvgCAHH','AvgAHH','B365CAHH','B365AHH'),first('AvgCAHA','AvgAHA','B365CAHA','B365AHA')
+ahHB,ahAB=first('B365CAHH','B365AHH','AvgCAHH','AvgAHH'),first('B365CAHA','B365AHA','AvgCAHA','AvgAHA')
+HG,AG=D.FTHG.values.astype(float),D.FTAG.values.astype(float);TOT=HG+AG;DIFF=HG-AG
+pdiffA,ptotA=grids(LX[:,0],LX[:,1])
+okOU=~np.isnan(ovM+unM+ovB+unB);okAH=~np.isnan(ahL+ahHM+ahAM+ahHB+ahAB)
+yOU=(TOT>2.5).astype(int);mOU=(1/ovM)/(1/ovM+1/unM)
+PW,PP,PL=ah_probs(pdiffA,np.nan_to_num(ahL))
+cPo=PW/np.clip(PW+PL,1e-9,None);mAH=(1/ahHM)/(1/ahHM+1/ahAM)
+profH=ah_profit(DIFF,np.nan_to_num(ahL),np.nan_to_num(ahHB,nan=2.));profA=ah_profit(-DIFF,-np.nan_to_num(ahL),np.nan_to_num(ahAB,nan=2.))
+poOver=1-ptotA[:,:3].sum(1)
+LXl=np.log(LX)
+FM={'ml':{},'ou':{},'ah':{}}   # model -> prob arrays (over all test rows)
+sidx=D.season.values;ml_p={k:np.full((len(D),3),np.nan) for k in ['Market','Poisson','Elo-LR','Features-LR','XGBoost','Blend']}
+ou_p={k:np.full(len(D),np.nan) for k in ['Market','Poisson','Goals-LR','Blend']}
+ah_c={k:np.full(len(D),np.nan) for k in ['Market','Poisson','Blend']}
+mkp=lambda:make_pipeline(StandardScaler(),LogisticRegression(max_iter=3000,C=.5))
+XB=np.hstack([np.log(mk),X])
+for s in seasons:
+    te=(sidx==s);tr=(sidx<s)
+    ml_p['Market'][te]=mk[te];ml_p['Poisson'][te]=PO[te]
+    ml_p['Elo-LR'][te]=LogisticRegression(max_iter=500).fit(X[tr][:,[0]],y[tr]).predict_proba(X[te][:,[0]])
+    ml_p['Features-LR'][te]=LogisticRegression(max_iter=1000).fit(X[tr],y[tr]).predict_proba(X[te])
+    ml_p['XGBoost'][te]=XG().fit(X[tr],y[tr]).predict_proba(X[te])
+    ml_p['Blend'][te]=mkp().fit(XB[tr],y[tr]).predict_proba(XB[te])
+    a=tr&okOU;b=te&okOU
+    ou_p['Market'][b]=mOU[b];ou_p['Poisson'][b]=poOver[b]
+    ou_p['Goals-LR'][b]=LogisticRegression(max_iter=1000).fit(LXl[a],yOU[a]).predict_proba(LXl[b])[:,1]
+    Z=np.c_[lg_(mOU),lg_(poOver),LXl]
+    ou_p['Blend'][b]=mkp().fit(Z[a],yOU[a]).predict_proba(Z[b])[:,1]
+    a=tr&okAH;b=te&okAH;ya=np.where(profH>0,1,np.where(profH<0,0,-1));a2=a&(ya>=0)
+    ah_c['Market'][b]=mAH[b];ah_c['Poisson'][b]=cPo[b]
+    Z=np.c_[lg_(mAH),lg_(cPo)];ah_c['Blend'][b]=mkp().fit(Z[a2],ya[a2]).predict_proba(Z[b])[:,1]
+te_all=np.isin(sidx,seasons)
+FBT={'ml':[],'ou':[],'ah':[]}
+Bo3=pick(D,['B365C','B365']).fillna(B).values
+for k,v in ml_p.items():
+    m=te_all
+    r=dict(model=k,n=int(m.sum()),acc=float(ac(v[m],y[m])),logloss=float(ll(v[m],y[m])))
+    r['bets']=sim3(v[m],Bo3[m],y[m]) if k!='Market' else []
+    FBT['ml'].append(r)
+for k,v in ou_p.items():
+    m=te_all&okOU;pw=v[m];r=dict(model=k,n=int(m.sum()),acc=float(np.mean((pw>.5)==yOU[m])),logloss=float(lln(pw,yOU[m])))
+    r['bets']=sim(pw,0*pw,1-pw,ovB[m],unB[m],np.where(yOU[m]==1,ovB[m]-1,-1.),np.where(yOU[m]==0,unB[m]-1,-1.)) if k!='Market' else []
+    FBT['ou'].append(r)
+for k,c in ah_c.items():
+    m=te_all&okAH;cc=c[m];pp=PP[m];pw=cc*(1-pp);pl=(1-cc)*(1-pp);ya=profH[m]
+    nz=ya!=0;r=dict(model=k,n=int(m.sum()),acc=float(np.mean((cc[nz]>.5)==(ya[nz]>0))),logloss=float(lln(cc[nz],(ya[nz]>0).astype(int))))
+    r['bets']=sim(pw,pp,pl,ahHB[m],ahAB[m],profH[m],profA[m]) if k!='Market' else []
+    FBT['ah'].append(r)
+print('football ml');[print(r['model'],round(r['acc'],4),round(r['logloss'],4),[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']]) for r in FBT['ml']]
+print('ou');[print(r['model'],r['n'],round(r['acc'],4),round(r['logloss'],4),[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']]) for r in FBT['ou']]
+print('ah');[print(r['model'],r['n'],round(r['acc'],4),round(r['logloss'],4),[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']]) for r in FBT['ah']]
+# final football market models (all data)
+fin_ml=mkp().fit(XB,y);Zou=np.c_[lg_(mOU),lg_(poOver),LXl];fin_ou=mkp().fit(Zou[okOU],yOU[okOU]);fin_goal=LogisticRegression(max_iter=1000).fit(LXl[okOU],yOU[okOU])
+ya_=np.where(profH>0,1,np.where(profH<0,0,-1));a2=okAH&(ya_>=0);fin_ah=mkp().fit(np.c_[lg_(mAH),lg_(cPo)][a2],ya_[a2])
+# ================= NBA =================
+class TS:
+    def __init__(s): s.pf={};s.pa={};s.prev={};s.lg=112.
+    def touch(s,t,season):
+        if t not in s.pf: s.pf[t]=s.lg;s.pa[t]=s.lg
+        if s.prev.get(t)!=season:
+            if t in s.prev: s.pf[t]=.6*s.pf[t]+.4*s.lg;s.pa[t]=.6*s.pa[t]+.4*s.lg
+            s.prev[t]=season
+    def feat(s,h,a,season):
+        s.touch(h,season);s.touch(a,season);ph,qh,pa,qa=s.pf[h],s.pa[h],s.pf[a],s.pa[a];eh=(ph+qa)/2;ea=(pa+qh)/2
+        return [ph,qh,pa,qa,s.lg,eh,ea,eh+ea,eh-ea]
+    def update(s,h,a,hp,ap):
+        al=.1;s.pf[h]+=al*(hp-s.pf[h]);s.pa[h]+=al*(ap-s.pa[h]);s.pf[a]+=al*(ap-s.pf[a]);s.pa[a]+=al*(hp-s.pa[a]);s.lg+=.004*((hp+ap)/2-s.lg)
+ts=TS();T=[]
+for i,r in NP.iterrows():
+    T.append(ts.feat(r.home,r.away,r.season));ts.update(r.home,r.away,r.hpts,r.apts)
+G=np.hstack([F,np.array(T)]);MAR=(NP.hpts-NP.apts).values;TTL=(NP.hpts+NP.apts).values
+NMAP={'LA Clippers':'Los Angeles Clippers'}
+ET=zoneinfo.ZoneInfo('America/New_York')
+def etd(s): return pd.Timestamp(s).tz_convert(ET).tz_localize(None).normalize()
+OD={}
+for l in open('nba_odds.jsonl'):
+    j=json.loads(l)
+    if j['odds'] and j['odds']['hline'] is not None and j['odds']['total']: OD[(etd(j['date']),NMAP.get(j['home'],j['home']),NMAP.get(j['away'],j['away']))]=j['odds']
+cols=['hline','total','over','under','hml','aml','hsp','asp'];AR={c:np.full(len(NP),np.nan) for c in cols}
+for i,r in NP.iterrows():
+    o=OD.get((r.date.normalize(),r.home,r.away))
+    if o:
+        for c in cols:
+            v=o.get(c)
+            if c in('hml','aml'): v=dec(v)
+            elif c in('over','under','hsp','asp'): v=dec(v) if v is not None else 1.909
+            AR[c][i]=np.nan if v is None else v
+hasO=~np.isnan(AR['hline']+AR['total']+AR['hml']+AR['aml'])
+print('NBA odds matched',hasO.sum(),'of',len(NP),'by season',pd.Series(hasO).groupby(NP.season.values).sum().to_dict())
+for c in('over','under','hsp','asp'): AR[c]=np.where(np.isnan(AR[c]),1.909,AR[c])
+mkH=(1/AR['hml'])/(1/AR['hml']+1/AR['aml']);mkMar=-AR['hline'];mkTot=AR['total']
+rg=lambda:make_pipeline(StandardScaler(),Ridge(alpha=30))
+xr=lambda:xgb.XGBRegressor(n_estimators=250,max_depth=3,learning_rate=.03,subsample=.8,colsample_bytree=.8,verbosity=0)
+Pf={k:np.full(len(NP),np.nan) for k in P};
+for k in P: Pf[k][II]=P[k]
+NM_=['Ridge','XGBoost','Avg'];muM={k:np.full(len(NP),np.nan) for k in NM_};muT={k:np.full(len(NP),np.nan) for k in NM_};sdM={};sdT={}
+bM=np.full(len(NP),np.nan);bT=np.full(len(NP),np.nan);bP=np.full(len(NP),np.nan);sdBM={};sdBT={}
+sn=NP.season.values;ev_s=list(range(NBS-3,NBS+1))
+def fitreg(tr):
+    a=rg().fit(G[tr],MAR[tr]);b=xr().fit(G[tr],MAR[tr]);c=rg().fit(G[tr],TTL[tr]);d=xr().fit(G[tr],TTL[tr]);return a,b,c,d
+for s in [2023]+ev_s:
+    te=sn==s;tr=sn<s;a,b,c,d=fitreg(tr)
+    muM['Ridge'][te]=a.predict(G[te]);muM['XGBoost'][te]=b.predict(G[te]);muM['Avg'][te]=(muM['Ridge'][te]+muM['XGBoost'][te])/2
+    muT['Ridge'][te]=c.predict(G[te]);muT['XGBoost'][te]=d.predict(G[te]);muT['Avg'][te]=(muT['Ridge'][te]+muT['XGBoost'][te])/2
+    sdM[s]=float(np.std(MAR[tr]-(a.predict(G[tr])+b.predict(G[tr]))/2));sdT[s]=float(np.std(TTL[tr]-(c.predict(G[tr])+d.predict(G[tr]))/2))
+    tro=tr&hasO&(sn>=2023)
+    if s>=2024 and tro.sum()>500:
+        # blend: regress actual on market line + model
+        Zm=np.c_[mkMar,muM['Avg']];Zt=np.c_[mkTot,muT['Avg']]
+        lm=LinearRegression().fit(Zm[tro],MAR[tro]);lt=LinearRegression().fit(Zt[tro],TTL[tro])
+        tb=te&hasO;bM[tb]=lm.predict(Zm[tb]);bT[tb]=lt.predict(Zt[tb]);sdBM[s]=float(np.std(MAR[tro]-lm.predict(Zm[tro])));sdBT[s]=float(np.std(TTL[tro]-lt.predict(Zt[tro])))
+        Zp=np.c_[lg_(mkH),lg_(np.clip(Pf['Features-LR'],.01,.99))];bP[tb]=LogisticRegression(max_iter=1000).fit(Zp[tro],(MAR[tro]>0).astype(int)).predict_proba(Zp[tb])[:,1]
+        if s==2024: print('blend coefs',lm.coef_,lm.intercept_,lt.coef_,lt.intercept_)
+print('sd',sdM,sdT)
+def C(k,mu,sd): return snorm.cdf((k+.5-mu)/sd)
+def cover(mu,sd,x):
+    """P(V>x) win,push,loss for integer-valued V~N(mu,sd)"""
+    x=np.asarray(x,float);pw=1-C(np.floor(x),mu,sd);isint=np.abs(x-np.round(x))<1e-9;pp=np.where(isint,C(x,mu,sd)-C(x-1,mu,sd),0.);return pw,pp,1-pw-pp
+sdv=lambda dct:np.array([dct.get(s,np.nan) for s in sn])
+m_ev=hasO&np.isin(sn,ev_s)
+def prof(win_mask_gt,win_mask_lt,o_a,o_b):
+    return np.where(win_mask_gt,o_a-1,np.where(win_mask_lt,-1.,0.)),np.where(win_mask_lt,o_b-1,np.where(win_mask_gt,-1.,0.))
+NBT={'ml':[],'spread':[],'total':[]}
+# ML
+oneG=lambda p:(p>.5)
+Yml=(MAR>0).astype(int);sel_=m_ev
+cand={'Market':mkH,'Elo (raw)':Pf['Elo (raw)'],'Elo-LR':Pf['Elo-LR'],'Features-LR':Pf['Features-LR'],'XGBoost':Pf['XGBoost'],'Margin-Ridge':snorm.cdf((muM['Avg']+.5)/sdv(sdM)) if False else snorm.cdf(muM['Ridge']/sdv(sdM)),'Blend':bP}
+for k,p in cand.items():
+    m=sel_&~np.isnan(p);pp=p[m];r=dict(model=k,n=int(m.sum()),acc=float(np.mean((pp>.5)==Yml[m])),logloss=float(lln(pp,Yml[m])))
+    if k!='Market':
+        pa=profH_=np.where(Yml[m]==1,AR['hml'][m]-1,-1.);pb=np.where(Yml[m]==0,AR['aml'][m]-1,-1.)
+        r['bets']=sim(pp,0*pp,1-pp,AR['hml'][m],AR['aml'][m],pa,pb)
+    else: r['bets']=[]
+    NBT['ml'].append(r)
+# spread
+for k,mu,sdd in [('Market',mkMar,None),('Ridge',muM['Ridge'],sdM),('XGBoost',muM['XGBoost'],sdM),('Avg',muM['Avg'],sdM),('Blend',bM,sdBM)]:
+    m=m_ev&~np.isnan(mu);h=AR['hline'][m];d=MAR[m]+h;nz=d!=0
+    r=dict(model=k,n=int(m.sum()),mae=float(np.mean(np.abs(MAR[m]-mu[m]))))
+    if sdd is None: r['acc']=float('nan');r['bets']=[]
+    else:
+        sd_=sdv(sdd)[m];pw,pp,pl=cover(mu[m],sd_,-h);r['acc']=float(np.mean(((pw>pl)[nz])==(d[nz]>0)))
+        pa,pb=prof(d>0,d<0,AR['hsp'][m],AR['asp'][m]);r['bets']=sim(pw,pp,pl,AR['hsp'][m],AR['asp'][m],pa,pb)
+    NBT['spread'].append(r)
+for k,mu,sdd in [('Market',mkTot,None),('Ridge',muT['Ridge'],sdT),('XGBoost',muT['XGBoost'],sdT),('Avg',muT['Avg'],sdT),('Blend',bT,sdBT)]:
+    m=m_ev&~np.isnan(mu);L=AR['total'][m];d=TTL[m]-L;nz=d!=0
+    r=dict(model=k,n=int(m.sum()),mae=float(np.mean(np.abs(TTL[m]-mu[m]))))
+    if sdd is None: r['acc']=float('nan');r['bets']=[]
+    else:
+        sd_=sdv(sdd)[m];pw,pp,pl=cover(mu[m],sd_,L);r['acc']=float(np.mean(((pw>pl)[nz])==(d[nz]>0)))
+        pa,pb=prof(d>0,d<0,AR['over'][m],AR['under'][m]);r['bets']=sim(pw,pp,pl,AR['over'][m],AR['under'][m],pa,pb)
+    NBT['total'].append(r)
+for mk_,rows in NBT.items():
+    print('NBA',mk_)
+    for r in rows: print(r['model'],r['n'],{k:round(v,4) for k,v in r.items() if k in('acc','logloss','mae')},[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']])
+BT=dict(football=FBT,nba=NBT)
+import pickle
+# ---- final NBA models
+fA,fB,fC,fD=fitreg(np.ones(len(NP),bool))
+sd_fm=float(np.std(MAR-(fA.predict(G)+fB.predict(G))/2));sd_ft=float(np.std(TTL-(fC.predict(G)+fD.predict(G))/2))
+muMa=(fA.predict(G)+fB.predict(G))/2;muTa=(fC.predict(G)+fD.predict(G))/2
+ho=hasO&(sn>=2023)
+lmF=LinearRegression().fit(np.c_[mkMar,muMa][ho],MAR[ho]);ltF=LinearRegression().fit(np.c_[mkTot,muTa][ho],TTL[ho])
+sdBMf=float(np.std(MAR[ho]-lmF.predict(np.c_[mkMar,muMa][ho])));sdBTf=float(np.std(TTL[ho]-ltF.predict(np.c_[mkTot,muTa][ho])))
+Zp=np.c_[lg_(mkH),lg_(np.clip(Pf['Features-LR'],.01,.99))]
+# Features-LR in-sample for training blend uses OOS preds only where available
+okp=ho&~np.isnan(Pf['Features-LR']);lpF=LogisticRegression(max_iter=1000).fit(Zp[okp],Yml[okp])
+print('final sd',sd_fm,sd_ft,sdBMf,sdBTf)
+exec(open('markets_live.py').read())
