@@ -572,5 +572,539 @@
    }
   },
   "arena_asof": "2026-12-09 15:14 HKT"
+ },
+ "football|2026-12-09T19:45:00Z|Derby|Bristol City": {
+  "summary": "打比郡中場主力 David Ozoh 傷缺，但近 5 場錄得 1 勝 2 和 2 負，表現略優於近 6 場不勝兼防線主力 Noah Eile 和 Luke McNally 傷缺的布里斯托城。兩隊近期入球能力均偏疲弱，加上雙方主帥均面臨下台壓力，盤口走勢傾向小球與勢均力敵的膠着局面。",
+  "risk": "兩隊同處聯賽下游且求分心切，若早段出現失誤失球可能迫使落後一方盲目搶攻，打亂小分格局。",
+  "src": [
+   {
+    "t": "newsnow.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnPQAMNipqdUcIJM79RtSX-T_NXXwl4S7Nc5GPsKrJK0GQlSx-wFabLzFRMnY6EEdpo38rsBKYO1PdF-1MjwhjBUbtPPBBfwkzCkWWtr_LOFaQOxjR-wZk3tc1pwbH5eAIDTI9b-Y="
+   },
+   {
+    "t": "yardbarker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFO41oXKNJ5WV0Xts2pHKyDS-9xyIrFXpY3jj8sKv3qTz3M6he1ipVvmzfM4PVHJaj_FfMBDOoTFBGVexGqK55zMBkHIEYUQLR3DOx8Tq6IQwmAWOfRNvgyhU-DjFpcZPFBcQMzAFU6hWmpcP9MQie-MdAlWiQIBIraK36nvkE2lqFTT8C6cHOg6yJPr-YvwYRJUO3fgHDlef8ArMAOfY_kFfp0Ss8-ar4YhWEsW4lkwoVZRIlf3sfDvQ="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnBEIEqdRArZ2v1EwJ_2f79afKFPd0vkOukrKouW38Gyf9qaBRr2e3sY5buO7DcD2xekpS7P1aM749DzHqDHKv-P_cehYIr4r2YXPy58x-CEKF1dE9zacXcrWaU151B_gh7B4A8d2gMqkP932JAs5C1MpjxrU38HKjZFTcZOirLCqPVhBnOmh-NeLwhCKxaCv2puRvuyIMYST9Aw_4C3mBkhKwEdZhmCBYun0BwWD5vy9CWlaephOYBoFrIM7aoPisfaPgEUbdMQgHE0ae"
+   },
+   {
+    "t": "livegoals.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy4mJ_AZCdjzVTV5lV5GkDtlYWv_idpIkBxj24yCXbZSss7nFrHSUizkcJ3uXJRVWW3Fk7O7qM_zuUauPjiuYeCeAatKKb5RdXw2nacXgokc_V7fEKnyg14qK8NpNlcUvAQZNdvzJLtPmc3SLNRDI-SFCc7R9ezxa_xBxsTZZ7jA=="
+   }
+  ],
+  "p3": [
+   0.37,
+   0.3,
+   0.33
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-09 19:55 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "布里斯托城近期 6 場不勝兼近 5 場輸足 4 場，且後防有 Eile 及 McNally 兩名主力傷缺，作客欠缺反彈說服力。",
+   "m": "勝負",
+   "o": 2.7,
+   "ev": -0.0555,
+   "ps": 0.3498
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.44
+  },
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.36,
+     0.29,
+     0.35
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "客勝融合模型機率約 35%，與莊家隱含機率約 35% 接近，未見明確低估。Bristol City 近 5 場未勝，但 Derby 亦有多名傷兵，現有資料不足以支持冷門方向。",
+     "m": "勝負",
+     "o": 2.7,
+     "ev": -0.0555,
+     "ps": 0.3498
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    }
+   },
+   "Grok": {
+    "p3": [
+     0.365,
+     0.285,
+     0.35
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "多數莊客勝約2.63–2.75，去水後略低於融合35%，但布城6場不勝、打比郡亦包尾且中場傷兵，冷門未被明顯低估。",
+     "m": "勝負",
+     "o": 2.7,
+     "ev": -0.0555,
+     "ps": 0.3498
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    }
+   },
+   "DeepSeek": {
+    "p3": [
+     0.365,
+     0.285,
+     0.35
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "客勝賠率約2.7，融合模型35.0%與莊家隱含35.2%幾乎持平；布里斯托城狀態差，但打比郡傷兵多，未見客勝被低估的具體證據。",
+     "m": "勝負",
+     "o": 2.7,
+     "ev": -0.0555,
+     "ps": 0.3498
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    }
+   }
+  },
+  "arena_asof": "2026-12-09 19:55 HKT"
+ },
+ "football|2026-12-09T19:45:00Z|Lincoln|Stoke": {
+  "summary": "林肯城目前聯賽排名第 21 位，上輪以 2:3 不敵卡迪夫城，後防主力達歷華更因十字韌帶重傷缺陣，防線存有隱憂。史篤城暫無通報傷停，近期排在聯賽第 4 位且上輪 1:0 小勝 QPR 延續穩定表現。雖然盤口給予客隊 -0.5 處於較高水，但林肯城實力與狀態劣勢明顯，客隊仍佔較大勝算。",
+  "risk": "英冠作客球隊勝率普遍受賽程考驗，且史篤城近期偏向一球小勝，慎防悶和風險。",
+  "src": [
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL2M6l0qSCyTkYLD90oxr9hD2XmzOcflygkNW1Ihm0v4FBUduWRW1h-TUJWPWqwlRM1FhkvbXwopAASyzZt-ULPnmvYVYHgmLkbbo-kXfM8JLUerUATi66UAXevPcHEdY_vSFYBJgr-se00n2WD8oCgciDsaG66eK-KHWTQxRu8WByx2wpe_Kly0OMIbrIwioZ0S56OgUgPodMPrF2K8s="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW91r85Qp9q2gWkCL6exYpId9UFnn9v77Ne8pa3nsHIiSnKT5Ma0N_1wwm_-691Ar3AabkDwttchc400ksPHrA5rWu3uahH3qSoA8NwoAnKurVg-5Dt2F4DjXw2N5yvVMTTrSSNvjd6oD4sqYpHQmAa3HhjJfoj7ZnMvI="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzgB1QQEjrbDwTdKAS_Lq-52rlX-e8CgHrHdyjrZvG1qZ98kt6Kx9kOd6VEOVbXIxP2Biv6sq7dRr_08mobAvn0BdElcoORnbIGNcwbe83X7wYzgSrKrgxrGIlywK-XDSLWRSUHMoDNsDtJMlZENp7wv_EdRo_BcXu1zvJU7RBouFv-RIoaLC8DYNGGpodl3X45Suejhto3kASb0YCNMrdhw=="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1Q3Tm9sU8vFewhMMZacWRYZcIy34nQz7rlLO5fGbtGZM_eCYkp2ElBfIEJnYGDvhZKD9rcSTnujM9ig1LGsBX6_nxmMNwv1IJbSbEn52QPCDQJONK_nY0piSrMTC55iol3Snq7-EHoWZdfCCnVlafjx_bVQFJrymwJs-NCQag1ejFtGmTKBChu9O7bnoBOxamY8CqhX8JHysCzKr-njCP"
+   }
+  ],
+  "p3": [
+   0.3,
+   0.29,
+   0.41
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-09 20:02 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "林肯城後防大將達歷華長休，球隊近況不濟且深陷下游，面對前四球隊難有反彈說服力。",
+   "m": "勝負",
+   "o": 3.25,
+   "ev": 0.0097,
+   "ps": 0.3107
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.45
+  },
+  "arena": {
+   "Claude": {
+    "p3": [
+     0.28,
+     0.29,
+     0.43
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "中"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "林肯城排第21位狀態差，模型預期僅0.83球，面對第4位史篤城無明顯優勢支持主勝冷門。",
+     "m": "勝負",
+     "o": 3.25,
+     "ev": 0.0097,
+     "ps": 0.3107
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.44
+    }
+   },
+   "GPT": {
+    "p3": [
+     0.302,
+     0.291,
+     0.407
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "主勝估計機率30.2%，以DraftKings的3.25計仍低於30.8%的收支平衡門檻。Betfair交易所3.4對應約29.4%門檻，雖有輕微帳面優勢，但未計佣金，而且缺乏可核實陣容消息支持。",
+     "m": "勝負",
+     "o": 3.25,
+     "ev": 0.0097,
+     "ps": 0.3107
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.453
+    }
+   },
+   "Grok": {
+    "p3": [
+     0.292,
+     0.291,
+     0.417
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "融合模型只較莊家隱含高約1.8個百分點，但林肯缺達歷華且排名遠遜史篤城，不足以確認冷門被低估。",
+     "m": "勝負",
+     "o": 3.25,
+     "ev": 0.0097,
+     "ps": 0.3107
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    }
+   },
+   "DeepSeek": {
+    "p3": [
+     0.302,
+     0.292,
+     0.406
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主勝模型31.1%僅略高於隱含29.3%，但林肯城排名低、後防有長傷，讓球盤亦未見明顯低估。",
+     "m": "勝負",
+     "o": 3.25,
+     "ev": 0.0097,
+     "ps": 0.3107
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.458
+    }
+   }
+  },
+  "arena_asof": "2026-12-09 20:02 HKT"
+ },
+ "football|2026-12-09T19:45:00Z|Preston|Portsmouth": {
+  "summary": "樸茨茅夫正面臨嚴重傷兵潮，多達 13 人缺陣且中堅僅剩一人可用，近兩場聯賽更全敗兼一球不入。普雷斯頓雖有前鋒 Callum Lang 受傷，但有 Stanley Mills 復出，近況相對穩定。盤口過度偏向作客殘陣的樸茨茅夫，主隊受讓或直接取冷門主勝具備防守反彈價值。",
+  "risk": "普雷斯頓前鋒 Callum Lang 缺陣可能削弱鋒線攻力，導致賽事偏向和局悶戰。",
+  "src": [
+   {
+    "t": "reddit.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8ER8stx3ePWMz1PHEEF8CMdrOOFZywYCgYoIoiHTJqyv-X3fA-SI6N2wvCrrT4Y_41TrqzAztl4obLfHui6dSvSabuabj87eWVLoYna3ZHsOkhi5WXaHh3wieNvhOhANxes7D8jyCyE3Op1iVwNwrqHbTegpTL2mxxGkqE8i5jJ6-oUvXIvenbBKxEtntJr7WUOEBl62LFTLKMVTGYSE="
+   },
+   {
+    "t": "fa-cupfinals.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPtDZ_YxuVQ8Enm8CNpi4QuJs4JgvAQhEUD0sQlDYSxcb-NWK5WcfQ2GLXeDZXb8xYmHhDEhJdaW1yTxotxpZvK1O43fI98jo1JhAzhAuT45-963H0kVZcdCT3Jh0QTjBi_HSroSThWt84UknDf_youozi46qwedHSId9_4E1Z3noD54Gc4gJSpgu2eg=="
+   },
+   {
+    "t": "thescore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNqK-Nd5YqEmD8oIQXWa59E4eIzRxQ83iY536_tBRJX2j4yz7W2bIWEKqi6BxnuILcmPacaW5dUrWOdUWS3I-zfa-ggKTVLC2UCbfYE-wwr6mXRx4sloLAoy4Sl9oJmO_MNFgDki3f6W4="
+   }
+  ],
+  "p3": [
+   0.34,
+   0.3,
+   0.36
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "主",
+    "conf": "中"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-09 20:09 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "值博",
+   "why": "客隊樸茨茅夫 13 人缺陣且防線真空，近況兩連敗零入球，普雷斯頓主場受讓及近 3 倍主勝賠率被明顯低估。",
+   "m": "勝負",
+   "o": 2.85,
+   "ev": -0.1363,
+   "ps": 0.303
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.44
+  },
+  "arena": {
+   "Claude": {
+    "p3": [
+     0.37,
+     0.27,
+     0.36
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "中"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "樸茨茅夫13人缺陣僅剩1健康中堅且聯賽2連敗零入球，普雷斯頓主場近5場不敗，主勝賠率2.85被低估",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.1363,
+     "ps": 0.303
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.42
+    }
+   },
+   "GPT": {
+    "p3": [
+     0.353,
+     0.289,
+     0.358
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "主勝賠率 2.85，模型原估 30.3%；考慮樸茨茅夫防線嚴重缺人及近況後上調至 35.3%，但仍不足以確認有穩健價值。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.1363,
+     "ps": 0.303
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    }
+   },
+   "DeepSeek": {
+    "p3": [
+     0.35,
+     0.3,
+     0.35
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "中"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "客隊殘陣利好主隊，但主隊亦有前鋒傷兵且攻擊力一般；模型原本看好客勝，資訊互相矛盾，值博與否不確定。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.1363,
+     "ps": 0.303
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    }
+   }
+  },
+  "arena_asof": "2026-12-09 20:09 HKT"
+ },
+ "football|2026-12-09T20:00:00Z|Andorra|Mallorca": {
+  "summary": "安道爾正選門將奧禾奴停賽，後防存在隱憂，但上輪小勝奧維多重回勝軌；馬略卡近5場保持不敗但和局偏多，中前場亦有莫蘭尼斯等傷兵。各家莊家對勝負傾向分歧極大，盤口支撐力薄弱，入球預期偏低。",
+  "risk": "安道爾正選門將停賽恐導致防線不穩，且各大莊家對讓球方取向嚴重分歧。",
+  "src": [
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbf8vB-QHkJ79BPuxzZQEAemAfs4wqWigmwKbXlSLsI0TJOTKqE4jYgm1jGhKwtK2cSfxXHZ3yUpiut9n_2Ow7Orp03r2j-wz3Cc07jrE-LyEAEOdr83C60Vc1ZZaaT50ZLsG-oiuBG6OZpMvVPZgZMyjWYg=="
+   },
+   {
+    "t": "oddalerts.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhV0hm_TA4eakPkIv8pjlGZzxPF4_jzy0RWnDFwTVNsUZ935Y7gdVuoKuro0AU_vG7-7a8RiUatrGqp7kGeWrrO40zuEwzCCOoUgY_AdedEPq2U4H9armWXGi8XMI1DgXU4MMNO4KZUw2C96naSPc7u5XEYVVQLL1cZQGg"
+   },
+   {
+    "t": "oddspedia.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-uwBQzMFtiGyoVVwwzHVluPjoTR8J4_u6lbafRTqhIeeNLaO1tkl2JqkmrCZbHsbAyMJfOmR8zVgBOg-4xfitNXlZgBxqg4FUn_68eJesmnUZk3HMelSpaV2nPudPK37jbXcYDx4DlhMA2Ursai2p"
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNwYw4M3tyHPOLyOVTJF9O1DDupio2AV7z8C5OG4SN2OpoiLZQqQRkZqGnVz6pPilf5zTQLmS3vUdrhvAvKxhNUKM4fYkm417--CGCYfNP21zbx2XTqpgTna9fvKmp2irczNNq0sRCBA1YmqanQ62oC3szz9fqjU_LqqbsGh0EefGpV-fx_EGYqzX-kNGlAADMfZ95mI65Kso-y60oQCerRH8UhA=="
+   }
+  ],
+  "p3": [
+   0.36,
+   0.31,
+   0.33
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-09 20:14 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "融合模型雖看好主勝（38.4%），且部分莊家給予2.75高賠，但安道爾主力門將停賽削弱防守穩定度，分歧過大不宜冒險。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": 0.0553,
+   "ps": 0.3837
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.45
+  },
+  "arena": {
+   "Claude": {
+    "p3": [
+     0.36,
+     0.29,
+     0.35
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "融合模型（38.4%）高過 DraftKings 隱含勝率（34.4%），但 Owono 停賽應令主隊勝率下調，而且 Bet365 等多間莊家主勝只開 2.35，未見明確值博空間。",
+     "m": "勝負",
+     "o": 2.75,
+     "ev": 0.0553,
+     "ps": 0.3837
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.47
+    }
+   },
+   "GPT": {
+    "p3": [
+     0.384,
+     0.295,
+     0.321
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "主勝賠率高於 2.5，融合模型給主勝 38.4%，高於莊家隱含的 34.4%；但安道爾近 5 場輸了 3 場，且缺少停賽門將，現有資料不足以確認其餘主力缺陣影響或支持明確值博判斷。",
+     "m": "勝負",
+     "o": 2.75,
+     "ev": 0.0553,
+     "ps": 0.3837
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.479
+    }
+   },
+   "Grok": {
+    "p3": [
+     0.36,
+     0.3,
+     0.34
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "融合主勝38.4%高過DraftKings隱含34.4%，但安道爾正選門將停賽，而Bet365等已把主勝開短至2.35，冷門是否值博並不一致。",
+     "m": "勝負",
+     "o": 2.75,
+     "ev": 0.0553,
+     "ps": 0.3837
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    }
+   },
+   "DeepSeek": {
+    "p3": [
+     0.38,
+     0.295,
+     0.325
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "模型主勝 38.4% 略高於 DraftKings 隱含 34.4%，但安道爾正選門將停賽、另有傷兵，且莊家盤口分歧大，未算明確值博。",
+     "m": "勝負",
+     "o": 2.75,
+     "ev": 0.0553,
+     "ps": 0.3837
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    }
+   }
+  },
+  "arena_asof": "2026-12-09 20:14 HKT"
  }
 }
