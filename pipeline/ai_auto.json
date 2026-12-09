@@ -277,105 +277,6 @@
    "over": 0.475
   }
  },
- "football|2026-12-09T19:00:00Z|Catanzaro|Virtus Entella": {
-  "summary": "未有提供具體傷兵或缺陣資料；主隊預期入球 1.9 明顯高於客隊 1.03。融合模型相對莊家隱含勝率，主勝被高估約 4.4 個百分點，客勝被低估約 3.1 個百分點；讓球與大小盤口分歧不大。",
-  "risk": "欠缺傷兵與缺陣資料，冷門判斷僅依賴賠率及模型；主隊預期入球明顯佔優，客勝波動偏高。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": [
-   0.441,
-   0.294,
-   0.265
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-09 12:05 HKT",
-  "by": "deepseek-v4-pro（無上網，只用系統數據）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "融合模型客勝 28.1% 高於莊家隱含 25.0%，但各莊家客勝賠率介乎約 3.2 至 3.8，分歧大，未構成穩定值博。"
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.468
-  }
- },
- "football|2026-12-09T20:00:00Z|Southampton|Burnley": {
-  "summary": "系統資料未提供ESPN傷兵報告，無法核實缺陣影響；模型預期入球主2.19對客0.98，主隊明顯佔優。主勝賠率約1.61，莊家隱含59.3%略高於融合模型57.6%，熱門未見低估。大小盤DraftKings開3.5，Bet365/Betfair開2.5，盤口不一致；按3.5線模型與莊家均稍傾小。冷門的客勝與和，模型與莊家差距均小，未見明顯值博。",
-  "risk": "資料未提供傷兵，大小盤口不同莊家不一致，若參與讓球或大小有額外不確定性。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": [
-   0.585,
-   0.222,
-   0.193
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-09 12:06 HKT",
-  "by": "deepseek-v4-pro（無上網，只用系統數據）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "客勝賠率5.0，莊家隱含19.1%與融合模型19.5%基本一致；和亦只差約1.2個百分點，冷門未見明顯低估。"
-  },
-  "ou": {
-   "line": 3.5,
-   "over": 0.397
-  }
- },
- "football|2026-12-09T20:00:00Z|Castellon|Eibar": {
-  "summary": "未有提供可查證的具體傷兵名單，未能評估缺陣影響。融合模型主勝59.6%與讓球主-0.5盤口約59.1%接近；大2.5模型61.0%高於DraftKings約52.5%，但Bet365與Betfair大球盤反映約60-62%，莊家分歧明顯。客勝冷門未見明顯低估。",
-  "risk": "大小盤莊家分歧大，若跟隨DraftKings則大分優勢不明確；且缺少傷兵資訊增加不確定性。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": [
-   0.596,
-   0.228,
-   0.176
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-09 12:08 HKT",
-  "by": "deepseek-v4-pro（無上網，只用系統數據）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "融合模型客勝17.7%與DraftKings隱含約18.0%相若，部分莊家客勝賠率更短，冷門未見被低估。"
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.6
-  }
- },
  "football|2026-12-09T18:00:00Z|Verona|Avellino": {
   "summary": "Verona 近 5 場僅得 1 勝但前鋒 Mosquera 狀態火熱，上輪聯賽梅開二度；客隊 Avellino 位列聯賽前列，近況穩定但客戰面臨考驗。盤口開出主讓半球至半一，融合模型主勝率（56.5%）略高於莊家隱含勝率，惟預期入球客隊稍高顯示防守或有隱憂。",
   "risk": "雙方預期入球極為接近（主 1.34 對 客 1.36），Verona 近期和局偏多，防守失球可能導致失分。",
@@ -1106,5 +1007,393 @@
    }
   },
   "arena_asof": "2026-12-09 20:14 HKT"
+ },
+ "football|2026-12-09T19:00:00Z|Catanzaro|Virtus Entella": {
+  "summary": "Catanzaro 近期處於 4 場不敗走勢，且主力前鋒 Iemmello 預計復任首發，縱有 Pafundi 等傷缺，戰力依然較完整。客隊 Virtus Entella 雖於上仗逼和 Empoli，但近兩個月作客顆粒無收，客戰火力嚴重匱乏。盤口開出主讓 0.5 球，在基本面與入球預期支持下，主隊稍佔上風但下盤防守韌性亦不可忽視。",
+  "risk": "護級保分戰雙方踢法可能極為保守，若 Catanzaro 輪換導致進攻受阻，容易悶和失分。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA0SXZ23Zk4XxNDk-ltCKRHR8aQ8i8mmHrnOO11XKuEF3P0BhSI21QcIhCEawHrSqf5iDOa-Ne9of7fTL3Yoyx9q_YZ3_U7vZFI_HgwtH1X0WcbUT9VL_Od2jBioTRMRWTxnmkxKGsyBUNO1bx2V-orRjvzsak9Pr3hwbOJeP1ZwXxEC7ksCRR1uL_XalBLzoZugXEmCM5nA=="
+   },
+   {
+    "t": "uscatanzaro.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF24tCGqFA1EUrp_tdMFRyzHb3LRZ9SQgd8sD26bKOmgyGFLzvVjZcVmqxDoMOC2t1O0RMFk0TxhYrR2TVLxmsBi51Wkesj2VTGH0FcBD0DN644uQpLRQWS4jRFDMTvlFx-FwY1aMA7Y-GJVDJa-Z7VgEgEq7N9iMjkMsteNyRkUxWykxeUxDkix5CsSDpSLCQao343KzDLQJzopJUxHRdEgqsRJgkfeLUYoGm5"
+   },
+   {
+    "t": "uscatanzaro.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrMhhVCAb55WTIrMSJzQWRFas1GLR0xFLr3fsnylbBhH3FESBClUf2jr8JILKf5h30RtPMv4Re06v3NjLgRuFNgmEWT47twLMUqx1vtZ7sJQT_ts7NHyAZNgQRbyq5kB2-uLbYo3RxMso9QUgjTq2gO1K1kU26YZ4C45-Iv8O2reo="
+   },
+   {
+    "t": "uscatanzaro.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwNVCqjriutdkbel2Z967zHrrMkU6k-uRG3EcaAmT5VQYK-WD3ZV-O082KmfiPivSD542zCjnC_ufXVE_Tg6W0dACdVbLs2R2qWNAohLKSM-dX5i3WdEO-AqlyRZUGM05FErk7OvPiRv49fYK9-n5XfotR2umJIT9bpmn2IZW0EiY="
+   }
+  ],
+  "p3": [
+   0.44,
+   0.3,
+   0.26
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低至中"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-09 21:48 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Virtus Entella 近兩個月作客完全沒有入球，作客全取三分的進攻威脅嚴重不足。",
+   "m": "勝負",
+   "o": 3.65,
+   "ev": 0.0246,
+   "ps": 0.2807
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.45
+  },
+  "lp": 1,
+  "arena": {
+   "Claude": {
+    "p3": [
+     0.44,
+     0.29,
+     0.27
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "Entella 近兩月作客零入球，預期僅 1.03 球，護級戰下缺乏火力支撐冷門；賠率 3.4-3.7 未有明顯錯價空間",
+     "m": "勝負",
+     "o": 3.65,
+     "ev": 0.0246,
+     "ps": 0.2807
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.44
+    }
+   },
+   "GPT": {
+    "p3": [
+     0.42,
+     0.3,
+     0.28
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "融合模型客勝機率高於所列莊家隱含機率約 2.2 個百分點，且交易所客勝賠率高於多數莊家；但 Entella 近況資料不完整，Catanzaro 近況較佳，優勢不足以確認值博。",
+     "m": "勝負",
+     "o": 3.65,
+     "ev": 0.0246,
+     "ps": 0.2807
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.461
+    }
+   },
+   "Grok": {
+    "p3": [
+     0.43,
+     0.32,
+     0.25
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "恩特拉近兩個月作客零入球，上仗僅逼和恩波利；主隊雖有三名傷缺且模型客勝略高於莊家，仍不足以扭轉作客攻擊乏力。",
+     "m": "勝負",
+     "o": 3.65,
+     "ev": 0.0246,
+     "ps": 0.2807
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    }
+   }
+  },
+  "arena_asof": "2026-12-09 21:48 HKT"
+ },
+ "football|2026-12-09T20:00:00Z|Southampton|Burnley": {
+  "summary": "修咸頓雖有文寧停賽及唐斯缺陣，但今季聯賽主場錄得8勝1和的極強勢戰績，進攻火力充足。般尼近10場僅得1勝且深陷降班區，陣中亦有保查及美積伯利等多名主力受傷，作客難以招架。盤口與數據模型均明確看好主隊反彈並預期出現較多入球。",
+  "risk": "修咸頓剛仗作客以1:4慘敗，防守現隱憂，且般尼今季僅有的聯賽勝仗皆來自作客。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDKM-igNsFjnkBpXd1bBfjIFkHvzsrj2iGdXzliG-hdn5GYiOtfi8TvsNr8TTCcmewVIJbGlOt1UtsuV-YWwvdjQNfq2eNoS0qZbWrsNBadSyZT75J_1LWGHa0eiGl-hKVBc7RhjvxgeqcgSBOOtDRibhnaj1q6OEPHjpR07pjSvcQS5xjBCdfJPc9SrZojign5lsQrB9ZfIi1nhOUwoALgzjWaJwqa7QNW3R6IW_QNT8="
+   },
+   {
+    "t": "footybets.io",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHie1mD0BJSUkv1gPLH9Mk5Vl8yx45OLF5IWV0xj7xRXpNgsW1hjg7fxaFgqbfVjVCuAuQ3SwVs9IqdNjBAJGeZH8STGC5QB0n7MJdcvVGOKm_EKs6p417IlzjdQRm0yfzkDBWJwSXBvjzn6csy1mfn7lGvl5KaaX2SUHmXZYCzo3C5"
+   },
+   {
+    "t": "tipskick.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7wk8YIWfM0Ws3jSg2jiNo1svEhWl1aY5u39OtiSFkn5pFX9RG4uFHJnU6lCT1KTIyiPjKBNGDmk_6gFkcEmPFpvyDLjZDDxpTAxSoTUlAJAXvofeFPa9dZKH1UpySOeFHW38iqy5XVgBMC-OjtRXWADpaoQG327dlZX8w9FlngBj-"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWsxukcjVkQQAwjRRdMVxvL2kAtazxiXkVlvqWhM6nL2B53vVCfmM4uIDpqoHTfo0fO-kVmTyHwlX3AxXoHJDqMi2_k-msW7P3rZ5yL62h42uG0MDNr9QZSr4UgzmKTi13ppWW_mdwVzvaTaNZN8bgQ-JokrZ3kcwD1nQlvWc0QoSVHdd37FplfRwpIt85-ilGXpW4wocPfdYMyZorLnWg7TEhnYBm8_O80oTBfgQ3DKI="
+   }
+  ],
+  "p3": [
+   0.585,
+   0.225,
+   0.19
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低至中"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-09 21:51 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "般尼近況低迷且傷兵滿營，面對主場勝率極高的修咸頓，爆冷勝率未被顯著低估，賠率缺乏足夠值博空間。",
+   "m": "勝負",
+   "o": 5.0,
+   "ev": -0.0238,
+   "ps": 0.1952
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.64
+  },
+  "lp": 1,
+  "arena": {
+   "Claude": {
+    "p3": [
+     0.58,
+     0.23,
+     0.19
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "中"
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低至中"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "般尼今季僅有2場聯賽勝仗均在客場，但人腳不整加上修咸頓主場8勝1和，客勝賠率5.0雖吸引但支持不足",
+     "m": "勝負",
+     "o": 5.0,
+     "ev": -0.0238,
+     "ps": 0.1952
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.63
+    }
+   },
+   "GPT": {
+    "p3": [
+     0.576,
+     0.229,
+     0.195
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝模型機率19.5%，與莊家隱含19.1%接近，未見明確低估；般尼近況及排名亦不支持調高其勝算。",
+     "m": "勝負",
+     "o": 5.0,
+     "ev": -0.0238,
+     "ps": 0.1952
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.644
+    }
+   },
+   "Grok": {
+    "p3": [
+     0.578,
+     0.227,
+     0.195
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "般尼傷兵多、近況差且排第22，修咸頓主場極強；雖今季兩勝都在客場，仍不足以認為客勝被低估。",
+     "m": "勝負",
+     "o": 5.0,
+     "ev": -0.0238,
+     "ps": 0.1952
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.644
+    }
+   }
+  },
+  "arena_asof": "2026-12-09 21:51 HKT"
+ },
+ "football|2026-12-09T20:00:00Z|Castellon|Eibar": {
+  "summary": "卡斯迪隆主場表現穩健，近 5 場取得 2 勝 2 和 1 負，雖有 Matias Orozco 停賽及後防部分傷兵，但整體戰力完整；伊巴近期陷入 4 場不勝低潮，且有多名傷兵缺陣。盤口深開主讓半球低水，市場與模型皆高度看好卡斯迪隆主勝。",
+  "risk": "卡斯迪隆防線有 Orozco 停賽及數名傷兵，若防守出現漏洞可能被客隊偷襲得手導致失分。",
+  "src": [
+   {
+    "t": "flashscore.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbydg2Q3isZYIueuHFJhKixMIUYRTq3n7WlIGHxIBYS75fPEjbHz6HczjA39901N3alA9DH_v2qlDbkbe2wxpXr6x9sxhPTzzJJXJWXDfS_xCrgUgOP-trI7xEoLRA4MeIePoCCB94WBkhhWCMkpMHW7MgcHt_AaGCcVhOyTiZz5yWSQ=="
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJA2iwUgoXzM2Rns-lMC8hzXJlCnOoFEOcM9tq4deyMPmWM_UO_jfKrU4KNt4ZsGsLzJt0eVzF3F8PWlNfvrI-pR_wyHbGkouRIytzMCCcOEFwwcVqQ6X5od7OmoioIhZE1nHT-QUbjRVXnQPN"
+   },
+   {
+    "t": "castellonplaza.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwRP3Ptwown8SoxENUvASHpRWa9Sw1DV7vgnmrGNhSzZI9jf0uX6eDS-aj_YEAgTfSoSvy3SD4R8ESvfEquoR3WuWDAIZMM188Ol4w-vwcRQRsq1gkZInhlf8U_limwyTJ6wU6_71cKeCIWv8idD-xNp54m72iNtLNa-EvKYJBJUeu5BY4QeTt3MHs_u5uYnK29fEEPi4O_YnQsOEjZH8sc5ox"
+   },
+   {
+    "t": "as.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTTEFY1n-NBTPSYuN709sUh2i37eESq314ScMi_082jvyPR-FGIrNSW4cYJ7kTxuA_8riqZOjx-i3bkdbcJDT67_w8L7Rpyn195NY9OsO-_eNNlvseQKCb32zJ3x-x_eeTNeSKAmKzj3Q6eRzvweVHH_xyiag2DpZxJmvPBhywHo6z7FLQkhJjcA=="
+   }
+  ],
+  "p3": [
+   0.6,
+   0.23,
+   0.17
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-09 21:53 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "伊巴近期 4 場不勝狀態低迷兼受傷患困擾，面對主場強勢的卡斯迪隆難有偷雞空間，即使賠率達 5.5 亦缺乏數據支持。",
+   "m": "勝負",
+   "o": 5.5,
+   "ev": -0.0283,
+   "ps": 0.1767
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  },
+  "lp": 1,
+  "arena": {
+   "Claude": {
+    "p3": [
+     0.59,
+     0.23,
+     0.18
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "5.5 倍賠率要約 18.2% 勝率先打和，而估計只得約 18%。伊巴近況差，傷兵亦唔少於主隊，未見冷門被低估的具體理由。客 +0.5 喺 2.4 倍嘅隱含率同模型亦幾乎一樣。",
+     "m": "勝負",
+     "o": 5.5,
+     "ev": -0.0283,
+     "ps": 0.1767
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    }
+   },
+   "GPT": {
+    "p3": [
+     0.595,
+     0.228,
+     0.177
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝最高賠率 5.5 要約 18.2% 先打和，高過估計嘅 17.7%；和局 4.5 嘅打和門檻約 22.2%，只比估計嘅 22.8% 低約 0.6 個百分點，優勢偏薄。",
+     "m": "勝負",
+     "o": 5.5,
+     "ev": -0.0283,
+     "ps": 0.1767
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.61
+    }
+   },
+   "Grok": {
+    "p3": [
+     0.61,
+     0.22,
+     0.17
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "伊巴近況差且有傷兵，但卡斯迪隆同樣有紅牌停賽同三名傷缺，首發未出，冷門未被明確低估。",
+     "m": "勝負",
+     "o": 5.5,
+     "ev": -0.0283,
+     "ps": 0.1767
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    }
+   }
+  },
+  "arena_asof": "2026-12-09 21:53 HKT"
  }
 }
