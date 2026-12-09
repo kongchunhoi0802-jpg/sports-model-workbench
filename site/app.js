@@ -819,8 +819,8 @@ function pkSafeHTML(){const L=pkSafe(),st=Math.floor(PK.bank*0.03/10)*10;
   return `<div class="pk-safe"><h3>高勝率穩膽（勝率 70% 或以上）</h3>${rows}
    <p class="small">回測：${BT.football}；${BT.nba}。</p>
    <p class="small mut">命中率高唔等於賺錢：賠率 ${L[0].r.o.toFixed(2)} 輸一次，要再贏大約 ${lose} 次先追得返。長期大約打和，唔係穩定利息；馬會賠率通常再低啲，結果會更差。每注只用本金 3% 或以下，唔好加注追數。</p></div>`;}
-function pkWhy(x){const {m,main:r}=x,nba=m.sport==='nba',d=(r.ps-(r.pm||0))*100;
-  let s=`融合模型估「${pkLab(m,r)}」勝率 ${fmtP(r.ps)}，賠率 ${r.o.toFixed(2)} 隱含 ${r.pm!=null?fmtP(r.pm):'—'}，${d>=0?'高出':'低過'}莊家 ${Math.abs(d).toFixed(1)} 個百分點，期望值 ${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%。`;
+function pkWhy(x){const {m,main:r}=x,nba=m.sport==='nba',pp=r.pp||0,oe=r.ps>0?1+(r.ev+1-r.ps-pp)/r.ps:r.o,be=(1-pp)/oe,d=(r.ps-be)*100,net=Math.abs(oe-r.o)>0.01;
+  let s=`融合模型估「${pkLab(m,r)}」勝率 ${fmtP(r.ps)}；賠率 ${r.o.toFixed(2)}${r.bk?'（'+r.bk+'）':''}${net?`，扣佣金後實際約 ${oe.toFixed(2)}`:''}，要 ${fmtP(be)} 先保本，模型${d>=0?'高出':'低過'} ${Math.abs(d).toFixed(1)} 個百分點，所以期望值 ${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%。`;
   if(r.pp>0.02)s+=`讓球有走盤保護（走盤機率約 ${fmtP(r.pp)}）。`;
   if(!nba&&r.m==='大小'&&m.xg&&r.line!=null){let po=0;for(let h=0;h<=10;h++)for(let a=0;a<=10;a++)if(h+a>r.line)po+=pkPois(m.xg[0],h)*pkPois(m.xg[1],a);const pp=r.s==='大'?po:1-po;
     if(pp<0.5)s+=`注意：單看預期入球（泊松模型），「${pkLab(m,r)}」只有 ${fmtP(pp)}，方向同主推相反，融合模型主要受盤口影響。`;}
