@@ -1,3 +1,4 @@
+import time
 import os
 # ---------- live odds + recommendations ----------
 H_={'User-Agent':'Mozilla/5.0'};SS=requests.Session();SS.headers.update(H_)
@@ -99,8 +100,9 @@ print('football-data books for',len(FXB),'matches')
 OAPI={}
 try:
     _oa=json.load(open('odds_api.json')) if os.path.exists('odds_api.json') else {'sports':{}}
-    _sk={'soccer_epl':'E0','soccer_spain_la_liga':'SP1','soccer_italy_serie_a':'I1','soccer_germany_bundesliga':'D1','soccer_france_ligue_one':'F1'}
+    from odds_api import CODE as _sk
     for sk,v in _oa.get('sports',{}).items():
+        if time.time()-v.get('t',0)>30*3600: continue   # 太舊嘅賠率唔用
         for e in v.get('events',[]):
             if sk=='basketball_nba': key=('nba',NMAP.get(e['home'],e['home']),NMAP.get(e['away'],e['away']),etd(e['t']).strftime('%Y-%m-%d'))
             else:
