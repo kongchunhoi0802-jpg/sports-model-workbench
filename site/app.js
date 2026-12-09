@@ -708,7 +708,7 @@ function renderLearn(){const el=$('#bd-learn');if(!el)return;const L=DATA.market
   const MK={ml:'勝負',ou:'大小 2.5',ah:'讓球'};const nm=k=>MN[k]||k;
   const top=w=>Object.entries(w).sort((a,b)=>b[1]-a[1]).filter(x=>x[1]>=0.01).map(([k,v])=>`${esc(nm(k))} ${(v*100).toFixed(0)}%`).join('、');
   const cmp=(c,p)=>`<table class="mini"><thead><tr><th>候選</th><th>最近兩季對數損失</th></tr></thead><tbody>${Object.entries(c).sort((a,b)=>a[1]-b[1]).map(([k,v])=>`<tr${k===p?' style="font-weight:600"':''}><td>${esc(nm(k))}${k===p?' <span class="small pos">使用中</span>':''}</td><td class="mono">${v.toFixed(4)}</td></tr>`).join('')}</tbody></table>`;
-  let h=`<p class="hint small">每次自動更新（每小時）都會用最新賽果重新訓練全部模型，再用「之前季度學權重、下一季驗證」的方法比較。新方法要在最近兩季明顯比原融合模型準（對數損失越低越準），系統才會自動換用。最後更新：${esc(L.updated)}。</p>`;
+  let h=`<p class="hint small">每次自動更新（每 15 分鐘）都會用最新賽果重新訓練全部模型，再用「之前季度學權重、下一季驗證」的方法比較。新方法要在最近兩季明顯比原融合模型準（對數損失越低越準），系統才會自動換用。最後更新：${esc(L.updated)}。</p>`;
   h+='<div class="grid2">'+Object.keys(MK).map(k=>{const F=L.football[k];return `<div><h4>足球・${MK[k]}</h4><div class="small">目前使用：<b>${esc(nm(L.primary[k]))}</b></div><div class="small mut">自動加權學到的比重：${top(F.final)}</div><div class="table-wrap">${cmp(L.compare[k],L.primary[k])}</div></div>`;}).join('')+(L.nba?`<div><h4>NBA・勝負</h4><div class="small">目前使用：<b>${esc(nm(L.primary_nba))}</b></div><div class="small mut">自動加權學到的比重：${top(L.nba.ml.final)}</div><div class="table-wrap">${cmp(L.compare_nba,L.primary_nba)}</div></div>`:'')+'</div>';
   const P=L.params||{};h+=`<p class="small mut">Dixon-Coles 低比分修正 ρ = ${P.rho}（負數代表 0-0、1-1 比純 Poisson 估計多）；雙變量 Poisson 入球相關係數 ${P.bp_c}。今日精選的「合理比分」已改用 Dixon-Coles。</p>`;
   const R=L.rules;if(R&&R.wf){h+=`<h4>規則自動揀（逐季驗證）</h4><div class="table-wrap"><table class="mini"><thead><tr><th>季度</th><th>用之前季度揀中的規則</th><th>該季注數</th><th>該季回報率</th></tr></thead><tbody>${R.wf.map(r=>`<tr><td>${esc(r.season)}</td><td>${esc(r.rule)}</td><td class="mono">${r.n}</td><td class="mono ${r.roi>0?'pos':'neg'}">${r.roi==null?'—':sgn(r.roi)}</td></tr>`).join('')}</tbody></table></div><p class="small mut">合共 ${R.n} 注，回報率 <b class="${R.roi>0?'pos':'neg'}">${R.roi==null?'—':sgn(R.roi)}</b>。目前歷史表現最好的規則：${esc(R.now||'—')}。${R.roi!=null&&R.roi<0?'自動揀出來的規則去到下一季未能保持盈利，所以暫時只作參考，不會自動用來落注。':''}</p>`;}
@@ -994,7 +994,10 @@ async function init(){
   let live=false;
   try{const r=await fetch(LIVE+'?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json();live=true;}
   catch(e){try{const r=await fetch('data.json');DATA=await r.json();}catch(e2){$('main').innerHTML='<div class="empty">數據載入失敗。</div>';return;}}
-  $('#stamp').textContent=(live?'自動更新於 ':'數據快照 ')+(DATA.generated_at?hkDate(hk(DATA.generated_at))+' '+hkTime(hk(DATA.generated_at)):DATA.generated);
+  const stamp=()=>{const e=$('#stamp');if(!e)return;if(!DATA.generated_at){e.textContent='數據快照 '+DATA.generated;return;}const t=hk(DATA.generated_at),mi=Math.max(0,Math.round((Date.now()-t)/60000));
+    const ago=mi<1?'啱啱':mi<60?mi+' 分鐘前':Math.floor(mi/60)+' 小時 '+(mi%60)+' 分鐘前';e.className='stamp'+(mi>45?' old':'');
+    e.textContent=`上次更新：${hkDate(t).slice(5).replace('-','月')}日 ${hkTime(t)}（${ago}）${live?'　每 15 分鐘自動更新':''}${mi>45?'　更新遲咗，可能 GitHub 排隊緊':''}`;};
+  stamp();clearInterval(window._stT);window._stT=setInterval(stamp,60000);
   $$('#tabs button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
   $$('#rec-seg button').forEach(b=>b.addEventListener('click',()=>{RS.sport=b.dataset.sport;$$('#rec-seg button').forEach(x=>x.classList.toggle('on',x===b));renderRec();}));
   $('#rec-mkt').addEventListener('change',e=>{RS.mkt=e.target.value;renderRec();});

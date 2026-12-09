@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261210a">
+<link rel="stylesheet" href="style.css?v=20261210b">
 <button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
@@ -314,7 +314,7 @@
       <h2>數據範圍與限制</h2>
       <ul>
         <li>賽果來自 football-data.co.uk 和 Basketball-Reference，賽程來自 fixturedownload.com。</li>
-        <li>數據每小時自動更新一次（GitHub 排程，繁忙時可能延遲十多分鐘），頁頂顯示最後更新時間。足球賽果來源 football-data.co.uk 通常賽後一至兩日才更新。足球模型沒有計入傷兵和陣容；NBA 已按缺陣球員價值調整自製模型，但融合模型主要跟隨盤口。</li>
+        <li>數據每 15 分鐘自動更新一次（GitHub 排程，繁忙時可能延遲十多分鐘），頁頂顯示最後更新時間。足球賽果來源 football-data.co.uk 通常賽後一至兩日才更新。足球模型沒有計入傷兵和陣容；NBA 已按缺陣球員價值調整自製模型，但融合模型主要跟隨盤口。</li>
         <li>部分賽事暫時沒有賠率（例如 ESPN 未開盤），可在賠率比較表自行輸入馬會賠率計算期望值。</li>
         <li>投注記錄存在伺服器資料庫，按瀏覽器分開保存。仍建議定期匯出 CSV 備份。</li>
       </ul>
@@ -323,10 +323,10 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261210a"></script>
-<script src="app.js?v=20261210a"></script>
-<script src="live.js?v=20261210a"></script>
-<script src="sel.js?v=20261210a"></script>
+<script src="names.js?v=20261210b"></script>
+<script src="app.js?v=20261210b"></script>
+<script src="live.js?v=20261210b"></script>
+<script src="sel.js?v=20261210b"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>

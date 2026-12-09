@@ -90,7 +90,7 @@ td select{padding:3px 6px;min-height:28px;font-size:12px}
 .legend{display:flex;gap:12px;font-size:12px;color:var(--muted);margin-bottom:6px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
 @media(max-width:760px){
-  header.top{padding:10px 12px 0;gap:4px 8px}.stamp{display:none}.tabs{order:3;flex-basis:100%}
+  header.top{padding:10px 12px 0;gap:4px 8px}.stamp{order:4;flex-basis:100%;font-size:11px;padding:2px 0 4px}.tabs{order:3;flex-basis:100%}
   main{padding:12px 12px 50px}
   .m-head{grid-template-columns:1fr 20px;gap:8px}
   .m-time{grid-column:1/2;grid-row:1}
@@ -408,3 +408,5 @@ details.pk-safe>summary{color:inherit}
 .pk-aisum{margin:10px 0}
 .pkm .aiv{margin-top:12px}
 .ar-sum{margin-top:10px;border-top:1px solid rgba(255,255,255,.08);padding-top:8px}.ar-sum p{margin:6px 0}
+
+.stamp.old{color:var(--warn,#e0a030)}
