@@ -1,93 +1,87 @@
 {
  "football|2026-12-09T19:00:00Z|Vallecano|Ath Bilbao": {
-  "summary": "兩隊都缺人：華列簡奴缺門將 Batalla 和後衛 Luiz Felipe，Camello 停賽完畢回歸；畢爾包缺 Vivian、Guruzeta、Sannadi、Eguiluz，Nico Williams 與 Sancet 的狀態各來源說法不一。多家預測傾向 1-1 低比分，與模型預期入球（1.43 對 1.18）一致。",
-  "p3": [
-   0.3,
-   0.3,
-   0.4
-  ],
-  "ou": {
-   "line": 2.5,
-   "over": 0.43
-  },
-  "lean": [
-   {
-    "m": "大小",
-    "s": "小",
-    "conf": "低"
-   }
-  ],
-  "risk": "傷兵名單在不同來源之間互相矛盾，開賽前一小時看正式陣容再決定。",
+  "summary": "系統資料未有列出可驗證的傷兵、缺陣價值或近期狀態；模型預期入球為主隊1.43對客隊1.18，惟勝負盤融合模型及莊家隱含均顯示客勝最高（約40-41%），與入球數據方向有矛盾。盤口差距細小，主要選項期望值未見明顯正回報。",
+  "risk": "主要風險在於預期入球與勝負概率方向不一致，且缺乏傷兵／缺陣價值資料，不宜重注。",
   "src": [
    {
-    "t": "Sporting Report",
-    "u": "https://sportingreport.com/football/rayo-vallecano-vs-athletic-bilbao-prediction-and-preview-2506246/"
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
    },
    {
-    "t": "PreviaXI",
-    "u": "https://previaxi.com/en/rayo-vallecano-vs-athletic-club-preview-2026-12-09/"
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
    }
   ],
-  "asof": "2026-12-08 23:30 HKT",
-  "by": "Perplexity Computer（人手整理）"
+  "p3": [
+   0.301,
+   0.294,
+   0.405
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-09 08:40 HKT",
+  "by": "deepseek-v4-pro（無上網，只用系統數據）",
+  "ou": {
+   "line": 2.5,
+   "over": 0.452
+  }
  },
  "football|2026-12-11T19:30:00Z|Hamburg|Schalke 04": {
-  "summary": "漢堡只缺 Remberg、Muheim、Poulsen、Nadir，Lokonga 成疑，陣容大致完整；沙爾克缺 Wöber、Schallenberg、Vozar、Dina Ebimbe、Højlund 等七人，近 5 場有 4 場未進球，近 12 場只贏 1 場。方向偏向主隊，但賠率 2.25 已反映這一點，沒有價值空間。",
-  "p3": [
-   0.43,
-   0.27,
-   0.3
+  "summary": "雙方未有具體傷病資料可影響盤口；漢堡主場預期入球略優（1.44 對 0.83），但勝負融合模型與莊家隱含差距小，主勝約四成。讓球客隊受讓 +0.5 的融合模型約 62.2%，高於莊家約 58.3%，但仍屬溫和。大小盤大球融合模型約 56.4%，與總預期入球 2.27 有矛盾，大分信心需下調。",
+  "risk": "主要風險是大小盤訊號與總預期入球不一致，客受讓雖有輕微模型支持但賠率回報有限；若漢堡主場把握較佳，讓球方向可能反轉。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
   ],
+  "p3": [
+   0.397,
+   0.274,
+   0.329
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-09 08:40 HKT",
+  "by": "deepseek-v4-pro（無上網，只用系統數據）",
   "ou": {
    "line": 2.5,
-   "over": 0.52
-  },
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "conf": "低至中"
-   }
-  ],
-  "risk": "沙爾克剛打完德比，士氣與傷兵變化大；大小球兩邊都不明確。",
-  "src": [
-   {
-    "t": "Bundesliga 官網 預計陣容",
-    "u": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
-   },
-   {
-    "t": "Forebet 前瞻",
-    "u": "https://www.forebet.com/en/football-match-previews/32979-hamburger-sv-eye-rare-advantage-over-struggling-schalke-04"
-   }
-  ],
-  "asof": "2026-12-08 23:30 HKT",
-  "by": "Perplexity Computer（人手整理）"
+   "over": 0.53
+  }
  },
  "football|2026-12-11T19:45:00Z|Udinese|Frosinone": {
-  "summary": "烏甸尼斯缺 Davis、Piotrowski、Gueye、Bertola、Zanoli 五人；弗羅西諾內缺前鋒 Birligea 和 Kvernadze。大小球盤口開在 3.5 偏高，我的模型預期入球（1.44 對 1.97）可能高估弗羅西諾內，這場我不給方向。",
-  "p3": [
-   0.3,
-   0.26,
-   0.44
-  ],
-  "ou": {
-   "line": 3.5,
-   "over": 0.4
-  },
-  "lean": [],
-  "risk": "兩隊缺陣球員都影響進攻，結果隨機性大。",
+  "summary": "系統資料未提供具體傷兵名單及缺陣價值，因此未就傷病作額外調整。賠率與融合模型大致一致：客勝約44%、和約26%、主勝約30%，烏甸尼斯主場受讓0.5球。預期入球總和約3.41，稍低於3.5大細盤口，與小盤機率約55%吻合。整體未見明顯值博優勢。",
+  "risk": "臨場傷兵或正選變動未反映在現有盤口與模型中，若烏甸尼斯主場防守提升，可能令客勝及大盤概率下修。",
   "src": [
    {
-    "t": "Stadiro 前瞻",
-    "u": "https://stadiro.com/news/serie-a/udinese-vs-frosinone-hosts-sit-level-on-points-with-safety-as-visitors-seek-an-away-win/"
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
    },
    {
-    "t": "Fantapazz",
-    "u": "https://news.fantapazz.com/udinese-frosinone-ebosse-in-recupero-sfida-ce53a810a2/"
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
    }
   ],
-  "asof": "2026-12-08 23:30 HKT",
-  "by": "Perplexity Computer（人手整理）"
+  "p3": [
+   0.299,
+   0.259,
+   0.442
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-09 08:40 HKT",
+  "by": "deepseek-v4-pro（無上網，只用系統數據）",
+  "ou": {
+   "line": 3.5,
+   "over": 0.444
+  }
  },
  "football|2026-12-11T19:45:00Z|Auxerre|Toulouse": {
   "summary": "歐塞爾聯賽 13 場失 28 球，為聯賽最多，六場未贏，後衛 Tuanzebe 停賽、Danois、Faivre、Sy、Namaso 等缺陣；圖盧茲缺隊長中堅 Nicolaisen，其餘問題較小。傾向客隊不敗，但賠率 1.83 的價值有限。",
@@ -195,40 +189,31 @@
   "by": "Perplexity Computer（人手整理）"
  },
  "nba|2026-12-09T02:30:00Z|Memphis Grizzlies|San Antonio Spurs": {
-  "summary": "NBA 盃準決賽。馬刺 19 勝 5 負，只缺 Harris 和 Quaintance；灰熊缺 Boozer、GG Jackson、Saunders，Jerome、Coward、Grant、Pippen 四人賽前才定出場與否。盤口讓 8.5 分已反映大部分缺陣。若 Jerome 和 Coward 都出場，讓分盤會偏向灰熊，反之偏向馬刺，所以我不在賽前給讓分方向。",
-  "p3": null,
-  "ml": [
-   0.22,
-   0.78
-  ],
-  "ou": {
-   "line": 219.5,
-   "over": 0.5
-  },
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "conf": "中"
-   }
-  ],
-  "risk": "四名存疑球員的最終名單會直接改變讓分盤，開賽前 90 分鐘左右看官方名單。",
+  "summary": "灰熊缺陣名單較長（Jerami Grant、Scotty Pippen Jr.、Cameron Boozer、GG Jackson、Richie Saunders），馬刺則有Harris與Quaintance缺陣；模型因灰熊傷病將讓分下調0.7分。客勝模型76.7%略高於莊家隱含74.9%，讓球主+8.5模型51.7%亦僅略高於隱含50.4%，大分模型51.2%對隱含50.6%；各項差距均細至未達明確值博。",
+  "risk": "灰熊多名缺陣下輪換深度不確定；若臨場輪換或比賽節奏偏離模型，客讓8.5與218.5總分盤的微弱邊際會消失。",
   "src": [
    {
-    "t": "ClutchPoints 傷兵報告",
-    "u": "https://clutchpoints.com/nba/nba-stories/spurs-vs-grizzlies-injury-report-ty-jerome-among-4-key-memphis-players-questionable-nba-cup-semifinals"
+    "t": "ESPN 傷病報告",
+    "u": "https://www.espn.com/nba/injuries"
    },
    {
-    "t": "Athlon Sports",
-    "u": "https://athlonsports.com/nba/memphis-grizzlies/san-antonio-spurs-vs-memphis-grizzlies-injury-report-december-8-2026"
-   },
-   {
-    "t": "OptimaGoal",
-    "u": "https://optimagoal.com/nba/memphis-grizzlies-vs-san-antonio-spurs-2026-12-08/"
+    "t": "ESPN NBA 技術統計",
+    "u": "https://www.espn.com/nba/scoreboard"
    }
   ],
-  "asof": "2026-12-08 23:30 HKT",
-  "by": "Perplexity Computer（人手整理）"
+  "p3": null,
+  "ml": [
+   0.233,
+   0.767
+  ],
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-09 08:40 HKT",
+  "by": "deepseek-v4-pro（無上網，只用系統數據）",
+  "ou": {
+   "line": 218.5,
+   "over": 0.512
+  }
  },
  "football|2026-12-12T13:00:00Z|Levante|Alaves": {
   "summary": "系統資料未提供可用的傷病或缺陣名單，以下只按 DraftKings 賠率與融合模型判讀。勝負融合模型（主 37.2%、和 28.6%、客 34.2%）與莊家隱含（35.8%、28.3%、35.8%）接近，主客勝負差距很小。大小 2.5 的模型（大 49.6%、小 50.4%）與莊家 50/50 幾乎一致；讓球客 +0.5 雖有模型機率優勢，但賠率未見明確正期望，故不設 lean。",

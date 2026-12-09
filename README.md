@@ -29,3 +29,7 @@ GitHub Actions 每小時運行一次（每小時第 17 分鐘左右，GitHub 繁
 - 推薦卡「賠率比較」：ESPN（DraftKings）＋ football-data.co.uk 賽前多莊家賠率＋可選 The Odds API。
 - 可選：在 Settings → Secrets and variables → Actions 加入 `ODDS_API_KEY`（[The Odds API](https://the-odds-api.com/) 免費版每月 500 credits）。預設 NBA 每 8 小時、五大聯賽每 48 小時取一次，約 434 credits/月；剩餘少於 30 自動停止。
 - 馬會沒有可供境外伺服器讀取的公開接口，馬會賠率需在推薦卡自行輸入，網站即時計算期望值。
+
+## DeepSeek AI 分析
+- GitHub secret `DEEPSEEK_API_KEY`；模型由 repo variable `AI_MODEL` 決定（現為 `deepseek-v4-pro`，改回 `deepseek-flash` 可大幅省錢）。
+- DeepSeek 不上網，只用系統數據；餘額低於 ¥1（`AI_MIN_BAL`）自動停；繁忙時段只分析 4 小時內開賽場次。

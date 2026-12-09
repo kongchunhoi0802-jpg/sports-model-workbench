@@ -8,7 +8,7 @@ NAMES_ZH={}
 P=[('PPLX_API_KEY','https://api.perplexity.ai/chat/completions','sonar-pro'),
    ('OPENAI_API_KEY','https://api.openai.com/v1/chat/completions','gpt-4o-search-preview'),
    ('GEMINI_API_KEY','https://generativelanguage.googleapis.com/v1beta/openai/chat/completions','gemini-2.5-flash'),
-   ('DEEPSEEK_API_KEY','https://api.deepseek.com/chat/completions','deepseek-flash')]
+   ('DEEPSEEK_API_KEY','https://api.deepseek.com/chat/completions','deepseek-v4-pro')]
 NOSEARCH={'DEEPSEEK_API_KEY'}
 prov=next(((k,u,m) for k,u,m in P if os.environ.get(k)),None)
 D=json.load(open('data.json'));M=D['markets']
@@ -51,10 +51,10 @@ def prompt(sp,m):
 4. 只輸出一個 JSON 物件，不要其他文字：
 {{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"risk":"一句主要風險","src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
 def call(sp,m):
-    k,u,mdl=prov;mdl=os.environ.get('AI_MODEL',mdl)
-    body={'model':mdl,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':prompt(sp,m)}]}
+    k,u,mdl=prov;mdl=os.environ.get('AI_MODEL') or mdl
+    body={'model':mdl,'max_tokens':16000,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':prompt(sp,m)}]}
     if 'search-preview' not in mdl: body['temperature']=0.2
-    r=requests.post(u,headers={'Authorization':'Bearer '+os.environ[k],'Content-Type':'application/json'},json=body,timeout=180)
+    r=requests.post(u,headers={'Authorization':'Bearer '+os.environ[k],'Content-Type':'application/json'},json=body,timeout=300)
     r.raise_for_status();j=r.json();txt=j['choices'][0]['message']['content']
     txt=re.sub(r'<think>.*?</think>','',txt,flags=re.S);g=re.search(r'\{.*\}',txt,re.S)
     v=json.loads(g.group(0))
@@ -74,7 +74,7 @@ def clean(sp,m,v):
         except Exception: return None
     out={'summary':str(v.get('summary',''))[:600],'risk':str(v.get('risk',''))[:200],'src':v.get('src',[]),
          'p3':norm(v.get('p3'),3) if sp!='nba' else None,'ml':norm(v.get('ml'),2) if sp=='nba' else None,'lean':[],'auto':True,
-         'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'by':os.environ.get('AI_MODEL',prov[2])+('（無上網，只用系統數據）' if prov[0] in NOSEARCH else '')}
+         'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'by':(os.environ.get('AI_MODEL') or prov[2])+('（無上網，只用系統數據）' if prov[0] in NOSEARCH else '')}
     ou=v.get('ou') or {}
     try: out['ou']={'line':float(ou['line']),'over':round(min(.95,max(.05,float(ou['over']))),3)}
     except Exception: out['ou']=None
@@ -83,6 +83,15 @@ def clean(sp,m,v):
         if isinstance(l,dict) and (l.get('m'),l.get('s')) in ok: out['lean'].append({'m':l['m'],'s':l['s'],'conf':l.get('conf','低')})
     return out
 n=0
+# DeepSeek 省錢保護：餘額低於 AI_MIN_BAL（預設 ¥1）就停；繁忙時段（價錢雙倍）只分析 4 小時內開賽的場次
+if prov and prov[0]=='DEEPSEEK_API_KEY':
+    try:
+        b=requests.get('https://api.deepseek.com/user/balance',headers={'Authorization':'Bearer '+os.environ[prov[0]]},timeout=20).json()
+        bal=sum(float(x['total_balance']) for x in b['balance_infos'] if x['currency']=='CNY')
+        print('DeepSeek balance CNY',bal)
+        if bal<float(os.environ.get('AI_MIN_BAL') or 1): print('AI: DeepSeek 餘額不足，暫停');MAX=0
+    except Exception as e: print('AI balance check fail',repr(e)[:120])
+    if now.weekday()<5 and (1<=now.hour<4 or 6<=now.hour<10): H=min(H,4.0);print('AI: DeepSeek 繁忙時段，只分析 4 小時內場次')
 if prov:
     for sp in('football','nba'):
         for m in sorted(M[sp],key=lambda x:x['utc']):
