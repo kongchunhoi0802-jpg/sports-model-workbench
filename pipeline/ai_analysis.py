@@ -145,15 +145,17 @@ def _hist():
 HIST=_hist()
 # ---------- AI 擂台：同一份資料（系統數據＋Gemini 搜到嘅新聞），交俾其他 AI 各自分析，賽後比較邊個準 ----------
 # 有詞元流墟 key：擂台全部用佢（國內模型按 token 計，平）；否則用 zly168（Grok／Claude 按次計）
-A_KEY,A_BASE,A_DEF=(('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com','deepseek-v4-flash,qwen3.8-flash,glm-5.3-flash') if os.environ.get('RELAY2_API_KEY')
+A_KEY,A_BASE,A_DEF=(('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com','claude-opus-5-5,gpt-6.2-sol,zly:grok-4.7,deepseek-v4-flash') if os.environ.get('RELAY2_API_KEY')
     else ('RELAY_API_KEY',os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn','grok-4.7,claude-opus-5-5[次],deepseek-v4-pro'))
-ARENA=[x for x in (os.environ.get('ARENA_MODELS') or A_DEF).split(',') if x]
-ARENA_NAME={'grok-4.7':'Grok','claude-opus-5-5[次]':'Claude','deepseek-v4-pro':'DeepSeek','qwen4-max':'Qwen','glm-5.4':'GLM','deepseek-v4-flash':'DeepSeek','qwen3.8-flash':'Qwen','glm-5.3-flash':'GLM'}
+ARENA=[x for x in (os.environ.get('ARENA_MODELS') or A_DEF).split(',') if x and (not x.startswith('zly:') or os.environ.get('RELAY_API_KEY'))]
+ARENA_NAME={'claude-opus-5-5':'Claude','gpt-6.2-sol':'GPT','zly:grok-4.7':'Grok','grok-4.7':'Grok','claude-opus-5-5[次]':'Claude','deepseek-v4-pro':'DeepSeek','qwen4-max':'Qwen','glm-5.4':'GLM','deepseek-v4-flash':'DeepSeek','qwen3.8-flash':'Qwen','glm-5.3-flash':'GLM'}
 def arena_one(mdl,p):
     import time
+    base,key=A_BASE,os.environ[A_KEY]
+    if mdl.startswith('zly:'): base,key,mdl=os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn',os.environ['RELAY_API_KEY'],mdl[4:]
     for t in range(2):
-        r=requests.post(A_BASE.rstrip('/')+'/v1/chat/completions',
-            headers={'Authorization':'Bearer '+os.environ[A_KEY],'Content-Type':'application/json'},
+        r=requests.post(base.rstrip('/')+'/v1/chat/completions',
+            headers={'Authorization':'Bearer '+key,'Content-Type':'application/json'},
             json={'model':mdl,'temperature':0.2,'max_tokens':16000,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':p}]},timeout=180)
         if r.status_code in(429,500,502,503,504): time.sleep(5*(t+1));continue
         r.raise_for_status();txt=r.json()['choices'][0]['message']['content'] or ''
