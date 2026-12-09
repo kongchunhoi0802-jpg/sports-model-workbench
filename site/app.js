@@ -416,6 +416,14 @@ function renderParlays(){
   const ag=[];items.forEach(m=>{if(!m.ai)return;const v=fxVerdict(m,m.sport);if(aiAgree(m,v))ag.push({m,r:v.x.main});});
   ag.sort((a,b)=>b.r.ps-a.r.ps);
   if(ag.length>=2)cards.unshift({html:parlayCard(`AI＋模型一致 ${Math.min(ag.length,3)} 串`,'AI 同模型都建議嘅場次，每場一項。',ag.slice(0,3),'AI＋模型'),legs:ag.slice(0,3)});
+  // 冷門＋穩膽
+  {const dg=[],fv=[];items.forEach(m=>m.mkts.forEach(r0=>{if(!r0.o||!PRIMS.has(r0.pb)||r0.ev==null)return;const r=pkBest(m,r0);
+      if(isDog(r))dg.push({m,r});
+      else if(r.ps>=0.6&&r.ev>0&&!(m.sport==='football'&&r.m==='大小'&&m.xg&&r.line!=null&&pkOU(m,r)<0.5))fv.push({m,r});}));
+    dg.sort((a,b)=>b.r.ev-a.r.ev);fv.sort((a,b)=>b.r.ev-a.r.ev);
+    const d=dg[0],f=d&&fv.find(x=>x.m!==d.m);
+    if(d&&f){const st=Math.max(10,Math.floor(PK.bank*0.005/10)*10);
+      cards.push({html:parlayCard('冷門＋穩膽 2 串',`一條冷門（賠率 2.5 以上、期望值正數）加一條穩膽（勝率 60% 以上、期望值正數），唔同場。大約 ${Math.round(d.r.ps*f.r.ps*100)}% 機會中，多數會輸，只落 HK$${st}。賠率用最高嗰間莊家，你見到嘅低過呢個數，期望值會跌好多。`,[d,f],'娛樂細注'),legs:[d,f]});}}
   // model pool: best-probability option per match
   const pool=[];items.forEach(m=>{const rs=m.mkts.filter(r=>r.o&&r.o>=1.25&&PRIMS.has(r.pb));if(!rs.length)return;const r=rs.reduce((a,b)=>b.ps>a.ps?b:a);pool.push({m,r});});
   pool.sort((a,b)=>b.r.ps-a.r.ps);
