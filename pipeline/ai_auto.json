@@ -277,54 +277,6 @@
    "over": 0.475
   }
  },
- "football|2026-12-09T18:00:00Z|Verona|Avellino": {
-  "summary": "Verona 近 5 場僅得 1 勝但前鋒 Mosquera 狀態火熱，上輪聯賽梅開二度；客隊 Avellino 位列聯賽前列，近況穩定但客戰面臨考驗。盤口開出主讓半球至半一，融合模型主勝率（56.5%）略高於莊家隱含勝率，惟預期入球客隊稍高顯示防守或有隱憂。",
-  "risk": "雙方預期入球極為接近（主 1.34 對 客 1.36），Verona 近期和局偏多，防守失球可能導致失分。",
-  "src": [
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC8dGaI-crCZlqnAAkfy4JWiEQcKb8ASsVBfEgBuaVh29ftXPHTaY6W7kte0zGuWs2qPnFbzYEuIhBo2QnotAQluKxwGBm_grfzeo9RsWcDocbap3XTyM132JfjrQG3cGbDqWI0X9XU-rHtuSINSUVeE2bTdVtMsUZJ4B3TYL4yq_9-n_Ra7ExKTWZJrgdUA=="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRRiH4Ym1r1C-x4nTFZ3qyVkddCkNon4A_puO2GGDUP6bbOLVgTAZJ5CVvAdo47YATO3jaZ_ASBOaaepSAWWcMUJ8dmqh38pHSm3Bfw0f7QbWYPeIjR_x8Lgd-WT-p5g0OeC2o_lVIKGJ6JKcV2QaE9eJj7J5I232of4441Z5LVM7L8_Wi5AgCBu4j2A8OnE5lZCoPLldkTZGpScjRoI-8F3zPFqTlDw=="
-   },
-   {
-    "t": "apwin.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7mcd2XqYHz2dTSTUGrhi1Zy0YORREgbdiSPMpErfxiPuuJPCy6s_rEPnS2mnMk4oVtySy9AUzbAL9yAcmg-fOQGUa-WmaKQqrgdYNA0ZzP9wdyyqt5QNfmDftHw_ufa2dP8T2x8B85BvTu_8E_cYpCJ6Kl4u2wkUQ"
-   },
-   {
-    "t": "forebet.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKNfptZ-N-EGjZWVunjrlI6iuoiRqAO2sZ9BLt3V9I5OT2JkimyDJv8TOAcSKqcwUMBJ5ho9c1N4lQjq1GLtHaJPJBLuCWHQcVdOJibZAUAbtTetlkKuQlQBBdyHcjiIAhtu1gPfLXk5cXEwMG8WrEujIrIBzzfm0V"
-   }
-  ],
-  "p3": [
-   0.55,
-   0.26,
-   0.19
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "主",
-    "conf": "低"
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-09 14:15 HKT",
-  "lu": false,
-  "by": "gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "Avellino 排名雖高，但融合模型客勝機率僅 18.3%，低於莊家隱含之 21.1%，缺乏足夠值博空間。"
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.53
-  }
- },
  "football|2026-12-09T19:00:00Z|Empoli|Sudtirol": {
   "summary": "Empoli目前排意乙包尾且連續12場聯賽不勝兼場場失球，今仗更有Bandinelli、Cauz、Magnino及Monaco確定缺陣（Saporiti上陣成疑），主帥Tonelli被迫棄用4-2-3-1改踢4-4-2。客隊Sudtirol雖同樣傷兵不少（El Kaouakibi、Varnier、Bjarkason、Tait、Cragno缺陣）且近3場不勝，但DraftKings開出客勝3.2倍（隱含29.7%）明顯高於融合模型（32.3%）及主流莊家（2.75至3.0倍），主隊讓球及獨贏均顯得過熱。",
   "risk": "Sudtirol同樣有Cragno及Tait等5名球員缺陣且近3場不勝，加上Empoli護級搶分戰意極高，若主隊變陣4-4-2成功收緊防守，客隊未必能全取三分。",
@@ -1395,5 +1347,152 @@
    }
   },
   "arena_asof": "2026-12-09 21:53 HKT"
+ },
+ "football|2026-12-09T19:00:00Z|Palermo|Cremonese": {
+  "summary": "巴勒莫暫居意乙榜首且剛受惠於摩德納落敗，戰意濃厚，但今仗有史特菲薩、祖路倫及班尼等傷缺，彭林保亦料先列後備；克雷莫納同樣缺少史度克拿、祖歷及艾利亞，預計雙方均排 4-2-3-1 陣式。盤口方面，DraftKings 主勝 1.769 隱含勝率（53.4%）高於融合模型（50.7%），且讓球主 -0.5 賠率（1.69）明顯低於 Bet365（1.83）及 Betfair 交易所（1.86），主勝價值有限。不過本地模型預期總入球達 2.99 球（主 1.89、客 1.1），加上巴勒莫上輪踢成 2-2，融合模型大 2.5 球機率（56.1%）高於莊家隱含機率（53.5%），大分具一定支持。",
+  "risk": "兩隊近 5 場完整戰績從缺且首發陣容僅屬預計而非正式公佈，臨場陣容變動或影響入球節奏與盤口預期。",
+  "src": [
+   {
+    "t": "mediagol.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo7xVdPwpxIFZq5bt-ZZY38CBZR7CC-3noAJ7wmsCXGMUenE7ko2wdTh35XMmww0aHv4KtQq7iBAIAyHrGFI1c4Ny6a9Fruen9hO_LXUitJi-GQjHj-a3jOMd6g_I9aLS95wxDF0xNleLfmojxapF46Qur669s5kYkCsB2thD1hFXtwmV1lRfXaPu6SQpYMFDsHWFOYez9PIj3438L"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9qww5TMJXIflBcFtl7H_wqrsfqf0okQ46zZca9kjpoJvseXRj5gNMLWNW7I5VJyvwqeZlJFni5GCoPncuZYcxnPWIgsWH-hVth2MFecgjZ8VaZ3qgP-POB6A0hpnVNSW7ZrGOCJTaBzx7SMgg8Ud36r_3mA1T0urLpZggewb8jNGLMtIKJ04b4Q0t1dPV2Vl8"
+   },
+   {
+    "t": "cremonasport.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVqrnCs6mlLqcdQ-Y0brzDOftF80znwu5Cme5YgQFz1t5MQsJERZjrRHYCoZqiTxbmUSdBo-Kqj_WcdkALTCFfuaOeW_99s3A-Ea1dvxCsvzTeBHsqJFvttcRoTBRKdNVNvyv5WFycW9hr-RuokFwgrgNwBNFgETsyo7qwQK3oiMad3uKfNPxZrrMLps8gbKBUsjqfCVJzxcYDPqaQ0oSqk09O"
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhhg1QdRtoNOD1u5vqNDlmU_FSHtZBg8FLph6iUS_lf3aqr0NiWDyip5uw7oJjyuA_r6NhDVk2KcJqVP-3p7Tlrs6jRF5TsWxRS5Ec1YR_wrRwXjO9-Reemj4bxsrRunUck__9hm0Ng57hW8MH6oEuqSRAeX1wbiHYDzwIZLL56n8HHZNFeQnls_mavT5JW-i1NMloXVi6A8R1KqzlACUNshw="
+   }
+  ],
+  "p3": [
+   0.515,
+   0.26,
+   0.225
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低至中"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-09 23:03 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "克雷莫納客勝 4.30 雖略高於融合模型評估（23.0% 對應約 4.35 公平賠率僅屬邊緣水平），但客軍傷兵不少且本地預期入球明顯落後（1.1 對 1.89），面對榜首巴勒莫難言值博。",
+   "m": "勝負",
+   "o": 4.3,
+   "ev": -0.0121,
+   "ps": 0.2297
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.561
+  },
+  "arena": {
+   "Claude": {
+    "p3": [
+     0.51,
+     0.26,
+     0.23
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝 4.2 至 4.3 嘅賠率約隱含 23%，同融合模型嘅 23.0% 幾乎一致；主隊缺陣亦未見比客隊嚴重，搵唔到冷門被低估嘅具體理由。",
+     "m": "勝負",
+     "o": 4.3,
+     "ev": -0.0121,
+     "ps": 0.2297
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    }
+   },
+   "GPT": {
+    "p3": [
+     0.52,
+     0.255,
+     0.225
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝估 22.5%，低過最高所列賠率 4.30 所需嘅 23.3%，連融合模型嘅 23.0% 都未到門檻；和局估 25.45%，亦未到 3.90 未扣佣金嘅約 25.64% 門檻。",
+     "m": "勝負",
+     "o": 4.3,
+     "ev": -0.0121,
+     "ps": 0.2297
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.548
+    }
+   }
+  },
+  "arena_asof": "2026-12-09 23:03 HKT"
+ },
+ "football|2026-12-09T18:00:00Z|Verona|Avellino": {
+  "summary": "Verona 近 5 場僅得 1 勝但前鋒 Mosquera 狀態火熱，上輪聯賽梅開二度；客隊 Avellino 位列聯賽前列，近況穩定但客戰面臨考驗。盤口開出主讓半球至半一，融合模型主勝率（56.5%）略高於莊家隱含勝率，惟預期入球客隊稍高顯示防守或有隱憂。",
+  "risk": "雙方預期入球極為接近（主 1.34 對 客 1.36），Verona 近期和局偏多，防守失球可能導致失分。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC8dGaI-crCZlqnAAkfy4JWiEQcKb8ASsVBfEgBuaVh29ftXPHTaY6W7kte0zGuWs2qPnFbzYEuIhBo2QnotAQluKxwGBm_grfzeo9RsWcDocbap3XTyM132JfjrQG3cGbDqWI0X9XU-rHtuSINSUVeE2bTdVtMsUZJ4B3TYL4yq_9-n_Ra7ExKTWZJrgdUA=="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRRiH4Ym1r1C-x4nTFZ3qyVkddCkNon4A_puO2GGDUP6bbOLVgTAZJ5CVvAdo47YATO3jaZ_ASBOaaepSAWWcMUJ8dmqh38pHSm3Bfw0f7QbWYPeIjR_x8Lgd-WT-p5g0OeC2o_lVIKGJ6JKcV2QaE9eJj7J5I232of4441Z5LVM7L8_Wi5AgCBu4j2A8OnE5lZCoPLldkTZGpScjRoI-8F3zPFqTlDw=="
+   },
+   {
+    "t": "apwin.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7mcd2XqYHz2dTSTUGrhi1Zy0YORREgbdiSPMpErfxiPuuJPCy6s_rEPnS2mnMk4oVtySy9AUzbAL9yAcmg-fOQGUa-WmaKQqrgdYNA0ZzP9wdyyqt5QNfmDftHw_ufa2dP8T2x8B85BvTu_8E_cYpCJ6Kl4u2wkUQ"
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKNfptZ-N-EGjZWVunjrlI6iuoiRqAO2sZ9BLt3V9I5OT2JkimyDJv8TOAcSKqcwUMBJ5ho9c1N4lQjq1GLtHaJPJBLuCWHQcVdOJibZAUAbtTetlkKuQlQBBdyHcjiIAhtu1gPfLXk5cXEwMG8WrEujIrIBzzfm0V"
+   }
+  ],
+  "p3": [
+   0.55,
+   0.26,
+   0.19
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "主",
+    "conf": "低"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-09 14:15 HKT",
+  "lu": false,
+  "by": "gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Avellino 排名雖高，但融合模型客勝機率僅 18.3%，低於莊家隱含之 21.1%，缺乏足夠值博空間。"
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  }
  }
 }
