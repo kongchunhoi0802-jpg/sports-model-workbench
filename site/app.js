@@ -954,6 +954,14 @@ function reviewHTML(){const R=((DATA.track||{}).reviews||[]);if(!R.length)return
     return `<details class="rv${lost?' lost':''}"${lost&&+hk(v.utc)>Date.now()-36*3600e3?' open':''}><summary><b>${esc(zh(v.home))} ${v.res[0]} : ${v.res[1]} ${esc(zh(v.away))}</b><span class="small mut">${pkTime({utc:v.utc})}　${nba(v)?'NBA':esc(v.lg)}　${v.picks.filter(p=>p.pnl>0).length} 贏 ${v.picks.filter(p=>p.pnl<0).length} 輸</span></summary>${ps}
       <table class="mini rv-st"><thead><tr><th></th><th>${esc(zh(v.home))} : ${esc(zh(v.away))}</th></tr></thead><tbody>${st.filter(([,k])=>v.st.h[k]!=null).map(([n,k])=>`<tr><td>${n}</td><td class="mono">${S(v,k)}</td></tr>`).join('')}</tbody></table>${gl}${ai}</details>`;}).join('');
   return `<details class="pk-safe fold rv-box"${L.length?' open':''}><summary><h3>最近推介賽後檢討　${R.length} 場</h3></summary><p class="small mut">完場後自動用 ESPN 技術統計分析推介點解贏／輸：射正多但入唔到、手風、紅牌等算「運氣」；表現同預期相反就算「模型估錯」。</p>${top}${rows}</details>`;}
+function pkParl(L){const G=L.filter(x=>x.main.ev>0&&x.main.ps>=0.5).map(x=>({m:x.m,r:x.main}));const C=[];
+  if(G.length>=2)C.push(['精選 2 串 1','今日精選頭兩注（期望值正數、勝率 50% 以上）。',G.slice(0,2)]);
+  if(G.length>=3)C.push(['精選 3 串 1','今日精選頭三注。',G.slice(0,3)]);
+  const N=G.filter(x=>x.m.sport==='nba'),F=G.filter(x=>x.m.sport!=='nba');
+  if(PK.sp==='all'&&N.length&&F.length)C.push(['足球＋NBA 2 串 1','足球同 NBA 各揀最好一注。',[F[0],N[0]]]);
+  if(!C.length)return '';const cards=C.map(([t,n,l])=>({html:parlayCard(t,n,l,'今日精選'),legs:l}));window._PKP=cards;
+  return `<div class="pk-safe pk-parl"><h3>今日精選串關</h3><p class="small mut">串關要每關都中，合併勝率一定低過 50%，例如兩關各 60% 合埋只有 36%。期望值正數唔代表大機會中，只宜細注；撳「全部加入」會放入「我的記錄」嘅串關籃，記錄後會自動結算。</p>${cards.map(c=>c.html).join('')}</div>`;}
+function pkParlBind(){const cards=window._PKP||[];$$('#pk-body .pk-parl .pcard').forEach((pc,i)=>{const b=pc.querySelector('.addpar');if(!b||!cards[i])return;b.addEventListener('click',e=>{cards[i].legs.forEach(({m,r})=>BASKET.push({date:hkDate(hk(m.utc)),sport:m.sport==='nba'?'NBA':'足球',match:m.home+' vs '+m.away,pick:r.m+' '+recLabel(m,r).replace(zh(m.home),m.home).replace(zh(m.away),m.away),odds:r.o,status:'待定'}));e.target.textContent='已加入，請到「我的記錄」確認';updFab();});});}
 let _PKA=[];
 function pkActs(m,r,stake){const i=_PKA.push({m,r,stake})-1;return `<div class="ra pk-acts"><button type="button" class="pa-log" data-a="${i}">記錄此注</button><button type="button" class="pa-add" data-a="${i}">加入串關</button></div>`;}
 function pkAct(e){e.stopPropagation();e.preventDefault();const b=e.currentTarget,it=_PKA[+b.dataset.a];if(!it)return;const {m,r,stake}=it;
@@ -982,9 +990,9 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];const 
     <dl><dt>比分</dt><dd>${pkScoreTxt(m)}</dd>${alt?`<dt class="b">次選</dt><dd>${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</dd>`:''}${avoid?`<dt class="r">避開</dt><dd>${esc(pkLab(m,avoid))}${avoid.o>=2.5?' 高賠':''}</dd>`:''}</dl>
   </article>`;}).join('')}</div>${pkAiSum()}
   <div class="pk-bank"><b>資金配置</b><span class="mono">${L.map(x=>x.stake).join(' / ')}，合計 ${tot} / ${PK.bank}</span><span class="small mut">期望值不是正數的場次不分配；每場最多本金 ${PK.mode==='kelly'?'8%':'25%'}，其餘留起。</span></div>
-  ${reviewHTML()}<h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkFold(pkSafeHTML())}${pkFold(pkNearHTML(L))}`;
+  ${pkParl(L)}${reviewHTML()}<h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkFold(pkSafeHTML())}${pkFold(pkNearHTML(L))}`;
   $$('#pk-body .pk').forEach(c=>{const f=()=>pkDetail(L[+c.dataset.i],+c.dataset.i);c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))f();});});
-  $$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));}
+  $$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkParlBind();}
 function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
   box.innerHTML=`<div class="pkm"><button type="button" class="pkm-x" aria-label="關閉">×</button>
    ${i==null?'':`<div class="pk-n">第 ${i+1} 場</div>`}<h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
@@ -1004,7 +1012,7 @@ function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
   box.querySelector('.pk-add').onclick=e=>{BASKET.push({date:hkDate(hk(m.utc)),sport:m.sport==='nba'?'NBA':'足球',match:m.home+' vs '+m.away,pick,odds:r.o,status:'待定',p:r.ps});e.target.textContent='已加入（'+BASKET.length+'）';updFab();};
   box.querySelector('.pk-log').onclick=()=>{close();$('#b-date').value=hkDate(hk(m.utc));$('#b-sport').value=m.sport==='nba'?'NBA':'足球';$('#b-match').value=m.home+' vs '+m.away;$('#b-pick').value=pick;$('#b-odds').value=r.o;$('#b-stake').value=x.stake||'';$('#b-prob').value=r.ps!=null?(r.ps*100).toFixed(1):'';setTab('log');$('#b-stake').focus();};}
 function wirePick(){const g=(id,k,num)=>{const e=$(id);if(!e)return;e.addEventListener(e.tagName==='INPUT'?'input':'change',()=>{PK[k]=num?+e.value:e.value;renderPick();});};
-  g('#pk-win','win',1);g('#pk-n','n',1);g('#pk-bank','bank',1);g('#pk-mode','mode');g('#pk-sp','sp');
+  g('#pk-win','win',1);g('#pk-n','n',1);g('#pk-bank','bank',1);g('#pk-mode','mode');g('#pk-sp','sp');$$('#pk-seg button').forEach(b=>b.addEventListener('click',()=>{const sel=$('#pk-sp');sel.value=b.dataset.sp;if(b.dataset.sp==='nba'&&PK.win<48){$('#pk-win').value='48';PK.win=48;}sel.dispatchEvent(new Event('change'));$$('#pk-seg button').forEach(x=>x.classList.toggle('on',x===b));}));
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#pk-modal').hidden){$('#pk-modal').hidden=true;document.body.classList.remove('noscroll');}});}
 
 async function init(){

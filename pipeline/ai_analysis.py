@@ -264,10 +264,11 @@ if prov and prov[0]=='RELAY_ANY':
         for _,k,v in sorted(cand,reverse=True)[:max(0,ACAP-an)]:
             cache[k+'|old']=v;cache.pop(k);print('擂台補做',k)
 if prov:
-    for sp in('football','nba'):
-        for m in sorted(M[sp],key=lambda x:x['utc']):
+    HN=max(H,float(os.environ.get('AI_HOURS_NBA',22)))  # NBA 多數喺香港早上開波，提早分析
+    for sp,m in sorted([(sp,m) for sp in('football','nba') for m in M[sp]],key=lambda x:(x[0]!='nba',x[1]['utc'])):
+        if True:
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
-            if k in cache or not (0<hrs<=H) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
+            if k in cache or not (0<hrs<=(HN if sp=='nba' else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
             if sp=='football' and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             try:
                 raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;print('AI ok',k)
