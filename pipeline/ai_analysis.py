@@ -245,6 +245,17 @@ if prov and prov[0]=='RELAY_ANY':
             k=key(sp,m);v=cache.get(k);hrs=(ts(m)-now).total_seconds()/3600
             if v and v.get('auto') and not v.get('lu') and v.get('lp',0)<2 and 0<hrs<=1.3 and any(r.get('o') and (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01 for r in m['mkts']):
                 cache[k+'|old']=v;cache.pop(k)
+    # 補做擂台：早前分析咗但未有擂台、而家值得落（主推或冷門 EV>0）嘅場次，按 EV 高至低補，受每日擂台上限限制
+    def _aq(m): return any(r.get('o') and (((r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])
+    def _bev(m): return max([max(r.get('ev') or -1,r.get('evb') or -1) for r in m['mkts'] if r.get('o')] or [-1])
+    if ARENA and os.environ.get(A_KEY):
+        cand=[]
+        for sp in('football','nba'):
+            for m in M[sp]:
+                k=key(sp,m);v=cache.get(k);hrs=(ts(m)-now).total_seconds()/3600
+                if v and not v.get('arena') and 0<hrs<=H and _aq(m): cand.append((_bev(m),k,v))
+        for _,k,v in sorted(cand,reverse=True)[:max(0,ACAP-an)]:
+            cache[k+'|old']=v;cache.pop(k);print('擂台補做',k)
 if prov:
     for sp in('football','nba'):
         for m in sorted(M[sp],key=lambda x:x['utc']):
@@ -256,7 +267,7 @@ if prov:
                 if k+'|old' in cache:
                     o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+1
                     if o_.get('arena'): cache[k]['arena']=o_['arena'];cache[k]['arena_asof']=o_.get('arena_asof')
-                elif raw.get('_p') and os.environ.get(A_KEY) and ARENA and an<ACAP and any(r.get('o') and (((r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts']):
+                if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and an<ACAP and any(r.get('o') and (((r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts']):
                     A=arena(sp,m,raw['_p'])
                     if A: cache[k]['arena']=A;cache[k]['arena_asof']=cache[k]['asof'];an+=1;print('arena ok',k,list(A))
             except Exception as e:

@@ -395,3 +395,7 @@ details.pk-safe>summary{color:inherit}
 .aic-sum{line-height:1.6;margin:8px 0 0;font-size:14px}
 @media(max-width:760px){.tabs{grid-template-columns:repeat(6,1fr)}.tabs>button{font-size:12.5px}}
 .cmp-note{background:#141a21;border:1px solid #2a3440;border-radius:8px;padding:8px 10px;line-height:1.55;margin:0 0 10px}
+
+.ps-row>details.dg-more,.ps-row>.pk-acts{flex-basis:100%}.ps-row>.pk-acts{flex-direction:row}
+.dg-more summary{cursor:pointer;color:var(--accent);font-size:13px;padding:4px 0}.dg-more[open]{background:#0f2236;border-radius:8px;padding:6px 10px}
+.pk .pk-acts{margin:6px 0}
