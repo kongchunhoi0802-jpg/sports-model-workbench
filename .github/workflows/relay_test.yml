@@ -4,6 +4,7 @@ on:
     inputs:
       arena: {default: 'grok-4.7,claude-opus-5-5[次],deepseek-v4-pro'}
       gem: {default: 'gemini-3.8-flash,gemini-4-hydrogen'}
+      tt: {default: ''}
 jobs:
   t:
     runs-on: ubuntu-latest
@@ -15,3 +16,5 @@ jobs:
           RELAY2_API_KEY: ${{ secrets.RELAY2_API_KEY }}
           T_ARENA: ${{ inputs.arena }}
           T_GEM: ${{ inputs.gem }}
+          RELAY3_API_KEY: ${{ secrets.RELAY3_API_KEY }}
+          T_TT: ${{ inputs.tt }}
