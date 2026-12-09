@@ -375,5 +375,53 @@
    "line": 2.5,
    "over": 0.6
   }
+ },
+ "football|2026-12-09T18:00:00Z|Verona|Avellino": {
+  "summary": "Verona 近 5 場僅得 1 勝但前鋒 Mosquera 狀態火熱，上輪聯賽梅開二度；客隊 Avellino 位列聯賽前列，近況穩定但客戰面臨考驗。盤口開出主讓半球至半一，融合模型主勝率（56.5%）略高於莊家隱含勝率，惟預期入球客隊稍高顯示防守或有隱憂。",
+  "risk": "雙方預期入球極為接近（主 1.34 對 客 1.36），Verona 近期和局偏多，防守失球可能導致失分。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC8dGaI-crCZlqnAAkfy4JWiEQcKb8ASsVBfEgBuaVh29ftXPHTaY6W7kte0zGuWs2qPnFbzYEuIhBo2QnotAQluKxwGBm_grfzeo9RsWcDocbap3XTyM132JfjrQG3cGbDqWI0X9XU-rHtuSINSUVeE2bTdVtMsUZJ4B3TYL4yq_9-n_Ra7ExKTWZJrgdUA=="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRRiH4Ym1r1C-x4nTFZ3qyVkddCkNon4A_puO2GGDUP6bbOLVgTAZJ5CVvAdo47YATO3jaZ_ASBOaaepSAWWcMUJ8dmqh38pHSm3Bfw0f7QbWYPeIjR_x8Lgd-WT-p5g0OeC2o_lVIKGJ6JKcV2QaE9eJj7J5I232of4441Z5LVM7L8_Wi5AgCBu4j2A8OnE5lZCoPLldkTZGpScjRoI-8F3zPFqTlDw=="
+   },
+   {
+    "t": "apwin.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7mcd2XqYHz2dTSTUGrhi1Zy0YORREgbdiSPMpErfxiPuuJPCy6s_rEPnS2mnMk4oVtySy9AUzbAL9yAcmg-fOQGUa-WmaKQqrgdYNA0ZzP9wdyyqt5QNfmDftHw_ufa2dP8T2x8B85BvTu_8E_cYpCJ6Kl4u2wkUQ"
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKNfptZ-N-EGjZWVunjrlI6iuoiRqAO2sZ9BLt3V9I5OT2JkimyDJv8TOAcSKqcwUMBJ5ho9c1N4lQjq1GLtHaJPJBLuCWHQcVdOJibZAUAbtTetlkKuQlQBBdyHcjiIAhtu1gPfLXk5cXEwMG8WrEujIrIBzzfm0V"
+   }
+  ],
+  "p3": [
+   0.55,
+   0.26,
+   0.19
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "主",
+    "conf": "低"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-09 14:15 HKT",
+  "lu": false,
+  "by": "gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Avellino 排名雖高，但融合模型客勝機率僅 18.3%，低於莊家隱含之 21.1%，缺乏足夠值博空間。"
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  }
  }
 }
