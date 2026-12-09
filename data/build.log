@@ -3,7 +3,7 @@
 0       Market  32890  0.5175   0.9872  0.5889
 1      Poisson  32890  0.4967   1.0142  0.6070
 2       Elo-LR  32890  0.4972   1.0115  0.6054
-3  Features-LR  32890  0.5057   1.0022  0.5991
+3  Features-LR  32890  0.5058   1.0023  0.5991
 4      XGBoost  32890  0.5050   1.0023  0.5992
          model     n     acc  logloss   brier
 0    Elo (raw)  6487  0.6495   0.6331  0.2208
@@ -14,7 +14,7 @@
 0       Market  2355  0.521    0.984
 1      Poisson  2355  0.497    1.006
 2       Elo-LR  2355  0.501    1.007
-3  Features-LR  2355  0.506    0.998
+3  Features-LR  2355  0.505    0.998
 4      XGBoost  2355  0.511    0.995
          model    n    acc  logloss
 0    Elo (raw)  340  0.641    0.657
@@ -26,6 +26,19 @@ wf {'season': '24-25', 'good': ['土超', '蘇超', '西甲'], 'n_good': 185, 'r
 wf {'season': '25-26', 'good': ['土超', '德乙', '意甲', '西乙'], 'n_good': 113, 'roi_good': 0.07309734513274337, 'n_rest': 457, 'roi_rest': 0.0373304157549234, 'roi_all': 0.044421052631578944}
 wf {'season': '26-27', 'good': ['土超', '德乙', '意甲', '西乙', '西甲'], 'n_good': 81, 'roi_good': 0.04037037037037036, 'n_rest': 198, 'roi_rest': -0.07055555555555554, 'roi_all': -0.038351254480286735}
 wf total good 420 0.004095238095238086 rest 0.016011754827875736
+filter 現行「優質賽事」：勝率≥50% 且 EV>0 1605 0.703 -0.0005 ± 0.017 2/6
+filter 只要 EV>0（不限勝率） 9252 0.36 0.0014 ± 0.016 3/6
+filter 勝率≥50% 且 EV>2% 294 0.616 -0.0813 ± 0.044 0/6
+filter 勝率 50–60% 且 EV>0 269 0.565 0.0423 ± 0.056 3/6
+filter 勝率 60–70% 且 EV>0 436 0.628 -0.0259 ± 0.036 3/6
+filter 勝率 70–100% 且 EV>0 900 0.78 -0.0009 ± 0.018 3/6
+filter 勝率≥50%、EV>0、賠率 1.01–1.5 964 0.768 -0.01 ± 0.018 3/6
+filter 勝率≥50%、EV>0、賠率 1.5–2 601 0.616 0.021 ± 0.033 3/6
+filter 勝率≥50%、EV>0、賠率 2–3 39 0.462 -0.0692 ± 0.161 2/6
+filter 融合＋XGBoost＋特徵LR 三個都 EV>0 197 0.624 -0.0736 ± 0.053 3/6
+filter 勝率≥70% 全買（追求命中率） 3514 0.791 -0.0032 ± 0.009 2/6
+filter 開盤價：勝率≥50% 且 EV>0 2100 0.698 -0.0114 ± 0.015 1/6
+filter 開盤價：EV>3%（不限勝率） 2630 0.289 0.0348 ± 0.035 4/6
 league 土超 優質 1842 edge 0.0041 vig 0.075 1x2 48 0.178 0.202 ou 125 0.057 all 173 0.091 score 0.0142
 league 意甲 優質 2039 edge 0.0027 vig 0.056 1x2 153 0.028 0.049 ou 222 0.058 all 375 0.046 score 0.0122
 league 西乙 優質 2487 edge 0.0008 vig 0.064 1x2 23 -0.051 -0.038 ou 147 0.106 all 170 0.084 score 0.0114
@@ -52,7 +65,7 @@ football ml
 Market 0.5175 0.9872 []
 Poisson 0.4967 1.0142 [(0, 33075, 0.294, -0.123), (0.03, 28286, 0.285, -0.126), (0.05, 25408, 0.279, -0.13), (0.1, 19480, 0.262, -0.141)]
 Elo-LR 0.4972 1.0115 [(0, 35127, 0.268, -0.12), (0.03, 29702, 0.258, -0.127), (0.05, 26601, 0.25, -0.136), (0.1, 20235, 0.236, -0.14)]
-Features-LR 0.5057 1.0022 [(0, 31075, 0.295, -0.107), (0.03, 24293, 0.284, -0.107), (0.05, 20724, 0.275, -0.114), (0.1, 13776, 0.252, -0.117)]
+Features-LR 0.5058 1.0023 [(0, 31138, 0.295, -0.107), (0.03, 24364, 0.283, -0.11), (0.05, 20702, 0.275, -0.114), (0.1, 13795, 0.252, -0.119)]
 XGBoost 0.505 1.0023 [(0, 33288, 0.297, -0.098), (0.03, 26219, 0.285, -0.106), (0.05, 22195, 0.275, -0.11), (0.1, 14753, 0.253, -0.122)]
 Blend 0.518 0.9862 [(0, 9252, 0.36, 0.001), (0.03, 2244, 0.281, -0.002), (0.05, 863, 0.263, 0.038), (0.1, 157, 0.21, 0.15)]
 ou
@@ -66,7 +79,7 @@ Poisson 32890 0.4996 0.7168 [(0, 28027, 0.491, -0.044), (0.03, 23512, 0.487, -0.
 Blend 32890 0.5207 0.6915 [(0, 9213, 0.509, 0.006), (0.03, 791, 0.532, 0.076), (0.05, 114, 0.5, 0.066), (0.1, 14, 0.429, 0.011)]
 NBA 缺陣數據配對 10994 / 11064
 NBA odds matched 5250 of 11064 by season {2018: 0, 2019: 0, 2020: 0, 2021: 0, 2022: 0, 2023: 1230, 2024: 1229, 2025: 1228, 2026: 1223, 2027: 340}
-blend coefs [ 0.87977017 -0.00935799] 0.5710722665617547 [ 1.10902717 -0.20205704] 22.33801764661564
+blend coefs [ 0.87977017 -0.00935799] 0.5710722665617547 [ 1.10902717 -0.20205704] 22.338017646615526
 sd {2023: 13.04209198027743, 2024: 12.981669565013238, 2025: 13.117931670399189, 2026: 13.219000400521765, 2027: 13.342956172334322} {2023: 18.443593614381918, 2024: 18.483802541667124, 2025: 18.447422388448516, 2026: 18.435741528866384, 2027: 18.50404716218483}
 NBA ml
 Market 4020 {'acc': 0.6935, 'logloss': 0.5762} []
@@ -97,5 +110,5 @@ football-data books for 26 matches
 odds api events 0
 優質賽事 5 其中優質聯賽 2
 rec football 317 nba 68 with odds nba 0
-{"sport": "nba", "utc": "2026-12-11T00:00:00Z", "date": "2026-12-10", "home": "Charlotte Hornets", "away": "New York Knicks", "pred": {"margin": -1.6, "total": 215.0}, "src": null, "inj": {"home": [{"n": "Kon Knueppel", "st": "Out", "d": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of Clut", "dt": "2026-12-08"}], "away": [{"n": "Jordan Clarkson", "st": "Out", "d": "Clarkson (foot) has been ruled out for Sunday's game against Washington.", "dt": "2026-12-05"}, {"n": "OG Anunoby", "st": "Day-To-Day", "d": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of Sp", "dt": "2026-12-08"}, {"n": "Dalton Knecht", "st": "Day-To-Day", "d": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seve", "dt": "2026-12-07"}]}, "avail": {"adj": 0.5, "home": {"v": 0.0, "d": []}, "away": {"v": 6.5, "d": [{"n": "O. Anunoby", "v": 13.4, "w": 0.3}, {"n": "J. Clarkson", "v": 2.5, "w": 1.0}]}}, "mkts": [{"m": "勝負", "s": "主勝", "line": null, "o": null, "pm": null, "p": {"Elo (raw)": 0.4689, "Elo-LR": 0.4068, "Features-LR": 0.4313, "XGBoost": 0.387, "Margin-Ridge": 0.4597}, "pp": 0.0, "ps": 0.4307, "pb": "平均"}, {"m": "勝負", "s": "客勝", "line": null, "o": null, "pm": null, "p": {"Elo (raw)": 0.5311, "Elo-LR": 0.5932, "Features-LR": 0.5687, "XGBoost": 0.613, "Margin-Ridge": 0.5403}, "pp": 0.0, "ps": 0.5693, "pb": "平均"}], "books": [], "fair_src": null}
-{"sport": "football", "utc": "2026-12-09T18:00:00Z", "lg": "意乙", "home": "Verona", "away": "Avellino", "xg": [1.34, 1.36], "src": "DraftKings", "mkts": [{"m": "勝負", "s": "主勝", "line": null, "o": 1.769, "pm": 0.5362, "p": {"Poisson": 0.3655, "Elo-LR": 0.3633, "Features-LR": 0.4874, "XGBoost": 0.4664, "Blend": 0.5651}, "pp": 0.0, "ps": 0.5651, "pb": "Blend", "ev": -0.0002, "ag": 0, "n": 5}, {"m": "勝負", "s": "和", "line": null, "o": 3.75, "pm": 0.253, "p": {"Poisson": 0.258, "Elo-LR": 0.2824, "Features-LR": 0.263, "XGBoost": 0.2908, "Blend": 0.2516}, "pp": 0.0, "ps": 0.2516, "pb": "Blend", "ev": -0.0565, "ag": 2, "n": 5}, {"m": "勝負", "s": "客勝", "line": null, "o": 4.5, "pm": 0.2108, "p": {"Poisson": 0.3765, "Elo-LR": 0.3543, "Features-LR": 0.2496, "XGBoost": 0.2428, "Blend": 0.1833}, "pp": 0.0, "ps": 0.1833, "pb": "Blend", "ev": -0.1753, "ag": 4, "n": 5, "ob": 4.8, "bb": "Betfair 交易所", "evb": -0.155}, {"m": "大小", "s": "大", "line": 2.5, "o": 1.769, "pm": 0.5246, "p": {"Poisson": 0.5072, "Goals-LR": 0.5217, "Blend": 0.5354}, "pp": 0.0, "ps": 0.5354, "pb": "Blend", "ev": -0.0527, "ag": 0, "n": 3, "ob": 1.8, "bb": "Bet365", "evb": -0.0363}, {"m": "大小", "s": "小", "line": 2.5, "o": 1.952, "pm": 0.4754, "p": {"Poisson": 0.4928, "Goals-LR": 0.4783, "Blend": 0.4646}, "pp": 0.0, "ps": 0.4646, "pb": "Blend", "ev": -0.0929, "ag": 0, "n": 3, "ob": 2.0, "bb": "Bet365", "evb": -0.0708}, {"m": "讓球", "s": "主", "line": -0.5, "o": 1.714, "pm": 0.5385, "p": {"Poisson": 0.3655, "Blend": 0.5474}, "pp": 0.0, "ps": 0.5474, "pb": "Blend", "ev": -0.0616, "ag": 0, "n": 2}, {"m": "讓球", "s": "客", "line": 0.5, "o": 2.0, "pm": 0.4615, "p": {"Poisson": 0.6345, "Blend": 0.4526}, "pp": 0.0, "ps": 0.4526, "pb": "Blend", "ev": -0.0948, "ag": 1, "n": 2}], "books": [{"b": "DraftKings", "ml": [1.7692307692307692,
+{"sport": "nba", "utc": "2026-12-11T00:00:00Z", "date": "2026-12-10", "home": "Charlotte Hornets", "away": "New York Knicks", "pred": {"margin": -1.6, "total": 215.0}, "src": null, "inj": {"home": [{"n": "Kon Knueppel", "st": "Out", "d": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of Clut", "dt": "2026-12-08"}], "away": [{"n": "Jordan Clarkson", "st": "Out", "d": "Clarkson (foot) has been ruled out for Sunday's game against Washington.", "dt": "2026-12-05"}, {"n": "OG Anunoby", "st": "Day-To-Day", "d": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of Sp", "dt": "2026-12-08"}, {"n": "Dalton Knecht", "st": "Day-To-Day", "d": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seve", "dt": "2026-12-07"}]}, "avail": {"adj": 0.5, "home": {"v": 0.0, "d": []}, "away": {"v": 6.5, "d": [{"n": "O. Anunoby", "v": 13.4, "w": 0.3}, {"n": "J. Clarkson", "v": 2.5, "w": 1.0}]}}, "mkts": [{"m": "勝負", "s": "主勝", "line": null, "o": null, "pm": null, "p": {"Elo (raw)": 0.4689, "Elo-LR": 0.4068, "Features-LR": 0.4308, "XGBoost": 0.387, "Margin-Ridge": 0.4597}, "pp": 0.0, "ps": 0.4306, "pb": "平均"}, {"m": "勝負", "s": "客勝", "line": null, "o": null, "pm": null, "p": {"Elo (raw)": 0.5311, "Elo-LR": 0.5932, "Features-LR": 0.5692, "XGBoost": 0.613, "Margin-Ridge": 0.5403}, "pp": 0.0, "ps": 0.5694, "pb": "平均"}], "books": [], "fair_src": null}
+{"sport": "football", "utc": "2026-12-09T18:00:00Z", "lg": "意乙", "home": "Verona", "away": "Avellino", "xg": [1.34, 1.36], "src": "DraftKings", "mkts": [{"m": "勝負", "s": "主勝", "line": null, "o": 1.769, "pm": 0.5362, "p": {"Poisson": 0.3655, "Elo-LR": 0.3633, "Features-LR": 0.4874, "XGBoost": 0.4664, "Blend": 0.5651}, "pp": 0.0, "ps": 0.5651, "pb": "Blend", "ev": -0.0002, "ag": 0, "n": 5}, {"m": "勝負", "s": "和", "line": null, "o": 3.75, "pm": 0.253, "p": {"Poisson": 0.258, "Elo-LR": 0.2824, "Features-LR": 0.2626, "XGBoost": 0.2908, "Blend": 0.2516}, "pp": 0.0, "ps": 0.2516, "pb": "Blend", "ev": -0.0565, "ag": 2, "n": 5}, {"m": "勝負", "s": "客勝", "line": null, "o": 4.5, "pm": 0.2108, "p": {"Poisson": 0.3765, "Elo-LR": 0.3543, "Features-LR": 0.25, "XGBoost": 0.2428, "Blend": 0.1833}, "pp": 0.0, "ps": 0.1833, "pb": "Blend", "ev": -0.1753, "ag": 4, "n": 5, "ob": 4.8, "bb": "Betfair 交易所", "evb": -0.155}, {"m": "大小", "s": "大", "line": 2.5, "o": 1.769, "pm": 0.5246, "p": {"Poisson": 0.5072, "Goals-LR": 0.5217, "Blend": 0.5354}, "pp": 0.0, "ps": 0.5354, "pb": "Blend", "ev": -0.0527, "ag": 0, "n": 3, "ob": 1.8, "bb": "Bet365", "evb": -0.0363}, {"m": "大小", "s": "小", "line": 2.5, "o": 1.952, "pm": 0.4754, "p": {"Poisson": 0.4928, "Goals-LR": 0.4783, "Blend": 0.4646}, "pp": 0.0, "ps": 0.4646, "pb": "Blend", "ev": -0.0929, "ag": 0, "n": 3, "ob": 2.0, "bb": "Bet365", "evb": -0.0708}, {"m": "讓球", "s": "主", "line": -0.5, "o": 1.714, "pm": 0.5385, "p": {"Poisson": 0.3655, "Blend": 0.5474}, "pp": 0.0, "ps": 0.5474, "pb": "Blend", "ev": -0.0616, "ag": 0, "n": 2}, {"m": "讓球", "s": "客", "line": 0.5, "o": 2.0, "pm": 0.4615, "p": {"Poisson": 0.6345, "Blend": 0.4526}, "pp": 0.0, "ps": 0.4526, "pb": "Blend", "ev": -0.0948, "ag": 1, "n": 2}], "books": [{"b": "DraftKings", "ml": [1.7692307692307692, 
