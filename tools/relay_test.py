@@ -3,7 +3,7 @@ import os,json,requests,time
 def chat(base,key,mdl):
     t=time.time()
     try:
-        r=requests.post(base+'/v1/chat/completions',headers={'Authorization':'Bearer '+key},json={'model':mdl,'max_tokens':300,'messages':[{'role':'user','content':'只輸出 JSON：{"p3":[主勝,和,客勝]}，阿森納主場對富咸。'}]},timeout=120)
+        r=requests.post(base+'/v1/chat/completions',headers={'Authorization':'Bearer '+key},json={'model':mdl,'max_tokens':int(os.environ.get('T_MAXTOK') or 300),'messages':[{'role':'user','content':'只輸出 JSON：{"p3":[主勝,和,客勝]}，阿森納主場對富咸。'}]},timeout=120)
         j=r.json() if r.headers.get('content-type','').startswith('application/json') else {}
         txt=((j.get('choices') or [{}])[0].get('message') or {}).get('content') or str(j)[:150]
         print('CHAT',mdl,r.status_code,f'{time.time()-t:.0f}s',repr(txt[:120]),j.get('usage'))
