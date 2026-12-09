@@ -128,7 +128,8 @@ def espn_row(o,prov,nba=False):
     if o.get('tl') and o.get('oo') and o.get('uo'): row['tot']=[float(o['tl']),o['oo'],o['uo']]
     return row if len(row)>1 else None
 AGG=('最高價','平均價')
-def net(b,o): return 1+(o-1)*.95 if b=='Betfair 交易所' else o   # 交易所扣 5% 佣金
+EXC={'Betfair 交易所':.05,'Betfair':.05,'Matchbook':.02,'Smarkets':.02}
+def net(b,o): return 1+(o-1)*(1-EXC[b]) if b in EXC else o   # 交易所要扣佣金（Betfair 5%、Matchbook 2%）
 def sel_price(row,m,s,line,nba):
     if m=='勝負' and row.get('ml'):
         i={'主勝':0,'和':1,'客勝':2}[s]
