@@ -13,7 +13,7 @@ for sp in('football','nba'):
     for m in M[sp]:
         if ts(m['utc'])<=now or not any(r.get('o') for r in m['mkts']): continue
         k0=key(sp,m);old=T['matches'].get(k0) or {}
-        rows=[{k:r.get(k) for k in('m','s','line','o','pm','ps','ev','ag','n','pb')} for r in m['mkts'] if r.get('o')]
+        rows=[{k:r.get(k) for k in('m','s','line','o','pm','ps','ev','ag','n','pb','evb','ob','bb')} for r in m['mkts'] if r.get('o')]
         for r in rows:
             o_=next((z for z in old.get('mkts',[]) if z['m']==r['m'] and z['s']==r['s'] and z['line']==r['line']),None) or {}
             r['o1']=o_.get('o1') or o_.get('o') or r['o']  # 第一次見到嘅賠率
@@ -21,7 +21,7 @@ for sp in('football','nba'):
             if o_.get('qo'): r['qo']=o_['qo'];r['qt']=o_.get('qt');r['qev']=o_.get('qev')
             elif r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0 and r.get('pb') in('Blend','Auto','Blend-Plus'):
                 r['qo']=r['o'];r['qt']=now.strftime('%Y-%m-%dT%H:%MZ');r['qev']=r.get('ev')  # 第一次符合「模型冷門」條件嘅賠率（即係你落注嗰陣）
-        T['matches'][k0]={'sp':sp,'utc':m['utc'],'lg':m.get('lg','NBA'),'home':m['home'],'away':m['away'],'snap':now.strftime('%Y-%m-%dT%H:%MZ'),
+        T['matches'][k0]={'eid':m.get('eid') or old.get('eid'),'sp':sp,'utc':m['utc'],'lg':m.get('lg','NBA'),'home':m['home'],'away':m['away'],'snap':now.strftime('%Y-%m-%dT%H:%MZ'),
             'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena')} if m.get('ai') else None),'res':None}
 # 將「第一次見到嘅賠率」放返入 data.json，俾前端顯示賠率走勢
 for sp in('football','nba'):

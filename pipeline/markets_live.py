@@ -219,6 +219,7 @@ for f in fxo:
     J=EX['dc'];top=sorted(((float(J[i,j]),i,j) for i in range(6) for j in range(6)),reverse=True)[:4];p3p=float(sum(J[i,j] for i in range(GX) for j in range(GX) if i+j>=3))
     recF.append(dict(sport='football',utc=f['utc'],lg=f['lg'],home=f['home'],away=f['away'],xg=[round(float(xh),2),round(float(xa),2)],sc=dict(top=[[i,j,round(p,4)] for p,i,j in top],o3=round(p3p,4)),src=(o or {}).get('prov') or ('DraftKings' if o else None),espn=FID.get((f['lg'],f['home'],f['away'])),mkts=mkts))
     attach_books(recF[-1],[espn_row(o,(o or {}).get('prov'))]+BK+OAPI.get((f['lg'],f['home'],f['away']),[]))
+    if FID.get((f['lg'],f['home'],f['away'])): recF[-1]['eid']=FID[(f['lg'],f['home'],f['away'])]
 # ---------- 優質賽事：聯賽回測評級 + 本場有「融合勝率≥50% 且 EV>0」的選項 ----------
 LQd={r['lg']:r for r in LQ}
 for rec in recF:
