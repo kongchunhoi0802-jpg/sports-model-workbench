@@ -61,6 +61,7 @@ async function refresh(force){
   L.last=Date.now();
   try{L.sb=await getJSON(ESPN+'scoreboard?dates='+ymd(L.dayOff)+'&t='+Date.now());L.err='';}catch(e){L.err='未能讀取 ESPN 即時比分，稍後會自動重試。';}
   const evs=(L.sb&&L.sb.events)||[];
+  if(!evs.length&&!L.err&&L.dayOff===0&&!L.auto){L.auto=1;L.dayOff=1;$$('#lv-day button').forEach(y=>y.classList.toggle('on',y.dataset.off==='1'));L.note='今日冇 NBA 比賽，已幫你跳到下一日。';return refresh(true);}
   if(!L.sel||!evs.find(e=>e.id===L.sel)){const live=evs.find(e=>e.competitions[0].status.type.state==='in');L.sel=(live||evs[0]||{}).id||null;}
   if(L.sel){try{L.sum=await getJSON(ESPN+'summary?event='+L.sel+'&t='+Date.now());}catch(e){L.sum=null;}}
   render();
@@ -69,7 +70,7 @@ async function refresh(force){
 function render(){
   const box=$('#lv-list');if(!box)return;
   const evs=(L.sb&&L.sb.events)||[];
-  $('#lv-err').textContent=L.err;
+  $('#lv-err').textContent=L.err||L.note||'';$('#lv-err').className=L.err?'bad small':'hint small';
   $('#lv-stamp').textContent='最後更新 '+new Date(L.last).toLocaleTimeString('zh-HK',{timeZone:'Asia/Hong_Kong',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false})+'（比賽進行中每 30 秒自動更新）';
   if(!evs.length){box.innerHTML='<p class="hint">這一日沒有 NBA 比賽。</p>';$('#lv-detail').innerHTML='';return;}
   box.innerHTML=evs.map(ev=>{
@@ -158,24 +159,31 @@ function renderDetail(){
     if(tH.length)notes.push(`${esc(H)}犯規麻煩：${esc(tH.join('、'))}。`);
   }
   const fairA=1/(1-p),fairH=1/p;
+  const need=pp=>pp<0.04||pp>0.97?null:1.04/pp;
+  const nA=need(1-p),nH=need(p);
+  const vrow=(name,pp,n)=>`<div class="lv-need"><span>${esc(name)}<small>模型勝率 ${pc(pp)}</small></span>${n?`<b>賠率 ${n.toFixed(2)} 或以上先落</b>`:'<b class="mut">唔好落（勝負已經好明顯）</b>'}</div>`;
+  const verdict=g.st==='in'?`<div class="lv-verdict"><h3>要幾高賠率先落</h3>${vrow(A,1-p,nA)}${vrow(H,p,nH)}<p class="small mut">莊家走地賠率低過呢個數就唔好落。數字每 30 秒跟比分更新。</p></div>`
+    :g.st==='pre'?`<div class="lv-verdict pre"><h3>未開賽</h3><p class="small">走地要開波後先用。想賽前落注，去「今日精選」或「賽程」睇建議。</p></div>`
+    :`<div class="lv-verdict pre"><h3>已完場</h3><p class="small">揀另一場進行中嘅比賽。</p></div>`;
   el.innerHTML=`
   <div class="chart-box lv-head">
     <div class="lv-score"><div><span>${esc(A)}</span><b>${g.st==='pre'?'-':g.as}</b></div><div class="lv-mid">${g.st==='in'?'<i class="dot"></i>':''}${esc(g.st==='pre'?'未開賽':g.detail)}</div><div><b>${g.st==='pre'?'-':g.hs}</b><span>${esc(H)}（主）</span></div></div>
     <div class="table-wrap"><table class="lv-q"><thead><tr><th></th>${qh}<th>總分</th></tr></thead><tbody><tr><td>${esc(A)}</td>${qr(lsA)}<td><b>${g.st==='pre'?'-':g.as}</b></td></tr><tr><td>${esc(H)}</td>${qr(lsH)}<td><b>${g.st==='pre'?'-':g.hs}</b></td></tr></tbody></table></div>
   </div>
-  <div class="cards lv-cards">
-    <div class="card"><div class="k">本站即時勝率</div><div class="v">${esc(A)} ${pc(1-p)}</div><div class="s">${esc(H)} ${pc(p)}</div></div>
-    <div class="card"><div class="k">公平賠率（未計抽水）</div><div class="v">${fairA<100?fairA.toFixed(2):'100+'} / ${fairH<100?fairH.toFixed(2):'100+'}</div><div class="s">客 / 主</div></div>
-    <div class="card"><div class="k">ESPN 即時勝率</div><div class="v">${espn==null?'-':esc(A)+' '+pc(1-espn)}</div><div class="s">${espn==null?'開賽後顯示':esc(H)+' '+pc(espn)}</div></div>
-    <div class="card"><div class="k">賽前讓分（主隊）</div><div class="v">${sp==null?'-':(sp>0?'+':'')+sp}</div><div class="s">${sp==null?'找不到盤口，當作 0':'來源：'+esc(src)}</div></div>
-  </div>
-  <div class="chart-box"><h3>值博計算</h3>
-    <p class="hint small">輸入你看到的走地賠率（小數賠率）。期望值 = 勝率 × 賠率 − 1；為正才代表按模型有值博。</p>
+  ${verdict}
+  <div class="chart-box"><h3>輸入你見到嘅走地賠率</h3>
     <div class="lv-ev">
       <label>${esc(A)} 賠率<input type="number" step="any" min="1.01" id="lv-oa" inputmode="decimal"></label>
       <label>${esc(H)} 賠率<input type="number" step="any" min="1.01" id="lv-oh" inputmode="decimal"></label>
     </div>
     <div id="lv-evout" class="lv-evout"></div>
+  </div>
+  <details class="fold lv-more"${L.fold?' open':''}><summary>更多比賽數據（勝率、手風、球員、走勢）</summary>
+  <div class="cards lv-cards">
+    <div class="card"><div class="k">本站即時勝率</div><div class="v">${esc(A)} ${pc(1-p)}</div><div class="s">${esc(H)} ${pc(p)}</div></div>
+    <div class="card"><div class="k">公平賠率（未計抽水）</div><div class="v">${fairA<100?fairA.toFixed(2):'100+'} / ${fairH<100?fairH.toFixed(2):'100+'}</div><div class="s">客 / 主</div></div>
+    <div class="card"><div class="k">ESPN 即時勝率</div><div class="v">${espn==null?'-':esc(A)+' '+pc(1-espn)}</div><div class="s">${espn==null?'開賽後顯示':esc(H)+' '+pc(espn)}</div></div>
+    <div class="card"><div class="k">賽前讓分（主隊）</div><div class="v">${sp==null?'-':(sp>0?'+':'')+sp}</div><div class="s">${sp==null?'找不到盤口，當作 0':'來源：'+esc(src)}</div></div>
   </div>
   ${ref?`<div class="chart-box"><h3>歷史反超參考</h3><p class="small">近兩季，第 ${ref.t} 分鐘左右落後 ${ref.lo}${ref.hi<99?'–'+ref.hi:'+'} 分的球隊，最後反勝 <b>${pc(ref.act)}</b>（${ref.n} 次）；模型估算平均 ${pc(ref.mod)}。${ref.actf!=null?`如果落後一方是賽前讓 4 分以上的熱門，反勝率是 <b>${pc(ref.actf)}</b>（${ref.nf} 次）。`:''}${trailFav?'<br>這場落後一方正是賽前熱門，模型已按賽前讓分計入。':''}</p></div>`:''}
   <div class="chart-box"><h3>比賽數據</h3>
@@ -199,9 +207,10 @@ function renderDetail(){
     ${injT(injuries(sum,aid),A)}${injT(injuries(sum,hid),H)}
   </div>
   ${pi.last.length?`<div class="chart-box"><h3>最近得分</h3><ul class="lv-plays">${pi.last.map(x=>`<li><span class="mut">${esc(x.t)}</span> ${esc(x.x)} <b>${esc(x.s)}</b></li>`).join('')}</ul></div>`:''}
-  `;
+  </details>`;
+  const fd=el.querySelector('.lv-more');if(fd)fd.addEventListener('toggle',()=>{L.fold=fd.open;});
   const evCalc=()=>{const oa=+$('#lv-oa').value,oh=+$('#lv-oh').value;const out=[];
-    const one=(name,pp,o,pick)=>{if(!(o>1))return;const ev=pp*o-1;out.push(`<div class="lv-evrow"><span>${esc(name)} @ ${o}</span><span>勝率 ${pc(pp)}，保本 ${pc(1/o)}</span><b class="${ev>0?'pos':'neg'}">期望值 ${(ev*100).toFixed(1)}%</b><button type="button" class="lv-log" data-pick="${esc(pick)}" data-o="${o}">記錄這注</button></div>`);};
+    const one=(name,pp,o,pick)=>{if(!(o>1))return;const ev=pp*o-1;const v=ev>=0.04?['pos','可以落']:ev>0?['mut','優勢太細，唔落都得']:['neg','唔好落'];out.push(`<div class="lv-evrow"><span>${esc(name)} @ ${o}</span><b class="${v[0]}">${v[1]}</b><span class="small mut">期望值 ${(ev*100).toFixed(1)}%</span><button type="button" class="lv-log" data-pick="${esc(pick)}" data-o="${o}">記錄這注</button></div>`);};
     one(A,1-p,oa,A+' 獨贏（走地）');one(H,p,oh,H+' 獨贏（走地）');
     if(oa>1&&oh>1){const vig=1/oa+1/oh-1;out.push(`<p class="small mut">這個走地盤的抽水約 ${(vig*100).toFixed(1)}%。</p>`);}
     $('#lv-evout').innerHTML=out.join('')||'<p class="hint small">輸入賠率後顯示。</p>';
@@ -256,7 +265,7 @@ async function open(){
 }
 document.addEventListener('DOMContentLoaded',()=>{
   const b=document.querySelector('#tabs button[data-tab="live"]');if(b)b.addEventListener('click',open);
-  $$('#lv-day button').forEach(x=>x.addEventListener('click',()=>{L.dayOff=+x.dataset.off;$$('#lv-day button').forEach(y=>y.classList.toggle('on',y===x));L.sel=null;L.sum=null;refresh(true);}));
+  $$('#lv-day button').forEach(x=>x.addEventListener('click',()=>{L.dayOff=+x.dataset.off;L.note='';L.auto=1;$$('#lv-day button').forEach(y=>y.classList.toggle('on',y===x));L.sel=null;L.sum=null;refresh(true);}));
   const r=$('#lv-refresh');if(r)r.addEventListener('click',()=>refresh(true));
   if(location.hash==='#live'&&b)b.click();
 });

@@ -35,9 +35,13 @@ function barHTML(p,sport){
   const cls=sport==='nba'?['h','a']:['h','d','a'];
   return '<div class="bar">'+p.map((x,i)=>`<div class="${cls[i]}${x===mx?' pick':''}" style="width:${x*100}%">${x>=0.12?Math.round(x*100):''}</div>`).join('')+'</div>';
 }
+const TAB2=new Set(['rec','board','review','backtest','lab','about']);
 function setTab(t){
+  const t2=$('#tabs2'),mb=$('#tabs button[data-tab="more"]');
+  if(t==='more'){const o=t2.hidden;t2.hidden=!o;mb.setAttribute('aria-expanded',o);return;}
+  t2.hidden=!TAB2.has(t);mb.setAttribute('aria-expanded',TAB2.has(t));
   S.tab=t;
-  $$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));
+  $$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===t||(b.dataset.tab==='more'&&TAB2.has(t))));
   $$('.panel').forEach(p=>p.classList.toggle('on',p.id==='tab-'+t));
   if(t==='review')renderReview();
   if(t==='backtest')renderBacktest();
@@ -65,17 +69,39 @@ function setSport(sp){
 
 /* ---------- Fixtures ---------- */
 const BASKET=[];const openSet=new Set();const oddsMem={};
+function fxMkt(f,sp){return ((DATA.markets||{})[sp]||[]).find(m=>m.utc===f.utc&&m.home===f.home&&m.away===f.away)||null;}
+function fxVerdict(m,sp){
+  if(!m)return {k:'na',t:'未有賠率',s:'通常開賽前 1–3 日先有賠率。'};
+  m.sport=sp;
+  const c=m.mkts.filter(r=>r.o&&PRIMS.has(r.pb)&&r.ev!=null).map(r=>pkBest(m,r));
+  if(!c.length){const w=m.mkts.filter(r=>r.m==='勝負'&&r.ps!=null).sort((a,b)=>b.ps-a.ps)[0];
+    return {k:'na',t:'未有賠率',s:w?`模型睇好 ${recLabel(m,w)}（勝率 ${fmtP(w.ps)}）。賠率通常開賽前 1–3 日先有。`:'通常開賽前 1–3 日先有賠率。'};}
+  const ok=r=>!(sp==='football'&&r.m==='大小'&&m.xg&&r.line!=null&&pkOU(m,r)<0.5);
+  const safe=c.filter(r=>r.ps>=0.5&&ok(r)).sort((a,b)=>b.ev-a.ev);
+  const mk=(r,extra)=>Object.assign({m,main:r,alt:c.filter(z=>z!==r).sort((a,b)=>b.ev-a.ev)[0],avoid:null,conf:pkConf(r)},extra||{});
+  const go=safe.find(r=>r.ev>0);
+  if(go){const st=Math.floor(PK.bank*Math.min(0.08,pkKelly(go)/4)/10)*10;
+    return {k:'go',t:`建議落：${go.m} ${recLabel(m,go)}`,s:`賠率 ${go.o.toFixed(2)} 或以上${go.bk?'（'+go.bk+'）':''}，勝率 ${fmtP(go.ps)}，期望值 +${(go.ev*100).toFixed(1)}%${st?`，落 HK$${st}`:''}`,ev:go.ev,x:mk(go,{stake:st})};}
+  const dg=c.filter(isDog).sort((a,b)=>b.ev-a.ev)[0];
+  if(dg){const st=Math.max(10,Math.floor(PK.bank*0.005/10)*10);
+    return {k:'dog',t:`冷門細注：${recLabel(m,dg)}`,s:`賠率 ${dg.o.toFixed(2)}，勝率只有 ${fmtP(dg.ps)}（多數會輸），想玩只落 HK$${st}`,ev:dg.ev,x:mk(dg,{stake:0})};}
+  const nr=safe.find(r=>r.ev>-0.01);
+  if(nr)return {k:'near',t:`接近打和：${recLabel(m,nr)}`,s:`賠率 ${nr.o.toFixed(2)}，期望值 ${(nr.ev*100).toFixed(1)}%，賠率再升少少先抵，唔落都得`,ev:nr.ev,x:mk(nr,{stake:0})};
+  const b=safe[0]||c.sort((a,b)=>b.ps-a.ps)[0];
+  return {k:'no',t:'唔建議落：賠率唔抵',s:`最大機會係 ${recLabel(m,b)}（勝率 ${fmtP(b.ps)}），但賠率 ${b.o.toFixed(2)} 太低，要 ${(1.02/b.ps).toFixed(2)} 或以上先值得`,ev:b.ev,x:mk(b,{stake:0})};}
 function renderFixtures(){
-  const sp=S.sport,list=DATA[sp].fixtures.filter(f=>sp==='nba'||S.lg==='全部'||f.lg===S.lg);
-  $('#fx-hint').textContent=sp==='football'
-    ?'17 個歐洲聯賽（五大聯賽及英冠、荷甲、葡超、土超等）未來 14 天，時間為香港時間。賽程沒有賠率：點開一場，輸入賠率就能算出淨優勢。'
-    :'NBA 未來 9 天，時間為香港時間。點開一場可看各模型預測並核對賠率。';
-  if(!list.length){$('#fx-list').innerHTML='<div class="empty">沒有符合的賽事</div>';return;}
-  const items=list.map(f=>({f,d:hk(f.utc),p:probs(f,S.model,sp)}));
-  if(S.sort==='conf')items.sort((a,b)=>Math.max(...b.p)-Math.max(...a.p));
+  const sp=S.sport;let list=DATA[sp].fixtures.filter(f=>sp==='nba'||S.lg==='全部'||f.lg===S.lg);
+  $('#fx-hint').innerHTML='<span class="fv-key go">綠＝建議落</span><span class="fv-key dog">黃＝冷門細注</span><span class="fv-key no">灰＝唔好落</span>撳一場睇原因。時間係香港時間。';
+  let items=list.map(f=>{const m=fxMkt(f,sp),v=fxVerdict(m,sp);const w=m&&m.mkts.filter(r=>r.m==='勝負'&&r.ps!=null);
+    const p=w&&w.length===(sp==='nba'?2:3)?(sp==='nba'?[w.find(r=>r.s==='主勝').ps,w.find(r=>r.s==='客勝').ps]:['主勝','和','客勝'].map(k=>w.find(r=>r.s===k).ps)):probs(f,S.model,sp);
+    return {f,d:hk(f.utc),p,v};});
+  if(S.show==='bet')items=items.filter(x=>x.v.k==='go'||x.v.k==='dog');
+  if(!items.length){$('#fx-list').innerHTML=`<div class="empty">${S.show==='bet'?'暫時冇建議落或者冷門細注嘅場次。':'沒有符合的賽事'}</div>`;return;}
+  const RK={go:0,dog:1,near:2,no:3,na:4};
+  if(S.sort==='conf')items.sort((a,b)=>RK[a.v.k]-RK[b.v.k]||(b.v.ev||-9)-(a.v.ev||-9)||a.d-b.d);
   else items.sort((a,b)=>a.d-b.d);
   let html='',lastDay='';
-  items.forEach(({f,d,p},i)=>{
+  items.forEach(({f,d,p,v},i)=>{
     const day=hkDay(d);
     if(S.sort==='time'&&day!==lastDay){html+=`<div class="day">${day}</div>`;lastDay=day;}
     const id=sp+'|'+f.utc+'|'+f.home+'|'+f.away;
@@ -86,8 +112,10 @@ function renderFixtures(){
         <div class="m-teams"><span>${zh(f.home)} <em>主</em></span><span class="vs">對 ${zh(f.away)} <em>客</em>　${f.home===zh(f.home)?'':f.home+' / '+f.away}</span></div>
         ${barHTML(p,sp)}
         <div class="chev">›</div>
+        <div class="fv ${v.k}"><b>${esc(v.t)}</b><span>${esc(v.s)}</span></div>
       </div>
-      <div class="m-body">${bodyHTML(f,sp)}</div></div>`;
+      <div class="m-body">${v.x?`<p class="fv-why">${esc(pkWhy(v.x))}</p><button type="button" class="more fv-open">睇完整分析／記錄</button>`:''}
+        <details class="fold"><summary>各模型勝率＋用自己見到嘅賠率計</summary>${bodyHTML(f,sp)}</details></div></div>`;
   });
   $('#fx-list').innerHTML=(sp==='football'?`<div class="legend"><span><i style="background:var(--home)"></i>主勝</span><span><i style="background:var(--draw)"></i>和</span><span><i style="background:var(--away)"></i>客勝</span></div>`:`<div class="legend"><span><i style="background:var(--home)"></i>主隊勝</span><span><i style="background:var(--away)"></i>客隊勝</span></div>`)+html;
   $$('#fx-list .match').forEach(el=>{
@@ -97,6 +125,7 @@ function renderFixtures(){
     head.addEventListener('click',toggle);
     head.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});
     wireCalc(el,it.f,sp,el.dataset.id);
+    const fo=el.querySelector('.fv-open');if(fo)fo.addEventListener('click',()=>pkDetail(it.v.x,null));
   });
 }
 function bodyHTML(f,sp){
@@ -792,15 +821,17 @@ function pkPoints(x){const {m,main:r}=x,nba=m.sport==='nba',P=[];
 function pkScoreTxt(m){if(m.sport==='nba'){const h=(m.pred.total+m.pred.margin)/2,a=m.pred.total-h;return `約 ${Math.round(h)}-${Math.round(a)}`;}if(m.sc&&m.sc.top)return m.sc.top.map(z=>z[0]+'-'+z[1]).join(' / ')+`（3 球或以上 ${Math.round(m.sc.o3*100)}%）`;if(!m.xg)return '—';const o=pkOU(m,{s:'大',line:2.5});return pkScores(m.xg).map(z=>z[0]).join(' / ')+`（3 球或以上 ${Math.round(o*100)}%）`;}
 const pkCC=c=>c==='中高'?'c-hi':c==='中等'?'c-mid':'c-lo';
 function pkTime(m){const d=hk(m.utc);return `${hkDay(d)} ${hkTime(d)}`;}
+function pkFold(h){if(!h)return '';const n=(h.match(/class="ps-row"/g)||[]).length;
+  h=h.replace('<div class="pk-safe"><h3>','<details class="pk-safe fold"><summary><h3>').replace('</h3>',`${n?'　'+n+' 場':'　冇'}</h3></summary>`);
+  const k=h.lastIndexOf('</div>');return h.slice(0,k)+'</details>'+h.slice(k+6);}
 function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;const L=pkBuild();window._PK=L;
-  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`+pkSafeHTML()+pkDogHTML();return;}
+  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`+pkFold(pkSafeHTML())+pkFold(pkDogHTML());return;}
   const tot=L.reduce((a,x)=>a+x.stake,0),pos=L.filter(x=>x.main.ev>0).length;
   const rank=L.map((x,i)=>`<span>#${i+1} ${x.main.m==='大小'?esc(zh(x.m.home))+' ':''}${esc(pkLab(x.m,x.main))}</span>`).join('<i>›</i>');
   const buy=L.filter(x=>x.stake>0);
   const verdict=buy.length?`<div class="pk-verdict go"><h2>今日建議落注 ${buy.length} 注，合共 HK$${tot}</h2>${buy.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${x.m.sport==='nba'?'NBA':esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>賠率 ${x.main.o.toFixed(2)} 或以上${x.main.bk?'（'+esc(x.main.bk)+'）':''}　落 HK$${x.stake}</span></div></div>`).join('')}<p>其餘場次期望值唔係正數，唔建議落。開賽前賠率如果跌咗，期望值可能變負，就唔好落。</p></div>`
     :`<div class="pk-verdict no"><h2>今日冇值得落嘅注，建議唔落</h2><p>未來 ${PK.win} 小時入面，勝率 50% 或以上嘅選項，賠率全部都唔夠高（期望值唔係正數）。可以將「時間」改做 48 或 72 小時再睇。</p></div>`;
-  el.innerHTML=verdict+pkNearHTML(L)+pkSafeHTML()+pkDogHTML()+`<div class="pk-sum"><b>今日排序</b><div class="pk-rank">${rank}</div><p class="small mut">${L.length} 場入選，其中 ${pos} 場期望值為正。排序以融合模型期望值為準，並只揀勝率 50% 或以上的選項。</p></div>
-  <div class="pk-grid">${L.map((x,i)=>{const {m,main:r,alt,avoid}=x;return `<article class="pk" data-i="${i}" tabindex="0" role="button">
+  el.innerHTML=verdict+`<div class="pk-grid">${L.map((x,i)=>{const {m,main:r,alt,avoid}=x;return `<article class="pk" data-i="${i}" tabindex="0" role="button">
     <header><span class="pk-n">#${i+1}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>
     <div class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</div>
     <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span>${isDog(r)?'<span class="tg d">冷門值博</span>':''}</div>
@@ -809,11 +840,11 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;const L=pkBuil
     <dl><dt>比分</dt><dd>${pkScoreTxt(m)}</dd>${alt?`<dt class="b">次選</dt><dd>${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</dd>`:''}${avoid?`<dt class="r">避開</dt><dd>${esc(pkLab(m,avoid))}${avoid.o>=2.5?' 高賠':''}</dd>`:''}</dl>
   </article>`;}).join('')}</div>
   <div class="pk-bank"><b>資金配置</b><span class="mono">${L.map(x=>x.stake).join(' / ')}，合計 ${tot} / ${PK.bank}</span><span class="small mut">期望值不是正數的場次不分配；每場最多本金 ${PK.mode==='kelly'?'8%':'25%'}，其餘留起。</span></div>
-  <p class="pk-warn">下注前確認賠率未大幅變動；賠率跌到期望值變負就不要落。模型回測未證明長期跑贏莊家，以上只是按數據排序的參考。</p>`;
+  <h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkFold(pkSafeHTML())}${pkFold(pkNearHTML(L))}`;
   $$('#pk-body .pk').forEach(c=>{const f=()=>pkDetail(L[+c.dataset.i],+c.dataset.i);c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter')f();});});}
 function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
   box.innerHTML=`<div class="pkm"><button type="button" class="pkm-x" aria-label="關閉">×</button>
-   <div class="pk-n">第 ${i+1} 場</div><h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
+   ${i==null?'':`<div class="pk-n">第 ${i+1} 場</div>`}<h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
    <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span></div>
    <div class="pk-main big"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">建議金額：${x.stake?x.stake+' / '+PK.bank:'0（不建議落注）'}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b></div></div>
    <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>
@@ -849,6 +880,7 @@ async function init(){
   $('#model-sel').addEventListener('change',onModel);$('#model-sel2').addEventListener('change',onModel);
   $('#lg-sel').addEventListener('change',e=>{S.lg=e.target.value;renderFixtures()});
   $('#sort-sel').addEventListener('change',e=>{S.sort=e.target.value;renderFixtures()});
+  $('#fx-show').addEventListener('change',e=>{S.show=e.target.value;renderFixtures()});
   $('#b-date').value=hkDate(new Date());
   $('#bet-form').addEventListener('submit',async e=>{
     e.preventDefault();
