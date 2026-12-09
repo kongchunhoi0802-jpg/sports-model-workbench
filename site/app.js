@@ -249,6 +249,9 @@ function renderBacktest(){
 const API=(()=>{const raw=window.__API_BASE__||'';if(raw.startsWith('__PORT_'))return ['localhost','127.0.0.1'].includes(location.hostname)?'http://localhost:8000':'';return raw;})();
 let BETS=[],apiOk=true;
 async function api(path,opt){const r=await fetch(API+path,Object.assign({headers:{'Content-Type':'application/json'}},opt||{}));if(!r.ok)throw new Error(r.status);return r.json();}
+async function wireSync(){const c=$('#my-code');if(!c||!apiOk)return;try{const r=await api('/api/me');c.textContent=r.code;}catch(e){}
+  $('#copy-code').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(c.textContent);$('#copy-code').textContent='已複製';};
+  $('#claim-btn').onclick=async()=>{const v=$('#claim-code').value.trim();if(!v)return;try{const r=await api('/api/claim',{method:'POST',body:JSON.stringify({code:v})});$('#claim-msg').textContent=r.moved?`已攞返 ${r.moved} 張注單。`:'搵唔到呢個記錄碼嘅注單，請檢查有冇貼錯。';if(r.moved)renderLog();}catch(e){$('#claim-msg').textContent='連線失敗，請再試。';}};}
 async function loadBets(){try{BETS=await api('/api/bets');apiOk=true;}catch(e){apiOk=false;}}
 const effOdds=b=>b.kind==='parlay'?b.legsArr.filter(l=>l.status!=='走盤').reduce((a,l)=>a*l.odds,1):b.odds;
 const legMult=l=>({'贏':l.odds,'贏半':(1+l.odds)/2,'走盤':1,'輸半':0.5,'輸':0})[l.status];
@@ -313,6 +316,7 @@ async function renderLog(reload=true){
   renderDraft();
   const allB=BETS.map(prep);const bets=allB.filter(b=>inD(b.date,LG.date)&&inB(b.prob==null?null:+b.prob,LG.band)&&(LG.kind==='all'||(b.kind||'single')===LG.kind)&&(LG.res==='all'||b.status===LG.res)).sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
   const fNote=bets.length!==allB.length?`<div class="small mut" style="grid-column:1/-1">篩選後 ${bets.length} / ${allB.length} 張注單</div>`:'';
+  wireSync();
   $('#store-note').textContent=apiOk?(window._AUTO_N?`已按賽果自動結算 ${window._AUTO_N} 張注單（可以手動改返）。`:'')+'完場後網站會按賽果自動結算待定注單；記錄存在伺服器資料庫，仍建議定期匯出 CSV 備份。':'無法連線到記錄資料庫，目前的新增不會被保存，請稍後重試。';
   const settled=bets.filter(b=>DONE.has(b.status)&&b.status!=='走盤'),staked=settled.reduce((a,b)=>a+b.stake,0),profit=bets.reduce((a,b)=>a+pnl(b),0);
   const wins=settled.filter(b=>WINS.has(b.status)).length,pend=bets.filter(b=>b.status==='待定');
