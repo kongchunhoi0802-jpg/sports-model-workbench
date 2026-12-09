@@ -423,5 +423,154 @@
    "line": 2.5,
    "over": 0.53
   }
+ },
+ "football|2026-12-09T19:00:00Z|Empoli|Sudtirol": {
+  "summary": "Empoli目前排意乙包尾且連續12場聯賽不勝兼場場失球，今仗更有Bandinelli、Cauz、Magnino及Monaco確定缺陣（Saporiti上陣成疑），主帥Tonelli被迫棄用4-2-3-1改踢4-4-2。客隊Sudtirol雖同樣傷兵不少（El Kaouakibi、Varnier、Bjarkason、Tait、Cragno缺陣）且近3場不勝，但DraftKings開出客勝3.2倍（隱含29.7%）明顯高於融合模型（32.3%）及主流莊家（2.75至3.0倍），主隊讓球及獨贏均顯得過熱。",
+  "risk": "Sudtirol同樣有Cragno及Tait等5名球員缺陣且近3場不勝，加上Empoli護級搶分戰意極高，若主隊變陣4-4-2成功收緊防守，客隊未必能全取三分。",
+  "src": [
+   {
+    "t": "pianetaempoli.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqee3JbZR2yOykw4Zv4ddBOtsZEY-EvtDdjFxA3VpEVW4Z67FXz_7xz-0H-6NXNxdmU4ZjWPlTdrSpnnodXe29JLM42oB-CvxqIEnAEIif1CpXakNqHtXn8Vruf8PH-wxvw9sPb0ixV0KnIJIx0d5HIoYyGo7sEDAT2ZbACA=="
+   },
+   {
+    "t": "empolichannel.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFue8YwdN9iYMYilcyJBKxl4wnpVwonZr4-0uNJhph9ZC5aJtX0_DJmTLximrbpkOKmo22F-gAX9oGiwmeO3sOzO_rH4qIs8F5i04P5n1MimAsivFpnB0P38-726uQwMPl-9DongRmdNm9ok3pu11UZ-vHdvdRo5FsCwF-nFrlSK7mTelNBAqZpQKnlnOfDoN92HgWJMRQihBHv3_z3khkNx0v0DqPjB5NZ-_d2"
+   },
+   {
+    "t": "empolichannel.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTZWN_zB9KI5v_Yveyrh-s7llEaCbl2VKY8diTTd4oMa8JcAUPjicTShasi3tUMY2VK8WK8iieIrpVRSrGSwLdcsQVMUE1d-0oJ8iHNCGqd6ROxVPi3SXOmCvUsoAheyPsR0oD3eCGWTEHRklGYnoc3sYqxb5VmOyuDSNqsCmwieWwC1bhSlkNJZr0Kt6UUtJPtTmvX7FOR5kYeQtaLlOpDKItx3tiutriYHXNgu4zNX8wM7kNQNr-jsuDONI="
+   },
+   {
+    "t": "betscanner.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNa2_DI5jH4o-aERhCAMCV-zrEmFG6NjEv5VABFC3DQIgOxs8TCOs4BTdxh-0GbMqJWgOvJy8KLi1d1DQ5re5j7E9vOkdXqt-fqNfagj5cKxZ6Ubp-9hWmZk685d15o0DJbkyCBscQEPdW_nV8Z7XDUQgqiUDpGGfHdJ1s4iWStwwou4aXxXU7jA=="
+   }
+  ],
+  "p3": [
+   0.36,
+   0.305,
+   0.335
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-09 15:14 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "Empoli近12場不勝兼防線持續失守，中場主力缺陣迫使變陣；DraftKings的3.2倍客勝賠率較同業及融合模型（32.3%）均被低估，具值博空間。",
+   "m": "勝負",
+   "o": 3.2,
+   "ev": 0.0338,
+   "ps": 0.3231
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.465
+  },
+  "arena": {
+   "DeepSeek": {
+    "p3": [
+     0.366,
+     0.301,
+     0.333
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "Empoli 包尾、12場聯賽不勝兼防線連續12場失波，中場多名主力缺陣；DraftKings 客勝3.2高於其他莊家2.75–2.87，融合模型32.3%略高於其隱含31.3%。",
+     "m": "勝負",
+     "o": 3.2,
+     "ev": 0.0338,
+     "ps": 0.3231
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.459
+    }
+   },
+   "Qwen": {
+    "p3": [
+     0.36,
+     0.31,
+     0.33
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低至中"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "模型客勝 32.3% 略高於莊家隱含 29.7%，且 Empoli 狀態極差、防線弱；但 Sudtirol 近 3 場不勝、傷兵多，主場護級動機仍可能令客勝風險偏高。",
+     "m": "勝負",
+     "o": 3.2,
+     "ev": 0.0338,
+     "ps": 0.3231
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    }
+   },
+   "GLM": {
+    "p3": [
+     0.36,
+     0.3,
+     0.34
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低"
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "Empoli 12場不勝、防線連續失波且中場主力缺陣，客勝 3.2 而模型 32.3% 高於莊家隱含，值博。",
+     "m": "勝負",
+     "o": 3.2,
+     "ev": 0.0338,
+     "ps": 0.3231
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    }
+   }
+  },
+  "arena_asof": "2026-12-09 15:14 HKT"
  }
 }
