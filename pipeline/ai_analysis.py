@@ -199,7 +199,9 @@ def call_inner(sp,m):
 def clean(sp,m,v):
     def norm(a,n):
         try:
-            a=[max(0.0,float(x)) for x in a][:n];s=sum(a);return [round(x/s,3) for x in a] if len(a)==n and s>0 else None
+            a=[max(0.0,float(x)) for x in a][:n]
+            if a and min(a)>1.01: a=[1/x for x in a]  # 有啲 AI 會畀賠率而唔係機率
+            s=sum(a);return [round(x/s,3) for x in a] if len(a)==n and s>0 else None
         except Exception: return None
     out={'summary':str(v.get('summary',''))[:600],'risk':str(v.get('risk',''))[:200],'src':v.get('src',[]),
          'p3':norm(v.get('p3'),3) if sp!='nba' else None,'ml':norm(v.get('ml'),2) if sp=='nba' else None,'lean':[],'auto':True,
