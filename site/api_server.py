@@ -14,8 +14,10 @@ app=FastAPI();app.add_middleware(CORSMiddleware,allow_origins=["*"],allow_method
 class Bet(BaseModel):
     date:str;sport:str='足球';match:str='';pick:str='';stake:float;odds:float;status:str='待定';kind:str='single';legs:str='';prob:Optional[float]=None
 class St(BaseModel):
-    status:str
+    status:Optional[str]=None
     legs:Optional[str]=None
+    odds:Optional[float]=None
+    stake:Optional[float]=None
 COLS="id,date,sport,match,pick,stake,odds,status,kind,legs,prob"
 def row(r):return dict(zip(COLS.split(','),r))
 V=lambda v:v or 'anon'
@@ -31,9 +33,9 @@ def add(b:Bet,x_visitor_id:Optional[str]=Header(None)):
     c=db.execute("INSERT INTO bets(visitor,date,sport,match,pick,stake,odds,status,kind,legs,prob) VALUES(?,?,?,?,?,?,?,?,?,?,?)",[V(x_visitor_id),b.date,b.sport,b.match,b.pick,b.stake,b.odds,b.status,b.kind,b.legs,b.prob]);db.commit();return {'id':c.lastrowid}
 @app.patch('/api/bets/{i}')
 def upd(i:int,s:St,x_visitor_id:Optional[str]=Header(None)):
-    if s.legs is not None: db.execute("UPDATE bets SET status=?,legs=? WHERE id=? AND visitor=?",[s.status,s.legs,i,V(x_visitor_id)])
-    else: db.execute("UPDATE bets SET status=? WHERE id=? AND visitor=?",[s.status,i,V(x_visitor_id)])
-    db.commit();return {'ok':True}
+    f=[(k,v) for k,v in (('status',s.status),('legs',s.legs),('odds',s.odds),('stake',s.stake)) if v is not None]
+    if f: db.execute("UPDATE bets SET "+",".join(k+"=?" for k,_ in f)+" WHERE id=? AND visitor=?",[v for _,v in f]+[i,V(x_visitor_id)]);db.commit()
+    return {'ok':True}
 @app.delete('/api/bets/{i}')
 def dele(i:int,x_visitor_id:Optional[str]=Header(None)):
     db.execute("DELETE FROM bets WHERE id=? AND visitor=?",[i,V(x_visitor_id)]);db.commit();return {'ok':True}

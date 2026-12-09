@@ -399,3 +399,5 @@ details.pk-safe>summary{color:inherit}
 .ps-row>details.dg-more,.ps-row>.pk-acts{flex-basis:100%}.ps-row>.pk-acts{flex-direction:row}
 .dg-more summary{cursor:pointer;color:var(--accent);font-size:13px;padding:4px 0}.dg-more[open]{background:#0f2236;border-radius:8px;padding:6px 10px}
 .pk .pk-acts{margin:6px 0}
+
+.lo-w{display:flex;align-items:center;gap:2px;font-size:13px}.lo,.lgo,.eo,.es{width:68px;padding:4px 6px;background:var(--surface);border:1px solid var(--border);border-radius:6px;color:inherit;font-size:14px;min-height:32px}.lgo{width:62px}.es{width:64px}
