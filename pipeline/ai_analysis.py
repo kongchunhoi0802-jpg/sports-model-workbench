@@ -72,6 +72,19 @@ def _try(fn):
             except ConnectionError as e: last=str(e);time.sleep(5*(t+1))
             except (ValueError,KeyError,AttributeError,IndexError) as e: last=f'{mdl} bad output {e!r}'[:120];break
     raise RuntimeError('relay failed: '+str(last))
+def espn_extra(sp,m):
+    """ESPN 免費數據：已公佈首發（開波前約 1 小時）、陣型、ESPN 新聞標題。"""
+    if sp!='football' or not m.get('espn'): return ''
+    try:
+        lg,eid=m['espn'];d=requests.get(f'https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/summary?event={eid}',timeout=20).json()
+    except Exception: return ''
+    L=[]
+    for r in d.get('rosters') or []:
+        st=[p['athlete']['displayName'] for p in r.get('roster',[]) if p.get('starter')]
+        if len(st)>=11: L.append(f"ESPN 已公佈首發 {r['team']['displayName']}（{r.get('formation') or '陣型未知'}）：{'、'.join(st)}")
+    for n in ((d.get('news') or {}).get('articles') or [])[:3]:
+        if n.get('headline'): L.append('ESPN 新聞標題：'+n['headline'][:120])
+    return '\n'.join(L)
 def call_relay(sp,m):
     """中轉站 Gemini：第一步用短問題 Google 搜尋最新消息；第二步將消息連同系統數據做分析（輸出 JSON）。"""
     d=(dt.datetime.fromisoformat(m['utc'].replace('Z','+00:00'))+dt.timedelta(hours=8)).strftime('%Y-%m-%d')
@@ -84,11 +97,14 @@ def call_relay(sp,m):
         return txt,ch
     m1,(news,ch)=_try(s1)
     p=prompt(sp,m).replace('請先用搜尋查最新','以下附上剛剛用 Google 搜尋到的最新')
+    ex=espn_extra(sp,m)
+    if ex: p+='\n\n'+ex+'\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）'
     p+=f"\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n{news[:2500]}\n\n只輸出 JSON。"
     def s2(mdl):
         txt,_=_gem(mdl,p,False);g=re.search(r'\{.*\}',txt,re.S);return json.loads(g.group(0))
     m2,v=_try(s2)
     v['src']=[{'t':(w.get('title') or 'Google 搜尋')[:40],'u':w['uri']} for w in ch[:4]]
+    v['_lu']=bool(ex and '已公佈首發' in ex)
     v['_by']=f'{m2}（Google 搜尋）';USED[m2]=USED.get(m2,0)+2
     return v
 def call(sp,m):
@@ -130,7 +146,7 @@ def clean(sp,m,v):
         except Exception: return None
     out={'summary':str(v.get('summary',''))[:600],'risk':str(v.get('risk',''))[:200],'src':v.get('src',[]),
          'p3':norm(v.get('p3'),3) if sp!='nba' else None,'ml':norm(v.get('ml'),2) if sp=='nba' else None,'lean':[],'auto':True,
-         'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'by':v.get('_by') or ((os.environ.get('AI_MODEL') or prov[2])+('（無上網，只用系統數據）' if prov[0] in NOSEARCH else ''))}
+         'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'lu':v.get('_lu',False),'by':v.get('_by') or ((os.environ.get('AI_MODEL') or prov[2])+('（無上網，只用系統數據）' if prov[0] in NOSEARCH else ''))}
     dg=v.get('dog') if isinstance(v.get('dog'),dict) else {}
     if dg.get('view') in('值博','不值博','不確定'): out['dog']={'s':str(dg.get('s',''))[:12],'view':dg['view'],'why':str(dg.get('why',''))[:200]}
     ou=v.get('ou') or {}
@@ -153,11 +169,11 @@ if prov and prov[0]=='DEEPSEEK_API_KEY':
 DAY=(now+dt.timedelta(hours=8)).strftime('%Y-%m-%d');DCAP=int(os.environ.get('AI_DAILY',60));dn=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('asof','')).startswith(DAY))
 if prov and prov[0]=='RELAY_API_KEY':
     H=float(os.environ.get('AI_HOURS',12));MAX=min(MAX,max(0,DCAP-dn));print('AI relay: 今日已分析',dn,'上限',DCAP)
-    # 開波前 1.5 小時再分析一次（首發陣容通常已公佈），只限仲有機會落注嘅場次
+    # 開波前 1.3 小時內再分析（首發通常開波前 1 小時公佈；未有首發最多再試一次），只限仲有機會落注嘅場次
     for sp in('football','nba'):
         for m in M[sp]:
             k=key(sp,m);v=cache.get(k);hrs=(ts(m)-now).total_seconds()/3600
-            if v and v.get('auto') and not v.get('lineup') and 0<hrs<=1.5 and any(r.get('o') and (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01 for r in m['mkts']):
+            if v and v.get('auto') and not v.get('lu') and v.get('lp',0)<2 and 0<hrs<=1.3 and any(r.get('o') and (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01 for r in m['mkts']):
                 cache[k+'|old']=v;cache.pop(k)
 if prov:
     for sp in('football','nba'):
@@ -167,7 +183,7 @@ if prov:
             if sp=='football' and not os.environ.get('AI_ALL') and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             try:
                 cache[k]=clean(sp,m,call(sp,m));n+=1;print('AI ok',k)
-                if k+'|old' in cache: cache.pop(k+'|old');cache[k]['lineup']=True
+                if k+'|old' in cache: cache[k]['lp']=cache.pop(k+'|old').get('lp',0)+1
             except Exception as e:
                 if k+'|old' in cache: cache[k]=cache.pop(k+'|old')
                 print('AI fail',k,repr(e)[:200]);continue

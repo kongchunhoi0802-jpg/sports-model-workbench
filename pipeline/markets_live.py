@@ -35,7 +35,7 @@ def fetch_fb(a):
         c=e['competitions'][0]
         if e['status']['type']['state']!='pre': continue
         h=[t for t in c['competitors'] if t['homeAway']=='home'][0]['team']['displayName'];a_=[t for t in c['competitors'] if t['homeAway']=='away'][0]['team']['displayName']
-        out.append(dict(id=e['id'],code=ESP[lg],date=e['date'],home=h,away=a_,odds=parse_odds(c)))
+        out.append(dict(id=e['id'],slug=lg,code=ESP[lg],date=e['date'],home=h,away=a_,odds=parse_odds(c)))
     return out
 days=[(TODAY+pd.Timedelta(days=i)).date() for i in range(-1,17)]
 with ThreadPoolExecutor(8) as ex: fres=[x for l in ex.map(fetch_fb,[(lg,d) for lg in ESP for d in days]) for x in l]
@@ -47,10 +47,10 @@ def fmap(code,t):
     if t in teams: return t
     c=difflib.get_close_matches(norm(t),[norm(x) for x in teams],1,0.5)
     return [x for x in teams if norm(x)==c[0]][0] if c else None
-FO={}
+FO={};FID={}
 for x in fbo.values():
     h,a=fmap(x['code'],x['home']),fmap(x['code'],x['away'])
-    if h and a: FO[(LGN[x['code']],h,a)]=x['odds']
+    if h and a: FO[(LGN[x['code']],h,a)]=x['odds'];FID[(LGN[x['code']],h,a)]=[x['slug'],x['id']]
 print('espn football events',len(fbo),'mapped',len(FO),'fixtures',len(fxo),'with odds',sum(1 for f in fxo if FO.get((f['lg'],f['home'],f['away']))))
 def fetch_nba(d):
     j=gj(f'https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={d:%Y%m%d}&limit=50');out=[]
@@ -208,7 +208,7 @@ for f in fxo:
         if au is not None and mH is not None: mh['Auto']=float(au)*(1-ppu);ma['Auto']=(1-float(au))*(1-ppu)
         mkts.append(entry('讓球','主',h,o['ho'],mH,mh,ppu,primary=PRIM['ah']));mkts.append(entry('讓球','客',-h,o['ao'],1-mH,ma,ppu,primary=PRIM['ah']))
     J=EX['dc'];top=sorted(((float(J[i,j]),i,j) for i in range(6) for j in range(6)),reverse=True)[:4];p3p=float(sum(J[i,j] for i in range(GX) for j in range(GX) if i+j>=3))
-    recF.append(dict(sport='football',utc=f['utc'],lg=f['lg'],home=f['home'],away=f['away'],xg=[round(float(xh),2),round(float(xa),2)],sc=dict(top=[[i,j,round(p,4)] for p,i,j in top],o3=round(p3p,4)),src=(o or {}).get('prov') or ('DraftKings' if o else None),mkts=mkts))
+    recF.append(dict(sport='football',utc=f['utc'],lg=f['lg'],home=f['home'],away=f['away'],xg=[round(float(xh),2),round(float(xa),2)],sc=dict(top=[[i,j,round(p,4)] for p,i,j in top],o3=round(p3p,4)),src=(o or {}).get('prov') or ('DraftKings' if o else None),espn=FID.get((f['lg'],f['home'],f['away'])),mkts=mkts))
     attach_books(recF[-1],[espn_row(o,(o or {}).get('prov'))]+BK+OAPI.get((f['lg'],f['home'],f['away']),[]))
 # ---------- 優質賽事：聯賽回測評級 + 本場有「融合勝率≥50% 且 EV>0」的選項 ----------
 LQd={r['lg']:r for r in LQ}
