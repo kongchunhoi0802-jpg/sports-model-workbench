@@ -8,6 +8,7 @@ NAMES_ZH={}
 # 中轉站（按次序試）：RELAY2 = 詞元流墟（按 token 收費，平啲）；RELAY = zly168（按次收費）
 RELAYS=[(k,b.rstrip('/'),[x for x in ms.split(',') if x]) for k,b,ms in [
     ('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com',os.environ.get('RELAY2_MODELS') or 'gemini-3.8-flash,gemini-4-hydrogen'),
+    ('RELAY3_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com',os.environ.get('RELAY3_MODELS') or 'gemini-3.8-flash'),  # 詞元流墟「優質」令牌（官方 Gemini，2.4x）做後備
     ('RELAY_API_KEY',os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn',os.environ.get('RELAY_MODELS') or 'gemini-3.1-pro,gemini-3.5-flash,gemini-3.8-flash')] if os.environ.get(k)]
 if RELAYS: os.environ.setdefault('RELAY_ANY','1')
 P=[('RELAY_ANY','relay','gemini'),
@@ -76,7 +77,7 @@ def _try(fn):
     for rl in RELAYS:
         for mdl in rl[2]:
             for t in range(2):
-                try: return (('詞元流墟 ' if rl[0]=='RELAY2_API_KEY' else '')+mdl),fn(rl,mdl)
+                try: return (('詞元流墟 ' if rl[0]=='RELAY2_API_KEY' else '詞元流墟（優質）' if rl[0]=='RELAY3_API_KEY' else '')+mdl),fn(rl,mdl)
                 except ConnectionError as e: last=str(e);time.sleep(5*(t+1))
                 except requests.HTTPError as e: last=f'{mdl} {e.response.status_code}';break
                 except (ValueError,KeyError,AttributeError,IndexError) as e: last=f'{mdl} bad output {e!r}'[:120];break
@@ -144,16 +145,16 @@ def _hist():
 HIST=_hist()
 # ---------- AI 擂台：同一份資料（系統數據＋Gemini 搜到嘅新聞），交俾其他 AI 各自分析，賽後比較邊個準 ----------
 # 有詞元流墟 key：擂台全部用佢（國內模型按 token 計，平）；否則用 zly168（Grok／Claude 按次計）
-A_KEY,A_BASE,A_DEF=(('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com','deepseek-v4-pro,qwen4-max,glm-5.4') if os.environ.get('RELAY2_API_KEY')
+A_KEY,A_BASE,A_DEF=(('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com','deepseek-v4-flash,qwen3.8-flash,glm-5.3-flash') if os.environ.get('RELAY2_API_KEY')
     else ('RELAY_API_KEY',os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn','grok-4.7,claude-opus-5-5[次],deepseek-v4-pro'))
 ARENA=[x for x in (os.environ.get('ARENA_MODELS') or A_DEF).split(',') if x]
-ARENA_NAME={'grok-4.7':'Grok','claude-opus-5-5[次]':'Claude','deepseek-v4-pro':'DeepSeek','qwen4-max':'Qwen','glm-5.4':'GLM'}
+ARENA_NAME={'grok-4.7':'Grok','claude-opus-5-5[次]':'Claude','deepseek-v4-pro':'DeepSeek','qwen4-max':'Qwen','glm-5.4':'GLM','deepseek-v4-flash':'DeepSeek','qwen3.8-flash':'Qwen','glm-5.3-flash':'GLM'}
 def arena_one(mdl,p):
     import time
     for t in range(2):
         r=requests.post(A_BASE.rstrip('/')+'/v1/chat/completions',
             headers={'Authorization':'Bearer '+os.environ[A_KEY],'Content-Type':'application/json'},
-            json={'model':mdl,'temperature':0.2,'max_tokens':4000,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':p}]},timeout=180)
+            json={'model':mdl,'temperature':0.2,'max_tokens':16000,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':p}]},timeout=180)
         if r.status_code in(429,500,502,503,504): time.sleep(5*(t+1));continue
         r.raise_for_status();txt=r.json()['choices'][0]['message']['content'] or ''
         txt=re.sub(r'<think>.*?</think>','',txt,flags=re.S);g=re.search(r'\{.*\}',txt,re.S)
