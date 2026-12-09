@@ -127,13 +127,13 @@ function wireCalc(el,f,sp,id){
     const mk=id+'#'+i;if(oddsMem[mk])inp.value=oddsMem[mk];
     inp.addEventListener('input',()=>{oddsMem[mk]=inp.value;upd();});
     btn2.addEventListener('click',()=>{const o=parseFloat(inp.value);const names=sp==='football'?['主勝','和','客勝']:['主隊勝','客隊勝'];
-      BASKET.push({date:hkDate(hk(f.utc)),sport:sp==='nba'?'NBA':'足球',match:f.home+' vs '+f.away,pick:names[i],odds:o,status:'待定'});
+      BASKET.push({date:hkDate(hk(f.utc)),sport:sp==='nba'?'NBA':'足球',match:f.home+' vs '+f.away,pick:names[i],odds:o,status:'待定',p:+probs(f,S.model,sp)[i].toFixed(4)});
       btn2.textContent='已加入（'+BASKET.length+'）';setTimeout(()=>btn2.textContent='加入串關',1400);});
     upd();
     btn.addEventListener('click',()=>{
       const o=parseFloat(inp.value);const names=sp==='football'?['主勝','和','客勝']:['主隊勝','客隊勝'];
       $('#b-date').value=hkDate(hk(f.utc));$('#b-sport').value=sp==='nba'?'NBA':'足球';
-      $('#b-match').value=f.home+' vs '+f.away;$('#b-pick').value=names[i];$('#b-odds').value=o;$('#b-stake').value='';
+      $('#b-match').value=f.home+' vs '+f.away;$('#b-pick').value=names[i];$('#b-odds').value=o;$('#b-stake').value='';$('#b-prob').value=(probs(f,S.model,sp)[i]*100).toFixed(1);
       setTab('log');$('#b-stake').focus();
     });
   });
@@ -153,13 +153,13 @@ function reviewRows(){
 let RV_N=60;
 function renderReview(){
   if(DATA&&DATA.markets)fillLg();
-  const v=RV.view;$('#rv-model-wrap').style.display=v==='ml'?'':'none';$('#rv-mkt-wrap').style.display=v==='ml'?'none':'';$('#rv-lg-wrap').style.display=S.sport==='football'?'':'none';$('#rv-chart-box').style.display=v==='ml'?'':'none';
+  const v=RV.view;$('#rv-model-wrap').style.display=v==='ml'?'':'none';$('#rv-mkt-wrap').style.display=v==='ml'?'none':'';$('#rv-lg-wrap').style.display=S.sport==='football'?'':'none';$('#rv-chart-box').style.display=v==='ml'?'':'none';$('#rv-date-wrap').style.display=$('#rv-src-wrap').style.display=v==='tr'?'':'none';if(v!=='tr')$('#rv-daily').innerHTML='';
   $('#rv-hint').textContent=v==='ml'?'本季賽果。每場預測都是用該場之前的數據滾動計算，不含賽後資訊。':v==='mk'?'本季每場在勝負、讓球、大小三個盤口中，融合模型勝率最高的一邊，用收盤賠率計算。這是滾動回測（只用賽前數據），不是當時實際發出的建議。':'實盤追蹤：每次自動更新時保存開賽前最後一次的預測，開賽後不再改動，完場後自動結算。這才是真正「事前」的記錄。';
   if(v==='mk')return renderReviewMk();
   if(v==='tr')return renderReviewTr();
   const sp=S.sport,sd=DATA[sp].season_to_date;let rows=reviewRows();
   if(sp==='football'&&RV.lg!=='全部')rows=rows.filter(r=>r.lg===RV.lg);
-  if(RV.min>0)rows=rows.filter(r=>r.p[r.pick]>=RV.min);
+  if(RV.band!=='all')rows=rows.filter(r=>inB(r.p[r.pick],RV.band));
   if(RV.res!=='all')rows=rows.filter(r=>RV.res==='hit'?r.hit:!r.hit);
   if(!rows.length){$('#rv-cards').innerHTML='';$('#rv-list').innerHTML='<div class="empty">沒有符合篩選的場次。</div>';return;}
   const names=sp==='football'?['主勝','和','客勝']:['主隊勝','客隊勝'];
@@ -235,15 +235,17 @@ function renderDraft(){updFab();
   $('#pl-ret').textContent=BASKET.length&&st?('HK$ '+(st*o).toFixed(0)+'（盈 '+(st*(o-1)).toFixed(0)+'）'):'-';
   $('#pl-create').disabled=BASKET.length<2;
 }
+const LG={date:'all',band:'all',kind:'all',res:'all'};
 async function renderLog(reload=true){
   if(reload)await loadBets();
   renderDraft();
-  const bets=BETS.map(prep).slice().sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
+  const allB=BETS.map(prep);const bets=allB.filter(b=>inD(b.date,LG.date)&&inB(b.prob==null?null:+b.prob,LG.band)&&(LG.kind==='all'||(b.kind||'single')===LG.kind)&&(LG.res==='all'||b.status===LG.res)).sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
+  const fNote=bets.length!==allB.length?`<div class="small mut" style="grid-column:1/-1">篩選後 ${bets.length} / ${allB.length} 張注單</div>`:'';
   $('#store-note').textContent=apiOk?'記錄存在伺服器資料庫，仍建議定期匯出 CSV 備份。':'無法連線到記錄資料庫，目前的新增不會被保存，請稍後重試。';
   const settled=bets.filter(b=>b.status==='贏'||b.status==='輸'),staked=settled.reduce((a,b)=>a+b.stake,0),profit=bets.reduce((a,b)=>a+pnl(b),0);
   const wins=settled.filter(b=>b.status==='贏').length,pend=bets.filter(b=>b.status==='待定');
   const par=settled.filter(b=>b.kind==='parlay'),parW=par.filter(b=>b.status==='贏').length;
-  $('#log-cards').innerHTML=`
+  $('#log-cards').innerHTML=fNote+`
    <div class="card"><div class="k">總盈虧</div><div class="v ${profit>=0?'pos':'neg'}">${profit>=0?'+':''}${profit.toFixed(0)}</div><div class="s">HK$</div></div>
    <div class="card"><div class="k">回報率</div><div class="v ${profit>=0?'pos':'neg'}">${staked?(profit/staked*100).toFixed(1)+'%':'-'}</div><div class="s">已結算注額 ${staked.toFixed(0)}</div></div>
    <div class="card"><div class="k">命中率</div><div class="v">${settled.length?fmtP(wins/settled.length):'-'}</div><div class="s">${wins} / ${settled.length}</div></div>
@@ -251,13 +253,18 @@ async function renderLog(reload=true){
    <div class="card"><div class="k">待定</div><div class="v">${pend.length}</div><div class="s">注額 ${pend.reduce((a,b)=>a+b.stake,0).toFixed(0)}</div></div>`;
   const chron=bets.filter(b=>b.status!=='待定').slice().sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);let cum=0;
   drawChart('log',$('#log-chart'),{type:'line',data:{labels:chron.map(b=>b.date.slice(5)),datasets:[{label:'累計盈虧',data:chron.map(b=>+(cum+=pnl(b)).toFixed(2)),borderColor:'#3ecf8e',backgroundColor:'#3ecf8e22',fill:true,stepped:true,pointRadius:2}]},options:chartOpts({})});
+  const gD={};bets.forEach(b=>{(gD[b.date]=gD[b.date]||[]).push(b);});
+  const dk=Object.keys(gD).sort().reverse().slice(0,30);
+  $('#log-daily').innerHTML=dk.length?`<div class="table-wrap"><table class="mini"><thead><tr><th>日期</th><th>注單</th><th>贏</th><th>輸</th><th>待定</th><th>注額</th><th>盈虧</th><th>回報率</th></tr></thead><tbody>${dk.map(d=>{const L=gD[d],st=L.filter(b=>b.status==='贏'||b.status==='輸'),sk=st.reduce((a,b)=>a+b.stake,0),pr=L.reduce((a,b)=>a+pnl(b),0);
+    return `<tr><td>${hkDay(new Date(d+'T04:00:00Z'))}</td><td class="mono">${L.length}</td><td class="mono">${L.filter(b=>b.status==='贏').length}</td><td class="mono">${L.filter(b=>b.status==='輸').length}</td><td class="mono">${L.filter(b=>b.status==='待定').length}</td><td class="mono">${L.reduce((a,b)=>a+b.stake,0).toFixed(0)}</td><td class="mono ${pr>0?'pos':pr<0?'neg':''}">${(pr>0?'+':'')+pr.toFixed(0)}</td><td class="mono ${pr>0?'pos':'neg'}">${sk?sgn(pr/sk):'—'}</td></tr>`;}).join('')}</tbody></table></div>`:'<div class="empty small">沒有符合篩選的記錄。</div>';
+  if(!bets.length&&allB.length){$('#log-table').innerHTML='<tr><td><div class="empty">沒有符合篩選的注單。</div></td></tr>';return;}
   if(!bets.length){$('#log-table').innerHTML='<tr><td><div class="empty">還沒有記錄。可在賽程預測點開一場，輸入賠率後按「記錄此注」或「加入串關」，也可以直接用上面的表單新增。</div></td></tr>';return;}
   const opts=(cur)=>['待定','贏','輸','走盤'].map(s=>`<option${s===cur?' selected':''}>${s}</option>`).join('');
-  let t='<tr><th>日期</th><th>類型</th><th>賽事 / 串關腿</th><th>選項</th><th class="n">注碼</th><th class="n">賠率</th><th>結果</th><th class="n">盈虧</th><th></th></tr>';
+  let t='<tr><th>日期</th><th>類型</th><th>賽事 / 串關腿</th><th>選項</th><th class="n">注碼</th><th class="n">賠率</th><th class="n">賽前勝率</th><th>結果</th><th class="n">盈虧</th><th></th></tr>';
   bets.forEach(b=>{const p=pnl(b),isP=b.kind==='parlay';
     const mcell=isP?b.legsArr.map((l,i)=>`<div class="lg">${esc(l.match)}</div>`).join(''):esc(b.match);
     const pcell=isP?b.legsArr.map((l,i)=>`<div class="lg">${esc(l.pick)} <span class="mono">@${l.odds}</span> <select class="legst" data-id="${b.id}" data-i="${i}">${opts(l.status)}</select></div>`).join(''):esc(b.pick);
-    t+=`<tr><td>${b.date}</td><td>${isP?'串關 '+b.legsArr.length+' 關':b.sport}</td><td>${mcell}</td><td>${pcell}</td><td class="n">${b.stake}</td><td class="n">${effOdds(b).toFixed(2)}</td>
+    t+=`<tr><td>${b.date}</td><td>${isP?'串關 '+b.legsArr.length+' 關':b.sport}</td><td>${mcell}</td><td>${pcell}</td><td class="n">${b.stake}</td><td class="n">${effOdds(b).toFixed(2)}</td><td class="n mono">${b.prob!=null?(b.prob*100).toFixed(0)+'%':'—'}</td>
    <td>${isP?`<b class="${b.status==='贏'?'ok':b.status==='輸'?'bad':'mut'}">${b.status}</b>`:`<select data-id="${b.id}" class="st">${opts(b.status)}</select>`}</td>
    <td class="n ${p>0?'pos':p<0?'neg':'mut'}">${b.status==='待定'?'-':(p>0?'+':'')+p.toFixed(1)}</td><td><button class="del" data-id="${b.id}" aria-label="刪除">×</button></td></tr>`;});
   $('#log-table').innerHTML=t;
@@ -435,8 +442,8 @@ function wireRec(el,items){
   el.querySelectorAll('.rr').forEach(row=>{
     const a=row.querySelector('.addrec'),b=row.querySelector('.logrec');if(!a)return;
     const get=()=>{const {m,r}=find(row.dataset.k);return {m,r,match:m.home+' vs '+m.away,pick:r.m+' '+recLabel(m,r).replace(zh(m.home),m.home).replace(zh(m.away),m.away)};};
-    a.addEventListener('click',()=>{const g=get();BASKET.push({date:hkDate(hk(g.m.utc)),sport:g.m.sport==='nba'?'NBA':'足球',match:g.match,pick:g.pick,odds:g.r.o,status:'待定'});a.textContent='已加入（'+BASKET.length+'）';updFab();setTimeout(()=>a.textContent='加入串關',1400);});
-    b.addEventListener('click',()=>{const g=get();$('#b-date').value=hkDate(hk(g.m.utc));$('#b-sport').value=g.m.sport==='nba'?'NBA':'足球';$('#b-match').value=g.match;$('#b-pick').value=g.pick;$('#b-odds').value=g.r.o;$('#b-stake').value='';setTab('log');$('#b-stake').focus();});
+    a.addEventListener('click',()=>{const g=get();BASKET.push({date:hkDate(hk(g.m.utc)),sport:g.m.sport==='nba'?'NBA':'足球',match:g.match,pick:g.pick,odds:g.r.o,status:'待定',p:g.r.ps});a.textContent='已加入（'+BASKET.length+'）';updFab();setTimeout(()=>a.textContent='加入串關',1400);});
+    b.addEventListener('click',()=>{const g=get();$('#b-date').value=hkDate(hk(g.m.utc));$('#b-sport').value=g.m.sport==='nba'?'NBA':'足球';$('#b-match').value=g.match;$('#b-pick').value=g.pick;$('#b-odds').value=g.r.o;$('#b-stake').value='';$('#b-prob').value=g.r.ps!=null?(g.r.ps*100).toFixed(1):'';setTab('log');$('#b-stake').focus();});
   });
 }
 
@@ -467,11 +474,15 @@ function agg(list){ // list of {pnl,o,p}; half win/loss counted as 0.5
     else pu++;});
   const n=list.length-pn;return {n,w,l,pu,pn,hit:(w+l)?w/(w+l):null,roi:n?pr/n:null,pr,ao:n?os/n:null,ap:pc?ps/pc:null};
 }
+const BANDS={lt50:[0,.5],ge50:[.5,2],b5060:[.5,.6],b6070:[.6,.7],ge70:[.7,2],ge80:[.8,2]};
+const inB=(p,b)=>b==='all'||(b==='none'?p==null:(p!=null&&p>=BANDS[b][0]&&p<BANDS[b][1]));
+const dDiff=d=>Math.round((Date.parse(hkDate(new Date()))-Date.parse(d))/864e5);
+const inD=(d,f)=>{if(f==='all')return true;const x=dDiff(d);return f==='today'?x===0:f==='yday'?x===1:f==='d7'?x<=6:x<=29;};
 const pctS=x=>x==null?'—':(x*100).toFixed(1)+'%';
 const sgn=(x,d=1)=>x==null?'—':(x>0?'+':'')+(x*100).toFixed(d)+'%';
 const unit=x=>x==null?'—':(x>0?'+':'')+x.toFixed(2);
 /* --- review: multi-market (this season, backtest) --- */
-const RV={view:'ml',lg:'全部',mkt:'全部',res:'all',min:0};let RVN2=40;
+const RV={view:'ml',lg:'全部',mkt:'全部',res:'all',band:'all',date:'all',src:'all'};let RVN2=40;
 async function renderReviewMk(){
   const sp=S.sport;$('#rv-list').innerHTML='<div class="empty small">載入中…</div>';
   const B=await loadBTR(),X=B[sp];if(!X){$('#rv-list').innerHTML='<div class="empty">沒有數據。</div>';return;}
@@ -480,7 +491,7 @@ async function renderReviewMk(){
   const wantM=RV.mkt==='全部'?null:MK3.indexOf(RV.mkt);
   let ms=Object.keys(byM).map(Number).map(j=>{const mt=X.matches[j];return {j,mt,rows:byM[j]};});
   if(sp==='football'&&RV.lg!=='全部')ms=ms.filter(x=>x.mt[1]===RV.lg);
-  ms=ms.filter(x=>{x.all=x.rows.filter(i=>(wantM==null||X.m[i]===wantM)&&X.ps[i]/1000>=RV.min);let rs=x.all;if(RV.res!=='all')rs=rs.filter(i=>(RV.res==='hit')===(X.pnl[i]>0));x.sel=rs;return x.all.length;});
+  ms=ms.filter(x=>{x.all=x.rows.filter(i=>(wantM==null||X.m[i]===wantM)&&inB(X.ps[i]/1000,RV.band));let rs=x.all;if(RV.res!=='all')rs=rs.filter(i=>(RV.res==='hit')===(X.pnl[i]>0));x.sel=rs;return x.all.length;});
   const msAll=ms;ms=ms.filter(x=>x.sel.length);
   ms.sort((a,b)=>b.mt[0].localeCompare(a.mt[0]));
   // summary per market
@@ -507,21 +518,26 @@ function renderReviewTr(){
   const sp=S.sport;let L=trackList(sp);
   if(sp==='football'&&RV.lg!=='全部')L=L.filter(x=>x.mt.lg===RV.lg);
   if(RV.mkt!=='全部')L=L.filter(x=>x.m===RV.mkt);
-  if(RV.min>0)L=L.filter(x=>x.p!=null&&x.p>=RV.min);
+  L=L.filter(x=>inB(x.p,RV.band)&&inD(hkDate(hk(x.mt.utc)),RV.date)&&(RV.src==='all'||x.src===RV.src));
   if(RV.res!=='all')L=L.filter(x=>RV.res==='hit'?x.pnl>0:x.pnl<0);
   const by={};L.forEach(x=>{(by[x.k]=by[x.k]||[]).push(x);});
   const keys=Object.keys(by).sort((a,b)=>{const A=T.matches[a],B=T.matches[b];return (B.res?1:0)-(A.res?1:0)||(A.res?B.utc.localeCompare(A.utc):A.utc.localeCompare(B.utc));});
   const settled=Object.values(T.matches).filter(m=>m.res&&m.sp===sp).length,pend=Object.values(T.matches).filter(m=>!m.res&&m.sp===sp).length;
   const srcs=['模型首選','模型值博','AI 傾向','莊家熱門'];
   $('#rv-cards').innerHTML=`<div class="card"><div class="k">追蹤開始</div><div class="v">${esc(T.since)}</div><div class="s">已結算 ${settled} 場 ・ 待定 ${pend} 場</div></div>`+srcs.map(s=>{const a=agg(L.filter(x=>x.src===s));return `<div class="card"><div class="k">${s}</div><div class="v">${pctS(a.hit)}</div><div class="s">${a.n} 注已結算 ・ 回報率 ${a.n?`<span class="${a.roi>0?'pos':'neg'}">${sgn(a.roi)}</span>`:'—'}</div></div>`;}).join('');
-  $('#rv-list').innerHTML=keys.slice(0,80).map(k=>{const mt=T.matches[k],xs=by[k];const d=hk(mt.utc);
+  const byD={};L.forEach(x=>{const d=hkDate(hk(x.mt.utc));(byD[d]=byD[d]||[]).push(x);});
+  const dA=Object.fromEntries(Object.entries(byD).map(([d,xs])=>[d,agg(xs)]));
+  const dRows=Object.keys(byD).sort().reverse().filter(d=>dA[d].n).slice(0,30);
+  $('#rv-daily').innerHTML=dRows.length?`<div class="chart-box"><h3>每日戰績（按目前篩選）</h3><div class="table-wrap"><table class="mini"><thead><tr><th>日期</th><th>已結算</th><th>命中</th><th>命中率</th><th>回報率</th><th>盈虧（單位）</th></tr></thead><tbody>${dRows.map(d=>{const a=dA[d];return `<tr><td>${hkDay(new Date(d+'T04:00:00Z'))}</td><td class="mono">${a.n}</td><td class="mono">${a.w}</td><td class="mono">${pctS(a.hit)}</td><td class="mono ${a.roi>0?'pos':'neg'}">${sgn(a.roi)}</td><td class="mono ${a.pr>0?'pos':a.pr<0?'neg':''}">${unit(a.pr)}</td></tr>`;}).join('')}</tbody></table></div><p class="hint small">每注 1 單位。只計已完場的選項；同一場可能有幾個盤口和來源，所以注數多過場數。</p></div>`:'';
+  let lastD='';
+  $('#rv-list').innerHTML=keys.slice(0,80).map(k=>{const mt=T.matches[k],xs=by[k];const d=hk(mt.utc);const dk=hkDate(d);let dh='';if(dk!==lastD){lastD=dk;const a=dA[dk];dh=`<div class="dayh"><b>${hkDay(d)}</b><span>${a.n?`已結算 ${a.n} 注 ・ 命中率 ${pctS(a.hit)} ・ <span class="${a.pr>0?'pos':'neg'}">${unit(a.pr)} 單位</span>`:'未完場'}${a.pn?` ・ 待定 ${a.pn}`:''}</span></div>`;}
     const rows=[...new Set(xs.map(x=>x.m))].map(m=>`<div class="trm"><span class="mut">${m}</span>`+xs.filter(x=>x.m===m).map(x=>`<span class="trp ${x.pnl>0?'w':x.pnl<0?'l':''}"><small>${x.src}${x.conf?'（'+esc(x.conf)+'）':''}</small> ${esc(trLabel(x))} @${Number(x.o).toFixed(2)}${x.p!=null?' ・ '+pctS(x.p):''} ${resMini(x.pnl)}</span>`).join('')+'</div>').join('');
-    return `<div class="rcard"><div class="r1"><span class="badge">${mt.sp==='football'?'足球 · '+esc(mt.lg):'NBA'}</span><span class="rdate">${hkDate(d)} ${hkTime(d)}</span><div class="rt"><b>${esc(zh(mt.home))}</b><span class="rvs">vs</span><b>${esc(zh(mt.away))}</b></div><span class="fin">${mt.res?'最終比分 '+mt.res[0]+' : '+mt.res[1]:'未完場'}</span></div><div class="trw">${rows}</div><div class="small mut">賽前快照：${esc(mt.snap.replace('T',' ').replace('Z',' UTC'))}</div></div>`;}).join('')||'<div class="empty">沒有符合篩選的追蹤記錄。</div>';
+    return dh+`<div class="rcard"><div class="r1"><span class="badge">${mt.sp==='football'?'足球 · '+esc(mt.lg):'NBA'}</span><span class="rdate">${hkDate(d)} ${hkTime(d)}</span><div class="rt"><b>${esc(zh(mt.home))}</b><span class="rvs">vs</span><b>${esc(zh(mt.away))}</b></div><span class="fin">${mt.res?'最終比分 '+mt.res[0]+' : '+mt.res[1]:'未完場'}</span></div><div class="trw">${rows}</div><div class="small mut">賽前快照：${esc(mt.snap.replace('T',' ').replace('Z',' UTC'))}</div></div>`;}).join('')||'<div class="empty">沒有符合篩選的追蹤記錄。</div>';
 }
 /* --- leaderboard --- */
-const BD={sport:'all',mkt:'全部'};
+const BD={sport:'all',mkt:'全部',band:'all',date:'all'};
 function renderBoard(){
-  const T=DATA.track;let L=trackList(BD.sport);if(BD.mkt!=='全部')L=L.filter(x=>x.m===BD.mkt);
+  const T=DATA.track;let L=trackList(BD.sport);if(BD.mkt!=='全部')L=L.filter(x=>x.m===BD.mkt);L=L.filter(x=>inB(x.p,BD.band)&&inD(hkDate(hk(x.mt.utc)),BD.date));
   $('#bd-tr-hint').innerHTML=T?`由 ${esc(T.since)} 開始，每次自動更新時保存開賽前最後一次的預測（開賽後不再改動），完場後自動結算。樣本會隨時間增加；少於約 200 注前，排名主要反映運氣。`:'追蹤數據未載入。';
   const srcs=['模型首選','模型值博','AI 傾向','莊家熱門'];
   const rows=srcs.map(s=>({s,a:agg(L.filter(x=>x.src===s))})).sort((x,y)=>(y.a.n?y.a.roi:-9)-(x.a.n?x.a.roi:-9));
@@ -532,7 +548,7 @@ function renderBoard(){
   const ai=L.filter(x=>x.src==='AI 傾向');
   if(ai.length){const cs=[...new Set(ai.map(x=>x.conf||'—'))];$('#bd-tr').innerHTML+='<p class="small mut">AI 按信心分組：'+cs.map(c=>{const a=agg(ai.filter(x=>(x.conf||'—')===c));return `${esc(c)} ${a.n} 注，命中率 ${pctS(a.hit)}，回報率 ${sgn(a.roi)}`;}).join('；')+'</p>';}
   // parlays
-  const P=(T&&T.parlays||[]).filter(p=>BD.sport==='all'||p.legs.every(l=>l.k.startsWith(BD.sport))).sort((a,b)=>b.k.localeCompare(a.k));
+  const P=(T&&T.parlays||[]).filter(p=>(BD.sport==='all'||p.legs.every(l=>l.k.startsWith(BD.sport)))&&inD(hkDate(hk((T.matches[p.legs[0].k]||{utc:new Date().toISOString()}).utc)),BD.date)).sort((a,b)=>b.k.localeCompare(a.k));
   const pa=agg(P.map(p=>({pnl:p.pnl==null?null:p.pnl,o:p.legs.reduce((a,l)=>a*l.o,1),p:p.legs.reduce((a,l)=>a*(l.ps||0),1)})));
   $('#bd-pl').innerHTML=P.length?`<p class="small mut">已結算 ${pa.n} 張 ・ 贏 ${pa.w} ・ 回報率 ${sgn(pa.roi)} ・ 待定 ${pa.pn} 張</p>`+P.slice(0,30).map(p=>{const O=p.legs.reduce((a,l)=>a*l.o,1);const st=p.pnl==null?'pend':p.pnl>0?'win':p.pnl<0?'loss':'push';
     return `<div class="pcard"><div class="pch"><b>${esc(p.name)}</b><span class="tg a">${esc(p.src)}</span>${resTag(st)}<span class="mono">合併賠率 ${O.toFixed(2)}</span>${p.pnl!=null?`<span class="mono ${p.pnl>0?'pos':'neg'}">${unit(p.pnl)} 單位</span>`:''}</div>`+p.legs.map((l,i)=>{const mt=T.matches[l.k];if(!mt)return '';const pl=p.legs_pnl?p.legs_pnl[i]:(mt.res?null:null);return `<div class="leg"><span class="lm">${hkDay(hk(mt.utc))} ${esc(zh(mt.home))} vs ${esc(zh(mt.away))}${mt.res?'（'+mt.res[0]+':'+mt.res[1]+'）':''}</span><span>${esc(recLabel({sport:mt.sp,home:mt.home,away:mt.away},l))}</span><span class="mono">@${Number(l.o).toFixed(2)}</span><span>${p.legs_pnl?resMini(pl):'<b class="mut">…</b>'}</span></div>`;}).join('')+'</div>';}).join(''):'<div class="empty small">暫時沒有串關追蹤記錄。</div>';
@@ -615,9 +631,11 @@ function labPreset(p){
 function wireStage5(){
   $('#rv-view').addEventListener('change',e=>{RV.view=e.target.value;renderReview();});
   [['#rv-lg','lg'],['#rv-mkt','mkt'],['#rv-res','res']].forEach(([id,k])=>$(id).addEventListener('change',e=>{RV[k]=e.target.value;RVN2=40;renderReview();}));
-  $('#rv-min').addEventListener('change',e=>{RV.min=+e.target.value;RVN2=40;renderReview();});
+  [['#rv-band','band'],['#rv-date','date'],['#rv-src','src']].forEach(([id,k])=>$(id).addEventListener('change',e=>{RV[k]=e.target.value;RVN2=40;renderReview();}));
   $$('#bd-seg button').forEach(b=>b.addEventListener('click',()=>{BD.sport=b.dataset.sport;$$('#bd-seg button').forEach(x=>x.classList.toggle('on',x===b));renderBoard();}));
   $('#bd-mkt').addEventListener('change',e=>{BD.mkt=e.target.value;renderBoard();});
+  $('#bd-band').addEventListener('change',e=>{BD.band=e.target.value;renderBoard();});$('#bd-date').addEventListener('change',e=>{BD.date=e.target.value;renderBoard();});
+  [['#lg-date','date'],['#lg-band','band'],['#lg-kind','kind'],['#lg-res','res']].forEach(([id,k])=>$(id).addEventListener('change',e=>{LG[k]=e.target.value;renderLog(false);}));
   $$('#lab-seg button').forEach(b=>b.addEventListener('click',()=>{LB.sport=b.dataset.sport;$$('#lab-seg button').forEach(x=>x.classList.toggle('on',x===b));labSides();renderLab();}));
   $('#lab-mkt').addEventListener('change',()=>{labSides();renderLab();});
   ['#lab-side','#lab-lg','#lab-pick','#lab-ev'].forEach(id=>$(id).addEventListener('change',renderLab));
@@ -755,8 +773,8 @@ function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
   const close=()=>{box.hidden=true;document.body.classList.remove('noscroll');};
   box.querySelector('.pkm-x').onclick=close;box.onclick=e=>{if(e.target===box)close();};
   const pick=r.m+' '+recLabel(m,r).replace(zh(m.home),m.home).replace(zh(m.away),m.away);
-  box.querySelector('.pk-add').onclick=e=>{BASKET.push({date:hkDate(hk(m.utc)),sport:m.sport==='nba'?'NBA':'足球',match:m.home+' vs '+m.away,pick,odds:r.o,status:'待定'});e.target.textContent='已加入（'+BASKET.length+'）';updFab();};
-  box.querySelector('.pk-log').onclick=()=>{close();$('#b-date').value=hkDate(hk(m.utc));$('#b-sport').value=m.sport==='nba'?'NBA':'足球';$('#b-match').value=m.home+' vs '+m.away;$('#b-pick').value=pick;$('#b-odds').value=r.o;$('#b-stake').value=x.stake||'';setTab('log');$('#b-stake').focus();};}
+  box.querySelector('.pk-add').onclick=e=>{BASKET.push({date:hkDate(hk(m.utc)),sport:m.sport==='nba'?'NBA':'足球',match:m.home+' vs '+m.away,pick,odds:r.o,status:'待定',p:r.ps});e.target.textContent='已加入（'+BASKET.length+'）';updFab();};
+  box.querySelector('.pk-log').onclick=()=>{close();$('#b-date').value=hkDate(hk(m.utc));$('#b-sport').value=m.sport==='nba'?'NBA':'足球';$('#b-match').value=m.home+' vs '+m.away;$('#b-pick').value=pick;$('#b-odds').value=r.o;$('#b-stake').value=x.stake||'';$('#b-prob').value=r.ps!=null?(r.ps*100).toFixed(1):'';setTab('log');$('#b-stake').focus();};}
 function wirePick(){const g=(id,k,num)=>{const e=$(id);if(!e)return;e.addEventListener(e.tagName==='INPUT'?'input':'change',()=>{PK[k]=num?+e.value:e.value;renderPick();});};
   g('#pk-win','win',1);g('#pk-n','n',1);g('#pk-bank','bank',1);g('#pk-mode','mode');g('#pk-sp','sp');
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#pk-modal').hidden){$('#pk-modal').hidden=true;document.body.classList.remove('noscroll');}});}
@@ -780,8 +798,8 @@ async function init(){
   $('#b-date').value=hkDate(new Date());
   $('#bet-form').addEventListener('submit',async e=>{
     e.preventDefault();
-    const row={date:$('#b-date').value,sport:$('#b-sport').value,match:$('#b-match').value.trim(),pick:$('#b-pick').value.trim(),stake:parseFloat($('#b-stake').value),odds:parseFloat($('#b-odds').value),status:$('#b-status').value};
-    try{await api('/api/bets',{method:'POST',body:JSON.stringify(row)});$('#b-match').value='';$('#b-pick').value='';$('#b-stake').value='';$('#b-odds').value='';}catch(err){apiOk=false;}
+    const row={date:$('#b-date').value,sport:$('#b-sport').value,match:$('#b-match').value.trim(),pick:$('#b-pick').value.trim(),stake:parseFloat($('#b-stake').value),odds:parseFloat($('#b-odds').value),status:$('#b-status').value,prob:parseFloat($('#b-prob').value)>0?parseFloat($('#b-prob').value)/100:null};
+    try{await api('/api/bets',{method:'POST',body:JSON.stringify(row)});$('#b-match').value='';$('#b-pick').value='';$('#b-stake').value='';$('#b-odds').value='';$('#b-prob').value='';}catch(err){apiOk=false;}
     renderLog();
   });
   $('#leg-form').addEventListener('submit',e=>{e.preventDefault();BASKET.push({date:$('#pl-date').value,sport:$('#l-sport').value,match:$('#l-match').value.trim(),pick:$('#l-pick').value.trim(),odds:parseFloat($('#l-odds').value),status:'待定'});$('#l-match').value='';$('#l-pick').value='';$('#l-odds').value='';renderDraft();});
@@ -790,19 +808,19 @@ async function init(){
   $('#pl-create').addEventListener('click',async()=>{
     const st=parseFloat($('#pl-stake').value);if(!(st>0)||BASKET.length<2){$('#pl-stake').focus();return;}
     const sports=[...new Set(BASKET.map(l=>l.sport))];const odds=BASKET.reduce((a,l)=>a*l.odds,1);
-    const row={date:$('#pl-date').value,sport:sports.length>1?'混合':sports[0],match:BASKET.length+' 串 1',pick:BASKET.map(l=>l.pick).join(' / '),stake:st,odds:+odds.toFixed(4),status:'待定',kind:'parlay',legs:JSON.stringify(BASKET)};
+    const row={date:$('#pl-date').value,sport:sports.length>1?'混合':sports[0],match:BASKET.length+' 串 1',pick:BASKET.map(l=>l.pick).join(' / '),stake:st,odds:+odds.toFixed(4),status:'待定',kind:'parlay',legs:JSON.stringify(BASKET),prob:BASKET.every(l=>l.p>0)?+BASKET.reduce((a,l)=>a*l.p,1).toFixed(4):null};
     try{await api('/api/bets',{method:'POST',body:JSON.stringify(row)});BASKET.length=0;$('#pl-stake').value='';}catch(err){apiOk=false;}
     renderLog();});
   $('#exp-csv').addEventListener('click',()=>{
-    const h=['date','sport','match','pick','stake','odds','status','kind','legs'];
-    const csv='\ufeff'+h.join(',')+'\n'+BETS.map(b=>h.map(k=>csvEsc(b[k])).join(',')).join('\n');
+    const h=['date','sport','match','pick','stake','odds','status','kind','legs','prob'];
+    const csv='\ufeff'+h.join(',')+'\n'+BETS.map(b=>h.map(k=>csvEsc(b[k]??'')).join(',')).join('\n');
     const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
     const a=document.createElement('a');a.href=url;a.download='bets.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),500);
   });
   $('#imp-csv').addEventListener('change',e=>{
     const f=e.target.files[0];if(!f)return;const rd=new FileReader();
     rd.onload=async()=>{const rows=parseCSV(String(rd.result).replace(/^\ufeff/,''));const h=rows.shift()||[];const ix=k=>h.indexOf(k);const out=[];
-      rows.forEach(r=>{const stake=parseFloat(r[ix('stake')]),odds=parseFloat(r[ix('odds')]);if(!r[ix('date')]||isNaN(stake)||isNaN(odds))return;out.push({date:r[ix('date')],sport:r[ix('sport')]||'足球',match:r[ix('match')]||'',pick:r[ix('pick')]||'',stake,odds,status:r[ix('status')]||'待定',kind:(ix('kind')>=0&&r[ix('kind')])||'single',legs:(ix('legs')>=0&&r[ix('legs')])||''});});
+      rows.forEach(r=>{const stake=parseFloat(r[ix('stake')]),odds=parseFloat(r[ix('odds')]);if(!r[ix('date')]||isNaN(stake)||isNaN(odds))return;out.push({date:r[ix('date')],sport:r[ix('sport')]||'足球',match:r[ix('match')]||'',pick:r[ix('pick')]||'',stake,odds,status:r[ix('status')]||'待定',kind:(ix('kind')>=0&&r[ix('kind')])||'single',legs:(ix('legs')>=0&&r[ix('legs')])||'',prob:ix('prob')>=0&&parseFloat(r[ix('prob')])>0?parseFloat(r[ix('prob')]):null});});
       try{await api('/api/bets/bulk',{method:'POST',body:JSON.stringify(out)});}catch(err){apiOk=false;}
       renderLog();e.target.value='';};
     rd.readAsText(f);

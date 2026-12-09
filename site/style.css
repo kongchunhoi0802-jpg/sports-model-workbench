@@ -346,3 +346,6 @@ select.cs-hide{position:absolute!important;opacity:0!important;pointer-events:no
 .ps-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;padding:9px 0;border-top:1px solid #1d3550}
 .ps-row>div{display:flex;flex-direction:column;gap:2px}.ps-row span{font-size:12.5px;color:var(--muted)}.ps-row i{font-style:normal}
 .ps-bet b{font-size:16px}.ps-bet span.pos{color:var(--accent);font-weight:600}.ps-bet span.neg{color:#ff8a8a}
+.dayh{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;margin:14px 0 6px;padding:6px 10px;border-left:3px solid var(--accent,#3ecf8e);background:rgba(255,255,255,.03);border-radius:6px;font-size:13px}
+.dayh span{color:var(--muted,#9aa4b2)}
+#log-filter{margin-bottom:10px}

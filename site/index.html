@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261209e">
+<link rel="stylesheet" href="style.css?v=20261209f">
 <button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
@@ -122,11 +122,14 @@
       <label id="rv-lg-wrap">聯賽<select id="rv-lg"><option>全部</option></select></label>
       <label id="rv-mkt-wrap">盤口<select id="rv-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
       <label>結果<select id="rv-res"><option value="all">全部</option><option value="hit">命中</option><option value="miss">未中</option></select></label>
-      <label>最低勝率<select id="rv-min"><option value="0">不限</option><option value="0.5">50%</option><option value="0.55">55%</option><option value="0.6">60%</option><option value="0.65">65%</option><option value="0.7">70%</option></select></label>
+      <label>賽前勝率<select id="rv-band"><option value="all">全部</option><option value="lt50">低於 50%</option><option value="ge50">50% 或以上</option><option value="b5060">50–60%</option><option value="b6070">60–70%</option><option value="ge70">70% 或以上</option><option value="ge80">80% 或以上</option></select></label>
+      <label id="rv-date-wrap">日期<select id="rv-date"><option value="all">全部</option><option value="today">今日</option><option value="yday">昨日</option><option value="d7">近 7 日</option><option value="d30">近 30 日</option></select></label>
+      <label id="rv-src-wrap">來源<select id="rv-src"><option value="all">全部</option><option>模型首選</option><option>模型值博</option><option>AI 傾向</option><option>莊家熱門</option></select></label>
     </div>
     <p class="hint" id="rv-hint">本季賽果。每場預測都是用該場之前的數據滾動計算，不含賽後資訊。</p>
     <div class="cards" id="rv-cards"></div>
     <div class="chart-box" id="rv-chart-box"><h3>近期滾動命中率（每 40 場）</h3><canvas id="rv-chart" height="110"></canvas></div>
+    <div id="rv-daily"></div>
     <div id="rv-list"></div>
   </section>
 
@@ -137,6 +140,8 @@
     <div class="toolbar">
       <div class="seg" id="bd-seg"><button data-sport="all" class="on">全部</button><button data-sport="football">足球</button><button data-sport="nba">NBA</button></div>
       <label>盤口<select id="bd-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
+      <label>賽前勝率<select id="bd-band"><option value="all">全部</option><option value="lt50">低於 50%</option><option value="ge50">50% 或以上</option><option value="b5060">50–60%</option><option value="b6070">60–70%</option><option value="ge70">70% 或以上</option><option value="ge80">80% 或以上</option></select></label>
+      <label>日期<select id="bd-date"><option value="all">全部</option><option value="today">今日</option><option value="yday">昨日</option><option value="d7">近 7 日</option><option value="d30">近 30 日</option></select></label>
     </div>
     <div class="chart-box"><h3>實盤追蹤排行</h3><p class="hint small" id="bd-tr-hint"></p><div id="bd-tr"></div></div>
     <div class="chart-box"><h3>串關追蹤</h3><div id="bd-pl"></div></div>
@@ -183,7 +188,9 @@
 
   <!-- 投注記錄 -->
   <section id="tab-log" class="panel">
+    <div class="toolbar" id="log-filter"><label>日期<select id="lg-date"><option value="all">全部</option><option value="today">今日</option><option value="yday">昨日</option><option value="d7">近 7 日</option><option value="d30">近 30 日</option></select></label><label>賽前勝率<select id="lg-band"><option value="all">全部</option><option value="lt50">低於 50%</option><option value="ge50">50% 或以上</option><option value="b5060">50–60%</option><option value="b6070">60–70%</option><option value="ge70">70% 或以上</option><option value="ge80">80% 或以上</option><option value="none">未有勝率</option></select></label><label>類型<select id="lg-kind"><option value="all">全部</option><option value="single">單場</option><option value="parlay">串關</option></select></label><label>結果<select id="lg-res"><option value="all">全部</option><option>贏</option><option>輸</option><option>走盤</option><option>待定</option></select></label></div>
     <div class="cards" id="log-cards"></div>
+    <div class="chart-box" id="log-daily-box"><h3>每日記錄</h3><div id="log-daily"></div></div>
     <form id="bet-form" class="bet-form">
       <label>日期<input type="date" id="b-date" required></label>
       <label>項目
@@ -193,6 +200,7 @@
       <label>選項<input type="text" id="b-pick" placeholder="主勝 / 和 / 客勝" required></label>
       <label>注碼 (HK$)<input type="number" id="b-stake" min="0" step="any" required></label>
       <label>賠率<input type="number" id="b-odds" min="1.01" step="any" required></label>
+      <label>賽前勝率 %<input type="number" id="b-prob" min="1" max="99" step="any" placeholder="選填"></label>
       <label>結果
         <select id="b-status"><option>待定</option><option>贏</option><option>輸</option><option>走盤</option></select>
       </label>
@@ -284,9 +292,9 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261209e"></script>
-<script src="app.js?v=20261209e"></script>
-<script src="live.js?v=20261209e"></script>
-<script src="sel.js?v=20261209e"></script>
+<script src="names.js?v=20261209f"></script>
+<script src="app.js?v=20261209f"></script>
+<script src="live.js?v=20261209f"></script>
+<script src="sel.js?v=20261209f"></script>
 </body>
 </html>

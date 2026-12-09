@@ -6,17 +6,17 @@ from typing import List,Optional
 DB=os.path.join(os.path.dirname(os.path.abspath(__file__)),'bets.db')
 db=sqlite3.connect(DB,check_same_thread=False)
 db.execute("CREATE TABLE IF NOT EXISTS bets(id INTEGER PRIMARY KEY AUTOINCREMENT,visitor TEXT,date TEXT,sport TEXT,match TEXT,pick TEXT,stake REAL,odds REAL,status TEXT)")
-for ddl in ("ALTER TABLE bets ADD COLUMN kind TEXT DEFAULT 'single'","ALTER TABLE bets ADD COLUMN legs TEXT DEFAULT ''"):
+for ddl in ("ALTER TABLE bets ADD COLUMN kind TEXT DEFAULT 'single'","ALTER TABLE bets ADD COLUMN legs TEXT DEFAULT ''","ALTER TABLE bets ADD COLUMN prob REAL"):
     try: db.execute(ddl)
     except sqlite3.OperationalError: pass
 db.commit()
 app=FastAPI();app.add_middleware(CORSMiddleware,allow_origins=["*"],allow_methods=["*"],allow_headers=["*"])
 class Bet(BaseModel):
-    date:str;sport:str='足球';match:str='';pick:str='';stake:float;odds:float;status:str='待定';kind:str='single';legs:str=''
+    date:str;sport:str='足球';match:str='';pick:str='';stake:float;odds:float;status:str='待定';kind:str='single';legs:str='';prob:Optional[float]=None
 class St(BaseModel):
     status:str
     legs:Optional[str]=None
-COLS="id,date,sport,match,pick,stake,odds,status,kind,legs"
+COLS="id,date,sport,match,pick,stake,odds,status,kind,legs,prob"
 def row(r):return dict(zip(COLS.split(','),r))
 V=lambda v:v or 'anon'
 @app.get('/api/bets')
@@ -24,11 +24,11 @@ def lst(x_visitor_id:Optional[str]=Header(None)):
     return [row(r) for r in db.execute(f"SELECT {COLS} FROM bets WHERE visitor=? ORDER BY id",[V(x_visitor_id)]).fetchall()]
 @app.post('/api/bets/bulk')
 def bulk(items:List[Bet],x_visitor_id:Optional[str]=Header(None)):
-    for b in items: db.execute("INSERT INTO bets(visitor,date,sport,match,pick,stake,odds,status,kind,legs) VALUES(?,?,?,?,?,?,?,?,?,?)",[V(x_visitor_id),b.date,b.sport,b.match,b.pick,b.stake,b.odds,b.status,b.kind,b.legs])
+    for b in items: db.execute("INSERT INTO bets(visitor,date,sport,match,pick,stake,odds,status,kind,legs,prob) VALUES(?,?,?,?,?,?,?,?,?,?,?)",[V(x_visitor_id),b.date,b.sport,b.match,b.pick,b.stake,b.odds,b.status,b.kind,b.legs,b.prob])
     db.commit();return {'added':len(items)}
 @app.post('/api/bets',status_code=201)
 def add(b:Bet,x_visitor_id:Optional[str]=Header(None)):
-    c=db.execute("INSERT INTO bets(visitor,date,sport,match,pick,stake,odds,status,kind,legs) VALUES(?,?,?,?,?,?,?,?,?,?)",[V(x_visitor_id),b.date,b.sport,b.match,b.pick,b.stake,b.odds,b.status,b.kind,b.legs]);db.commit();return {'id':c.lastrowid}
+    c=db.execute("INSERT INTO bets(visitor,date,sport,match,pick,stake,odds,status,kind,legs,prob) VALUES(?,?,?,?,?,?,?,?,?,?,?)",[V(x_visitor_id),b.date,b.sport,b.match,b.pick,b.stake,b.odds,b.status,b.kind,b.legs,b.prob]);db.commit();return {'id':c.lastrowid}
 @app.patch('/api/bets/{i}')
 def upd(i:int,s:St,x_visitor_id:Optional[str]=Header(None)):
     if s.legs is not None: db.execute("UPDATE bets SET status=?,legs=? WHERE id=? AND visitor=?",[s.status,s.legs,i,V(x_visitor_id)])
