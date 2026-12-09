@@ -79,13 +79,15 @@
       <div class="seg" id="rec-seg"><button data-sport="football" class="on">足球</button><button data-sport="nba">NBA</button></div>
       <label>盤口<select id="rec-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
       <label>檢視<select id="rec-view"><option value="match">按場次</option><option value="rank">期望值排行</option></select></label>
-      <label id="rec-lg-wrap">聯賽<select id="rec-lg"><option>全部</option><option>英超</option><option>西甲</option><option>意甲</option><option>德甲</option><option>法甲</option></select></label>
+      <label id="rec-lg-wrap">聯賽<select id="rec-lg"><option>全部</option></select></label>
+      <label id="rec-q-wrap">賽事<select id="rec-q"><option value="all">全部賽事</option><option value="good">只看優質賽事</option><option value="strict">優質賽事＋優質聯賽</option><option value="noavoid">隱藏「避開」聯賽</option></select></label>
       <label>最低勝率<select id="rec-min"><option value="0">不限</option><option value="0.5">50%</option><option value="0.55">55%</option><option value="0.6">60%</option><option value="0.65">65%</option><option value="0.7">70%</option></select></label>
       <label>只顯示<select id="rec-only"><option value="all">全部選項</option><option value="top">勝率最高</option><option value="val">模型認為值博</option><option value="ai">AI 傾向</option><option value="odds">已開賠率</option></select></label>
     </div>
     <div class="honest"><b>先看這個：</b>以下每個盤口都是「多個模型的勝率」對比「莊家賠率」。我用過去幾千場滾動驗證過：單一模型下注全部虧損；融合模型（把莊家盤口和模型一起放進回歸）命中率只與盤口相當，模擬回報在正負幾個百分點之間浮動，沒有可靠的長期優勢。所以請把「勝率」當作參考機率，不是保證，也不要把「模型認為值博」當成必勝。</div>
     <p class="hint small">「單模型看好」= 有幾個單一模型各自覺得這一注期望值為正。回測中單一模型一向高估冷門（足球回報約 -4% 至 -11%），所以建議以融合模型的勝率和期望值為準；單模型看好但融合模型期望值為負，代表多數是模型偏差，不是真機會。</p>
     <div class="chart-box"><h3>歷史驗證結果（滾動回測，只用賽前資料）</h3><div id="rec-sum"></div><p class="hint small">命中率 = 選勝率較高一邊的命中比例（不計走盤）。NBA 讓分與大小的盤口本身接近 50% 對半，所以沒有可比的命中率。模擬投注每注 1 單位，用收盤賠率。</p></div>
+    <details class="chart-box" id="lq-box"><summary><b>各聯賽回測評級（如何揀「優質賽事」）</b></summary><div id="lq-body"></div></details>
     <div id="rec-parl"></div>
     <div id="rec-body"></div>
   </section>
@@ -101,7 +103,7 @@
       <label id="rv-model-wrap">模型
         <select id="model-sel2"></select>
       </label>
-      <label id="rv-lg-wrap">聯賽<select id="rv-lg"><option>全部</option><option>英超</option><option>西甲</option><option>意甲</option><option>德甲</option><option>法甲</option></select></label>
+      <label id="rv-lg-wrap">聯賽<select id="rv-lg"><option>全部</option></select></label>
       <label id="rv-mkt-wrap">盤口<select id="rv-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
       <label>結果<select id="rv-res"><option value="all">全部</option><option value="hit">命中</option><option value="miss">未中</option></select></label>
       <label>最低勝率<select id="rv-min"><option value="0">不限</option><option value="0.5">50%</option><option value="0.55">55%</option><option value="0.6">60%</option><option value="0.65">65%</option><option value="0.7">70%</option></select></label>
@@ -211,7 +213,7 @@
   <section id="tab-about" class="panel">
     <div class="prose">
       <h2>這個工具做什麼</h2>
-      <p>列出未來兩週足球（五大聯賽）和 NBA 的賽程，用多個統計模型各自給出勝率並排比較，讓你核對賠率、記錄投注，並用歷史回測檢驗哪個模型較可靠。</p>
+      <p>列出未來兩週足球（17 個歐洲聯賽：英超、西甲、意甲、德甲、法甲、英冠、英甲、蘇超、荷甲、比甲、葡超、土超、希超、德乙、意乙、西乙、法乙）和 NBA 的賽程，用多個統計模型各自給出勝率並排比較，讓你核對賠率、記錄投注，並用歷史回測檢驗哪個模型較可靠。</p>
       <h2>模型</h2>
       <ul>
         <li><b>Elo</b>：按球隊過往勝負更新實力分數，含主場優勢。</li>
@@ -241,7 +243,7 @@
       </ul>
       <h2>賠率來源與數據</h2>
       <ul>
-        <li><b>賠率比較</b>：每場推薦卡下方可展開「賠率比較」，列出已收集的莊家賠率、抽水和最高價（綠色）。來源：ESPN（DraftKings）、football-data.co.uk 賽前賠率（五大聯賽多間莊家、平均價、最高價及 Betfair 交易所，通常在周末賽事前兩三日公佈），以及可選的 The Odds API（需自行在 GitHub Secrets 加入 <code>ODDS_API_KEY</code>，免費版每月 500 credits，系統預設用約 434）。</li>
+        <li><b>賠率比較</b>：每場推薦卡下方可展開「賠率比較」，列出已收集的莊家賠率、抽水和最高價（綠色）。來源：ESPN（DraftKings）、football-data.co.uk 賽前賠率（各聯賽多間莊家、平均價、最高價及 Betfair 交易所，通常在周末賽事前兩三日公佈），以及可選的 The Odds API（需自行在 GitHub Secrets 加入 <code>ODDS_API_KEY</code>，免費版每月 500 credits，系統預設用約 434）。</li>
         <li><b>馬會賠率</b>：馬會沒有公開的數據接口（境外伺服器會被拒絕），所以要自行輸入；輸入後即時用融合模型勝率計算期望值。馬會主客和抽水通常約 13%，比外地莊家高得多。香港政府已在 2026 年 4 月暫停推出籃球博彩，馬會暫時沒有 NBA 投注。</li>
         <li><b>足球融合模型</b>改為用多莊家平均價作市場輸入（與回測訓練一致）；沒有平均價時才用 DraftKings。</li>
         <li><b>NBA 缺陣調整</b>：由 2017-18 季起約 11,000 場 ESPN 技術統計，估計每名輪換球員的價值（Game Score 每分鐘 × 常規上陣分鐘），計算缺陣損失；未來比賽按 ESPN 傷病狀態加權（缺陣 1、成疑 0.75、存疑 0.4、每日觀察 0.3）。</li>

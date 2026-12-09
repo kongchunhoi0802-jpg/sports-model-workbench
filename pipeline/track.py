@@ -41,8 +41,8 @@ for src,name,legs in cands:
     T['parlays'][pk]={'src':src,'name':name,'legs':legs,'snap':now.strftime('%Y-%m-%dT%H:%MZ')}
 # ---------- 2) results ----------
 norm=lambda t:''.join(c for c in unicodedata.normalize('NFD',str(t)) if unicodedata.category(c)!='Mn').lower()
-FX={'英超':'epl','西甲':'la-liga','意甲':'serie-a','德甲':'bundesliga','法甲':'ligue-1'}
-fx={k:json.load(open(f'fx/{v}.json')) for k,v in FX.items() if os.path.exists(f'fx/{v}.json')}
+from season import FBL,fxfile
+fx={z:json.load(open(fxfile(c))) for c,z,*_ in FBL if os.path.exists(fxfile(c))}
 nb=pd.concat([pd.read_csv(f) for f in glob.glob(f'nba/{NBS}.csv')+glob.glob(f'nba/{NBS-1}.csv')],ignore_index=True) if glob.glob(f'nba/{NBS}.csv') else pd.DataFrame()
 def result(x):
     if x['sp']=='football':

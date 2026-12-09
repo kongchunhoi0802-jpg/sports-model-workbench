@@ -142,6 +142,50 @@ def _shop():
         out.append(r)
     return out
 SHOP=_shop()
+# ---- 各聯賽回測（選「優質」聯賽用）：同一條規則 —— 融合模型勝率≥50% 且 EV>0 ----
+def _league_q():
+    out=[];Bc=pick(D,['B365C','B365']).values;Mx=pick(D,['MaxC','Max']).values;p=ml_p['Blend'];won=np.eye(3)[y]==1
+    bo,bu=first('B365C>2.5','B365>2.5'),first('B365C<2.5','B365<2.5');mo,mu=first('MaxC>2.5','Max>2.5'),first('MaxC<2.5','Max<2.5');pou=ou_p['Blend']
+    for c,z in LGN.items():
+        m=te_all&(D.lg.values==c)&np.isfinite(p).all(1)
+        if m.sum()<200: continue
+        r=dict(code=c,lg=z,n=int(m.sum()),seasons=int(len(set(sidx[m]))),ll_mkt=float(ll(mk[m],y[m])),ll_blend=float(ll(p[m],y[m])))
+        r['edge']=r['ll_mkt']-r['ll_blend'];r['vig']=float(np.nanmean((1/Bc[m]).sum(1)-1))
+        sel=m[:,None]&(p>=.5)&(p*Bc>1)&np.isfinite(Bc)
+        n=int(sel.sum());r['bets']=n;r['hit']=float(won[sel].mean()) if n else None
+        r['roi']=float(np.where(won[sel],Bc[sel]-1,-1).mean()) if n else None
+        okm=sel&np.isfinite(Mx);r['roi_max']=float(np.where(won[okm],Mx[okm]-1,-1).mean()) if okm.sum() else None
+        mm=m&okOU&np.isfinite(pou)&np.isfinite(bo+bu);so=mm&(pou>=.5)&(pou*bo>1);su=mm&(pou<=.5)&((1-pou)*bu>1)
+        w=np.where(so,yOU==1,yOU==0);o=np.where(so,bo,bu);om=np.where(so,mo,mu);ss=so|su;r['ou_bets']=int(ss.sum())
+        r['ou_roi']=float(np.where(w[ss],o[ss]-1,-1).mean()) if ss.sum() else None
+        oo=ss&np.isfinite(om);r['ou_roi_max']=float(np.where(w[oo],om[oo]-1,-1).mean()) if oo.sum() else None
+        # 合併主客和+大小（Bet365 實際可落注價），收縮估計：樣本少的聯賽向 -3% 拉近，避免偶然好運被當成優勢
+        nb_=r['bets']+r['ou_bets'];pnl=(r['roi'] or 0)*r['bets']+(r['ou_roi'] or 0)*r['ou_bets']
+        r['all_bets']=nb_;r['all_roi']=pnl/nb_ if nb_ else None;r['score']=(pnl-.03*300)/(nb_+300)
+        out.append(r)
+    # 驗證「揀聯賽」本身：每季只用之前季度評級，看下一季優質聯賽的實際回報
+    rows=[]
+    for c in LGN:
+        m=te_all&(D.lg.values==c)&np.isfinite(p).all(1)
+        sel=m[:,None]&(p>=.5)&(p*Bc>1)&np.isfinite(Bc);ii,jj=np.where(sel)
+        rows+=[(c,sidx[i],Bc[i,j]-1 if won[i,j] else -1.) for i,j in zip(ii,jj)]
+        mm=m&okOU&np.isfinite(pou)&np.isfinite(bo+bu);so=mm&(pou>=.5)&(pou*bo>1);su=mm&(pou<=.5)&((1-pou)*bu>1)
+        rows+=[(c,sidx[i],(bo[i]-1 if yOU[i]==1 else -1.) if so[i] else (bu[i]-1 if yOU[i]==0 else -1.)) for i in np.where(so|su)[0]]
+    R=pd.DataFrame(rows,columns=['lg','s','pnl']);wf=[]
+    for s_ in seasons[2:]:
+        past=R[R.s<s_].groupby('lg').pnl.agg(['sum','count']);sc=(past['sum']-.03*300)/(past['count']+300)
+        good=set(sc[sc>=0].index);cur=R[R.s==s_]
+        g=cur[cur.lg.isin(good)];o=cur[~cur.lg.isin(good)]
+        wf.append(dict(season=s_[:2]+'-'+s_[2:],good=sorted(LGN[x] for x in good),n_good=len(g),roi_good=float(g.pnl.mean()) if len(g) else None,n_rest=len(o),roi_rest=float(o.pnl.mean()) if len(o) else None,roi_all=float(cur.pnl.mean())))
+        print('wf',wf[-1])
+    allg=[w for w in wf if w['n_good']];tg=sum(w['n_good'] for w in allg)
+    print('wf total good',tg,sum(w['roi_good']*w['n_good'] for w in allg)/max(tg,1),'rest',sum(w['roi_rest']*w['n_rest'] for w in wf)/sum(w['n_rest'] for w in wf))
+    global LQ_WF;LQ_WF=wf
+    for r in out:
+        r['tier']='優質' if (r['score']>=0 and r['edge']>=0) else ('避開' if (r['score']<-.025 or r['edge']<-.003) else '一般')
+    return sorted(out,key=lambda r:-r['score'])
+LQ=_league_q()
+for r in LQ: print('league',r['lg'],r['tier'],r['n'],'edge',round(r['edge'],4),'vig',round(r['vig'],3),'1x2',r['bets'],r['roi'] and round(r['roi'],3),r['roi_max'] and round(r['roi_max'],3),'ou',r['ou_bets'],r['ou_roi'] and round(r['ou_roi'],3),'all',r['all_bets'],round(r['all_roi'],3),'score',round(r['score'],4))
 for r in SHOP: print('shop',r['mkt'],r['rule'],{k:(round(v,4) if isinstance(v,float) else v) for k,v in r.items() if k not in('mkt','rule')})
 print('football ml');[print(r['model'],round(r['acc'],4),round(r['logloss'],4),[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']]) for r in FBT['ml']]
 print('ou');[print(r['model'],r['n'],round(r['acc'],4),round(r['logloss'],4),[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']]) for r in FBT['ou']]
@@ -253,7 +297,7 @@ for k,mu,sdd in [('Market',mkTot,None),('Ridge',muT['Ridge'],sdT),('XGBoost',muT
 for mk_,rows in NBT.items():
     print('NBA',mk_)
     for r in rows: print(r['model'],r['n'],{k:round(v,4) for k,v in r.items() if k in('acc','logloss','mae')},[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']])
-BT=dict(football=FBT,nba=NBT,shop=SHOP)
+BT=dict(football=FBT,nba=NBT,shop=SHOP,leagues=LQ,leagues_wf=LQ_WF)
 import pickle
 # ---- final NBA models
 fA,fB,fC,fD=fitreg(np.ones(len(NP),bool))

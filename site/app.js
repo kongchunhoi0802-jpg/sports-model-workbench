@@ -67,7 +67,7 @@ const BASKET=[];const openSet=new Set();const oddsMem={};
 function renderFixtures(){
   const sp=S.sport,list=DATA[sp].fixtures.filter(f=>sp==='nba'||S.lg==='全部'||f.lg===S.lg);
   $('#fx-hint').textContent=sp==='football'
-    ?'五大聯賽未來 14 天，時間為香港時間。賽程沒有賠率：點開一場，輸入賠率就能算出淨優勢。'
+    ?'17 個歐洲聯賽（五大聯賽及英冠、荷甲、葡超、土超等）未來 14 天，時間為香港時間。賽程沒有賠率：點開一場，輸入賠率就能算出淨優勢。'
     :'NBA 未來 9 天，時間為香港時間。點開一場可看各模型預測並核對賠率。';
   if(!list.length){$('#fx-list').innerHTML='<div class="empty">沒有符合的賽事</div>';return;}
   const items=list.map(f=>({f,d:hk(f.utc),p:probs(f,S.model,sp)}));
@@ -151,6 +151,7 @@ function reviewRows(){
 }
 let RV_N=60;
 function renderReview(){
+  if(DATA&&DATA.markets)fillLg();
   const v=RV.view;$('#rv-model-wrap').style.display=v==='ml'?'':'none';$('#rv-mkt-wrap').style.display=v==='ml'?'none':'';$('#rv-lg-wrap').style.display=S.sport==='football'?'':'none';$('#rv-chart-box').style.display=v==='ml'?'':'none';
   $('#rv-hint').textContent=v==='ml'?'本季賽果。每場預測都是用該場之前的數據滾動計算，不含賽後資訊。':v==='mk'?'本季每場在勝負、讓球、大小三個盤口中，融合模型勝率最高的一邊，用收盤賠率計算。這是滾動回測（只用賽前數據），不是當時實際發出的建議。':'實盤追蹤：每次自動更新時保存開賽前最後一次的預測，開賽後不再改動，完場後自動結算。這才是真正「事前」的記錄。';
   if(v==='mk')return renderReviewMk();
@@ -191,7 +192,7 @@ function renderReview(){
 function renderBacktest(){
   const sp=S.sport,d=DATA[sp];
   $('#bt-hint').textContent=sp==='football'
-    ?`五大聯賽 2021-22 至 2026-27 本季至今共 ${d.n_test.toLocaleString()} 場，按賽季滾動：測試某季只用之前賽季訓練。結論：所有自製模型都輸給莊家賠率。`
+    ?`17 個聯賽 2021-22 至 2026-27 本季至今共 ${d.n_test.toLocaleString()} 場，按賽季滾動：測試某季只用之前賽季訓練。結論：所有自製模型都輸給莊家賠率。`
     :`NBA 2021-22 至 2026-27 本季至今共 ${d.n_test.toLocaleString()} 場，按賽季滾動。命中率明顯高於永遠選主隊（約 55%），但沒有歷史盤口，無法判斷是否勝過莊家。`;
   let t='<tr><th>模型</th><th class="n">場數</th><th class="n">命中率</th><th class="n">對數損失</th><th class="n">Brier</th></tr>';
   const best=Math.min(...d.summary.filter(x=>x.model!=='Market').map(x=>x.logloss));
@@ -313,7 +314,8 @@ function renderRec(){
   const sp=RS.sport,L=(sp==='nba'?DATA.markets.nba:DATA.markets.football);
   $('#rec-sum').innerHTML=recSummary(sp);$('#rec-lg-wrap').style.display=sp==='football'?'':'none';
   const now=Date.now();
-  let items=L.filter(m=>hk(m.utc).getTime()>now-3*3600e3&&(sp!=='football'||!RS.lg||RS.lg==='全部'||m.lg===RS.lg)).map(m=>{m.sport=sp;tagsFor(m,m.mkts);return m;}).sort((a,b)=>a.utc.localeCompare(b.utc));
+  fillLg();$('#rec-q-wrap').style.display=sp==='football'?'':'none';$('#lq-box').style.display=sp==='football'?'':'none';renderLQ();
+  let items=L.filter(m=>hk(m.utc).getTime()>now-3*3600e3&&(sp!=='football'||!RS.lg||RS.lg==='全部'||m.lg===RS.lg)&&(sp!=='football'||qOk(m))).map(m=>{m.sport=sp;tagsFor(m,m.mkts);return m;}).sort((a,b)=>a.utc.localeCompare(b.utc));
   const wantM=RS.mkt;
   if(RS.view==='rank'){
     const all=[];items.forEach(m=>m.mkts.forEach(r=>{if(r.ev!=null&&(wantM==='全部'||r.m===wantM)&&recOk(m,r))all.push({m,r});}));
@@ -343,7 +345,7 @@ function renderRec(){
       const a=ij('home')+ij('away');if(a)info+=`<details class="inj"><summary>ESPN 傷兵名單</summary>${a}</details>`;
     }else{info=`<div class="pinfo">模型預期入球：${esc(zh(m.home))} ${m.xg[0]}　${esc(zh(m.away))} ${m.xg[1]}。${m.src?'賠率來源 '+esc(m.src)+'。':'<span class="mut">暫無賠率。</span>'}</div>`;}
     const det=booksBlock(m)+`<details class="mdl"><summary>各模型勝率</summary>${modelTable(m)}</details>`;
-    h+=`<article class="rc"><header><span class="rt-time">${hkTime(d)}</span><span class="lgchip">${sp==='nba'?'NBA':m.lg}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>${info}${aiBlock(m)}<div class="mgs">${groups}</div>${det}</article>`;
+    h+=`<article class="rc"><header><span class="rt-time">${hkTime(d)}</span><span class="lgchip">${sp==='nba'?'NBA':m.lg}</span>${sp==='football'?qChip(m):''}<b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>${sp==='football'?qLine(m):''}${info}${aiBlock(m)}<div class="mgs">${groups}</div>${det}</article>`;
   });
   el.innerHTML=h||'<div class="empty">沒有符合篩選的選項。</div>';wireRec(el,items);wireBooks(el,items);
 }
@@ -619,8 +621,23 @@ function wireStage5(){
   ['#lab-pmin','#lab-omin','#lab-omax','#lab-edge'].forEach(id=>$(id).addEventListener('input',()=>{clearTimeout(LB.t);LB.t=setTimeout(renderLab,250);}));
   $$('.presets button').forEach(b=>b.addEventListener('click',()=>labPreset(b.dataset.p)));
   labSides();
-  ['#rec-lg','#rec-min','#rec-only'].forEach(id=>$(id).addEventListener('change',e=>{RS[{'#rec-lg':'lg','#rec-min':'min','#rec-only':'only'}[id]]=id==='#rec-min'?+e.target.value:e.target.value;renderRec();}));
+  ['#rec-lg','#rec-min','#rec-only','#rec-q'].forEach(id=>$(id).addEventListener('change',e=>{RS[{'#rec-lg':'lg','#rec-min':'min','#rec-only':'only','#rec-q':'q'}[id]]=id==='#rec-min'?+e.target.value:e.target.value;renderRec();}));
 }
+/* ---------- 優質賽事 ---------- */
+function lgOrder(){const B=(DATA.markets.backtest||{}).leagues||[];const seen=new Set(B.map(r=>r.lg));const rest=[...new Set((DATA.markets.football||[]).map(m=>m.lg))].filter(l=>!seen.has(l));return [...B.map(r=>r.lg),...rest];}
+function fillLg(){['#rec-lg','#rv-lg'].forEach(id=>{const el=$(id);if(!el||el.options.length>1)return;el.innerHTML='<option>全部</option>'+lgOrder().map(l=>`<option>${esc(l)}</option>`).join('');});}
+function qOk(m){const q=RS.q||'all',t=m.q||{};if(q==='good')return !!t.good;if(q==='strict')return !!t.strict;if(q==='noavoid')return t.tier!=='避開';return true;}
+function qChip(m){const t=(m.q||{}).tier;if(!t)return '';return `<span class="qchip q-${t==='優質'?'good':t==='避開'?'bad':'mid'}" title="按該聯賽過去幾季的滾動回測評級">${t==='優質'?'優質聯賽':t==='避開'?'避開聯賽':'一般聯賽'}</span>`;}
+function qLine(m){const q=m.q;if(!q||!q.pick)return '';const p=q.pick;const lab=recLabel(m,{m:p.m,s:p.s,line:p.line});
+  return `<div class="qline ${q.good?'good':''}"><b>優質賽事</b>${q.strict?'（優質聯賽）':''}：${esc(p.m)} ${esc(lab)}，融合勝率 ${fmtP(p.ps)}，賠率 ${p.o.toFixed(2)}，期望值 <span class="${p.ev>0?'pos':'neg'}">+${(p.ev*100).toFixed(1)}%</span></div>`;}
+function lqWF(){const W=(DATA.markets.backtest||{}).leagues_wf;if(!W||!W.length)return '';const pc=x=>x==null?'—':(x>=0?'+':'')+(x*100).toFixed(1)+'%';
+  const tg=W.reduce((a,w)=>a+w.n_good,0),tr=W.reduce((a,w)=>a+w.n_rest,0),rg=W.reduce((a,w)=>a+(w.roi_good||0)*w.n_good,0)/Math.max(tg,1),rr=W.reduce((a,w)=>a+(w.roi_rest||0)*w.n_rest,0)/Math.max(tr,1);
+  return `<div class="honest"><b>老實說：</b>「揀聯賽」本身未證明有用。每季只用之前季度的結果評級，再看下一季：優質聯賽合共 ${tg} 注回報 ${pc(rg)}，其他聯賽 ${tr} 注回報 ${pc(rr)}。所以聯賽評級只作參考，「只看優質賽事」主要靠單場規則。</div>
+  <div class="table-wrap"><table class="bk"><thead><tr><th>測試季度</th><th>當時評為優質（只用之前季度）</th><th>優質聯賽 注數 / 回報</th><th>其他聯賽 注數 / 回報</th><th>全部 回報</th></tr></thead><tbody>${W.map(w=>`<tr><td>${w.season}</td><td>${w.good.map(esc).join('、')||'—'}</td><td class="mono">${w.n_good} / ${pc(w.roi_good)}</td><td class="mono">${w.n_rest} / ${pc(w.roi_rest)}</td><td class="mono">${pc(w.roi_all)}</td></tr>`).join('')}</tbody></table></div><h4 style="margin:14px 0 6px">各聯賽評級（用全部已完成季度）</h4>`;}
+function renderLQ(){const el=$('#lq-body');const B=(DATA.markets.backtest||{}).leagues;if(!el||!B)return;
+  const pc=x=>x==null?'—':(x>=0?'+':'')+(x*100).toFixed(1)+'%';
+  el.innerHTML=`<p class="hint small"><b>優質賽事</b> = 本場有「融合模型勝率 ≥ 50% 而且期望值 &gt; 0」的主客和或大小 2.5 選項。下表用同一規則、Bet365 收盤價、只用賽前資料按聯賽滾動回測（2021-22 季起）。「評分」把樣本少的聯賽向 -3% 拉近，避免偶然好運被當成優勢；評分 ≥ 0 而且模型準確度不差於莊家 = 優質聯賽，評分 &lt; -2.5% = 避開。</p>${lqWF()}
+  <div class="table-wrap"><table class="bk"><thead><tr><th>聯賽</th><th>評級</th><th>驗證場數</th><th>模型比莊家準</th><th>莊家抽水</th><th>主客和 注數 / 回報</th><th>大小 注數 / 回報</th><th>合計回報</th><th>評分</th></tr></thead><tbody>${B.map(r=>`<tr><td>${esc(r.lg)}</td><td><span class="qchip q-${r.tier==='優質'?'good':r.tier==='避開'?'bad':'mid'}">${r.tier}</span></td><td class="mono">${r.n}</td><td class="mono ${r.edge>=0?'pos':'neg'}">${r.edge>=0?'是':'否'}（${(r.edge*1000).toFixed(1)}‰）</td><td class="mono">${(r.vig*100).toFixed(1)}%</td><td class="mono">${r.bets} / ${pc(r.roi)}</td><td class="mono">${r.ou_bets} / ${pc(r.ou_roi)}</td><td class="mono">${r.all_bets} / ${pc(r.all_roi)}</td><td class="mono ${r.score>=0?'pos':'neg'}">${pc(r.score)}</td></tr>`).join('')}</tbody></table></div>`;}
 function recOk(m,r){
   if(RS.min&&!(r.ps>=RS.min))return false;
   const o=RS.only||'all';

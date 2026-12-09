@@ -26,7 +26,7 @@ def parse_odds(c):
     ml=o.get('moneyline') or {};ps=o.get('pointSpread') or {};to=o.get('total') or {}
     return dict(prov=(o.get('provider') or {}).get('name'),h=amer(ml.get('home',{})),d=amer(ml.get('draw',{})),a=amer(ml.get('away',{})),
         hl=lnum(ps.get('home',{})),ho=amer(ps.get('home',{})),ao=amer(ps.get('away',{})),tl=lnum(to.get('over',{})) or o.get('overUnder'),oo=amer(to.get('over',{})),uo=amer(to.get('under',{})))
-ESP={'eng.1':'E0','esp.1':'SP1','ita.1':'I1','ger.1':'D1','fra.1':'F1'}
+ESP={e:c for c,z,e,_ in FBL}
 def fetch_fb(a):
     lg,d=a;j=gj(f'https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/scoreboard?dates={d:%Y%m%d}')
     out=[]
@@ -192,6 +192,14 @@ for f in fxo:
         mkts.append(entry('讓球','主',h,o['ho'],mH,mh,ppu));mkts.append(entry('讓球','客',-h,o['ao'],1-mH,ma,ppu))
     recF.append(dict(sport='football',utc=f['utc'],lg=f['lg'],home=f['home'],away=f['away'],xg=[round(float(xh),2),round(float(xa),2)],src=(o or {}).get('prov') or ('DraftKings' if o else None),mkts=mkts))
     attach_books(recF[-1],[espn_row(o,(o or {}).get('prov'))]+BK+OAPI.get((f['lg'],f['home'],f['away']),[]))
+# ---------- 優質賽事：聯賽回測評級 + 本場有「融合勝率≥50% 且 EV>0」的選項 ----------
+LQd={r['lg']:r for r in LQ}
+for rec in recF:
+    q=LQd.get(rec['lg']);c=[x for x in rec['mkts'] if x['m'] in('勝負','大小') and x.get('o') and x.get('pb')=='Blend' and x['ps']>=.5 and x.get('ev',-1)>0]
+    b=max(c,key=lambda x:x['ev']) if c else None
+    rec['q']=dict(tier=q['tier'] if q else '一般',pick=dict(m=b['m'],s=b['s'],line=b.get('line'),ps=b['ps'],ev=b['ev'],o=b['o']) if b else None)
+    rec['q']['good']=bool(b);rec['q']['strict']=bool(b) and rec['q']['tier']=='優質'
+print('優質賽事',sum(r['q']['good'] for r in recF),'其中優質聯賽',sum(r['q']['strict'] for r in recF))
 # ---------- NBA fixtures ----------
 def etutc(date,time):
     m=re.match(r'(\d+):(\d+)\s*([ap])',str(time).lower())

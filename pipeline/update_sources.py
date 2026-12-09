@@ -1,7 +1,7 @@
 """每日更新原始數據：足球賽果/賠率、賽程、NBA 本季賽果、NBA 歷史收盤賠率（增量）。"""
 import requests,json,os,datetime as dt,pandas as pd,time
 from concurrent.futures import ThreadPoolExecutor
-from season import TODAY,FBS,FB_START,NBS
+from season import TODAY,FBS,FB_START,NBS,FBL,fxfile
 S=requests.Session();S.headers.update({'User-Agent':'Mozilla/5.0'})
 def get(u,js=False,n=4):
     for i in range(n):
@@ -13,18 +13,41 @@ def get(u,js=False,n=4):
         time.sleep(2*(i+1))
     return None
 os.makedirs('fb',exist_ok=True);os.makedirs('fx',exist_ok=True);os.makedirs('nba',exist_ok=True)
-# 1) football-data.co.uk current season
-for lg in ['E0','SP1','I1','D1','F1']:
+# 1) football-data.co.uk current season (+ 缺少的歷史季度一次性補齊，用作模型訓練)
+for lg,*_ in FBL:
     b=get(f'https://www.football-data.co.uk/mmz4281/{FBS}/{lg}.csv')
     if b and len(b)>500: open(f'fb/{lg}_{FBS}.csv','wb').write(b);print('fb',lg,len(b))
     else: print('fb FAIL',lg)
+    for y in range(FB_START-7,FB_START):
+        s_=f'{y%100:02d}{(y+1)%100:02d}';fn=f'fb/{lg}_{s_}.csv'
+        if os.path.exists(fn): continue
+        b=get(f'https://www.football-data.co.uk/mmz4281/{s_}/{lg}.csv')
+        if b and len(b)>500: open(fn,'wb').write(b);print('fb history',lg,s_)
 b=get('https://www.football-data.co.uk/fixtures.csv')
 if b: open('fixtures.csv','wb').write(b)
-# 2) fixture lists
-for k in ['epl','la-liga','serie-a','bundesliga','ligue-1']:
-    j=get(f'https://fixturedownload.com/feed/json/{k}-{FB_START}',js=True)
-    if j: json.dump(j,open(f'fx/{k}.json','w'));print('fx',k,len(j))
-    else: print('fx FAIL',k)
+# 2) fixture lists：五大聯賽用 fixturedownload；其他聯賽用 ESPN（上月、本月、下月），轉成相同格式
+def espn_month(a):
+    esp,ym=a;j=get(f'https://site.api.espn.com/apis/site/v2/sports/soccer/{esp}/scoreboard?dates={ym}',js=True);out=[]
+    for e in (j or {}).get('events',[]):
+        c=e['competitions'][0];t={x['homeAway']:x for x in c['competitors']}
+        if 'home' not in t or 'away' not in t: continue
+        st=e['status']['type'];done=st.get('completed') and st.get('state')=='post'
+        if st.get('state')=='post' and not done: continue  # 腰斬/取消
+        out.append({'DateUtc':e['date'][:16].replace('T',' ')+':00Z','HomeTeam':t['home']['team']['displayName'],'AwayTeam':t['away']['team']['displayName'],
+                    'HomeTeamScore':int(t['home']['score']) if done else None,'AwayTeamScore':int(t['away']['score']) if done else None,'id':e['id']})
+    return out
+mons=sorted({(TODAY+pd.Timedelta(days=d)).strftime('%Y%m') for d in (-35,-20,0,16,30)})
+for lg,zh,esp,slug in FBL:
+    fn=fxfile(lg)
+    if slug:
+        j=get(f'https://fixturedownload.com/feed/json/{slug}-{FB_START}',js=True)
+    else:
+        with ThreadPoolExecutor(4) as ex: L=[x for l in ex.map(espn_month,[(esp,m) for m in mons]) for x in l]
+        j={x['id']:x for x in L};j=sorted(j.values(),key=lambda x:x['DateUtc']) if j else None
+        if j and os.path.exists(fn):  # 保留較早已完場的賽果（供實盤結算）
+            old=[x for x in json.load(open(fn)) if x.get('id') not in {y['id'] for y in j}];j=sorted(old+j,key=lambda x:x['DateUtc'])[-600:]
+    if j: json.dump(j,open(fn,'w'));print('fx',lg,len(j))
+    else: print('fx FAIL',lg)
 # 3) NBA current season from ESPN (basketball-reference format)
 NM={'LA Clippers':'Los Angeles Clippers'}
 def day(d):

@@ -2,7 +2,7 @@
 PPLX_API_KEY（Perplexity，內建網上搜尋，推薦）/ OPENAI_API_KEY / GEMINI_API_KEY / DEEPSEEK_API_KEY。
 DeepSeek 不能上網，只會根據本系統已收集的資料（ESPN 傷病、缺陣價值、多莊家賠率、模型勝率）分析。
 可用 AI_MODEL 覆蓋預設模型，AI_HOURS 設定分析未來多少小時內的場次（預設 36），AI_MAX 每次最多分析場數（預設 12）。
-每場只分析一次並緩存於 ai_auto.json；結果寫回 data.json。"""
+足球只分析「優質賽事」（設 AI_ALL=1 則全部）；每場只分析一次並緩存於 ai_auto.json；結果寫回 data.json。"""
 import os,json,re,datetime as dt,requests
 NAMES_ZH={}
 P=[('PPLX_API_KEY','https://api.perplexity.ai/chat/completions','sonar-pro'),
@@ -97,6 +97,7 @@ if prov:
         for m in sorted(M[sp],key=lambda x:x['utc']):
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
             if k in cache or not (0<hrs<=H) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
+            if sp=='football' and not os.environ.get('AI_ALL') and not (m.get('q') or {}).get('good'): continue  # 足球只分析優質賽事，控制費用
             try: cache[k]=clean(sp,m,call(sp,m));n+=1;print('AI ok',k)
             except Exception as e: print('AI fail',k,repr(e)[:200])
     json.dump(cache,open('ai_auto.json','w'),ensure_ascii=False,indent=1)

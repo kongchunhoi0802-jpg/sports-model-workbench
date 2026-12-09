@@ -6,7 +6,7 @@
 GitHub Actions 每小時運行一次（每小時第 17 分鐘左右，GitHub 繁忙時可能延遲），亦可在 Actions 頁按「Run workflow」手動運行。公開儲存庫的 Actions 免費。
 
 流程（`run.sh`）：
-1. `pipeline/update_sources.py`：football-data.co.uk 五大聯賽本季賽果和賠率、fixturedownload.com 賽程、ESPN NBA 本季賽果及收盤賠率。
+1. `pipeline/update_sources.py`：football-data.co.uk 17 個聯賽本季賽果和賠率（缺少的歷史季度自動補齊）、fixturedownload.com 五大聯賽賽程、ESPN 其餘 12 個聯賽賽程及賽果、ESPN NBA 本季賽果及收盤賠率。
 2. `pipeline/markets.py`：重跑滾動回測、各模型與融合模型、ESPN 即時盤口和 NBA 傷兵。
 3. `pipeline/ai_analysis.py`：有 API key 才運行，分析未來 36 小時內已開賠率的場次，每場只分析一次（緩存在 `pipeline/ai_auto.json`）。
 
@@ -33,3 +33,7 @@ GitHub Actions 每小時運行一次（每小時第 17 分鐘左右，GitHub 繁
 ## DeepSeek AI 分析
 - GitHub secret `DEEPSEEK_API_KEY`；模型由 repo variable `AI_MODEL` 決定（現為 `deepseek-v4-pro`，改回 `deepseek-flash` 可大幅省錢）。
 - DeepSeek 不上網，只用系統數據；餘額低於 ¥1（`AI_MIN_BAL`）自動停；繁忙時段只分析 4 小時內開賽場次。
+
+## 聯賽與優質賽事
+- 聯賽清單在 `pipeline/season.py` 的 `FBL`（17 個）。
+- `markets.py` 的 `_league_q()` 按聯賽滾動回測「融合勝率≥50% 且 EV>0」（Bet365 收盤價），收縮後評分 ≥0 且模型 logloss 不差於莊家 = 優質，< -2.5% = 避開；結果在 `markets.backtest.leagues`，每場賽事的 `q` 欄。

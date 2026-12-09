@@ -1,10 +1,10 @@
-import pandas as pd,numpy as np,glob,re,json,io
+import pandas as pd,numpy as np,glob,re,json,io,os
 from scipy.stats import poisson
 from sklearn.linear_model import LogisticRegression
 import xgboost as xgb
 import warnings;warnings.filterwarnings('ignore')
-from season import TODAY,FBS,NBS
-LGN={'E0':'英超','SP1':'西甲','I1':'意甲','D1':'德甲','F1':'法甲'}
+from season import TODAY,FBS,NBS,FBL,fxfile
+LGN={c:z for c,z,*_ in FBL}
 # ---------------- FOOTBALL ----------------
 def pick(D,cols):
     out=pd.DataFrame(index=D.index)
@@ -101,8 +101,8 @@ cs=np.array(cur);cur_sum=[dict(model=k,n=int(len(cs)),acc=float(ac(allp[k][cs],Y
 mLR1=LogisticRegression(max_iter=500).fit(X[:,[0]],y);mLR=LogisticRegression(max_iter=1000).fit(X,y);mX=XG().fit(X,y)
 import difflib,unicodedata
 norm=lambda t:''.join(c for c in unicodedata.normalize('NFD',t) if unicodedata.category(c)!='Mn').lower()
-OV={'Spurs':'Tottenham','Man Utd':'Man United','Athletic Club':'Ath Bilbao','R. Racing Club':'Santander','RC Deportivo':'La Coruna','RCD Espanyol de Barcelona':'Espanol','Rayo Vallecano':'Vallecano','Havre Athletic Club':'Le Havre','Olympique Lyonnais':'Lyon','Stade Brestois 29':'Brest','Stade Rennais FC':'Rennes','Atlético de Madrid':'Ath Madrid','Real Sociedad':'Sociedad','Paris Saint-Germain':'Paris SG','Internazionale':'Inter'}
-FXF={'epl':'E0','la-liga':'SP1','serie-a':'I1','bundesliga':'D1','ligue-1':'F1'}
+OV={'Stoke City':'Stoke','Queens Park Rangers':'QPR','Wolverhampton Wanderers':'Wolves','Heart of Midlothian':'Hearts','Ajax Amsterdam':'Ajax','Sporting CP':'Sp Lisbon','Istanbul Basaksehir':'Buyuksehyr','AEK Athens':'AEK','AS Nancy Lorraine':'Nancy','Spurs':'Tottenham','Man Utd':'Man United','Athletic Club':'Ath Bilbao','R. Racing Club':'Santander','RC Deportivo':'La Coruna','RCD Espanyol de Barcelona':'Espanol','Rayo Vallecano':'Vallecano','Havre Athletic Club':'Le Havre','Olympique Lyonnais':'Lyon','Stade Brestois 29':'Brest','Stade Rennais FC':'Rennes','Atlético de Madrid':'Ath Madrid','Real Sociedad':'Sociedad','Paris Saint-Germain':'Paris SG','Internazionale':'Inter'}
+FXF={c:c for c,*_ in FBL}
 mLR1=LogisticRegression(max_iter=500).fit(X[:,[0]],y);mLR=LogisticRegression(max_iter=1000).fit(X,y);mX=XG().fit(X,y)
 fxo=[]
 for k,lg in FXF.items():
@@ -112,12 +112,13 @@ for k,lg in FXF.items():
         if t in teams: return t
         c=difflib.get_close_matches(norm(t),[norm(x) for x in teams],1,0.5)
         return [x for x in teams if norm(x)==c[0]][0] if c else None
-    for x in json.load(open(f'fx/{k}.json')):
+    if not os.path.exists(fxfile(lg)): continue
+    for x in json.load(open(fxfile(lg))):
         if x['HomeTeamScore'] is not None: continue
         dt=pd.Timestamp(x['DateUtc'][:19])
         if not (TODAY<=dt<=TODAY+pd.Timedelta(days=14)): continue
         h,a=mp(x['HomeTeam']),mp(x['AwayTeam'])
-        if not h or not a: print('UNMAPPED',x['HomeTeam'],x['AwayTeam']);continue
+        if not h or not a or h==a: print('UNMAPPED',lg,x['HomeTeam'],x['AwayTeam']);continue
         f,p=fb.feat(lg,h,a,dt.normalize(),FBS);f=np.array([f])
         pr={'Poisson':p,'Elo-LR':mLR1.predict_proba(f[:,[0]])[0],'Features-LR':mLR.predict_proba(f)[0],'XGBoost':mX.predict_proba(f)[0]}
         fxo.append(dict(utc=x['DateUtc'][:16].replace(' ','T')+':00Z',lg=LGN[lg],home=h,away=a,probs={q:[round(float(z),4) for z in v] for q,v in pr.items()}))
