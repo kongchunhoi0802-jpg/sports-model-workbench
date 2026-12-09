@@ -181,19 +181,28 @@ if Y['n']>=100 and A_['n']>=100:
 dogl={'all':A_,'ai_yes':Y,'ai_no':N_,'ai_only':st([p for p in picks if p[1]=='AI 冷門值博']),'decision':dec}
 # 今日精選（勝率 50%+、EV 正數）：AI 同意 vs 唔同意
 def _sd(t): return 'h' if '主' in t else 'a' if '客' in t else t
+def aip(sp,v,r):
+    if r['m']=='勝負':
+        p=v.get('ml' if sp=='nba' else 'p3');ix=({'主勝':0,'客勝':1} if sp=='nba' else {'主勝':0,'和':1,'客勝':2}).get(r['s'])
+        return p[ix] if p and ix is not None and ix<len(p) else None
+    ou=v.get('ou') or {}
+    if r['m']=='大小' and ou.get('line')==r['line'] and ou.get('over') is not None: return ou['over'] if r['s']=='大' else 1-ou['over']
+    return None
 def votes(x,r):
     a=x.get('ai') or {};E=([a] if a else [])+list((a.get('arena') or {}).values());y=n=0
     hv=lambda m:m in('勝負','讓球')
     for v in E:
-        L=v.get('lean') or [];ok=any((l.get('m')==r['m'] and l.get('s')==r['s']) or (hv(l.get('m')) and hv(r['m']) and _sd(l.get('s',''))==_sd(r['s']) and len(_sd(r['s']))==1) for l in L)
-        if ok: y+=1
+        L=v.get('lean') or [];p=aip(x['sp'],v,r)
+        if p is not None and r.get('ps') is not None and abs(p-r['ps'])<.006 and not v.get('ind'): pass
+        elif p is not None and r.get('o'): y+=p*r['o']>1;n+=p*r['o']<=1
+        elif any((l.get('m')==r['m'] and l.get('s')==r['s']) or (hv(l.get('m')) and hv(r['m']) and _sd(l.get('s',''))==_sd(r['s']) and len(_sd(r['s']))==1) for l in L): y+=1
         elif any(l.get('m')==r['m'] or (hv(l.get('m')) and hv(r['m'])) for l in L): n+=1
     return y,n,len(E)
 PA={'yes':[],'no':[],'none':[]}
 for k,x in T['matches'].items():
     for r in x['mkts']:
         if (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>0 and r.get('o'):
-            y,n,t=votes(x,r);g='none' if not t else 'yes' if y*2>t else 'no'
+            y,n,t=votes(x,r);g='none' if not t else 'yes' if y>n else 'no'
             PA[g].append([k,g,r['m'],r['s'],r['line'],r['o'],r['ps'],r.get('pnl'),None,None])
 pkai={g:st(L) for g,L in PA.items()}
 pkai['decision']='insufficient' if min(pkai['yes']['n'],pkai['no']['n'])<100 else ('ai_helps' if pkai['yes']['roi']-pkai['no']['roi']>=.05 else 'ai_no_help')

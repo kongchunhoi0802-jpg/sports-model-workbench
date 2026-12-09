@@ -687,7 +687,8 @@ function arenaHTML(m){const A=m.ai&&m.ai.arena;if(!A||!Object.keys(A).length)ret
   const P=v=>{const p=nba?v.ml:v.p3;return p?p.map(x=>Math.round(x*100)+'%').join(' / '):'—';};
   const lead=v=>(v.lean||[]).map(l=>esc(recLabel(m,{m:l.m,s:l.s,line:l.m==='大小'&&v.ou?v.ou.line:null}))+'（'+esc(l.conf)+'）').join('、')||'冇明確傾向';
   const rows=[['Gemini',m.ai],...Object.entries(A)].map(([n,v])=>`<tr><td><b>${esc(n)}</b></td><td class="mono">${P(v)}</td><td>${lead(v)}</td><td class="${v.dog&&v.dog.view==='值博'?'pos':v.dog&&v.dog.view==='不值博'?'neg':'mut'}">${v.dog?esc(v.dog.s+' '+v.dog.view):'—'}</td></tr>`).join('');
-  return `<div class="aiv"><div class="aih"><b>AI 擂台</b><span class="mut">（同一份資料，各自判斷）</span></div><div class="table-wrap"><table class="mini"><thead><tr><th>AI</th><th>${nba?'主 / 客':'主 / 和 / 客'}</th><th>傾向</th><th>冷門</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;}
+  const sums=Object.entries(A).filter(([,v])=>v.summary).map(([n,v])=>`<p class="small"><b>${esc(n)}：</b>${esc(v.summary)}</p>`).join('');
+  return `<div class="aiv"><div class="aih"><b>AI 擂台</b><span class="mut">（同一份資料，各自判斷）</span></div><div class="table-wrap"><table class="mini"><thead><tr><th>AI</th><th>${nba?'主 / 客':'主 / 和 / 客'}</th><th>傾向</th><th>冷門</th></tr></thead><tbody>${rows}</tbody></table></div>${sums?`<div class="ar-sum"><p class="small mut">各 AI 自己嘅分析（冇睇模型數字）：</p>${sums}</div>`:''}</div>`;}
 function pkDogs(){if(!DATA||!DATA.markets)return [];const now=Date.now(),end=now+PK.win*3600e3,out=[];
   ['football','nba'].forEach(sp=>{if(PK.sp!=='all'&&PK.sp!==sp)return;(DATA.markets[sp]||[]).forEach(m=>{const t=+hk(m.utc);if(!(t>now&&t<=end))return;m.sport=sp;
     m.mkts.filter(r=>isDog(r)).forEach(r=>out.push({m,r:pkBest(m,r)}));});});return out.sort((a,b)=>b.r.ev-a.r.ev);}
@@ -920,13 +921,21 @@ function renderAI(){const el=$('#ai-list');if(!el||!DATA||!DATA.markets)return;r
       <p class="aic-sum">${esc(a.summary||'')}</p>
       <details class="fold"><summary>詳細（風險、來源、其他 AI 意見）</summary>${aiBlock(m)}</details>
     </article>`;}).join('');}
-function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Object.entries(a.arena||{})];const sd=x=>x.includes('主')?'h':x.includes('客')?'a':x,hv=x=>x==='勝負'||x==='讓球';let y=0,n=0;
-  E.forEach(([,v])=>{const L=v.lean||[];if(L.some(l=>(l.m===r.m&&l.s===r.s)||(hv(l.m)&&hv(r.m)&&sd(l.s||'')===sd(r.s)&&sd(r.s).length===1)))y++;else if(L.some(l=>l.m===r.m||(hv(l.m)&&hv(r.m))))n++;});return {y,n,t:E.length};}
+function aiPS(m,v,r){const nba=m.sport==='nba';if(r.m==='勝負'){const p=nba?v.ml:v.p3;if(!p)return null;const ix=nba?{主勝:0,客勝:1}:{主勝:0,和:1,客勝:2};return ix[r.s]!=null?p[ix[r.s]]:null;}
+  if(r.m==='大小'&&v.ou&&v.ou.line===r.line&&v.ou.over!=null)return r.s==='大'?v.ou.over:1-v.ou.over;return null;}
+function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Object.entries(a.arena||{})];const sd=x=>x.includes('主')?'h':x.includes('客')?'a':x,hv=x=>x==='勝負'||x==='讓球';let y=0,n=0,c=0;const W=[];
+  E.forEach(([nm,v])=>{const L=v.lean||[];const p=aiPS(m,v,r);let k;
+    if(p!=null&&r.ps!=null&&Math.abs(p-r.ps)<.006&&!v.ind)k='c';
+    else if(p!=null&&r.o)k=p*r.o>1?'y':'n';
+    else if(L.some(l=>(l.m===r.m&&l.s===r.s)||(hv(l.m)&&hv(r.m)&&sd(l.s||'')===sd(r.s)&&sd(r.s).length===1)))k='y';
+    else if(L.some(l=>l.m===r.m||(hv(l.m)&&hv(r.m))))k='n';else k='c';
+    if(k==='y')y++;else if(k==='n')n++;else c++;W.push([nm,k,p]);});return {y,n,c,t:E.length,W};}
 function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（開波前 12 小時內先會分析）</div>';
-  const z=v.t-v.y-v.n,c=v.y*2>v.t?'pos':v.n>v.y?'neg':'mut',t=v.y*2>v.t?'多數 AI 同意':v.n>v.y?'AI 唔同意':'AI 未夠一半同意';
-  return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.t} 個 AI，${v.y} 個同意${v.n?`、${v.n} 個睇另一邊`:''}${z?`、${z} 個冇表態`:''}${v.t>1?'':'（未有擂台）'}<span class="mut">　撳開睇詳情</span></div>`;}
+  const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';
+  const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
+  return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}
 function pkAiSum(){const P=(DATA.track||{}).pkai;if(!P)return '';const f=(l,x)=>x&&x.n?`${l} ${x.n} 注，命中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:`${l} 未有結果`;
-  return `<p class="small mut pk-aisum">精選按 AI 意見分組至今：${f('AI 同意',P.yes)}；${f('AI 未夠一半同意',P.no)}；${f('未分析',P.none)}。${P.decision==='ai_helps'?'AI 同意嗰組明顯好啲，可以優先揀。':P.decision==='ai_no_help'?'AI 同意嗰組冇明顯好啲，唔使理 AI 意見。':'每組要夠 100 注先知 AI 有冇幫到手，未夠之前只作參考。'}</p>`;}
+  return `<p class="small mut pk-aisum">精選按 AI 意見分組至今：${f('AI 同意',P.yes)}；${f('AI 唔同意／一半半',P.no)}；${f('未分析',P.none)}。${P.decision==='ai_helps'?'AI 同意嗰組明顯好啲，可以優先揀。':P.decision==='ai_no_help'?'AI 同意嗰組冇明顯好啲，唔使理 AI 意見。':'每組要夠 100 注先知 AI 有冇幫到手，未夠之前只作參考。'}</p>`;}
 let _PKA=[];
 function pkActs(m,r,stake){const i=_PKA.push({m,r,stake})-1;return `<div class="ra pk-acts"><button type="button" class="pa-log" data-a="${i}">記錄此注</button><button type="button" class="pa-add" data-a="${i}">加入串關</button></div>`;}
 function pkAct(e){e.stopPropagation();e.preventDefault();const b=e.currentTarget,it=_PKA[+b.dataset.a];if(!it)return;const {m,r,stake}=it;
@@ -963,7 +972,7 @@ function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
    ${i==null?'':`<div class="pk-n">第 ${i+1} 場</div>`}<h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
    <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span></div>
    <div class="pk-main big"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">建議金額：${x.stake?x.stake+' / '+PK.bank:'0（不建議落注）'}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b></div></div>
-   <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>${moveHTML(r,1)}${aiVoteHTML(m,r).replace('　撳開睇詳情','')}${m.ai?aiBlock(m):''}
+   <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>${moveHTML(r,1)}${aiVoteHTML(m,r)}${m.ai?aiBlock(m):''}
    <div class="pkm-box"><h4>重點數據</h4><ul>${pkPoints(x).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
    ${alt?`<div class="pkm-box"><h4 class="b">次選　${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</h4><p class="small mut">融合勝率 ${fmtP(alt.ps)}，期望值 ${(alt.ev>0?'+':'')+(alt.ev*100).toFixed(1)}%。</p></div>`:''}
    ${avoid?`<div class="pkm-box"><h4 class="r">避開　${esc(pkLab(m,avoid))}${avoid.o>=2.5?' 高賠':''}</h4><p class="small mut">融合勝率 ${fmtP(avoid.ps)}，期望值 ${(avoid.ev*100).toFixed(1)}%，是本場最差的選項。${avoid.o>=2.5?'高賠不等於值博。':''}</p></div>`:''}

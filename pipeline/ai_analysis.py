@@ -162,12 +162,19 @@ def arena_one(mdl,p):
         txt=re.sub(r'<think>.*?</think>','',txt,flags=re.S);g=re.search(r'\{.*\}',txt,re.S)
         return json.loads(g.group(0))
     raise ConnectionError(f'{mdl} busy')
+def indep(p):
+    """擂台用：拎走模型數字同「跟模型」嘅要求，等每個 AI 自己判斷。"""
+    p=re.sub(r'，莊家隱含 [0-9.NA%]+','',p);p=re.sub(r'，融合模型 [0-9.NA%]+','',p)
+    p=re.sub(r'\n本地模型[^\n]*','',p);p=re.sub(r'\n本地缺陣調整[^\n]*','',p)
+    p=re.sub(r'2\. 你的勝率應以融合模型[^\n]*','2. 你要獨立估計機會率：系統冇俾你任何模型數字，唔好照抄賠率換算出嚟嘅機會率；按傷兵、首發、近況、主客場、賽程密度、對賽等自己判斷。同賠率相差超過 3 個百分點就要喺 summary 講清楚理由。summary 要係你自己嘅分析，3-5 句。',p)
+    p=p.replace('如果沒有明確優勢，lean 用空陣列。','lean 只放你估嘅機會率高過賠率保本所需（1/賠率）嘅選項；如果冇，用空陣列。')
+    return p
 def arena(sp,m,p):
-    out={}
+    out={};p=indep(p)
     for mdl in ARENA:
         try:
             c=clean(sp,m,arena_one(mdl,p))
-            out[ARENA_NAME.get(mdl,mdl)]={k:c.get(k) for k in('p3','ml','lean','dog','ou')}
+            out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary')},ind=1)
         except Exception as e: print('arena fail',mdl,repr(e)[:120])
     return out
 def call(sp,m):
