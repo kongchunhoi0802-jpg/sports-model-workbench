@@ -52,7 +52,7 @@ def prompt(sp,m):
 4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。
 5. 只輸出一個 JSON 物件，不要其他文字：
 {{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"dog":{{"s":"冷門選項，例如 客勝","view":"值博|不值博|不確定","why":"一兩句理由"}},"risk":"一句主要風險","src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
-RELAY_MODELS=[x for x in (os.environ.get('RELAY_MODELS') or 'gemini-3.8-flash,gemini-3.5-flash,gemini-3.1-pro').split(',') if x]
+RELAY_MODELS=[x for x in (os.environ.get('RELAY_MODELS') or 'gemini-3.1-pro,gemini-3.5-flash,gemini-3.8-flash').split(',') if x]
 USED={}
 def _gem(mdl,text,search):
     body={'contents':[{'role':'user','parts':[{'text':text}]}],'generationConfig':{'temperature':0.2}}
