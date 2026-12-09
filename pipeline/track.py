@@ -125,7 +125,7 @@ for k,x in T['matches'].items():
     if x.get('ai'):
         for l in x['ai'].get('lean') or []:
             r=next((r for r in x['mkts'] if r['m']==l['m'] and r['s']==l['s']),None)
-            if r: picks.append([k,'AI 傾向',r['m'],r['s'],r['line'],r['o'],None,r.get('pnl'),l.get('conf')])
+            if r: picks.append([k,'AI 傾向',r['m'],r['s'],r['line'],r['o'],r.get('ps'),r.get('pnl'),l.get('conf')])  # 概率用模型對同一邊嘅勝率，方便同其他來源按勝率分組比較
 import math
 def _ll(p,i): return -math.log(max(1e-6,p[i]))
 AR={}

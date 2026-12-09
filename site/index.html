@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261209n">
+<link rel="stylesheet" href="style.css?v=20261209o">
 <button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
@@ -166,6 +166,7 @@
       <div class="seg" id="bd-seg"><button data-sport="all" class="on">全部</button><button data-sport="football">足球</button><button data-sport="nba">NBA</button></div>
       <label>盤口<select id="bd-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
       <label>賽前勝率<select id="bd-band"><option value="all">全部</option><option value="lt50">低於 50%</option><option value="ge50">50% 或以上</option><option value="b5060">50–60%</option><option value="b6070">60–70%</option><option value="ge70">70% 或以上</option><option value="ge80">80% 或以上</option></select></label>
+      <label>比較方式<select id="bd-cmp"><option value="same">同場比較（公平）</option><option value="all">全部場次</option></select></label>
       <label>日期<select id="bd-date"><option value="all">全部</option><option value="today">今日</option><option value="yday">昨日</option><option value="d7">近 7 日</option><option value="d30">近 30 日</option></select></label>
     </div>
     <div class="chart-box"><h3>自動學習記錄</h3><div id="bd-learn"></div></div>
@@ -320,10 +321,10 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261209n"></script>
-<script src="app.js?v=20261209n"></script>
-<script src="live.js?v=20261209n"></script>
-<script src="sel.js?v=20261209n"></script>
+<script src="names.js?v=20261209o"></script>
+<script src="app.js?v=20261209o"></script>
+<script src="live.js?v=20261209o"></script>
+<script src="sel.js?v=20261209o"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>
