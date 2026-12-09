@@ -47,9 +47,10 @@ def prompt(sp,m):
 要求：
 1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。
 2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。
-3. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。
-4. 只輸出一個 JSON 物件，不要其他文字：
-{{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"risk":"一句主要風險","src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
+3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。
+4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。
+5. 只輸出一個 JSON 物件，不要其他文字：
+{{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"dog":{{"s":"冷門選項，例如 客勝","view":"值博|不值博|不確定","why":"一兩句理由"}},"risk":"一句主要風險","src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
 def call(sp,m):
     k,u,mdl=prov;mdl=os.environ.get('AI_MODEL') or mdl
     body={'model':mdl,'max_tokens':16000,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':prompt(sp,m)}]}
@@ -75,6 +76,8 @@ def clean(sp,m,v):
     out={'summary':str(v.get('summary',''))[:600],'risk':str(v.get('risk',''))[:200],'src':v.get('src',[]),
          'p3':norm(v.get('p3'),3) if sp!='nba' else None,'ml':norm(v.get('ml'),2) if sp=='nba' else None,'lean':[],'auto':True,
          'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'by':(os.environ.get('AI_MODEL') or prov[2])+('（無上網，只用系統數據）' if prov[0] in NOSEARCH else '')}
+    dg=v.get('dog') if isinstance(v.get('dog'),dict) else {}
+    if dg.get('view') in('值博','不值博','不確定'): out['dog']={'s':str(dg.get('s',''))[:12],'view':dg['view'],'why':str(dg.get('why',''))[:200]}
     ou=v.get('ou') or {}
     try: out['ou']={'line':float(ou['line']),'over':round(min(.95,max(.05,float(ou['over']))),3)}
     except Exception: out['ou']=None
@@ -97,7 +100,7 @@ if prov:
         for m in sorted(M[sp],key=lambda x:x['utc']):
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
             if k in cache or not (0<hrs<=H) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
-            if sp=='football' and not os.environ.get('AI_ALL') and not (m.get('q') or {}).get('good'): continue  # 足球只分析優質賽事，控制費用
+            if sp=='football' and not os.environ.get('AI_ALL') and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog')): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             try: cache[k]=clean(sp,m,call(sp,m));n+=1;print('AI ok',k)
             except Exception as e: print('AI fail',k,repr(e)[:200])
     json.dump(cache,open('ai_auto.json','w'),ensure_ascii=False,indent=1)
@@ -116,6 +119,18 @@ for sp in('football','nba'):
                     p=(v.get('ml') if sp=='nba' else v.get('p3')) or []
                     ap={'主勝':p[0] if p else None,'客勝':p[-1] if p else None,'和':p[1] if len(p)==3 else None}.get(l['s'],r['ps'])
                     legs.append((ap or r['ps'],[m['home'],m['away'],l['m'],l['s']],ts(m)))
+dogs=[]
+for sp in('football','nba'):
+    for m in M[sp]:
+        v=m.get('ai')
+        if not v or (ts(m)-now).total_seconds()<=0: continue
+        for l in v.get('lean',[]):
+            r=next((r for r in m['mkts'] if r['m']==l['m'] and r['s']==l['s'] and r.get('o')),None)
+            if r and r['o']>=2.5 and l['conf'] in('低至中','中','中至高','高'): dogs.append((r.get('ev') or -1,[m['home'],m['away'],l['m'],l['s']]))
+dogs.sort(key=lambda x:-x[0]);du=[];ds=set()
+for e,l in dogs:
+    if (l[0],l[1]) in ds: continue
+    ds.add((l[0],l[1]));du.append(l)
 legs.sort(key=lambda x:-x[0]);seen=set();uniq=[]
 for p,l,t in legs:
     if (l[0],l[1]) in seen: continue
@@ -123,6 +138,7 @@ for p,l,t in legs:
 auto_p=[]
 if len(uniq)>=2: auto_p.append({'name':'AI 精選 2 串','note':'由 AI 分析中信心「中」或以上、AI 勝率最高的兩項自動組成。仍是負期望值居多，只作參考。','legs':uniq[:2]})
 if len(uniq)>=3: auto_p.append({'name':'AI 精選 3 串','note':'同上，取三項。關數越多，莊家水錢相乘越多。','legs':uniq[:3]})
+if len(du)>=2: auto_p.append({'name':'AI 冷門 2 串','note':'由 AI 認為被低估、賠率 2.5 或以上的兩個冷門組成。命中率很低（兩關都中約一成或以下），波動極大，只作參考。','legs':du[:2]})
 M['ai_parlays']=auto_p
 M['ai_asof']=max([v['asof'] for v in cache.values()],default='')
 M['ai_enabled']=bool(prov)

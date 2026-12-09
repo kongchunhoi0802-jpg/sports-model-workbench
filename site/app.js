@@ -223,7 +223,8 @@ const effOdds=b=>b.kind==='parlay'?b.legsArr.filter(l=>l.status!=='走盤').redu
 const pnl=b=>b.status==='贏'?b.stake*(effOdds(b)-1):b.status==='輸'?-b.stake:0;
 const parlayStatus=legs=>legs.some(l=>l.status==='輸')?'輸':legs.some(l=>l.status==='待定')?'待定':legs.every(l=>l.status==='走盤')?'走盤':'贏';
 function prep(b){if(b.kind==='parlay'){try{b.legsArr=JSON.parse(b.legs||'[]');}catch(e){b.legsArr=[];}}return b;}
-function renderDraft(){
+function updFab(){const f=$('#pl-fab');if(!f)return;f.hidden=!BASKET.length||document.querySelector('#tabs button.on')?.dataset.tab==='log';$('#pl-fab-n').textContent=BASKET.length;}
+function renderDraft(){updFab();
   const el=$('#pl-legs');
   if(!BASKET.length)el.innerHTML='<div class="empty small">還沒有腿。可在賽程預測點開一場輸入賠率後按「加入串關」，或用下面的欄位手動新增。</div>';
   else el.innerHTML=BASKET.map((l,i)=>`<div class="leg"><span>${l.sport}</span><span class="lm">${esc(l.match)}</span><span>${esc(l.pick)}</span><span class="mono">@${l.odds}</span><button class="del" data-i="${i}" aria-label="移除">×</button></div>`).join('');
@@ -358,7 +359,7 @@ function aiRow(m,l){const rs=m.mkts.filter(r=>r.m===l.m&&r.s===l.s&&(l.m!=='大�
 function aiBlock(m){const a=m.ai;if(!a)return '';
   const chips=a.lean.length?a.lean.map(l=>{const r=aiRow(m,l),p=aiP(m,l);const ev=r&&r.o&&p!=null?p*r.o-1:null;
     return `<span class="aichip"><b>${esc(l.m)}：${esc(recLabel(m,r||{m:l.m,s:l.s,line:a.ou&&a.ou.line}))}</b>　信心 ${esc(l.conf)}${p!=null?'　AI 參考勝率 '+fmtP(p):''}${ev!=null?'　以此計期望值 <span class="'+(ev>0?'pos':'neg')+'">'+(ev>0?'+':'')+(ev*100).toFixed(1)+'%</span>':''}</span>`;}).join(''):'<span class="aichip">這場沒有明確傾向</span>';
-  return `<div class="aiv"><div class="aih"><b>AI 分析</b><span class="mut">（${esc(a.asof||DATA.markets.ai_asof||'')}${a.by?'，'+esc(a.by):''}）</span></div><p>${esc(a.summary)}</p><div class="aic">${chips}</div><p class="small mut">風險：${esc(a.risk)}</p><p class="small mut">資料來源：${a.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join('、')}</p></div>`;}
+  return `<div class="aiv"><div class="aih"><b>AI 分析</b><span class="mut">（${esc(a.asof||DATA.markets.ai_asof||'')}${a.by?'，'+esc(a.by):''}）</span></div><p>${esc(a.summary)}</p><div class="aic">${chips}</div>${a.dog?`<p class="small aidog"><b>冷門判斷</b>（${esc(a.dog.s)}）：<span class="${a.dog.view==='值博'?'pos':a.dog.view==='不值博'?'neg':'mut'}">${esc(a.dog.view)}</span>　${esc(a.dog.why)}</p>`:''}<p class="small mut">風險：${esc(a.risk)}</p><p class="small mut">資料來源：${a.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join('、')}</p></div>`;}
 function allRecItems(){const now=Date.now(),out=[];['football','nba'].forEach(sp=>(DATA.markets[sp]||[]).forEach(m=>{if(hk(m.utc).getTime()>now-3*3600e3){m.sport=sp;out.push(m);}}));return out;}
 function parlayCard(title,note,legs,tag){
   const O=legs.reduce((a,l)=>a*l.r.o,1),P=legs.reduce((a,l)=>a*l.r.ps,1),EV=P*O-1;
@@ -411,13 +412,14 @@ function renderShop(){const el=$('#ab-shop');const S_=DATA&&DATA.markets&&DATA.m
   const cols=['Bet365','平均價','最高價','Betfair 交易所','Pinnacle','馬會（估算）'];
   const f=v=>v==null?'—':`<span class="${v>0?'pos':'neg'}">${v>0?'+':''}${(v*100).toFixed(1)}%</span>`;
   el.innerHTML=`<table><thead><tr><th>盤口</th><th>選注條件</th>${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${S_.map(r=>`<tr><td>${esc(r.mkt)}</td><td>${esc(r.rule)}</td>${cols.map(c=>`<td class="mono" title="${r[c+'_n']||0} 注">${f(r[c])}<br><small class="mut">${r[c+'_n']||0} 注</small></td>`).join('')}</tr>`).join('')}</tbody></table>`;}
+function isDog(r){return r.m==='勝負'&&r.o>=2.5&&r.ev!=null&&r.ev>0&&r.pb==='Blend';}
 function recRow(m,r,showMatch){
   const val=r.ev!=null&&r.ev>=0.03&&r.ag>=Math.ceil(r.n/2);
   const evc=r.ev==null?'':r.ev>0?'pos':'neg';
   const key=(m.sport==='nba'?'N':'F')+m.utc+m.home+m.away+r.m+r.s;
   return `<div class="rr${r.top?' top':''}${val?' val':''}" data-k="${esc(key)}">
     ${showMatch?`<div class="rmatch">${hkDay(hk(m.utc))} ${hkTime(hk(m.utc))}　${esc(zh(m.home))} vs ${esc(zh(m.away))}　<span class="mut">${esc(r.m)}</span></div>`:''}
-    <div class="rl"><b>${esc(recLabel(m,r))}</b>${r.top?'<span class="tg a">勝率最高</span>':''}${val?'<span class="tg v">模型認為值博</span>':''}</div>
+    <div class="rl"><b>${esc(recLabel(m,r))}</b>${r.top?'<span class="tg a">勝率最高</span>':''}${val?'<span class="tg v">模型認為值博</span>':''}${isDog(r)?'<span class="tg d" title="賠率 2.5 或以上，融合模型認為勝率被低估（期望值為正）。冷門命中率低、波動大">冷門值博</span>':''}</div>
     <div class="rn"><span class="k">賠率</span><span class="mono">${r.o?r.o.toFixed(2):'—'}</span></div>
     <div class="rn"><span class="k">莊家隱含</span><span class="mono">${r.pm!=null?fmtP(r.pm):'—'}</span></div>
     <div class="rn"><span class="k">${MN[r.pb]||r.pb}勝率</span><span class="mono amber">${fmtP(r.ps)}</span></div>
@@ -432,7 +434,7 @@ function wireRec(el,items){
   el.querySelectorAll('.rr').forEach(row=>{
     const a=row.querySelector('.addrec'),b=row.querySelector('.logrec');if(!a)return;
     const get=()=>{const {m,r}=find(row.dataset.k);return {m,r,match:m.home+' vs '+m.away,pick:r.m+' '+recLabel(m,r).replace(zh(m.home),m.home).replace(zh(m.away),m.away)};};
-    a.addEventListener('click',()=>{const g=get();BASKET.push({date:hkDate(hk(g.m.utc)),sport:g.m.sport==='nba'?'NBA':'足球',match:g.match,pick:g.pick,odds:g.r.o,status:'待定'});a.textContent='已加入（'+BASKET.length+'）';setTimeout(()=>a.textContent='加入串關',1400);});
+    a.addEventListener('click',()=>{const g=get();BASKET.push({date:hkDate(hk(g.m.utc)),sport:g.m.sport==='nba'?'NBA':'足球',match:g.match,pick:g.pick,odds:g.r.o,status:'待定'});a.textContent='已加入（'+BASKET.length+'）';updFab();setTimeout(()=>a.textContent='加入串關',1400);});
     b.addEventListener('click',()=>{const g=get();$('#b-date').value=hkDate(hk(g.m.utc));$('#b-sport').value=g.m.sport==='nba'?'NBA':'足球';$('#b-match').value=g.match;$('#b-pick').value=g.pick;$('#b-odds').value=g.r.o;$('#b-stake').value='';setTab('log');$('#b-stake').focus();});
   });
 }
@@ -628,8 +630,9 @@ function lgOrder(){const B=(DATA.markets.backtest||{}).leagues||[];const seen=ne
 function fillLg(){['#rec-lg','#rv-lg'].forEach(id=>{const el=$(id);if(!el||el.options.length>1)return;el.innerHTML='<option>全部</option>'+lgOrder().map(l=>`<option>${esc(l)}</option>`).join('');});}
 function qOk(m){const q=RS.q||'all',t=m.q||{};if(q==='good')return !!t.good;if(q==='strict')return !!t.strict;if(q==='noavoid')return t.tier!=='避開';return true;}
 function qChip(m){const t=(m.q||{}).tier;if(!t)return '';return `<span class="qchip q-${t==='優質'?'good':t==='避開'?'bad':'mid'}" title="按該聯賽過去幾季的滾動回測評級">${t==='優質'?'優質聯賽':t==='避開'?'避開聯賽':'一般聯賽'}</span>`;}
-function qLine(m){const q=m.q;if(!q||!q.pick)return '';const p=q.pick;const lab=recLabel(m,{m:p.m,s:p.s,line:p.line});
-  return `<div class="qline ${q.good?'good':''}"><b>優質賽事</b>${q.strict?'（優質聯賽）':''}：${esc(p.m)} ${esc(lab)}，融合勝率 ${fmtP(p.ps)}，賠率 ${p.o.toFixed(2)}，期望值 <span class="${p.ev>0?'pos':'neg'}">+${(p.ev*100).toFixed(1)}%</span></div>`;}
+function dogLine(m){const d=(m.q||{}).dog;if(!d)return '';const lab=recLabel(m,{m:d.m,s:d.s,line:d.line});return `<div class="qline dog"><b>冷門值博</b>：${esc(lab)}，賠率 ${d.o.toFixed(2)}，融合勝率 ${fmtP(d.ps)}，期望值 <span class="pos">+${(d.ev*100).toFixed(1)}%</span><span class="mut">（約每 ${Math.max(2,Math.round(1/d.ps))} 場中 1 場）</span></div>`;}
+function qLine(m){const dl=dogLine(m),q=m.q;if(!q||!q.pick)return dl;const p=q.pick;const lab=recLabel(m,{m:p.m,s:p.s,line:p.line});
+  return `<div class="qline ${q.good?'good':''}"><b>優質賽事</b>${q.strict?'（優質聯賽）':''}：${esc(p.m)} ${esc(lab)}，融合勝率 ${fmtP(p.ps)}，賠率 ${p.o.toFixed(2)}，期望值 <span class="${p.ev>0?'pos':'neg'}">+${(p.ev*100).toFixed(1)}%</span></div>`+dl;}
 function lqWF(){const W=(DATA.markets.backtest||{}).leagues_wf;if(!W||!W.length)return '';const pc=x=>x==null?'—':(x>=0?'+':'')+(x*100).toFixed(1)+'%';
   const tg=W.reduce((a,w)=>a+w.n_good,0),tr=W.reduce((a,w)=>a+w.n_rest,0),rg=W.reduce((a,w)=>a+(w.roi_good||0)*w.n_good,0)/Math.max(tg,1),rr=W.reduce((a,w)=>a+(w.roi_rest||0)*w.n_rest,0)/Math.max(tr,1);
   return `<div class="honest"><b>老實說：</b>「揀聯賽」本身未證明有用。每季只用之前季度的結果評級，再看下一季：優質聯賽合共 ${tg} 注回報 ${pc(rg)}，其他聯賽 ${tr} 注回報 ${pc(rr)}。所以聯賽評級只作參考，「只看優質賽事」主要靠單場規則。</div>
@@ -649,6 +652,7 @@ function recOk(m,r){
   if(o==='val'&&!(r.ev!=null&&r.ev>=0.03&&r.ag>=Math.ceil(r.n/2)))return false;
   if(o==='ai'&&!(m.ai&&(m.ai.lean||[]).some(l=>l.m===r.m&&l.s===r.s)))return false;
   if(o==='odds'&&!r.o)return false;
+  if(o==='dog'&&!isDog(r))return false;
   return true;
 }
 
@@ -702,4 +706,16 @@ async function init(){
   setSport('football');
 }
 init();
+/* mobile: floating parlay button + tap-to-read tooltips */
+(function(){
+  const fab=$('#pl-fab');if(fab)fab.addEventListener('click',()=>{setTab('log');renderDraft();const p=$('#parlay');if(p)p.scrollIntoView({behavior:'smooth',block:'start'});});
+  $$('#tabs button').forEach(b=>b.addEventListener('click',()=>setTimeout(updFab,0)));
+  const tip=$('#tip');let tt=null;
+  const touch=matchMedia('(hover:none)').matches;
+  const mark=()=>{if(touch)$$('[title]').forEach(e=>{if(!e.closest('button,a,select,input'))e.classList.add('has-tip');});};
+  mark();new MutationObserver(()=>{clearTimeout(mark._t);mark._t=setTimeout(mark,200);}).observe(document.body,{childList:true,subtree:true});
+  document.addEventListener('click',e=>{if(!touch||!tip)return;const t=e.target.closest('[title]');if(!t||t.closest('button,a,select,input')){tip.hidden=true;return;}
+    tip.textContent=t.getAttribute('title');tip.hidden=false;clearTimeout(tt);tt=setTimeout(()=>tip.hidden=true,5000);});
 })();
+})();
+

@@ -255,3 +255,33 @@ table.bk input.hkin{width:58px;padding:3px 4px;font:inherit;background:transpare
 #lq-box summary,#flt-box summary{cursor:pointer}
 #lq-body table+table,#lq-body .table-wrap+.table-wrap{margin-top:14px}
 #flt-body td:first-child{min-width:10em}
+
+/* mobile usability */
+html{-webkit-text-size-adjust:100%}
+button,select,input,summary,a,.m-head{touch-action:manipulation}
+.chart-box{min-width:0;overflow-x:auto}
+#pl-fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;background:var(--accent);color:#06130c;border:0;border-radius:999px;padding:11px 16px;font-weight:700;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.45);cursor:pointer}
+#tip{position:fixed;left:12px;right:12px;bottom:calc(70px + env(safe-area-inset-bottom));z-index:40;background:#22303c;color:var(--text);border:1px solid var(--border);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.5;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.has-tip{text-decoration:underline dotted;text-underline-offset:3px;cursor:help}
+@media(max-width:760px){
+  .tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;overflow:visible;padding-bottom:4px}
+  .tabs button{padding:7px 2px;font-size:13px;white-space:nowrap;text-align:center;min-height:36px}
+  input,select,textarea{font-size:16px!important}
+  table.bk input.hkin{width:64px;min-height:34px}
+  .ra button{min-height:38px;padding:6px 12px;font-size:13px}
+  .table-wrap,.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  canvas{max-width:100%}
+}
+.tg.d{background:#2a1d3a;color:#c9a7ff;border:1px solid #4b3470}
+.qline.dog{border-color:#4b3470;background:#1c1528}
+.qline.dog b{color:#c9a7ff}
+.aidog{margin:4px 0}
+@media(max-width:760px){
+  #pl-legs .leg{grid-template-columns:1fr auto 36px;gap:4px 10px}
+  #pl-legs .leg span:nth-child(1){display:none}
+  #pl-legs .leg .lm{grid-column:1/-1;font-weight:600;white-space:normal}
+  #pl-legs .leg span:nth-child(3){display:block;color:var(--muted)}
+  #pl-legs .leg .del{min-height:36px}
+  .leg-form>*{min-width:0}.leg-form input,.leg-form select{width:100%;box-sizing:border-box}
+  .leg-form button{grid-column:1/-1}
+}

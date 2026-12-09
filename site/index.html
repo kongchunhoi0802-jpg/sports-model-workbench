@@ -9,6 +9,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
+<div id="tip" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -82,7 +84,7 @@
       <label id="rec-lg-wrap">聯賽<select id="rec-lg"><option>全部</option></select></label>
       <label id="rec-q-wrap">賽事<select id="rec-q"><option value="all">全部賽事</option><option value="good">只看優質賽事</option><option value="strict">優質賽事＋優質聯賽</option><option value="noavoid">隱藏「避開」聯賽</option></select></label>
       <label>最低勝率<select id="rec-min"><option value="0">不限</option><option value="0.5">50%</option><option value="0.55">55%</option><option value="0.6">60%</option><option value="0.65">65%</option><option value="0.7">70%</option></select></label>
-      <label>只顯示<select id="rec-only"><option value="all">全部選項</option><option value="top">勝率最高</option><option value="val">模型認為值博</option><option value="ai">AI 傾向</option><option value="odds">已開賠率</option></select></label>
+      <label>只顯示<select id="rec-only"><option value="all">全部選項</option><option value="top">勝率最高</option><option value="val">模型認為值博</option><option value="dog">冷門值博（賠率≥2.5）</option><option value="ai">AI 傾向</option><option value="odds">已開賠率</option></select></label>
     </div>
     <div class="honest"><b>先看這個：</b>以下每個盤口都是「多個模型的勝率」對比「莊家賠率」。我用過去幾千場滾動驗證過：單一模型下注全部虧損；融合模型（把莊家盤口和模型一起放進回歸）命中率只與盤口相當，模擬回報在正負幾個百分點之間浮動，沒有可靠的長期優勢。所以請把「勝率」當作參考機率，不是保證，也不要把「模型認為值博」當成必勝。</div>
     <p class="hint small">「單模型看好」= 有幾個單一模型各自覺得這一注期望值為正。回測中單一模型一向高估冷門（足球回報約 -4% 至 -11%），所以建議以融合模型的勝率和期望值為準；單模型看好但融合模型期望值為負，代表多數是模型偏差，不是真機會。</p>

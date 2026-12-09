@@ -202,6 +202,9 @@ def _filters():
     for lo,hi in ((1.01,1.5),(1.5,2.0),(2.0,3.0)): add(T&(pB>=.5)&(pB*Bc>1)&(Bc>=lo)&(Bc<hi),Bc,f'勝率≥50%、EV>0、賠率 {lo:g}–{hi:g}')
     add(T&(pB>=.5)&(pB*Bc>1)&(pX*Bc>1)&(pF*Bc>1),Bc,'融合＋XGBoost＋特徵LR 三個都 EV>0')
     add(T&(pB>=.7),Bc,'勝率≥70% 全買（追求命中率）')
+    add(T&(pB*Bc>1)&(Bc>=2.5),Bc,'冷門：賠率≥2.5 且 EV>0','模型認為被低估的冷門')
+    add(T&(pB*Bc>1.05)&(Bc>=2.5),Bc,'冷門：賠率≥2.5 且 EV>5%','只揀模型認為被低估較多的冷門')
+    add(T&(pB*Bc>1)&(Bc>=2.5)&(pX*Bc>1)&(pF*Bc>1),Bc,'冷門：賠率≥2.5，融合＋XGBoost＋特徵LR 都 EV>0')
     # 開盤價：用開盤平均價作市場輸入逐季重訓，以 Bet365 開盤價結算
     i=1/Ao;mko=i/i.sum(1,keepdims=True);okO=np.isfinite(mko).all(1);pO=np.full_like(pB,np.nan)
     XO=np.hstack([np.log(np.where(okO[:,None],mko,1/3)),X[:,:5]])

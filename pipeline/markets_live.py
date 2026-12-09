@@ -199,7 +199,10 @@ for rec in recF:
     b=max(c,key=lambda x:x['ev']) if c else None
     rec['q']=dict(tier=q['tier'] if q else '一般',pick=dict(m=b['m'],s=b['s'],line=b.get('line'),ps=b['ps'],ev=b['ev'],o=b['o']) if b else None)
     rec['q']['good']=bool(b);rec['q']['strict']=bool(b) and rec['q']['tier']=='優質'
-print('優質賽事',sum(r['q']['good'] for r in recF),'其中優質聯賽',sum(r['q']['strict'] for r in recF))
+    d=[x for x in rec['mkts'] if x['m']=='勝負' and x.get('o') and x['o']>=2.5 and x.get('pb')=='Blend' and x.get('ev',-1)>0]
+    d=max(d,key=lambda x:x['ev']) if d else None
+    rec['q']['dog']=dict(m=d['m'],s=d['s'],line=d.get('line'),ps=d['ps'],ev=d['ev'],o=d['o']) if d else None
+print('優質賽事',sum(r['q']['good'] for r in recF),'其中優質聯賽',sum(r['q']['strict'] for r in recF),'冷門值博',sum(bool(r['q']['dog']) for r in recF))
 # ---------- NBA fixtures ----------
 def etutc(date,time):
     m=re.match(r'(\d+):(\d+)\s*([ap])',str(time).lower())
