@@ -1,0 +1,17 @@
+name: 中轉站測試
+on:
+  workflow_dispatch:
+    inputs:
+      arena: {default: 'grok-4.7,claude-opus-5-5[次],deepseek-v4-pro'}
+      gem: {default: 'gemini-3.8-flash,gemini-4-hydrogen'}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install requests && python tools/relay_test.py
+        env:
+          RELAY_API_KEY: ${{ secrets.RELAY_API_KEY }}
+          RELAY2_API_KEY: ${{ secrets.RELAY2_API_KEY }}
+          T_ARENA: ${{ inputs.arena }}
+          T_GEM: ${{ inputs.gem }}

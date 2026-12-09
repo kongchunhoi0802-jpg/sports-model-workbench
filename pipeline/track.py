@@ -12,9 +12,16 @@ key=lambda sp,m:f"{sp}|{m['utc']}|{m['home']}|{m['away']}"
 for sp in('football','nba'):
     for m in M[sp]:
         if ts(m['utc'])<=now or not any(r.get('o') for r in m['mkts']): continue
-        T['matches'][key(sp,m)]={'sp':sp,'utc':m['utc'],'lg':m.get('lg','NBA'),'home':m['home'],'away':m['away'],'snap':now.strftime('%Y-%m-%dT%H:%MZ'),
-            'mkts':[{k:r.get(k) for k in('m','s','line','o','pm','ps','ev','ag','n')} for r in m['mkts'] if r.get('o')],
-            'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by')} if m.get('ai') else None),'res':None}
+        k0=key(sp,m);old=T['matches'].get(k0) or {}
+        rows=[{k:r.get(k) for k in('m','s','line','o','pm','ps','ev','ag','n','pb')} for r in m['mkts'] if r.get('o')]
+        for r in rows:
+            o_=next((z for z in old.get('mkts',[]) if z['m']==r['m'] and z['s']==r['s'] and z['line']==r['line']),None) or {}
+            r['o1']=o_.get('o1') or o_.get('o') or r['o']  # 第一次見到嘅賠率
+            if o_.get('qo'): r['qo']=o_['qo'];r['qt']=o_.get('qt');r['qev']=o_.get('qev')
+            elif r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0 and r.get('pb') in('Blend','Auto','Blend-Plus'):
+                r['qo']=r['o'];r['qt']=now.strftime('%Y-%m-%dT%H:%MZ');r['qev']=r.get('ev')  # 第一次符合「模型冷門」條件嘅賠率（即係你落注嗰陣）
+        T['matches'][k0]={'sp':sp,'utc':m['utc'],'lg':m.get('lg','NBA'),'home':m['home'],'away':m['away'],'snap':now.strftime('%Y-%m-%dT%H:%MZ'),
+            'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena')} if m.get('ai') else None),'res':None}
 # parlays (AI + model 穩健 2 串), frozen when first leg starts
 allm={(m['home'],m['away']):(sp,m) for sp in('football','nba') for m in M[sp]}
 def legrow(h,a,mk,s):
@@ -79,7 +86,9 @@ for k,x in T['matches'].items():
         r=result(x)
         if r: x['res']=r
     if x['res']:
-        for r in x['mkts']: r['pnl']=settle(r['m'],r['s'],r['line'],r['o'],*x['res'])
+        for r in x['mkts']:
+            r['pnl']=settle(r['m'],r['s'],r['line'],r['o'],*x['res'])
+            if r.get('qo'): r['qpnl']=settle(r['m'],r['s'],r['line'],r['qo'],*x['res'])
 for pk,p in T['parlays'].items():
     rs=[]
     for l in p['legs']:
@@ -104,11 +113,64 @@ for k,x in T['matches'].items():
         for r in rs:
             if r.get('ev') is not None and r['ev']>=.03 and (r.get('ag') or 0)>=-(-(r.get('n') or 0)//2):
                 picks.append([k,'模型值博',mk,r['s'],r['line'],r['o'],r['ps'],r.get('pnl')])
+    clv=lambda a,b:round(a/b-1,4) if a and b else None
+    d=(x.get('ai') or {}).get('dog') or {}
+    for r in x['mkts']:
+        if r.get('qo'):
+            av=d.get('view') if d.get('s')==r['s'] and d.get('m')==r['m'] else None
+            picks.append([k,'冷門細注',r['m'],r['s'],r['line'],r['qo'],r['ps'],r.get('qpnl'),av,clv(r['qo'],r['o']),r.get('qev')])
+    if d.get('view')=='值博' and d.get('o'):
+        r=next((r for r in x['mkts'] if r['m']==d['m'] and r['s']==d['s']),None)
+        if r: picks.append([k,'AI 冷門值博',r['m'],r['s'],r['line'],d['o'],d.get('ps'),None if not x['res'] else settle(r['m'],r['s'],r['line'],d['o'],*x['res']),None,clv(d['o'],r['o'])])
     if x.get('ai'):
         for l in x['ai'].get('lean') or []:
             r=next((r for r in x['mkts'] if r['m']==l['m'] and r['s']==l['s']),None)
             if r: picks.append([k,'AI 傾向',r['m'],r['s'],r['line'],r['o'],None,r.get('pnl'),l.get('conf')])
-D['track']={'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
+import math
+def _ll(p,i): return -math.log(max(1e-6,p[i]))
+AR={}
+for k,x in T['matches'].items():
+    a=x.get('ai') or {};r=x.get('res')
+    if not r: continue
+    nba=x['sp']=='nba';hs,as_=r;i=(0 if hs>as_ else 1) if nba else (0 if hs>as_ else 1 if hs==as_ else 2)
+    w={z['s']:z for z in x['mkts'] if z['m']=='勝負'}
+    keys=['主勝','客勝'] if nba else ['主勝','和','客勝']
+    if not all(s_ in w for s_ in keys): continue
+    pm=[w[s_]['pm'] or 0 for s_ in keys];sm=sum(pm) or 1;pm=[v/sm for v in pm]
+    ps=[w[s_]['ps'] or 0 for s_ in keys];sp_=sum(ps) or 1;ps=[v/sp_ for v in ps]
+    ents=[]
+    if a.get('p3' if not nba else 'ml'): ents.append(('Gemini',a))
+    for nm,v in (a.get('arena') or {}).items(): ents.append((nm,v))
+    for nm,v in ents:
+        p=v.get('ml' if nba else 'p3')
+        if not p or len(p)!=len(keys): continue
+        t=AR.setdefault(nm,{'n':0,'ll':0.,'llm':0.,'lls':0.,'hit':0,'ln':0,'lp':0.,'dn':0,'dp':0.,'dc':0.,'dcn':0})
+        t['n']+=1;t['ll']+=_ll(p,i);t['llm']+=_ll(pm,i);t['lls']+=_ll(ps,i);t['hit']+=int(max(range(len(p)),key=lambda j:p[j])==i)
+        for l in v.get('lean') or []:
+            z=next((z for z in x['mkts'] if z['m']==l['m'] and z['s']==l['s']),None)
+            if z and z.get('pnl') is not None: t['ln']+=1;t['lp']+=z['pnl']
+        d=v.get('dog') or {}
+        if d.get('view')=='值博':
+            z=w.get(d.get('s') if d.get('s') in w else ('和' if '和' in str(d.get('s')) else '客勝' if '客' in str(d.get('s')) else '主勝'))
+            o=d.get('o') or (z and z['o'])
+            if z and o:
+                t['dn']+=1;t['dp']+=settle('勝負',z['s'],None,o,hs,as_)
+                if z.get('o'): t['dc']+=o/z['o']-1;t['dcn']+=1
+arena_out=[{'name':nm,'n':t['n'],'ll':round(t['ll']/t['n'],4),'llm':round(t['llm']/t['n'],4),'lls':round(t['lls']/t['n'],4),'hit':round(t['hit']/t['n'],4),
+    'ln':t['ln'],'lroi':round(t['lp']/t['ln'],4) if t['ln'] else None,'dn':t['dn'],'droi':round(t['dp']/t['dn'],4) if t['dn'] else None,'dclv':round(t['dc']/t['dcn'],4) if t['dcn'] else None} for nm,t in AR.items() if t['n']]
+arena_out.sort(key=lambda r:r['ll'])
+# 冷門：AI 有冇幫到？（模型冷門按 AI 意見分組比較）
+def st(L):
+    L=[p for p in L if p[7] is not None];n=len(L)
+    if not n: return {'n':0}
+    w=sum(1 for p in L if p[7]>0);c=[p[9] for p in L if p[9] is not None]
+    return {'n':n,'hit':round(w/n,4),'roi':round(sum(p[7] for p in L)/n,4),'clv':round(sum(c)/len(c),4) if c else None,'beat':round(sum(1 for v in c if v>0)/len(c),4) if c else None}
+dg=[p for p in picks if p[1]=='冷門細注'];A_=st(dg);Y=st([p for p in dg if p[8]=='值博']);N_=st([p for p in dg if p[8] in('不值博','不確定')])
+dec='insufficient'
+if Y['n']>=100 and A_['n']>=100:
+    dec='ai_helps' if Y['roi']-A_['roi']>=.05 and (Y.get('clv') or 0)>(A_.get('clv') or 0) else 'ai_no_help'
+dogl={'all':A_,'ai_yes':Y,'ai_no':N_,'ai_only':st([p for p in picks if p[1]=='AI 冷門值博']),'decision':dec}
+D['track']={'arena':arena_out,'dogl':dogl,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
             'picks':picks,'parlays':[dict(p,k=pk) for pk,p in T['parlays'].items()]}
 open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
 st=sum(1 for x in T['matches'].values() if x['res']);print('track matches',len(T['matches']),'settled',st,'picks',len(picks),'parlays',len(T['parlays']))

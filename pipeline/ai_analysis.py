@@ -5,7 +5,12 @@ DeepSeek 不能上網，只會根據本系統已收集的資料（ESPN 傷病、
 足球只分析「優質賽事」（設 AI_ALL=1 則全部）；每場只分析一次並緩存於 ai_auto.json；結果寫回 data.json。"""
 import os,json,re,datetime as dt,requests
 NAMES_ZH={}
-P=[('RELAY_API_KEY',os.environ.get('RELAY_BASE','https://sapi.zly168.cn'),'gemini-3.8-flash'),
+# 中轉站（按次序試）：RELAY2 = 詞元流墟（按 token 收費，平啲）；RELAY = zly168（按次收費）
+RELAYS=[(k,b.rstrip('/'),[x for x in ms.split(',') if x]) for k,b,ms in [
+    ('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com',os.environ.get('RELAY2_MODELS') or 'gemini-3.8-flash,gemini-4-hydrogen'),
+    ('RELAY_API_KEY',os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn',os.environ.get('RELAY_MODELS') or 'gemini-3.1-pro,gemini-3.5-flash,gemini-3.8-flash')] if os.environ.get(k)]
+if RELAYS: os.environ.setdefault('RELAY_ANY','1')
+P=[('RELAY_ANY','relay','gemini'),
    ('PPLX_API_KEY','https://api.perplexity.ai/chat/completions','sonar-pro'),
    ('OPENAI_API_KEY','https://api.openai.com/v1/chat/completions','gpt-4o-search-preview'),
    ('GEMINI_API_KEY','https://generativelanguage.googleapis.com/v1beta/openai/chat/completions','gemini-2.5-flash'),
@@ -52,25 +57,29 @@ def prompt(sp,m):
 4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。
 5. 只輸出一個 JSON 物件，不要其他文字：
 {{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"dog":{{"s":"冷門選項，例如 客勝","view":"值博|不值博|不確定","why":"一兩句理由"}},"risk":"一句主要風險","src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
-RELAY_MODELS=[x for x in (os.environ.get('RELAY_MODELS') or 'gemini-3.1-pro,gemini-3.5-flash,gemini-3.8-flash').split(',') if x]
 USED={}
-def _gem(mdl,text,search):
+def _gem(rl,mdl,text,search):
     body={'contents':[{'role':'user','parts':[{'text':text}]}],'generationConfig':{'temperature':0.2}}
     if search: body['tools']=[{'google_search':{}}]
-    r=requests.post(f"{prov[1]}/v1beta/models/{mdl}:generateContent",headers={'Authorization':'Bearer '+os.environ['RELAY_API_KEY'],'Content-Type':'application/json'},json=body,timeout=240)
+    kv=os.environ[rl[0]]
+    r=requests.post(f"{rl[1]}/v1beta/models/{mdl}:generateContent",headers={'Authorization':'Bearer '+kv,'x-goog-api-key':kv,'Content-Type':'application/json'},json=body,timeout=240)
     if r.status_code in(429,500,502,503,504): raise ConnectionError(f'{mdl} {r.status_code}')
-    r.raise_for_status();c=r.json()['candidates'][0]
+    r.raise_for_status();j=r.json();c=j['candidates'][0]
     txt=''.join(p.get('text','') for p in c['content'].get('parts',[]) if not p.get('thought'))
     gm=c.get('groundingMetadata') or {}
+    u=j.get('usageMetadata') or {};TOK[0]+=u.get('promptTokenCount',0);TOK[1]+=u.get('candidatesTokenCount',0)+u.get('thoughtsTokenCount',0)
     return txt,[x['web'] for x in gm.get('groundingChunks',[]) if x.get('web',{}).get('uri')]
+TOK=[0,0]
 def _try(fn):
     import time
     last=None
-    for mdl in RELAY_MODELS:
-        for t in range(2):
-            try: return mdl,fn(mdl)
-            except ConnectionError as e: last=str(e);time.sleep(5*(t+1))
-            except (ValueError,KeyError,AttributeError,IndexError) as e: last=f'{mdl} bad output {e!r}'[:120];break
+    for rl in RELAYS:
+        for mdl in rl[2]:
+            for t in range(2):
+                try: return (('詞元流墟 ' if rl[0]=='RELAY2_API_KEY' else '')+mdl),fn(rl,mdl)
+                except ConnectionError as e: last=str(e);time.sleep(5*(t+1))
+                except requests.HTTPError as e: last=f'{mdl} {e.response.status_code}';break
+                except (ValueError,KeyError,AttributeError,IndexError) as e: last=f'{mdl} bad output {e!r}'[:120];break
     raise RuntimeError('relay failed: '+str(last))
 def espn_extra(sp,m):
     """ESPN 免費數據：已公佈首發（開波前約 1 小時）、陣型、ESPN 新聞標題。"""
@@ -91,8 +100,8 @@ def call_relay(sp,m):
     lg='NBA' if sp=='nba' else m.get('lg','')
     q=(f"用 Google 搜尋 {m['home']} vs {m['away']}（{lg}，{d} 香港時間）賽前最新消息。今日係 {(now+dt.timedelta(hours=8)):%Y-%m-%d}。"
        "列出：雙方傷兵同停賽、已公佈或預計首發、換教練或輪換、最近 5 場成績同狀態、其他重要新聞。只用最近兩星期內嘅資料，搵唔到就寫「搵唔到」。用香港繁體中文，200 字內，唔好估。")
-    def s1(mdl):
-        txt,ch=_gem(mdl,q,True)
+    def s1(rl,mdl):
+        txt,ch=_gem(rl,mdl,q,True)
         if not ch: raise ValueError('no search results')
         return txt,ch
     m1,(news,ch)=_try(s1)
@@ -100,15 +109,63 @@ def call_relay(sp,m):
     ex=espn_extra(sp,m)
     if ex: p+='\n\n'+ex+'\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）'
     p+=f"\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n{news[:2500]}\n\n只輸出 JSON。"
-    def s2(mdl):
-        txt,_=_gem(mdl,p,False);g=re.search(r'\{.*\}',txt,re.S);return json.loads(g.group(0))
+    if HIST: p+='\n\n'+HIST
+    def s2(rl,mdl):
+        txt,_=_gem(rl,mdl,p,False);g=re.search(r'\{.*\}',txt,re.S);return json.loads(g.group(0))
     m2,v=_try(s2)
     v['src']=[{'t':(w.get('title') or 'Google 搜尋')[:40],'u':w['uri']} for w in ch[:4]]
     v['_lu']=bool(ex and '已公佈首發' in ex)
     v['_by']=f'{m2}（Google 搜尋）';USED[m2]=USED.get(m2,0)+2
+    v['_p']=p
     return v
+# ---------- AI 過往表現（由 track.json 自動統計，放入提示詞，等 AI 知道自己準唔準） ----------
+def _hist():
+    try: T=json.load(open('track.json'))
+    except Exception: return ''
+    dn=dw=0;dp=0.;ln={}
+    for x in T.get('matches',{}).values():
+        a=x.get('ai') or {};r=x.get('res')
+        if not r: continue
+        d=a.get('dog') or {}
+        if d.get('view')=='值博' and d.get('o') and d.get('m'):
+            row=next((z for z in x['mkts'] if z['m']==d['m'] and z['s']==d['s']),None)
+            if row and row.get('pnl') is not None:
+                win=row['pnl']>0;dn+=1;dw+=win;dp+=(d['o']-1) if win else -1
+        for l in a.get('lean') or []:
+            row=next((z for z in x['mkts'] if z['m']==l['m'] and z['s']==l['s']),None)
+            if row and row.get('pnl') is not None:
+                c=l.get('conf','低');t=ln.setdefault(c,[0,0.]);t[0]+=1;t[1]+=row['pnl']
+    L=[]
+    if dn>=10: L.append(f"你之前判斷「冷門值博」{dn} 次，中 {dw} 次（{dw/dn*100:.0f}%），每注平均回報 {dp/dn*100:+.0f}%。")
+    for c,(n_,p_) in ln.items():
+        if n_>=10: L.append(f"你信心「{c}」嘅傾向 {n_} 注，平均回報 {p_/n_*100:+.0f}%。")
+    if not L: return ''
+    return '你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：'+' '.join(L)
+HIST=_hist()
+# ---------- AI 擂台：同一份資料（系統數據＋Gemini 搜到嘅新聞），交俾其他 AI 各自分析，賽後比較邊個準 ----------
+ARENA=[x for x in (os.environ.get('ARENA_MODELS') or 'grok-4.7,claude-opus-5-5[次],deepseek-v4-pro').split(',') if x]
+ARENA_NAME={'grok-4.7':'Grok','claude-opus-5-5[次]':'Claude','deepseek-v4-pro':'DeepSeek'}
+def arena_one(mdl,p):
+    import time
+    for t in range(2):
+        r=requests.post((os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn').rstrip('/')+'/v1/chat/completions',
+            headers={'Authorization':'Bearer '+os.environ['RELAY_API_KEY'],'Content-Type':'application/json'},
+            json={'model':mdl,'temperature':0.2,'max_tokens':4000,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':p}]},timeout=180)
+        if r.status_code in(429,500,502,503,504): time.sleep(5*(t+1));continue
+        r.raise_for_status();txt=r.json()['choices'][0]['message']['content'] or ''
+        txt=re.sub(r'<think>.*?</think>','',txt,flags=re.S);g=re.search(r'\{.*\}',txt,re.S)
+        return json.loads(g.group(0))
+    raise ConnectionError(f'{mdl} busy')
+def arena(sp,m,p):
+    out={}
+    for mdl in ARENA:
+        try:
+            c=clean(sp,m,arena_one(mdl,p))
+            out[ARENA_NAME.get(mdl,mdl)]={k:c.get(k) for k in('p3','ml','lean','dog','ou')}
+        except Exception as e: print('arena fail',mdl,repr(e)[:120])
+    return out
 def call(sp,m):
-    if prov[0]=='RELAY_API_KEY':
+    if prov[0]=='RELAY_ANY':
         try: return call_relay(sp,m)
         except Exception as e:
             if not os.environ.get('DEEPSEEK_API_KEY'): raise
@@ -117,7 +174,7 @@ def call(sp,m):
     return call_ds(sp,m)
 def call_ds(sp,m):
     global prov
-    if prov[0]=='RELAY_API_KEY':
+    if prov[0]=='RELAY_ANY':
         old=prov;prov=('DEEPSEEK_API_KEY','https://api.deepseek.com/chat/completions','deepseek-v4-pro')
         try: v=call_inner(sp,m);v['_by']='deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）';return v
         finally: prov=old
@@ -148,7 +205,11 @@ def clean(sp,m,v):
          'p3':norm(v.get('p3'),3) if sp!='nba' else None,'ml':norm(v.get('ml'),2) if sp=='nba' else None,'lean':[],'auto':True,
          'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'lu':v.get('_lu',False),'by':v.get('_by') or ((os.environ.get('AI_MODEL') or prov[2])+('（無上網，只用系統數據）' if prov[0] in NOSEARCH else ''))}
     dg=v.get('dog') if isinstance(v.get('dog'),dict) else {}
-    if dg.get('view') in('值博','不值博','不確定'): out['dog']={'s':str(dg.get('s',''))[:12],'view':dg['view'],'why':str(dg.get('why',''))[:200]}
+    if dg.get('view') in('值博','不值博','不確定'):
+        out['dog']={'s':str(dg.get('s',''))[:12],'view':dg['view'],'why':str(dg.get('why',''))[:200]}
+        t=out['dog']['s'];ss='和' if '和' in t else ('客勝' if '客' in t else '主勝' if '主' in t else None)
+        row=next((r for r in m['mkts'] if r['m']=='勝負' and r['s']==ss and r.get('o')),None) if ss else None
+        if row: out['dog'].update(m='勝負',s=ss,o=row['o'],ev=row.get('ev'),ps=row.get('ps'))  # 記低分析當刻嘅賠率，之後同收市賠率比較
     ou=v.get('ou') or {}
     try: out['ou']={'line':float(ou['line']),'over':round(min(.95,max(.05,float(ou['over']))),3)}
     except Exception: out['ou']=None
@@ -156,7 +217,7 @@ def clean(sp,m,v):
     for l in v.get('lean') or []:
         if isinstance(l,dict) and (l.get('m'),l.get('s')) in ok: out['lean'].append({'m':l['m'],'s':l['s'],'conf':l.get('conf','低')})
     return out
-n=0
+n=0;an=0;ACAP=0
 # DeepSeek 省錢保護：餘額低於 AI_MIN_BAL（預設 ¥1）就停；繁忙時段（價錢雙倍）只分析 4 小時內開賽的場次
 if prov and prov[0]=='DEEPSEEK_API_KEY':
     try:
@@ -167,8 +228,9 @@ if prov and prov[0]=='DEEPSEEK_API_KEY':
     except Exception as e: print('AI balance check fail',repr(e)[:120])
     if now.weekday()<5 and (1<=now.hour<4 or 6<=now.hour<10): H=min(H,4.0);print('AI: DeepSeek 繁忙時段，只分析 4 小時內場次')
 DAY=(now+dt.timedelta(hours=8)).strftime('%Y-%m-%d');DCAP=int(os.environ.get('AI_DAILY',60));dn=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('asof','')).startswith(DAY))
-if prov and prov[0]=='RELAY_API_KEY':
+if prov and prov[0]=='RELAY_ANY':
     H=float(os.environ.get('AI_HOURS',12));MAX=min(MAX,max(0,DCAP-dn));print('AI relay: 今日已分析',dn,'上限',DCAP)
+    an=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('arena_asof') or '').startswith(DAY));ACAP=int(os.environ.get('ARENA_DAILY',8));print('AI 擂台今日',an,'上限',ACAP)
     # 開波前 1.3 小時內再分析（首發通常開波前 1 小時公佈；未有首發最多再試一次），只限仲有機會落注嘅場次
     for sp in('football','nba'):
         for m in M[sp]:
@@ -182,8 +244,13 @@ if prov:
             if k in cache or not (0<hrs<=H) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
             if sp=='football' and not os.environ.get('AI_ALL') and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             try:
-                cache[k]=clean(sp,m,call(sp,m));n+=1;print('AI ok',k)
-                if k+'|old' in cache: cache[k]['lp']=cache.pop(k+'|old').get('lp',0)+1
+                raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;print('AI ok',k)
+                if k+'|old' in cache:
+                    o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+1
+                    if o_.get('arena'): cache[k]['arena']=o_['arena'];cache[k]['arena_asof']=o_.get('arena_asof')
+                elif raw.get('_p') and os.environ.get('RELAY_API_KEY') and ARENA and an<ACAP and any(r.get('o') and (((r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts']):
+                    A=arena(sp,m,raw['_p'])
+                    if A: cache[k]['arena']=A;cache[k]['arena_asof']=cache[k]['asof'];an+=1;print('arena ok',k,list(A))
             except Exception as e:
                 if k+'|old' in cache: cache[k]=cache.pop(k+'|old')
                 print('AI fail',k,repr(e)[:200]);continue
@@ -192,6 +259,7 @@ if prov:
         if b not in cache: cache[b]=cache[k]
         cache.pop(k)
     json.dump(cache,open('ai_auto.json','w'),ensure_ascii=False,indent=1)
+    if TOK[0]: print('AI tokens in/out',TOK)
 else: print('AI: no API key set, skipped')
 # attach views (manual first, else auto)
 legs=[]
