@@ -37,8 +37,8 @@ select:focus,input:focus,button:focus-visible{outline:2px solid var(--accent);ou
 .m-teams{font-weight:500}
 .m-teams span{display:block}
 .m-teams .vs{font-size:11px;color:var(--muted);font-weight:400}
-.bar{display:flex;height:22px;border-radius:4px;overflow:hidden;font:500 11px/22px var(--mono);background:var(--surface2)}
-.bar>div{text-align:center;color:#06120d;overflow:hidden;min-width:0}
+.bar{display:flex;height:22px;border-radius:4px;overflow:hidden;font:700 12.5px/22px var(--mono);background:var(--surface2)}
+.bar>div{text-align:center;color:#000;overflow:hidden;min-width:0}
 .bar .h{background:var(--home)}.bar .d{background:var(--draw);color:#fff}.bar .a{background:var(--away)}
 .bar .pick{outline:2px solid #fff3;outline-offset:-2px}
 .chev{color:var(--muted);transition:transform .15s}
