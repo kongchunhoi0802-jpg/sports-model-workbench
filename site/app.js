@@ -412,13 +412,17 @@ function renderParlays(){
   (DATA.markets.ai_parlays||[]).forEach(p=>{
     const legs=p.legs.map(([h,a,mk,s])=>{const m=byKey[h+'|'+a];if(!m)return null;const r=m.mkts.find(x=>x.m===mk&&x.s===s);return r&&r.o?{m,r}:null;});
     if(legs.every(Boolean))cards.push({html:parlayCard(p.name,p.note,legs,'AI 精選'),legs});});
+  // AI 同模型一致
+  const ag=[];items.forEach(m=>{if(!m.ai)return;const v=fxVerdict(m,m.sport);if(aiAgree(m,v))ag.push({m,r:v.x.main});});
+  ag.sort((a,b)=>b.r.ps-a.r.ps);
+  if(ag.length>=2)cards.unshift({html:parlayCard(`AI＋模型一致 ${Math.min(ag.length,3)} 串`,'AI 同模型都建議嘅場次，每場一項。',ag.slice(0,3),'AI＋模型'),legs:ag.slice(0,3)});
   // model pool: best-probability option per match
   const pool=[];items.forEach(m=>{const rs=m.mkts.filter(r=>r.o&&r.o>=1.25&&PRIMS.has(r.pb));if(!rs.length)return;const r=rs.reduce((a,b)=>b.ps>a.ps?b:a);pool.push({m,r});});
   pool.sort((a,b)=>b.r.ps-a.r.ps);
   const tiers=[['穩健 2 串','模型勝率最高的兩項，每場只取一項。',pool.slice(0,2)],['平衡 3 串','勝率最高的三項。',pool.slice(0,3)],['高賠 3 串','只在賠率 1.8 或以上的選項中，選勝率最高的三場。',(()=>{const q=[];items.forEach(m=>{const rs=m.mkts.filter(r=>r.o&&r.o>=1.8&&PRIMS.has(r.pb));if(rs.length)q.push({m,r:rs.reduce((a,b)=>b.ps>a.ps?b:a)});});return q.sort((a,b)=>b.r.ps-a.r.ps).slice(0,3);})()]];
   tiers.forEach(([t,n,l])=>{if(l.length>=(t.startsWith('穩')?2:3))cards.push({html:parlayCard(t,n,l,'模型組合'),legs:l});});
-  el.innerHTML=`<div class="chart-box"><h3>串關建議</h3><p class="hint">串關把每一關的莊家水錢相乘，所以組合的期望值通常比單關更差，下面的數字也顯示這一點。AI 精選是我根據傷兵和賽前資料的主觀選擇，無法回測；模型組合只用融合模型的勝率，兩者都沒有證明能長期贏錢。只有未來 72 小時內、已開賠率、而且有融合模型的選項才會進入組合。</p>${DATA.markets.ai_enabled===false?'<p class="hint small">自動 AI 分析未啟用：在 GitHub 儲存庫加入 API key 後，每日會自動分析未來 36 小時內已開賠率的場次。目前顯示的是之前人手整理的分析。</p>':''}${cards.length?cards.map(c=>c.html).join(''):'<div class="empty small">目前沒有足夠已開賠率的場次組成串關。</div>'}</div>`;
-  el.querySelectorAll('.pcard').forEach((pc,i)=>{pc.querySelector('.addpar').addEventListener('click',e=>{cards[i].legs.forEach(({m,r})=>BASKET.push({date:hkDate(hk(m.utc)),sport:m.sport==='nba'?'NBA':'足球',match:m.home+' vs '+m.away,pick:r.m+' '+recLabel(m,r).replace(zh(m.home),m.home).replace(zh(m.away),m.away),odds:r.o,status:'待定'}));e.target.textContent='已加入，請到投注記錄頁確認';});});
+  el.innerHTML=`<div class="chart-box"><h3>串關建議</h3><p class="hint">「AI＋模型」＝AI 同模型都睇好；「模型組合」＝只按模型勝率湊。串關會將每關嘅抽水乘埋，期望值通常比單關差，兩種都未證明長期贏到錢，只用細注玩。</p>${DATA.markets.ai_enabled===false?'<p class="hint small">自動 AI 分析未啟用：在 GitHub 儲存庫加入 API key 後，每日會自動分析未來 36 小時內已開賠率的場次。目前顯示的是之前人手整理的分析。</p>':''}${cards.length?cards.map(c=>c.html).join(''):'<div class="empty small">目前沒有足夠已開賠率的場次組成串關。</div>'}</div>`;
+  el.querySelectorAll('.pcard').forEach((pc,i)=>{pc.querySelector('.addpar').addEventListener('click',e=>{cards[i].legs.forEach(({m,r})=>BASKET.push({date:hkDate(hk(m.utc)),sport:m.sport==='nba'?'NBA':'足球',match:m.home+' vs '+m.away,pick:r.m+' '+recLabel(m,r).replace(zh(m.home),m.home).replace(zh(m.away),m.away),odds:r.o,status:'待定'}));e.target.textContent='已加入，請到「我的記錄」確認';updFab();});});
 }
 function modelTable(m){
   const ks=[...new Set(m.mkts.flatMap(r=>Object.keys(r.p)))];
@@ -826,7 +830,7 @@ const AIS={f:'all'};
 function aiAgree(m,v){const a=m.ai;if(!a||!v.x||v.k!=='go')return false;const r=v.x.main;const sd=x=>x.includes('主')?'h':x.includes('客')?'a':x;const hv=x=>x==='勝負'||x==='讓球';return (a.lean||[]).some(l=>(l.m===r.m&&l.s===r.s)||(hv(l.m)&&hv(r.m)&&sd(l.s)===sd(r.s)&&sd(l.s).length===1));}
 function aiLeanTxt(m){const a=m.ai;if(!a||!(a.lean||[]).length)return '冇明確傾向';
   return a.lean.map(l=>{const r=aiRow(m,l);return `${l.m} ${recLabel(m,r||{m:l.m,s:l.s,line:a.ou&&a.ou.line})}（信心${l.conf}）`;}).join('、');}
-function renderAI(){const el=$('#ai-list');if(!el||!DATA||!DATA.markets)return;
+function renderAI(){const el=$('#ai-list');if(!el||!DATA||!DATA.markets)return;renderParlays();
   const T=(DATA.track||{}).arena||[];
   $('#ai-rec').innerHTML=T.length?`<div class="pk-safe"><h3>AI 過往戰績</h3>${T.map(a=>`<div class="ps-row"><div><b>${esc(a.name)}</b><span>已完場 ${a.n} 場${a.n<30?'（樣本太少，未有參考價值）':''}</span></div><div class="ps-bet"><span>傾向命中 ${a.hit!=null?fmtP(a.hit):'—'}</span><span class="small mut">跟住落 ${a.ln} 注，回報 ${a.lroi!=null?((a.lroi>0?'+':'')+(a.lroi*100).toFixed(1)+'%'):'—'}</span></div></div>`).join('')}<p class="small mut">要累積到 100 場以上先知 AI 係咪真係幫到手。未夠數之前，唔好單靠 AI 落重注。</p></div>`:'';
   const now=Date.now();let L=[];

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261209l">
+<link rel="stylesheet" href="style.css?v=20261209m">
 <button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
@@ -55,6 +55,7 @@
     <div class="toolbar"><div class="seg" id="ai-seg"><button data-f="all" class="on">全部</button><button data-f="agree">AI 同模型一致</button><button data-f="dog">AI 話冷門值博</button></div></div>
     <div id="ai-rec"></div>
     <div id="ai-list"></div>
+    <div id="rec-parl"></div>
   </section>
 
   <!-- 賽程預測 -->
@@ -129,7 +130,6 @@
     <div class="chart-box"><h3>歷史驗證結果（滾動回測，只用賽前資料）</h3><div id="rec-sum"></div><p class="hint small">命中率 = 選勝率較高一邊的命中比例（不計走盤）。NBA 讓分與大小的盤口本身接近 50% 對半，所以沒有可比的命中率。模擬投注每注 1 單位，用收盤賠率。</p></div>
     <details class="chart-box" id="lq-box"><summary><b>各聯賽回測評級（如何揀「優質賽事」）</b></summary><div id="lq-body"></div></details>
     <details class="chart-box" id="flt-box"><summary><b>篩選方法比較（命中率 vs 回報）</b></summary><div id="flt-body"></div></details>
-    <div id="rec-parl"></div>
     <div id="rec-body"></div>
   </section>
 
@@ -320,10 +320,10 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261209l"></script>
-<script src="app.js?v=20261209l"></script>
-<script src="live.js?v=20261209l"></script>
-<script src="sel.js?v=20261209l"></script>
+<script src="names.js?v=20261209m"></script>
+<script src="app.js?v=20261209m"></script>
+<script src="live.js?v=20261209m"></script>
+<script src="sel.js?v=20261209m"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>
