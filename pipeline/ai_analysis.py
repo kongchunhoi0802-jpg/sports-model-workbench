@@ -1,12 +1,15 @@
 """AI 賽前分析（可選）。設定任一環境變數即啟用：
-PPLX_API_KEY（Perplexity，內建網上搜尋，推薦）/ OPENAI_API_KEY / GEMINI_API_KEY。
+PPLX_API_KEY（Perplexity，內建網上搜尋，推薦）/ OPENAI_API_KEY / GEMINI_API_KEY / DEEPSEEK_API_KEY。
+DeepSeek 不能上網，只會根據本系統已收集的資料（ESPN 傷病、缺陣價值、多莊家賠率、模型勝率）分析。
 可用 AI_MODEL 覆蓋預設模型，AI_HOURS 設定分析未來多少小時內的場次（預設 36），AI_MAX 每次最多分析場數（預設 12）。
 每場只分析一次並緩存於 ai_auto.json；結果寫回 data.json。"""
 import os,json,re,datetime as dt,requests
 NAMES_ZH={}
 P=[('PPLX_API_KEY','https://api.perplexity.ai/chat/completions','sonar-pro'),
    ('OPENAI_API_KEY','https://api.openai.com/v1/chat/completions','gpt-4o-search-preview'),
-   ('GEMINI_API_KEY','https://generativelanguage.googleapis.com/v1beta/openai/chat/completions','gemini-2.5-flash')]
+   ('GEMINI_API_KEY','https://generativelanguage.googleapis.com/v1beta/openai/chat/completions','gemini-2.5-flash'),
+   ('DEEPSEEK_API_KEY','https://api.deepseek.com/chat/completions','deepseek-flash')]
+NOSEARCH={'DEEPSEEK_API_KEY'}
 prov=next(((k,u,m) for k,u,m in P if os.environ.get(k)),None)
 D=json.load(open('data.json'));M=D['markets']
 cache=json.load(open('ai_auto.json')) if os.path.exists('ai_auto.json') else {}
@@ -16,7 +19,7 @@ def ts(m): return dt.datetime.fromisoformat(m['utc'].replace('Z','+00:00'))
 def pct(x): return 'NA' if x is None else f'{x*100:.1f}%'
 def brief(sp,m):
     L=[f"賽事：{'NBA' if sp=='nba' else m.get('lg','')}　主隊 {m['home']} 對 客隊 {m['away']}，開賽 UTC {m['utc']}"]
-    if sp=='nba': L.append(f"本地模型（未計傷兵）：主隊淨勝 {m['pred']['margin']:+.1f} 分，總分 {m['pred']['total']:.1f}")
+    if sp=='nba': L.append(f"本地模型（已計缺陣調整）：主隊淨勝 {m['pred']['margin']:+.1f} 分，總分 {m['pred']['total']:.1f}")
     else: L.append(f"本地模型預期入球：主 {m['xg'][0]}　客 {m['xg'][1]}")
     for r in m['mkts']:
         if r.get('o'): L.append(f"- {r['m']} {r['s']} {'' if r['line'] is None else r['line']}：賠率 {r['o']}，莊家隱含 {pct(r.get('pm'))}，融合模型 {pct(r.get('ps'))}")
@@ -24,12 +27,21 @@ def brief(sp,m):
         for side in('home','away'):
             x=[f"{i['n']}({i['st']})" for i in m['inj'].get(side,[]) if i['st'] in('Out','Doubtful','Questionable')]
             if x: L.append(f"ESPN 傷兵 {m[side]}：{'、'.join(x[:8])}")
+    av=m.get('avail')
+    if sp=='nba' and av:
+        L.append(f"本地缺陣調整：模型讓分因傷病變動 {av['adj']:+.1f} 分（以主隊計）")
+        for side in('home','away'):
+            for x in av[side]['d']: L.append(f"- {m[side]} 輪換球員 {x['n']}：價值 {x['v']}，缺陣權重 {x['w']}")
+    for b in (m.get('books') or [])[:8]:
+        L.append(f"莊家 {b['b']}：" + '；'.join(f"{k} {v}" for k,v in b.items() if k!='b'))
     return '\n'.join(L)
 SCHEMA_FB='"p3":[主勝,和,客勝]（三個 0-1 小數，總和 1）'
 SCHEMA_NBA='"ml":[主勝,客勝]（兩個 0-1 小數，總和 1）'
 def prompt(sp,m):
     ou=next((r['line'] for r in m['mkts'] if r['m']=='大小' and r.get('o')),None)
-    return f"""你是審慎的體育數據分析員。請先上網查最新的傷兵、停賽、預計陣容和近況，再分析以下賽事。用香港繁體中文。
+    intro=('你是審慎的體育數據分析員。你不能上網，只可以根據以下由系統提供的資料分析（ESPN 傷病報告、缺陣價值、多莊家賠率、模型勝率）。不要提及資料以外的新聞、球員近況或傷病；你的訓練資料可能過時，球員可能已轉會。用香港繁體中文。'
+           if prov and prov[0] in NOSEARCH else '你是審慎的體育數據分析員。請先上網查最新的傷兵、停賽、預計陣容和近況，再分析以下賽事。用香港繁體中文。')
+    return f"""{intro}
 {brief(sp,m)}
 
 要求：
@@ -51,6 +63,9 @@ def call(sp,m):
     if cites:  # 以實際搜尋結果為準，避免模型自行生成網址
         real={c.get('url') for c in cites}
         src=[s for s in src if s['u'] in real] or [{'t':(c.get('title') or c.get('url'))[:40],'u':c.get('url')} for c in cites[:3]]
+    if k in NOSEARCH:  # 不能上網：來源只列系統實際使用的數據
+        src=[{'t':'ESPN 傷病報告','u':'https://www.espn.com/nba/injuries'} if sp=='nba' else {'t':'ESPN 賽程及賠率','u':'https://www.espn.com/soccer/schedule'},
+             {'t':'football-data.co.uk 賠率','u':'https://www.football-data.co.uk/'} if sp!='nba' else {'t':'ESPN NBA 技術統計','u':'https://www.espn.com/nba/scoreboard'}]
     v['src']=src[:4];return v
 def clean(sp,m,v):
     def norm(a,n):
@@ -59,7 +74,7 @@ def clean(sp,m,v):
         except Exception: return None
     out={'summary':str(v.get('summary',''))[:600],'risk':str(v.get('risk',''))[:200],'src':v.get('src',[]),
          'p3':norm(v.get('p3'),3) if sp!='nba' else None,'ml':norm(v.get('ml'),2) if sp=='nba' else None,'lean':[],'auto':True,
-         'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'by':os.environ.get('AI_MODEL',prov[2])}
+         'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'by':os.environ.get('AI_MODEL',prov[2])+('（無上網，只用系統數據）' if prov[0] in NOSEARCH else '')}
     ou=v.get('ou') or {}
     try: out['ou']={'line':float(ou['line']),'over':round(min(.95,max(.05,float(ou['over']))),3)}
     except Exception: out['ou']=None
