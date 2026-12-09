@@ -401,3 +401,5 @@ details.pk-safe>summary{color:inherit}
 .pk .pk-acts{margin:6px 0}
 
 .lo-w{display:flex;align-items:center;gap:2px;font-size:13px}.lo,.lgo,.eo,.es{width:68px;padding:4px 6px;background:var(--surface);border:1px solid var(--border);border-radius:6px;color:inherit;font-size:14px;min-height:32px}.lgo{width:62px}.es{width:64px}
+
+.mv{display:flex;flex-direction:column;gap:2px;margin:6px 0;padding:6px 10px;border-radius:8px;font-size:12.5px;border-left:3px solid var(--border);background:#0f2236}.mv b{font-size:13px}.mv span{color:var(--muted)}.mv-down{border-left-color:var(--accent)}.mv-up{border-left-color:#ff8a8a}

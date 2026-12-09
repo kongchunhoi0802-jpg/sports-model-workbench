@@ -17,11 +17,20 @@ for sp in('football','nba'):
         for r in rows:
             o_=next((z for z in old.get('mkts',[]) if z['m']==r['m'] and z['s']==r['s'] and z['line']==r['line']),None) or {}
             r['o1']=o_.get('o1') or o_.get('o') or r['o']  # 第一次見到嘅賠率
+            r['t1']=o_.get('t1') or now.strftime('%Y-%m-%dT%H:%MZ')
             if o_.get('qo'): r['qo']=o_['qo'];r['qt']=o_.get('qt');r['qev']=o_.get('qev')
             elif r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0 and r.get('pb') in('Blend','Auto','Blend-Plus'):
                 r['qo']=r['o'];r['qt']=now.strftime('%Y-%m-%dT%H:%MZ');r['qev']=r.get('ev')  # 第一次符合「模型冷門」條件嘅賠率（即係你落注嗰陣）
         T['matches'][k0]={'sp':sp,'utc':m['utc'],'lg':m.get('lg','NBA'),'home':m['home'],'away':m['away'],'snap':now.strftime('%Y-%m-%dT%H:%MZ'),
             'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena')} if m.get('ai') else None),'res':None}
+# 將「第一次見到嘅賠率」放返入 data.json，俾前端顯示賠率走勢
+for sp in('football','nba'):
+    for m in M[sp]:
+        x=T['matches'].get(key(sp,m))
+        if not x: continue
+        for r in m['mkts']:
+            z=next((z for z in x.get('mkts',[]) if z['m']==r['m'] and z['s']==r['s'] and z['line']==r.get('line')),None)
+            if z and z.get('o1') and r.get('o'): r['o1']=z['o1'];r['t1']=z.get('t1')
 # parlays (AI + model 穩健 2 串), frozen when first leg starts
 allm={(m['home'],m['away']):(sp,m) for sp in('football','nba') for m in M[sp]}
 def legrow(h,a,mk,s):

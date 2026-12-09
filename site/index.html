@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261209t">
+<link rel="stylesheet" href="style.css?v=20261209u">
 <button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
@@ -231,7 +231,7 @@
       <label>賠率<input type="number" id="b-odds" min="1.01" step="any" required></label>
       <label>賽前勝率 %<input type="number" id="b-prob" min="1" max="99" step="any" placeholder="選填"></label>
       <label>結果
-        <select id="b-status"><option>待定</option><option>贏</option><option>輸</option><option>走盤</option></select>
+        <select id="b-status"><option>待定</option><option>贏</option><option>贏半</option><option>走盤</option><option>輸半</option><option>輸</option></select>
       </label>
       <button type="submit" class="primary">新增</button>
     </form>
@@ -323,10 +323,10 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261209t"></script>
-<script src="app.js?v=20261209t"></script>
-<script src="live.js?v=20261209t"></script>
-<script src="sel.js?v=20261209t"></script>
+<script src="names.js?v=20261209u"></script>
+<script src="app.js?v=20261209u"></script>
+<script src="live.js?v=20261209u"></script>
+<script src="sel.js?v=20261209u"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>
