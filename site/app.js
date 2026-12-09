@@ -784,7 +784,7 @@ function pkConf(r){if(r.ev>=0.03&&r.ag>=Math.ceil(r.n/2))return '中高';if(r.ev
 function pkStyle(m,r){const nba=m.sport==='nba';if(r.m==='勝負')return nba?'獨贏':'普通勝負';if(r.m==='讓球')return nba?'讓分較佳':'亞洲較佳';
   if(nba)return r.s==='大'?'高得分':'低得分';const t=m.xg?m.xg[0]+m.xg[1]:2.6;return r.s==='大'?(t>=3?'入球多':'大球'):(t<2.4?'低節奏':'小球');}
 function pkKelly(r){const b=r.o-1,q=1-r.ps-(r.pp||0);const f=(r.ps*b-q)/b;return Math.max(0,f);}
-function pkBest(m,r){if(r.ob&&r.evb!=null&&r.evb>r.ev)return Object.assign({},r,{o:r.ob,ev:r.evb,bk:r.bb,o0:r.o});return Object.assign({},r,{bk:m.src||''});}
+function pkBest(m,r){if(r.ob&&r.evb!=null&&r.evb>r.ev)return Object.assign({},r,{o:r.ob,ev:r.evb,bk:r.bb,o0:r.o});return Object.assign({},r,{bk:r.sb||m.src||''});}
 function pkBuild(){
   if(!DATA||!DATA.markets)return [];const now=Date.now(),end=now+PK.win*3600e3;const out=[];
   ['football','nba'].forEach(sp=>{if(PK.sp!=='all'&&PK.sp!==sp)return;(DATA.markets[sp]||[]).forEach(m=>{const t=+hk(m.utc);if(!(t>now&&t<=end))return;

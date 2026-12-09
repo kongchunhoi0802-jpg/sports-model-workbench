@@ -176,7 +176,14 @@ for f in fxo:
     pbl=devig(*pin) if pin else pmk
     if pbl[0] is not None:
         bl=fin_ml.predict_proba(np.array([np.r_[np.log(pbl),fv[:5]]]))[0];pr['Blend']=[float(v) for v in bl]
-    L=(o or {}).get('tl') or 2.5;hlx=o.get('hl') if o and o.get('ho') and o.get('ao') else None
+    L=(o or {}).get('tl') or 2.5;OO,UO=(o or {}).get('oo'),(o or {}).get('uo');OUS=None
+    if abs(L-2.5)>1e-9 or not (OO and UO):   # 主要莊家轉咗球數線：其他莊家仲開 2.5 球就保留 2.5（模型以 2.5 訓練）
+        c25=[r for r in BK+OAPI.get((f['lg'],f['home'],f['away']),[]) if r and r['b'] not in AGG and r.get('tot') and abs(r['tot'][0]-2.5)<1e-9 and r['tot'][1] and r['tot'][2]]
+        if c25:
+            nx=[r for r in c25 if r['b'] not in EXC] or c25
+            r25=next((r for r in nx if r['b']=='Bet365'),None) or min(nx,key=lambda r:1/r['tot'][1]+1/r['tot'][2])
+            L,OO,UO,OUS=2.5,r25['tot'][1],r25['tot'][2],r25['b']
+    hlx=o.get('hl') if o and o.get('ho') and o.get('ao') else None
     EX=extra_live(code,f['home'],f['away'],fv,xh,xa,L,hlx);pr.update(EX['ml'])
     if pbl[0] is not None: pr['Blend-Plus']=plus_ml(pbl,fv,EX)
     au=pool(dict(pr,Market=pbl if pbl[0] is not None else None),WF_ml)
@@ -188,15 +195,17 @@ for f in fxo:
     pov=lambda a,b:(devig(a,b)[0] if a and b else None)
     if abs(L-2.5)<1e-9:
         md['Goals-LR']=float(fin_goal.predict_proba(np.log([[xh,xa]]))[0,1])
-        mo=pov((o or {}).get('oo'),(o or {}).get('uo'))
-        mavg=pov(*(AVG['tot'][1:])) if AVG and AVG.get('tot') else mo
+        mo=pov(OO,UO)
+        mavg=pov(*(AVG['tot'][1:])) if AVG and AVG.get('tot') and abs(AVG['tot'][0]-L)<1e-9 else mo
         if mavg is not None: md['Blend']=float(fin_ou.predict_proba(np.array([[lg_(mavg),lg_(md['Poisson']),np.log(xh),np.log(xa)]]))[0,1])
         if mavg is not None: md['Blend-Plus']=plus_ou(mavg,md['Poisson'],xh,xa,EX)
         au=pool(dict(md,Market=mavg),WF_ou)
         if au is not None and mavg is not None: md['Auto']=float(au)
-    else: mo=pov((o or {}).get('oo'),(o or {}).get('uo'))
-    oo,uo=(o or {}).get('oo'),(o or {}).get('uo');pp0=float(pp_[0])
+    else: mo=pov(OO,UO)
+    oo,uo=OO,UO;pp0=float(pp_[0])
     mkts.append(entry('大小','大',L,oo,mo,md,pp0,primary=PRIM['ou']));mkts.append(entry('大小','小',L,uo,None if mo is None else 1-mo,{k:1-v-pp0 for k,v in md.items()},pp0,primary=PRIM['ou']))
+    if OUS:
+        for x in mkts[-2:]: x['sb']=OUS
     if o and o.get('hl') is not None and o.get('ho') and o.get('ao'):
         h=o['hl'];awh,app,alh=ah_probs(pdf,[h]);cP=float(awh[0]/max(awh[0]+alh[0],1e-9));mH=pov(o['ho'],o['ao'])
         cB=float(fin_ah.predict_proba(np.array([[lg_(mH),lg_(cP)]]))[0,1]);ppu=float(app[0])
