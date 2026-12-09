@@ -920,6 +920,13 @@ function renderAI(){const el=$('#ai-list');if(!el||!DATA||!DATA.markets)return;r
       <p class="aic-sum">${esc(a.summary||'')}</p>
       <details class="fold"><summary>詳細（風險、來源、其他 AI 意見）</summary>${aiBlock(m)}</details>
     </article>`;}).join('');}
+function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Object.entries(a.arena||{})];const sd=x=>x.includes('主')?'h':x.includes('客')?'a':x,hv=x=>x==='勝負'||x==='讓球';let y=0,n=0;
+  E.forEach(([,v])=>{const L=v.lean||[];if(L.some(l=>(l.m===r.m&&l.s===r.s)||(hv(l.m)&&hv(r.m)&&sd(l.s||'')===sd(r.s)&&sd(r.s).length===1)))y++;else if(L.some(l=>l.m===r.m||(hv(l.m)&&hv(r.m))))n++;});return {y,n,t:E.length};}
+function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（開波前 12 小時內先會分析）</div>';
+  const z=v.t-v.y-v.n,c=v.y*2>v.t?'pos':v.n>v.y?'neg':'mut',t=v.y*2>v.t?'多數 AI 同意':v.n>v.y?'AI 唔同意':'AI 未夠一半同意';
+  return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.t} 個 AI，${v.y} 個同意${v.n?`、${v.n} 個睇另一邊`:''}${z?`、${z} 個冇表態`:''}${v.t>1?'':'（未有擂台）'}<span class="mut">　撳開睇詳情</span></div>`;}
+function pkAiSum(){const P=(DATA.track||{}).pkai;if(!P)return '';const f=(l,x)=>x&&x.n?`${l} ${x.n} 注，命中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:`${l} 未有結果`;
+  return `<p class="small mut pk-aisum">精選按 AI 意見分組至今：${f('AI 同意',P.yes)}；${f('AI 未夠一半同意',P.no)}；${f('未分析',P.none)}。${P.decision==='ai_helps'?'AI 同意嗰組明顯好啲，可以優先揀。':P.decision==='ai_no_help'?'AI 同意嗰組冇明顯好啲，唔使理 AI 意見。':'每組要夠 100 注先知 AI 有冇幫到手，未夠之前只作參考。'}</p>`;}
 let _PKA=[];
 function pkActs(m,r,stake){const i=_PKA.push({m,r,stake})-1;return `<div class="ra pk-acts"><button type="button" class="pa-log" data-a="${i}">記錄此注</button><button type="button" class="pa-add" data-a="${i}">加入串關</button></div>`;}
 function pkAct(e){e.stopPropagation();e.preventDefault();const b=e.currentTarget,it=_PKA[+b.dataset.a];if(!it)return;const {m,r,stake}=it;
@@ -943,9 +950,10 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];const 
     <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?x.stake+' / '+PK.bank:'0（不建議落注）'}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b><small class="${r.ev>0?'pos':'neg'}">EV ${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%</small></div></div>
     <p class="pk-why">${esc(pkWhy(x))}</p>
     ${moveHTML(r)}
+    ${aiVoteHTML(m,r)}
     ${r.ev>0?pkActs(m,r,x.stake):''}
     <dl><dt>比分</dt><dd>${pkScoreTxt(m)}</dd>${alt?`<dt class="b">次選</dt><dd>${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</dd>`:''}${avoid?`<dt class="r">避開</dt><dd>${esc(pkLab(m,avoid))}${avoid.o>=2.5?' 高賠':''}</dd>`:''}</dl>
-  </article>`;}).join('')}</div>
+  </article>`;}).join('')}</div>${pkAiSum()}
   <div class="pk-bank"><b>資金配置</b><span class="mono">${L.map(x=>x.stake).join(' / ')}，合計 ${tot} / ${PK.bank}</span><span class="small mut">期望值不是正數的場次不分配；每場最多本金 ${PK.mode==='kelly'?'8%':'25%'}，其餘留起。</span></div>
   <h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkFold(pkSafeHTML())}${pkFold(pkNearHTML(L))}`;
   $$('#pk-body .pk').forEach(c=>{const f=()=>pkDetail(L[+c.dataset.i],+c.dataset.i);c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))f();});});
@@ -955,7 +963,7 @@ function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
    ${i==null?'':`<div class="pk-n">第 ${i+1} 場</div>`}<h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
    <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span></div>
    <div class="pk-main big"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">建議金額：${x.stake?x.stake+' / '+PK.bank:'0（不建議落注）'}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b></div></div>
-   <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>${moveHTML(r,1)}
+   <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>${moveHTML(r,1)}${aiVoteHTML(m,r).replace('　撳開睇詳情','')}${m.ai?aiBlock(m):''}
    <div class="pkm-box"><h4>重點數據</h4><ul>${pkPoints(x).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
    ${alt?`<div class="pkm-box"><h4 class="b">次選　${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</h4><p class="small mut">融合勝率 ${fmtP(alt.ps)}，期望值 ${(alt.ev>0?'+':'')+(alt.ev*100).toFixed(1)}%。</p></div>`:''}
    ${avoid?`<div class="pkm-box"><h4 class="r">避開　${esc(pkLab(m,avoid))}${avoid.o>=2.5?' 高賠':''}</h4><p class="small mut">融合勝率 ${fmtP(avoid.ps)}，期望值 ${(avoid.ev*100).toFixed(1)}%，是本場最差的選項。${avoid.o>=2.5?'高賠不等於值博。':''}</p></div>`:''}

@@ -179,7 +179,25 @@ dec='insufficient'
 if Y['n']>=100 and A_['n']>=100:
     dec='ai_helps' if Y['roi']-A_['roi']>=.05 and (Y.get('clv') or 0)>(A_.get('clv') or 0) else 'ai_no_help'
 dogl={'all':A_,'ai_yes':Y,'ai_no':N_,'ai_only':st([p for p in picks if p[1]=='AI 冷門值博']),'decision':dec}
-D['track']={'arena':arena_out,'dogl':dogl,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
+# 今日精選（勝率 50%+、EV 正數）：AI 同意 vs 唔同意
+def _sd(t): return 'h' if '主' in t else 'a' if '客' in t else t
+def votes(x,r):
+    a=x.get('ai') or {};E=([a] if a else [])+list((a.get('arena') or {}).values());y=n=0
+    hv=lambda m:m in('勝負','讓球')
+    for v in E:
+        L=v.get('lean') or [];ok=any((l.get('m')==r['m'] and l.get('s')==r['s']) or (hv(l.get('m')) and hv(r['m']) and _sd(l.get('s',''))==_sd(r['s']) and len(_sd(r['s']))==1) for l in L)
+        if ok: y+=1
+        elif any(l.get('m')==r['m'] or (hv(l.get('m')) and hv(r['m'])) for l in L): n+=1
+    return y,n,len(E)
+PA={'yes':[],'no':[],'none':[]}
+for k,x in T['matches'].items():
+    for r in x['mkts']:
+        if (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>0 and r.get('o'):
+            y,n,t=votes(x,r);g='none' if not t else 'yes' if y*2>t else 'no'
+            PA[g].append([k,g,r['m'],r['s'],r['line'],r['o'],r['ps'],r.get('pnl'),None,None])
+pkai={g:st(L) for g,L in PA.items()}
+pkai['decision']='insufficient' if min(pkai['yes']['n'],pkai['no']['n'])<100 else ('ai_helps' if pkai['yes']['roi']-pkai['no']['roi']>=.05 else 'ai_no_help')
+D['track']={'arena':arena_out,'dogl':dogl,'pkai':pkai,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
             'picks':picks,'parlays':[dict(p,k=pk) for pk,p in T['parlays'].items()]}
 open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
 st=sum(1 for x in T['matches'].values() if x['res']);print('track matches',len(T['matches']),'settled',st,'picks',len(picks),'parlays',len(T['parlays']))
