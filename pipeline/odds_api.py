@@ -25,6 +25,7 @@ CODE = {s: c for s, c, *_ in JOBS}
 RESERVE = 20
 
 def get(url):
+    time.sleep(1.5)   # 免費版有每秒請求限制
     with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=30) as r:
         return json.load(r), r.headers.get('x-requests-remaining')
 
@@ -52,7 +53,7 @@ def main():
     st = json.load(open(OUT)) if os.path.exists(OUT) else {}
     st.setdefault('sports', {}); st.setdefault('remaining', None); st.setdefault('day', {}); st.setdefault('next', {})
     if not KEY: print('odds_api: 未設定 ODDS_API_KEY，略過'); return
-    now = time.time(); today = dt.datetime.utcnow()
+    now = time.time(); today = dt.datetime.now(dt.timezone.utc)
     dkey = today.strftime('%Y-%m-%d'); spent = st['day'].get(dkey, 0)
     days_left = calendar.monthrange(today.year, today.month)[1] - today.day + 1
     rem = st['remaining']
@@ -67,7 +68,7 @@ def main():
             ts = sorted(e['commence_time'] for e in evs if e['commence_time'] > now)
             st['next'][sport] = {'chk': now, 't': ts[0] if ts else None}; soon[sport] = ts[0] if ts else None
         except Exception as e:
-            print('odds_api events error', sport, e); soon[sport] = None
+            print('odds_api events error', sport, e); soon[sport] = (st['next'].get(sport) or {}).get('t')
     todo = []
     for sport, code, mk, hrs in JOBS:
         prev = st['sports'].get(sport, {})
