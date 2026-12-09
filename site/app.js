@@ -622,7 +622,7 @@ function renderDogT(L){const el=$('#bd-dog');if(!el)return;const D=L.filter(x=>x
   ${dogRowHTML('只計 AI 話值博',A,'AI 自己揀嘅冷門（唔理模型）')}
   </tbody></table></div><p class="small"><b>AI 有冇用：</b>${dec}</p><p class="small mut">收市賠率比較 = 落注賠率 ÷ 開波前最後賠率 − 1，正數代表你攞到好過收市嘅價。</p>`;}
 function renderArena(){const el=$('#bd-arena');if(!el)return;const R=(DATA.track||{}).arena||[];
-  const intro=`<p class="hint small">Gemini 先上網搜尋最新消息，之後將同一份資料（模型數據、賠率、新聞、首發）交俾 Claude、GPT、Grok 同 DeepSeek 各自分析，完場後比較邊個估得準。只係揀有機會落注嘅場次（每日最多 8 場），費用每場約 ¥0.1。</p>`;
+  const intro=`<p class="hint small">Gemini 先上網搜尋最新消息，之後將同一份資料（模型數據、賠率、新聞、首發）交俾 Claude、GPT 同 Grok 各自分析，完場後比較邊個估得準。只係揀有機會落注嘅場次（每日最多 8 場），費用每場約 ¥0.03–0.05（另加 Grok 按次收費）。</p>`;
   if(!R.length){el.innerHTML=intro+'<div class="empty small">未有已完場嘅擂台場次，賽果出咗之後會自動出現。</div>';return;}
   el.innerHTML=intro+`<div class="table-wrap"><table class="mini"><thead><tr><th>#</th><th>AI</th><th>場數</th><th>對數損失</th><th>對比莊家</th><th>首選命中</th><th>傾向回報</th><th>冷門值博</th></tr></thead><tbody>${R.map((r,i)=>{const d=r.ll-r.llm;
     return `<tr><td>${i+1}</td><td><b>${esc(r.name)}</b></td><td class="mono">${r.n}</td><td class="mono">${r.ll.toFixed(4)}</td><td class="mono ${d<0?'pos':'neg'}">${d<0?'準過':'差過'} ${Math.abs(d).toFixed(4)}</td><td class="mono">${pctS(r.hit)}</td><td class="mono ${r.lroi>0?'pos':r.lroi<0?'neg':''}">${r.ln?sgn(r.lroi)+`<br><small class="mut">${r.ln} 注</small>`:'—'}</td><td class="mono ${r.droi>0?'pos':r.droi<0?'neg':''}">${r.dn?sgn(r.droi)+`<br><small class="mut">${r.dn} 注${r.dclv!=null?'，收市 '+sgn(r.dclv):''}</small>`:'—'}</td></tr>`;}).join('')}</tbody></table></div>
