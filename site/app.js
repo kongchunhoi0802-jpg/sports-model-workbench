@@ -683,6 +683,21 @@ function pkBuild(){
   else{const tw=L.reduce((a,x)=>a+W[x.conf],0);L.forEach(x=>{x.stake=tw?Math.floor(PK.bank*Math.min(0.25,W[x.conf]/tw)/10)*10:0;});}
   return L;}
 function pkLab(m,r){return recLabel(m,r);}
+function pkSafe(){if(!DATA||!DATA.markets)return [];const now=Date.now(),end=now+PK.win*3600e3,out=[];
+  ['football','nba'].forEach(sp=>{if(PK.sp!=='all'&&PK.sp!==sp)return;(DATA.markets[sp]||[]).forEach(m=>{const t=+hk(m.utc);if(!(t>now&&t<=end))return;
+    m.mkts.filter(r=>r.m==='勝負'&&r.o&&r.pb==='Blend'&&r.ps>=0.7&&r.ev!=null).forEach(r=>out.push({m,r}));});});
+  return out.sort((a,b)=>b.r.ps-a.r.ps);}
+function pkSafeHTML(){const L=pkSafe(),st=Math.floor(PK.bank*0.03/10)*10;
+  const BT={football:'足球同類 3,532 注：命中 79%，平均賠率 1.27，長期回報 −0.4%（約打和）',nba:'NBA 同類 1,780 注：命中 81%，平均賠率 1.21，長期回報 −3.1%（蝕）'};
+  if(!L.length)return `<div class="pk-safe"><h3>高勝率穩膽（勝率 70% 或以上）</h3><p class="small mut">未來 ${PK.win} 小時冇勝率 70% 或以上嘅選項。</p></div>`;
+  const rows=L.map(({m,r})=>{const nba=m.sport==='nba',okb=!nba&&r.ev>-0.01;const be=(1/r.o*100).toFixed(0);
+    return `<div class="ps-row"><div><b>${esc(zh(m.home))} vs ${esc(zh(m.away))}</b><span>${pkTime(m)}　${nba?'NBA':esc(m.lg)}</span></div>
+    <div class="ps-bet"><b>${esc(pkLab(m,r))} @${r.o.toFixed(2)}</b><span>勝率 ${fmtP(r.ps)}　要中 ${be}% 先打和　EV <i class="${r.ev>0?'pos':'neg'}">${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%</i></span>
+    <span class="${okb?'pos':'neg'}">${okb?`可以細注：HK$${st}（本金 3%）`:(nba?'NBA 穩膽回測長期蝕，唔建議':'賠率太低（EV 低過 −1%），唔建議')}</span></div></div>`;}).join('');
+  const lose=L.length?(1/(L[0].r.o-1)).toFixed(1):'4';
+  return `<div class="pk-safe"><h3>高勝率穩膽（勝率 70% 或以上）</h3>${rows}
+   <p class="small">回測：${BT.football}；${BT.nba}。</p>
+   <p class="small mut">命中率高唔等於賺錢：賠率 ${L[0].r.o.toFixed(2)} 輸一次，要再贏大約 ${lose} 次先追得返。長期大約打和，唔係穩定利息；馬會賠率通常再低啲，結果會更差。每注只用本金 3% 或以下，唔好加注追數。</p></div>`;}
 function pkWhy(x){const {m,main:r}=x,nba=m.sport==='nba',d=(r.ps-(r.pm||0))*100;
   let s=`融合模型估「${pkLab(m,r)}」勝率 ${fmtP(r.ps)}，賠率 ${r.o.toFixed(2)} 隱含 ${r.pm!=null?fmtP(r.pm):'—'}，${d>=0?'高出':'低過'}莊家 ${Math.abs(d).toFixed(1)} 個百分點，期望值 ${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%。`;
   if(r.pp>0.02)s+=`讓球有走盤保護（走盤機率約 ${fmtP(r.pp)}）。`;
@@ -706,13 +721,13 @@ function pkScoreTxt(m){if(m.sport==='nba'){const h=(m.pred.total+m.pred.margin)/
 const pkCC=c=>c==='中高'?'c-hi':c==='中等'?'c-mid':'c-lo';
 function pkTime(m){const d=hk(m.utc);return `${hkDay(d)} ${hkTime(d)}`;}
 function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;const L=pkBuild();window._PK=L;
-  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`;return;}
+  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`+pkSafeHTML();return;}
   const tot=L.reduce((a,x)=>a+x.stake,0),pos=L.filter(x=>x.main.ev>0).length;
   const rank=L.map((x,i)=>`<span>#${i+1} ${x.main.m==='大小'?esc(zh(x.m.home))+' ':''}${esc(pkLab(x.m,x.main))}</span>`).join('<i>›</i>');
   const buy=L.filter(x=>x.stake>0);
   const verdict=buy.length?`<div class="pk-verdict go"><h2>今日建議落注 ${buy.length} 注，合共 HK$${tot}</h2>${buy.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${x.m.sport==='nba'?'NBA':esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>賠率 ${x.main.o.toFixed(2)} 或以上　落 HK$${x.stake}</span></div></div>`).join('')}<p>其餘場次期望值唔係正數，唔建議落。開賽前賠率如果跌咗，期望值可能變負，就唔好落。</p></div>`
     :`<div class="pk-verdict no"><h2>今日冇值得落嘅注，建議唔落</h2><p>未來 ${PK.win} 小時入面，勝率 50% 或以上嘅選項，賠率全部都唔夠高（期望值唔係正數）。可以將「時間」改做 48 或 72 小時再睇。</p></div>`;
-  el.innerHTML=verdict+`<div class="pk-sum"><b>今日排序</b><div class="pk-rank">${rank}</div><p class="small mut">${L.length} 場入選，其中 ${pos} 場期望值為正。排序以融合模型期望值為準，並只揀勝率 50% 或以上的選項。</p></div>
+  el.innerHTML=verdict+pkSafeHTML()+`<div class="pk-sum"><b>今日排序</b><div class="pk-rank">${rank}</div><p class="small mut">${L.length} 場入選，其中 ${pos} 場期望值為正。排序以融合模型期望值為準，並只揀勝率 50% 或以上的選項。</p></div>
   <div class="pk-grid">${L.map((x,i)=>{const {m,main:r,alt,avoid}=x;return `<article class="pk" data-i="${i}" tabindex="0" role="button">
     <header><span class="pk-n">#${i+1}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>
     <div class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</div>
