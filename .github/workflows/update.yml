@@ -35,4 +35,5 @@ jobs:
           git add -A pipeline data
           git diff --cached --quiet && echo "沒有變更" && exit 0
           git commit -m "數據更新 $(date -u +%F' '%H:%M) UTC"
+          git pull --rebase -X theirs || true
           git push
