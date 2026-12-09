@@ -143,13 +143,16 @@ def _hist():
     return '你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：'+' '.join(L)
 HIST=_hist()
 # ---------- AI 擂台：同一份資料（系統數據＋Gemini 搜到嘅新聞），交俾其他 AI 各自分析，賽後比較邊個準 ----------
-ARENA=[x for x in (os.environ.get('ARENA_MODELS') or 'grok-4.7,claude-opus-5-5[次],deepseek-v4-pro').split(',') if x]
-ARENA_NAME={'grok-4.7':'Grok','claude-opus-5-5[次]':'Claude','deepseek-v4-pro':'DeepSeek'}
+# 有詞元流墟 key：擂台全部用佢（國內模型按 token 計，平）；否則用 zly168（Grok／Claude 按次計）
+A_KEY,A_BASE,A_DEF=(('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com','deepseek-v4-pro,qwen4-max,glm-5.4') if os.environ.get('RELAY2_API_KEY')
+    else ('RELAY_API_KEY',os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn','grok-4.7,claude-opus-5-5[次],deepseek-v4-pro'))
+ARENA=[x for x in (os.environ.get('ARENA_MODELS') or A_DEF).split(',') if x]
+ARENA_NAME={'grok-4.7':'Grok','claude-opus-5-5[次]':'Claude','deepseek-v4-pro':'DeepSeek','qwen4-max':'Qwen','glm-5.4':'GLM'}
 def arena_one(mdl,p):
     import time
     for t in range(2):
-        r=requests.post((os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn').rstrip('/')+'/v1/chat/completions',
-            headers={'Authorization':'Bearer '+os.environ['RELAY_API_KEY'],'Content-Type':'application/json'},
+        r=requests.post(A_BASE.rstrip('/')+'/v1/chat/completions',
+            headers={'Authorization':'Bearer '+os.environ[A_KEY],'Content-Type':'application/json'},
             json={'model':mdl,'temperature':0.2,'max_tokens':4000,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':p}]},timeout=180)
         if r.status_code in(429,500,502,503,504): time.sleep(5*(t+1));continue
         r.raise_for_status();txt=r.json()['choices'][0]['message']['content'] or ''
@@ -250,7 +253,7 @@ if prov:
                 if k+'|old' in cache:
                     o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+1
                     if o_.get('arena'): cache[k]['arena']=o_['arena'];cache[k]['arena_asof']=o_.get('arena_asof')
-                elif raw.get('_p') and os.environ.get('RELAY_API_KEY') and ARENA and an<ACAP and any(r.get('o') and (((r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts']):
+                elif raw.get('_p') and os.environ.get(A_KEY) and ARENA and an<ACAP and any(r.get('o') and (((r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts']):
                     A=arena(sp,m,raw['_p'])
                     if A: cache[k]['arena']=A;cache[k]['arena_asof']=cache[k]['asof'];an+=1;print('arena ok',k,list(A))
             except Exception as e:

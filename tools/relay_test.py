@@ -22,4 +22,5 @@ if k1:
     for m in (os.environ.get('T_ARENA') or 'grok-4.7,claude-opus-5-5[次],deepseek-v4-pro').split(','): chat('https://sapi.zly168.cn',k1,m)
 if k2:
     for m in (os.environ.get('T_GEM') or 'gemini-3.8-flash,gemini-4-hydrogen').split(','): gem('https://api.tiantoken.com',k2,m)
+    for m in 'deepseek-v4-pro,qwen4-max,glm-5.4'.split(','): chat('https://api.tiantoken.com',k2,m)
 else: print('RELAY2_API_KEY 未設定')
