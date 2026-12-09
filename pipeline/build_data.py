@@ -2,6 +2,7 @@ import pandas as pd,numpy as np,glob,re,json,io,os
 from scipy.stats import poisson
 from sklearn.linear_model import LogisticRegression
 import xgboost as xgb
+import lightgbm as lgb
 import warnings;warnings.filterwarnings('ignore')
 from season import TODAY,FBS,NBS,FBL,fxfile
 LGN={c:z for c,z,*_ in FBL}
@@ -161,11 +162,12 @@ for i,r in NP.iterrows():
 F=np.array(F);yn=(NP.hpts>NP.apts).astype(int).values;elop=1/(1+10**(-(F[:,0]+100)/400))
 lln=lambda p,y:-np.mean(y*np.log(np.clip(p,1e-9,1))+(1-y)*np.log(np.clip(1-p,1e-9,1)));brn=lambda p,y:np.mean((p-y)**2);acn=lambda p,y:np.mean((p>.5)==y)
 XGN=lambda:xgb.XGBClassifier(n_estimators=150,max_depth=3,learning_rate=.04,subsample=.8,colsample_bytree=.8,verbosity=0)
-nn=['Elo (raw)','Elo-LR','Features-LR','XGBoost'];P={k:[] for k in nn};ii=[];nbys=[]
+LGN_=lambda:lgb.LGBMClassifier(n_estimators=200,learning_rate=.03,num_leaves=15,min_child_samples=60,subsample=.8,subsample_freq=1,colsample_bytree=.8,verbose=-1)
+nn=['Elo (raw)','Elo-LR','Features-LR','XGBoost','LightGBM'];P={k:[] for k in nn};ii=[];nbys=[]
 for s in list(range(NBS-5,NBS+1)):
     te=(NP.season==s).values;tr=(NP.season<s).values
     pr={'Elo (raw)':elop[te],'Elo-LR':LogisticRegression().fit(F[tr][:,[0]],yn[tr]).predict_proba(F[te][:,[0]])[:,1],
-        'Features-LR':LogisticRegression(max_iter=1000).fit(F[tr],yn[tr]).predict_proba(F[te])[:,1],'XGBoost':XGN().fit(F[tr],yn[tr]).predict_proba(F[te])[:,1]}
+        'Features-LR':LogisticRegression(max_iter=1000).fit(F[tr],yn[tr]).predict_proba(F[te])[:,1],'XGBoost':XGN().fit(F[tr],yn[tr]).predict_proba(F[te])[:,1],'LightGBM':LGN_().fit(F[tr],yn[tr]).predict_proba(F[te])[:,1]}
     for k in nn: P[k].append(pr[k]);nbys.append(dict(season=f'{s-1}-{str(s)[2:]}',model=k,n=int(te.sum()),acc=float(acn(pr[k],yn[te])),logloss=float(lln(pr[k],yn[te]))))
     ii.append(np.where(te)[0])
 II=np.concatenate(ii);YN=yn[II];P={k:np.concatenate(v) for k,v in P.items()}
@@ -177,11 +179,11 @@ curn=np.where(NP.season.values[II]==NBS)[0];nrev=[]
 for j in curn[-200:][::-1]:
     r=NP.iloc[II[j]];nrev.append(dict(date=r.date.strftime('%Y-%m-%d'),home=r.home,away=r.away,score=f'{int(r.hpts)}-{int(r.apts)}',res=int(YN[j]),probs={k:round(float(P[k][j]),4) for k in nn}))
 nsum_cur=[dict(model=k,n=int(len(curn)),acc=float(acn(P[k][curn],YN[curn])),logloss=float(lln(P[k][curn],YN[curn]))) for k in nn]
-m1=LogisticRegression().fit(F[:,[0]],yn);m2=LogisticRegression(max_iter=1000).fit(F,yn);m3=XGN().fit(F,yn)
+m1=LogisticRegression().fit(F[:,[0]],yn);m2=LogisticRegression(max_iter=1000).fit(F,yn);m3=XGN().fit(F,yn);m4=LGN_().fit(F,yn)
 fut=N[~N.played&(N.date>=TODAY)&(N.date<=TODAY+pd.Timedelta(days=9))].reset_index(drop=True);nfx=[]
 for i,r in fut.iterrows():
     f=nb.feat(r.home,r.away,r.date,NBS);f=np.array([f]);ed=f[0][0]
-    nfx.append(dict(date=r.date.strftime('%Y-%m-%d'),time=str(r['Start (ET)']),home=r.home,away=r.away,probs={'Elo (raw)':round(float(1/(1+10**(-(ed+100)/400))),4),'Elo-LR':round(float(m1.predict_proba(f[:,[0]])[0,1]),4),'Features-LR':round(float(m2.predict_proba(f)[0,1]),4),'XGBoost':round(float(m3.predict_proba(f)[0,1]),4)}))
+    nfx.append(dict(date=r.date.strftime('%Y-%m-%d'),time=str(r['Start (ET)']),home=r.home,away=r.away,probs={'Elo (raw)':round(float(1/(1+10**(-(ed+100)/400))),4),'Elo-LR':round(float(m1.predict_proba(f[:,[0]])[0,1]),4),'Features-LR':round(float(m2.predict_proba(f)[0,1]),4),'XGBoost':round(float(m3.predict_proba(f)[0,1]),4),'LightGBM':round(float(m4.predict_proba(f)[0,1]),4)}))
 nrat=sorted([dict(team=k,elo=round(v)) for k,v in nb.elo.items() if nb.prev.get(k)==NBS],key=lambda x:-x['elo'])
 nba=dict(fixtures=nfx,review=nrev,summary=n_sum,by_season=nbys,calibration=ncal,season_to_date=nsum_cur,ratings=nrat,n_test=len(YN))
 OUT=dict(generated=str(TODAY.date()),football=football,nba=nba)

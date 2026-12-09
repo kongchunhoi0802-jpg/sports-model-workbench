@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const MN={'Features-LR':'特徵邏輯迴歸','Elo-LR':'Elo','XGBoost':'XGBoost','Poisson':'Poisson','Elo (raw)':'原始 Elo','Market':'莊家賠率','Avg':'模型平均','Blend':'融合（盤口+模型）','Goals-LR':'入球迴歸','Ridge':'嶺迴歸','Margin-Ridge':'分差迴歸'};
+const MN={'Features-LR':'特徵邏輯迴歸','Elo-LR':'Elo','XGBoost':'XGBoost','Poisson':'Poisson','Elo (raw)':'原始 Elo','Market':'莊家賠率','Avg':'模型平均','Blend':'融合（盤口+模型）','Blend-Plus':'融合加強版','Auto':'自動加權','Dixon-Coles':'Dixon-Coles','Bivariate-Poisson':'雙變量 Poisson','Shots-xG':'射門 xG','Pi-LR':'Pi 評分','LightGBM':'LightGBM','Goals-LR':'入球迴歸','Ridge':'嶺迴歸','Margin-Ridge':'分差迴歸'};
 const MODELS={football:['Features-LR','Elo-LR','XGBoost','Poisson','Avg'],nba:['Features-LR','Elo-LR','XGBoost','Elo (raw)','Avg']};
 const WD=['日','一','二','三','四','五','六'];
 let DATA=null;
@@ -383,9 +383,9 @@ function renderParlays(){
     const legs=p.legs.map(([h,a,mk,s])=>{const m=byKey[h+'|'+a];if(!m)return null;const r=m.mkts.find(x=>x.m===mk&&x.s===s);return r&&r.o?{m,r}:null;});
     if(legs.every(Boolean))cards.push({html:parlayCard(p.name,p.note,legs,'AI 精選'),legs});});
   // model pool: best-probability option per match
-  const pool=[];items.forEach(m=>{const rs=m.mkts.filter(r=>r.o&&r.o>=1.25&&r.pb==='Blend');if(!rs.length)return;const r=rs.reduce((a,b)=>b.ps>a.ps?b:a);pool.push({m,r});});
+  const pool=[];items.forEach(m=>{const rs=m.mkts.filter(r=>r.o&&r.o>=1.25&&PRIMS.has(r.pb));if(!rs.length)return;const r=rs.reduce((a,b)=>b.ps>a.ps?b:a);pool.push({m,r});});
   pool.sort((a,b)=>b.r.ps-a.r.ps);
-  const tiers=[['穩健 2 串','模型勝率最高的兩項，每場只取一項。',pool.slice(0,2)],['平衡 3 串','勝率最高的三項。',pool.slice(0,3)],['高賠 3 串','只在賠率 1.8 或以上的選項中，選勝率最高的三場。',(()=>{const q=[];items.forEach(m=>{const rs=m.mkts.filter(r=>r.o&&r.o>=1.8&&r.pb==='Blend');if(rs.length)q.push({m,r:rs.reduce((a,b)=>b.ps>a.ps?b:a)});});return q.sort((a,b)=>b.r.ps-a.r.ps).slice(0,3);})()]];
+  const tiers=[['穩健 2 串','模型勝率最高的兩項，每場只取一項。',pool.slice(0,2)],['平衡 3 串','勝率最高的三項。',pool.slice(0,3)],['高賠 3 串','只在賠率 1.8 或以上的選項中，選勝率最高的三場。',(()=>{const q=[];items.forEach(m=>{const rs=m.mkts.filter(r=>r.o&&r.o>=1.8&&PRIMS.has(r.pb));if(rs.length)q.push({m,r:rs.reduce((a,b)=>b.ps>a.ps?b:a)});});return q.sort((a,b)=>b.r.ps-a.r.ps).slice(0,3);})()]];
   tiers.forEach(([t,n,l])=>{if(l.length>=(t.startsWith('穩')?2:3))cards.push({html:parlayCard(t,n,l,'模型組合'),legs:l});});
   el.innerHTML=`<div class="chart-box"><h3>串關建議</h3><p class="hint">串關把每一關的莊家水錢相乘，所以組合的期望值通常比單關更差，下面的數字也顯示這一點。AI 精選是我根據傷兵和賽前資料的主觀選擇，無法回測；模型組合只用融合模型的勝率，兩者都沒有證明能長期贏錢。只有未來 72 小時內、已開賠率、而且有融合模型的選項才會進入組合。</p>${DATA.markets.ai_enabled===false?'<p class="hint small">自動 AI 分析未啟用：在 GitHub 儲存庫加入 API key 後，每日會自動分析未來 36 小時內已開賠率的場次。目前顯示的是之前人手整理的分析。</p>':''}${cards.length?cards.map(c=>c.html).join(''):'<div class="empty small">目前沒有足夠已開賠率的場次組成串關。</div>'}</div>`;
   el.querySelectorAll('.pcard').forEach((pc,i)=>{pc.querySelector('.addpar').addEventListener('click',e=>{cards[i].legs.forEach(({m,r})=>BASKET.push({date:hkDate(hk(m.utc)),sport:m.sport==='nba'?'NBA':'足球',match:m.home+' vs '+m.away,pick:r.m+' '+recLabel(m,r).replace(zh(m.home),m.home).replace(zh(m.away),m.away),odds:r.o,status:'待定'}));e.target.textContent='已加入，請到投注記錄頁確認';});});
@@ -420,7 +420,7 @@ function renderShop(){const el=$('#ab-shop');const S_=DATA&&DATA.markets&&DATA.m
   const cols=['Bet365','平均價','最高價','Betfair 交易所','Pinnacle','馬會（估算）'];
   const f=v=>v==null?'—':`<span class="${v>0?'pos':'neg'}">${v>0?'+':''}${(v*100).toFixed(1)}%</span>`;
   el.innerHTML=`<table><thead><tr><th>盤口</th><th>選注條件</th>${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${S_.map(r=>`<tr><td>${esc(r.mkt)}</td><td>${esc(r.rule)}</td>${cols.map(c=>`<td class="mono" title="${r[c+'_n']||0} 注">${f(r[c])}<br><small class="mut">${r[c+'_n']||0} 注</small></td>`).join('')}</tr>`).join('')}</tbody></table>`;}
-function isDog(r){return r.m==='勝負'&&r.o>=2.5&&r.ev!=null&&r.ev>0&&r.pb==='Blend';}
+function isDog(r){return r.m==='勝負'&&r.o>=2.5&&r.ev!=null&&r.ev>0&&PRIMS.has(r.pb);}
 function recRow(m,r,showMatch){
   const val=r.ev!=null&&r.ev>=0.03&&r.ag>=Math.ceil(r.n/2);
   const evc=r.ev==null?'':r.ev>0?'pos':'neg';
@@ -478,6 +478,7 @@ const BANDS={lt50:[0,.5],ge50:[.5,2],b5060:[.5,.6],b6070:[.6,.7],ge70:[.7,2],ge8
 const inB=(p,b)=>b==='all'||(b==='none'?p==null:(p!=null&&p>=BANDS[b][0]&&p<BANDS[b][1]));
 const dDiff=d=>Math.round((Date.parse(hkDate(new Date()))-Date.parse(d))/864e5);
 const inD=(d,f)=>{if(f==='all')return true;const x=dDiff(d);return f==='today'?x===0:f==='yday'?x===1:f==='d7'?x<=6:x<=29;};
+const PRIMS=new Set(['Blend','Blend-Plus','Auto']);
 const pctS=x=>x==null?'—':(x*100).toFixed(1)+'%';
 const sgn=(x,d=1)=>x==null?'—':(x>0?'+':'')+(x*100).toFixed(d)+'%';
 const unit=x=>x==null?'—':(x>0?'+':'')+x.toFixed(2);
@@ -561,8 +562,19 @@ function renderBoard(){
     bh+=`<h4>${sp==='nba'?'NBA':'足球'} ・ ${label}</h4><div class="table-wrap"><table class="mini"><thead><tr><th>#</th><th>模型</th><th>樣本</th><th>命中率</th><th>${useMae?'平均誤差（分）':'對數損失'}</th><th>注數（EV≥3%）</th><th>回報率</th></tr></thead><tbody>`+rs.map((r,i)=>{const b=(r.bets||[]).find(x=>x.th===0.03);const isM=r.model==='Market';
       return `<tr class="${isM?'mkt':''}"><td>${i+1}</td><td>${MN[r.model]||r.model}${isM?' <span class="small mut">基準</span>':''}</td><td class="mono">${r.n}</td><td class="mono">${r.acc!=null&&!isNaN(r.acc)?pctS(r.acc):'—'}</td><td class="mono">${useMae?(r.mae!=null?r.mae.toFixed(2):'—'):(r.logloss!=null?r.logloss.toFixed(4):'—')}</td><td class="mono">${b?b.bets:'—'}</td><td class="mono ${b&&b.roi>0?'pos':b?'neg':''}">${b?sgn(b.roi):'—'}</td></tr>`;}).join('')+'</tbody></table></div>';});});
   $('#bd-bt').innerHTML=bh;
+  renderLearn();
   renderMyBoard();
 }
+function renderLearn(){const el=$('#bd-learn');if(!el)return;const L=DATA.markets&&DATA.markets.backtest&&DATA.markets.backtest.learn;
+  if(!L){el.innerHTML='<div class="empty small">下次自動更新後會出現。</div>';return;}
+  const MK={ml:'勝負',ou:'大小 2.5',ah:'讓球'};const nm=k=>MN[k]||k;
+  const top=w=>Object.entries(w).sort((a,b)=>b[1]-a[1]).filter(x=>x[1]>=0.01).map(([k,v])=>`${esc(nm(k))} ${(v*100).toFixed(0)}%`).join('、');
+  const cmp=(c,p)=>`<table class="mini"><thead><tr><th>候選</th><th>最近兩季對數損失</th></tr></thead><tbody>${Object.entries(c).sort((a,b)=>a[1]-b[1]).map(([k,v])=>`<tr${k===p?' class="mkt"':''}><td>${esc(nm(k))}${k===p?' <span class="small pos">使用中</span>':''}</td><td class="mono">${v.toFixed(4)}</td></tr>`).join('')}</tbody></table>`;
+  let h=`<p class="hint small">每次自動更新（每小時）都會用最新賽果重新訓練全部模型，再用「之前季度學權重、下一季驗證」的方法比較。新方法要在最近兩季明顯比原融合模型準（對數損失越低越準），系統才會自動換用。最後更新：${esc(L.updated)}。</p>`;
+  h+='<div class="grid2">'+Object.keys(MK).map(k=>{const F=L.football[k];return `<div><h4>足球・${MK[k]}</h4><div class="small">目前使用：<b>${esc(nm(L.primary[k]))}</b></div><div class="small mut">自動加權學到的比重：${top(F.final)}</div><div class="table-wrap">${cmp(L.compare[k],L.primary[k])}</div></div>`;}).join('')+(L.nba?`<div><h4>NBA・勝負</h4><div class="small">目前使用：<b>${esc(nm(L.primary_nba))}</b></div><div class="small mut">自動加權學到的比重：${top(L.nba.ml.final)}</div><div class="table-wrap">${cmp(L.compare_nba,L.primary_nba)}</div></div>`:'')+'</div>';
+  const P=L.params||{};h+=`<p class="small mut">Dixon-Coles 低比分修正 ρ = ${P.rho}（負數代表 0-0、1-1 比純 Poisson 估計多）；雙變量 Poisson 入球相關係數 ${P.bp_c}。今日精選的「合理比分」已改用 Dixon-Coles。</p>`;
+  const R=L.rules;if(R&&R.wf){h+=`<h4>規則自動揀（逐季驗證）</h4><div class="table-wrap"><table class="mini"><thead><tr><th>季度</th><th>用之前季度揀中的規則</th><th>該季注數</th><th>該季回報率</th></tr></thead><tbody>${R.wf.map(r=>`<tr><td>${esc(r.season)}</td><td>${esc(r.rule)}</td><td class="mono">${r.n}</td><td class="mono ${r.roi>0?'pos':'neg'}">${r.roi==null?'—':sgn(r.roi)}</td></tr>`).join('')}</tbody></table></div><p class="small mut">合共 ${R.n} 注，回報率 <b class="${R.roi>0?'pos':'neg'}">${R.roi==null?'—':sgn(R.roi)}</b>。目前歷史表現最好的規則：${esc(R.now||'—')}。${R.roi!=null&&R.roi<0?'自動揀出來的規則去到下一季未能保持盈利，所以暫時只作參考，不會自動用來落注。':''}</p>`;}
+  el.innerHTML=h;}
 async function renderMyBoard(){
   const el=$('#bd-me');if(!BETS.length&&apiOk){await loadBets();}
   const bets=BETS.map(prep).filter(b=>['贏','輸','走盤'].includes(b.status)&&(BD.sport==='all'||(BD.sport==='nba'?b.sport==='NBA':b.sport==='足球')));
@@ -688,7 +700,7 @@ function pkKelly(r){const b=r.o-1,q=1-r.ps-(r.pp||0);const f=(r.ps*b-q)/b;return
 function pkBuild(){
   if(!DATA||!DATA.markets)return [];const now=Date.now(),end=now+PK.win*3600e3;const out=[];
   ['football','nba'].forEach(sp=>{if(PK.sp!=='all'&&PK.sp!==sp)return;(DATA.markets[sp]||[]).forEach(m=>{const t=+hk(m.utc);if(!(t>now&&t<=end))return;
-    const c=m.mkts.filter(r=>r.o&&r.pb==='Blend'&&r.ev!=null);if(!c.length)return;
+    const c=m.mkts.filter(r=>r.o&&PRIMS.has(r.pb)&&r.ev!=null);if(!c.length)return;
     const ok=r=>!(sp==='football'&&r.m==='大小'&&m.xg&&r.line!=null&&pkOU(m,r)<0.5);  // 比分模型方向相反的大小球不做主推
     const main=c.filter(r=>r.ps>=0.5&&ok(r)).sort((a,b)=>b.ev-a.ev)[0];if(!main)return;
     const alt=c.filter(r=>r.m!==main.m).sort((a,b)=>b.ev-a.ev)[0]||c.filter(r=>r!==main).sort((a,b)=>b.ev-a.ev)[0];
@@ -703,7 +715,7 @@ function pkBuild(){
 function pkLab(m,r){return recLabel(m,r);}
 function pkSafe(){if(!DATA||!DATA.markets)return [];const now=Date.now(),end=now+PK.win*3600e3,out=[];
   ['football','nba'].forEach(sp=>{if(PK.sp!=='all'&&PK.sp!==sp)return;(DATA.markets[sp]||[]).forEach(m=>{const t=+hk(m.utc);if(!(t>now&&t<=end))return;
-    m.mkts.filter(r=>r.m==='勝負'&&r.o&&r.pb==='Blend'&&r.ps>=0.7&&r.ev!=null).forEach(r=>out.push({m,r}));});});
+    m.mkts.filter(r=>r.m==='勝負'&&r.o&&PRIMS.has(r.pb)&&r.ps>=0.7&&r.ev!=null).forEach(r=>out.push({m,r}));});});
   return out.sort((a,b)=>b.r.ps-a.r.ps);}
 function pkSafeHTML(){const L=pkSafe(),st=Math.floor(PK.bank*0.03/10)*10;
   const BT={football:'足球同類 3,532 注：命中 79%，平均賠率 1.27，長期回報 −0.4%（約打和）',nba:'NBA 同類 1,780 注：命中 81%，平均賠率 1.21，長期回報 −3.1%（蝕）'};
@@ -735,7 +747,7 @@ function pkPoints(x){const {m,main:r}=x,nba=m.sport==='nba',P=[];
   if(m.ai&&m.ai.summary)P.push('AI：'+m.ai.summary);
   if(m.ai&&m.ai.dog)P.push(`AI 冷門判斷（${m.ai.dog.s}）：${m.ai.dog.view}，${m.ai.dog.why}`);
   return P;}
-function pkScoreTxt(m){if(m.sport==='nba'){const h=(m.pred.total+m.pred.margin)/2,a=m.pred.total-h;return `約 ${Math.round(h)}-${Math.round(a)}`;}if(!m.xg)return '—';const o=pkOU(m,{s:'大',line:2.5});return pkScores(m.xg).map(z=>z[0]).join(' / ')+`（3 球或以上 ${Math.round(o*100)}%）`;}
+function pkScoreTxt(m){if(m.sport==='nba'){const h=(m.pred.total+m.pred.margin)/2,a=m.pred.total-h;return `約 ${Math.round(h)}-${Math.round(a)}`;}if(m.sc&&m.sc.top)return m.sc.top.map(z=>z[0]+'-'+z[1]).join(' / ')+`（3 球或以上 ${Math.round(m.sc.o3*100)}%）`;if(!m.xg)return '—';const o=pkOU(m,{s:'大',line:2.5});return pkScores(m.xg).map(z=>z[0]).join(' / ')+`（3 球或以上 ${Math.round(o*100)}%）`;}
 const pkCC=c=>c==='中高'?'c-hi':c==='中等'?'c-mid':'c-lo';
 function pkTime(m){const d=hk(m.utc);return `${hkDay(d)} ${hkTime(d)}`;}
 function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;const L=pkBuild();window._PK=L;

@@ -92,6 +92,7 @@ for s in seasons:
     a=tr&okAH;b=te&okAH;ya=np.where(profH>0,1,np.where(profH<0,0,-1));a2=a&(ya>=0)
     ah_c['Market'][b]=mAH[b];ah_c['Poisson'][b]=cPo[b]
     Z=np.c_[lg_(mAH),lg_(cPo)];ah_c['Blend'][b]=mkp().fit(Z[a2],ya[a2]).predict_proba(Z[b])[:,1]
+exec(open('models_extra.py').read())   # 新模型 + 自動加權
 te_all=np.isin(sidx,seasons)
 FBT={'ml':[],'ou':[],'ah':[]}
 Bo3=pick(D,['B365C','B365']).fillna(B).values
@@ -122,7 +123,7 @@ def _shop():
     # 主客和
     O={k:pick(D,[k]).values for k in ('B365C','AvgC','MaxC','BFEC','PSC')}
     fair=mk;hk=1/(fair*HK)
-    p=ml_p['Blend'];m=te_all[:,None]&np.isfinite(p)&np.isfinite(O['B365C'])
+    p=ml_p[PRIM['ml']];m=te_all[:,None]&np.isfinite(p)&np.isfinite(O['B365C'])
     for tag,cond in (('EV>0（以 Bet365 價計）',m&(p*O['B365C']>1)),('EV>0 且勝率≥50%',m&(p*O['B365C']>1)&(p>=.5)),('勝率≥50% 全買',m&(p>=.5))):
         won=(np.eye(3)[y]==1);r=dict(mkt='主客和',rule=tag)
         for k,lab in (('B365C','Bet365'),('AvgC','平均價'),('MaxC','最高價'),('BFEC','Betfair 交易所'),('PSC','Pinnacle')):
@@ -131,7 +132,7 @@ def _shop():
         out.append(r)
     # 大小 2.5
     def col(c): return num(c).values
-    pou=ou_p['Blend'];mm=te_all&okOU&np.isfinite(pou)
+    pou=ou_p[PRIM['ou']];mm=te_all&okOU&np.isfinite(pou)
     Ob={'Bet365':(col('B365C>2.5'),col('B365C<2.5')),'平均價':(col('AvgC>2.5'),col('AvgC<2.5')),'最高價':(col('MaxC>2.5'),col('MaxC<2.5')),'Betfair 交易所':(col('BFEC>2.5'),col('BFEC<2.5')),'Pinnacle':(col('PC>2.5'),col('PC<2.5'))}
     b0o,b0u=Ob['Bet365'];selO=mm&(pou*b0o>1);selU=mm&((1-pou)*b0u>1)&~selO
     for tag,so,su in (('EV>0（以 Bet365 價計）',selO,selU),('EV>0 且勝率≥50%',selO&(pou>=.5),selU&(pou<=.5))):
@@ -144,8 +145,8 @@ def _shop():
 SHOP=_shop()
 # ---- 各聯賽回測（選「優質」聯賽用）：同一條規則 —— 融合模型勝率≥50% 且 EV>0 ----
 def _league_q():
-    out=[];Bc=pick(D,['B365C','B365']).values;Mx=pick(D,['MaxC','Max']).values;p=ml_p['Blend'];won=np.eye(3)[y]==1
-    bo,bu=first('B365C>2.5','B365>2.5'),first('B365C<2.5','B365<2.5');mo,mu=first('MaxC>2.5','Max>2.5'),first('MaxC<2.5','Max<2.5');pou=ou_p['Blend']
+    out=[];Bc=pick(D,['B365C','B365']).values;Mx=pick(D,['MaxC','Max']).values;p=ml_p[PRIM['ml']];won=np.eye(3)[y]==1
+    bo,bu=first('B365C>2.5','B365>2.5'),first('B365C<2.5','B365<2.5');mo,mu=first('MaxC>2.5','Max>2.5'),first('MaxC<2.5','Max<2.5');pou=ou_p[PRIM['ou']]
     for c,z in LGN.items():
         m=te_all&(D.lg.values==c)&np.isfinite(p).all(1)
         if m.sum()<200: continue
@@ -188,13 +189,13 @@ LQ=_league_q()
 # ---- 篩選方法比較：同一批滾動回測預測，不同落注條件的命中率與回報 ----
 def _filters():
     won=np.eye(3)[y]==1;Bc=pick(D,['B365C','B365']).values;Bo_=pick(D,['B365']).values;Ao=pick(D,['Avg']).values
-    pB=ml_p['Blend'];pX=ml_p['XGBoost'];pF=ml_p['Features-LR'];T=te_all[:,None]&np.isfinite(pB);out=[]
+    pB=ml_p[PRIM['ml']];pX=ml_p['XGBoost'];pF=ml_p['Features-LR'];T=te_all[:,None]&np.isfinite(pB);out=[]
     def add(sel,o,name,note=''):
         ok=sel&np.isfinite(o)&(o>1);n=int(ok.sum())
         if not n: return
         pnl=np.where(won[ok],o[ok]-1,-1.);ss=np.broadcast_to(sidx[:,None],ok.shape)[ok]
         bys=[float(pnl[ss==q].mean()) for q in sorted(set(ss))]
-        out.append(dict(name=name,note=note,n=n,hit=float(won[ok].mean()),odds=float(np.mean(o[ok])),roi=float(pnl.mean()),se=float(pnl.std()/np.sqrt(n)),pos=sum(v>0 for v in bys),ns=len(bys)))
+        out.append(dict(name=name,note=note,n=n,hit=float(won[ok].mean()),odds=float(np.mean(o[ok])),roi=float(pnl.mean()),se=float(pnl.std()/np.sqrt(n)),pos=sum(v>0 for v in bys),ns=len(bys),by={q:[float(pnl[ss==q].sum()),int((ss==q).sum())] for q in sorted(set(ss))}))
     add(T&(pB>=.5)&(pB*Bc>1),Bc,'現行「優質賽事」：勝率≥50% 且 EV>0')
     add(T&(pB*Bc>1),Bc,'只要 EV>0（不限勝率）')
     add(T&(pB>=.5)&(pB*Bc>1.02),Bc,'勝率≥50% 且 EV>2%')
@@ -215,6 +216,22 @@ def _filters():
     add(TO&(pO*Bo_>1.03),Bo_,'開盤價：EV>3%（不限勝率）','賽前兩三日賠率一開出就落注')
     return out
 FILT=_filters()
+# ---- 規則自動揀：每季只用之前季度的成績（向 -3% 收縮）揀最好的一條，再看下一季實際表現 ----
+def _rule_wf():
+    rows=[]
+    for t,q in enumerate(seasons[2:],2):
+        prev=seasons[:t];best=None
+        for r in FILT:
+            S_=sum(r['by'].get(p,[0,0])[0] for p in prev);N_=sum(r['by'].get(p,[0,0])[1] for p in prev);sc=(S_-.03*300)/(N_+300)
+            if N_>=100 and (best is None or sc>best[0]): best=(sc,r)
+        if not best: continue
+        cur=best[1]['by'].get(q,[0,0]);rows.append(dict(season='20'+q[:2]+'-'+q[2:],rule=best[1]['name'],score=round(best[0],4),n=cur[1],roi=cur[0]/cur[1] if cur[1] else None))
+    tot=sum(r['n'] for r in rows);pnl=sum((r['roi'] or 0)*r['n'] for r in rows)
+    S_={r['name']:(sum(v[0] for v in r['by'].values())-.03*300)/(sum(v[1] for v in r['by'].values())+300) for r in FILT if r['n']>=100}
+    now=max(S_,key=S_.get) if S_ else None
+    return dict(wf=rows,n=tot,roi=pnl/tot if tot else None,now=now,now_score=round(S_[now],4) if now else None)
+RULE_WF=_rule_wf();print('rule wf',RULE_WF)
+for r in FILT: r.pop('by',None)
 for r in FILT: print('filter',r['name'],r['n'],round(r['hit'],3),round(r['roi'],4),'±',round(r['se'],3),f"{r['pos']}/{r['ns']}")
 for r in LQ: print('league',r['lg'],r['tier'],r['n'],'edge',round(r['edge'],4),'vig',round(r['vig'],3),'1x2',r['bets'],r['roi'] and round(r['roi'],3),r['roi_max'] and round(r['roi_max'],3),'ou',r['ou_bets'],r['ou_roi'] and round(r['ou_roi'],3),'all',r['all_bets'],round(r['all_roi'],3),'score',round(r['score'],4))
 for r in SHOP: print('shop',r['mkt'],r['rule'],{k:(round(v,4) if isinstance(v,float) else v) for k,v in r.items() if k not in('mkt','rule')})
@@ -301,6 +318,20 @@ NBT={'ml':[],'spread':[],'total':[]}
 oneG=lambda p:(p>.5)
 Yml=(MAR>0).astype(int);sel_=m_ev
 cand={'Market':mkH,'Elo (raw)':Pf['Elo (raw)'],'Elo-LR':Pf['Elo-LR'],'Features-LR':Pf['Features-LR'],'XGBoost':Pf['XGBoost'],'Margin-Ridge':snorm.cdf((muM['Avg']+.5)/sdv(sdM)) if False else snorm.cdf(muM['Ridge']/sdv(sdM)),'Blend':bP}
+cand['LightGBM']=Pf['LightGBM']
+# NBA 勝負自動加權（逐季 walk-forward）
+CN=['Market','Elo-LR','Features-LR','XGBoost','LightGBM','Margin-Ridge','Blend'];okN=sel_.copy()
+for k in CN: okN&=np.isfinite(cand[k])
+ptN=lambda m:np.c_[[np.where(Yml[m]==1,cand[k][m],1-cand[k][m]) for k in CN]].T
+autoN=np.full(len(NP),np.nan);WH_n=[]
+for t,s_ in enumerate(ev_s):
+    te=okN&(sn==s_);prv=okN&np.isin(sn,ev_s[:t])
+    w=fitw(ptN(prv)) if prv.sum()>500 else np.ones(len(CN))/len(CN)
+    WH_n.append(dict(season=f'{s_-1}-{str(s_)[2:]}',w={k:round(float(v),3) for k,v in zip(CN,w)}));autoN[te]=sum(wk*cand[k][te] for k,wk in zip(CN,w))
+WF_n={k:round(float(v),4) for k,v in zip(CN,fitw(ptN(okN)))};cand['Auto']=autoN
+l2n=okN&np.isin(sn,ev_s[-2:])&np.isfinite(autoN);CMPn={k:_ll_bin(cand[k][l2n],Yml[l2n]) for k in ('Market','Blend','Auto')}
+NPRIM='Auto' if CMPn['Auto']<CMPn['Blend']-1e-4 else 'Blend';print('nba auto',CMPn,NPRIM,WF_n)
+LEARN['nba']=dict(ml=dict(final=WF_n,hist=WH_n));LEARN['compare_nba']=CMPn;LEARN['primary_nba']=NPRIM
 for k,p in cand.items():
     m=sel_&~np.isnan(p);pp=p[m];r=dict(model=k,n=int(m.sum()),acc=float(np.mean((pp>.5)==Yml[m])),logloss=float(lln(pp,Yml[m])))
     if k!='Market':
@@ -328,7 +359,8 @@ for k,mu,sdd in [('Market',mkTot,None),('Ridge',muT['Ridge'],sdT),('XGBoost',muT
 for mk_,rows in NBT.items():
     print('NBA',mk_)
     for r in rows: print(r['model'],r['n'],{k:round(v,4) for k,v in r.items() if k in('acc','logloss','mae')},[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']])
-BT=dict(football=FBT,nba=NBT,shop=SHOP,leagues=LQ,leagues_wf=LQ_WF,filters=FILT)
+LEARN['rules']=RULE_WF
+BT=dict(football=FBT,nba=NBT,shop=SHOP,leagues=LQ,leagues_wf=LQ_WF,filters=FILT,learn=LEARN)
 import pickle
 # ---- final NBA models
 fA,fB,fC,fD=fitreg(np.ones(len(NP),bool))
@@ -355,11 +387,11 @@ def _bt_rows():
         R['m'].append(m);R['s'].append(s_);R['se'].append(SE.index(D.season.values[i]));R['lg'].append(LG.index(D.lg.values[i]))
         R['ps'].append(ps);R['pm'].append(pm);R['o'].append(o);R['pnl'].append(pnl);R['ln'].append(ln);R['mi'].append(mid.get(i,-1))
     for i in te:
-        for k in range(3): add(i,0,k,ml_p['Blend'][i,k],mk[i,k],Bo3[i,k],(Bo3[i,k]-1) if y[i]==k else -1.)
+        for k in range(3): add(i,0,k,ml_p[PRIM['ml']][i,k],mk[i,k],Bo3[i,k],(Bo3[i,k]-1) if y[i]==k else -1.)
         if okOU[i]:
-            p=ou_p['Blend'][i];add(i,2,0,p,mOU[i],ovB[i],(ovB[i]-1) if yOU[i]==1 else -1.,2.5);add(i,2,1,1-p,1-mOU[i],unB[i],(unB[i]-1) if yOU[i]==0 else -1.,2.5)
+            p=ou_p[PRIM['ou']][i];add(i,2,0,p,mOU[i],ovB[i],(ovB[i]-1) if yOU[i]==1 else -1.,2.5);add(i,2,1,1-p,1-mOU[i],unB[i],(unB[i]-1) if yOU[i]==0 else -1.,2.5)
         if okAH[i]:
-            c=ah_c['Blend'][i];add(i,1,0,c,mAH[i],ahHB[i],profH[i],ahL[i]);add(i,1,1,1-c,1-mAH[i],ahAB[i],profA[i],-ahL[i])
+            c=ah_c[PRIM['ah']][i];add(i,1,0,c,mAH[i],ahHB[i],profH[i],ahL[i]);add(i,1,1,1-c,1-mAH[i],ahAB[i],profA[i],-ahL[i])
     def flags(R):
         n=len(R['m']);t=[0]*n;f=[0]*n;i=0
         while i<n:
@@ -381,7 +413,7 @@ def _bt_rows():
     h=AR['hline'];L=AR['total']
     pwS,ppS,plS=cover(bM,sdv(sdBM),-np.nan_to_num(h));pwT,ppT,plT=cover(bT,sdv(sdBT),np.nan_to_num(L))
     for i in idx:
-        p=bP[i]
+        p=cand[NPRIM][i]
         if np.isfinite(p): addn(i,0,0,p,mkH[i],AR['hml'][i],(AR['hml'][i]-1) if Yml[i]==1 else -1.);addn(i,0,2,1-p,1-mkH[i],AR['aml'][i],(AR['aml'][i]-1) if Yml[i]==0 else -1.)
         if np.isfinite(bM[i]):
             d=MAR[i]+h[i];c=pwS[i]/max(pwS[i]+plS[i],1e-9);mm=(1/AR['hsp'][i])/(1/AR['hsp'][i]+1/AR['asp'][i])

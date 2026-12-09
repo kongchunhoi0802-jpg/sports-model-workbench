@@ -173,33 +173,48 @@ for f in fxo:
     pbl=devig(*pin) if pin else pmk
     if pbl[0] is not None:
         bl=fin_ml.predict_proba(np.array([np.r_[np.log(pbl),fv[:5]]]))[0];pr['Blend']=[float(v) for v in bl]
+    L=(o or {}).get('tl') or 2.5;hlx=o.get('hl') if o and o.get('ho') and o.get('ao') else None
+    EX=extra_live(code,f['home'],f['away'],fv,xh,xa,L,hlx);pr.update(EX['ml'])
+    if pbl[0] is not None: pr['Blend-Plus']=plus_ml(pbl,fv,EX)
+    au=pool(dict(pr,Market=pbl if pbl[0] is not None else None),WF_ml)
+    if au is not None: pr['Auto']=[float(v) for v in au]
     for i,(s,on) in enumerate([('主勝',Hn),('和',Dn),('客勝',An)]):
-        mkts.append(entry('勝負',s,None,on,pmk[i],{k:v[i] for k,v in pr.items()}))
-    L=(o or {}).get('tl') or 2.5;pw,pp_,pl_=over_probs(ptt,[L]);md={'Poisson':float(pw[0])}
+        mkts.append(entry('勝負',s,None,on,pmk[i],{k:v[i] for k,v in pr.items()},primary=PRIM['ml']))
+    pw,pp_,pl_=over_probs(ptt,[L]);md={'Poisson':float(pw[0])}
+    for k,(v,_) in EX['ou'].items(): md[k]=v
     pov=lambda a,b:(devig(a,b)[0] if a and b else None)
     if abs(L-2.5)<1e-9:
         md['Goals-LR']=float(fin_goal.predict_proba(np.log([[xh,xa]]))[0,1])
         mo=pov((o or {}).get('oo'),(o or {}).get('uo'))
         mavg=pov(*(AVG['tot'][1:])) if AVG and AVG.get('tot') else mo
         if mavg is not None: md['Blend']=float(fin_ou.predict_proba(np.array([[lg_(mavg),lg_(md['Poisson']),np.log(xh),np.log(xa)]]))[0,1])
+        if mavg is not None: md['Blend-Plus']=plus_ou(mavg,md['Poisson'],xh,xa,EX)
+        au=pool(dict(md,Market=mavg),WF_ou)
+        if au is not None and mavg is not None: md['Auto']=float(au)
     else: mo=pov((o or {}).get('oo'),(o or {}).get('uo'))
     oo,uo=(o or {}).get('oo'),(o or {}).get('uo');pp0=float(pp_[0])
-    mkts.append(entry('大小','大',L,oo,mo,md,pp0));mkts.append(entry('大小','小',L,uo,None if mo is None else 1-mo,{k:1-v-pp0 for k,v in md.items()},pp0))
+    mkts.append(entry('大小','大',L,oo,mo,md,pp0,primary=PRIM['ou']));mkts.append(entry('大小','小',L,uo,None if mo is None else 1-mo,{k:1-v-pp0 for k,v in md.items()},pp0,primary=PRIM['ou']))
     if o and o.get('hl') is not None and o.get('ho') and o.get('ao'):
         h=o['hl'];awh,app,alh=ah_probs(pdf,[h]);cP=float(awh[0]/max(awh[0]+alh[0],1e-9));mH=pov(o['ho'],o['ao'])
         cB=float(fin_ah.predict_proba(np.array([[lg_(mH),lg_(cP)]]))[0,1]);ppu=float(app[0])
         mh={'Poisson':float(awh[0]),'Blend':cB*(1-ppu)};ma={'Poisson':float(alh[0]),'Blend':(1-cB)*(1-ppu)}
-        mkts.append(entry('讓球','主',h,o['ho'],mH,mh,ppu));mkts.append(entry('讓球','客',-h,o['ao'],1-mH,ma,ppu))
-    recF.append(dict(sport='football',utc=f['utc'],lg=f['lg'],home=f['home'],away=f['away'],xg=[round(float(xh),2),round(float(xa),2)],src=(o or {}).get('prov') or ('DraftKings' if o else None),mkts=mkts))
+        cv={'Market':mH,'Blend':cB,'Poisson':cP}
+        if mH is not None: cv['Blend-Plus']=c2=plus_ah(mH,cP,EX);mh['Blend-Plus']=c2*(1-ppu);ma['Blend-Plus']=(1-c2)*(1-ppu)
+        for k,(w_,p_,l_) in EX['ah'].items(): mh[k]=w_;ma[k]=l_;cv[k]=w_/max(w_+l_,1e-9)
+        au=pool(cv,WF_ah)
+        if au is not None and mH is not None: mh['Auto']=float(au)*(1-ppu);ma['Auto']=(1-float(au))*(1-ppu)
+        mkts.append(entry('讓球','主',h,o['ho'],mH,mh,ppu,primary=PRIM['ah']));mkts.append(entry('讓球','客',-h,o['ao'],1-mH,ma,ppu,primary=PRIM['ah']))
+    J=EX['dc'];top=sorted(((float(J[i,j]),i,j) for i in range(6) for j in range(6)),reverse=True)[:4];p3p=float(sum(J[i,j] for i in range(GX) for j in range(GX) if i+j>=3))
+    recF.append(dict(sport='football',utc=f['utc'],lg=f['lg'],home=f['home'],away=f['away'],xg=[round(float(xh),2),round(float(xa),2)],sc=dict(top=[[i,j,round(p,4)] for p,i,j in top],o3=round(p3p,4)),src=(o or {}).get('prov') or ('DraftKings' if o else None),mkts=mkts))
     attach_books(recF[-1],[espn_row(o,(o or {}).get('prov'))]+BK+OAPI.get((f['lg'],f['home'],f['away']),[]))
 # ---------- 優質賽事：聯賽回測評級 + 本場有「融合勝率≥50% 且 EV>0」的選項 ----------
 LQd={r['lg']:r for r in LQ}
 for rec in recF:
-    q=LQd.get(rec['lg']);c=[x for x in rec['mkts'] if x['m'] in('勝負','大小') and x.get('o') and x.get('pb')=='Blend' and x['ps']>=.5 and x.get('ev',-1)>0]
+    q=LQd.get(rec['lg']);c=[x for x in rec['mkts'] if x['m'] in('勝負','大小') and x.get('o') and x.get('pb') in ('Blend','Auto','Blend-Plus') and x['ps']>=.5 and x.get('ev',-1)>0]
     b=max(c,key=lambda x:x['ev']) if c else None
     rec['q']=dict(tier=q['tier'] if q else '一般',pick=dict(m=b['m'],s=b['s'],line=b.get('line'),ps=b['ps'],ev=b['ev'],o=b['o']) if b else None)
     rec['q']['good']=bool(b);rec['q']['strict']=bool(b) and rec['q']['tier']=='優質'
-    d=[x for x in rec['mkts'] if x['m']=='勝負' and x.get('o') and x['o']>=2.5 and x.get('pb')=='Blend' and x.get('ev',-1)>0]
+    d=[x for x in rec['mkts'] if x['m']=='勝負' and x.get('o') and x['o']>=2.5 and x.get('pb') in ('Blend','Auto','Blend-Plus') and x.get('ev',-1)>0]
     d=max(d,key=lambda x:x['ev']) if d else None
     rec['q']['dog']=dict(m=d['m'],s=d['s'],line=d.get('line'),ps=d['ps'],ev=d['ev'],o=d['o']) if d else None
 print('優質賽事',sum(r['q']['good'] for r in recF),'其中優質聯賽',sum(r['q']['strict'] for r in recF),'冷門值博',sum(bool(r['q']['dog']) for r in recF))
@@ -220,7 +235,9 @@ for f in nfx:
     pr=dict(f['probs']);pr['Margin-Ridge']=float(snorm.cdf(mR/sd_fm));mkts=[]
     pmk=devig(o['h'],o['a'])[0] if o and o['h'] and o['a'] else None
     if pmk is not None: pr['Blend']=float(lpF.predict_proba(np.array([[lg_(pmk),lg_(np.clip(pr['Features-LR'],.01,.99))]]))[0,1])
-    mkts.append(entry('勝負','主勝',None,o and o['h'],pmk,pr));mkts.append(entry('勝負','客勝',None,o and o['a'],None if pmk is None else 1-pmk,{k:1-v for k,v in pr.items()}))
+    au=pool(dict(pr,Market=pmk),WF_n) if pmk is not None else None
+    if au is not None: pr['Auto']=float(au)
+    mkts.append(entry('勝負','主勝',None,o and o['h'],pmk,pr,primary=NPRIM));mkts.append(entry('勝負','客勝',None,o and o['a'],None if pmk is None else 1-pmk,{k:1-v for k,v in pr.items()},primary=NPRIM))
     mus={'Ridge':mR,'XGBoost':float(fB.predict(g)[0]),'Avg':mM};sdd=sd_fm
     if o and o['hl'] is not None:
         hl=o['hl'];ms={k:float(cover(np.array([v]),sd_fm,-hl)[0][0]) for k,v in mus.items()};pp0=float(cover(np.array([mM]),sd_fm,-hl)[1][0])

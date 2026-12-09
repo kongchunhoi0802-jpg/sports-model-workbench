@@ -29,7 +29,7 @@ for sp in('football','nba'):
     for m in M[sp]:
         t=ts(m['utc'])
         if not(now<t<=now+dt.timedelta(hours=72)): continue
-        rs=[r for r in m['mkts'] if r.get('o') and r['o']>=1.25 and r.get('pb')=='Blend']
+        rs=[r for r in m['mkts'] if r.get('o') and r['o']>=1.25 and r.get('pb') in ('Blend','Auto','Blend-Plus')]
         if rs: r=max(rs,key=lambda r:r['ps']);pool.append((r['ps'],m['home'],m['away'],r['m'],r['s']))
 pool.sort(reverse=True)
 if len(pool)>=2: cands.append(('模型','穩健 2 串',[legrow(*x[1:]) for x in pool[:2]]))
@@ -38,7 +38,7 @@ for sp in('football','nba'):
     for m in M[sp]:
         t=ts(m['utc'])
         if not(now<t<=now+dt.timedelta(hours=72)): continue
-        rs=[r for r in m['mkts'] if r['m']=='勝負' and r.get('o') and r['o']>=2.5 and r.get('pb')=='Blend' and (r.get('ev') or -1)>0]
+        rs=[r for r in m['mkts'] if r['m']=='勝負' and r.get('o') and r['o']>=2.5 and r.get('pb') in ('Blend','Auto','Blend-Plus') and (r.get('ev') or -1)>0]
         if rs: r=max(rs,key=lambda r:r['ev']);dp.append((r['ev'],m['home'],m['away'],r['m'],r['s']))
 dp.sort(reverse=True)
 if len(dp)>=2: cands.append(('模型','冷門 2 串',[legrow(*x[1:]) for x in dp[:2]]))
