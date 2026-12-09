@@ -252,5 +252,6 @@ table.bk input.hkin{width:58px;padding:3px 4px;font:inherit;background:transpare
 .qchip.q-mid{color:var(--muted)}
 .qline{font-size:13px;margin:6px 0;padding:6px 10px;border-radius:6px;background:var(--surface2);border-left:3px solid var(--border)}
 .qline.good{border-left-color:#3ecf8e}
-#lq-box summary{cursor:pointer}
+#lq-box summary,#flt-box summary{cursor:pointer}
 #lq-body table+table,#lq-body .table-wrap+.table-wrap{margin-top:14px}
+#flt-body td:first-child{min-width:10em}

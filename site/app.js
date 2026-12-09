@@ -314,7 +314,7 @@ function renderRec(){
   const sp=RS.sport,L=(sp==='nba'?DATA.markets.nba:DATA.markets.football);
   $('#rec-sum').innerHTML=recSummary(sp);$('#rec-lg-wrap').style.display=sp==='football'?'':'none';
   const now=Date.now();
-  fillLg();$('#rec-q-wrap').style.display=sp==='football'?'':'none';$('#lq-box').style.display=sp==='football'?'':'none';renderLQ();
+  fillLg();$('#rec-q-wrap').style.display=sp==='football'?'':'none';$('#lq-box').style.display=sp==='football'?'':'none';renderLQ();renderFLT();$('#flt-box').style.display=sp==='football'?'':'none';
   let items=L.filter(m=>hk(m.utc).getTime()>now-3*3600e3&&(sp!=='football'||!RS.lg||RS.lg==='全部'||m.lg===RS.lg)&&(sp!=='football'||qOk(m))).map(m=>{m.sport=sp;tagsFor(m,m.mkts);return m;}).sort((a,b)=>a.utc.localeCompare(b.utc));
   const wantM=RS.mkt;
   if(RS.view==='rank'){
@@ -634,6 +634,10 @@ function lqWF(){const W=(DATA.markets.backtest||{}).leagues_wf;if(!W||!W.length)
   const tg=W.reduce((a,w)=>a+w.n_good,0),tr=W.reduce((a,w)=>a+w.n_rest,0),rg=W.reduce((a,w)=>a+(w.roi_good||0)*w.n_good,0)/Math.max(tg,1),rr=W.reduce((a,w)=>a+(w.roi_rest||0)*w.n_rest,0)/Math.max(tr,1);
   return `<div class="honest"><b>老實說：</b>「揀聯賽」本身未證明有用。每季只用之前季度的結果評級，再看下一季：優質聯賽合共 ${tg} 注回報 ${pc(rg)}，其他聯賽 ${tr} 注回報 ${pc(rr)}。所以聯賽評級只作參考，「只看優質賽事」主要靠單場規則。</div>
   <div class="table-wrap"><table class="bk"><thead><tr><th>測試季度</th><th>當時評為優質（只用之前季度）</th><th>優質聯賽 注數 / 回報</th><th>其他聯賽 注數 / 回報</th><th>全部 回報</th></tr></thead><tbody>${W.map(w=>`<tr><td>${w.season}</td><td>${w.good.map(esc).join('、')||'—'}</td><td class="mono">${w.n_good} / ${pc(w.roi_good)}</td><td class="mono">${w.n_rest} / ${pc(w.roi_rest)}</td><td class="mono">${pc(w.roi_all)}</td></tr>`).join('')}</tbody></table></div><h4 style="margin:14px 0 6px">各聯賽評級（用全部已完成季度）</h4>`;}
+function renderFLT(){const el=$('#flt-body');const F=(DATA.markets.backtest||{}).filters;if(!el||!F)return;const pc=x=>{const v=(x*100).toFixed(1);return v==='-0.0'||v==='0.0'?'0.0%':(x>0?'+':'')+v+'%';};
+  el.innerHTML=`<p class="hint small">17 個聯賽主客和，2021-22 季起滾動回測（只用賽前資料），每注 1 單位，Bet365 價結算。「誤差」= 一個標準誤，回報要明顯大過兩倍誤差才算有證據；「賺錢季度」= 幾多季回報是正數。</p>
+  <div class="honest"><b>重點：</b>勝率越高，命中率越高，但賠率越低，回報不會因此變好。例如勝率≥70% 全買，命中率接近八成，但回報仍然約打和。目前沒有一種篩選的回報大過兩倍誤差，即是未有可靠證據。相對最有希望的是「開盤價」：賠率一開出就落注，因為開盤價未被大量資金修正。</div>
+  <div class="table-wrap"><table class="bk"><thead><tr><th>篩選方法</th><th>注數</th><th>命中率</th><th>平均賠率</th><th>回報</th><th>誤差</th><th>賺錢季度</th></tr></thead><tbody>${F.map(r=>`<tr><td>${esc(r.name)}${r.note?'<div class="small mut">'+esc(r.note)+'</div>':''}</td><td class="mono">${r.n}</td><td class="mono">${(r.hit*100).toFixed(1)}%</td><td class="mono">${r.odds.toFixed(2)}</td><td class="mono ${r.roi>=0?'pos':'neg'}">${pc(r.roi)}</td><td class="mono">±${(r.se*100).toFixed(1)}%</td><td class="mono">${r.pos}/${r.ns}</td></tr>`).join('')}</tbody></table></div>`;}
 function renderLQ(){const el=$('#lq-body');const B=(DATA.markets.backtest||{}).leagues;if(!el||!B)return;
   const pc=x=>x==null?'—':(x>=0?'+':'')+(x*100).toFixed(1)+'%';
   el.innerHTML=`<p class="hint small"><b>優質賽事</b> = 本場有「融合模型勝率 ≥ 50% 而且期望值 &gt; 0」的主客和或大小 2.5 選項。下表用同一規則、Bet365 收盤價、只用賽前資料按聯賽滾動回測（2021-22 季起）。「評分」把樣本少的聯賽向 -3% 拉近，避免偶然好運被當成優勢；評分 ≥ 0 而且模型準確度不差於莊家 = 優質聯賽，評分 &lt; -2.5% = 避開。</p>${lqWF()}

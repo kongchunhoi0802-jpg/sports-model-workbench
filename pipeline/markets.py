@@ -185,6 +185,34 @@ def _league_q():
         r['tier']='優質' if (r['score']>=0 and r['edge']>=0) else ('避開' if (r['score']<-.025 or r['edge']<-.003) else '一般')
     return sorted(out,key=lambda r:-r['score'])
 LQ=_league_q()
+# ---- 篩選方法比較：同一批滾動回測預測，不同落注條件的命中率與回報 ----
+def _filters():
+    won=np.eye(3)[y]==1;Bc=pick(D,['B365C','B365']).values;Bo_=pick(D,['B365']).values;Ao=pick(D,['Avg']).values
+    pB=ml_p['Blend'];pX=ml_p['XGBoost'];pF=ml_p['Features-LR'];T=te_all[:,None]&np.isfinite(pB);out=[]
+    def add(sel,o,name,note=''):
+        ok=sel&np.isfinite(o)&(o>1);n=int(ok.sum())
+        if not n: return
+        pnl=np.where(won[ok],o[ok]-1,-1.);ss=np.broadcast_to(sidx[:,None],ok.shape)[ok]
+        bys=[float(pnl[ss==q].mean()) for q in sorted(set(ss))]
+        out.append(dict(name=name,note=note,n=n,hit=float(won[ok].mean()),odds=float(np.mean(o[ok])),roi=float(pnl.mean()),se=float(pnl.std()/np.sqrt(n)),pos=sum(v>0 for v in bys),ns=len(bys)))
+    add(T&(pB>=.5)&(pB*Bc>1),Bc,'現行「優質賽事」：勝率≥50% 且 EV>0')
+    add(T&(pB*Bc>1),Bc,'只要 EV>0（不限勝率）')
+    add(T&(pB>=.5)&(pB*Bc>1.02),Bc,'勝率≥50% 且 EV>2%')
+    for lo,hi in ((.5,.6),(.6,.7),(.7,1.01)): add(T&(pB>=lo)&(pB<hi)&(pB*Bc>1),Bc,f'勝率 {int(lo*100)}–{min(int(hi*100),100)}% 且 EV>0')
+    for lo,hi in ((1.01,1.5),(1.5,2.0),(2.0,3.0)): add(T&(pB>=.5)&(pB*Bc>1)&(Bc>=lo)&(Bc<hi),Bc,f'勝率≥50%、EV>0、賠率 {lo:g}–{hi:g}')
+    add(T&(pB>=.5)&(pB*Bc>1)&(pX*Bc>1)&(pF*Bc>1),Bc,'融合＋XGBoost＋特徵LR 三個都 EV>0')
+    add(T&(pB>=.7),Bc,'勝率≥70% 全買（追求命中率）')
+    # 開盤價：用開盤平均價作市場輸入逐季重訓，以 Bet365 開盤價結算
+    i=1/Ao;mko=i/i.sum(1,keepdims=True);okO=np.isfinite(mko).all(1);pO=np.full_like(pB,np.nan)
+    XO=np.hstack([np.log(np.where(okO[:,None],mko,1/3)),X[:,:5]])
+    for q in seasons:
+        te=(sidx==q)&okO;tr=(sidx<q)&okO;pO[te]=mkp().fit(XO[tr],y[tr]).predict_proba(XO[te])
+    TO=te_all[:,None]&np.isfinite(pO)
+    add(TO&(pO>=.5)&(pO*Bo_>1),Bo_,'開盤價：勝率≥50% 且 EV>0','賽前兩三日賠率一開出就落注')
+    add(TO&(pO*Bo_>1.03),Bo_,'開盤價：EV>3%（不限勝率）','賽前兩三日賠率一開出就落注')
+    return out
+FILT=_filters()
+for r in FILT: print('filter',r['name'],r['n'],round(r['hit'],3),round(r['roi'],4),'±',round(r['se'],3),f"{r['pos']}/{r['ns']}")
 for r in LQ: print('league',r['lg'],r['tier'],r['n'],'edge',round(r['edge'],4),'vig',round(r['vig'],3),'1x2',r['bets'],r['roi'] and round(r['roi'],3),r['roi_max'] and round(r['roi_max'],3),'ou',r['ou_bets'],r['ou_roi'] and round(r['ou_roi'],3),'all',r['all_bets'],round(r['all_roi'],3),'score',round(r['score'],4))
 for r in SHOP: print('shop',r['mkt'],r['rule'],{k:(round(v,4) if isinstance(v,float) else v) for k,v in r.items() if k not in('mkt','rule')})
 print('football ml');[print(r['model'],round(r['acc'],4),round(r['logloss'],4),[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']]) for r in FBT['ml']]
@@ -297,7 +325,7 @@ for k,mu,sdd in [('Market',mkTot,None),('Ridge',muT['Ridge'],sdT),('XGBoost',muT
 for mk_,rows in NBT.items():
     print('NBA',mk_)
     for r in rows: print(r['model'],r['n'],{k:round(v,4) for k,v in r.items() if k in('acc','logloss','mae')},[(b['th'],b['bets'],round(b['hit'],3),round(b['roi'],3)) for b in r['bets']])
-BT=dict(football=FBT,nba=NBT,shop=SHOP,leagues=LQ,leagues_wf=LQ_WF)
+BT=dict(football=FBT,nba=NBT,shop=SHOP,leagues=LQ,leagues_wf=LQ_WF,filters=FILT)
 import pickle
 # ---- final NBA models
 fA,fB,fC,fD=fitreg(np.ones(len(NP),bool))
