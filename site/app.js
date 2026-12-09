@@ -51,6 +51,7 @@ function setTab(t){
   if(t==='lab')renderLab();
   if(t==='about')renderShop();
   if(t==='pick')renderPick();
+  if(t==='ai')renderAI();
   window.scrollTo(0,0);
 }
 function setSport(sp){
@@ -821,6 +822,30 @@ function pkPoints(x){const {m,main:r}=x,nba=m.sport==='nba',P=[];
 function pkScoreTxt(m){if(m.sport==='nba'){const h=(m.pred.total+m.pred.margin)/2,a=m.pred.total-h;return `約 ${Math.round(h)}-${Math.round(a)}`;}if(m.sc&&m.sc.top)return m.sc.top.map(z=>z[0]+'-'+z[1]).join(' / ')+`（3 球或以上 ${Math.round(m.sc.o3*100)}%）`;if(!m.xg)return '—';const o=pkOU(m,{s:'大',line:2.5});return pkScores(m.xg).map(z=>z[0]).join(' / ')+`（3 球或以上 ${Math.round(o*100)}%）`;}
 const pkCC=c=>c==='中高'?'c-hi':c==='中等'?'c-mid':'c-lo';
 function pkTime(m){const d=hk(m.utc);return `${hkDay(d)} ${hkTime(d)}`;}
+const AIS={f:'all'};
+function aiAgree(m,v){const a=m.ai;if(!a||!v.x||v.k!=='go')return false;const r=v.x.main;const sd=x=>x.includes('主')?'h':x.includes('客')?'a':x;const hv=x=>x==='勝負'||x==='讓球';return (a.lean||[]).some(l=>(l.m===r.m&&l.s===r.s)||(hv(l.m)&&hv(r.m)&&sd(l.s)===sd(r.s)&&sd(l.s).length===1));}
+function aiLeanTxt(m){const a=m.ai;if(!a||!(a.lean||[]).length)return '冇明確傾向';
+  return a.lean.map(l=>{const r=aiRow(m,l);return `${l.m} ${recLabel(m,r||{m:l.m,s:l.s,line:a.ou&&a.ou.line})}（信心${l.conf}）`;}).join('、');}
+function renderAI(){const el=$('#ai-list');if(!el||!DATA||!DATA.markets)return;
+  const T=(DATA.track||{}).arena||[];
+  $('#ai-rec').innerHTML=T.length?`<div class="pk-safe"><h3>AI 過往戰績</h3>${T.map(a=>`<div class="ps-row"><div><b>${esc(a.name)}</b><span>已完場 ${a.n} 場${a.n<30?'（樣本太少，未有參考價值）':''}</span></div><div class="ps-bet"><span>傾向命中 ${a.hit!=null?fmtP(a.hit):'—'}</span><span class="small mut">跟住落 ${a.ln} 注，回報 ${a.lroi!=null?((a.lroi>0?'+':'')+(a.lroi*100).toFixed(1)+'%'):'—'}</span></div></div>`).join('')}<p class="small mut">要累積到 100 場以上先知 AI 係咪真係幫到手。未夠數之前，唔好單靠 AI 落重注。</p></div>`:'';
+  const now=Date.now();let L=[];
+  ['football','nba'].forEach(sp=>(DATA.markets[sp]||[]).forEach(m=>{if(!m.ai)return;if(+hk(m.utc)<now-2*3600e3)return;m.sport=sp;L.push({m,v:fxVerdict(m,sp)});}));
+  L.sort((a,b)=>hk(a.m.utc)-hk(b.m.utc));
+  if(AIS.f==='agree')L=L.filter(x=>aiAgree(x.m,x.v));
+  if(AIS.f==='dog')L=L.filter(x=>x.m.ai.dog&&x.m.ai.dog.view==='值博');
+  if(!L.length){el.innerHTML=`<div class="empty">${AIS.f==='all'?'暫時未有 AI 分析（未來 12 小時入面有賠率嘅場次會自動分析）。':'暫時冇符合嘅場次。'}</div>`;return;}
+  el.innerHTML=L.map(({m,v})=>{const a=m.ai,ag=aiAgree(m,v),d=a.dog;
+    const badge=ag?'<span class="tg ok">AI 同模型都建議</span>':v.k==='go'?'<span class="tg mut">只係模型建議</span>':(a.lean||[]).length?'<span class="tg mut">只係 AI 有傾向</span>':'';
+    return `<article class="aic-card">
+      <header><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b><span class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</span></header>
+      <div class="aic-row"><small>AI 睇</small><b>${esc(aiLeanTxt(m))}</b></div>
+      <div class="aic-row"><small>模型</small><b class="fvk ${v.k}">${esc(v.t)}</b></div>
+      ${d?`<div class="aic-row"><small>冷門</small><span>${esc(d.s)}：<b class="${d.view==='值博'?'pos':d.view==='不值博'?'neg':'mut'}">${esc(d.view)}</b></span></div>`:''}
+      <div>${badge}</div>
+      <p class="aic-sum">${esc(a.summary||'')}</p>
+      <details class="fold"><summary>詳細（風險、來源、其他 AI 意見）</summary>${aiBlock(m)}</details>
+    </article>`;}).join('');}
 function pkFold(h){if(!h)return '';const n=(h.match(/class="ps-row"/g)||[]).length;
   h=h.replace('<div class="pk-safe"><h3>','<details class="pk-safe fold"><summary><h3>').replace('</h3>',`${n?'　'+n+' 場':'　冇'}</h3></summary>`);
   const k=h.lastIndexOf('</div>');return h.slice(0,k)+'</details>'+h.slice(k+6);}
@@ -881,6 +906,7 @@ async function init(){
   $('#lg-sel').addEventListener('change',e=>{S.lg=e.target.value;renderFixtures()});
   $('#sort-sel').addEventListener('change',e=>{S.sort=e.target.value;renderFixtures()});
   $('#fx-show').addEventListener('change',e=>{S.show=e.target.value;renderFixtures()});
+  $$('#ai-seg button').forEach(b=>b.addEventListener('click',()=>{AIS.f=b.dataset.f;$$('#ai-seg button').forEach(y=>y.classList.toggle('on',y===b));renderAI();}));
   $('#b-date').value=hkDate(new Date());
   $('#bet-form').addEventListener('submit',async e=>{
     e.preventDefault();
