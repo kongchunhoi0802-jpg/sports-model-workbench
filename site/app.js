@@ -46,6 +46,7 @@ function setTab(t){
   if(t==='board')renderBoard();
   if(t==='lab')renderLab();
   if(t==='about')renderShop();
+  if(t==='pick')renderPick();
   window.scrollTo(0,0);
 }
 function setSport(sp){
@@ -657,6 +658,89 @@ function recOk(m,r){
 }
 
 /* ---------- Init ---------- */
+/* ---------- 今日精選：每日投注指南 ---------- */
+const PK={win:24,n:6,bank:1500,mode:'kelly',sp:'all'};
+function pkPois(l,k){let p=Math.exp(-l);for(let i=1;i<=k;i++)p*=l/i;return p;}
+function pkScores(xg){const L=[];for(let h=0;h<=5;h++)for(let a=0;a<=5;a++)L.push([h+'-'+a,pkPois(xg[0],h)*pkPois(xg[1],a)]);return L.sort((x,y)=>y[1]-x[1]).slice(0,4);}
+function pkConf(r){if(r.ev>=0.03&&r.ag>=Math.ceil(r.n/2))return '中高';if(r.ev>0)return '中等';if(r.ev>-0.02)return '偏低';return '低';}
+function pkStyle(m,r){const nba=m.sport==='nba';if(r.m==='勝負')return nba?'獨贏':'普通勝負';if(r.m==='讓球')return nba?'讓分較佳':'亞洲較佳';
+  if(nba)return r.s==='大'?'高得分':'低得分';const t=m.xg?m.xg[0]+m.xg[1]:2.6;return r.s==='大'?(t>=3?'入球多':'大球'):(t<2.4?'低節奏':'小球');}
+function pkKelly(r){const b=r.o-1,q=1-r.ps-(r.pp||0);const f=(r.ps*b-q)/b;return Math.max(0,f);}
+function pkBuild(){
+  if(!DATA||!DATA.markets)return [];const now=Date.now(),end=now+PK.win*3600e3;const out=[];
+  ['football','nba'].forEach(sp=>{if(PK.sp!=='all'&&PK.sp!==sp)return;(DATA.markets[sp]||[]).forEach(m=>{const t=+hk(m.utc);if(!(t>now&&t<=end))return;
+    const c=m.mkts.filter(r=>r.o&&r.pb==='Blend'&&r.ev!=null);if(!c.length)return;
+    const main=c.filter(r=>r.ps>=0.5).sort((a,b)=>b.ev-a.ev)[0];if(!main)return;
+    const alt=c.filter(r=>r.m!==main.m).sort((a,b)=>b.ev-a.ev)[0]||c.filter(r=>r!==main).sort((a,b)=>b.ev-a.ev)[0];
+    const avoid=c.filter(r=>r!==main&&r!==alt).sort((a,b)=>a.ev-b.ev)[0];
+    out.push({m,main,alt,avoid,conf:pkConf(main)});});});
+  out.sort((a,b)=>b.main.ev-a.main.ev);const L=PK.n?out.slice(0,PK.n):out;
+  // 資金分配
+  const W={'中高':1.3,'中等':1,'偏低':0,'低':0};
+  if(PK.mode==='kelly'){L.forEach(x=>{x.stake=Math.floor(PK.bank*Math.min(0.08,pkKelly(x.main)/4)/10)*10;});}
+  else{const tw=L.reduce((a,x)=>a+W[x.conf],0);L.forEach(x=>{x.stake=tw?Math.floor(PK.bank*Math.min(0.25,W[x.conf]/tw)/10)*10:0;});}
+  return L;}
+function pkLab(m,r){return recLabel(m,r);}
+function pkWhy(x){const {m,main:r}=x,nba=m.sport==='nba',d=(r.ps-(r.pm||0))*100;
+  let s=`融合模型估「${pkLab(m,r)}」勝率 ${fmtP(r.ps)}，賠率 ${r.o.toFixed(2)} 隱含 ${r.pm!=null?fmtP(r.pm):'—'}，${d>=0?'高出':'低過'}莊家 ${Math.abs(d).toFixed(1)} 個百分點，期望值 ${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%。`;
+  if(r.pp>0.02)s+=`讓球有走盤保護（走盤機率約 ${fmtP(r.pp)}）。`;
+  if(!nba&&r.m==='大小'&&m.xg&&r.line!=null){let po=0;for(let h=0;h<=10;h++)for(let a=0;a<=10;a++)if(h+a>r.line)po+=pkPois(m.xg[0],h)*pkPois(m.xg[1],a);const pp=r.s==='大'?po:1-po;
+    if(pp<0.5)s+=`注意：單看預期入球（泊松模型），「${pkLab(m,r)}」只有 ${fmtP(pp)}，方向同主推相反，融合模型主要受盤口影響。`;}
+  if(r.ev<=0)s+='期望值不是正數，代表賠率未有足夠補償，只作參考，不建議落注。';
+  else if(x.conf==='中等')s+=(r.ev>=0.03?'不過單一模型之間意見不一致，所以注碼要細。':'優勢細，所以注碼要細。');
+  return s;}
+function pkPoints(x){const {m,main:r}=x,nba=m.sport==='nba',P=[];
+  if(!nba){if(m.q&&m.q.tier)P.push(`聯賽回測評級：${m.q.tier}`);if(m.xg)P.push(`模型預期入球：${zh(m.home)} ${m.xg[0]}，${zh(m.away)} ${m.xg[1]}`);
+    const w=m.mkts.filter(z=>z.m==='勝負'&&z.o);if(w.length===3)P.push('莊家隱含（主/和/客）：'+w.map(z=>fmtP(z.pm)).join(' / ')+'；融合模型：'+w.map(z=>fmtP(z.ps)).join(' / '));}
+  else{P.push(`模型預計 ${zh(m.home)} ${m.pred.margin>0?'贏':'輸'} ${Math.abs(m.pred.margin).toFixed(1)} 分，總分約 ${m.pred.total.toFixed(1)}`);
+    if(m.avail)P.push(`傷病調整：主隊讓分變動 ${m.avail.adj>0?'+':''}${m.avail.adj.toFixed(1)} 分`);
+    if(m.inj){['home','away'].forEach(sd=>{const o=(m.inj[sd]||[]).filter(i=>i.st==='Out').map(i=>i.n).slice(0,4);if(o.length)P.push(`${zh(m[sd])} 缺陣：${o.join('、')}`);});}}
+  P.push(`單一模型看好數目：${r.ag}/${r.n}（只作參考，單一模型回測長期虧損）`);
+  if(r.ob)P.push(`最高賠率：${r.ob.toFixed(2)}（${r.bb}），期望值 ${(r.evb>0?'+':'')+(r.evb*100).toFixed(1)}%`);
+  if(m.ai&&m.ai.summary)P.push('AI：'+m.ai.summary);
+  if(m.ai&&m.ai.dog)P.push(`AI 冷門判斷（${m.ai.dog.s}）：${m.ai.dog.view}，${m.ai.dog.why}`);
+  return P;}
+function pkScoreTxt(m){if(m.sport==='nba'){const h=(m.pred.total+m.pred.margin)/2,a=m.pred.total-h;return `約 ${Math.round(h)}-${Math.round(a)}`;}return m.xg?pkScores(m.xg).map(z=>z[0]).join(' / '):'—';}
+const pkCC=c=>c==='中高'?'c-hi':c==='中等'?'c-mid':'c-lo';
+function pkTime(m){const d=hk(m.utc);return `${hkDay(d)} ${hkTime(d)}`;}
+function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;const L=pkBuild();window._PK=L;
+  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`;return;}
+  const tot=L.reduce((a,x)=>a+x.stake,0),pos=L.filter(x=>x.main.ev>0).length;
+  const rank=L.map((x,i)=>`<span>#${i+1} ${x.main.m==='大小'?esc(zh(x.m.home))+' ':''}${esc(pkLab(x.m,x.main))}</span>`).join('<i>›</i>');
+  el.innerHTML=`<div class="pk-sum"><b>今日排序</b><div class="pk-rank">${rank}</div><p class="small mut">${L.length} 場入選，其中 ${pos} 場期望值為正。排序以融合模型期望值為準，並只揀勝率 50% 或以上的選項。</p></div>
+  <div class="pk-grid">${L.map((x,i)=>{const {m,main:r,alt,avoid}=x;return `<article class="pk" data-i="${i}" tabindex="0" role="button">
+    <header><span class="pk-n">#${i+1}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>
+    <div class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</div>
+    <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span>${isDog(r)?'<span class="tg d">冷門值博</span>':''}</div>
+    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?x.stake+' / '+PK.bank:'0（不建議落注）'}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b><small class="${r.ev>0?'pos':'neg'}">EV ${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%</small></div></div>
+    <p class="pk-why">${esc(pkWhy(x))}</p>
+    <dl><dt>比分</dt><dd>${pkScoreTxt(m)}</dd>${alt?`<dt class="b">次選</dt><dd>${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</dd>`:''}${avoid?`<dt class="r">避開</dt><dd>${esc(pkLab(m,avoid))}${avoid.o>=2.5?' 高賠':''}</dd>`:''}</dl>
+  </article>`;}).join('')}</div>
+  <div class="pk-bank"><b>資金配置</b><span class="mono">${L.map(x=>x.stake).join(' / ')}，合計 ${tot} / ${PK.bank}</span><span class="small mut">期望值不是正數的場次不分配；每場最多本金 ${PK.mode==='kelly'?'8%':'25%'}，其餘留起。</span></div>
+  <p class="pk-warn">下注前確認賠率未大幅變動；賠率跌到期望值變負就不要落。模型回測未證明長期跑贏莊家，以上只是按數據排序的參考。</p>`;
+  $$('#pk-body .pk').forEach(c=>{const f=()=>pkDetail(L[+c.dataset.i],+c.dataset.i);c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter')f();});});}
+function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
+  box.innerHTML=`<div class="pkm"><button type="button" class="pkm-x" aria-label="關閉">×</button>
+   <div class="pk-n">第 ${i+1} 場</div><h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
+   <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span></div>
+   <div class="pk-main big"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">建議金額：${x.stake?x.stake+' / '+PK.bank:'0（不建議落注）'}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b></div></div>
+   <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>
+   <div class="pkm-box"><h4>重點數據</h4><ul>${pkPoints(x).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
+   ${alt?`<div class="pkm-box"><h4 class="b">次選　${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</h4><p class="small mut">融合勝率 ${fmtP(alt.ps)}，期望值 ${(alt.ev>0?'+':'')+(alt.ev*100).toFixed(1)}%。</p></div>`:''}
+   ${avoid?`<div class="pkm-box"><h4 class="r">避開　${esc(pkLab(m,avoid))}${avoid.o>=2.5?' 高賠':''}</h4><p class="small mut">融合勝率 ${fmtP(avoid.ps)}，期望值 ${(avoid.ev*100).toFixed(1)}%，是本場最差的選項。${avoid.o>=2.5?'高賠不等於值博。':''}</p></div>`:''}
+   <div class="pkm-box"><h4>${m.sport==='nba'?'預計比分':'合理比分（按預期入球）'}</h4><p class="mono">${pkScoreTxt(m)}</p></div>
+   <div class="ra"><button type="button" class="pk-add">加入串關</button><button type="button" class="pk-log">記錄此注</button></div>
+   <p class="small mut">下注前確認賠率未大幅變動；如果主推賠率下跌太多，就減少金額或放棄。</p></div>`;
+  box.hidden=false;document.body.classList.add('noscroll');
+  const close=()=>{box.hidden=true;document.body.classList.remove('noscroll');};
+  box.querySelector('.pkm-x').onclick=close;box.onclick=e=>{if(e.target===box)close();};
+  const pick=r.m+' '+recLabel(m,r).replace(zh(m.home),m.home).replace(zh(m.away),m.away);
+  box.querySelector('.pk-add').onclick=e=>{BASKET.push({date:hkDate(hk(m.utc)),sport:m.sport==='nba'?'NBA':'足球',match:m.home+' vs '+m.away,pick,odds:r.o,status:'待定'});e.target.textContent='已加入（'+BASKET.length+'）';updFab();};
+  box.querySelector('.pk-log').onclick=()=>{close();$('#b-date').value=hkDate(hk(m.utc));$('#b-sport').value=m.sport==='nba'?'NBA':'足球';$('#b-match').value=m.home+' vs '+m.away;$('#b-pick').value=pick;$('#b-odds').value=r.o;$('#b-stake').value=x.stake||'';setTab('log');$('#b-stake').focus();};}
+function wirePick(){const g=(id,k,num)=>{const e=$(id);if(!e)return;e.addEventListener(e.tagName==='INPUT'?'input':'change',()=>{PK[k]=num?+e.value:e.value;renderPick();});};
+  g('#pk-win','win',1);g('#pk-n','n',1);g('#pk-bank','bank',1);g('#pk-mode','mode');g('#pk-sp','sp');
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#pk-modal').hidden){$('#pk-modal').hidden=true;document.body.classList.remove('noscroll');}});}
+
 async function init(){
   const LIVE='https://raw.githubusercontent.com/kongchunhoi0802-jpg/sports-model-workbench/main/data/data.json';
   let live=false;
@@ -704,6 +788,7 @@ async function init(){
     rd.readAsText(f);
   });
   setSport('football');
+  wirePick();setTab('pick');
 }
 init();
 /* mobile: floating parlay button + tap-to-read tooltips */

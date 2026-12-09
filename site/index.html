@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="style.css">
 <button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
 <div id="tip" hidden></div>
+<div id="pk-modal" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -20,7 +21,8 @@
     <span>賽事模型工作台</span>
   </div>
   <nav class="tabs" id="tabs" role="tablist">
-    <button data-tab="fixtures" class="on">賽程預測</button>
+    <button data-tab="pick" class="on">今日精選</button>
+    <button data-tab="fixtures">賽程預測</button>
     <button data-tab="rec">投注建議</button>
     <button data-tab="live">NBA 走地</button>
     <button data-tab="review">賽果回顧</button>
@@ -39,7 +41,18 @@
   </div>
 
   <!-- 賽程預測 -->
-  <section id="tab-fixtures" class="panel on">
+  <section id="tab-pick" class="panel on">
+    <div class="pk-head"><h1>今日精選</h1><p class="small mut">期望值優先，只揀勝率 50% 或以上；點開卡片睇詳細分析。</p></div>
+    <div class="toolbar">
+      <label>項目<select id="pk-sp"><option value="all">足球＋NBA</option><option value="football">足球</option><option value="nba">NBA</option></select></label>
+      <label>時間<select id="pk-win"><option value="24">未來 24 小時</option><option value="48">未來 48 小時</option><option value="72">未來 72 小時</option></select></label>
+      <label>場數<select id="pk-n"><option value="6">6 場</option><option value="3">3 場</option><option value="10">10 場</option><option value="0">全部</option></select></label>
+      <label>本金 (HK$)<input type="number" id="pk-bank" value="1500" min="0" step="100" inputmode="numeric"></label>
+      <label>分配方式<select id="pk-mode"><option value="kelly">保守（四分一凱利）</option><option value="conf">按信心分配全部本金</option></select></label>
+    </div>
+    <div id="pk-body"></div>
+  </section>
+  <section id="tab-fixtures" class="panel">
     <div class="toolbar">
       <div class="seg" id="sport-seg">
         <button data-sport="football" class="on">足球</button>
