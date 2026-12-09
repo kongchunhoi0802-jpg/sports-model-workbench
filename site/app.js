@@ -262,11 +262,23 @@ function renderDraft(){updFab();
   $$('#pl-legs .del').forEach(x=>x.addEventListener('click',()=>{BASKET.splice(+x.dataset.i,1);renderDraft();}));
   $$('#pl-legs .lo').forEach(x=>x.addEventListener('input',()=>{const v=parseFloat(x.value);if(v>1){BASKET[+x.dataset.i].odds=v;plTot();}}));
   plTot();}
+function plCombos(n,k){const out=[],c=[];(function go(i){if(c.length===k){out.push(c.slice());return;}for(let j=i;j<n;j++){c.push(j);go(j+1);c.pop();}})(0);return out;}
+const nCk=(n,k)=>{let r=1;for(let i=1;i<=k;i++)r=r*(n-k+i)/i;return Math.round(r);};
+function plTypes(n){if(n<2)return [];const T=[{sz:[n]}];
+  for(let k=n-1;k>=1;k--){T.push({sz:[k]});T.push({sz:Array.from({length:n-k+1},(_,i)=>k+i)});}
+  const seen=new Set();return T.map(t=>{const c=t.sz.reduce((a,k)=>a+nCk(n,k),0);return Object.assign(t,{id:t.sz.join('-'),c,name:`${n} 串 ${c}`+(t.sz.length===1&&t.sz[0]===n?'':'（'+t.sz.map(k=>k===1?'單場':k+' 串 1').join('＋')+'）')});}).filter(t=>!(t.sz.length===1&&t.sz[0]===1&&n>1&&false)&&!seen.has(t.c+'|'+t.id)&&seen.add(t.c+'|'+t.id)&&!(t.sz.length===1&&t.sz[0]===1));}
+function plSel(){const el=$('#pl-type');if(!el)return null;const T=plTypes(BASKET.length),cur=el.value;
+  const html=T.map(t=>`<option value="${t.id}">${t.name}</option>`).join('');if(el.dataset.h!==html){el.innerHTML=html;el.dataset.h=html;if(T.some(t=>t.id===cur))el.value=cur;}
+  return T.find(t=>t.id===el.value)||T[0]||null;}
+function plBets(t){if(!t)return [];return t.sz.flatMap(k=>plCombos(BASKET.length,k).map(ix=>ix.map(i=>BASKET[i])));}
 function plTot(){
-  const o=BASKET.reduce((a,l)=>a*l.odds,1),st=parseFloat($('#pl-stake').value)||0;
-  $('#pl-odds').textContent=BASKET.length?o.toFixed(2):'-';
-  $('#pl-ret').textContent=BASKET.length&&st?('HK$ '+(st*o).toFixed(0)+'（盈 '+(st*(o-1)).toFixed(0)+'）'):'-';
+  const t=plSel(),B=plBets(t),st=parseFloat($('#pl-stake').value)||0;
+  const full=B.reduce((a,legs)=>a+legs.reduce((x,l)=>x*l.odds,1),0);
+  $('#pl-cnt').textContent=B.length?`${B.length} 注${st?' / HK$ '+(st*B.length).toFixed(0):''}`:'-';
+  $('#pl-odds').textContent=B.length?BASKET.reduce((a,l)=>a*l.odds,1).toFixed(2):'-';
+  $('#pl-ret').textContent=B.length&&st?('HK$ '+(st*full).toFixed(0)+'（盈 '+(st*full-st*B.length).toFixed(0)+'）'):'-';
   $('#pl-create').disabled=BASKET.length<2;
+  $('#pl-create').textContent=BASKET.length<2?'建立串關（最少 2 關）':`建立 ${t?t.name.split('（')[0]:''}（${B.length} 張注單）`;
 }
 const LG={date:'all',band:'all',kind:'all',res:'all'};
 async function renderLog(reload=true){
@@ -297,18 +309,20 @@ async function renderLog(reload=true){
   bets.forEach(b=>{const p=pnl(b),isP=b.kind==='parlay';
     const mcell=isP?b.legsArr.map((l,i)=>`<div class="lg">${esc(l.match)}</div>`).join(''):esc(b.match);
     const pcell=isP?b.legsArr.map((l,i)=>`<div class="lg">${esc(l.pick)} @<input class="lgo mono" type="number" inputmode="decimal" step="0.01" min="1.01" value="${l.odds}" data-id="${b.id}" data-i="${i}" aria-label="實際賠率"> <select class="legst" data-id="${b.id}" data-i="${i}">${opts(l.status)}</select></div>`).join(''):esc(b.pick);
-    t+=`<tr><td>${b.date}</td><td>${isP?'串關 '+b.legsArr.length+' 關':b.sport}</td><td>${mcell}</td><td>${pcell}</td><td class="n"><input class="es mono" type="number" inputmode="decimal" step="1" min="0" value="${b.stake}" data-id="${b.id}" aria-label="注碼"></td><td class="n">${isP?effOdds(b).toFixed(2):`<input class="eo mono" type="number" inputmode="decimal" step="0.01" min="1.01" value="${b.odds}" data-id="${b.id}" aria-label="實際賠率">`}</td><td class="n mono">${b.prob!=null?(b.prob*100).toFixed(0)+'%':'—'}</td>
+    t+=`<tr><td>${b.date}</td><td>${isP?(b.match.includes('：')?'<span class="mut small">'+esc(b.match.split('：')[0])+'</span><br>':'')+(b.legsArr.length===1?'單場':'串關 '+b.legsArr.length+' 關'):b.sport}</td><td>${mcell}</td><td>${pcell}</td><td class="n"><input class="es mono" type="number" inputmode="decimal" step="1" min="0" value="${b.stake}" data-id="${b.id}" aria-label="注碼"></td><td class="n">${isP?effOdds(b).toFixed(2):`<input class="eo mono" type="number" inputmode="decimal" step="0.01" min="1.01" value="${b.odds}" data-id="${b.id}" aria-label="實際賠率">`}</td><td class="n mono">${b.prob!=null?(b.prob*100).toFixed(0)+'%':'—'}</td>
    <td>${isP?`<b class="${b.status==='贏'?'ok':b.status==='輸'?'bad':'mut'}">${b.status}</b>`:`<select data-id="${b.id}" class="st">${opts(b.status)}</select>`}</td>
    <td class="n ${p>0?'pos':p<0?'neg':'mut'}">${b.status==='待定'?'-':(p>0?'+':'')+p.toFixed(1)}</td><td><button class="del" data-id="${b.id}" aria-label="刪除">×</button></td></tr>`;});
   $('#log-table').innerHTML=t;
   $$('#log-table .st').forEach(s=>s.addEventListener('change',async()=>{try{await api('/api/bets/'+s.dataset.id,{method:'PATCH',body:JSON.stringify({status:s.value})});}catch(e){}renderLog();}));
-  $$('#log-table .legst').forEach(s=>s.addEventListener('change',async()=>{const b=BETS.find(x=>x.id==s.dataset.id);const legs=b.legsArr;legs[+s.dataset.i].status=s.value;
-    try{await api('/api/bets/'+b.id,{method:'PATCH',body:JSON.stringify({status:parlayStatus(legs),legs:JSON.stringify(legs)})});}catch(e){}renderLog();}));
+  const sib=(b,i)=>{const L=b.legsArr[i];if(!L.g)return [[b,i]];const out=[];BETS.forEach(x=>{if(x.kind!=='parlay')return;prep(x).legsArr.forEach((l,j)=>{if(l.g===L.g&&l.match===L.match&&l.pick===L.pick)out.push([x,j]);});});return out;};
+  $$('#log-table .legst').forEach(s=>s.addEventListener('change',async()=>{const b=BETS.find(x=>x.id==s.dataset.id);prep(b);
+    for(const [x,j] of sib(b,+s.dataset.i)){x.legsArr[j].status=s.value;try{await api('/api/bets/'+x.id,{method:'PATCH',body:JSON.stringify({status:parlayStatus(x.legsArr),legs:JSON.stringify(x.legsArr)})});}catch(e){}}
+    renderLog();}));
   const pf=async(id,body)=>{try{await api('/api/bets/'+id,{method:'PATCH',body:JSON.stringify(body)});}catch(e){}renderLog();};
   $$('#log-table .eo').forEach(s=>s.addEventListener('change',()=>{const v=parseFloat(s.value);if(v>1)pf(s.dataset.id,{odds:v});}));
   $$('#log-table .es').forEach(s=>s.addEventListener('change',()=>{const v=parseFloat(s.value);if(v>=0)pf(s.dataset.id,{stake:v});}));
   $$('#log-table .lgo').forEach(s=>s.addEventListener('change',()=>{const v=parseFloat(s.value);if(!(v>1))return;const b=BETS.find(x=>x.id==s.dataset.id);const legs=prep(b).legsArr;legs[+s.dataset.i].odds=v;
-    const o=legs.reduce((a,l)=>a*l.odds,1);pf(b.id,{legs:JSON.stringify(legs),odds:Math.round(o*1000)/1000});}));
+    (async()=>{for(const [x,j] of sib(b,+s.dataset.i)){x.legsArr[j].odds=v;const o=x.legsArr.reduce((a,l)=>a*l.odds,1);try{await api('/api/bets/'+x.id,{method:'PATCH',body:JSON.stringify({legs:JSON.stringify(x.legsArr),odds:Math.round(o*1000)/1000})});}catch(e){}}renderLog();})();}));
   $$('#log-table .del').forEach(s=>s.addEventListener('click',async()=>{try{await api('/api/bets/'+s.dataset.id,{method:'DELETE'});}catch(e){}renderLog();}));
 }
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -951,13 +965,14 @@ async function init(){
     renderLog();
   });
   $('#leg-form').addEventListener('submit',e=>{e.preventDefault();BASKET.push({date:$('#pl-date').value,sport:$('#l-sport').value,match:$('#l-match').value.trim(),pick:$('#l-pick').value.trim(),odds:parseFloat($('#l-odds').value),status:'待定'});$('#l-match').value='';$('#l-pick').value='';$('#l-odds').value='';renderDraft();});
-  $('#pl-stake').addEventListener('input',renderDraft);
+  $('#pl-stake').addEventListener('input',renderDraft);$('#pl-type').addEventListener('change',plTot);
   $('#pl-date').value=hkDate(new Date());
   $('#pl-create').addEventListener('click',async()=>{
     const st=parseFloat($('#pl-stake').value);if(!(st>0)||BASKET.length<2){$('#pl-stake').focus();return;}
-    const sports=[...new Set(BASKET.map(l=>l.sport))];const odds=BASKET.reduce((a,l)=>a*l.odds,1);
-    const row={date:$('#pl-date').value,sport:sports.length>1?'混合':sports[0],match:BASKET.length+' 串 1',pick:BASKET.map(l=>l.pick).join(' / '),stake:st,odds:+odds.toFixed(4),status:'待定',kind:'parlay',legs:JSON.stringify(BASKET),prob:BASKET.every(l=>l.p>0)?+BASKET.reduce((a,l)=>a*l.p,1).toFixed(4):null};
-    try{await api('/api/bets',{method:'POST',body:JSON.stringify(row)});BASKET.length=0;$('#pl-stake').value='';}catch(err){apiOk=false;}
+    const t=plSel(),g=Date.now().toString(36),n=BASKET.length,tn=t.name.split('（')[0];
+    const rows=plBets(t).map(L0=>{const legs=L0.map(l=>Object.assign({},l,{g}));const sports=[...new Set(legs.map(l=>l.sport))];const odds=legs.reduce((a,l)=>a*l.odds,1);
+      return {date:$('#pl-date').value,sport:sports.length>1?'混合':sports[0],match:(t.c>1?tn+'：':'')+(legs.length===1?'單場':legs.length+' 串 1'),pick:legs.map(l=>l.pick).join(' / '),stake:st,odds:+odds.toFixed(4),status:'待定',kind:'parlay',legs:JSON.stringify(legs),prob:legs.every(l=>l.p>0)?+legs.reduce((a,l)=>a*l.p,1).toFixed(4):null};});
+    try{await api('/api/bets/bulk',{method:'POST',body:JSON.stringify(rows)});BASKET.length=0;$('#pl-stake').value='';}catch(err){apiOk=false;}
     renderLog();});
   $('#exp-csv').addEventListener('click',()=>{
     const h=['date','sport','match','pick','stake','odds','status','kind','legs','prob'];
