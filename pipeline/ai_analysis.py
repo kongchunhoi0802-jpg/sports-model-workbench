@@ -238,7 +238,7 @@ if prov and prov[0]=='DEEPSEEK_API_KEY':
 DAY=(now+dt.timedelta(hours=8)).strftime('%Y-%m-%d');DCAP=int(os.environ.get('AI_DAILY',60));dn=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('asof','')).startswith(DAY))
 if prov and prov[0]=='RELAY_ANY':
     H=float(os.environ.get('AI_HOURS',12));MAX=min(MAX,max(0,DCAP-dn));print('AI relay: 今日已分析',dn,'上限',DCAP)
-    an=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('arena_asof') or '').startswith(DAY));ACAP=int(os.environ.get('ARENA_DAILY',8));print('AI 擂台今日',an,'上限',ACAP)
+    an=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('arena_asof') or '').startswith(DAY));ACAP=int(os.environ.get('ARENA_DAILY',15));print('AI 擂台今日',an,'上限',ACAP)
     # 開波前 1.3 小時內再分析（首發通常開波前 1 小時公佈；未有首發最多再試一次），只限仲有機會落注嘅場次
     for sp in('football','nba'):
         for m in M[sp]:
@@ -246,7 +246,7 @@ if prov and prov[0]=='RELAY_ANY':
             if v and v.get('auto') and not v.get('lu') and v.get('lp',0)<2 and 0<hrs<=1.3 and any(r.get('o') and (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01 for r in m['mkts']):
                 cache[k+'|old']=v;cache.pop(k)
     # 補做擂台：早前分析咗但未有擂台、而家值得落（主推或冷門 EV>0）嘅場次，按 EV 高至低補，受每日擂台上限限制
-    def _aq(m): return any(r.get('o') and (((r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])
+    def _aq(m): return any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>0) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])
     def _bev(m): return max([max(r.get('ev') or -1,r.get('evb') or -1) for r in m['mkts'] if r.get('o')] or [-1])
     if ARENA and os.environ.get(A_KEY):
         cand=[]
@@ -267,7 +267,7 @@ if prov:
                 if k+'|old' in cache:
                     o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+1
                     if o_.get('arena'): cache[k]['arena']=o_['arena'];cache[k]['arena_asof']=o_.get('arena_asof')
-                if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and an<ACAP and any(r.get('o') and (((r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts']):
+                if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and an<ACAP and any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>0) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts']):
                     A=arena(sp,m,raw['_p'])
                     if A: cache[k]['arena']=A;cache[k]['arena_asof']=cache[k]['asof'];an+=1;print('arena ok',k,list(A))
             except Exception as e:
