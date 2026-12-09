@@ -954,13 +954,13 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];const 
   const tot=L.reduce((a,x)=>a+x.stake,0),pos=L.filter(x=>x.main.ev>0).length;
   const rank=L.map((x,i)=>`<span>#${i+1} ${x.main.m==='大小'?esc(zh(x.m.home))+' ':''}${esc(pkLab(x.m,x.main))}</span>`).join('<i>›</i>');
   const buy=L.filter(x=>x.stake>0);
-  const verdict=buy.length?`<div class="pk-verdict go"><h2>今日建議落注 ${buy.length} 注，合共 HK$${tot}</h2>${buy.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${x.m.sport==='nba'?'NBA':esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>賠率 ${x.main.o.toFixed(2)} 或以上${x.main.bk?'（'+esc(x.main.bk)+'）':''}　落 HK$${x.stake}</span></div></div>`).join('')}<p>其餘場次期望值唔係正數，唔建議落。開賽前賠率如果跌咗，期望值可能變負，就唔好落。</p></div>`
+  const verdict=buy.length?`<div class="pk-verdict go"><h2>今日建議落注 ${buy.length} 注，合共 HK$${tot}</h2>${buy.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${x.m.sport==='nba'?'NBA':esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>賠率 ${x.main.o.toFixed(2)} 或以上${x.main.bk?'（'+esc(x.main.bk)+'）':''}　落 HK$${x.stake}</span></div></div>`).join('')}<p>其餘場次期望值唔係正數，或者優勢太細（計出嚟注碼唔夠 HK$10），唔建議落。開賽前賠率如果跌咗，期望值可能變負，就唔好落。</p></div>`
     :`<div class="pk-verdict no"><h2>今日冇值得落嘅注，建議唔落</h2><p>未來 ${PK.win} 小時入面，勝率 50% 或以上嘅選項，賠率全部都唔夠高（期望值唔係正數）。可以將「時間」改做 48 或 72 小時再睇。</p></div>`;
   el.innerHTML=verdict+`<div class="pk-grid">${L.map((x,i)=>{const {m,main:r,alt,avoid}=x;return `<article class="pk" data-i="${i}" tabindex="0" role="button">
     <header><span class="pk-n">#${i+1}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>
     <div class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</div>
     <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span>${isDog(r)?'<span class="tg d">冷門值博</span>':''}</div>
-    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?x.stake+' / '+PK.bank:'0（不建議落注）'}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b><small class="${r.ev>0?'pos':'neg'}">EV ${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%</small></div></div>
+    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?x.stake+' / '+PK.bank:(r.ev>0?'0（優勢太細，唔夠落注）':'0（不建議落注）')}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b><small class="${r.ev>0?'pos':'neg'}">EV ${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%</small></div></div>
     <p class="pk-why">${esc(pkWhy(x))}</p>
     ${moveHTML(r)}
     ${aiVoteHTML(m,r)}
@@ -975,7 +975,7 @@ function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
   box.innerHTML=`<div class="pkm"><button type="button" class="pkm-x" aria-label="關閉">×</button>
    ${i==null?'':`<div class="pk-n">第 ${i+1} 場</div>`}<h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
    <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span></div>
-   <div class="pk-main big"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">建議金額：${x.stake?x.stake+' / '+PK.bank:'0（不建議落注）'}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b></div></div>
+   <div class="pk-main big"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">建議金額：${x.stake?x.stake+' / '+PK.bank:(r.ev>0?'0（優勢太細，唔夠落注）':'0（不建議落注）')}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b></div></div>
    <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>${moveHTML(r,1)}${aiVoteHTML(m,r)}${m.ai?aiBlock(m):''}
    <div class="pkm-box"><h4>重點數據</h4><ul>${pkPoints(x).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
    ${alt?`<div class="pkm-box"><h4 class="b">次選　${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</h4><p class="small mut">融合勝率 ${fmtP(alt.ps)}，期望值 ${(alt.ev>0?'+':'')+(alt.ev*100).toFixed(1)}%。</p></div>`:''}
