@@ -1,10 +1,11 @@
 name: 每 15 分鐘數據更新
 on:
   schedule:
-    - cron: '2,17,32,47 * * * *'   # 每 15 分鐘（避開整點高峰）
+    - cron: '2,17,32,47 * * * *'   # 後備：萬一自動接力斷咗，排程會重新開始
   workflow_dispatch: {}
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: update
   cancel-in-progress: false
@@ -13,6 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
+      - run: echo "START=$(date +%s)" >> $GITHUB_ENV
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
@@ -40,3 +42,12 @@ jobs:
           git commit -m "數據更新 $(date -u +%F' '%H:%M) UTC"
           git pull --rebase -X theirs || true
           git push
+      # GitHub 定時排程好唔準（成日跳過），所以每次跑完自己排下一次：湊夠 15 分鐘就再觸發
+      - name: 排下一次更新
+        if: always() && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          w=$(( 900 - ($(date +%s) - START) ))
+          if [ $w -gt 0 ]; then sleep $w; fi
+          gh workflow run update.yml --ref main -R ${{ github.repository }}
