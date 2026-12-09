@@ -412,3 +412,4 @@ details.pk-safe>summary{color:inherit}
 .stamp.old{color:var(--warn,#e0a030)}
 .sync-box{margin:10px 0}.sync-box input{flex:1;min-width:0}.sync-box .mono{word-break:break-all}
 .sync-box #claim-btn{background:#2fbf71;color:#08110c;border-color:#2fbf71;font-weight:600}
+.sync-box.hl{border:1px solid #e0a030;border-radius:10px;padding:10px 12px}

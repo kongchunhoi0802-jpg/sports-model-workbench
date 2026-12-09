@@ -249,7 +249,7 @@ function renderBacktest(){
 const API=(()=>{const raw=window.__API_BASE__||'';if(raw.startsWith('__PORT_'))return ['localhost','127.0.0.1'].includes(location.hostname)?'http://localhost:8000':'';return raw;})();
 let BETS=[],apiOk=true;
 async function api(path,opt){const r=await fetch(API+path,Object.assign({headers:{'Content-Type':'application/json'}},opt||{}));if(!r.ok)throw new Error(r.status);return r.json();}
-async function wireSync(){const c=$('#my-code');if(!c||!apiOk)return;try{const r=await api('/api/me');c.textContent=r.code;}catch(e){}
+async function wireSync(){const c=$('#my-code');if(!c||!apiOk)return;const sb=$('#sync-box');if(sb&&!BETS.length){sb.open=true;sb.classList.add('hl');}try{const r=await api('/api/me');c.textContent=r.code;}catch(e){}
   $('#copy-code').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(c.textContent);$('#copy-code').textContent='已複製';};
   $('#claim-btn').onclick=async()=>{const v=$('#claim-code').value.trim();if(!v)return;try{const r=await api('/api/claim',{method:'POST',body:JSON.stringify({code:v})});$('#claim-msg').textContent=r.moved?`已攞返 ${r.moved} 張注單。`:'搵唔到呢個記錄碼嘅注單，請檢查有冇貼錯。';if(r.moved)renderLog();}catch(e){$('#claim-msg').textContent='連線失敗，請再試。';}};}
 async function loadBets(){try{BETS=await api('/api/bets');apiOk=true;}catch(e){apiOk=false;}}
