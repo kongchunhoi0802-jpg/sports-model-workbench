@@ -276,5 +276,104 @@
    "line": 2.5,
    "over": 0.475
   }
+ },
+ "football|2026-12-09T19:00:00Z|Catanzaro|Virtus Entella": {
+  "summary": "未有提供具體傷兵或缺陣資料；主隊預期入球 1.9 明顯高於客隊 1.03。融合模型相對莊家隱含勝率，主勝被高估約 4.4 個百分點，客勝被低估約 3.1 個百分點；讓球與大小盤口分歧不大。",
+  "risk": "欠缺傷兵與缺陣資料，冷門判斷僅依賴賠率及模型；主隊預期入球明顯佔優，客勝波動偏高。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": [
+   0.441,
+   0.294,
+   0.265
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-09 12:05 HKT",
+  "by": "deepseek-v4-pro（無上網，只用系統數據）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "融合模型客勝 28.1% 高於莊家隱含 25.0%，但各莊家客勝賠率介乎約 3.2 至 3.8，分歧大，未構成穩定值博。"
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.468
+  }
+ },
+ "football|2026-12-09T20:00:00Z|Southampton|Burnley": {
+  "summary": "系統資料未提供ESPN傷兵報告，無法核實缺陣影響；模型預期入球主2.19對客0.98，主隊明顯佔優。主勝賠率約1.61，莊家隱含59.3%略高於融合模型57.6%，熱門未見低估。大小盤DraftKings開3.5，Bet365/Betfair開2.5，盤口不一致；按3.5線模型與莊家均稍傾小。冷門的客勝與和，模型與莊家差距均小，未見明顯值博。",
+  "risk": "資料未提供傷兵，大小盤口不同莊家不一致，若參與讓球或大小有額外不確定性。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": [
+   0.585,
+   0.222,
+   0.193
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-09 12:06 HKT",
+  "by": "deepseek-v4-pro（無上網，只用系統數據）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率5.0，莊家隱含19.1%與融合模型19.5%基本一致；和亦只差約1.2個百分點，冷門未見明顯低估。"
+  },
+  "ou": {
+   "line": 3.5,
+   "over": 0.397
+  }
+ },
+ "football|2026-12-09T20:00:00Z|Castellon|Eibar": {
+  "summary": "未有提供可查證的具體傷兵名單，未能評估缺陣影響。融合模型主勝59.6%與讓球主-0.5盤口約59.1%接近；大2.5模型61.0%高於DraftKings約52.5%，但Bet365與Betfair大球盤反映約60-62%，莊家分歧明顯。客勝冷門未見明顯低估。",
+  "risk": "大小盤莊家分歧大，若跟隨DraftKings則大分優勢不明確；且缺少傷兵資訊增加不確定性。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": [
+   0.596,
+   0.228,
+   0.176
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-09 12:08 HKT",
+  "by": "deepseek-v4-pro（無上網，只用系統數據）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "融合模型客勝17.7%與DraftKings隱含約18.0%相若，部分莊家客勝賠率更短，冷門未見被低估。"
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  }
  }
 }
