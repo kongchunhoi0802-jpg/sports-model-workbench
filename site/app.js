@@ -662,6 +662,7 @@ function recOk(m,r){
 const PK={win:24,n:6,bank:1500,mode:'kelly',sp:'all'};
 function pkPois(l,k){let p=Math.exp(-l);for(let i=1;i<=k;i++)p*=l/i;return p;}
 function pkScores(xg){const L=[];for(let h=0;h<=5;h++)for(let a=0;a<=5;a++)L.push([h+'-'+a,pkPois(xg[0],h)*pkPois(xg[1],a)]);return L.sort((x,y)=>y[1]-x[1]).slice(0,4);}
+function pkOU(m,r){let po=0;for(let h=0;h<=10;h++)for(let a=0;a<=10;a++)if(h+a>r.line)po+=pkPois(m.xg[0],h)*pkPois(m.xg[1],a);return r.s==='大'?po:1-po;}
 function pkConf(r){if(r.ev>=0.03&&r.ag>=Math.ceil(r.n/2))return '中高';if(r.ev>0)return '中等';if(r.ev>-0.02)return '偏低';return '低';}
 function pkStyle(m,r){const nba=m.sport==='nba';if(r.m==='勝負')return nba?'獨贏':'普通勝負';if(r.m==='讓球')return nba?'讓分較佳':'亞洲較佳';
   if(nba)return r.s==='大'?'高得分':'低得分';const t=m.xg?m.xg[0]+m.xg[1]:2.6;return r.s==='大'?(t>=3?'入球多':'大球'):(t<2.4?'低節奏':'小球');}
@@ -670,7 +671,8 @@ function pkBuild(){
   if(!DATA||!DATA.markets)return [];const now=Date.now(),end=now+PK.win*3600e3;const out=[];
   ['football','nba'].forEach(sp=>{if(PK.sp!=='all'&&PK.sp!==sp)return;(DATA.markets[sp]||[]).forEach(m=>{const t=+hk(m.utc);if(!(t>now&&t<=end))return;
     const c=m.mkts.filter(r=>r.o&&r.pb==='Blend'&&r.ev!=null);if(!c.length)return;
-    const main=c.filter(r=>r.ps>=0.5).sort((a,b)=>b.ev-a.ev)[0];if(!main)return;
+    const ok=r=>!(sp==='football'&&r.m==='大小'&&m.xg&&r.line!=null&&pkOU(m,r)<0.5);  // 比分模型方向相反的大小球不做主推
+    const main=c.filter(r=>r.ps>=0.5&&ok(r)).sort((a,b)=>b.ev-a.ev)[0];if(!main)return;
     const alt=c.filter(r=>r.m!==main.m).sort((a,b)=>b.ev-a.ev)[0]||c.filter(r=>r!==main).sort((a,b)=>b.ev-a.ev)[0];
     const avoid=c.filter(r=>r!==main&&r!==alt).sort((a,b)=>a.ev-b.ev)[0];
     out.push({m,main,alt,avoid,conf:pkConf(main)});});});
@@ -700,7 +702,7 @@ function pkPoints(x){const {m,main:r}=x,nba=m.sport==='nba',P=[];
   if(m.ai&&m.ai.summary)P.push('AI：'+m.ai.summary);
   if(m.ai&&m.ai.dog)P.push(`AI 冷門判斷（${m.ai.dog.s}）：${m.ai.dog.view}，${m.ai.dog.why}`);
   return P;}
-function pkScoreTxt(m){if(m.sport==='nba'){const h=(m.pred.total+m.pred.margin)/2,a=m.pred.total-h;return `約 ${Math.round(h)}-${Math.round(a)}`;}return m.xg?pkScores(m.xg).map(z=>z[0]).join(' / '):'—';}
+function pkScoreTxt(m){if(m.sport==='nba'){const h=(m.pred.total+m.pred.margin)/2,a=m.pred.total-h;return `約 ${Math.round(h)}-${Math.round(a)}`;}if(!m.xg)return '—';const o=pkOU(m,{s:'大',line:2.5});return pkScores(m.xg).map(z=>z[0]).join(' / ')+`（3 球或以上 ${Math.round(o*100)}%）`;}
 const pkCC=c=>c==='中高'?'c-hi':c==='中等'?'c-mid':'c-lo';
 function pkTime(m){const d=hk(m.utc);return `${hkDay(d)} ${hkTime(d)}`;}
 function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;const L=pkBuild();window._PK=L;
