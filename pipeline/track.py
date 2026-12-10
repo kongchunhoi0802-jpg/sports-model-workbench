@@ -21,6 +21,16 @@ for sp in('football','nba'):
             if o_.get('qo'): r['qo']=o_['qo'];r['qt']=o_.get('qt');r['qev']=o_.get('qev')
             elif r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0 and r.get('pb') in('Blend','Auto','Blend-Plus'):
                 r['qo']=r['o'];r['qt']=now.strftime('%Y-%m-%dT%H:%MZ');r['qev']=r.get('ev')  # 第一次符合「模型冷門」條件嘅賠率（即係你落注嗰陣）
+        # CLV：AI 分析出嚟嗰刻（即你最早可以落注）同開波前約 1.5 小時嘅賠率；收盤 = 開波前最後一次快照嘅 o
+        late=ts(m['utc'])-now<=dt.timedelta(minutes=90)
+        for r in rows:
+            o_=next((z for z in old.get('mkts',[]) if z['m']==r['m'] and z['s']==r['s'] and z['line']==r['line']),None) or {}
+            for f in('ao','at','aev','aps','av','lo'):
+                if o_.get(f) is not None: r[f]=o_[f]
+            if r.get('ao') is None and m.get('ai'):
+                r['ao']=r['o'];r['at']=now.strftime('%Y-%m-%dT%H:%MZ');r['aev']=r.get('ev');r['aps']=r.get('ps')
+                r['av']=int(r.get('ev') is not None and r['ev']>=.03 and (r.get('ag') or 0)>=-(-(r.get('n') or 0)//2))
+            if r.get('lo') is None and late: r['lo']=r['o']
         T['matches'][k0]={'eid':m.get('eid') or old.get('eid'),'sp':sp,'utc':m['utc'],'lg':m.get('lg','NBA'),'home':m['home'],'away':m['away'],'snap':now.strftime('%Y-%m-%dT%H:%MZ'),
             'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena')} if m.get('ai') else None),'res':None}
 # 將「第一次見到嘅賠率」放返入 data.json，俾前端顯示賠率走勢
@@ -206,7 +216,29 @@ for k,x in T['matches'].items():
             PA[g].append([k,g,r['m'],r['s'],r['line'],r['o'],r['ps'],r.get('pnl'),None,None])
 pkai={g:st(L) for g,L in PA.items()}
 pkai['decision']='insufficient' if min(pkai['yes']['n'],pkai['no']['n'])<100 else ('ai_helps' if pkai['yes']['roi']-pkai['no']['roi']>=.05 else 'ai_no_help')
-D['track']={'arena':arena_out,'dogl':dogl,'pkai':pkai,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
+# ---------- CLV（收盤價比較）----------
+def clvst(L):
+    L=[v for v in L if v is not None];n=len(L)
+    return {'n':n,'avg':round(sum(L)/n,4),'beat':round(sum(1 for v in L if v>0)/n,4),'lose':round(sum(1 for v in L if v<0)/n,4)} if n else {'n':0}
+CG={'值博':[],'精選':[],'AI':[],'全部':[]};EL=[];LC=[];CR=[]
+for k,x in T['matches'].items():
+    if ts(x['utc'])>now: continue
+    lean={(l.get('m'),l.get('s')) for l in ((x.get('ai') or {}).get('lean') or [])}
+    for r in x['mkts']:
+        ao,c=r.get('ao'),r.get('o')
+        if not(ao and c): continue
+        v=round(ao/c-1,4);CG['全部'].append(v)
+        tag=[]
+        if r.get('av'): CG['值博'].append(v);tag.append('值博')
+        if (r.get('aps') or 0)>=.5 and (r.get('aev') or -1)>0: CG['精選'].append(v);tag.append('精選')
+        if (r['m'],r['s']) in lean: CG['AI'].append(v);tag.append('AI')
+        if tag:
+            if r.get('lo'): EL.append(round(ao/r['lo']-1,4));LC.append(round(r['lo']/c-1,4))
+            CR.append([k,r['m'],r['s'],r['line'],ao,r.get('lo'),c,v,'/'.join(tag)])
+CR.sort(key=lambda z:T['matches'][z[0]]['utc'],reverse=True)
+clv_out={'g':{g:clvst(L) for g,L in CG.items()},'early_late':clvst(EL),'late_close':clvst(LC),'recent':CR[:30],
+         'since':min((r['at'] for x in T['matches'].values() for r in x['mkts'] if r.get('at')),default=None)}
+D['track']={'clv':clv_out,'arena':arena_out,'dogl':dogl,'pkai':pkai,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
             'picks':picks,'parlays':[dict(p,k=pk) for pk,p in T['parlays'].items()]}
 open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
 st=sum(1 for x in T['matches'].values() if x['res']);print('track matches',len(T['matches']),'settled',st,'picks',len(picks),'parlays',len(T['parlays']))

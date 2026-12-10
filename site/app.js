@@ -851,6 +851,17 @@ function lrnRuleL(sp,m,r){const R=(((DATA.track||{}).learner||{}).rules||[]).fil
 function lrnOK(sp,m,r){const a=lrnRule(sp,m,r),b=lrnRuleL(sp,m,r),k=(a==='block'||b==='block')?'block':(a||b);return k==='block'?false:k==='raise'?r.ev>=0.03:true;}
 function aiwAdj(sp,m,r){const W=((DATA.track||{}).learner||{}).aiw;if(!W||!W.on||!W.w||r.m!=='勝負'||!m.ai)return r;const nba=sp==='nba',ks=nba?['主勝','客勝']:['主勝','和','客勝'],j=ks.indexOf(r.s);if(j<0)return r;
   const P=[m.ai].concat(Object.values(m.ai.arena||{})).map(v=>v&&v[nba?'ml':'p3']).filter(p=>p&&p.length===ks.length);if(!P.length)return r;const ap=P.reduce((t,p)=>t+p[j],0)/P.length,ps=(1-W.w)*r.ps+W.w*ap;return Object.assign({},r,{ps,ev:ps*r.o-1});}
+function clvHTML(){const C=(DATA.track||{}).clv;if(!C)return '';const G=C.g||{};const sg=v=>(v>=0?'+':'')+(v*100).toFixed(1)+'%';
+  const row=(lb,v)=>`<tr><td>${lb}</td><td class="mono">${v&&v.n||0}</td><td class="mono">${v&&v.n?fmtP(v.beat):'—'}</td><td class="mono ${v&&v.n?(v.avg>=0?'pos':'neg'):''}">${v&&v.n?sg(v.avg):'—'}</td></tr>`;
+  const need=30,V=G['值博']||{},J=G['精選']||{};const big=[V,J].filter(v=>v.n>=need);
+  const vd=!big.length?`未夠數據：要累積約 ${need} 注先開始有參考價值，50 至 100 注先比較可靠（而家值博 ${V.n||0} 注、精選 ${J.n||0} 注）。`:
+    big.some(v=>v.avg>0.01&&v.beat>0.5)?'<span class="pos">模型揀嘅注多數買到比收盤更好嘅價，代表似係真係搵到價值。</span>':big.every(v=>v.avg<-0.01)?'<span class="neg">模型揀嘅注多數輸畀收盤價，即使暫時贏錢，都可能只係好彩。</span>':'<span class="amber">同收盤價差唔多，暫時睇唔出模型搵到額外價值。</span>';
+  const E=C.early_late||{},L=C.late_close||{};const tm=E.n>=need?(E.avg>0.005?'分析一出就買通常抵過等臨場。':E.avg<-0.005?'等臨場（開波前約 1.5 小時）先買通常價錢較好。':'早買定臨場買分別唔大。'):`早買定臨場買：要約 ${need} 注先有結論（而家 ${E.n||0} 注）。`;
+  const rc=(C.recent||[]).slice(0,8).map(z=>{const x=((DATA.track||{}).matches||{})[z[0]]||{};return `<tr><td>${esc((x.home||'')+' 對 '+(x.away||''))}<br><span class="mut">${esc(z[1])} ${esc(z[2])}${z[3]!=null?' '+esc(String(z[3])):''}</span></td><td class="mono">${z[4]}→${z[6]}</td><td class="mono ${z[7]>=0?'pos':'neg'}">${sg(z[7])}</td></tr>`;}).join('');
+  return `<details class="pk-safe fold"><summary><h3>收盤價比較（CLV）</h3></summary><p class="small mut">比較 AI 分析出嚟嗰刻（你最早可以落注）嘅賠率同開波前最後嘅賠率。買到嘅價比收盤高就係「贏收盤」。呢個唔使等賽果，比睇輸贏更快分到模型係有實力定靠運氣。收盤價係多間莊家嘅價，唔係馬會；馬會抽水較高，贏收盤都未必代表用馬會價會賺。${C.since?`由 ${esc(C.since.slice(0,10))} 開始記錄。`:''}</p>
+    <p class="small"><b>結論</b>　${vd}</p><p class="small">${tm}</p>
+    <div class="table-wrap"><table class="mini"><thead><tr><th>類別</th><th>注數</th><th>贏收盤</th><th>平均 CLV</th></tr></thead><tbody>${row('模型值博',V)}${row('今日精選',J)}${row('AI 傾向',G['AI'])}${row('臨場價 vs 收盤',L)}</tbody></table></div>
+    ${rc?`<p class="small"><b>最近</b></p><div class="table-wrap"><table class="mini"><thead><tr><th>場次</th><th>賠率</th><th>CLV</th></tr></thead><tbody>${rc}</tbody></table></div>`:''}</details>`;}
 function learnerHTML(){const L=(DATA.track||{}).learner;if(!L)return '';
   const dy=(L.diary||[]).slice(0,3).map(d=>`<p class="small"><b>${esc(d.day)}</b>　${esc(d.txt)}</p>`).join('');
   const nt=(L.notes||[]).map(n=>{const b=n.bt&&n.bt.n>=30?`回測同類推介 ${n.bt.n} 注，回報 ${n.bt.roi>=0?'+':''}${(n.bt.roi*100).toFixed(1)}%`:'';
@@ -997,7 +1008,7 @@ function reviewHTML(list){if(!list||!list.length)return '';
     return `<details class="rv${lost?' lost':''}"><summary><b>${esc(zh(v.home))} ${v.res[0]} : ${v.res[1]} ${esc(zh(v.away))}</b><span class="small mut">${pkTime({utc:v.utc})}　${nba(v)?'NBA':esc(v.lg)}　${picks.filter(p=>p.pnl>0).length} 贏 ${picks.filter(p=>p.pnl<0).length} 輸</span></summary>${ps}
       <table class="mini rv-st"><thead><tr><th></th><th>${esc(zh(v.home))} : ${esc(zh(v.away))}</th></tr></thead><tbody>${st.filter(([,k])=>v.st.h[k]!=null).map(([n,k])=>`<tr><td>${n}</td><td class="mono">${S(v,k)}</td></tr>`).join('')}</tbody></table>${gl}${ai}</details>`;}).join('');
   return `<details class="pk-safe fold rv-box" open><summary><h3>賽後檢討（你買過嘅）　${list.length} 場</h3></summary><p class="small mut">只檢討你記錄咗、已經完場嘅注（包括串關每一關），用 ESPN 技術統計睇點解贏／輸。保留最近 7 日。</p>${top}${rows}</details>`;}
-async function renderMyRev(){const el=$('#log-review');if(!el)return;await loadRevs();el.innerHTML=reviewHTML(myReviews())+learnHTML()+learnerHTML();}
+async function renderMyRev(){const el=$('#log-review');if(!el)return;await loadRevs();el.innerHTML=reviewHTML(myReviews())+learnHTML()+clvHTML()+learnerHTML();}
 function pkParl(L){const G=L.filter(x=>x.main.ev>0&&x.main.ps>=0.5).map(x=>({m:x.m,r:x.main}));const C=[];
   if(G.length>=2)C.push(['精選 2 串 1','今日精選頭兩注（期望值正數、勝率 50% 以上）。',G.slice(0,2)]);
   if(G.length>=3)C.push(['精選 3 串 1','今日精選頭三注。',G.slice(0,3)]);
