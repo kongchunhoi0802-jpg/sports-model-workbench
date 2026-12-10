@@ -84,10 +84,10 @@ S['aiw'] = ai_weight()
 # ---------- 每日一次：學習員 AI ----------
 KEY = os.environ.get('RELAY2_API_KEY'); BASE = (os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com').rstrip('/')
 def ask(p):
-    for mdl in [os.environ.get('LEARNER_MODEL') or 'gemini-3.8-flash', 'gemini-2.5-flash', 'deepseek-v4-flash']:
+    for mdl in [x for x in (os.environ.get('LEARNER_MODELS') or 'claude-opus-5-5,gpt-6.2-sol,deepseek-v4-pro,gemini-3.8-flash').split(',') if x]:
         try:
             r = requests.post(BASE + '/v1/chat/completions', headers={'Authorization': 'Bearer ' + KEY},
-                              json={'model': mdl, 'temperature': .2, 'max_tokens': 6000, 'messages': [{'role': 'user', 'content': p}]}, timeout=180)
+                              json={'model': mdl, 'temperature': .2, 'max_tokens': 8000 if 'claude' in mdl else 16000, 'messages': [{'role': 'system', 'content': '只輸出有效 JSON。'}, {'role': 'user', 'content': p}]}, timeout=300)
             r.raise_for_status(); t = r.json()['choices'][0]['message']['content'] or ''
             g = re.search(r'\{.*\}', re.sub(r'<think>.*?</think>', '', t, flags=re.S), re.S); v = json.loads(g.group(0)); v['_mdl'] = mdl; return v
         except Exception as e: print('learner ai fail', mdl, repr(e)[:150])
@@ -130,11 +130,13 @@ sp: football 或 nba；m: 勝負 / 讓球 / 大小；s（可選）: 主勝 / 和
 只輸出一個 JSON（香港繁體中文廣東話）：
 {{"judge":[{{"k":"上面方括號入面嘅編號（數字）","m":"盤口","s":"選項","verdict":"運氣|模型估錯|正常波動|中得穩陣|中得幸運","why":"一句理由"}}],
 "notes":[{{"id":"n1","text":"一條規律或觀察（保留舊嘅、更新、或者刪走冇證據嘅）","ev":"支持嘅場數同例子"}}],
-"proposals":[{{"sp":"football","m":"大小","s":"大","lg":"意乙","ps_min":null,"ps_max":null,"odds_min":null,"odds_max":null,"action":"raise","why":"點解"}}],
+"proposals":[{{"sp":"football","m":"大小","s":"大","lg":null,"ps_min":null,"ps_max":null,"odds_min":null,"odds_max":null,"action":"raise","why":"點解"}}],
 "diary":"3-5 句：今日學到乜、邊啲係運氣、邊啲係模型問題、下一步觀察乜"}}
 proposals 最多 3 條，冇把握就用空陣列。notes 最多 12 條。"""
 ran = False
-if KEY and (S.get('day') != DAY or os.environ.get('LEARNER_FORCE')) and R:
+TR = S.get('try') or {}
+if KEY and (S.get('day') != DAY or os.environ.get('LEARNER_FORCE')) and R and (TR.get('d') != DAY or TR.get('n', 0) < 4):
+    S['try'] = {'d': DAY, 'n': (TR.get('n', 0) if TR.get('d') == DAY else 0) + 1}
     v = ask(prompt())
     if v:
         ran = True; S['day'] = DAY
