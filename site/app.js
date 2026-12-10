@@ -254,7 +254,7 @@ let BETS=[],apiOk=true;
 async function api(path,opt){const r=await fetch(API+path,Object.assign({headers:{'Content-Type':'application/json'}},opt||{}));if(!r.ok)throw new Error(r.status);return r.json();}
 async function wireSync(){const el=$('#acct');if(!el||!apiOk)return;let me={};try{me=await api('/api/me');}catch(e){return;}
   if(me.user){el.className='acct in';el.innerHTML=`<span class="small">已登入：<b>${esc(me.user)}</b>　手機、電腦、iPad 登入同一個帳戶都會見到呢份記錄。</span><button type="button" id="acct-out" class="lnk">登出</button>`;
-    $('#acct-out').onclick=async()=>{if(!confirm('登出之後，呢部機會睇唔到帳戶入面嘅記錄（記錄唔會刪除，再登入就見返）。確定登出？'))return;try{await api('/api/logout',{method:'POST'});}catch(e){}renderLog();};return;}
+    $('#acct-out').onclick=async()=>{if(!confirm('登出之後，呢部機會睇唔到帳戶入面嘅記錄（記錄唔會刪除，再登入就見返）。確定登出？'))return;try{await api('/api/logout',{method:'POST'});}catch(e){}location.reload();};return;}
   el.className='acct';el.innerHTML=`<p class="small"><b>登入帳戶</b>　登入之後，手機、電腦、iPad 都會見到同一份記錄。每部機只需要登入一次。</p>
     <div class="acct-f"><input type="text" id="acct-n" placeholder="帳戶名" autocomplete="username" autocapitalize="off"><input type="password" id="acct-p" placeholder="密碼（最少 6 個字）" autocomplete="current-password"></div>
     <div class="acct-b"><button type="button" class="primary" id="acct-in">登入</button><button type="button" id="acct-reg">建立新帳戶</button></div>
@@ -1144,7 +1144,22 @@ async function init(){
   setSport('football');
   wirePick();setTab('pick');
 }
-init();
+// ---------- 登入閘：要登入先睇到內容 ----------
+async function gate(){const g=$('#gate');let me=null,err=false;
+  try{me=await api('/api/me');}catch(e){err=true;}
+  if(me&&me.user){g.hidden=true;document.body.classList.remove('gated');init();return;}
+  document.body.classList.add('gated');g.hidden=false;
+  g.innerHTML=`<div class="gate-box"><div class="gate-brand"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15l4-4 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h1>賽事模型工作台</h1></div>
+    <p class="small mut">請先登入。每部機只需要登入一次。</p>
+    <div class="acct-f"><input type="text" id="g-n" placeholder="帳戶名" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false"><input type="password" id="g-p" placeholder="密碼" autocomplete="current-password"></div>
+    <button type="button" class="primary gate-in" id="g-in">登入</button>
+    <p class="small" id="g-msg">${err?'<span class="neg">連線失敗，請檢查網絡再試。</span>':''}</p>
+    <details class="gate-reg"><summary>未有帳戶？建立新帳戶</summary><p class="small mut">輸入想用嘅帳戶名同密碼（最少 6 個字），然後撳下面個掣。</p><button type="button" id="g-reg">用上面嘅帳戶名同密碼建立帳戶</button></details></div>`;
+  const go=async(path)=>{const n=$('#g-n').value.trim(),pw=$('#g-p').value;if(!n||!pw){$('#g-msg').textContent='請輸入帳戶名同密碼。';return;}
+    $('#g-msg').textContent='處理緊…';try{const r=await api(path,{method:'POST',body:JSON.stringify({name:n,pw})});if(!r.ok){$('#g-msg').innerHTML=`<span class="neg">${esc(r.err||'失敗，請再試。')}</span>`;return;}gate();}
+    catch(e){$('#g-msg').innerHTML='<span class="neg">連線失敗，請再試。</span>';}};
+  $('#g-in').onclick=()=>go('/api/login');$('#g-reg').onclick=()=>go('/api/register');$('#g-p').onkeydown=e=>{if(e.key==='Enter')go('/api/login');};}
+gate();
 /* mobile: floating parlay button + tap-to-read tooltips */
 (function(){
   const fab=$('#pl-fab');if(fab)fab.addEventListener('click',()=>{setTab('log');renderDraft();const p=$('#parlay');if(p)p.scrollIntoView({behavior:'smooth',block:'start'});});

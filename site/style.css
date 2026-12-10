@@ -438,3 +438,11 @@ details.pk-safe>summary{color:inherit}
 .acct-f input{width:100%;box-sizing:border-box;font-size:16px;padding:10px;border-radius:8px;border:1px solid var(--border);background:var(--surface2);color:var(--text)}
 .acct-b{display:flex;gap:8px}.acct-b button{flex:1;padding:10px;font-size:15px}
 .acct .lnk{background:none;border:1px solid var(--border);color:var(--muted);padding:6px 10px;border-radius:8px;white-space:nowrap}
+
+body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:none!important}
+.gate{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
+.gate-box{width:100%;max-width:380px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px}
+.gate-brand{display:flex;align-items:center;gap:10px;color:#3ecf8e;margin-bottom:6px}.gate-brand h1{font-size:22px;margin:0;color:var(--text)}
+.gate-in{width:100%;padding:12px;font-size:16px;margin-top:4px}
+.gate-reg{margin-top:14px}.gate-reg summary{cursor:pointer;color:var(--muted);font-size:14px}.gate-reg button{width:100%;padding:10px;margin-top:6px}
+.gate[hidden]{display:none!important}
