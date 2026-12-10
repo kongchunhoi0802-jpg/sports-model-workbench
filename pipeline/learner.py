@@ -104,14 +104,14 @@ def prompt():
             i = len(IDX) + 1; IDX[str(i)] = (k, p['m'], p['s'])
             L.append(f"[{i}] {v.get('lg')} {v['home']} {v['res'][0]}-{v['res'][1]} {v['away']}｜推介 {p['m']} {p['s']} {p.get('line') if p.get('line') is not None else ''} @{p['o']} 模型 {p['ps']*100:.0f}%｜結果 {'贏' if p['pnl']>0 else '輸' if p['pnl']<0 else '走'}｜規則判斷 {p.get('tag')}｜統計 {st}｜{ev}")
     cats = '；'.join(f"{k} {v['n']}注 回報{v['roi']*100:+.1f}% 估錯比例{v['miss']*100:.0f}%" for k, v in LR.get('cats', {}).items() if v['n'] >= 3)
-    notes = '\n'.join(f"- ({n['id']}) {n['text']}〔證據：{n.get('ev','')}〕" for n in S['notes']) or '（暫時冇）'
+    notes = '\n'.join(f"- ({n['id']}) {n['text']}〔證據：{n.get('ev','')}；支持 {n.get('n',0)} 場〕" + (f"〔系統核對：6 季回測同類推介 {n['bt']['n']} 注、回報 {n['bt']['roi']*100:+.1f}%，唔支持呢條筆記，除非有新證據請刪走或改寫〕" if n.get('st') == 'bt_no' else '') for n in S['notes']) or '（暫時冇）'
     props = '\n'.join(f"- {p['why'][:80]} → {'已採用' if p.get('ok') else '唔採用：'+p.get('res','')}" for p in S['props'][-15:]) or '（暫時冇）'
     lgs = '、'.join((B or {}).get('football', {}).get('lgs', []))
     return f"""你係一個體育預測系統嘅「學習員」。你嘅工作係每日根據已完場嘅結果，分清楚邊啲輸係運氣、邊啲係模型真係估錯，從而令系統長遠更準。今日 {DAY}。
 重要原則：
 - 單場結果運氣成分好大。判斷要靠技術統計（足球睇射正、射門、撲救、紅牌、入球時間；NBA 睇命中率、三分、失誤、籃板），唔好見輸就話模型錯。
 - 「模型估錯」= 比賽內容本身同推介方向相反（例如推大球但兩隊射正好少）；「運氣」= 內容支持推介但結果唔係（例如射正多但門將神勇、極端手風、紅牌）；其他係「正常波動」。
-- 只有喺同一類情況重複出現（唔同場次）先可以寫成規律。樣本細就寫「觀察中」。唔好編造資料以外嘅嘢。
+- 只有喺同一類情況重複出現（唔同場次）先可以寫成規律；少過 5 場只可以寫「觀察中」，唔好寫成結論。系統會用 6 季回測核對你嘅筆記，回測唔支持嘅筆記唔會用。唔好編造資料以外嘅嘢。
 
 近期推介同結果（最多 40 注）：
 {chr(10).join(L) or '（暫時冇）'}
@@ -129,7 +129,7 @@ sp: football 或 nba；m: 勝負 / 讓球 / 大小；s（可選）: 主勝 / 和
 
 只輸出一個 JSON（香港繁體中文廣東話）：
 {{"judge":[{{"k":"上面方括號入面嘅編號（數字）","m":"盤口","s":"選項","verdict":"運氣|模型估錯|正常波動|中得穩陣|中得幸運","why":"一句理由"}}],
-"notes":[{{"id":"n1","text":"一條規律或觀察（保留舊嘅、更新、或者刪走冇證據嘅）","ev":"支持嘅場數同例子"}}],
+"notes":[{{"id":"n1","text":"一條規律或觀察（保留舊嘅、更新、或者刪走冇證據嘅）","ev":"支持嘅例子","n":支持嘅唔同場次數目（整數，要老實數，包括舊筆記累積落嚟嘅）,"sp":"football 或 nba 或 null","m":"勝負/讓球/大小 或 null","s":"選項 或 null","lg":"聯賽 或 null","dir":"neg（呢類推介要小心）或 pos（呢類推介做得好）或 null"}}],
 "proposals":[{{"sp":"football","m":"大小","s":"大","lg":null,"ps_min":null,"ps_max":null,"odds_min":null,"odds_max":null,"action":"raise","why":"點解"}}],
 "diary":"3-5 句：今日學到乜、邊啲係運氣、邊啲係模型問題、下一步觀察乜"}}
 proposals 最多 3 條，冇把握就用空陣列。notes 最多 12 條。"""
@@ -143,7 +143,8 @@ if KEY and (S.get('day') != DAY or os.environ.get('LEARNER_FORCE')) and R and (T
         for j in v.get('judge') or []:
             z = IDX.get(str(j.get('k', '')).strip('[] '))
             if z and j.get('verdict'): S['judge']['|'.join(z)] = {'v': j['verdict'], 'why': str(j.get('why', ''))[:160], 'day': DAY}
-        S['notes'] = [{'id': str(n.get('id') or f'n{i+1}'), 'text': str(n.get('text', ''))[:200], 'ev': str(n.get('ev', ''))[:120]} for i, n in enumerate(v.get('notes') or [])][:12]
+        S['notes'] = [{'id': str(n.get('id') or f'n{i+1}'), 'text': str(n.get('text', ''))[:200], 'ev': str(n.get('ev', ''))[:160],
+                       'n': int(n.get('n') or 0) if str(n.get('n') or 0).isdigit() else 0, **{k: n.get(k) for k in ('sp', 'm', 's', 'lg', 'dir')}} for i, n in enumerate(v.get('notes') or [])][:12]
         seen = {key(r) for r in S['rules']}
         for p in (v.get('proposals') or [])[:3]:
             if p.get('action') not in ('raise', 'block') or p.get('m') not in MK or p.get('sp') not in ('football', 'nba'): continue
@@ -152,6 +153,16 @@ if KEY and (S.get('day') != DAY or os.environ.get('LEARNER_FORCE')) and R and (T
             S['props'].append(rec_)
             if ok and key(p) not in seen: S['rules'].append({**rec_, 'on': True}); seen.add(key(p))
         S['diary'] = ([{'day': DAY, 'txt': str(v.get('diary', ''))[:600], 'mdl': v.get('_mdl')}] + [d for d in S['diary'] if d['day'] != DAY])[:30]
+# ---------- 核對筆記：場數夠唔夠、六季回測支唔支持 ----------
+NOTE_N = 5
+for nt in S['notes']:
+    nt['n'] = int(nt.get('n') or 0); bt = None
+    if nt.get('sp') in ('football', 'nba') and nt.get('m') in MK:
+        bt = bt_test({'sp': nt['sp'], 'm': nt['m'], 's': nt.get('s'), 'lg': nt.get('lg') if nt['sp'] == 'football' else None}); nt['bt'] = bt
+    if bt and bt.get('n', 0) >= 30 and nt.get('dir') == 'neg' and bt['roi'] > 0: nt['st'] = 'bt_no'
+    elif bt and bt.get('n', 0) >= 30 and nt.get('dir') == 'pos' and bt['roi'] < 0: nt['st'] = 'bt_no'
+    elif nt['n'] < NOTE_N: nt['st'] = 'watch'
+    else: nt['st'] = 'ok'
 S['props'] = S['props'][-60:]
 S['judge'] = {k: x for k, x in S['judge'].items() if x.get('day', '') >= (now - dt.timedelta(days=30)).strftime('%Y-%m-%d')}
 json.dump(S, open('learner.json', 'w'), ensure_ascii=False, indent=1)

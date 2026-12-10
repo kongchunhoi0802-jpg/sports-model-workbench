@@ -47,7 +47,7 @@ def brief(sp,m):
         if ls: L.append('過往賽後檢討教訓（請參考，避免重犯）：'+' / '.join(ls))
     except Exception: pass
     try:
-        NT=[n['text'] for n in json.load(open('learner.json')).get('notes',[])][:5]
+        NT=[n['text'] for n in json.load(open('learner.json')).get('notes',[]) if n.get('st')=='ok' and n.get('sp') in (None,sp)][:5]
         if NT: L.append('學習員筆記（由過往結果整理嘅規律，請參考）：'+' / '.join(NT))
     except Exception: pass
     for b in (m.get('books') or [])[:8]:
