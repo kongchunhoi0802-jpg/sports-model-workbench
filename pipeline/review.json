@@ -1,0 +1,228 @@
+{
+ "nba|2026-12-09T00:00:00Z|Atlanta Hawks|Boston Celtics": {
+  "sp": "nba",
+  "utc": "2026-12-09T00:00:00Z",
+  "lg": "NBA",
+  "home": "Atlanta Hawks",
+  "away": "Boston Celtics",
+  "res": [
+   97,
+   111
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.508,
+    "ps": 0.6517,
+    "pnl": 0.508,
+    "tag": "中咗",
+    "why": "命中率 主 36.0% / 客 46.0%，三分 主 28.0% / 客 39.0%。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 4.5,
+    "o": 1.971,
+    "ps": 0.5201,
+    "pnl": -1.0,
+    "tag": "運氣",
+    "why": "命中率 主 36.0% / 客 46.0%，三分 主 28.0% / 客 39.0%。主隊三分手風異常（高過 42% 或低過 28%），呢類輸法多數係手風，唔係模型錯。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 217.5,
+    "o": 1.952,
+    "ps": 0.5154,
+    "pnl": 0.952,
+    "tag": "中咗",
+    "why": "命中率 主 36.0% / 客 46.0%，三分 主 28.0% / 客 39.0%。"
+   }
+  ],
+  "st": {
+   "h": {
+    "fieldGoalPct": "36",
+    "threePointFieldGoalPct": "28",
+    "totalRebounds": "46",
+    "turnovers": "17"
+   },
+   "a": {
+    "fieldGoalPct": "46",
+    "threePointFieldGoalPct": "39",
+    "totalRebounds": "44",
+    "turnovers": "12"
+   }
+  },
+  "ev": [],
+  "ai": null
+ },
+ "nba|2026-12-09T02:30:00Z|Memphis Grizzlies|San Antonio Spurs": {
+  "sp": "nba",
+  "utc": "2026-12-09T02:30:00Z",
+  "lg": "NBA",
+  "home": "Memphis Grizzlies",
+  "away": "San Antonio Spurs",
+  "res": [
+   91,
+   109
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.282,
+    "ps": 0.7666,
+    "pnl": 0.28200000000000003,
+    "tag": "中咗",
+    "why": "命中率 主 37.0% / 客 39.0%，三分 主 25.0% / 客 35.0%。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 8.5,
+    "o": 1.893,
+    "ps": 0.5169,
+    "pnl": -1.0,
+    "tag": "運氣",
+    "why": "命中率 主 37.0% / 客 39.0%，三分 主 25.0% / 客 35.0%。主隊三分手風異常（高過 42% 或低過 28%），呢類輸法多數係手風，唔係模型錯。"
+   }
+  ],
+  "st": {
+   "h": {
+    "fieldGoalPct": "37",
+    "threePointFieldGoalPct": "25",
+    "totalRebounds": "51",
+    "turnovers": "14"
+   },
+   "a": {
+    "fieldGoalPct": "39",
+    "threePointFieldGoalPct": "35",
+    "totalRebounds": "48",
+    "turnovers": "12"
+   }
+  },
+  "ev": [],
+  "ai": null
+ },
+ "football|2026-12-09T20:00:00Z|Southampton|Burnley": {
+  "sp": "football",
+  "utc": "2026-12-09T20:00:00Z",
+  "lg": "英冠",
+  "home": "Southampton",
+  "away": "Burnley",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.69,
+    "ps": 0.5764,
+    "pnl": -1.0,
+    "tag": "正常波動",
+    "why": "射正 4 比 6，雙方表現接近，細節決定勝負。模型估呢注有 58% 會中，即係本身都有 42% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.53,
+    "ps": 0.6437,
+    "pnl": -1.0,
+    "tag": "運氣",
+    "why": "兩隊合共射門 37 次、射正 10 次，兩個門將救咗 8 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 64% 會中，即係本身都有 36% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "22",
+    "shotsOnTarget": "4",
+    "wonCorners": "8",
+    "possessionPct": "48.4",
+    "saves": "5",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "6",
+    "wonCorners": "3",
+    "possessionPct": "51.6",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "63'",
+    "Goal",
+    "Goal! Southampton 1, Burnley 0. Lewis Dobbin (Southampton) right footed shot from very close range to the bott"
+   ],
+   [
+    "90'+6'",
+    "Goal - Volley",
+    "Goal! Southampton 1, Burnley 1. Zeki Amdouni (Burnley) right footed shot from the centre of the box to the bot"
+   ]
+  ],
+  "ai": null
+ },
+ "football|2026-12-09T20:00:00Z|Castellon|Eibar": {
+  "sp": "football",
+  "utc": "2026-12-09T20:00:00Z",
+  "lg": "西乙",
+  "home": "Castellon",
+  "away": "Eibar",
+  "res": [
+   2,
+   0
+  ],
+  "picks": [
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.667,
+    "ps": 0.6103,
+    "pnl": -1.0,
+    "tag": "模型估錯",
+    "why": "兩隊合共只射正 6 次，比賽比預期悶，模型高估咗入球。模型估呢注有 61% 會中，即係本身都有 39% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "11",
+    "shotsOnTarget": "4",
+    "wonCorners": "4",
+    "possessionPct": "51.5",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "7",
+    "shotsOnTarget": "2",
+    "wonCorners": "2",
+    "possessionPct": "48.5",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "6'",
+    "Goal",
+    "Israel Suero (Castellón) Goal at 6'"
+   ],
+   [
+    "24'",
+    "Goal",
+    "Antonio Gala (Castellón) Goal at 24'"
+   ]
+  ],
+  "ai": null
+ }
+}
