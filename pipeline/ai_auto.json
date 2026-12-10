@@ -2411,5 +2411,157 @@
    }
   },
   "arena_asof": "2026-12-10 11:19 HKT"
+ },
+ "nba|2026-12-11T02:00:00Z|Phoenix Suns|Oklahoma City Thunder": {
+  "summary": "雷霆受到傷兵潮嚴重打擊，核心 Chet Holmgren、Jalen Williams 及 Cason Wallace 等多名主力缺陣；太陽方面迎來新援 Dejounte Murray 首秀，僅 Mark Williams 缺陣。雖然雙方近 5 場皆為 1 勝 4 負，但雷霆殘陣作客讓 3.5 分偏硬，太陽主場受讓具備一定競爭力。",
+  "risk": "Dejounte Murray 剛傷癒首秀與球隊磨合存疑，且 Gilgeous-Alexander 單核帶隊仍具極高破壞力。",
+  "src": [
+   {
+    "t": "iheart.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoluydrU2zOredhHv8H54zuLSQi-TvuC5vNY9JYMMPguMeRiBT0kx0s1J-OE7DP99AZeI2cyP50y0XJaPmMoLDe_-nsKZ5dXEhpCXPva-odaTbXK4h3LXLLsEKklCKyGipReDtrSr50CrMMPkDhYF5qY97EXm0Y5xd-hbvNErXXvLeBzievRRfYC96JtrH1RI8QqHLZWBI"
+   },
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwfvhzLkVZdI8muakZzvQDpswHS-1WSMMY28TKAOCgQ0_CeqjH_8b0g67ewo_kZQNHbvs0MDF2yBHs5UboDQJHPoP9p1lBlpXQQsXyMYx3dN040ijvYC9qY2D5zruGBm30vblBdisIA2Jdk4PvvF3J2KdmIulGzLuHEptmbW852I4RDBlREWFdqZzPTsptaw=="
+   },
+   {
+    "t": "rotowire.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp8eNsE9PjfU0dkMziG-0Sbvi6yGlFh9AjxdETr4YXw12X05dgNI9Jv-cjgyaUua7endYPkuMvKjOKG9Uc2lXuM6cqQ2qCteJlrjQtEkZEY1JSinx4dmb3iTuoD4gWPjHqBU3S0n-6n9ApQWXwHbG8VUty0fwAaGkTfB0gO5DPrx7AAD6IdyLe9h7FhLH9AKoPva3310EQ74Z-SwqD"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoahIr1KOw1mFnWO_kAe3WXfwR7rxWS8Wtz3lL8rlZoyhYIdd0JOa58pR2-fkALVyOalZiBNOxk6x511a49h_CGEbiTXx3LKK1aSM0oQdfm4YiN96sojuntx6PF9NSWJleLdg3Nc6w2ld5jc6e1hNslA9RNwXH2V0ZMWfYVDTieEpfqh56JRjxLY45The1gparQPzwfBzRl4THDz0O-T2DF7RK3IB3YPk0spNqN53rQAoiOQmyvUNReiSHBsiFvJYSXfbLVlE4U_4hbdwd3J8bt9qB"
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.41,
+   0.59
+  ],
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "主",
+    "conf": "低至中"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-10 12:15 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "值博",
+   "why": "雷霆多名先發與主力輪換缺陣，太陽陣容相對完整且有 Murray 首秀加盟，主勝回報率具吸引力。",
+   "m": "勝負",
+   "o": 2.41,
+   "ev": -0.0744,
+   "ps": 0.3841
+  },
+  "ou": {
+   "line": 220.5,
+   "over": 0.52
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": null,
+    "ml": [
+     0.47,
+     0.53
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中"
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "中"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "雷霆多名主力缺陣，SGA 單核帶隊；太陽主場、傷兵較少，盤口對雷霆過於樂觀。",
+     "m": "勝負",
+     "o": 2.41,
+     "ev": -0.0744,
+     "ps": 0.3841
+    },
+    "ou": {
+     "line": 220.5,
+     "over": 0.46
+    },
+    "summary": "雷霆有多名主力缺陣（Holmgren、Jalen Williams、Wallace 等），只能由 SGA 單核帶隊作客；太陽傷兵較少但 Mark Williams 缺陣，且 Dejounte Murray 首秀磨合存疑。雙方近5場同樣1勝4負，但盤口仍開雷霆作客 -3.5、客勝低水，明顯高估雷霆殘陣。因此主勝與主+3.5 有值博；總分因雷霆得分點減少稍稍偏向小分。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.45,
+     0.55
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低"
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "無",
+     "view": "不確定",
+     "why": "所列選項最高賠率係太陽主勝 2.41，未達 2.5 嘅冷門門檻。"
+    },
+    "ou": {
+     "line": 220.5,
+     "over": 0.5
+    },
+    "summary": "雷霆缺少 Holmgren、Jalen Williams 等五人，削弱護框同進攻支援，但 Gilgeous-Alexander 同 Hartenstein 仍在預計首發名單，太陽就缺少 Mark Williams。兩隊近五場同為 1 勝 4 負，Murray 據報會迎來太陽首秀，暫時未有今季同呢套陣容磨合嘅比賽可參考。我估太陽主勝 45%、雷霆客勝 55%，較 DraftKings 保本門檻分別高 3.5 同低 7.8 個百分點，主因係雷霆同時少咗 Holmgren 同 Jalen Williams，而太陽有主場優勢。太陽 +3.5 估計有 55% 機會過盤，220.5 大分估 50%，現有資料不足以支持大小盤任何一邊。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": null,
+    "ml": [
+     0.46,
+     0.54
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "主勝賠率 2.41 未到 2.5，但仍係冷門；雷霆五人傷缺而太陽只缺一中鋒，且其他莊開太陽更短，保本線約 41.5% 低過我估嘅 46%。",
+     "m": "勝負",
+     "o": 2.41,
+     "ev": -0.0744,
+     "ps": 0.3841
+    },
+    "ou": {
+     "line": 220.5,
+     "over": 0.51
+    },
+    "summary": "雷霆同時缺 Holmgren、Jalen Williams、Wallace、Jaylin Williams 同 Sorber，預計只靠 SGA、Hartenstein、Caruso 等撐起；太陽只缺 Mark Williams，主場有 Booker、Bridges，Murray 交易後首秀。雙方近五場都係 1 勝 4 負，我獨立估太陽勝算約 46%、雷霆 54%，同 2.41 所含約 41.5% 相差超過 3 個百分點，而且其他莊太陽多在 2.10–2.28、讓分有 2.5 至 3.5 分歧，呢條太陽盤偏長。讓分表面有受讓空間，但冇投射效率同三分數據，按過往教訓唔靠主場受讓；總分亦缺節奏資料，維持接近盤口。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-10 12:15 HKT"
  }
 }
