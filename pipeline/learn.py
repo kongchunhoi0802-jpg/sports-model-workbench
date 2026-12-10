@@ -8,6 +8,8 @@ MIN_N, BLOCK_N = 50, 100
 now = dt.datetime.now(dt.timezone.utc)
 T = json.load(open('track.json')) if os.path.exists('track.json') else {'matches': {}}
 R = json.load(open('review.json')) if os.path.exists('review.json') else {}
+# 學習員 AI 有判斷就用佢嘅（睇埋技術統計），冇先用規則判斷
+LJ = (json.load(open('learner.json')) if os.path.exists('learner.json') else {}).get('judge', {})
 def rec(r):
     return (r.get('ps') or 0) >= .5 and max(r.get('ev') or -1, r.get('evb') or -1) > (-.01 if 'evb' in r else -.03)
 C = {}
@@ -18,7 +20,7 @@ def add(k, pnl, tag):
         c['loss'] += 1; c['miss'] += tag == '模型估錯'
 for k, x in T['matches'].items():
     if not x.get('res'): continue
-    rv = {(p['m'], p['s'], p.get('line')): p.get('tag') for p in (R.get(k) or {}).get('picks', [])}
+    rv = {(p['m'], p['s'], p.get('line')): (LJ.get(f"{k}|{p['m']}|{p['s']}") or {}).get('v') or p.get('tag') for p in (R.get(k) or {}).get('picks', [])}
     for r in x['mkts']:
         if r.get('pnl') is None or not r.get('o') or not rec(r): continue
         tag = rv.get((r['m'], r['s'], r.get('line')))

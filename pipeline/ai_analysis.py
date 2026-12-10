@@ -46,6 +46,10 @@ def brief(sp,m):
         ls=[x['txt'] for x in LR.get('lessons',[]) if x['sp']==sp][:4]
         if ls: L.append('過往賽後檢討教訓（請參考，避免重犯）：'+' / '.join(ls))
     except Exception: pass
+    try:
+        NT=[n['text'] for n in json.load(open('learner.json')).get('notes',[])][:5]
+        if NT: L.append('學習員筆記（由過往結果整理嘅規律，請參考）：'+' / '.join(NT))
+    except Exception: pass
     for b in (m.get('books') or [])[:8]:
         L.append(f"莊家 {b['b']}：" + '；'.join(f"{k} {v}" for k,v in b.items() if k!='b'))
     return '\n'.join(L)

@@ -10,6 +10,7 @@ python ai_analysis.py
 python track.py
 python review.py || echo 'review skipped'
 python learn.py || echo 'learn skipped'
+python learner.py || echo 'learner skipped'
 python live_bt.py || echo 'live model update failed (kept previous)'
 cp data.json bt_rows.json ../data/
 [ -f reviews.json ] && cp reviews.json ../data/
