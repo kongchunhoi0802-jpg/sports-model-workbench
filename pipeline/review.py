@@ -105,18 +105,20 @@ def ai(x, picks, st):
     p = ('你係審慎嘅體育分析員。以下係一場已完場比賽同賽前推介。用香港繁體中文廣東話口語，根據資料解釋推介點解贏／輸，'
          '分清楚係運氣（例如射正多但入唔到、手風、紅牌、傷退）定係賽前判斷有問題。唔好編造資料以外嘅事。只輸出 JSON：'
          '{"why":"2-3 句原因","lesson":"一句下次要留意乜（冇就寫「呢場唔使改」）"}\n\n' + '\n'.join(L))
-    try:
-        r = requests.post(BASE + '/v1/chat/completions', headers={'Authorization': 'Bearer ' + KEY},
-                          json={'model': os.environ.get('REVIEW_MODEL') or 'gemini-3.8-flash', 'temperature': .2, 'max_tokens': 4000,
-                                'messages': [{'role': 'user', 'content': p}]}, timeout=120)
-        r.raise_for_status(); t = r.json()['choices'][0]['message']['content'] or ''
-        g = re.search(r'\{.*\}', re.sub(r'<think>.*?</think>', '', t, flags=re.S), re.S); v = json.loads(g.group(0)); used += 1
-        return {'why': str(v.get('why', ''))[:400], 'lesson': str(v.get('lesson', ''))[:160]}
-    except Exception as e:
-        print('review ai fail', repr(e)[:150]); return None
+    for mdl in [os.environ.get('REVIEW_MODEL') or 'gemini-3.8-flash', 'gemini-2.5-flash', 'deepseek-v4-flash']:
+        try:
+            r = requests.post(BASE + '/v1/chat/completions', headers={'Authorization': 'Bearer ' + KEY},
+                              json={'model': mdl, 'temperature': .2, 'max_tokens': 4000,
+                                    'messages': [{'role': 'user', 'content': p}]}, timeout=120)
+            r.raise_for_status(); t = r.json()['choices'][0]['message']['content'] or ''
+            g = re.search(r'\{.*\}', re.sub(r'<think>.*?</think>', '', t, flags=re.S), re.S); v = json.loads(g.group(0)); used += 1
+            return {'why': str(v.get('why', ''))[:400], 'lesson': str(v.get('lesson', ''))[:160], 'mdl': mdl}
+        except Exception as e:
+            print('review ai fail', mdl, repr(e)[:150])
+    return None
 n = 0
 for k, x in T['matches'].items():
-    if not x.get('res') or (k in R and R[k].get('v') == 2) or ts(x['utc']) < now - dt.timedelta(days=4): continue
+    if not x.get('res') or (k in R and R[k].get('v') == 2 and (R[k].get('ai') or not any(p.get('rec') for p in R[k]['picks']) or R[k].get('ait', 0) >= 3)) or ts(x['utc']) < now - dt.timedelta(days=4): continue
     # 所有盤口都檢討（網站只顯示用戶買咗嘅）；rec=1 係模型當時嘅推介
     picks = [dict(m=r['m'], s=r['s'], line=r['line'], o=r['o'], ps=r.get('ps') or 0, pnl=r.get('pnl'),
                   rec=int((r.get('ps') or 0) >= .5 and max(r.get('ev') or -1, r.get('evb') or -1) > (-.01 if 'evb' in r else -.03)))
@@ -129,6 +131,7 @@ for k, x in T['matches'].items():
     R[k] = {'sp': x['sp'], 'utc': x['utc'], 'lg': x['lg'], 'home': x['home'], 'away': x['away'], 'res': x['res'], 'picks': picks,
             'st': {s: {kk: st['t'][s].get(kk) for kk in ('totalShots', 'shotsOnTarget', 'wonCorners', 'possessionPct', 'saves', 'redCards', 'fieldGoalPct', 'threePointFieldGoalPct', 'totalRebounds', 'turnovers') if kk in st['t'][s]} for s in ('h', 'a')},
             'ev': st['ev'], 'v': 2, 'ai': old.get('ai') or (ai(x, [p for p in picks if p['rec']], st) if any(p['rec'] for p in picks) else None)}
+    if not R[k]['ai'] and any(p['rec'] for p in picks): R[k]['ait'] = old.get('ait', 0) + 1
     if R[k]['ai'] and not old.get('ai'): R[k]['ai_day'] = DAY
     elif old.get('ai_day'): R[k]['ai_day'] = old['ai_day']
     n += 1
