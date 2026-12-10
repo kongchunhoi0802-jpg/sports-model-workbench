@@ -180,9 +180,9 @@ def indep(p):
     p=re.sub(r'2\. 你的勝率應以融合模型[^\n]*','2. 你要獨立估計機會率：系統冇俾你任何模型數字，唔好照抄賠率換算出嚟嘅機會率；按傷兵、首發、近況、主客場、賽程密度、對賽等自己判斷。同賠率相差超過 3 個百分點就要喺 summary 講清楚理由。summary 要係你自己嘅分析，3-5 句。',p)
     p=p.replace('如果沒有明確優勢，lean 用空陣列。','lean 只放你估嘅機會率高過賠率保本所需（1/賠率）嘅選項；如果冇，用空陣列。')
     return p
-def arena(sp,m,p):
+def arena(sp,m,p,only=None):
     out={};p=indep(p)
-    for mdl in ARENA:
+    for mdl in (only or ARENA):
         try:
             c=clean(sp,m,arena_one(mdl,p))
             out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary')},ind=1)
@@ -254,6 +254,16 @@ if prov and prov[0]=='DEEPSEEK_API_KEY':
     except Exception as e: print('AI balance check fail',repr(e)[:120])
     if now.weekday()<5 and (1<=now.hour<4 or 6<=now.hour<10): H=min(H,4.0);print('AI: DeepSeek 繁忙時段，只分析 4 小時內場次')
 DAY=(now+dt.timedelta(hours=8)).strftime('%Y-%m-%d');DCAP=int(os.environ.get('AI_DAILY',60));dn=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('asof','')).startswith(DAY))
+# 今日精選（未來 24 小時、勝率 50%+ 嘅主推按期望值排頭 10 場）一定分析，唔受篩選限制，並且優先做
+def _pev(r): return max(r.get('ev') if r.get('ev') is not None else -9,r.get('evb') if r.get('evb') is not None else -9)
+PKS=[]
+for sp in('football','nba'):
+    for m in M[sp]:
+        hrs=(ts(m)-now).total_seconds()/3600
+        if not(0<hrs<=24): continue
+        c=[_pev(r) for r in m['mkts'] if r.get('o') and r.get('pb') in('Blend','Blend-Plus','Auto') and r.get('ev') is not None and (r.get('ps') or 0)>=.5]
+        if c: PKS.append((max(c),key(sp,m)))
+PKS={k for _,k in sorted(PKS,reverse=True)[:int(os.environ.get('AI_PICKS',10))]};print('今日精選必分析',len(PKS))
 if prov and prov[0]=='RELAY_ANY':
     H=float(os.environ.get('AI_HOURS',12));MAX=min(MAX,max(0,DCAP-dn));print('AI relay: 今日已分析',dn,'上限',DCAP)
     an=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('arena_asof') or '').startswith(DAY));ACAP=int(os.environ.get('ARENA_DAILY',20));print('AI 擂台今日',an,'上限',ACAP)
@@ -271,21 +281,26 @@ if prov and prov[0]=='RELAY_ANY':
         for sp in('football','nba'):
             for m in M[sp]:
                 k=key(sp,m);v=cache.get(k);hrs=(ts(m)-now).total_seconds()/3600
-                if v and not v.get('arena') and 0<hrs<=H and _aq(m): cand.append((_bev(m),k,v))
-        for _,k,v in sorted(cand,reverse=True)[:max(0,ACAP-an)]:
+                if v and not v.get('arena') and not v.get('ap') and not v.get('arr') and 0<hrs<=(24 if k in PKS else H) and (k in PKS or _aq(m)): cand.append((k in PKS,_bev(m),k,v))
+        cand.sort(reverse=True);room=max(0,ACAP-an)
+        for pk_,_,k,v in cand:
+            if not pk_:
+                if room<=0: continue
+                room-=1
             cache[k+'|old']=v;cache.pop(k);print('擂台補做',k)
+        # 擂台有 AI 冇回覆：下一次更新只補返缺咗嗰幾個（每場補一次）
+        MM={key(sp,m):(sp,m) for sp in('football','nba') for m in M[sp]}
+        for k,v in list(cache.items()):
+            if not(isinstance(v,dict) and v.get('ap')) or k not in MM: continue
+            sp,m=MM[k]
+            if ts(m)<=now: v.pop('ap',None);continue
+            A=v.get('arena') or {};miss=[x for x in ARENA if ARENA_NAME.get(x,x) not in A]
+            if miss:
+                B=arena(sp,m,v['ap'],miss);A.update(B);print('擂台補缺',k,list(B),'仍缺',[x for x in miss if ARENA_NAME.get(x,x) not in B])
+                if A: v['arena']=A;v.setdefault('arena_asof',v.get('asof'))
+            v['arr']=v.get('arr',0)+1;v.pop('ap',None)
 if prov:
     HN=max(H,float(os.environ.get('AI_HOURS_NBA',22)))  # NBA 多數喺香港早上開波，提早分析
-    # 今日精選（未來 24 小時、勝率 50%+ 嘅主推按期望值排頭 10 場）一定分析，唔受篩選限制，並且優先做
-    def _pev(r): return max(r.get('ev') if r.get('ev') is not None else -9,r.get('evb') if r.get('evb') is not None else -9)
-    PKS=[]
-    for sp in('football','nba'):
-        for m in M[sp]:
-            hrs=(ts(m)-now).total_seconds()/3600
-            if not(0<hrs<=24): continue
-            c=[_pev(r) for r in m['mkts'] if r.get('o') and r.get('pb') in('Blend','Blend-Plus','Auto') and r.get('ev') is not None and (r.get('ps') or 0)>=.5]
-            if c: PKS.append((max(c),key(sp,m)))
-    PKS={k for _,k in sorted(PKS,reverse=True)[:int(os.environ.get('AI_PICKS',10))]};print('今日精選必分析',len(PKS))
     for sp,m in sorted([(sp,m) for sp in('football','nba') for m in M[sp]],key=lambda x:(key(*x) not in PKS,x[0]!='nba',x[1]['utc'])):
         if True:
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
@@ -298,9 +313,10 @@ if prov:
                     o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+1
                     if cache[k].get('lp') and o_.get('asof'): cache[k]['prev']=(o_.get('prev') or {k2:o_.get(k2) for k2 in('asof','lean','p3','ml','ou')})  # 保留最早一次分析，用嚟睇臨場有冇改口
                     if o_.get('arena'): cache[k]['arena']=o_['arena'];cache[k]['arena_asof']=o_.get('arena_asof')
-                if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and an<ACAP and any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts']):
+                if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and (pk_ or an<ACAP) and (pk_ or any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])):
                     A=arena(sp,m,raw['_p'])
                     if A: cache[k]['arena']=A;cache[k]['arena_asof']=cache[k]['asof'];an+=1;print('arena ok',k,list(A))
+                    if len(A)<len(ARENA): cache[k]['ap']=raw['_p'];cache[k].pop('arr',None)  # 有 AI 冇回覆，下次更新補
             except Exception as e:
                 if k+'|old' in cache: cache[k]=cache.pop(k+'|old')
                 print('AI fail',k,repr(e)[:200]);continue
@@ -317,7 +333,7 @@ for sp in('football','nba'):
     for m in M[sp]:
         v=cache.get(key(sp,m))
         if not v: continue
-        m['ai']=v
+        m['ai']={kk:vv for kk,vv in v.items() if kk!='ap'}
         for l in v.get('lean',[]):
             if l['conf'] in('中','中至高','高'):
                 r=next((r for r in m['mkts'] if r['m']==l['m'] and r['s']==l['s'] and r.get('o')),None)
