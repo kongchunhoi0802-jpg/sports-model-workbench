@@ -4062,64 +4062,71 @@
   "arena_asof": "2026-12-11 00:58 HKT"
  },
  "nba|2026-12-11T00:30:00Z|Brooklyn Nets|New Orleans Pelicans": {
-  "summary": "籃網受 Traore 及 Wagner 缺陣影響需變更後場輪換，但球隊近期錄得2連勝，士氣不俗；塘鵝則吞下2連敗且有 Mathurin 等多名輪換出戰成疑。各莊家開盤接近五五波，盤口略微傾向塘鵝讓 1.5 分，但兩隊勝負差距極微。",
-  "risk": "籃網受控衛傷病影響組織穩定性，而塘鵝多名邊緣輪換臨場能否上陣將影響板凳深度，且勝負受三分手風波動影響極大。",
+  "summary": "籃網近況較佳正處於2連勝，且今季首度交鋒曾以145:111大勝鵜鶘；鵜鶘近5場僅得1勝且輪換球員Mathurin等人出戰成疑。雖然鵜鶘先發有Zion坐鎮令莊家盤口稍微看好客隊，但融合模型推算籃網淨勝2.4分，受讓1.5分具備防守空間。",
+  "risk": "鵜鶘先發陣容相對完整且內線衝擊力強，若籃網外線手風不順，可能重蹈覆轍失去受讓優勢。",
   "src": [
    {
+    "t": "nba.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM8tqQ9yxn-FZJG3xAWmt9eoOYYhUR_VZyHtIYVJRLEeviVNbEgNYkIPEHdVU4pKbqTRyDJGvXaHUZVXlpZsHTUkco-zXhDl8_Y3IuEpQUe2hcN9nAU0OmjDpF9v_eSRHqNjjf2Y8RJXE3luej4_tjTXKin98AV9oEh1CvpWjQFO4GpiKoVlA="
+   },
+   {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQtepncnBDbVY7Quzhm_u9bB_Bqb8A5uPiB04vDC_fYTEcHnbfVokJL_JrjZCvnytooWWmX8mrBgcFoMuSxZ58H2hRu1HFViPppnOgptddego4x3E953RvjEJSGQ=="
+   },
+   {
+    "t": "vavel.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhMTF3zmegnnPq1-QbpnQkaOajWqESFK2izQs1jhQwp0CN_zgnKHHpIbRTBv_E3g2zjEKA87IMAJjsnHPnZNiUjJNr2l2zi2RwNpTRGvTQX59yMbKu9arfw6d2pWbPHhH8F-MkokOADC0NCB0-2Q_ee5cevkTyY-HB6L_T6r3SnIJ-3QZqTdmzBAcv2EkAdKOowRPCLdEKypK2yCSgnDqpZ6X6O8voLuXDwSzh"
+   },
+   {
     "t": "si.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuQAWkhWgnXB1Ux5me3W_WiUOz_Fao7ps6J3EBeRCiQ8XrtJN79QvaodQJxM1pszWXfsIXIYqFguAVAkRplgPYm-R7n-I3z-SKGFU2Q6iLkWcxayYZs0NbkMc6O0bx5FKGujYHVUJQ9Xv5ShD9GpB6hU3wb0YbwFY="
-   },
-   {
-    "t": "nbcsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDvbwxdwIddF62cQKW5AegaKa_lTmCVJkAg0J6up0wWnKw0vNaKLVeYdMLMaRHvvlTeQHYShKbgeM6hExlfHQ8ch_kGji0WxKdC1JQEb-C_PBCIn-uV2K3QTLhDkSZHJ-oNjEbdCQgs7tD1lF8kKtXTa_7s4uF2tnlZMGfxC721Sc7qEnzFjleefXnGQeQFJ8SjfGWiTOaK3pEKh0Wv8Z3Lv32RoX-mORA"
-   },
-   {
-    "t": "nbcsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTi7xP061Ikxxx1QWGkQ33vO-4uvAq3HaNY8wY1Tbk3_ACfGyl-j050U6LamsReocMXS9PmSx5Bz2SUq9X28rzGh8YpbTMzUXKf12Z2eIB6FGy1grKiuDWzNLYgtOOXeh6SEmXGU5CjLQtV4cLOT1a9z_Ci3pxVSU7ow2KG_WH5ODlMKOkYkScp_d2iRAr5u_W1sLhPJCCjI9V1O7ElbdtGc6gkweLgCgs"
-   },
-   {
-    "t": "fantasyteamadvice.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbmAtxCi8hthDWWVkPslDi-kCWvr1ftj8rdV5wnrLgntlUvHQWrQ-0Ja9dH2OudDw0P76Q0Q6y_U0PGp_gmbnTAifdY1elNHN4C_SBaF5-aVke5M3dzlPYEsbBm_GVb-L20rG1D8_LgLY1omdEidh_7plkdlhWQBJG"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIm4FpxHQcPRjo_16M686niK57cHyhFasdgTCK-T0laxngwML_xqbf5TGqMeAqBEaPyRQVxmfZDD8uB84NhtTCmIfLXI34zCYolWhNAbG2B5_Vn2KLPgENEiEgARhz2aJfsr4j_sWX_zBbkXe_PtPmCxQLP4Kaajc="
    }
   ],
   "p3": null,
   "ml": [
-   0.485,
-   0.515
+   0.49,
+   0.51
   ],
   "lean": [
    {
     "m": "讓球",
     "s": "主",
-    "conf": "低",
+    "conf": "低至中",
     "o": 1.909
    }
   ],
   "auto": true,
-  "asof": "2026-12-11 07:23 HKT",
+  "asof": "2026-12-11 07:34 HKT",
   "lu": false,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
-   "s": "無（雙方賠率均低於2.5",
+   "s": "無（雙方賠率皆低於 2.",
    "view": "不確定",
-   "why": "本場雙方賠率相當接近，無賠率達2.5或以上的實質冷門選項。"
+   "why": "本場雙方賠率接近五五波，沒有賠率達 2.5 或以上的冷門選項。"
   },
   "ou": {
    "line": 228.5,
-   "over": 0.52
+   "over": 0.525
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-11 01:06 HKT",
-   "lean": [],
+   "asof": "2026-12-11 07:23 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "主",
+     "conf": "低",
+     "o": 1.909
+    }
+   ],
    "p3": null,
    "ml": [
-    0.505,
-    0.495
+    0.485,
+    0.515
    ],
    "ou": {
-    "line": 230.5,
-    "over": 0.508
+    "line": 228.5,
+    "over": 0.52
    }
   },
   "first": {
@@ -4141,10 +4148,54 @@
    "DeepSeek Pro": {
     "p3": null,
     "ml": [
-     0.47,
-     0.53
+     0.54,
+     0.46
     ],
     "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.971
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低至中",
+      "o": 1.909
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低至中",
+      "o": 1.87
+     }
+    ],
+    "dog": {
+     "s": "無冷門選項",
+     "view": "不確定",
+     "why": "本場各選項賠率均低於 2.5，未見符合門檻的冷門方。"
+    },
+    "ou": {
+     "line": 228.5,
+     "over": 0.57
+    },
+    "summary": "籃網僅缺 Wagner、Traore，主場兼近況 3 勝 2 負（2 連勝），且本季首戰曾以 145:111 大勝鵜鶘。鵜鶘近 5 場僅 1 勝並有 Mathurin、Matkovic、Jordan 出戰成疑，客場隱憂較大。Draft Kings 客勝偏熱（1.87）與 Unibet/1xBet 主勝低至 1.75 有明顯分歧，我認為市場對鵜鶘的反彈預期過高。故估算主勝 54% 高於 Draft Kings 保本所需，主+1.5 及大分亦有值博空間。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.56,
+     0.44
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.971
+     },
      {
       "m": "讓球",
       "s": "主",
@@ -4155,7 +4206,7 @@
     "dog": {
      "s": "客勝",
      "view": "不確定",
-     "why": "客勝賠率約 1.87，未達 2.5 冷門門檻；塘鵝傷病情況若臨場惡化，客勝值博性下降。",
+     "why": "所列賠率均未達 2.5，沒有符合題目定義的 2.5 或以上冷門選項；鵜鶘近況較差，但首發及幾名輪換球員的實際出賽狀態仍有不確定性。",
      "m": "勝負",
      "o": 1.87,
      "ev": -0.027,
@@ -4163,28 +4214,9 @@
     },
     "ou": {
      "line": 228.5,
-     "over": 0.5
+     "over": 0.51
     },
-    "summary": "籃網有 Traore、Wagner 缺陣，並由新秀 Brown Jr. 任正選控衛，令主勝機率下調至約 47%，低於賠率隱含逾 3 個百分點；但主隊近期 2 連勝，塘鵝三人出戰成疑兼近 2 連敗，形勢未算明朗。讓分主隊受讓 1.5 分較有值博空間。大小方面，雙方後場與內線輪換不整，大分機率僅約五成，低於賠率保本所需。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": null,
-    "ml": [
-     0.505,
-     0.495
-    ],
-    "lean": [],
-    "dog": {
-     "s": "無賠率達 2.5 嘅選項",
-     "view": "不確定",
-     "why": "所列賠率最高係 Betfair 客勝 2.08，未達冷門評估門檻。"
-    },
-    "ou": {
-     "line": 228.5,
-     "over": 0.5
-    },
-    "summary": "按所附傷兵資料，籃網 Traore 同 Wagner 缺陣，Brown Jr. 預計頂上正選控衛；塘鵝 Mathurin、Matković 同 Jordan 出戰成疑，雙方首發仍未官宣。籃網近期兩連勝兼有主場優勢，塘鵝近五場兩勝三負兼兩連敗，但籃網完整近五場、雙方賽程密度同今季對賽資料欠奉，我只畀籃網輕微優勢。DraftKings 客勝保本門檻約 53.5%，比我估嘅 49.5% 高約 4 個百分點，而 1xBet 反而將籃網列為讓分方，市場對邊隊應該佔優有分歧。大 228.5 嘅保本門檻約 53.5%，比我估嘅 50% 高約 3.5 個百分點，因為欠缺近期節奏同投射效率數據，其他莊家較高嘅總分線亦只係市場報價。",
+    "summary": "籃網近 5 場 3 勝 2 負並有 2 連勝，鵜鶘近 5 場 1 勝 4 負、連敗 2 場；本季首次交手籃網曾大勝，但單場大比分不宜直接視為穩定優勢。籃網兩名球員確定缺陣；鵜鶘 Jordan、Mathurin、Matkovic 在消息中列為出戰成疑，而所給輪換資料亦列出缺陣權重，狀態並未完全確定。估籃網勝率 56%，較主勝賠率 1.971 的保本率高約 5 個百分點，主要依據主場及近期走勢；預計首發與傷病消息未有獨立確認，故信心有限。",
     "ind": 1
    },
    "Grok": {
@@ -4199,12 +4231,18 @@
       "s": "主勝",
       "conf": "低",
       "o": 1.971
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低",
+      "o": 1.87
      }
     ],
     "dog": {
      "s": "主勝",
      "view": "值博",
-     "why": "全場冇2.5或以上大冷；呢條線稍為冷門嘅係主勝1.971，我估約53%高過保本約50.7%，但其他莊家多數未把主隊當冷門，信心只係低。",
+     "why": "呢條盤主勝先係稍為冷門，但賠率只得1.971，未到2.5長賠。近況同主場令我估嘅53%仍高過保本約51%，不過各莊方向唔一致，優勢有限。",
      "m": "勝負",
      "o": 1.971,
      "ev": -0.0549,
@@ -4212,81 +4250,74 @@
     },
     "ou": {
      "line": 228.5,
-     "over": 0.53
+     "over": 0.56
     },
-    "summary": "官方未公佈首發。籃網Wagner（膝）、Traore（腿筋）確定缺陣，預計由新秀Brown Jr.頂正選控衛配Randle；塘鵝Jordan（生病）、Mathurin（腳）、Matković（跟腱）只係出戰成疑，預計Zion、Murphy仍會上。近況只知塘鵝近5場2勝3負兼2連敗，籃網近期2連勝，完整近5場欠奉。我獨立估主勝約53%、客勝約47%，較呢條線換算後嘅主勝約49%高出約4個百分點，理由係主場、連勝對連敗同塘鵝輪換成疑，而唔係照抄賠率；但1xBet、Betfair、Unibet、Betclic、Coolbet等已把主隊定得更熱或接近均勢，888同William Hill更係五五，所以只係相對呢個1.971先見值。無可靠三分同整體投射數據，讓球同228.5大小都保持保守。",
+    "summary": "籃網主場，近五場3勝2負兼兩連勝；鵜鶘1勝4負兼兩連敗。Traore（腿筋）、Wagner（膝）確定缺陣，另有四人下放發展聯盟；鵜鶘Mathurin、Matkovic、Jordan成疑，但預計首發Fears、Jones、Murphy、Zion、Missi仍在，影響主要喺輪換。各莊方向分歧：DraftKings略傾客勝，888同William Hill近五五，部分歐洲莊略傾主隊。我獨立估主勝53%、客勝47%，高過主勝1.971保本約51%大約三個百分點，依據係近況同主場而唔係照抄賠率；總分228.5低過同業230.5至231.5，估大分約56%。搜尋話本季首次交手，又提到145:111，兩者矛盾，該比分唔計權重；讓球欠三分同投射效率，保持保守。",
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-11 07:23 HKT",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Brooklyn Nets 對 客隊 New Orleans Pelicans，開賽 UTC 2026-12-11T00:30:00Z\n本地模型（已計缺陣調整）：主隊淨勝 +2.4 分，總分 230.4\n- 勝負 主勝 ：賠率 1.971，莊家隱含 48.7%，融合模型 47.9%\n- 勝負 客勝 ：賠率 1.87，莊家隱含 51.3%，融合模型 52.0%\n- 讓球 主 1.5：賠率 1.909，莊家隱含 50.0%，融合模型 53.3%\n- 讓球 客 -1.5：賠率 1.909，莊家隱含 50.0%，融合模型 46.7%\n- 大小 大 228.5：賠率 1.87，莊家隱含 51.1%，融合模型 51.9%\n- 大小 小 228.5：賠率 1.952，莊家隱含 48.9%，融合模型 48.1%\nESPN 傷兵 Brooklyn Nets：Moritz Wagner(Out)、Nolan Traore(Out)\n本地缺陣調整：模型讓分因傷病變動 +0.0 分（以主隊計）\n- New Orleans Pelicans 輪換球員 D. Jordan：價值 6.4，缺陣權重 0.3\n- New Orleans Pelicans 輪換球員 B. Mathurin：價值 2.7，缺陣權重 0.3\n- New Orleans Pelicans 輪換球員 K. Matkovic：價值 2.2，缺陣權重 0.3\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 DraftKings：ml [1.970873786407767, 1.8695652173913042]；sp [1.5, 1.9090909090909092, 1.9090909090909092]；tot [228.5, 1.8695652173913042, 1.9523809523809523]\n莊家 1xBet：ml [1.87, 1.99]；sp [-1.5, 1.98, 1.88]；tot [230.5, 1.9, 1.96]\n莊家 Betfair：ml [1.9, 2.08]\n莊家 Unibet (FR)：ml [1.75, 1.86]\n莊家 888sport：ml [1.91, 1.91]；sp [1.5, 1.91, 1.91]；tot [231.5, 1.91, 1.91]\n莊家 William Hill：ml [1.91, 1.91]；sp [1.5, 1.91, 1.91]；tot [231.5, 1.91, 1.91]\n莊家 Betclic (FR)：ml [1.75, 1.86]\n莊家 Coolbet：ml [1.9, 1.95]；sp [1.0, 1.89, 1.96]；tot [231.0, 1.93, 1.91]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":228.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n- **傷兵同停賽**：塘鵝 Mathurin（腳傷）、Matković（跟腱）、Jordan（生病）出戰成疑；籃網 Traore（腿筋）、Wagner（膝傷）缺陣。雙方停賽：搵唔到。\n- **首發名單**：官方未正式公佈。籃網預計由新秀 Brown Jr. 續任正選控衛配合 Randle；塘鵝預計有 Zion 及 Murphy 等主力。\n- **換教練或輪換**：換教練：搵唔到。輪換方面，籃網因 Traore 受傷將 Brown Jr. 提拔為正選。\n- **近 5 場成績與狀態**：塘鵝 2 勝 3 負（近 2 連敗）；籃網完整近 5 場戰績：搵唔到（已知近期 2 連勝）。\n- **其他重要新聞**：搵唔到。\n\n只輸出 JSON。"
+  "arena_asof": "2026-12-11 07:34 HKT",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Brooklyn Nets 對 客隊 New Orleans Pelicans，開賽 UTC 2026-12-11T00:30:00Z\n本地模型（已計缺陣調整）：主隊淨勝 +2.4 分，總分 230.4\n- 勝負 主勝 ：賠率 1.971，莊家隱含 48.7%，融合模型 47.9%\n- 勝負 客勝 ：賠率 1.87，莊家隱含 51.3%，融合模型 52.0%\n- 讓球 主 1.5：賠率 1.909，莊家隱含 50.0%，融合模型 53.3%\n- 讓球 客 -1.5：賠率 1.909，莊家隱含 50.0%，融合模型 46.7%\n- 大小 大 228.5：賠率 1.87，莊家隱含 51.1%，融合模型 51.9%\n- 大小 小 228.5：賠率 1.952，莊家隱含 48.9%，融合模型 48.1%\nESPN 傷兵 Brooklyn Nets：Moritz Wagner(Out)、Nolan Traore(Out)\n本地缺陣調整：模型讓分因傷病變動 +0.0 分（以主隊計）\n- New Orleans Pelicans 輪換球員 D. Jordan：價值 6.4，缺陣權重 0.3\n- New Orleans Pelicans 輪換球員 B. Mathurin：價值 2.7，缺陣權重 0.3\n- New Orleans Pelicans 輪換球員 K. Matkovic：價值 2.2，缺陣權重 0.3\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 Draft Kings：ml [1.970873786407767, 1.8695652173913042]；sp [1.5, 1.9090909090909092, 1.9090909090909092]；tot [228.5, 1.8695652173913042, 1.9523809523809523]\n莊家 1xBet：ml [1.87, 1.99]；sp [-1.5, 1.98, 1.88]；tot [230.5, 1.9, 1.96]\n莊家 Betfair：ml [1.9, 2.08]\n莊家 Unibet (FR)：ml [1.75, 1.86]\n莊家 888sport：ml [1.91, 1.91]；sp [1.5, 1.91, 1.91]；tot [231.5, 1.91, 1.91]\n莊家 William Hill：ml [1.91, 1.91]；sp [1.5, 1.91, 1.91]；tot [231.5, 1.91, 1.91]\n莊家 Betclic (FR)：ml [1.75, 1.86]\n莊家 Coolbet：ml [1.9, 1.95]；sp [1.0, 1.89, 1.96]；tot [231.0, 1.93, 1.91]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":228.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**籃網 vs 鵜鶘（2026-12-11）賽前最新消息：**\n\n* **傷兵及停賽**：\n  * **籃網**：Nolan Traore（腿筋）、Moritz Wagner（膝部）缺陣；另有 4 人下放 G-League。\n  * **鵜鶘**：Mathurin（足底筋膜炎）、Matkovic（阿基里斯腱）、Jordan（生病）出戰成疑。\n* **預計首發**：\n  * **籃網**：Mikel Brown Jr.、Danny Wolf、Michael Porter Jr.、Julius Randle、Day'Ron Sharpe。\n  * **鵜鶘**：Jeremiah Fears、Herbert Jones、Trey Murphy III、Zion Williamson、Yves Missi。\n* **換教練或輪換**：搵唔到換教練消息。\n* **近 5 場狀態**：籃網 3 勝 2 負（處於 2 連勝）；鵜鶘 1 勝 4 負（近期 2 連敗）。\n* **其他要聞**：雙方本季首次交手，籃網曾以 145:111 大勝鵜鶘。\n\n只輸出 JSON。"
  },
  "nba|2026-12-11T00:30:00Z|Miami Heat|Cleveland Cavaliers": {
-  "summary": "傷情資訊存在矛盾，ESPN將騎士內線Evan Mobley列為缺陣，但最新搜尋顯示其大概率復出；熱火主力Giannis Antetokounmpo則受腳趾傷勢困擾列每日觀察。熱火近10場9勝且對賽兩連勝，但盤口僅讓1.5分，反映莊家對主隊傷患有所保留。",
-  "risk": "Evan Mobley與Giannis Antetokounmpo兩大核心出戰狀態存疑，臨場陣容變動將大幅影響攻防節奏。",
+  "summary": "熱火近13戰11勝且對戰騎士兩連勝，但主力Giannis Antetokounmpo與Klay Thompson皆出戰成疑帶來隱憂。騎士近10戰吞6敗走勢疲弱，雖迎來Evan Mobley復出但有出場時間限制。盤口開出熱火讓2.5分，勝負預測與模型高度貼近。",
+  "risk": "熱火兩大主力Giannis及Thompson賽前若確認缺陣，球隊進攻體系與盤口優勢將大幅削弱。",
   "src": [
    {
-    "t": "si.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHclM_Mkdf1y66pdKduj7UIyb2hihriCT49l8nZDU6ixJtDxA17JQG96us4r9fzP0QFfHvDgyrXFSBX76EQw120jz1lZa_iiw3g4JKfVlUGMes6MCCEMtDkmWq6XS8lWxJ4S-Y2ymlAvp3ZT_H1fuApYni_FIKnwcES"
+    "t": "hothothoops.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEufhegggnAmejHtiYjHwFB61xYQ3EY0wXO1JnqjX1xNT19CmnNjPbgx6pYG5Qjft12LFfZ213-CGGIZSy3B48edO4WIAm1ZLBLt11DJze5678cbAwVFbjwz2xGwHzEXg14QEWe-fK0Gs9Wl1OQiAvkhYy0V4ibreDg9V_jaPyZnkovoYj1LYmjCTYdglSrvyNGsHU2bMqpQ1Y22Mn6gZa1iTkb2Jg="
    },
    {
-    "t": "si.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbWwnbICXHOHUzUAIuNVFIBNSc8Sr1baou2UkUiv1x6P5O-se5KUftNnFqrRAHU1joWpxLLoD7ZrwNYfXEzZ3UQ8VOdoMG_aDuGQBsNmSN0uurRC2igsAp3yh_6Z3lresMeg_7OD9j_vvfLx3ES0uku2qvScAn9vKdg8m7_Th5iU4MPA5TCWucze4MN06j3H6Mh5VmelEwgpY9nxrOiEHWNn31_ut4yESCavArIEejhIMx_bfeFDE="
+    "t": "basketnews.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnGzuoB5Zm9epN4JuCA1hcCYnFN3-CFriqqXH_voIITtlYdIGjWs_3dmqqYV8qdZaGEzWqEHgL_8Tm7lQchgCck3t5TRtCiuPY6MiKL4Y0KViAXcysDOcvhL1JEMg4FZkYmrnT1S-_5zZXfcr1Nd4lkEw5zA4OHCumYFKrLnfsBAE5f6eZl_WyK_-JYQlp2mq96vH9D2d_i6zmz43DmlOK8Bk="
    },
    {
-    "t": "fixtured.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNb2Wd00mG4XSlOasEEwg_NgCy3_SoJNfOd0_ZAQA_uXgxqmkl22CniAkW77tUeXRS6ZR5F5Pb0Jsb_20jKcOho8hpDln4JTNmG35tS0RJe64Ngl_G2PH82E3vnbmq5hixVY6de-clutu3U7C0G1NMU9l-_BQxhkOyvec0A4Et_-ifzoTrPkoYv-YQfiXmB6w="
+    "t": "youtube.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlwUA69I2rMGAoSsBYYloUkQRuKKmvosOKEOq5BWg9wDVyPFjGY-xwpzaWohfG0NolmoA8Ry1ocYjDOlXYaq_V99yR9sm_msddyHLKW2wlmPSjDWwZt0aI5uAOwcd91JTs"
    }
   ],
   "p3": null,
   "ml": [
-   0.525,
-   0.475
+   0.53,
+   0.47
   ],
-  "lean": [
-   {
-    "m": "大小",
-    "s": "大",
-    "conf": "低",
-    "o": 1.893
-   }
-  ],
+  "lean": [],
   "auto": true,
-  "asof": "2026-12-11 07:27 HKT",
+  "asof": "2026-12-11 07:39 HKT",
   "lu": false,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不確定",
-   "why": "騎士賠率僅約2.05且對賽劣勢明顯，縱有Mobley復出利好，面對近期9勝1負的熱火值博率不算突出。",
+   "why": "騎士客勝賠率約2.14，雖熱火有核心傷停隱憂，但騎士近期10戰6負狀態不振且Mobley受限時間，客勝未具充足安全感。",
    "m": "勝負",
-   "o": 2.05,
-   "ev": -0.0276,
-   "ps": 0.4744
+   "o": 2.14,
+   "ev": -0.0325,
+   "ps": 0.4521
   },
   "ou": {
-   "line": 233.5,
-   "over": 0.54
+   "line": 235.5,
+   "over": 0.535
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-11 01:09 HKT",
+   "asof": "2026-12-11 07:27 HKT",
    "lean": [
     {
      "m": "大小",
      "s": "大",
-     "conf": "低至中",
-     "o": 1.926
+     "conf": "低",
+     "o": 1.893
     }
    ],
    "p3": null,
    "ml": [
-    0.53,
-    0.47
+    0.525,
+    0.475
    ],
    "ou": {
-    "line": 234.5,
-    "over": 0.535
+    "line": 233.5,
+    "over": 0.54
    }
   },
   "first": {
@@ -4314,112 +4345,58 @@
    "DeepSeek Pro": {
     "p3": null,
     "ml": [
-     0.53,
-     0.47
+     0.55,
+     0.45
     ],
     "lean": [
      {
       "m": "大小",
       "s": "大",
-      "conf": "低至中",
-      "o": 1.893
+      "conf": "低",
+      "o": 1.909
      }
     ],
     "dog": {
      "s": "客勝",
      "view": "不值博",
-     "why": "Mobley 消息矛盾且即使復出，騎士仍缺 Porter/Tomlin、Thomas 成疑，近況低迷兼本季兩負熱火；除非 Giannis 確定缺陣，客勝才值博。",
+     "why": "騎士近10場輸6場、作客，Mobley復出又有上場限制；雖然熱火有傷兵疑慮，但2.14賠率未見足夠補償。",
      "m": "勝負",
-     "o": 2.05,
-     "ev": -0.0276,
-     "ps": 0.4744
+     "o": 2.14,
+     "ev": -0.0325,
+     "ps": 0.4521
     },
     "ou": {
-     "line": 233.5,
-     "over": 0.57
+     "line": 235.5,
+     "over": 0.53
     },
-    "summary": "騎士傷兵消息有矛盾：ESPN 列 Evan Mobley 為 Out，但最新搜尋指佢腳趾大概率復出；Craig Porter Jr.、Tomlin 續缺，Meleek Thomas 成疑。熱火近 10 場 9 勝 1 負兼本季已兩勝騎士，但 Giannis（腳趾）與 Klay（腳踝）只列每日觀察，首發未確定，令主勝風險上升。主勝賠率約 1.75-1.92，市場已反映熱火主場及近況，我估主勝約 53%，未高過 DK 1.806 的保本 55.4%，所以勝負不取 lean。總分線有分歧：DK 233.5，其他莊見 236.5/237.5；若以較高線為市場共識，233.5 大分有值博，估大分約 57%。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": null,
-    "ml": [
-     0.54,
-     0.46
-    ],
-    "lean": [],
-    "dog": {
-     "s": "無符合門檻嘅冷門選項",
-     "view": "不確定",
-     "why": "所列選項冇賠率達 2.50。較高賠嘅客勝報 2.05，粗估 46% 仍低過約 48.8% 嘅保本門檻。"
-    },
-    "ou": {
-     "line": 233.5,
-     "over": 0.5
-    },
-    "summary": "你提供嘅 ESPN 傷兵摘要列 Evan Mobley 缺陣，但搜尋摘要列佢大概率復出；Craig Porter Jr. 同 Nae’Qwan Tomlin 就兩邊都列缺陣，熱火嘅 Giannis Antetokounmpo 同 Klay Thompson 仍待確認。熱火近 10 場 9 勝 1 負同今季對騎士兩連勝都冇附逐場日期，未能確認符合兩星期限制，所以唔納入估算。我只因主場俾熱火輕微優勢，粗估主勝 54%；兩隊重要球員出戰未明，未見主勝或主讓 1.5 有足夠值博空間。未有首發、近期投射效率或節奏數據，其他莊家嘅總分線亦高出 3 至 4 分，所以 233.5 大分暫取中性 50%，唔追大細。",
+    "summary": "熱火近13戰11勝、今季對騎士2勝0負，主場優勢明顯；但G. Antetokounmpo腳趾酸痛及Klay Thompson腳踝扭傷出戰成疑，令勝負盤有變數。騎士有Evan Mobley復出但受上場時間限制，另有Thomas、Porter Jr.等缺陣，近10場輸6場。盤口方面DK熱火ML 1.741、讓-2.5，但Betfair及部分歐洲莊家只開約1.75-1.92且讓球有-1.5，顯示市場對熱火傷兵有分歧；我獨立畀熱火約55%，較Betfair折合約52%高約3個百分點，理由係主場、近況及對賽，但傷兵令信心只低至中。大小分我畀大分約53%，因其他莊家總分線普遍在236.5-237.5，DK 235.5有少許偏低。",
     "ind": 1
    },
    "Grok": {
     "p3": null,
     "ml": [
-     0.55,
-     0.45
+     0.56,
+     0.44
     ],
     "lean": [],
     "dog": {
      "s": "客勝",
      "view": "不確定",
-     "why": "客勝賠率2.05未達2.5冷門線；Mobley出賽消息矛盾，加上Giannis仍係觀察名單，未見足夠證據顯示冷門被低估。",
+     "why": "客勝賠率2.14未達2.5冷門線，我估只有44%，低過保本所需約46.7%；但熱火兩名高用量球員成疑，加上部分莊家幾乎開成均勢，所以亦未夠證據話佢完全不值博。",
      "m": "勝負",
-     "o": 2.05,
-     "ev": -0.0276,
-     "ps": 0.4744
+     "o": 2.14,
+     "ev": -0.0325,
+     "ps": 0.4521
     },
     "ou": {
-     "line": 233.5,
-     "over": 0.52
+     "line": 235.5,
+     "over": 0.49
     },
-    "summary": "熱火主場，近10場9勝1負，本季已贏騎士兩場；騎士Porter Jr.、Tomlin兩邊資料都確認缺陣，Omier只見ESPN列Out。Evan Mobley係主要矛盾：ESPN列Out，賽前搜尋則話腳趾傷、缺陣11場後大概率復出，不能當定論；熱火Giannis（腳趾）同Klay Thompson（腳踝）只係每日觀察，未算確定缺席。首發、近5場逐場同投射數據都冇，讓分要保守。獨立估計主勝約55%，與去水後盤口差距少於3個百分點；233.5低過其他莊236.5至237.5，但核心球員出賽未明，大小分不追。",
-    "ind": 1
-   },
-   "Qwen Max": {
-    "p3": null,
-    "ml": [
-     0.58,
-     0.42
-    ],
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 1.806
-     },
-     {
-      "m": "大小",
-      "s": "大",
-      "conf": "低至中",
-      "o": 1.893
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "騎士近況低迷且要作客，除非 Evan Mobley 確定復出而熱火主力輪休，否則 2.05 賠率未反映熱火近況優勢。",
-     "m": "勝負",
-     "o": 2.05,
-     "ev": -0.0276,
-     "ps": 0.4744
-    },
-    "ou": {
-     "line": 233.5,
-     "over": 0.55
-    },
-    "summary": "熱火近10場9勝1負，且本季對騎士已令對手吞2連敗，主場與近況都明顯佔優；騎士有 Craig Porter Jr.、Tomlin、Omier 缺陣，但 Evan Mobley 在 ESPN 列 Out 與最新消息列 Probable 出現矛盾，所以要保守處理。熱火方面 Giannis Antetokounmpo 同 Klay Thompson 都係每日觀察，若主力大致可出，我估主勝機會略高於賠率隱含；相對地，客勝被我壓低至約42%，與賠率隱含約49%差距較大，主要係騎士近況低迷、作客和傷兵影響。大小方面，其他莊家線普遍高過233.5，加上騎士內線防守可能受影響，我傾向大分但信心唔高；讓球盤因缺乏投射效率數據，唔會只靠主場優勢而過度進取。",
+    "summary": "熱火近13戰11勝、今季對騎士2勝0負，主場同近況都較好；騎士近10戰輸6場，Mobley傷缺11場後復出但有時間限制，確認缺陣主要係Thomas、Porter Jr.等輪換。Giannis缺陣權重只係0.3，同Klay Thompson都只係出戰成疑而非確認缺席，首發亦未正式公佈，因此唔會把熱火勝率大幅削低。獨立估計主勝56%、客勝44%，同DraftKings去水後約55/45相差未夠3個百分點，但Betfair 1.92/1.99、Winamax 1.86/1.98明顯更接近均勢，讓分亦有-2.5同-1.5並存、總分由235.5至237.5，莊家之間並不一致。主勝未高過1.741所需約57.4%，客勝亦未高過2.14所需約46.7%，大小同讓分都缺乏可核實嘅投射效率數據支持，所以沒有達標選項。",
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-11 07:27 HKT"
+  "arena_asof": "2026-12-11 07:39 HKT",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Miami Heat 對 客隊 Cleveland Cavaliers，開賽 UTC 2026-12-11T00:30:00Z\n本地模型（已計缺陣調整）：主隊淨勝 +3.1 分，總分 238.5\n- 勝負 主勝 ：賠率 1.741，莊家隱含 55.1%，融合模型 54.8%\n- 勝負 客勝 ：賠率 2.14，莊家隱含 44.9%，融合模型 45.2%\n- 讓球 主 -2.5：賠率 1.935，莊家隱含 49.4%，融合模型 50.7%\n- 讓球 客 2.5：賠率 1.885，莊家隱含 50.6%，融合模型 49.3%\n- 大小 大 235.5：賠率 1.909，莊家隱含 50.0%，融合模型 53.5%\n- 大小 小 235.5：賠率 1.909，莊家隱含 50.0%，融合模型 46.5%\nESPN 傷兵 Cleveland Cavaliers：Meleek Thomas(Out)、Craig Porter Jr.(Out)、Norchad Omier(Out)、Nae'Qwan Tomlin(Out)\n本地缺陣調整：模型讓分因傷病變動 -0.2 分（以主隊計）\n- Miami Heat 輪換球員 G. Antetokounmpo：價值 25.1，缺陣權重 0.3\n- Cleveland Cavaliers 輪換球員 M. Thomas：價值 8.7，缺陣權重 1.0\n- Cleveland Cavaliers 輪換球員 C. Porter Jr.：價值 2.0，缺陣權重 1.0\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 Draft Kings：ml [1.7407407407407407, 2.1399999999999997]；sp [-2.5, 1.9345794392523366, 1.8849557522123894]；tot [235.5, 1.9090909090909092, 1.9090909090909092]\n莊家 Betfair：ml [1.92, 1.99]\n莊家 Unibet (FR)：ml [1.75, 1.86]\n莊家 888sport：ml [1.8, 2.0]；sp [-1.5, 1.91, 1.91]；tot [236.5, 1.8, 1.95]\n莊家 Betclic (FR)：ml [1.75, 1.86]\n莊家 Codere (IT)：ml [1.77, 1.87]；tot [237.5, 1.85, 1.79]\n莊家 Winamax (DE)：ml [1.86, 1.98]\n莊家 William Hill：ml [1.8, 2.0]；sp [-1.5, 1.91, 1.91]；tot [236.5, 1.8, 1.95]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":235.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**熱火 vs 騎士（2026-12-11）賽前最新消息：**\n\n* **傷兵及停賽**：熱火 Giannis Antetokounmpo（腳趾酸痛）與 Klay Thompson（腳踝扭傷）出戰成疑；騎士 Evan Mobley 傷缺 11 場後復出。雙方停賽：搵唔到。\n* **已公佈／預計首發**：搵唔到（僅傳出若 Thompson 缺陣，Myron Gardner 或頂上正選）。\n* **換教練／輪換**：未換教練；騎士教練 Kenny Atkinson 確認 Mobley 復出首戰將有上場時間限制。\n* **最近 5 場成績同狀態**：完整 5 場戰績搵唔到（熱火近 13 戰 11 勝狀態不俗；騎士近 10 戰輸 6 場，走勢低迷）。\n* **其他重要新聞**：熱火今季對戰騎士已取得 2 勝 0 負。\n\n只輸出 JSON。"
  }
 }
