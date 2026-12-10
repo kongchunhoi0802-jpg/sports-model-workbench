@@ -55,38 +55,6 @@
    "over": 0.444
   }
  },
- "football|2026-12-11T19:45:00Z|Auxerre|Toulouse": {
-  "summary": "歐塞爾聯賽 13 場失 28 球，為聯賽最多，六場未贏，後衛 Tuanzebe 停賽、Danois、Faivre、Sy、Namaso 等缺陣；圖盧茲缺隊長中堅 Nicolaisen，其餘問題較小。傾向客隊不敗，但賠率 1.83 的價值有限。",
-  "p3": [
-   0.22,
-   0.26,
-   0.52
-  ],
-  "ou": {
-   "line": 2.5,
-   "over": 0.52
-  },
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "conf": "低至中"
-   }
-  ],
-  "risk": "圖盧茲失去隊長中堅，客場防守有漏洞；歐塞爾進球也少（13 場 15 球）。",
-  "src": [
-   {
-    "t": "Sporting Report",
-    "u": "https://sportingreport.com/football/auxerre-vs-toulouse-prediction-and-preview-2489585/"
-   },
-   {
-    "t": "Auxerre News",
-    "u": "https://auxerrenews.info/en/news/auxerre-recoit-toulouse-en-quete-dun-premier-succes"
-   }
-  ],
-  "asof": "2026-12-08 23:30 HKT",
-  "by": "Perplexity Computer（人手整理）"
- },
  "football|2026-12-11T20:00:00Z|Elche|Sevilla": {
   "summary": "艾爾切排第 19 位，5 場輸 4 場，教練 Anselmi 剛被解僱由臨時主帥接手，Buonanotte 停賽；塞維利亞近四場 W-W-D-D，長期傷兵 Carmona、Alfon González、Sierra 與 Marcão 缺陣。多個預測給客隊 45% 至 56%，與我的融合模型 47% 接近。新帥上任的短期反彈是不確定因素。",
   "p3": [
@@ -4159,5 +4127,232 @@
    }
   },
   "arena_asof": "2026-12-11 03:44 HKT"
+ },
+ "football|2026-12-11T19:45:00Z|Auxerre|Toulouse": {
+  "summary": "歐塞爾目前傷兵滿營，包括費華利、丹諾伊斯等多名球員缺陣或成疑，且近6場各項賽事不勝，13輪聯賽已失28球，防守表現極差。圖盧茲僅有後衛尼高拉臣受傷缺陣，上輪負於PSG屬非戰之罪，近況與陣容完整度均明顯優於主隊。盤口客讓半球與融合模型相符，客勝具備數據支撐。",
+  "risk": "圖盧茲作客攻力偶有起伏，若未能盡早取得領先，歐塞爾主場或會全力縮後力爭悶和。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp-L2IGPhk0cdf6tMP_1Pbk2iO-IWPyexflAKKCLCKMiEtMDBZLLC3UN0HIee5a4O5nms6CUhxg1-rrT8B1uohHBX1qcy2CeZigy93qBS1QrpZGOkO69Os_pEZBFe3WbR9wmGrA92Hvkc1qLprc-nxvihfBw5SPUdie3KCCdZgPvA59A_hJtPMQsNpMYMP84gZ2Vb79Q3SBzWC4hv_SaGTrWSwng5u15eGyfg="
+   },
+   {
+    "t": "lesviolets.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkSyzw6GtEjnLYSXWRKkV2FwgJE3I5Sauso9rLygG9phWDRT5FApFW2MgKZI_nv8t17yHQYJZ9f8-4jgIQs1SG8qvCCKLXJ2onBAzCCwvtd5J2xvI6PSgYsG18XdIoX95MZ6ES7tAXj1gvKI8cHo5CSOS8ZZgP03mS_7O775Z38DB_71Y="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp-L2IGPhk0cdf6tMP_1Pbk2iO-IWPyexflAKKCLCKMiEtMDBZLLC3UN0HIee5a4O5nms6CUhxg1-rrT8B1uohHBX1qcy2CeZigy93qBS1QrpZGOkO69Os_pEZBFe3WbR9wmGrA92Hvkc1qLprc-nxvihfBw5SPUdie3KCCdZgPvA59A_hJtPMQsNpMYMP84gZ2Vb79Q3SBzWC4hv_SaGTrWSwng5u15eGyfg="
+   },
+   {
+    "t": "theguardian.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNkDcZn4Xb6QFB1TQ_dTTG6xaam2k_N3JFvx8C2FDrKGnFl3uy4UA1iUiOGSeEot6Upie43QmBxcFLVZlOJe8HqF-GzZ9vdyLEk1_6L68V_Y1Y9aLojC8RsovzTPqpWckxXjf-NM3dqP3Y5oju4jE_dP_EexWV9gw_e2gkpgZG"
+   }
+  ],
+  "p3": [
+   0.22,
+   0.25,
+   0.53
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低",
+    "o": 1.8
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-11 04:00 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "歐塞爾近6場不勝且防守崩潰（13場失28球），多名主力傷缺，即使賠率達3.95亦缺乏爆冷基本面支撐。",
+   "m": "勝負",
+   "o": 3.95,
+   "ev": -0.1399,
+   "ps": 0.2177
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-08 23:30 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "低至中"
+    }
+   ],
+   "p3": [
+    0.22,
+    0.26,
+    0.52
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.52
+   }
+  },
+  "first": {
+   "asof": "2026-12-08 23:30 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "低至中"
+    }
+   ],
+   "p3": [
+    0.22,
+    0.26,
+    0.52
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.52
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.23,
+     0.27,
+     0.5
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.8
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "和局賠率3.8隱含約26.3%，個人估計約27%，稍高；圖盧茲客場不穩，但歐塞爾傷兵多限制爆冷空間。",
+     "m": "勝負",
+     "o": 3.8,
+     "ev": -0.0519,
+     "ps": 0.2495
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "summary": "歐塞爾近6場不勝、13輪失28球兼多將傷缺，主場雖有搶分壓力但狀態與防線都差；圖盧茲近5場2勝1和2負，客勝1.87屬合理熱門，但作客未算強。個人將客勝機會調低至50%，較賠率隱含53.5%低約3.5個百分點，主因圖盧茲客場不穩及上輪對巴黎啞火；和局約27%，略高於盤口。大2.5賠率1.741要求約57.4%，個人只估算約55%，未達值博。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.24,
+     0.26,
+     0.5
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "主勝估24%，低於3.95所需嘅25.3%。和局估26%，接近3.80所需嘅26.3%，差距細過目前資料所容許嘅估算誤差。",
+     "m": "勝負",
+     "o": 3.8,
+     "ev": -0.0519,
+     "ps": 0.2495
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "按未附日期及原文連結嘅賽前摘要作暫估，歐塞爾近五場兩和三負，加上六人傷缺或成疑，令我稍為看高近五場兩勝一和兩負嘅圖盧茲。圖盧茲亦有後衛尼高拉臣傷缺，而兩隊均未有確認首發或停賽資料，所以我只估客勝50%，比1.87客勝同1.80客讓半球嘅保本門檻分別低約3.5及5.6個百分點，主受讓半球嘅50%亦比1.909嘅門檻低約2.4個百分點。歐塞爾13輪失28球支持大分，但呢個係累計數字，所附資料亦欠缺兩隊近期射正及射正轉化率，無法確認圖盧茲有足夠火力將防守弱點轉化成入球，因此大2.5只估52%，比1.741嘅保本門檻低約5.4個百分點。按題列賠率，各選項均未達保本門檻。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.22,
+     0.24,
+     0.54
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低",
+      "o": 1.741
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主勝賠率已到3.95，但歐塞爾六場不勝、失球偏多、傷疑名單長，圖盧茲只缺一名後衛，未見冷門被明顯低估。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.1399,
+     "ps": 0.2177
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.59
+    },
+    "summary": "歐塞爾近五場兩和三負、各項賽事六場不勝，13輪已失28球，費華利、丹諾伊斯、施爾、羅達、迪奧斯及奧高治傷缺或成疑，主場優勢被防線同人員問題抵消。圖盧茲排第12、近五場兩勝一和兩負，上輪0比2負PSG，僅後衛尼高拉臣膝傷缺陣，攻勢仍看騰格斯特，但並非狀態火熱。首發未公佈，預計陣容只提到拿迪、阿查對雷斯迪斯、騰格斯特，停賽同換帥都搵唔到資料。獨立估計主勝22%、和24%、客勝54%，客勝較去水後盤口約51%高出約3個百分點，主因係歐塞爾失球多同長期不勝；大2.5約59%，只略高於1.74的保本線。",
+    "ind": 1
+   },
+   "Qwen Max": {
+    "p3": [
+     0.24,
+     0.29,
+     0.47
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.8
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 1.909
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "歐塞爾6場不勝、防線失球多，加上多名球員傷缺或成疑，主勝機會難以支持高賠。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.1399,
+     "ps": 0.2177
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "歐塞爾近6場不勝、13輪失28球，且有多名球員傷缺或成疑，防守同陣容完整度都差過圖盧茲。不過圖盧茲近5場亦只係2勝1和2負，作客未必能完全壓制，令客勝優勢較賠率隱含約五成二低，我估約四成七，相差超過3個百分點。因此我略為支持和局及主隊受讓。大小方面，我估大2.5約49%，低於市場，因為歐塞爾攻力弱、圖盧茲未必需要開放，細2.5稍有值。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 04:00 HKT"
  }
 }
