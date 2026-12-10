@@ -3134,7 +3134,7 @@
    }
   },
   "arena_asof": "2026-12-11 01:09 HKT",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Miami Heat 對 客隊 Cleveland Cavaliers，開賽 UTC 2026-12-11T00:30:00Z\n本地模型（已計缺陣調整）：主隊淨勝 +2.8 分，總分 238.6\n- 勝負 主勝 ：賠率 1.8，莊家隱含 53.4%，融合模型 52.8%\n- 勝負 客勝 ：賠率 2.06，莊家隱含 46.6%，融合模型 47.2%\n- 讓球 主 -1.5：賠率 1.885，莊家隱含 50.6%，融合模型 51.2%\n- 讓球 客 1.5：賠率 1.935，莊家隱含 49.4%，融合模型 48.8%\n- 大小 大 234.5：賠率 1.926，莊家隱含 49.6%，融合模型 53.9%\n- 大小 小 234.5：賠率 1.893，莊家隱含 50.4%，融合模型 46.1%\nESPN 傷兵 Cleveland Cavaliers：Craig Porter Jr.(Out)、Evan Mobley(Out)、Norchad Omier(Out)、Nae'Qwan Tomlin(Out)\n本地缺陣調整：模型讓分因傷病變動 -0.6 分（以主隊計）\n- Miami Heat 輪換球員 G. Antetokounmpo：價值 25.1，缺陣權重 0.3\n- Miami Heat 輪換球員 K. Thompson：價值 9.7，缺陣權重 0.3\n- Cleveland Cavaliers 輪換球員 M. Thomas：價值 8.7，缺陣權重 0.3\n- Cleveland Cavaliers 輪換球員 C. Porter Jr.：價值 2.0，缺陣權重 1.0\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 Draft Kings：ml [1.8, 2.06]；sp [-1.5, 1.8849557522123894, 1.9345794392523366]；tot [234.5, 1.925925925925926, 1.8928571428571428]\n莊家 Betfair：ml [1.92, 1.99]\n莊家 Unibet (FR)：ml [1.75, 1.86]\n莊家 888sport：ml [1.8, 2.0]；sp [-1.5, 1.91, 1.91]；tot [236.5, 1.8, 1.95]\n莊家 Betclic (FR)：ml [1.75, 1.86]\n莊家 Codere (IT)：ml [1.77, 1.87]；tot [237.5, 1.85, 1.79]\n莊家 Winamax (DE)：ml [1.86, 1.98]\n莊家 William Hill：ml [1.8, 2.0]；sp [-1.5, 1.91, 1.91]；tot [236.5, 1.8, 1.95]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":234.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**Miami Heat vs Cleveland Cavaliers 賽前最新消息**：\n\n* **傷兵與停賽**：  \n  * **熱火**：Giannis Antetokounmpo（腳趾酸痛）及 Klay Thompson（腳踝扭傷）皆列出戰成疑。無停賽。  \n  * **騎士**：Craig Porter（病）、Nae'Qwan Tomlin（背傷）缺陣；Meleek Thomas（病）、Evan Mobley（腳趾）列每日觀察但 Mobley 預計可上陣。無停賽。\n* **預計首發**：若 Thompson 缺陣，熱火或由 Myron Gardner 頂上；完整名單搵唔到。\n* **換教練／輪換**：搵唔到。\n* **近5場成績／狀態**：詳細5場戰績搵唔到。熱火（14-8）近13戰11勝但上仗負溜馬；騎士（10-13）近10戰6負狀態低迷。\n* **其他新聞**：熱火本季對騎士已取得 2 勝 0 負。\n\n只輸出 JSON。"
+  "arr": 1
  },
  "nba|2026-12-11T01:00:00Z|Dallas Mavericks|Portland Trail Blazers": {
   "summary": "獨行俠正處3連敗且中鋒Dereck Lively II缺陣，內線防守受損；拓荒者雖有Lillard及Holiday等多名主力傷缺，但近10場取得6勝且有Ja Morant領軍。盤口獨行俠讓1.5分，模型卻推算拓荒者具微幅淨勝優勢，受讓具一定防守空間。",
@@ -3313,168 +3313,27 @@
    }
   },
   "arena_asof": "2026-12-11 01:13 HKT",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Dallas Mavericks 對 客隊 Portland Trail Blazers，開賽 UTC 2026-12-11T01:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 -2.4 分，總分 223.2\n- 勝負 主勝 ：賠率 1.84，莊家隱含 52.2%，融合模型 52.8%\n- 勝負 客勝 ：賠率 2.01，莊家隱含 47.8%，融合模型 47.2%\n- 讓球 主 -1.5：賠率 1.909，莊家隱含 50.0%，融合模型 45.7%\n- 讓球 客 1.5：賠率 1.909，莊家隱含 50.0%，融合模型 54.3%\n- 大小 大 225.5：賠率 1.877，莊家隱含 50.9%，融合模型 49.2%\n- 大小 小 225.5：賠率 1.943，莊家隱含 49.1%，融合模型 50.8%\nESPN 傷兵 Dallas Mavericks：Dereck Lively II(Out)、Tarik Biberovic(Out)、Sergio de Larrea(Out)\nESPN 傷兵 Portland Trail Blazers：Jrue Holiday(Out)、Damian Lillard(Out)、Vit Krejci(Out)、Shaedon Sharpe(Out)\n本地缺陣調整：模型讓分因傷病變動 +0.1 分（以主隊計）\n- Dallas Mavericks 輪換球員 P.J. Washington：價值 10.3，缺陣權重 0.3\n- Dallas Mavericks 輪換球員 W. Clayton Jr.：價值 3.4，缺陣權重 0.3\n- Portland Trail Blazers 輪換球員 J. Holiday：價值 11.1，缺陣權重 1.0\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 Draft Kings：ml [1.8403361344537816, 2.01]；sp [-1.5, 1.9090909090909092, 1.9090909090909092]；tot [225.5, 1.8771929824561404, 1.9433962264150944]\n莊家 Betfair：ml [1.88, 1.93]\n莊家 Betclic (FR)：ml [1.7, 1.92]\n莊家 888sport：ml [1.8, 2.0]；sp [-1.5, 1.91, 1.91]；tot [225.5, 1.91, 1.91]\n莊家 Unibet (FR)：ml [1.7, 1.92]\n莊家 William Hill：ml [1.8, 2.0]；sp [-1.5, 1.91, 1.91]；tot [225.5, 1.91, 1.91]\n莊家 Codere (IT)：ml [1.71, 1.94]；tot [225.5, 1.8, 1.84]\n莊家 Coolbet：ml [1.82, 2.03]；sp [-2.0, 1.95, 1.9]；tot [225.5, 1.91, 1.93]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":225.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n• **傷兵名單**：拓荒者 Damian Lillard、Jrue Holiday、Shaedon Sharpe、Vit Krejci、楊瀚森缺陣；獨行俠 Dereck Lively II 等 3 人缺陣，P.J. Washington、Walter Clayton Jr. 成疑。\n• **預計首發**：獨行俠 Kyrie Irving、Cooper Flagg、Zaccharie Risacher、P.J. Washington、Daniel Gafford；拓荒者 Ja Morant、Sidy Cissoko、Toumani Camara、Deni Avdija、Donovan Clingan。\n• **教練/輪換**：無換帥；獨行俠 Caleb Martin 傷癒回歸輪換。\n• **近 5 場成績及狀態**：搵唔到完整紀錄；獨行俠正處 3 連敗，拓荒者近 10 場 6 勝。\n• **其他新聞**：兩隊剛於 NBA 盃八強出局；拓荒者 Avdija 與 Lillard 上仗曾於後備席起爭執。\n\n只輸出 JSON。"
- },
- "football|2026-12-10T20:00:00Z|Leicester|Sheffield Weds": {
-  "summary": "李斯特城近五場錄得三勝一和一負狀態平穩，雖然左閘 Luke Thomas 傷缺但陣容深度尚可；相反謝菲爾德星期三主力中堅 Di'Shon Bernard 賽季報銷，射手 Louie Barry 亦受傷成疑，聯賽近三輪僅得一分兼兩連敗，防線嚴重削弱。盤口全面偏向主隊讓球及大分，與客隊防守減員及低迷走勢相符。",
-  "risk": "本地模型顯示客隊預期入球（1.34）略高於主隊（1.27），若謝週三轉打防守反擊而李斯特城埋門把握力欠佳，賽果有機會開出和局。",
-  "src": [
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmUxUaf9WEoIOt_zoLGd4HB-eBioPuKUN-QrsgnUpVr_sxfV7wdbgoozyRdtPpL0PesYWRB4mV4BKHjCSJ8IxILhhlJfVbqlbDGQCIVfuRE3w3inM0iNVCC0YHaGM7ao7WE64JWqZKZjBxys_6bRId_0xVMCYK0TTTye0ZjyAED8DUbRPsRSkdD5LO8daUeOWkmL3Ewzsob_EhKJB6mN92irI="
-   },
-   {
-    "t": "foxsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFKg1qiHKBsDXlt-b2BvItxAUsE6jLdeey6kglP4NasPo2mAZ8UU4S-_EfCJ-D-r7XeHWe3qw-KwnVZ6s8q8b8mpVUP567ay0PmKBHe_VVozmWvdSClyASbCwH0pPJK-fV1V250PSawxEZrduUQbqXN1wjebkgG5gikKc5ql2NqNknUuxEJplazHGM2HWdpkTJrX4s3AROximI3WO_4Vge98Q2EJtM4wJL8Q=="
-   }
-  ],
-  "p3": [
-   0.575,
-   0.235,
-   0.19
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "conf": "低"
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-10 15:39 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "謝菲爾德星期三處於聯賽兩連敗低谷，加上防線核心 Bernard 賽季報銷、前鋒 Barry 出戰成疑，攻防兩端受損難以在客場爆冷。",
-   "m": "勝負",
-   "o": 4.4,
-   "ev": -0.1559,
-   "ps": 0.1918
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.64
-  },
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.62,
-     0.22,
-     0.16
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中"
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低"
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低"
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "謝週三中堅Bernard賽季報銷、Barry成疑，而且聯賽近3場僅1分，作客難贏。",
-     "m": "勝負",
-     "o": 4.4,
-     "ev": -0.1559,
-     "ps": 0.1918
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.55
-    },
-    "summary": "李斯特城近況較佳（近5場3勝1和1負），謝週三聯賽兩連敗且中堅Bernard賽季報銷、前鋒Barry成疑，攻守皆受削。主勝賠率1.69隱含約59%，我估算主勝約62%，略高於保本；讓球主-0.5亦可小注。大2.5賠率1.5偏熱，謝週三前場缺人下，李城可能控制節奏小勝，小2.5值博。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.57,
-     0.25,
-     0.18
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客勝估值約18%，低於4.2賠率的保本率約23.8%；謝週三近3場聯賽僅1分，且Bernard缺陣、Barry上陣成疑。",
-     "m": "勝負",
-     "o": 4.4,
-     "ev": -0.1559,
-     "ps": 0.1918
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.59
-    },
-    "summary": "李斯特城近5場3勝1和1負，謝週三2勝1和2負且聯賽近3場僅1分；Thomas缺陣，Bernard賽季報銷、Barry成疑，預計李斯特城左閘由Jayden Joseph頂上，但首發未公布。我的主勝估值57%，較主勝賠率去水後約56%只高約1個百分點，未達1.69的保本率；客勝估值18%，比市場去水後約21.5%低約3.5個百分點，考慮謝週三近期聯賽低迷及傷兵。大2.5估值59%，低於1.5賠率所需的66.7%；另DraftKings列出的大小球盤為3.5，與其他公司2.5盤不一致，故總入球判斷較不穩。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.53,
-     0.26,
-     0.21
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低"
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客隊要追前六但近況差、中堅整季缺陣且前鋒成疑，4.40隱含約23%已大致反映冷門，我只給21%，未見被低估。",
-     "m": "勝負",
-     "o": 4.4,
-     "ev": -0.1559,
-     "ps": 0.1918
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.61
-    },
-    "summary": "李斯特城近況較好（5場3勝1和1負），作客的謝菲爾德星期三近3場聯賽只得1分，且中堅Bernard半月板撕裂賽季報銷、前鋒Barry腿筋成疑，主勝方向合理。但正選未公佈，主隊左閘Thomas缺陣、右路只係預計Alves復任，又冇射正或入球效率可核對，我把主勝估在53%，低過1.69隱含約59%超過3個百分點；交易所主勝1.78亦長過零售，熱門未見被聰明錢完全確認。和局因此上調至26%。大小球方面DraftKings掛3.5、其餘莊家多為2.5，盤口互相矛盾，不宜當高入球已成定局。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-10 15:39 HKT"
+  "arr": 1
  },
  "nba|2026-12-11T02:00:00Z|Phoenix Suns|Oklahoma City Thunder": {
-  "summary": "雷霆受到傷兵潮嚴重打擊，核心 Chet Holmgren、Jalen Williams 及 Cason Wallace 等多名主力缺陣；太陽方面迎來新援 Dejounte Murray 首秀，僅 Mark Williams 缺陣。雖然雙方近 5 場皆為 1 勝 4 負，但雷霆殘陣作客讓 3.5 分偏硬，太陽主場受讓具備一定競爭力。",
-  "risk": "Dejounte Murray 剛傷癒首秀與球隊磨合存疑，且 Gilgeous-Alexander 單核帶隊仍具極高破壞力。",
+  "summary": "雷霆受傷潮嚴重，C. Holmgren、Jalen Williams 及 C. Wallace 等多名攻防核心缺陣，近 5 戰僅得 1 勝。太陽同樣近況低迷（1 勝 4 負），但迎來新援 Dejounte Murray 首秀，在雷霆陣容嚴重殘缺下，太陽主場受讓 3.5 分具一定承托力。",
+  "risk": "太陽近期同樣 1 勝 4 負手風低迷，新援首秀磨合及外線把握力或影響受讓表現。",
   "src": [
    {
-    "t": "iheart.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoluydrU2zOredhHv8H54zuLSQi-TvuC5vNY9JYMMPguMeRiBT0kx0s1J-OE7DP99AZeI2cyP50y0XJaPmMoLDe_-nsKZ5dXEhpCXPva-odaTbXK4h3LXLLsEKklCKyGipReDtrSr50CrMMPkDhYF5qY97EXm0Y5xd-hbvNErXXvLeBzievRRfYC96JtrH1RI8QqHLZWBI"
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe3MtmBZCaLx9akg8MA2bRobpwPW-YOAQ-ex4WyyMrmoCWtXmgJxOokQekoy9EdQ04FHbjwmgmqAEUy6ri1UNWDDEGxfIZWUEptPzA98MgCi49R2DwKDmx9ITCvgF-UxxIb9_EW3CtzbQSEbSRR2Pn7jv1NWDGvY3-uT5Sy6ZDdfbNl0C_gIe9gP_R7Mon_eSfKMUoR-gA8JGF"
    },
    {
     "t": "si.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwfvhzLkVZdI8muakZzvQDpswHS-1WSMMY28TKAOCgQ0_CeqjH_8b0g67ewo_kZQNHbvs0MDF2yBHs5UboDQJHPoP9p1lBlpXQQsXyMYx3dN040ijvYC9qY2D5zruGBm30vblBdisIA2Jdk4PvvF3J2KdmIulGzLuHEptmbW852I4RDBlREWFdqZzPTsptaw=="
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVj7o240671nfKyVRJ3YdkoMB9Rc54XwrstObsP3BxOstTX6Ovxg8cvxB3mQ2OqMYSB6PcrgWwwxYtIYj8Sy5epG3dvQePRFDfrnEsvnXvpobm617O8pFX8V6XpMWg1PthnYn6tkz86BAuAachdk0MmR9XfBKqtg=="
    },
    {
-    "t": "rotowire.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp8eNsE9PjfU0dkMziG-0Sbvi6yGlFh9AjxdETr4YXw12X05dgNI9Jv-cjgyaUua7endYPkuMvKjOKG9Uc2lXuM6cqQ2qCteJlrjQtEkZEY1JSinx4dmb3iTuoD4gWPjHqBU3S0n-6n9ApQWXwHbG8VUty0fwAaGkTfB0gO5DPrx7AAD6IdyLe9h7FhLH9AKoPva3310EQ74Z-SwqD"
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHO2-fiKtiX72QP_7Ol3cyH5f-29SpJ7ihygPlzPnLqhqxeSbLZDZKCgmMDiOfHav_kk10Q4mi2CeSWUlzNZ-8F-H4CHnhBPBNyYNXSSBUuP4GQ1hoZt-Se0EUWiB6lPAfXHJNW6BxBCENpg0aKurUGjs90rR_yq9ETUNprRwPt06xSzoASO5-mqPB7ZFBdHckc-TavMshxZbIzh2xdUnJCbl-UkiBqg=="
    },
    {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoahIr1KOw1mFnWO_kAe3WXfwR7rxWS8Wtz3lL8rlZoyhYIdd0JOa58pR2-fkALVyOalZiBNOxk6x511a49h_CGEbiTXx3LKK1aSM0oQdfm4YiN96sojuntx6PF9NSWJleLdg3Nc6w2ld5jc6e1hNslA9RNwXH2V0ZMWfYVDTieEpfqh56JRjxLY45The1gparQPzwfBzRl4THDz0O-T2DF7RK3IB3YPk0spNqN53rQAoiOQmyvUNReiSHBsiFvJYSXfbLVlE4U_4hbdwd3J8bt9qB"
+    "t": "squawka.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEko2pXTtC_qaS7yP3kKu3UwBNqX6KOk9-l_JoSdrzUNoV7tKzZZjFsWUkzeB8GCH1oELYNIpUubDJJT7wtZK3eaWPd8NmGKLJr1NqWS0P48SlfInDDcabx5FgLzj0bjfBbB1NOLzWk7fxQcxrojJjpuSVQYZR-rnZkjhocHjtZ"
    }
   ],
   "p3": null,
@@ -3486,97 +3345,70 @@
    {
     "m": "讓球",
     "s": "主",
-    "conf": "低至中"
+    "conf": "低",
+    "o": 1.952
    }
   ],
   "auto": true,
-  "asof": "2026-12-10 12:15 HKT",
+  "asof": "2026-12-11 01:29 HKT",
   "lu": false,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "主勝",
    "view": "值博",
-   "why": "雷霆多名先發與主力輪換缺陣，太陽陣容相對完整且有 Murray 首秀加盟，主勝回報率具吸引力。",
+   "why": "雷霆缺少 Holmgren 與 Jalen Williams 兩大主力且近況低迷，太陽主勝回報達 2.40 倍具博彩價值。",
    "m": "勝負",
-   "o": 2.41,
-   "ev": -0.0744,
-   "ps": 0.3841
+   "o": 2.4,
+   "ev": -0.0713,
+   "ps": 0.3869
   },
   "ou": {
    "line": 220.5,
-   "over": 0.52
+   "over": 0.515
   },
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-10 12:15 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "主",
+     "conf": "低至中"
+    }
+   ],
+   "p3": null,
+   "ml": [
+    0.41,
+    0.59
+   ],
+   "ou": {
+    "line": 220.5,
+    "over": 0.52
+   }
+  },
+  "first": {
+   "asof": "2026-12-10 12:15 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "主",
+     "conf": "低至中"
+    }
+   ],
+   "p3": null,
+   "ml": [
+    0.41,
+    0.59
+   ],
+   "ou": {
+    "line": 220.5,
+    "over": 0.52
+   }
+  },
+  "stage": "bed",
+  "bed": 1,
   "arena": {
    "DeepSeek Pro": {
-    "p3": null,
-    "ml": [
-     0.47,
-     0.53
-    ],
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中"
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "中"
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低"
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "雷霆多名主力缺陣，SGA 單核帶隊；太陽主場、傷兵較少，盤口對雷霆過於樂觀。",
-     "m": "勝負",
-     "o": 2.41,
-     "ev": -0.0744,
-     "ps": 0.3841
-    },
-    "ou": {
-     "line": 220.5,
-     "over": 0.46
-    },
-    "summary": "雷霆有多名主力缺陣（Holmgren、Jalen Williams、Wallace 等），只能由 SGA 單核帶隊作客；太陽傷兵較少但 Mark Williams 缺陣，且 Dejounte Murray 首秀磨合存疑。雙方近5場同樣1勝4負，但盤口仍開雷霆作客 -3.5、客勝低水，明顯高估雷霆殘陣。因此主勝與主+3.5 有值博；總分因雷霆得分點減少稍稍偏向小分。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": null,
-    "ml": [
-     0.45,
-     0.55
-    ],
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低"
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低"
-     }
-    ],
-    "dog": {
-     "s": "無",
-     "view": "不確定",
-     "why": "所列選項最高賠率係太陽主勝 2.41，未達 2.5 嘅冷門門檻。"
-    },
-    "ou": {
-     "line": 220.5,
-     "over": 0.5
-    },
-    "summary": "雷霆缺少 Holmgren、Jalen Williams 等五人，削弱護框同進攻支援，但 Gilgeous-Alexander 同 Hartenstein 仍在預計首發名單，太陽就缺少 Mark Williams。兩隊近五場同為 1 勝 4 負，Murray 據報會迎來太陽首秀，暫時未有今季同呢套陣容磨合嘅比賽可參考。我估太陽主勝 45%、雷霆客勝 55%，較 DraftKings 保本門檻分別高 3.5 同低 7.8 個百分點，主因係雷霆同時少咗 Holmgren 同 Jalen Williams，而太陽有主場優勢。太陽 +3.5 估計有 55% 機會過盤，220.5 大分估 50%，現有資料不足以支持大小盤任何一邊。",
-    "ind": 1
-   },
-   "Grok": {
     "p3": null,
     "ml": [
      0.46,
@@ -3586,210 +3418,507 @@
      {
       "m": "勝負",
       "s": "主勝",
-      "conf": "低至中"
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "主勝賠率 2.41 未到 2.5，但仍係冷門；雷霆五人傷缺而太陽只缺一中鋒，且其他莊開太陽更短，保本線約 41.5% 低過我估嘅 46%。",
-     "m": "勝負",
-     "o": 2.41,
-     "ev": -0.0744,
-     "ps": 0.3841
-    },
-    "ou": {
-     "line": 220.5,
-     "over": 0.51
-    },
-    "summary": "雷霆同時缺 Holmgren、Jalen Williams、Wallace、Jaylin Williams 同 Sorber，預計只靠 SGA、Hartenstein、Caruso 等撐起；太陽只缺 Mark Williams，主場有 Booker、Bridges，Murray 交易後首秀。雙方近五場都係 1 勝 4 負，我獨立估太陽勝算約 46%、雷霆 54%，同 2.41 所含約 41.5% 相差超過 3 個百分點，而且其他莊太陽多在 2.10–2.28、讓分有 2.5 至 3.5 分歧，呢條太陽盤偏長。讓分表面有受讓空間，但冇投射效率同三分數據，按過往教訓唔靠主場受讓；總分亦缺節奏資料，維持接近盤口。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-10 12:15 HKT"
- },
- "nba|2026-12-11T03:00:00Z|Sacramento Kings|Minnesota Timberwolves": {
-  "summary": "帝王正遭遇5連敗且日前剛解僱主教練，主力得分手Zach LaVine繼續缺陣，球隊處於動盪期。灰狼雖然有Anthony Edwards等主力缺陣（LaMelo Ball在ESPN列缺陣但新聞列成疑），但仍保持4連勝佳態。盤口開出客讓9.5分，模型預期灰狼淨勝11.5分，整體戰力依然明顯佔優。",
-  "risk": "灰狼核心Anthony Edwards缺陣令進攻火力打折，若外線三分命中率欠佳可能無法拉開比分覆蓋讓分盤。",
-  "src": [
-   {
-    "t": "si.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMMtka6etuxqSqC7lzQVE9O5bUxgweJZ7iQdZkyjt9ntvfuotSeH6edChx72UUKa1RzG7nz5kI3Z84hHH0r2omv9gXz8K0In0xZ6Fp0ltUWidV8HoQLHG71fb2XkHR4yd4eAub92Xw-Hs1l_zlnSyok6cVQI6s6BIclFjgBw=="
-   },
-   {
-    "t": "rotowire.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFglfjPHFXAi7Cd-NGoAgS3AnongqlIVcJwF13KXkjgHTcA3hFa8o0rPq2uwLjX3sIag8-wlc0TLhGDtKeCV0PxosZ1nAKozift_mHt6-wZEZ7V82o4ETwMDCqkWm9daMJcdA6gb9U_ylHkjEvzqCJtEH9duv6csv1qLkTUutbG7wxtG8ASHviBdd14Olp-qh1JbTiRDSjEnmQxz_mFITxbC2k="
-   },
-   {
-    "t": "sactownsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG4MYxyzNss1YOv6PNu-Dpcpgul_nJF6mv9rb4tTUUCL0A-VCKMwF-XdSwQh6VZtDPT1elOhTqw9jcwXU75T57X6Z_PALgpQHUzetZYYx7vdowCaOt_uoqRaL6WivtZ0-So7LeXxYeN9Ya5G-SWbN8bKtiZb_BQNnm3__g"
-   },
-   {
-    "t": "rotowire.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFglfjPHFXAi7Cd-NGoAgS3AnongqlIVcJwF13KXkjgHTcA3hFa8o0rPq2uwLjX3sIag8-wlc0TLhGDtKeCV0PxosZ1nAKozift_mHt6-wZEZ7V82o4ETwMDCqkWm9daMJcdA6gb9U_ylHkjEvzqCJtEH9duv6csv1qLkTUutbG7wxtG8ASHviBdd14Olp-qh1JbTiRDSjEnmQxz_mFITxbC2k="
-   }
-  ],
-  "p3": null,
-  "ml": [
-   0.21,
-   0.79
-  ],
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "客",
-    "conf": "低"
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-10 13:25 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "帝王深陷連敗且換帥陣容不整，缺乏穩定進攻點，即使灰狼主力缺陣亦難有足夠本錢爆冷勝出。",
-   "m": "勝負",
-   "o": 4.31,
-   "ev": -0.085,
-   "ps": 0.2123
-  },
-  "ou": {
-   "line": 217.5,
-   "over": 0.51
-  },
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": null,
-    "ml": [
-     0.27,
-     0.73
-    ],
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低"
+      "conf": "低至中",
+      "o": 2.4
      },
      {
       "m": "讓球",
       "s": "主",
-      "conf": "低至中"
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低"
+      "conf": "低",
+      "o": 1.952
      }
     ],
     "dog": {
      "s": "主勝",
      "view": "值博",
-     "why": "灰狼缺少Anthony Edwards等主力，讓球深且帝王主場受讓；主勝賠率4.31已反映弱勢，但獨立估約27%高於保本23.2%。",
+     "why": "雷霆缺五名輪換且包括Holmgren、Jalen Williams，太陽主場僅缺Mark Williams，2.4賠率相對其他莊家偏高，冷門有值博空間。",
      "m": "勝負",
-     "o": 4.31,
-     "ev": -0.085,
-     "ps": 0.2123
+     "o": 2.4,
+     "ev": -0.0713,
+     "ps": 0.3869
     },
     "ou": {
-     "line": 217.5,
-     "over": 0.46
+     "line": 220.5,
+     "over": 0.52
     },
-    "summary": "灰狼雖近4連勝，但Anthony Edwards、Donte DiVincenzo等主力缺陣，McDaniels又列成疑但預計首發，資訊有矛盾，讓9.5分偏深。帝王5連敗兼換帥，LaVine與Simmons缺陣，基本面差，但主場受讓有邊際值博；我獨立估主勝約27%，較客勝賠率隱含約81%低約8個百分點，主勝保本只需23.2%。總分217.5在雙方缺兵下我略估小分，但只屬低信心。",
+    "summary": "雷霆有五名球員缺陣（Holmgren、Jalen Williams、Cason Wallace、Jaylin Williams、Sorber），太陽僅Mark Williams缺陣，主隊輪換完整度較好；兩隊近5場同為1勝4負，狀態都差，太陽新援Dejounte Murray預計首秀令輪換有變數。DraftKings主勝2.4與其他莊家約2.1至2.28有明顯分歧，我獨立估主勝約46%，高於2.4的保本41.7%，因此偏主勝及受讓。大小分220.5未見明顯偏離，約五五波，暫不放入lean。",
     "ind": 1
    },
    "GPT": {
     "p3": null,
     "ml": [
-     0.27,
-     0.73
+     0.43,
+     0.57
     ],
     "lean": [
      {
       "m": "勝負",
       "s": "主勝",
-      "conf": "低"
+      "conf": "低",
+      "o": 2.4
      },
      {
       "m": "讓球",
       "s": "主",
-      "conf": "低"
+      "conf": "低",
+      "o": 1.952
      }
     ],
     "dog": {
      "s": "主勝",
      "view": "值博",
-     "why": "灰狼兩名主要後場球員缺陣，令帝王有較大機會喺主場爆冷，我估主勝率比保本門檻高約 3.8 個百分點。帝王五連敗兼缺 LaVine，呢個差距有可能落喺估算誤差之內。",
+     "why": "估太陽勝率 43%，高於 2.4 賠率所需的約 41.7%；雷霆多名重要球員缺陣令冷門有一定機會，但優勢不大。",
      "m": "勝負",
-     "o": 4.31,
-     "ev": -0.085,
-     "ps": 0.2123
+     "o": 2.4,
+     "ev": -0.0713,
+     "ps": 0.3869
     },
     "ou": {
-     "line": 217.5,
+     "line": 220.5,
      "over": 0.49
     },
-    "summary": "按你提供嘅近五場資料，灰狼四連勝、帝王五連敗，帝王亦啱啱換帥，所以我仍估灰狼較大機會贏。灰狼缺 Edwards 同 DiVincenzo，帝王亦缺 LaVine，但我估灰狼後場嘅進攻同投射損失會拉近差距，因此帝王主勝估 27%，高過保本所需嘅 23.2%，灰狼客勝估 73%，低過所需嘅 80.9%。我估帝王 +9.5 過盤率係 56%，高過保本所需嘅 52.4%，主要因為灰狼後場缺員削弱拉開比分嘅把握，但缺乏兩隊近期整體投射效率同三分數據，信心偏低。LaMelo Ball 喺 ESPN 名單列缺陣，但搜尋摘要列出戰成疑，McDaniels 亦係出戰成疑但列入預計首發，加上未有可核實嘅近期節奏、主客場效率、賽程密度或對賽數據，217.5 大小盤未見優勢。",
+    "summary": "雷霆有 Holmgren、Jalen Williams 等多名球員缺陣，太陽則缺 Mark Williams；資料另稱 Dejounte Murray 預計迎來太陽首秀，但首發未有確認，且 Thomas Sorber 的缺陣只見於 ESPN 傷兵資料，未見於另一份傷兵摘要。兩隊近 5 場同為 1 勝 4 負，近期狀態都欠佳；我估太陽勝率 43%，較 DraftKings 按水位去水後約 40% 高約 3 個百分點，主要考慮雷霆傷兵較多。主隊受讓 3.5 分亦略有投注價值，但首發、輪換及投射手感的不確定性令信心有限。",
     "ind": 1
    },
    "Grok": {
     "p3": null,
     "ml": [
-     0.34,
-     0.66
+     0.45,
+     0.55
     ],
     "lean": [
      {
       "m": "勝負",
       "s": "主勝",
-      "conf": "低至中"
+      "conf": "低",
+      "o": 2.4
      },
      {
-      "m": "大小",
-      "s": "小",
-      "conf": "低"
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 1.952
      }
     ],
     "dog": {
      "s": "主勝",
      "view": "值博",
-     "why": "Edwards、DiVincenzo、Clark同時缺陣，但客勝賠率仍只有1.236；帝王雖5連敗兼換帥，主場仍有Sabonis、Murray、Hunter，主勝機會高過保本所需。",
+     "why": "主勝賠率 2.40 未到 2.50，但已是冷門；保本約 41.7%，我估約 45%。雷霆同時缺多名前線主力，而其他莊開得更淺，對住這條 2.40／受讓 3.5 略有空間，但首發未明所以信心低。",
      "m": "勝負",
-     "o": 4.31,
-     "ev": -0.085,
-     "ps": 0.2123
+     "o": 2.4,
+     "ev": -0.0713,
+     "ps": 0.3869
     },
     "ou": {
-     "line": 217.5,
-     "over": 0.41
+     "line": 220.5,
+     "over": 0.49
     },
-    "summary": "雙方來源都確認灰狼缺Anthony Edwards、Donte DiVincenzo、Jaylen Clark，帝王缺Zach LaVine、Ben Simmons；LaMelo Ball在ESPN列Out、搜尋則成疑且不在預計首發，故當缺陣，Jaden McDaniels成疑但仍列正選，係主要矛盾。灰狼近況4勝1負、帝王0勝5負兼剛解僱Doug Christie，但客隊同時少咗主要進攻核心同側翼，盤口仍把灰狼定成約81%熱門兼讓9.5，我獨立估計主勝約34%、客勝約66%，同隱含機會率相差超過3個百分點，原因係缺陣未充分反映、而帝王自身低迷又限制咗冷門上調幅度。總分方面雙方主要得分手缺陣加上Gobert，傾向低於217.5；讓球沒有三分命中率同投射效率數據，按過往教訓不因主場受讓而納入。",
+    "summary": "雷霆缺陣 Holmgren（膝）、Jalen Williams（腿）、Jaylin Williams（背）同 Wallace（肩），ESPN 另列 Thomas Sorber 缺陣但搜尋摘要冇提，兩邊資料有出入；太陽只缺 Mark Williams，Dejounte Murray 預計首秀入輪換，惟已公佈首發搵唔到。雙方近五場都係 1 勝 4 負，本場係 NBA 盃安慰賽，輪換同動機都唔穩。我估主勝約 45%、客勝約 55%，較 DraftKings 主勝 2.40 隱含約 41.7% 高出超過 3 個百分點，因為客隊核心傷兵多過 1.60／讓 3.5 反映嘅優勢；其他莊主勝多在 2.10–2.28、讓分 2.5–3.0，所以值博主要對住呢條較深盤。總分欠缺投射效率數據，只當接近五五，唔造邊。",
     "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 01:29 HKT",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Phoenix Suns 對 客隊 Oklahoma City Thunder，開賽 UTC 2026-12-11T02:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 -0.2 分，總分 225.5\n- 勝負 主勝 ：賠率 2.4，莊家隱含 40.0%，融合模型 38.7%\n- 勝負 客勝 ：賠率 1.602，莊家隱含 60.0%，融合模型 61.3%\n- 讓球 主 3.5：賠率 1.952，莊家隱含 48.9%，融合模型 52.2%\n- 讓球 客 -3.5：賠率 1.87，莊家隱含 51.1%，融合模型 47.8%\n- 大小 大 220.5：賠率 1.893，莊家隱含 50.4%，融合模型 52.4%\n- 大小 小 220.5：賠率 1.926，莊家隱含 49.6%，融合模型 47.6%\nESPN 傷兵 Phoenix Suns：Mark Williams(Out)\nESPN 傷兵 Oklahoma City Thunder：Jaylin Williams(Out)、Jalen Williams(Out)、Thomas Sorber(Out)、Cason Wallace(Out)、Chet Holmgren(Out)\n本地缺陣調整：模型讓分因傷病變動 +0.0 分（以主隊計）\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 DraftKings：ml [2.4, 1.6024096385542168]；sp [3.5, 1.9523809523809523, 1.8695652173913042]；tot [220.5, 1.8928571428571428, 1.925925925925926]\n莊家 Unibet (FR)：ml [2.1, 1.56]\n莊家 888sport：ml [2.15, 1.7]；sp [2.5, 2.0, 1.73]；tot [221.5, 1.91, 1.91]\n莊家 Betclic (FR)：ml [2.1, 1.57]\n莊家 William Hill：ml [2.15, 1.7]；sp [2.5, 2.0, 1.73]；tot [221.5, 1.91, 1.91]\n莊家 Coolbet：ml [2.25, 1.68]；sp [3.0, 1.93, 1.91]；tot [221.0, 1.9, 1.95]\n莊家 Unibet (SE)：ml [2.28, 1.66]；sp [3.5, 1.82, 1.93]\n莊家 PMU (FR)：ml [2.16, 1.56]；tot [221.5, 1.72, 1.72]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":220.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：\n* **雷霆**：C. Holmgren（膝傷）、Jalen Williams（腿傷）、Jaylin Williams（背傷）、C. Wallace（肩傷）缺陣；無停賽。\n* **太陽**：Mark Williams（肩傷）缺陣；無停賽。\n\n**已公佈或預計首發**：搵唔到。\n\n**換教練或輪換**：無換教練；新援後衛 Dejounte Murray 預計此仗上演太陽首秀進入輪換。\n\n**最近 5 場成績及狀態**：\n* **雷霆**：1 勝 4 負，狀態低迷。\n* **太陽**：1 勝 4 負，狀態欠佳。\n\n**其他重要新聞**：本場為 NBA 盃（NBA Cup）安慰賽。\n\n只輸出 JSON。"
+ },
+ "nba|2026-12-11T03:00:00Z|Sacramento Kings|Minnesota Timberwolves": {
+  "summary": "灰狼近期走勢凌厲（近8戰7勝），即使 Anthony Edwards 與 LaMelo Ball 等多名主力缺陣，戰力與板凳深度依然穩固。帝王開季僅得 2 勝 20 負分區墊底，且 Zach LaVine 缺陣兼由暫代教練領軍，實力差距明顯反映於盤口客讓 9.5 分。",
+  "risk": "灰狼後場受大面積傷病困擾，若替補外線手風失準，容易被主隊在受讓 9.5 分盤口下卡位。",
+  "src": [
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmsDfuf7ovAxKp_p-V04NtuQfkXcDE8UpEofZPuqz0K1L0_Hki6c0q7Rfq-Bjl5FjlsZgM_PybckBwXicQmXmYW4XFjr5PMsEJnJwCdVMLtMi-tUri5rzxxAKRjbKCrBTh2-52rpn-bfa1RaosQ5jOnTMoGXL4MG8ETiukXQ=="
    },
-   "Qwen Max": {
+   {
+    "t": "kmjnow.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4_OtT0K5aunsFSBbU2FlRIFn8ActuGNqMXq434VFyReDP-jRRn37LVogpAmt0babfee7YJKBKylIDS5pIRTrW_8qii6ynkmngVaaXXaMzrpR6dTjNcrVjlOak0pqy_dbNHG5wfBH1jHar1WrvqnNpEQ0aARXNF-RtA2PzQwQnMmdwGL16ypHqsqI8xnYZzZ-fQqREbqLfTDTf8MzY"
+   },
+   {
+    "t": "tsn.ca",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLkDqsCDonE7PtyQFM4DXwszE9mnv-t78YDw4jEELMVYuTa2yRGeF4FHMU9kQqQi-M3uKQzLgHNO-_0z0hf8uGKQTce6IY4JbjwsRYXZ2JuDNWpO3pT5zxS6f7v4otZUaScB4wSaXadrT_uK9mymDb9b2Io8bxpSlb7cLJEC63OjV0c7KgaFqWgx-KJw=="
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.22,
+   0.78
+  ],
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低",
+    "o": 1.909
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-11 01:33 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "帝王開季 2 勝 20 負攻防徹底失衡，加上核心 Zach LaVine 缺陣，縱使灰狼傷兵偏多，帝王亦缺乏足夠火力爆冷。",
+   "m": "勝負",
+   "o": 4.2,
+   "ev": -0.0819,
+   "ps": 0.2186
+  },
+  "ou": {
+   "line": 215.5,
+   "over": 0.523
+  },
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-10 13:25 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低"
+    }
+   ],
+   "p3": null,
+   "ml": [
+    0.21,
+    0.79
+   ],
+   "ou": {
+    "line": 217.5,
+    "over": 0.51
+   }
+  },
+  "first": {
+   "asof": "2026-12-10 13:25 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低"
+    }
+   ],
+   "p3": null,
+   "ml": [
+    0.21,
+    0.79
+   ],
+   "ou": {
+    "line": 217.5,
+    "over": 0.51
+   }
+  },
+  "stage": "bed",
+  "bed": 1,
+  "arena": {
+   "DeepSeek Pro": {
     "p3": null,
     "ml": [
-     0.21,
-     0.79
+     0.235,
+     0.765
+    ],
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 1.909
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 1.935
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "帝王2勝20負兼LaVine缺陣，即使灰狼殘陣，主勝機率仍低於4.2賠率保本所需；值博集中在受讓而非獨贏。",
+     "m": "勝負",
+     "o": 4.2,
+     "ev": -0.0819,
+     "ps": 0.2186
+    },
+    "ou": {
+     "line": 215.5,
+     "over": 0.47
+    },
+    "summary": "灰狼缺少 Anthony Edwards、LaMelo Ball、Donte DiVincenzo，帝王則缺少 Zach LaVine、Ben Simmons；灰狼近8戰7勝、帝王2勝20負，基本面仍一面倒。我估主勝約23.5%，與盤口接近，未見獨贏明顯價值；讓球-9.5對殘陣客隊偏深，主隊受讓有少許值博。總分因雙方主力得分手缺陣，略偏細。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.22,
+     0.78
     ],
     "lean": [],
     "dog": {
      "s": "主勝",
      "view": "不值博",
-     "why": "帝王五連敗、教練易帥並缺LaVine與Simmons，即使灰狼有主力傷兵，主勝機會仍難高於保本。",
+     "why": "灰狼多名主力缺陣令帝王有爆冷機會，但帝王亦缺 LaVine，加上今季戰績偏弱，估計主勝率 22%，低過 4.20 賠率約 23.8% 嘅保本門檻。",
      "m": "勝負",
-     "o": 4.31,
-     "ev": -0.085,
-     "ps": 0.2123
+     "o": 4.2,
+     "ev": -0.0819,
+     "ps": 0.2186
     },
     "ou": {
-     "line": 217.5,
+     "line": 215.5,
      "over": 0.49
     },
-    "summary": "帝王近5場全敗且剛解僱教練，主場面對4連勝灰狼，整體形勢明顯偏客。傷兵資訊有矛盾：LaMelo Ball被列缺陣又稱成疑，Jaden McDaniels成疑但預計首發；帝王亦缺LaVine與Simmons。我估計灰狼仍較大概率贏波，但因客隊後場傷兵令讓球與總分不宜進取。",
+    "summary": "按提供嘅資料，灰狼近五場 4 勝 1 負，帝王今季 2 勝 20 負，灰狼近期戰績明顯佔優。灰狼有 Anthony Edwards、LaMelo Ball 同 Donte DiVincenzo 缺陣，兩名輪換球員上陣成疑，帝王亦缺 Zach LaVine 同 Ben Simmons，我估帝王主勝 22%。帝王主場有一定幫助，但欠缺首發、近期整體投射效率同雙方三分表現嘅資料，未見受讓 9.5 分一方有明確優勢。兩邊都有後場得分或組織人手缺陣，我將大分估到 49%，較賠率保本門檻低約 4.1 個百分點，但小分亦未達保本門檻。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": null,
+    "ml": [
+     0.3,
+     0.7
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 4.2
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "灰狼缺少Edwards等主力，主勝保本線只約24%；主場對上殘陣熱門，實際機會較接近三成。",
+     "m": "勝負",
+     "o": 4.2,
+     "ev": -0.0819,
+     "ps": 0.2186
+    },
+    "ou": {
+     "line": 215.5,
+     "over": 0.47
+    },
+    "summary": "灰狼近8戰7勝、累積18勝6負，狀態遠好過開季2勝20負、由暫代教練Woodson帶隊的帝王。但灰狼Edwards膝部手術缺陣，另有DiVincenzo、Clark、LaMelo Ball報缺，Shannon Jr.與Beringer成疑，熱門戰力被削；帝王亦缺LaVine，Simmons整季報銷。盤口仍把灰狼開到約1.25並讓9.5，我估主勝約三成，高過4.2保本所需的約24%，主因是核心Edwards缺陣未完全反映在賠率。讓球欠缺雙方三分與整體投射數據，按過往教訓不追受讓；總分215.5在多名得分手缺陣下略偏小，但優勢未夠清晰。",
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-10 13:25 HKT"
+  "arena_asof": "2026-12-11 01:33 HKT",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Sacramento Kings 對 客隊 Minnesota Timberwolves，開賽 UTC 2026-12-11T03:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 -11.5 分，總分 221.7\n- 勝負 主勝 ：賠率 4.2，莊家隱含 22.9%，融合模型 21.9%\n- 勝負 客勝 ：賠率 1.245，莊家隱含 77.1%，融合模型 78.1%\n- 讓球 主 9.5：賠率 1.909，莊家隱含 50.0%，融合模型 45.2%\n- 讓球 客 -9.5：賠率 1.909，莊家隱含 50.0%，融合模型 54.8%\n- 大小 大 215.5：賠率 1.885，莊家隱含 50.6%，融合模型 52.3%\n- 大小 小 215.5：賠率 1.935，莊家隱含 49.4%，融合模型 47.7%\nESPN 傷兵 Sacramento Kings：Zach LaVine(Out)、Ben Simmons(Out)\nESPN 傷兵 Minnesota Timberwolves：Jaylen Clark(Out)、LaMelo Ball(Out)、Donte DiVincenzo(Out)、Anthony Edwards(Out)\n本地缺陣調整：模型讓分因傷病變動 +0.0 分（以主隊計）\n- Minnesota Timberwolves 輪換球員 T. Shannon Jr.：價值 10.8，缺陣權重 0.3\n- Minnesota Timberwolves 輪換球員 J. Beringer：價值 8.9，缺陣權重 0.3\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 DraftKings：ml [4.2, 1.2450980392156863]；sp [9.5, 1.9090909090909092, 1.9090909090909092]；tot [215.5, 1.8849557522123894, 1.9345794392523366]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":215.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n* **雙方傷兵同停賽：**\n  * **灰狼：** LaMelo Ball（腳踝）、Anthony Edwards（膝部手術）、Donte DiVincenzo（跟腱）、Jaylen Clark（腿筋）缺陣；Terrence Shannon Jr.與Joan Beringer成疑。\n  * **帝王：** Zach LaVine（膝傷）缺陣；Ben Simmons（跟腱）整季報銷。\n* **已公佈或預計首發：** 搵唔到\n* **換教練或輪換：** 帝王現由暫代主教練 Mike Woodson 帶隊。\n* **最近 5 場成績同狀態：** 灰狼 4 勝 1 負（近 8 戰 7 勝，累積 18 勝 6 負），狀態極佳；帝王開季 2 勝 20 負，分區墊底兼持續低迷。\n* **其他重要新聞：** 搵唔到\n\n只輸出 JSON。"
+ },
+ "football|2026-12-10T20:00:00Z|Leicester|Sheffield Weds": {
+  "summary": "李斯特城足總盃輪換後主力回歸，近5場取得3勝且剛大勝5:0，雖有溫克斯停賽及史摩邦傷缺，但整體戰力完整。錫菲星期三防線受傷潮困擾（洛維、占士等缺陣）且聯賽遭逢兩連敗，客場防守壓力巨大，盤口開出主讓半/一屬合理反映實力差距。",
+  "risk": "李斯特城中場核心溫克斯停賽可能削弱中場控制力，且融合模型預期客隊有一定入球能力。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDj3VOMJjAS1rZSkBZonVtvo8-bu4rB3VKSFuPqAI98XKF7APQlQCzVL7QYqViM4iSwT8pNMmaypdQ9dtg4XAlc3k2JbHQa0Yd-26r6WNe9Z6LnLBanCzSq1xljReGe3V17IsyqGuX7OSOyjd1-szXcOK0t3a2YGm5yEP43y_qo7FkbITKy4X9bnICUXXT1Ges5D2wkDoWPBGHdyy3Y3BnujKVyJbrKP-1OFkgkY-TJUrGoXNtf6HRA-_eAA=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAEwf3oeVu0YH0WoGUSUwmEzZC3CG3TdJr_8BBFj12UAv92AlFWwcLX82DU_5Qp2F3-HxeD4Ysx3KMgj6qVFRRPgz2KmFlcUAKhYfSHKj1TXJNzWR8rcoCrEPXbINedwN-w2LqHxaqUh-9XlOY9EGMkk1jRAAIBA6KoZmG_L038Yogbv_pMQuCWoINgxG55Xawsslbm2IvQTwQWNXv856FeP0xTz-yR0qgki3oUAvwVWPxsw=="
+   },
+   {
+    "t": "fa-cupfinals.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJlbLiCBY60abLgUkmW_lqOwvV4lpPy5SgTzaEi8d8JAjXg7ZaoUnt5-Fcu7gMa4ebqoSNd5UFJsCXILz0sX2caTn9t4je0HPyT37py_99rpkn_XN6ztwk4GzZzJVLBVK2FsTI8ACHwkm9LV1FaSULPLmFiiuOEHTzqlq9W6Znr1LYGx3Tik1EUNDj7d4W1ukXPA4Crmk7kh2BDQ=="
+   },
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMvjbFA0HrGT3xpDLZDWXlgpr-Af2kzXV-0Bi9B6ME3fzmwrls0kgt950vj0Xz5oby_FFFyw6VgtyWdkXZ9Diln26l4rsWvmjTdQ60m6FI5XKANANIhCkvwoiQ0AaUPZo8roXu2mjoum5_9JB-uFRrXXSHOYzGcMzCMSjBNXUx2gOYpSfzSwije4ZHlDLxHw=="
+   }
+  ],
+  "p3": [
+   0.58,
+   0.22,
+   0.2
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低",
+    "o": 1.606
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-11 01:37 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "錫菲星期三聯賽近況兩連敗，後防受傷患打擊嚴重，面對近況回勇的李城難以偷雞。",
+   "m": "勝負",
+   "o": 4.7,
+   "ev": -0.0983,
+   "ps": 0.1918
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.64
+  },
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-10 15:39 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "低"
+    }
+   ],
+   "p3": [
+    0.575,
+    0.235,
+    0.19
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.64
+   }
+  },
+  "first": {
+   "asof": "2026-12-10 15:39 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "低"
+    }
+   ],
+   "p3": [
+    0.575,
+    0.235,
+    0.19
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.64
+   }
+  },
+  "stage": "bed",
+  "bed": 1,
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.61,
+     0.23,
+     0.16
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.6
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "李城有Winks停賽及多名傷缺，錫周三換帥後作客或先求穩，4.6倍和局略高於約21.7%的保本點。",
+     "m": "勝負",
+     "o": 4.6,
+     "ev": 0.0287,
+     "ps": 0.2236
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.66
+    },
+    "summary": "李城有 Luke Thomas、Smallbone、Stolarczyk 傷缺，Winks 停賽，但 Okoli 預計回歸、Riis 在前線，足總盃大輪換後主力復出；錫周三則有 Bernard、Reece James、Max Lowe 等傷兵，11月改由 Challinor 執教，聯賽近兩連敗。近況上李城 3勝1和1負兼盃賽5:0大勝，主場優勢明顯，但短賠1.606的保本點約62.3%，我哋獨立估主勝61%，未算超值。和局4.6的保本點約21.7%，考慮李城自身中場及防線有人缺陣、首發僅屬預計，和局估23%略高，故小注傾向和。大小盤有2.5及3.5兩個線，以2.5為主；大分1.5要求66.7%，我哋估66%，接近但不放入lean；客勝及錫周三+0.5未見足夠爆冷理據。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.57,
+     0.24,
+     0.19
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.6
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "估計客勝機會率約 19%，低於 4.7 賠率所需的約 21.3%；客軍近期聯賽兩連敗，現有資料亦未顯示足以抵銷此劣勢的利好。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.0983,
+     "ps": 0.1918
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.62
+    },
+    "summary": "傷停方面，李斯特城有 Luke Thomas、Smallbone、Stolarczyk 缺陣及 Winks 停賽；錫菲星期三亦有 Bernard、Reece James、Max Lowe 等傷兵。李城近 5 場 3 勝 1 和 1 負，並剛以 5:0 大勝；客軍同期 2 勝 1 和 2 負且聯賽兩連敗，預計李城主力回歸，但目前提供的是預計首發，並非已公布名單，故不能核實主力缺席情況。我的主勝估值 57% 低於 1.606 賠率的 62.3% 保本率逾 3 個百分點；客勝估值亦低於其保本率，惟和局估值 24% 高於 4.6 賠率的 21.7%，因此只列和局 lean。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.54,
+     0.27,
+     0.19
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.6
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "李城有停賽同多名傷缺，客勝未算完全沒機會，但錫菲星期三自身傷兵多且聯賽兩連敗，未見明顯被低估。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.0983,
+     "ps": 0.1918
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    },
+    "summary": "李斯特城近五場3勝1和1負，並剛於盃賽5:0，Okoli預計回歸搭檔射手Riis，足總盃輪換後主力回歸；但Winks停賽，另有Luke Thomas、Smallbone、Stolarczyk傷缺。錫菲星期三11月改由Challinor執教，近況2勝1和2負且聯賽兩連敗，Bernard、Reece James、Max Lowe等多名球員缺陣，預計Liongola、Keillor-Dunn先發。主勝1.61隱含約62%，我獨立估主勝只約54%，因雙方中後場都有重要缺口，優勢未如最短盤咁極端，和局空間較大。",
+    "ind": 1
+   },
+   "Qwen Max": {
+    "p3": [
+     0.61,
+     0.23,
+     0.16
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.5
+     }
+    ],
+    "dog": {
+     "s": "小",
+     "view": "值博",
+     "why": "估計李城可控制比賽但客隊攻力有限，總入球未必超過2.5，而小2.5賠率約2.5的保本約40%，我估約44%。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "summary": "李斯特城主場近況較佳，足總盃輪換後主力回歸，而錫菲星期三傷兵較多且聯賽兩連敗，因此我估主勝約61%。此數較 Betfair 交易所主勝隱含約56%高約5個百分點，主要因為客隊近況及傷兵壓力被計入。大小盤有2.5與3.5線不一致，在缺乏射正及埋門效率數據下，我只保守估大2.5約56%，並略偏小2.5。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 01:37 HKT"
  }
 }
