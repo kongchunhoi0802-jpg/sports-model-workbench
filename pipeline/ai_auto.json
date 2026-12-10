@@ -3710,344 +3710,6 @@
   },
   "arena_asof": "2026-12-11 04:00 HKT"
  },
- "nba|2026-12-11T00:00:00Z|Charlotte Hornets|New York Knicks": {
-  "summary": "紐約人近期苦吞5連敗且防守下滑，加上Anunoby與Clarkson受傷病困擾；但黃蜂近10戰9負且進攻效率墊底，縱有Schroder復出支援，雙方狀態皆低迷。盤口開出客讓4.5分、總分207.5分，與模型預計客勝約1.2分及高於盤口之總分相比，雙方投射穩定性均成疑。",
-  "risk": "OG Anunoby傷勢狀況在ESPN（缺陣）與最新消息（出戰成疑/預計首發）存在矛盾，若其正選出戰將顯著增強客隊防守。",
-  "src": [
-   {
-    "t": "sportsbettingdime.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFHRFeDqtzfEBMG8UTSdwBq4cHspwAydkfdGXadr1Up9vHRhDP3D60a96c4zKX8z2SG3o9GCpWsrpKzz6EfZWOwxzPltpKtviWAPRVVtU0aKr78Mrz1FjHEFHy_QanP_qy7oJLDpuS02-CV3y2LxFqiMowZY0KcI_08C8jok6H_4aMkqJ2_qvXpfKTSLp6oymNvWKNcN3fVM0OEybFpg=="
-   },
-   {
-    "t": "vavel.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5cycWo2Dh7yW7zrjjoBQOzvd4HuzRIV1DTH-pfgMSoWJJFezQhn5xKGvMOlBUSJ1_DpDuxXvGj-beJeg7v10rF8LFGdJf767S4ypw5BDwzB5feV4-UepWxSNgJlktScYfcF1zoBpyfEqYORAhiqThgFw20oXmnwREPIybs3ZlGZUZOeXTe1lI3L4AmI_YmXEKzdDAffHqmNvhpUPyPOixQIeiDuNPZ5EpAOT5"
-   },
-   {
-    "t": "athlonsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXHW4jZzS5Me14Owz7YMtiZ1PKIpriT01UkZyxpiEJATjhtlGa-e2pRiRkD5KSUpXI3fJwfhHWm467BGcUPsX7oG6Pivs0J2vlgqSy5HghxYTVhxj6WrDS3XgzYEWG9u_LP8oRnRz6xEgNsq2fN1328DNvfcSdR32NV-b-NH0pbcTX0hNeOU6zCv7CiqEzd5lcfNzL_-S-RXZt5A=="
-   },
-   {
-    "t": "rotowire.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ89eJL91DOjzcf5UECb8MW7pVzn88r0svRQDepDrhoNyI7LgIEQeQkz5VhPp9Wo1nJiEf892ki-p_MmwLIwojgN6cqqCVbhy0nm0-4Sq13Ksk9ADWqRviX-bkVmdfsorSJoU95Tpugt5y3T0N6EfF4Zpqd5HsKC49dGos0dW3SDrUpXW7CxF4jZwWvFnxVOys1sjkN26htcCT0Q=="
-   }
-  ],
-  "p3": null,
-  "ml": [
-   0.375,
-   0.625
-  ],
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-11 06:47 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "黃蜂近10戰9負進攻聯盟墊底，即使紐約人處於5連敗低潮，黃蜂亦難以把握機會直接勝出。",
-   "m": "勝負",
-   "o": 2.51,
-   "ev": -0.069,
-   "ps": 0.3709
-  },
-  "ou": {
-   "line": 207.5,
-   "over": 0.52
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-11 00:55 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "大",
-     "conf": "低",
-     "o": 1.926
-    }
-   ],
-   "p3": null,
-   "ml": [
-    0.36,
-    0.64
-   ],
-   "ou": {
-    "line": 208.5,
-    "over": 0.52
-   }
-  },
-  "first": {
-   "asof": "2026-12-10 10:10 HKT",
-   "lean": [
-    {
-     "m": "讓球",
-     "s": "主",
-     "conf": "低至中"
-    }
-   ],
-   "p3": null,
-   "ml": [
-    0.37,
-    0.63
-   ],
-   "ou": {
-    "line": 207.5,
-    "over": 0.515
-   }
-  },
-  "stage": "late",
-  "bed": 1,
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": null,
-    "ml": [
-     0.36,
-     0.64
-    ],
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "黃蜂近10場9負、進攻效率墊底，即使紐約人5連敗及有傷兵，2.51主勝仍要求近四成勝率，未見足夠補償。",
-     "m": "勝負",
-     "o": 2.51,
-     "ev": -0.069,
-     "ps": 0.3709
-    },
-    "ou": {
-     "line": 207.5,
-     "over": 0.53
-    },
-    "summary": "紐約人雖有5連敗、防守嚴重下滑，但整體天賦仍高；ESPN 標示 OG Anunoby 及 Jordan Clarkson 缺陣，惟搜尋首發又列 Anunoby 正選，資料有矛盾。黃蜂近10場9負、進攻效率聯盟墊底，Kon Knueppel 缺陣且 Coby White 出戰成疑，主場優勢有限。盤口黃蜂主勝2.51，我估主勝約36%，較賠率隱含約39.8%低逾3個百分點，主要因黃蜂攻效太差，故不博冷門；讓球盤同樣不沾手。總分207.5偏低，但黃蜂貧攻抵銷紐約人防守下滑，估大分僅約53%，未達明顯值博。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": null,
-    "ml": [
-     0.38,
-     0.62
-    ],
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不確定",
-     "why": "Anunoby 若缺陣，黃蜂爆冷機會會增加，但 Knueppel 缺陣削弱黃蜂把握呢個機會嘅能力。主勝粗估 38%，低過 2.51 所需嘅 39.8%，亦未過所列最高賠率 2.62 嘅 38.2% 門檻。",
-     "m": "勝負",
-     "o": 2.51,
-     "ev": -0.069,
-     "ps": 0.3709
-    },
-    "ou": {
-     "line": 207.5,
-     "over": 0.51
-    },
-    "summary": "香港時間 2026 年 12 月 11 日上午 8 時開賽；賽前傷兵報告列 Jordan Clarkson 同 Kon Knueppel 缺陣，OG Anunoby 則列為「上陣機會低」，同附上嘅 ESPN「缺陣」及預計首發名單有出入，所以唔當佢已確認正選。([nba.com](https://www.nba.com/hornets/news/charlotte-hornets-announce-updated-2026-27-schedule?utm_source=openai)) 按附上嘅近況，紐約人雖然五連敗兼防守下滑，但黃蜂近十場輸九場，Knueppel 缺陣亦削弱外線火力，所以即使黃蜂有主場之利，我仍估紐約人有 62% 勝算，低過 DraftKings 客勝約 64.3% 嘅保本門檻。未有可核實嘅近期整體投射效率同兩隊三分數據，唔會單靠主場就推黃蜂 +4.5，亦唔會假定紐約人有三分優勢。黃蜂進攻疲弱壓低總分預期，但紐約人防守下滑抵銷部分影響，207.5 嘅大細兩邊都未見足夠優勢。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": null,
-    "ml": [
-     0.37,
-     0.63
-    ],
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不確定",
-     "why": "熱門五連敗、Anunoby狀態矛盾令冷門有討論空間，但黃蜂進攻墊底，主勝未高過約39.8%保本線。",
-     "m": "勝負",
-     "o": 2.51,
-     "ev": -0.069,
-     "ps": 0.3709
-    },
-    "ou": {
-     "line": 207.5,
-     "over": 0.49
-    },
-    "summary": "黃蜂主場對紐約人，主勝賠率2.51、客讓4.5、總分207.5。傷兵有矛盾：ESPN同系統列OG Anunoby缺陣（輪換價值13.4），但近況寫出戰成疑且預計首發仍有佢；Clarkson兩邊都係缺陣，黃蜂Knueppel缺陣，Coby White成疑但首發名單有佢。紐約人12勝11負、五連敗且防守下滑，黃蜂5勝16負、近10戰9負、進攻效率墊底，實力差仍在。我估主勝約37%、客勝約63%，同賠率隱含機會接近（相差未過3個百分點），讓分同大小都未見高過保本線。",
-    "ind": 1
-   },
-   "Qwen Max": {
-    "p3": null,
-    "ml": [
-     0.41,
-     0.59
-    ],
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 2.51
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 1.952
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "尼克斯有 OG Anunoby 及 Jordan Clarkson 缺陣疑慮，又處5連敗；黃蜂雖弱，但主場受讓下冷門賠率略為吸引。",
-     "m": "勝負",
-     "o": 2.51,
-     "ev": -0.069,
-     "ps": 0.3709
-    },
-    "ou": {
-     "line": 207.5,
-     "over": 0.46
-    },
-    "summary": "我唔完全照賠率隱含：客勝我估約59%，低於賠率保本約64%，因為 OG Anunoby 傷兵資料矛盾（ESPN Out、最新消息成疑並列入預計首發），加上尼克斯5連敗、防守下滑，令熱門穩定性打折。黃蜂進攻效率墊底、近10戰9負，但主場加上 Dennis Schroder 復出替補，令主勝約41%，略高於保本。大小方面，黃蜂進攻差、尼克斯缺陣影響進攻，但尼克斯防守下滑令分數上限仍有不確定性，我仍傾向小分。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-11 06:47 HKT"
- },
- "nba|2026-12-11T00:00:00Z|Philadelphia 76ers|Detroit Pistons": {
-  "summary": "活塞核心控衛 Cunningham 與正選中鋒 Duren 等多名主力缺陣，攻守體系嚴重受損；76人雖有 Jaylen Brown 缺陣，但有 Embiid 與 Maxey 坐鎮，實力明顯佔優。盤口開出 76人讓 4.5 至 5.5 分，活塞殘陣作客要咬緊比分難度甚高。",
-  "risk": "活塞外線射手群（如 Isaiah Joe、Duncan Robinson）若手風極順投射爆發，或能迫近比分。",
-  "src": [
-   {
-    "t": "athlonsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjA7mfqcru2-Vo7R8GpyqNnIOpLkJt4Nmgna6kVxjPU8NEcd6vflsd1me0cKyuGhTcSjzz2fTcXbcJLhD-ctCDdVI7NBIGPStV-gy-DtkgM-KOHosoRCuHyOPR4VXGCkjSCDZSkvR_CvUlSITNspHAL8O4mn6IF-n9V50OWDbkDI-1K9uM2C_pWYglMph6u2Du7VtmnSdKxEPHiRPfA3Mr-wODR1YlhShX7A=="
-   },
-   {
-    "t": "rotowire.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsgCW7OK7yMh-Ypd-uvMAiXlHjuMaR-0-bPPr9Pz5A7WtY3BbkBvauiyY8A9DeRuUkGYk5gw5xRBN6UA_mGqx3aoQUxhXQ9vUKHRbGxot9X0-Nj7aF4JurybaZFvGJ8iXj79vq17iBrch26GvefkBAky1_QF0pjazgL-2bbAyjI7CKASEaoJmLuml3ifIvNNEKWgF80CEnGlV9QA8="
-   },
-   {
-    "t": "athlonsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvLmIJtqGRspyO4W9DRMa-gcvXqK9QEx36OFvMt0s7n6FDFTqxX7Lacxd9O9lGUuPtEqtKXmkNjTJbRT30UVQrCjtflc8vbSdswssFt8NXwGd4Fk2bylUserJPgchqdAh3U-5R1Z2MhSlrhnqMCAM6NvalnV9BpCXZaMPJURYIdZpmQGNSdhcPKqNVPkhNvjYBi05pUtma5VYJwhXi3eA="
-   },
-   {
-    "t": "nbcsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeTT6mXDxtweAdndfX2zZD1eiGW3qHELopuWHYKnKXTzuUlhIEuup-8UFprpJ_f7eaYiK9hvr5VK55wbz8dMAAADdcP6EJ-6wcOKa6qbZxcJtfqb2GcK1R_9DE_BVap7Z8uMZJKr9IXu6cSZKTWfR_Q-9GCPahbMRbXFT_l0WOpS6TRWtuDDJsrQdXja0lH8Ow8nZwLDbwoRuKMnH6cVjNlXBZcnHLDDXqAxM="
-   }
-  ],
-  "p3": null,
-  "ml": [
-   0.64,
-   0.36
-  ],
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-11 06:49 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "活塞失去進攻核心 Cunningham 及禁區屏障 Duren，陣容深度大打折扣，面對 76 人內外線兼備的陣容欠缺爆冷本錢。",
-   "m": "勝負",
-   "o": 2.59,
-   "ev": -0.0789,
-   "ps": 0.3556
-  },
-  "ou": {
-   "line": 213.5,
-   "over": 0.51
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-11 01:03 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": [
-    0.65,
-    0.35
-   ],
-   "ou": {
-    "line": 213.5,
-    "over": 0.51
-   }
-  },
-  "first": {
-   "asof": "2026-12-10 10:19 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": [
-    0.66,
-    0.34
-   ],
-   "ou": {
-    "line": 214.5,
-    "over": 0.5
-   }
-  },
-  "stage": "late",
-  "bed": 1,
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": null,
-    "ml": [
-     0.7,
-     0.3
-    ],
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "中",
-      "o": 1.526
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低至中",
-      "o": 1.909
-     },
-     {
-      "m": "大小",
-      "s": "大",
-      "conf": "低",
-      "o": 1.87
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "活塞缺Cade與Duren兩大核心，另有Reed、Green、Prince等缺陣，客勝賠率雖高但基本面不支持。",
-     "m": "勝負",
-     "o": 2.59,
-     "ev": -0.0789,
-     "ps": 0.3556
-    },
-    "ou": {
-     "line": 213.5,
-     "over": 0.55
-    },
-    "summary": "活塞缺Cade Cunningham與Jalen Duren，另有Reed、Green、Prince等多名輪換缺陣，攻守核心明顯受損；76人雖有Jaylen Brown、Dean Wade及Hukporti缺陣，但預計首發仍以Embiid、Maxey及LeBron為核心，主場優勢明顯。盤口主勝隱含約65%，我估主勝約70%，因此主勝及主讓-4.5有輕微值博。總分因雙方缺兵而波動，只低度偏向大分。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": null,
-    "ml": [
-     0.65,
-     0.35
-    ],
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "客勝估 35%，略低於所列最高賠率 Betfair 2.82 嘅保本門檻約 35.5%。首發仍屬預計，呢個差距細過估算本身嘅不確定性。",
-     "m": "勝負",
-     "o": 2.59,
-     "ev": -0.0789,
-     "ps": 0.3556
-    },
-    "ou": {
-     "line": 213.5,
-     "over": 0.49
-    },
-    "summary": "按提供嘅傷兵名單同預計首發，活塞少咗 Cunningham 同 Duren，由 Jenkins 頂上持球，半場組織同籃板預期受影響，令有 Maxey 同 Embiid 預計正選嘅主場 76人佔優。活塞客勝估 35%，比 DraftKings 2.59 嘅保本門檻 38.6% 低 3.6 個百分點，主要係我對活塞主控同正選中鋒同時缺陣作咗折讓。大分估 49%，比 1.87 嘅保本門檻 53.5% 低 4.5 個百分點，因為我估活塞半場得分效率會受壓，但小分亦未達保本門檻。近十場戰績欠逐場日期，無法確認全部落喺兩星期內，加上欠缺同窗口嘅投射效率、三分走勢、賽程密度同對賽數據，主讓 4.5 分未見足夠優勢。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-11 06:49 HKT",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Philadelphia 76ers 對 客隊 Detroit Pistons，開賽 UTC 2026-12-11T00:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 +0.0 分，總分 217.0\n- 勝負 主勝 ：賠率 1.526，莊家隱含 62.9%，融合模型 64.4%\n- 勝負 客勝 ：賠率 2.59，莊家隱含 37.1%，融合模型 35.6%\n- 讓球 主 -4.5：賠率 1.909，莊家隱含 50.0%，融合模型 45.7%\n- 讓球 客 4.5：賠率 1.909，莊家隱含 50.0%，融合模型 54.3%\n- 大小 大 213.5：賠率 1.87，莊家隱含 51.1%，融合模型 50.5%\n- 大小 小 213.5：賠率 1.952，莊家隱含 48.9%，融合模型 49.5%\nESPN 傷兵 Philadelphia 76ers：Dean Wade(Out)、Jaylen Brown(Out)、Ariel Hukporti(Out)\nESPN 傷兵 Detroit Pistons：Cade Cunningham(Out)、Jalen Duren(Out)、Javonte Green(Out)、Paul Reed(Out)、Taurean Prince(Out)\n本地缺陣調整：模型讓分因傷病變動 +1.2 分（以主隊計）\n- Detroit Pistons 輪換球員 P. Reed：價值 10.9，缺陣權重 1.0\n- Detroit Pistons 輪換球員 J. Green：價值 4.3，缺陣權重 1.0\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 DraftKings：ml [1.526315789473684, 2.59]；sp [-4.5, 1.9090909090909092, 1.9090909090909092]；tot [213.5, 1.8695652173913042, 1.9523809523809523]\n莊家 Betfair：ml [1.53, 2.82]\n莊家 William Hill：ml [1.44, 2.75]；sp [-5.5, 1.91, 1.91]；tot [214.5, 1.91, 1.91]\n莊家 888sport：ml [1.44, 2.75]；sp [-5.5, 1.91, 1.91]；tot [214.5, 1.91, 1.91]\n莊家 Betclic (FR)：ml [1.42, 2.47]\n莊家 Codere (IT)：ml [1.43, 2.5]；tot [214.5, 1.8, 1.83]\n莊家 Unibet (FR)：ml [1.42, 2.45]\n莊家 Winamax (DE)：ml [1.49, 2.7]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":213.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n* **傷兵與停賽**：\n  * **活塞**：Cunningham、Duren、Paul Reed、J. Green、Prince 缺陣；無停賽。\n  * **76人**：Jaylen Brown、Dean Wade、Hukporti 缺陣，Bona 大概率出戰；無停賽。\n* **預計首發**：\n  * **76人**：Maxey、Edgecombe、LeBron James、Barlow、Embiid\n  * **活塞**：Jenkins、Isaiah Joe、D. Robinson、A. Thompson、John Collins\n* **換教練/輪換**：主教練無變動；活塞主控缺陣續由 Jenkins 頂上持球。\n* **最近 5 場成績**：完整五場成績「搵唔到」（76人近10場7勝3負、上場負老鷹；活塞近10場6勝4負、上場負塞爾特人）。\n* **其他新聞**：Cunningham 膝傷預計再休戰至少兩週。\n\n只輸出 JSON。"
- },
  "football|2026-12-11T19:30:00Z|Almeria|Albacete": {
   "summary": "艾美利亞雖有主場優勢但近期聯賽及盃賽吞下兩連敗，防線亦有Ely缺陣；阿爾巴塞特換帥後近7輪聯賽搶得16分走勢強勁，惟Higinio及Obeng等多名前鋒傷缺削弱反擊把握力。歐洲多間莊家主勝水位明顯下調，但艾美利亞讓半球盤口仍需慎防客隊近期的搶分韌性。",
   "risk": "阿爾巴塞特進攻端傷兵集中於射手群，若受制於艾美利亞主場壓迫恐難以製造實質威脅。",
@@ -4155,53 +3817,419 @@
     },
     "summary": "未有已公佈首發，所列陣容只屬預計；艾美利亞有 Rodrigo Ely 缺陣、Javi Muñoz 成疑，Pulido 和 Melamed 預計復出，阿爾巴塞特則有 Higinio Marín、Moreno、Obeng 等傷缺。艾美利亞近5場3勝2負且剛吞兩連敗，客隊近7輪拿16分，狀態差距令主勝不宜只按主場熱門看待。估計大2.5為53%，比市場去水後約56%低逾3個百分點，考慮近況及客隊傷缺，較傾向小球；各結果機率亦未高過所列賠率的保本門檻。",
     "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.51,
+     0.28,
+     0.21
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.0
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "阿爾巴塞特近況取分多，但三名傷兵包括Higinio Marín，上仗0-0，客勝21%未高過4.4所需約23%，而且各莊客勝由3.7至4.9分歧大。",
+     "m": "勝負",
+     "o": 4.6,
+     "ev": -0.1291,
+     "ps": 0.1893
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.53
+    },
+    "summary": "艾美利亞近五場3勝2負，剛於聯賽及盃賽兩連敗，正選門將Rodrigo Ely傷缺、Javi Muñoz成疑，但Pulido、Melamed料復出，預計由Miguel de la Fuente、Arribas領銜。阿爾巴塞特近七輪聯賽取16分，上仗0-0和切塔，惟Higinio Marín、Moreno、Obeng傷缺，客隊新帥Etxeberría對主帥Pimienta，首發則未公佈。主勝我估51%，低過1.741對應約57%超過3個百分點，因門將缺陣同近況回落，未足以維持短熱門價。大2.5我估53%，亦低過1.667對應約60%，主因客隊鋒線傷缺同近仗入球偏少。",
+    "ind": 1
    }
   },
   "arena_asof": "2026-12-11 06:53 HKT",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西乙　主隊 Almeria 對 客隊 Albacete，開賽 UTC 2026-12-11T19:30:00Z\n本地模型預期入球：主 1.77　客 0.93\n- 勝負 主勝 ：賠率 1.741，莊家隱含 54.5%，融合模型 54.8%\n- 勝負 和 ：賠率 3.95，莊家隱含 24.0%，融合模型 25.1%\n- 勝負 客勝 ：賠率 4.4，莊家隱含 21.5%，融合模型 20.1%\n- 大小 大 2.5：賠率 1.667，莊家隱含 56.3%，融合模型 58.1%\n- 大小 小 2.5：賠率 2.15，莊家隱含 43.7%，融合模型 41.9%\n- 讓球 主 -0.5：賠率 1.69，莊家隱含 54.8%，融合模型 54.1%\n- 讓球 客 0.5：賠率 2.05，莊家隱含 45.2%，融合模型 45.9%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.7407407407407407, 3.95, 4.4]；sp [-0.5, 1.6896551724137931, 2.05]；tot [2.5, 1.6666666666666665, 2.15]\n莊家 Unibet (SE)：ml [1.57, 3.95, 4.9]；tot [2.5, 1.61, 2.14]\n莊家 LeoVegas (SE)：ml [1.54, 3.85, 4.75]；tot [2.5, 1.6, 2.12]\n莊家 Unibet (NL)：ml [1.57, 3.95, 4.9]；tot [2.5, 1.61, 2.14]\n莊家 PMU (FR)：ml [1.48, 3.7, 4.5]；tot [2.5, 1.54, 2.05]\n莊家 Betclic (FR)：ml [1.56, 3.65, 4.1]\n莊家 Unibet (FR)：ml [1.57, 3.55, 3.7]\n莊家 Betsson：ml [1.7, 3.65, 4.3]；tot [2.5, 1.65, 2.08]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Gerard Piqué criticised for questioning ban length after Spanish player's death\nESPN 新聞標題：Tenerife pay tribute to Jesús de Miguel in first match since his death\nESPN 新聞標題：Goalkeeper banned 12 games for collision that led to Spanish player's death\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n【Almería vs Albacete 賽前消息】\n\n• **傷兵及停賽**：艾美利亞 Rodrigo Ely 傷缺、Javi Muñoz 成疑，Pulido 及 Melamed 料復出；阿爾巴塞特有 Higinio Marín、Moreno、Obeng 等傷缺。停賽：搵唔到。\n• **首發**：已公佈：搵唔到。預計艾美利亞由 Miguel de la Fuente、Arribas 掛帥；客隊由 Rober González 領銜。\n• **換帥/輪換**：主帥 Pimienta 迎戰客隊新帥 Etxeberría；輪換：搵唔到。\n• **近5場與狀態**：艾美利亞近5場3勝2負，剛於聯賽及盃賽吞2連敗；客隊近況回勇，近7輪聯賽取16分，上仗0-0和Ceuta。\n• **其他重要新聞**：搵唔到。\n\n只輸出 JSON。"
+  "arr": 1
  },
- "nba|2026-12-11T00:00:00Z|Orlando Magic|Chicago Bulls": {
-  "summary": "魔術正處於4連勝的強勢軌道，即使Paolo Banchero與Jonathan Isaac持續缺陣，團隊防守與正選陣容依然運轉順暢。公牛近況低迷錄得2連敗且上場大比分慘敗，雖有Josh Giddey預計披甲及Norman Powell復出，但整體戰力與士氣仍處下風。本地模型預測魔術淨勝8.4分，莊家開出主讓9.5分略嫌偏高，公牛受讓具有一定數值保護。",
-  "risk": "魔術外線若手感火熱早段拉開分差，公牛鬆散的防守容易崩盤導致分差超過雙位數。",
+ "nba|2026-12-11T00:00:00Z|Charlotte Hornets|New York Knicks": {
+  "summary": "紐約人近期陷入5連敗低谷，且防守核心OG Anunoby及Clarkson受傷患困擾（ESPN列缺陣但最新消息指存疑）；黃蜂近10場輸9場走勢同樣疲弱。雖然客隊狀態差，但黃蜂把握力不足，客讓4.5分各項指標與盤口極為接近。",
+  "risk": "OG Anunoby傷勢狀態在ESPN缺陣名單與最新報導（出戰成疑）出現矛盾，其防守端缺席對紐約人影響甚大。",
   "src": [
    {
-    "t": "statmuse.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-gmgXumGoPN7uQzaULGQsvNeMFZQj5-bMoegTq0P1aLkON6TQ24jvHDNacHcD6maPD7HFBfc0JUYRQeTX6leUfhRsvWq6sk4nqNeZWwodBy1eJKecR-DE7-M5KHoKXQxp9dOO5vmS0ETjBS-irwmrQlpO"
+    "t": "finnahit.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUuOuCOPZD1d9IgYpH7Y3vpyxtHX3p1iQHUTpHnAWoQlNLAiaPOr5T1pnLoagSW1rTiszfN_Fg9ut2PVCYjVddzfxZd4uIbhlWo-rchrhVT-s5na8V7C-84I41CTdDh__Ogh__S9DZGdj9BylmI_DXhcdtzV17"
    },
    {
     "t": "vavel.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBr9HOseNtqDTs2Cmrz3IvM3RcsLU4iBJxyqsiYEN5Y3-6PS_3aN0Ad_v2q-yubOFFU3FNtYJMbEb3Njqo5UW2DL4MAPbgaUN4NOCjhPQh6kQiZyAIt7u9PL4qi0w9cb2rkSNNoOmLc32CWRKM6Y9f8xg9XsvXzN1MZhoD7TTXLLl8gC1Xkjm8viWwqtwTl-F_VKoNTHsF45FfZDOme3lP9QZY7ouiTlK7Ew=="
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8R46UhCjt-Pc7Hqw8ZIVFFo9oLeYzCCOY3sKiO8KBIPQAd6M49xHmxPciBLKGOYE7CF2jvzm1kYSRfFlgBB7jQdJ-QWuKLtx1aGd5sJ90PULJlT0DiRF0OgDAdf9-k-NkaoJjcwMeUIRTjOWIB0oypZcfP2NB8w7Z8wPKEJl-mf8mnlq1Y3596qLvHH3cISoHjogZISoOaPdBSciWFqxoyK8Oadg43axxRGWIXg=="
+   },
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq36MhE12dMPJ-Mm2SW4YdyR_i27EqajnRjVJylUzh7LOYxDHtvIr1S7nNI25g3yAzPad-8lbKnqT3MuiHKX3i3-DPVH_UTG21vj884ysprgJPegNfmqkXo8RaXwyxPC3yy2_U4GWMEI8tn-hpqy0htkSPeDID2KWmowaklPe4fVnNDB8eofuMsET5gMEuk4QcybqBA-iDHUjqM6qZ"
    },
    {
     "t": "nbcsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlDDDFQ1yoKGPEYG7D4MbGSmZdbE0-jIDOaluWpVcE8tf2SV_M7ttC4HVRZKOn4b4I88r09XnVyIW6UmueIJlOkPXtHQoaPMybF-Qe8J9dkWDVlyYRBkA4REvFlTGqKXJU2Tqzk0QFSw_hldsC2xC452Gzeaj297-oxj77fW1TGSnM9M-1nvSlKERWUy1gr6AxpPeRUghYnJhppXFqzV9tIQEDjw=="
-   },
-   {
-    "t": "og.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbTkPD56XTBYPN7nD1rTnr4ST6ZV1Q_4bQj-uO4-RB_Tb6lFfI7GtpvxpQa44x_kb3hK80Buo7MOTkUfOM1GPDtJ4i7uDmuZExKzKbIGzh0GrBJx7pSTzgbWaDToCbux_vvG4SUhZxFsMPATzDdF3UG3LjlJ0="
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFFS19Uhl9RvC2T5ihOeSx3GgtZii3XtREyupggx3FcElXe2Lqxto45u4fckFxG-LW-enEyqs8PHYsnx-NdQRp1q5BR0d6e8BSQBctciug7zoL4zBetzwUzYhdCRX-W5vlHg2EpAWRs3hdFrwpLmhmfW0pNGUO65oejecxLGAGPJI5omCyt6dOHvscGwnxoE2aUsmPzcv9aD9fqWO0OZCReiTkaKnM"
    }
   ],
   "p3": null,
   "ml": [
-   0.755,
-   0.245
+   0.38,
+   0.62
+  ],
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-11 07:05 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "紐約人5連敗兼有防守核心缺陣疑慮，但黃蜂近10戰9敗表現更差，2.51倍冷門勝率並無顯著被低估。",
+   "m": "勝負",
+   "o": 2.51,
+   "ev": -0.069,
+   "ps": 0.3709
+  },
+  "ou": {
+   "line": 207.5,
+   "over": 0.52
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-11 06:47 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": [
+    0.375,
+    0.625
+   ],
+   "ou": {
+    "line": 207.5,
+    "over": 0.52
+   }
+  },
+  "first": {
+   "asof": "2026-12-10 10:10 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "主",
+     "conf": "低至中"
+    }
+   ],
+   "p3": null,
+   "ml": [
+    0.37,
+    0.63
+   ],
+   "ou": {
+    "line": 207.5,
+    "over": 0.515
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": null,
+    "ml": [
+     0.37,
+     0.63
+    ],
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "黃蜂近10場9負，主勝估算約37%，低於2.51所需約39.8%；紐約人即使五連敗兼側翼傷停，整體戰力仍略優。",
+     "m": "勝負",
+     "o": 2.51,
+     "ev": -0.069,
+     "ps": 0.3709
+    },
+    "ou": {
+     "line": 207.5,
+     "over": 0.51
+    },
+    "summary": "最新消息同系統嘅紐約人傷兵有矛盾：ESPN列OG Anunoby為缺陣，但Google最新消息話佢出戰成疑，另有Jordan Clarkson缺陣；黃蜂則有Kon Knueppel缺陣。紐約人正處五連敗，但黃蜂近10場輸9場，主場反彈訊號好弱。綜合後估算紐約人作客勝約63%，與賠率接近，冇明顯主勝值博。讓分主+4.5約五成邊緣，總分207.5偏低但雙方進攻唔可靠，所以唔放lean。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.38,
+     0.62
+    ],
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "紐約人五連敗，加上 Anunoby 上陣成疑，令黃蜂有爆冷空間，但主勝估計只有 38%，低於指定賠率 2.51 嘅 39.84% 保本門檻，亦略低於所列最高賠率 2.62 嘅 38.17%。",
+     "m": "勝負",
+     "o": 2.51,
+     "ev": -0.069,
+     "ps": 0.3709
+    },
+    "ou": {
+     "line": 207.5,
+     "over": 0.5
+    },
+    "summary": "按所提供嘅近況，紐約人錄得五連敗，但黃蜂近十場輸九場，我仍估紐約人有 62% 勝算。黃蜂嘅 Kon Knueppel 同紐約人嘅 Jordan Clarkson 均報缺陣，而 OG Anunoby 喺 ESPN 名單列為缺陣、搜尋摘要則列為出戰成疑，令紐約人側翼輪換仍有變數。雙方完整首發未公佈，亦缺乏可核實嘅近期整體投射效率同三分表現，單靠黃蜂主場不足以支持主隊受讓 4.5 分。207.5 分嘅大小盤估計五五開，兩邊都未過各自嘅保本門檻。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": null,
+    "ml": [
+     0.36,
+     0.64
+    ],
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主勝2.51要約39.8%先保本，但黃蜂5勝16負兼近10場輸9，我只估約36%；紐約人五連敗同Anunoby成疑只夠製造不確定，未見冷門被低估。",
+     "m": "勝負",
+     "o": 2.51,
+     "ev": -0.069,
+     "ps": 0.3709
+    },
+    "ou": {
+     "line": 207.5,
+     "over": 0.48
+    },
+    "summary": "黃蜂Kon Knueppel腿筋缺陣，紐約人Clarkson確定缺席；OG Anunoby喺ESPN列為Out，但搜尋消息寫成疑，資料矛盾，側翼只能當大概率受限。黃蜂5勝16負、近10場輸9場，紐約人12勝11負但五連敗，主場優勢填補唔到實力差，完整首發亦未公佈。冇近期三分同整體投射效率可核實，按過往教訓讓分同大細都保守，唔靠主隊受讓。相對DraftKings主勝隱含約39.8%，我只估36%，差距逾三個百分點，因為黃蜂戰績同近況太差，Anunoby即使缺陣都未令冷門值博。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 07:05 HKT",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Charlotte Hornets 對 客隊 New York Knicks，開賽 UTC 2026-12-11T00:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 -1.2 分，總分 214.7\n- 勝負 主勝 ：賠率 2.51，莊家隱含 38.3%，融合模型 37.1%\n- 勝負 客勝 ：賠率 1.556，莊家隱含 61.7%，融合模型 62.9%\n- 讓球 主 4.5：賠率 1.885，莊家隱含 50.6%，融合模型 52.0%\n- 讓球 客 -4.5：賠率 1.935，莊家隱含 49.4%，融合模型 48.0%\n- 大小 大 207.5：賠率 1.87，莊家隱含 51.1%，融合模型 51.6%\n- 大小 小 207.5：賠率 1.952，莊家隱含 48.9%，融合模型 48.4%\nESPN 傷兵 Charlotte Hornets：Kon Knueppel(Out)\nESPN 傷兵 New York Knicks：OG Anunoby(Out)、Jordan Clarkson(Out)\n本地缺陣調整：模型讓分因傷病變動 +1.0 分（以主隊計）\n- New York Knicks 輪換球員 O. Anunoby：價值 13.4，缺陣權重 1.0\n- New York Knicks 輪換球員 J. Clarkson：價值 2.5，缺陣權重 1.0\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 DraftKings：ml [2.51, 1.5555555555555556]；sp [4.5, 1.8849557522123894, 1.9345794392523366]；tot [207.5, 1.8695652173913042, 1.9523809523809523]\n莊家 Unibet (FR)：ml [2.35, 1.45]\n莊家 888sport：ml [2.6, 1.5]；sp [4.5, 1.91, 1.91]；tot [207.5, 1.91, 1.91]\n莊家 William Hill：ml [2.6, 1.5]；sp [4.5, 1.91, 1.91]；tot [207.5, 1.91, 1.91]\n莊家 MyBookie.ag：ml [2.56, 1.52]\n莊家 Betclic (FR)：ml [2.37, 1.45]\n莊家 Coolbet：ml [2.62, 1.52]；sp [4.5, 1.93, 1.91]；tot [207.5, 1.92, 1.92]\n莊家 Unibet (SE)：ml [2.6, 1.53]；sp [4.5, 1.93, 1.88]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":207.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：\n* **黃蜂**：Kon Knueppel（左腿筋拉傷）缺陣。\n* **紐約人**：Jordan Clarkson（右腳傷）缺陣；OG Anunoby（腿筋）出戰成疑；Dalton Knecht（左膝）每日觀察。\n\n**已公佈或預計首發**：搵唔到（官方完整名單未公佈）。\n\n**換教練或輪換**：黃蜂主帥仍為 Charles Lee，雙方冇換教練；紐約人因 Anunoby 傷勢需持續調整側翼輪換。\n\n**最近 5 場成績同狀態**：\n* **紐約人**（12 勝 11 負）：近期陷入 5 連敗低潮。\n* **黃蜂**（5 勝 16 負）：近 10 場輸 9 場走勢疲弱（詳細近 5 場戰績搵唔到）。\n\n**其他重要新聞**：搵唔到。\n\n只輸出 JSON。"
+ },
+ "nba|2026-12-11T00:00:00Z|Philadelphia 76ers|Detroit Pistons": {
+  "summary": "活塞面臨嚴重傷兵潮，核心控衛 Cade Cunningham、正選中鋒 Jalen Duren 及多名輪換球員缺陣，整體戰力大受打擊。76人雖有 Jaylen Brown 缺陣，但整體陣容完整度依然較高，主場出擊佔據明確優勢。",
+  "risk": "活塞多名主力缺陣令進攻節奏與輪換難以預測，盤口主讓 4.5 至 5.5 分在對手殘陣下防守拉鋸或有卡盤風險。",
+  "src": [
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6dI5SEZdF1xCTnXfsHWhpwvZRjyC6hf4MFPWfHQ1KfKQC-2LdibfWp37b6xS7h6vV2Ozyra5nQQZfiimp17s3wEGQuNgFJuAeLSZ-aiLFkmZRNt5at30y8J9dOxRs3KkWxcWNjNVyZQswXhSfDwCYyafioxuTrX0="
+   },
+   {
+    "t": "fanduel.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy0uVcMjrv1HTxGx9Mn49i_WIz0PkCa-yKMPNviL6JW1yJfGhkTZBihsu3E6g6LYd59jTTKT_BjAyd01wH1lYyg-JlE6_L4ZweoRH79lxKIVIT5mbVDUlp5JVEXGwEcJW3WqaWfytgbIKmLBDzRTWTpUuImAjQqXCeffKWVPlpGu-fbgNBi7ZlKFhJr5L0Vy-g6RsgBelOirZSNFcr0hrFLoDHsUbWvrzf_iU="
+   },
+   {
+    "t": "fixtured.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyegLdd3zPf9ADZZVwrtp2tW6zF8xDh93XdqADW_2eKkrPdJdvVlqL3fbNGE8uDF_s2MCiZsSf7x__bSJ2utHDKNjtLmf7WVunEoe8pI3mzdOhfY_JgeIj_T5nYeqRUJPV6MlOI4iDBuXpxLI5m68FZRuFC3zYh3VAV38OStpGej6gSffwZx9uhvYV6Wq1m29bPyOE"
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.635,
+   0.365
   ],
   "lean": [
    {
     "m": "讓球",
     "s": "客",
     "conf": "低",
-    "o": 1.847
+    "o": 1.909
    }
   ],
   "auto": true,
-  "asof": "2026-12-11 06:56 HKT",
+  "asof": "2026-12-11 07:09 HKT",
   "lu": false,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "公牛剛慘敗且攻守失衡，魔術近況4連勝防守穩固，客隊單純受困客場很難製造直接爆冷勝局。",
+   "why": "活塞核心組織點 Cade Cunningham 及主力中鋒 Jalen Duren 同時缺陣，進攻體系嚴重受損，作客爆冷難度極高。",
+   "m": "勝負",
+   "o": 2.59,
+   "ev": -0.0789,
+   "ps": 0.3557
+  },
+  "ou": {
+   "line": 213.5,
+   "over": 0.505
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-11 06:49 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": [
+    0.64,
+    0.36
+   ],
+   "ou": {
+    "line": 213.5,
+    "over": 0.51
+   }
+  },
+  "first": {
+   "asof": "2026-12-10 10:19 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": [
+    0.66,
+    0.34
+   ],
+   "ou": {
+    "line": 214.5,
+    "over": 0.5
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": null,
+    "ml": [
+     0.74,
+     0.26
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "中至高",
+      "o": 1.526
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "中",
+      "o": 1.909
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 1.952
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "活塞缺少 Cade Cunningham 與 Jalen Duren 等核心，進攻缺口大，客勝機會約 26% 遠低於賠率保本 38.6%。",
+     "m": "勝負",
+     "o": 2.59,
+     "ev": -0.0789,
+     "ps": 0.3557
+    },
+    "ou": {
+     "line": 213.5,
+     "over": 0.45
+    },
+    "summary": "活塞傷兵滿營，Cade Cunningham、Jalen Duren 等主力缺陣，對攻防影響大；76人主場戰績18勝6負，近期1連敗，但 Jaylen Brown 缺陣有隱憂。主勝機率估計遠高於賠率隱含，讓分主-4.5 亦有值博空間；總分方面活塞缺主要得分點，傾向小分。傷兵資訊中 Dean Wade 狀態有矛盾，需留意。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.68,
+     0.32
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.526
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "活塞缺少 Cunningham、Duren 等重要輪換，令客勝路徑受限；我估客勝32%，仍低於2.59賠率所需的約38.6%。",
+     "m": "勝負",
+     "o": 2.59,
+     "ev": -0.0789,
+     "ps": 0.3557
+    },
+    "ou": {
+     "line": 213.5,
+     "over": 0.49
+    },
+    "summary": "76人主勝盤隱含機率約65.6%，但我估主勝約68%、客勝約32%；活塞缺少 Cade Cunningham、Jalen Duren 等多名球員，對輪換是明顯打擊，但近期仍有3勝2負。76人有 Dean Wade、Jaylen Brown 等傷缺，且只查到近期負老鷹；缺乏首發與完整近況，故主勝估值只略高於盤口，沒有足夠把握支持讓分或大小分。冷門客勝估計32%，高於 DraftKings 2.59 倍賠率的保本率約38.6%？更正：32%低於38.6%，因此不視為值博。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": null,
+    "ml": [
+     0.68,
+     0.32
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 1.526
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 1.952
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝賠率2.59要高過約38.6%先值博，但活塞缺少Cunningham同Duren，作客對18勝6負主隊，我只估約32%。",
+     "m": "勝負",
+     "o": 2.59,
+     "ev": -0.0789,
+     "ps": 0.3557
+    },
+    "ou": {
+     "line": 213.5,
+     "over": 0.46
+    },
+    "summary": "活塞依提供資料缺Cade Cunningham、Jalen Duren，另加Green、Prince、Reed，核心輪換受損；76人18勝6負、只知近期負老鷹並1連敗。ESPN把Jaylen Brown、Dean Wade、Ariel Hukporti列入76人，與搜尋摘要及球員所屬矛盾，不能當真實傷停，首發同教練亦查不到。我獨立估主勝68%、客勝32%，高過DraftKings主勝保本約65.5%超過3個百分點，主因是作客缺少兩名主力而非照抄賠率。對213.5只輕微偏小，讓球因無投射效率數據保持保守。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 07:09 HKT",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Philadelphia 76ers 對 客隊 Detroit Pistons，開賽 UTC 2026-12-11T00:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 +0.0 分，總分 217.0\n- 勝負 主勝 ：賠率 1.526，莊家隱含 62.9%，融合模型 64.4%\n- 勝負 客勝 ：賠率 2.59，莊家隱含 37.1%，融合模型 35.6%\n- 讓球 主 -4.5：賠率 1.909，莊家隱含 50.0%，融合模型 45.7%\n- 讓球 客 4.5：賠率 1.909，莊家隱含 50.0%，融合模型 54.3%\n- 大小 大 213.5：賠率 1.87，莊家隱含 51.1%，融合模型 50.5%\n- 大小 小 213.5：賠率 1.952，莊家隱含 48.9%，融合模型 49.5%\nESPN 傷兵 Philadelphia 76ers：Dean Wade(Out)、Jaylen Brown(Out)、Ariel Hukporti(Out)\nESPN 傷兵 Detroit Pistons：Cade Cunningham(Out)、Jalen Duren(Out)、Javonte Green(Out)、Paul Reed(Out)、Taurean Prince(Out)\n本地缺陣調整：模型讓分因傷病變動 +1.2 分（以主隊計）\n- Detroit Pistons 輪換球員 P. Reed：價值 10.9，缺陣權重 1.0\n- Detroit Pistons 輪換球員 J. Green：價值 4.3，缺陣權重 1.0\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 DraftKings：ml [1.526315789473684, 2.59]；sp [-4.5, 1.9090909090909092, 1.9090909090909092]；tot [213.5, 1.8695652173913042, 1.9523809523809523]\n莊家 Betfair：ml [1.53, 2.82]\n莊家 William Hill：ml [1.44, 2.75]；sp [-5.5, 1.91, 1.91]；tot [214.5, 1.91, 1.91]\n莊家 888sport：ml [1.44, 2.75]；sp [-5.5, 1.91, 1.91]；tot [214.5, 1.91, 1.91]\n莊家 Betclic (FR)：ml [1.42, 2.47]\n莊家 Codere (IT)：ml [1.43, 2.5]；tot [214.5, 1.8, 1.83]\n莊家 Unibet (FR)：ml [1.42, 2.45]\n莊家 Winamax (DE)：ml [1.49, 2.7]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":213.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**：\n* **活塞**：Cade Cunningham、Jalen Duren、Javonte Green、Taurean Prince、Paul Reed 傷缺；停賽搵唔到。\n* **76人**：Jaylen Brown 傷缺、Ariel Hukporti 整季報銷；Adem Bona、Dean Wade 每日觀察；停賽搵唔到。\n\n**已公佈或預計首發**：搵唔到。\n\n**換教練或輪換**：搵唔到。\n\n**最近 5 場成績同狀態**：\n* **活塞**：3勝2負（勝公鹿、金塊、灰熊；負魔術、塞爾特人）。\n* **76人**：搵唔到（僅知近期負老鷹，總戰績 18勝6負且處於1連敗）。\n\n**其他重要新聞**：搵唔到。\n\n只輸出 JSON。"
+ },
+ "nba|2026-12-11T00:00:00Z|Orlando Magic|Chicago Bulls": {
+  "summary": "魔術近期處於 4 連勝狀態，但主力 Banchero 繼續缺陣，且球隊本季主場表現平平（1勝6負）。公牛雖迎來 Giddey 與 Powell 傷癒復出加強後場陣容，但球隊近況吞下 2 連敗。目前魔術讓 9.5 分高於本地模型推算之淨勝 8.4 分，雙方實力有差距但深盤具一定風險。",
+  "risk": "魔術今季主場戰績極差（1勝6負）且 Banchero 缺陣，若公牛復出球員迅速融入並提升三分命中率，恐對深讓分盤構成威脅。",
+  "src": [
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcRCsjXQkp722YWzyBPcHia9E7e3fRpIe5jhxTvN3Ko9PnB_P-1Rb8jt6Q1cpel5KsbdUy6MGtVYjVLrjymnL-iwM-_js40-MKpnhFyONyy7BR8eDHKgIdkUiz2VWJZqOJmk7Q-Ye9xDGKuz5dP0Jy0jWZGMbIOFwdPUR1rXhcuUg573gWqzMApdCr9HvkNlM9v8A4IHnCdvzBW2D28EUQUVYHkGMhSTnVkWl2Cyej"
+   },
+   {
+    "t": "heavy.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2hFmqYyT4VftxHj-zcbLCgAHr9wNun3xdI4dUsb7Z_bhqm5nTalcwTR6PJgrvxcQumxRT7y8j4a7LRfWMAYMOmLsGItnFW7dZ_7Nct0l0K0panjzTQq4Ig9GAfFpTsPKpMDQSG8Fun7QoYdgfG_I75vR1BFFot7fU7CmlirKOoyJ8mh4="
+   },
+   {
+    "t": "bleachernation.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTtrhJGWBHiLak29WNPV6AMGDelRcJaaggiTUvR_fR0mhH03F51EPwkxpXcUmzVTLIpktNPjx-cWN-bgbF3puHoRHpZvB4CxxRZz2eLQEQEVNPKZqhRX1c32ob6XgnC3NJ1FWwwwA0X9nRYsR6CHoZNjclrSx7IY728Ig="
+   },
+   {
+    "t": "ballexclusives.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4AEJFH5P_fyRFUW2TV_9ybb-uh1YfacY2jPI23whprOICx1bvvtXyjdZykhbi-c_dzAATqp9wdOw5OL3Nu5Z7YbcgMt9IljjT1LaUH9YJhzIr02fmllMuaWUBR-COXlp6XWKOdCaF15izfIR8QyAhrBrGQfTy9zhAw4uiqCFcz7k="
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.75,
+   0.25
+  ],
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-11 07:12 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "公牛近況處於連敗，即便 Giddey 與 Powell 復出可補充火力，面對連勝中的魔術防守體系仍難在客場爆冷，3.81 倍賠率未見明顯值博空間。",
    "m": "勝負",
    "o": 3.81,
    "ev": -0.0789,
@@ -4211,18 +4239,25 @@
    "line": 221.5,
    "over": 0.51
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-11 00:58 HKT",
-   "lean": [],
+   "asof": "2026-12-11 06:56 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低",
+     "o": 1.847
+    }
+   ],
    "p3": null,
    "ml": [
-    0.74,
-    0.26
+    0.755,
+    0.245
    ],
    "ou": {
-    "line": 222.5,
-    "over": 0.505
+    "line": 221.5,
+    "over": 0.51
    }
   },
   "first": {
