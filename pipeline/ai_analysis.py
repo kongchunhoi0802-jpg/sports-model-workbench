@@ -3,7 +3,10 @@ PPLX_API_KEY（Perplexity，內建網上搜尋，推薦）/ OPENAI_API_KEY / GEM
 DeepSeek 不能上網，只會根據本系統已收集的資料（ESPN 傷病、缺陣價值、多莊家賠率、模型勝率）分析。
 可用 AI_MODEL 覆蓋預設模型，AI_HOURS 設定分析未來多少小時內的場次（預設 36），AI_MAX 每次最多分析場數（預設 12）。
 足球只分析「優質賽事」（設 AI_ALL=1 則全部）；每場只分析一次並緩存於 ai_auto.json；結果寫回 data.json。"""
-import os,json,re,datetime as dt,requests
+import os,json,re,time,datetime as dt,requests
+from concurrent.futures import ThreadPoolExecutor
+_T0=float(os.environ.get('START') or time.time())
+def _late(): return time.time()-_T0>float(os.environ.get('AI_BUDGET_MIN',24))*60  # GitHub 限時 40 分鐘，留時間儲存；做唔完嘅下次更新再做
 NAMES_ZH={}
 # 中轉站（按次序試）：RELAY2 = 詞元流墟（按 token 收費，平啲）；RELAY = zly168（按次收費）
 RELAYS=[(k,b.rstrip('/'),[x for x in ms.split(',') if x]) for k,b,ms in [
@@ -182,12 +185,14 @@ def indep(p):
     p=p.replace('如果沒有明確優勢，lean 用空陣列。','lean 只放你估嘅機會率高過賠率保本所需（1/賠率）嘅選項；如果冇，用空陣列。')
     return p
 def arena(sp,m,p,only=None):
-    out={};p=indep(p);HL['at']+=len(only or ARENA)
-    for mdl in (only or ARENA):
-        try:
-            c=clean(sp,m,arena_one(mdl,p))
-            out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary')},ind=1)
-        except Exception as e: print('arena fail',mdl,repr(e)[:120]);HL['af']+=1;HL['am']=f'{ARENA_NAME.get(mdl,mdl)}：{repr(e)[:80]}'
+    out={};p=indep(p);L=list(only or ARENA);HL['at']+=len(L)
+    def one(mdl):
+        try: return mdl,clean(sp,m,arena_one(mdl,p)),None
+        except Exception as e: return mdl,None,e
+    with ThreadPoolExecutor(max_workers=len(L) or 1) as ex: R=list(ex.map(one,L))  # 四個 AI 同時做，唔使一個等一個
+    for mdl,c,e in R:
+        if c is not None: out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary')},ind=1)
+        else: print('arena fail',mdl,repr(e)[:120]);HL['af']+=1;HL['am']=f'{ARENA_NAME.get(mdl,mdl)}：{repr(e)[:80]}'
     return out
 def call(sp,m):
     if prov[0]=='RELAY_ANY':
@@ -243,6 +248,9 @@ def clean(sp,m,v):
     ok={(r['m'],r['s']) for r in m['mkts'] if r.get('o')}
     for l in v.get('lean') or []:
         if isinstance(l,dict) and (l.get('m'),l.get('s')) in ok: out['lean'].append({'m':l['m'],'s':l['s'],'conf':l.get('conf','低')})
+    for l in out['lean']:  # 記低分析當刻嘅賠率，網站會同最新賠率比較（1.71 → 1.61）
+        r=next((r for r in m['mkts'] if r['m']==l['m'] and r['s']==l['s'] and r.get('o') and (l['m']!='大小' or not out['ou'] or r.get('line')==out['ou']['line'])),None)
+        if r: l['o']=r['o']
     return out
 n=0;an=0;ACAP=0
 # DeepSeek 省錢保護：餘額低於 AI_MIN_BAL（預設 ¥1）就停；繁忙時段（價錢雙倍）只分析 4 小時內開賽的場次
@@ -321,7 +329,7 @@ if prov and prov[0]=='RELAY_ANY':
             sp,m=MM[k]
             if ts(m)<=now: v.pop('ap',None);continue
             A=v.get('arena') or {};miss=[x for x in ARENA if ARENA_NAME.get(x,x) not in A]
-            if miss:
+            if miss and not _late():
                 B=arena(sp,m,v['ap'],miss);A.update(B);print('擂台補缺',k,list(B),'仍缺',[x for x in miss if ARENA_NAME.get(x,x) not in B])
                 if A: v['arena']=A;v.setdefault('arena_asof',v.get('asof'))
             v['arr']=v.get('arr',0)+1;v.pop('ap',None)
@@ -331,7 +339,7 @@ if prov:
         if True:
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
             pk_=k in PKS
-            if k in cache or not (0<hrs<=(24 if pk_ else HN if sp=='nba' else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
+            if k in cache or not (0<hrs<=(24 if pk_ else HN if sp=='nba' else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX or _late(): continue
             if sp=='football' and not pk_ and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             oldA=None
             try:

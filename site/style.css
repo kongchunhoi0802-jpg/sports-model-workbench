@@ -446,3 +446,4 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .gate-in{width:100%;padding:12px;font-size:16px;margin-top:4px}
 .gate-reg{margin-top:14px}.gate-reg summary{cursor:pointer;color:var(--muted);font-size:14px}.gate-reg button{width:100%;padding:10px;margin-top:6px}
 .gate[hidden]{display:none!important}
+.aiwhen{display:inline-block;background:rgba(62,207,142,.12);border:1px solid rgba(62,207,142,.35);border-radius:8px;padding:3px 8px}.aiwhen b{color:#3ecf8e}
