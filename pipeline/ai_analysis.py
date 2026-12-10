@@ -39,6 +39,13 @@ def brief(sp,m):
         L.append(f"本地缺陣調整：模型讓分因傷病變動 {av['adj']:+.1f} 分（以主隊計）")
         for side in('home','away'):
             for x in av[side]['d']: L.append(f"- {m[side]} 輪換球員 {x['n']}：價值 {x['v']}，缺陣權重 {x['w']}")
+    try:
+        LR=json.load(open('learn.json'))
+        cs=[f"{k.split('|')[1]} 實盤 {v['n']} 注、回報 {v['roi']*100:+.1f}%{'（已收緊推介）' if v['rule']=='raise' else '（已暫停推介）' if v['rule']=='block' else ''}" for k,v in LR['cats'].items() if k.count('|')==1 and k.startswith(sp+'|') and v['n']>=10]
+        if cs: L.append('本系統過往實盤（模型推介）：'+'；'.join(cs))
+        ls=[x['txt'] for x in LR.get('lessons',[]) if x['sp']==sp][:4]
+        if ls: L.append('過往賽後檢討教訓（請參考，避免重犯）：'+' / '.join(ls))
+    except Exception: pass
     for b in (m.get('books') or [])[:8]:
         L.append(f"莊家 {b['b']}：" + '；'.join(f"{k} {v}" for k,v in b.items() if k!='b'))
     return '\n'.join(L)

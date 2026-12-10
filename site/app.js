@@ -842,12 +842,24 @@ function pkStyle(m,r){const nba=m.sport==='nba';if(r.m==='勝負')return nba?'�
   if(nba)return r.s==='大'?'高得分':'低得分';const t=m.xg?m.xg[0]+m.xg[1]:2.6;return r.s==='大'?(t>=3?'入球多':'大球'):(t<2.4?'低節奏':'小球');}
 function pkKelly(r){const b=r.o-1,q=1-r.ps-(r.pp||0);const f=(r.ps*b-q)/b;return Math.max(0,f);}
 function pkBest(m,r){if(r.ob&&r.evb!=null&&r.evb>r.ev)return Object.assign({},r,{o:r.ob,ev:r.evb,bk:r.bb,o0:r.o,bk0:r.sb||m.src||''});return Object.assign({},r,{bk:r.sb||m.src||'',bk0:r.sb||m.src||''});}
+function lrnRule(sp,m,r){const C=((DATA.track||{}).learn||{}).cats||{};const a=C[sp+'|'+r.m],b=sp==='football'?C['football|'+r.m+'|'+(m.lg||'')]:null;
+  const R=[a,b].filter(x=>x&&x.rule!=='wait'&&x.rule!=='ok').map(x=>x.rule);return R.includes('block')?'block':R.includes('raise')?'raise':'';}
+function lrnOK(sp,m,r){const k=lrnRule(sp,m,r);return k==='block'?false:k==='raise'?r.ev>=0.03:true;}
+function learnHTML(){const Lr=(DATA.track||{}).learn;if(!Lr)return '';const C=Lr.cats||{};const MK={'football':'足球','nba':'NBA'};
+  const rows=Object.entries(C).filter(([k])=>k.split('|').length===2).sort((a,b)=>b[1].n-a[1].n).map(([k,v])=>{const [sp,mk]=k.split('|');
+    const st=v.rule==='block'?'<span class="neg">已暫停推介</span>':v.rule==='raise'?'<span class="amber">已收緊</span>':v.rule==='ok'?'<span class="pos">正常</span>':`<span class="mut">儲緊 ${v.n}/${Lr.min_n}</span>`;
+    return `<tr><td>${MK[sp]||sp} ${esc(mk)}</td><td class="mono">${v.n}</td><td class="mono">${fmtP(v.hit)}</td><td class="mono ${v.roi>=0?'pos':'neg'}">${v.roi>=0?'+':''}${(v.roi*100).toFixed(1)}%</td><td>${st}</td></tr>`;}).join('');
+  const lg=Object.entries(C).filter(([k,v])=>k.split('|').length===3&&(v.rule==='raise'||v.rule==='block')).map(([k,v])=>`${esc(k.split('|')[2])} ${esc(k.split('|')[1])}：${v.rule==='block'?'已暫停':'已收緊'}`);
+  const ls=(Lr.lessons||[]).slice(0,5).map(x=>`<li>${esc(x.txt)}</li>`).join('');
+  return `<details class="pk-safe fold"><summary><h3>模型學習進度</h3></summary><p class="small mut">網站會用實盤結果同賽後檢討自動調整：某類推介累積到 ${Lr.min_n} 注後，如果長期蝕、而且輸嘅多數係「模型估錯」，就會收緊（要更高期望值先推介）；累積到 ${Lr.block_n} 注仍然明顯蝕就暫停推介。AI 賽前分析亦會參考下面嘅實盤成績同檢討教訓。模型本身每次更新都會用最新賽果重新訓練。</p>
+    <div class="table-wrap"><table class="mini"><thead><tr><th>類別</th><th>注數</th><th>命中</th><th>回報</th><th>狀態</th></tr></thead><tbody>${rows||'<tr><td colspan="5" class="mut">未有已結算推介</td></tr>'}</tbody></table></div>
+    ${lg.length?`<p class="small">聯賽層面：${lg.join('；')}</p>`:''}${ls?`<p class="small"><b>AI 記住嘅教訓</b></p><ul class="small">${ls}</ul>`:''}</details>`;}
 function pkBuild(){
   if(!DATA||!DATA.markets)return [];const now=Date.now(),end=now+PK.win*3600e3;const out=[];
   ['football','nba'].forEach(sp=>{if(PK.sp!=='all'&&PK.sp!==sp)return;(DATA.markets[sp]||[]).forEach(m=>{const t=+hk(m.utc);if(!(t>now&&t<=end))return;
     const c=m.mkts.filter(r=>r.o&&PRIMS.has(r.pb)&&r.ev!=null).map(r=>pkBest(m,r));if(!c.length)return;
     const ok=r=>!(sp==='football'&&r.m==='大小'&&m.xg&&r.line!=null&&pkOU(m,r)<0.5);  // 比分模型方向相反的大小球不做主推
-    const main=c.filter(r=>r.ps>=0.5&&ok(r)).sort((a,b)=>b.ev-a.ev)[0];if(!main)return;
+    const main=c.filter(r=>r.ps>=0.5&&ok(r)&&lrnOK(sp,m,r)).sort((a,b)=>b.ev-a.ev)[0];if(!main)return;
     const alt=c.filter(r=>r.m!==main.m).sort((a,b)=>b.ev-a.ev)[0]||c.filter(r=>r!==main).sort((a,b)=>b.ev-a.ev)[0];
     const avoid=c.filter(r=>r!==main&&r!==alt).sort((a,b)=>a.ev-b.ev)[0];
     out.push({m,main,alt,avoid,conf:pkConf(main)});});});
@@ -968,7 +980,7 @@ function reviewHTML(list){if(!list||!list.length)return '';
     return `<details class="rv${lost?' lost':''}"><summary><b>${esc(zh(v.home))} ${v.res[0]} : ${v.res[1]} ${esc(zh(v.away))}</b><span class="small mut">${pkTime({utc:v.utc})}　${nba(v)?'NBA':esc(v.lg)}　${picks.filter(p=>p.pnl>0).length} 贏 ${picks.filter(p=>p.pnl<0).length} 輸</span></summary>${ps}
       <table class="mini rv-st"><thead><tr><th></th><th>${esc(zh(v.home))} : ${esc(zh(v.away))}</th></tr></thead><tbody>${st.filter(([,k])=>v.st.h[k]!=null).map(([n,k])=>`<tr><td>${n}</td><td class="mono">${S(v,k)}</td></tr>`).join('')}</tbody></table>${gl}${ai}</details>`;}).join('');
   return `<details class="pk-safe fold rv-box" open><summary><h3>賽後檢討（你買過嘅）　${list.length} 場</h3></summary><p class="small mut">只檢討你記錄咗、已經完場嘅注（包括串關每一關），用 ESPN 技術統計睇點解贏／輸。保留最近 7 日。</p>${top}${rows}</details>`;}
-async function renderMyRev(){const el=$('#log-review');if(!el)return;await loadRevs();el.innerHTML=reviewHTML(myReviews());}
+async function renderMyRev(){const el=$('#log-review');if(!el)return;await loadRevs();el.innerHTML=reviewHTML(myReviews())+learnHTML();}
 function pkParl(L){const G=L.filter(x=>x.main.ev>0&&x.main.ps>=0.5).map(x=>({m:x.m,r:x.main}));const C=[];
   if(G.length>=2)C.push(['精選 2 串 1','今日精選頭兩注（期望值正數、勝率 50% 以上）。',G.slice(0,2)]);
   if(G.length>=3)C.push(['精選 3 串 1','今日精選頭三注。',G.slice(0,3)]);

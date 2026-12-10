@@ -9,6 +9,7 @@ python markets.py > ../data/build.log 2>&1 || { tail -50 ../data/build.log; exit
 python ai_analysis.py
 python track.py
 python review.py || echo 'review skipped'
+python learn.py || echo 'learn skipped'
 python live_bt.py || echo 'live model update failed (kept previous)'
 cp data.json bt_rows.json ../data/
 [ -f reviews.json ] && cp reviews.json ../data/
