@@ -1,0 +1,12 @@
+name: 用量查詢
+on: workflow_dispatch
+jobs:
+  u:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install requests && python tools/usage.py
+        env:
+          RELAY_API_KEY: ${{ secrets.RELAY_API_KEY }}
+          RELAY2_API_KEY: ${{ secrets.RELAY2_API_KEY }}
+          RELAY3_API_KEY: ${{ secrets.RELAY3_API_KEY }}
