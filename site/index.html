@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261210z">
+<link rel="stylesheet" href="style.css?v=20261211a">
 <button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
@@ -227,6 +227,7 @@
 
   <!-- 投注記錄 -->
   <section id="tab-log" class="panel">
+    <div class="acct" id="acct"></div>
     <div class="toolbar" id="log-filter"><label>日期<select id="lg-date"><option value="all">全部</option><option value="today">今日</option><option value="yday">昨日</option><option value="d7">近 7 日</option><option value="d30">近 30 日</option></select></label><label>賽前勝率<select id="lg-band"><option value="all">全部</option><option value="lt50">低於 50%</option><option value="ge50">50% 或以上</option><option value="b5060">50–60%</option><option value="b6070">60–70%</option><option value="ge70">70% 或以上</option><option value="ge80">80% 或以上</option><option value="none">未有勝率</option></select></label><label>類型<select id="lg-kind"><option value="all">全部</option><option value="single">單場</option><option value="parlay">串關</option></select></label><label>結果<select id="lg-res"><option value="all">全部</option><option>贏</option><option>輸</option><option>走盤</option><option>待定</option></select></label></div>
     <div class="cards" id="log-cards"></div>
     <div id="log-review"></div>
@@ -271,12 +272,6 @@
       <label class="filebtn">匯入 CSV<input type="file" id="imp-csv" accept=".csv"></label>
       <span class="hint small" id="store-note"></span>
     </div>
-    <details class="fold sync-box" id="sync-box"><summary>手機同電腦用同一份記錄</summary>
-      <p class="small">每個瀏覽器有自己嘅記錄碼。喺另一部機（或者另一個瀏覽器）貼上呢個碼，兩邊就會永久連埋，共用同一份記錄，喺邊度加注單都會同步。</p>
-      <p class="small">呢個瀏覽器嘅記錄碼：<b class="mono" id="my-code">—</b> <button type="button" id="copy-code">複製</button></p>
-      <div class="ra"><input type="text" id="claim-code" placeholder="貼上另一部機嘅記錄碼" autocomplete="off"><button type="button" class="primary" id="claim-btn">連埋一齊</button></div>
-      <p class="small mut" id="claim-msg">連埋之後，呢部機原有嘅注單會併入共用記錄。記錄碼等於鎖匙，唔好俾人。</p>
-    </details>
     <div class="chart-box"><h3>本金走勢（已結算）</h3><p class="small mut" id="log-bk"></p><canvas id="log-chart" height="100"></canvas><p class="small mut">起始本金跟「今日精選」設定嘅本金。</p></div>
     <div class="table-wrap"><table id="log-table"></table></div>
   </section>
@@ -340,10 +335,10 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261210z"></script>
-<script src="app.js?v=20261210z"></script>
-<script src="live.js?v=20261210z"></script>
-<script src="sel.js?v=20261210z"></script>
+<script src="names.js?v=20261211a"></script>
+<script src="app.js?v=20261211a"></script>
+<script src="live.js?v=20261211a"></script>
+<script src="sel.js?v=20261211a"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>

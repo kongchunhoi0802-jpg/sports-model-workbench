@@ -252,9 +252,17 @@ function renderBacktest(){
 const API=(()=>{const raw=window.__API_BASE__||'';if(raw.startsWith('__PORT_'))return ['localhost','127.0.0.1'].includes(location.hostname)?'http://localhost:8000':'';return raw;})();
 let BETS=[],apiOk=true;
 async function api(path,opt){const r=await fetch(API+path,Object.assign({headers:{'Content-Type':'application/json'}},opt||{}));if(!r.ok)throw new Error(r.status);return r.json();}
-async function wireSync(){const c=$('#my-code');if(!c||!apiOk)return;const sb=$('#sync-box');if(sb&&!BETS.length){sb.open=true;sb.classList.add('hl');}try{const r=await api('/api/me');c.textContent=r.code;}catch(e){}
-  $('#copy-code').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(c.textContent);$('#copy-code').textContent='已複製';};
-  $('#claim-btn').onclick=async()=>{const v=$('#claim-code').value.trim();if(!v)return;try{const r=await api('/api/claim',{method:'POST',body:JSON.stringify({code:v})});$('#claim-msg').textContent=r.same?'呢部機已經同嗰個記錄碼連埋咗。':r.linked?`已經連埋，兩部機而家共用 ${r.n} 張注單${r.moved?`（呢部機原有 ${r.moved} 張已併入）`:''}。`:'搵唔到呢個記錄碼嘅注單，請檢查有冇貼錯。';if(r.linked){renderLog();wireSync();}}catch(e){$('#claim-msg').textContent='連線失敗，請再試。';}};}
+async function wireSync(){const el=$('#acct');if(!el||!apiOk)return;let me={};try{me=await api('/api/me');}catch(e){return;}
+  if(me.user){el.className='acct in';el.innerHTML=`<span class="small">已登入：<b>${esc(me.user)}</b>　手機、電腦、iPad 登入同一個帳戶都會見到呢份記錄。</span><button type="button" id="acct-out" class="lnk">登出</button>`;
+    $('#acct-out').onclick=async()=>{if(!confirm('登出之後，呢部機會睇唔到帳戶入面嘅記錄（記錄唔會刪除，再登入就見返）。確定登出？'))return;try{await api('/api/logout',{method:'POST'});}catch(e){}renderLog();};return;}
+  el.className='acct';el.innerHTML=`<p class="small"><b>登入帳戶</b>　登入之後，手機、電腦、iPad 都會見到同一份記錄。每部機只需要登入一次。</p>
+    <div class="acct-f"><input type="text" id="acct-n" placeholder="帳戶名" autocomplete="username" autocapitalize="off"><input type="password" id="acct-p" placeholder="密碼（最少 6 個字）" autocomplete="current-password"></div>
+    <div class="acct-b"><button type="button" class="primary" id="acct-in">登入</button><button type="button" id="acct-reg">建立新帳戶</button></div>
+    <p class="small mut" id="acct-msg">${me.n?`呢部機而家有 ${me.n} 張注單，登入或者建立帳戶後會自動併入帳戶。`:'第一次用就撳「建立新帳戶」，之後其他機用同一個帳戶名同密碼登入。'}</p>`;
+  const go=async(path)=>{const n=$('#acct-n').value.trim(),pw=$('#acct-p').value;if(!n||!pw){$('#acct-msg').textContent='請輸入帳戶名同密碼。';return;}
+    $('#acct-msg').textContent='處理緊…';try{const r=await api(path,{method:'POST',body:JSON.stringify({name:n,pw})});if(!r.ok){$('#acct-msg').textContent=r.err||'失敗，請再試。';return;}renderLog();}catch(e){$('#acct-msg').textContent='連線失敗，請再試。';}};
+  $('#acct-in').onclick=()=>go('/api/login');$('#acct-reg').onclick=()=>go('/api/register');
+  $('#acct-p').onkeydown=e=>{if(e.key==='Enter')go('/api/login');};}
 async function loadBets(){try{BETS=await api('/api/bets');apiOk=true;}catch(e){apiOk=false;}}
 const effOdds=b=>b.kind==='parlay'?b.legsArr.filter(l=>l.status!=='走盤').reduce((a,l)=>a*l.odds,1):b.odds;
 const legMult=l=>({'贏':l.odds,'贏半':(1+l.odds)/2,'走盤':1,'輸半':0.5,'輸':0})[l.status];

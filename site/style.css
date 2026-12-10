@@ -431,3 +431,10 @@ details.pk-safe>summary{color:inherit}
 
 .hl-bar{margin:8px 0;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,#d9534f 12%,var(--surface));border:1px solid color-mix(in srgb,#d9534f 45%,transparent);font-size:14px;line-height:1.5}
 .hl-bar b{color:#ff7b72}.hl-bar p{margin:4px 0 0}
+
+.acct{margin:10px 0;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--surface)}
+.acct.in{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px}
+.acct-f{display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.acct-f input{width:100%;box-sizing:border-box;font-size:16px;padding:10px;border-radius:8px;border:1px solid var(--border);background:var(--surface2);color:var(--text)}
+.acct-b{display:flex;gap:8px}.acct-b button{flex:1;padding:10px;font-size:15px}
+.acct .lnk{background:none;border:1px solid var(--border);color:var(--muted);padding:6px 10px;border-radius:8px;white-space:nowrap}
