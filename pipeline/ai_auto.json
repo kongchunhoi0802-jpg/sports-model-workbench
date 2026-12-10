@@ -1703,152 +1703,6 @@
   },
   "arena_asof": "2026-12-10 11:14 HKT"
  },
- "nba|2026-12-11T03:00:00Z|Golden State Warriors|Denver Nuggets": {
-  "summary": "勇士受傷兵問題困擾，Jimmy Butler、Moses Moody 及 Kristaps Porzingis 確認缺陣，Gary Payton II 亦列每日觀察，戰力折損明顯；金塊陣容相對完整，僅 Jamal Murray 列每日觀察。盤口開出金塊客讓 1.5 分、總分 231.5 分，本地模型預期總分 225.7 分顯著低於莊家盤口，在勇士陣容缺損下小分略具數據優勢。",
-  "risk": "Jamal Murray 若最終缺陣將削弱金塊進攻火力，反之若雙方手感爆發三分命中率異常偏高則可能擊穿小分。",
-  "src": [
-   {
-    "t": "si.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHizNgBBPXBLjEngMoloClIudn8kbzcM_YEptz1vdAjL0lb3pdT1lOg7UlA-ekWPF_VUff_1tM4RXomUAOcCrs56SQucLOdcx5LcUei0ZEwh2qSJQ39NIHq345VQZiyLlu_Xq6UJqgLN8pXuO98InEAjMMkrnoKBGu7tMo="
-   },
-   {
-    "t": "realgm.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhGAe5Wwfi2Zd6EA_KB3v8nffIsYv8lheF3BAiddI7EdrM9Y5thlYaXu4WjocjshOGmgevCFaP6ftap4rUAv4aSo2EEw_psIqJGroeuvw9ePhZdzMSm0UL222pIxL9WyqrajnfRskreFXlh5zeVM-VqdfgfxWGOTSE3mxVd7ZasWwO1wZXD3nW4QCnMSyrdY1whYruPzhsK3Usce_rgFv7"
-   }
-  ],
-  "p3": null,
-  "ml": [
-   0.475,
-   0.525
-  ],
-  "lean": [
-   {
-    "m": "大小",
-    "s": "小",
-    "conf": "低至中"
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-10 13:15 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "勇士受傷兵名單嚴重打擊，多名核心輪換缺陣，面對戰力較完整的金塊缺乏足夠勝算，賠率約 1.97 亦非大冷門且無值博空間。",
-   "m": "勝負",
-   "o": 1.971,
-   "ev": -0.0398,
-   "ps": 0.4872
-  },
-  "ou": {
-   "line": 231.5,
-   "over": 0.475
-  },
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": null,
-    "ml": [
-     0.45,
-     0.55
-    ],
-    "lean": [
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低"
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "主勝賠率1.971未達2.5冷門定義，且勇士三大主力缺陣，主勝概率約45%低於保本約50.7%",
-     "m": "勝負",
-     "o": 1.971,
-     "ev": -0.0398,
-     "ps": 0.4872
-    },
-    "ou": {
-     "line": 231.5,
-     "over": 0.49
-    },
-    "summary": "勇士缺少Butler、Porzingis與Moody三大主力，主場殘陣難高估；金塊僅Spencer Jones缺陣，Jamal Murray雖每日觀察但未確認缺陣。主勝賠率1.971隱含約48.7%無水位概率，我估算勇士主勝約45%、客勝約55%，客勝略被低估。讓球勇士受讓1.5分有輕微值博，因為主場受讓且金塊近況不穩。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": null,
-    "ml": [
-     0.48,
-     0.52
-    ],
-    "lean": [],
-    "dog": {
-     "s": "無",
-     "view": "不確定",
-     "why": "所列選項全部低於 2.5，冇符合門檻嘅冷門選項。"
-    },
-    "ou": {
-     "line": 231.5,
-     "over": 0.49
-    },
-    "summary": "按你提供嘅名單，勇士有 Butler、Moody 同 Porziņģis 缺陣，金塊有 Spencer Jones 缺陣，Murray 同 Gary Payton II 仍屬每日觀察，兩份傷兵資料未見直接矛盾。兩隊近五場同為兩勝三負，考慮勇士主場同雙方缺陣情況，我估金塊有 52% 勝算，略為佔優。未有首發、賽程密度、近期對賽、勇士整體投射效率同兩隊三分表現嘅可核實資料，所以主隊受讓 1.5 同大小 231.5 都未見有足夠優勢。消息未附可核實嘅日期或原文連結，估算以所提供資料準確為前提。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": null,
-    "ml": [
-     0.44,
-     0.56
-    ],
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低至中"
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "主勝賠率約1.97，未到2.5冷門線；勇士三名重要球員同時傷缺，主場直勝未見被低估。",
-     "m": "勝負",
-     "o": 1.971,
-     "ev": -0.0398,
-     "ps": 0.4872
-    },
-    "ou": {
-     "line": 231.5,
-     "over": 0.47
-    },
-    "summary": "勇士主場迎戰，但ESPN確認Butler（膝）、Porziņģis（病）同Moody（膝）全部傷缺，Payton II膝傷只係每日觀察、未算確定缺陣；金塊方面ESPN只列Spencer Jones拇指傷缺，搜尋另指Murray腳踝每日觀察，兩項資料有出入，故唔當Murray已缺陣。兩邊近五場都係兩勝三負，首發未公佈，主場只能部分抵銷勇士鋒線同內線缺口。獨立估計客勝約56%，較盤口公平機率約51%高出逾3個百分點，主因係勇士同時少三名有角色球員而金塊確認缺陣價值較低；若Murray最終缺席，呢個差距會明顯收窄。總分231.5欠缺節奏同投射數據，只略偏細，未夠支持傾向。",
-    "ind": 1
-   },
-   "Qwen Max": {
-    "p3": null,
-    "ml": [
-     0.48,
-     0.52
-    ],
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "主勝賠率未達冷門門檻，且勇士多名主力缺陣，主場優勢未足以形成明顯冷門值博。",
-     "m": "勝負",
-     "o": 1.971,
-     "ev": -0.0398,
-     "ps": 0.4872
-    },
-    "ou": {
-     "line": 231.5,
-     "over": 0.49
-    },
-    "summary": "勇士主場但 Porzingis、Moody 及 Butler III 均缺陣，輪換深度受壓；金塊主要缺陣為 Spencer Jones，而 Murray 每日觀察帶來不確定性。兩隊近5場同為2勝3負，狀態接近，我因此只給予客隊輕微優勢，估客勝約52%、主勝約48%。與部分歐盤客勝隱含約55%相比，我的客勝機率低逾3個百分點，因主場因素及 Murray 未明抵銷部分客隊優勢；主要讓球與大小未見明顯值博。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-10 13:15 HKT"
- },
  "nba|2026-12-11T03:00:00Z|Los Angeles Lakers|Utah Jazz": {
   "summary": "湖人當家球星 Luka Dončić 因右小腿受傷缺陣，進攻火力大打折扣；然而爵士傷兵情況同樣嚴重，包括得分主力 Lauri Markkanen 及 Jaren Jackson 等多人缺陣。雖然爵士上仗大勝公鹿，但陣容深度殘缺，作客面對整體戰績 18 勝 5 負的湖人依然面臨嚴峻考驗。",
   "risk": "Dončić 缺陣令湖人進攻組織及外線投射穩定性大減，若爵士外線手風延續上仗火熱狀態，有爆冷或守住受讓盤的可能。",
@@ -3515,10 +3369,45 @@
     },
     "summary": "雷霆缺陣 Holmgren（膝）、Jalen Williams（腿）、Jaylin Williams（背）同 Wallace（肩），ESPN 另列 Thomas Sorber 缺陣但搜尋摘要冇提，兩邊資料有出入；太陽只缺 Mark Williams，Dejounte Murray 預計首秀入輪換，惟已公佈首發搵唔到。雙方近五場都係 1 勝 4 負，本場係 NBA 盃安慰賽，輪換同動機都唔穩。我估主勝約 45%、客勝約 55%，較 DraftKings 主勝 2.40 隱含約 41.7% 高出超過 3 個百分點，因為客隊核心傷兵多過 1.60／讓 3.5 反映嘅優勢；其他莊主勝多在 2.10–2.28、讓分 2.5–3.0，所以值博主要對住呢條較深盤。總分欠缺投射效率數據，只當接近五五，唔造邊。",
     "ind": 1
+   },
+   "Qwen Max": {
+    "p3": null,
+    "ml": [
+     0.54,
+     0.46
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.4
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "雷霆多名球員缺陣且近況低迷，主勝賠率仍高於保本所需，太陽主場及新援進入輪換提供支持。",
+     "m": "勝負",
+     "o": 2.4,
+     "ev": -0.0713,
+     "ps": 0.3869
+    },
+    "ou": {
+     "line": 220.5,
+     "over": 0.46
+    },
+    "summary": "雷霆缺陣包括 Chet Holmgren、Jalen Williams、Cason Wallace 等多名輪換，太陽則只缺 Mark Williams，且 Dejounte Murray 預計首秀進入輪換。兩隊近5場同為1勝4負，加上此為 NBA Cup 安慰賽，輪換與戰意不確定；我仍較重視傷兵差距與主場因素，因此獨立估計主勝機會明顯高於市場定價。大小方面因傷兵與磨合傾向略偏小，但信心低。",
+    "ind": 1
    }
   },
   "arena_asof": "2026-12-11 01:29 HKT",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Phoenix Suns 對 客隊 Oklahoma City Thunder，開賽 UTC 2026-12-11T02:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 -0.2 分，總分 225.5\n- 勝負 主勝 ：賠率 2.4，莊家隱含 40.0%，融合模型 38.7%\n- 勝負 客勝 ：賠率 1.602，莊家隱含 60.0%，融合模型 61.3%\n- 讓球 主 3.5：賠率 1.952，莊家隱含 48.9%，融合模型 52.2%\n- 讓球 客 -3.5：賠率 1.87，莊家隱含 51.1%，融合模型 47.8%\n- 大小 大 220.5：賠率 1.893，莊家隱含 50.4%，融合模型 52.4%\n- 大小 小 220.5：賠率 1.926，莊家隱含 49.6%，融合模型 47.6%\nESPN 傷兵 Phoenix Suns：Mark Williams(Out)\nESPN 傷兵 Oklahoma City Thunder：Jaylin Williams(Out)、Jalen Williams(Out)、Thomas Sorber(Out)、Cason Wallace(Out)、Chet Holmgren(Out)\n本地缺陣調整：模型讓分因傷病變動 +0.0 分（以主隊計）\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 DraftKings：ml [2.4, 1.6024096385542168]；sp [3.5, 1.9523809523809523, 1.8695652173913042]；tot [220.5, 1.8928571428571428, 1.925925925925926]\n莊家 Unibet (FR)：ml [2.1, 1.56]\n莊家 888sport：ml [2.15, 1.7]；sp [2.5, 2.0, 1.73]；tot [221.5, 1.91, 1.91]\n莊家 Betclic (FR)：ml [2.1, 1.57]\n莊家 William Hill：ml [2.15, 1.7]；sp [2.5, 2.0, 1.73]；tot [221.5, 1.91, 1.91]\n莊家 Coolbet：ml [2.25, 1.68]；sp [3.0, 1.93, 1.91]；tot [221.0, 1.9, 1.95]\n莊家 Unibet (SE)：ml [2.28, 1.66]；sp [3.5, 1.82, 1.93]\n莊家 PMU (FR)：ml [2.16, 1.56]；tot [221.5, 1.72, 1.72]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":220.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：\n* **雷霆**：C. Holmgren（膝傷）、Jalen Williams（腿傷）、Jaylin Williams（背傷）、C. Wallace（肩傷）缺陣；無停賽。\n* **太陽**：Mark Williams（肩傷）缺陣；無停賽。\n\n**已公佈或預計首發**：搵唔到。\n\n**換教練或輪換**：無換教練；新援後衛 Dejounte Murray 預計此仗上演太陽首秀進入輪換。\n\n**最近 5 場成績及狀態**：\n* **雷霆**：1 勝 4 負，狀態低迷。\n* **太陽**：1 勝 4 負，狀態欠佳。\n\n**其他重要新聞**：本場為 NBA 盃（NBA Cup）安慰賽。\n\n只輸出 JSON。"
+  "arr": 1
  },
  "nba|2026-12-11T03:00:00Z|Sacramento Kings|Minnesota Timberwolves": {
   "summary": "灰狼近期走勢凌厲（近8戰7勝），即使 Anthony Edwards 與 LaMelo Ball 等多名主力缺陣，戰力與板凳深度依然穩固。帝王開季僅得 2 勝 20 負分區墊底，且 Zach LaVine 缺陣兼由暫代教練領軍，實力差距明顯反映於盤口客讓 9.5 分。",
@@ -3700,7 +3589,7 @@
    }
   },
   "arena_asof": "2026-12-11 01:33 HKT",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Sacramento Kings 對 客隊 Minnesota Timberwolves，開賽 UTC 2026-12-11T03:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 -11.5 分，總分 221.7\n- 勝負 主勝 ：賠率 4.2，莊家隱含 22.9%，融合模型 21.9%\n- 勝負 客勝 ：賠率 1.245，莊家隱含 77.1%，融合模型 78.1%\n- 讓球 主 9.5：賠率 1.909，莊家隱含 50.0%，融合模型 45.2%\n- 讓球 客 -9.5：賠率 1.909，莊家隱含 50.0%，融合模型 54.8%\n- 大小 大 215.5：賠率 1.885，莊家隱含 50.6%，融合模型 52.3%\n- 大小 小 215.5：賠率 1.935，莊家隱含 49.4%，融合模型 47.7%\nESPN 傷兵 Sacramento Kings：Zach LaVine(Out)、Ben Simmons(Out)\nESPN 傷兵 Minnesota Timberwolves：Jaylen Clark(Out)、LaMelo Ball(Out)、Donte DiVincenzo(Out)、Anthony Edwards(Out)\n本地缺陣調整：模型讓分因傷病變動 +0.0 分（以主隊計）\n- Minnesota Timberwolves 輪換球員 T. Shannon Jr.：價值 10.8，缺陣權重 0.3\n- Minnesota Timberwolves 輪換球員 J. Beringer：價值 8.9，缺陣權重 0.3\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 DraftKings：ml [4.2, 1.2450980392156863]；sp [9.5, 1.9090909090909092, 1.9090909090909092]；tot [215.5, 1.8849557522123894, 1.9345794392523366]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":215.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n* **雙方傷兵同停賽：**\n  * **灰狼：** LaMelo Ball（腳踝）、Anthony Edwards（膝部手術）、Donte DiVincenzo（跟腱）、Jaylen Clark（腿筋）缺陣；Terrence Shannon Jr.與Joan Beringer成疑。\n  * **帝王：** Zach LaVine（膝傷）缺陣；Ben Simmons（跟腱）整季報銷。\n* **已公佈或預計首發：** 搵唔到\n* **換教練或輪換：** 帝王現由暫代主教練 Mike Woodson 帶隊。\n* **最近 5 場成績同狀態：** 灰狼 4 勝 1 負（近 8 戰 7 勝，累積 18 勝 6 負），狀態極佳；帝王開季 2 勝 20 負，分區墊底兼持續低迷。\n* **其他重要新聞：** 搵唔到\n\n只輸出 JSON。"
+  "arr": 1
  },
  "football|2026-12-10T20:00:00Z|Leicester|Sheffield Weds": {
   "summary": "李斯特城足總盃輪換後主力回歸，近5場取得3勝且剛大勝5:0，雖有溫克斯停賽及史摩邦傷缺，但整體戰力完整。錫菲星期三防線受傷潮困擾（洛維、占士等缺陣）且聯賽遭逢兩連敗，客場防守壓力巨大，盤口開出主讓半/一屬合理反映實力差距。",
@@ -3920,5 +3809,162 @@
    }
   },
   "arena_asof": "2026-12-11 01:37 HKT"
+ },
+ "nba|2026-12-11T03:00:00Z|Golden State Warriors|Denver Nuggets": {
+  "summary": "勇士多名主力包括 Butler、Porziņģis 及 Moody 缺陣，但 Curry 復出即轟 47 分展現強大火力；金塊陣容相對完整，Jokić 近期亦交出 30 分「大三元」，客隊在輪換深度稍佔優。模型預測總分 225.7 分顯著低於莊家開出的 232.5 分盤口，數據上傾向小分。",
+  "risk": "Curry 與 Jokić 個人進攻狀態極佳，若勇士外線手風順暢或金塊進攻效率超水準，容易打穿大分。",
+  "src": [
+   {
+    "t": "oddscrowd.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiQt1AEPL8YhHyymha2Ei3tzAh7J2_5GK4WJmLKmhlL_OiPLXbCKf0scgTnpG5nqN_o3D4tfD14eI5TSfpIIOfJibApsNwXjS2gPF2-h6RG8IFK9HWKbtrREUWvc1w1VfiPo9AkRh98Hp0XUVjkWCCeWExSy4_csNkDPJyYjGvAsfMPanqyKDdxZunF11P"
+   },
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcfdwndeV5SLWJZ3bv_11Hp_U3-hrtQ8BBxvUiUammdXwM_KgaEQqhMmIFPGIWqsVg6rCETXqopRx9kbNyoKkIUxX39MnLumbtJAkfpnet81bWf2FCh7PkFN171nIVbnJ774HohuVxdfQC2kNZcF8CJWHJS9rwWqabfJg="
+   },
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo2ynWSoy4ByfqzUZcW7OblGaTIn7SBX7u8o18LBjtQk0nRYLLd-cS5amwOpDJdfdfIEpKjT9wNh2EWNJoUPQ8I8mIYEyFTaZqsMqIpyAURp4vEvT2kYn0Ri-RZcjVTCWyPgdN_OzNCefEAFHr9vnnneBRvv4Oj5YeuVguvk2cJTAgDGFqfV7OxMrA00cRaZQ783TJHDpCftn7xw8="
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.495,
+   0.505
+  ],
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低",
+    "o": 1.909
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-11 01:50 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "無",
+   "view": "不確定",
+   "why": "本場兩隊賠率均在 1.90 至 2.00 之間，並無賠率 2.5 或以上的冷門選項。"
+  },
+  "ou": {
+   "line": 232.5,
+   "over": 0.478
+  },
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-10 13:15 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低至中"
+    }
+   ],
+   "p3": null,
+   "ml": [
+    0.475,
+    0.525
+   ],
+   "ou": {
+    "line": 231.5,
+    "over": 0.475
+   }
+  },
+  "first": {
+   "asof": "2026-12-10 13:15 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低至中"
+    }
+   ],
+   "p3": null,
+   "ml": [
+    0.475,
+    0.525
+   ],
+   "ou": {
+    "line": 231.5,
+    "over": 0.475
+   }
+  },
+  "stage": "bed",
+  "bed": 1,
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": null,
+    "ml": [
+     0.47,
+     0.53
+    ],
+    "lean": [],
+    "dog": {
+     "s": "",
+     "view": "不確定",
+     "why": "沒有賠率2.5以上的冷門選項，勝負、讓球、大小盤口均接近均勢，不視為冷門。"
+    },
+    "ou": {
+     "line": 232.5,
+     "over": 0.5
+    },
+    "summary": "勇士有Butler、Porziņģis、Moody缺陣，Payton II存疑，主場深度受損；金塊陣容完整但近5場僅2勝3負。Curry復出轟47分令勇士火力有保障，但客隊Jokić大三元狀態佳。市場接近平手已反映傷兵，我們估計金塊略佔上風。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.48,
+     0.52
+    ],
+    "lean": [],
+    "dog": {
+     "s": "無",
+     "view": "不確定",
+     "why": "所列莊家同盤口冇賠率達 2.50 嘅選項。"
+    },
+    "ou": {
+     "line": 232.5,
+     "over": 0.5
+    },
+    "summary": "按所附傷兵消息，勇士有 Butler、Moody 同 Porziņģis 缺陣，Payton II 上陣成疑，金塊則有 Spencer Jones 缺陣。勇士近五場 3 勝 2 負，金塊 2 勝 3 負，加上勇士主場同 Curry 復出，我估金塊有 52% 勝算，較 888sport 同 William Hill 嘅 1.80 所需嘅 55.6% 保本率低 3.6 個百分點。Curry 復出首戰攞 47 分，Jokić 上仗交出 30 分三雙，但單場表現不足以推算兩隊投射效率，我估勇士受讓 1.5 過盤約 53%，大分機會約 50%。所附消息欠缺日期同原始連結，首發、賽程密度同近期對賽亦未能核實，以上只屬低信心估算。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": null,
+    "ml": [
+     0.44,
+     0.56
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中",
+      "o": 1.901
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "全部選項賠率都低於2.5，相對冷門只是主勝1.935；三名重要球員缺陣下，主場優勢不足以值博。",
+     "m": "勝負",
+     "o": 1.935,
+     "ev": -0.0384,
+     "ps": 0.497
+    },
+    "ou": {
+     "line": 232.5,
+     "over": 0.49
+    },
+    "summary": "勇士缺Butler、Porzingis、Moody，Payton II仍存疑；金塊只缺輪換價值較低的Spencer Jones，傷兵落差明顯。Curry復出首戰47分、主場及近五場3勝2負是勇士支撐，但Jokić上仗30分大三元，客隊核心完整。主盤近乎五五，部分莊家已把客勝放到約1.80–1.85；我估客勝56%，高於1.901保本所需約53%，差距逾3個百分點，主因是缺陣重於主場。讓分與大分受三分波動影響，又未有投射效率數據，故不納入傾向。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 01:50 HKT",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Golden State Warriors 對 客隊 Denver Nuggets，開賽 UTC 2026-12-11T03:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 -1.3 分，總分 225.7\n- 勝負 主勝 ：賠率 1.935，莊家隱含 49.6%，融合模型 49.7%\n- 勝負 客勝 ：賠率 1.901，莊家隱含 50.4%，融合模型 50.3%\n- 讓球 主 1.5：賠率 1.84，莊家隱含 51.8%，融合模型 49.4%\n- 讓球 客 -1.5：賠率 1.98，莊家隱含 48.2%，融合模型 50.6%\n- 大小 大 232.5：賠率 1.909，莊家隱含 50.0%，融合模型 47.8%\n- 大小 小 232.5：賠率 1.909，莊家隱含 50.0%，融合模型 52.2%\nESPN 傷兵 Golden State Warriors：Kristaps Porzingis(Out)、Moses Moody(Out)、Jimmy Butler III(Out)\nESPN 傷兵 Denver Nuggets：Spencer Jones(Out)\n本地缺陣調整：模型讓分因傷病變動 +0.0 分（以主隊計）\n- Golden State Warriors 輪換球員 G. Payton II：價值 4.7，缺陣權重 0.3\n- Denver Nuggets 輪換球員 S. Jones：價值 2.0，缺陣權重 1.0\n過往賽後檢討教訓（請參考，避免重犯）：下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 Draft Kings：ml [1.9345794392523366, 1.900900900900901]；sp [1.5, 1.8403361344537816, 1.9803921568627452]；tot [232.5, 1.9090909090909092, 1.9090909090909092]\n莊家 Betfair：ml [1.96, 1.85]\n莊家 888sport：ml [2.0, 1.8]；sp [1.5, 1.91, 1.91]；tot [231.5, 1.91, 1.91]\n莊家 William Hill：ml [2.0, 1.8]；sp [1.5, 1.91, 1.91]\n莊家 Unibet (FR)：ml [1.83, 1.74]\n莊家 Winamax (FR)：ml [1.76, 1.68]\n莊家 Winamax (DE)：ml [1.94, 1.84]\n莊家 Betclic (FR)：ml [1.85, 1.76]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":232.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：勇士 Butler、Moody、Porziņģis 缺陣，Payton II 存疑；金塊 Spencer Jones 缺陣。停賽：搵唔到。\n**首發名單**：搵唔到。\n**換教練/輪換**：換教練搵唔到；Curry 傷癒復出令 Bassey 重回後備。\n**近 5 場戰績**：勇士 3 勝 2 負（勝鵜鶘、負爵士、勝快艇、負拓荒者、勝國王）；金塊 2 勝 3 負（勝國王、負76人、負活塞、負速龍、勝爵士）。\n**其他新聞**：Curry 剛復出首戰即轟 47 分；Jokić 上仗交出 30 分「大三元」。\n\n只輸出 JSON。"
  }
 }
