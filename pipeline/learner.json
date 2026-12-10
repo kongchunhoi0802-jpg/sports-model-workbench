@@ -1,0 +1,17 @@
+{
+ "day": "",
+ "notes": [],
+ "rules": [],
+ "props": [],
+ "diary": [],
+ "judge": {},
+ "aiw": {
+  "n": 12,
+  "need": 150,
+  "w": 0,
+  "w_best": 0.0,
+  "ll0": 0.8855,
+  "llw": 0.8855,
+  "on": false
+ }
+}
