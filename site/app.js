@@ -254,7 +254,7 @@ let BETS=[],apiOk=true;
 async function api(path,opt){const r=await fetch(API+path,Object.assign({headers:{'Content-Type':'application/json'}},opt||{}));if(!r.ok)throw new Error(r.status);return r.json();}
 async function wireSync(){const c=$('#my-code');if(!c||!apiOk)return;const sb=$('#sync-box');if(sb&&!BETS.length){sb.open=true;sb.classList.add('hl');}try{const r=await api('/api/me');c.textContent=r.code;}catch(e){}
   $('#copy-code').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(c.textContent);$('#copy-code').textContent='已複製';};
-  $('#claim-btn').onclick=async()=>{const v=$('#claim-code').value.trim();if(!v)return;try{const r=await api('/api/claim',{method:'POST',body:JSON.stringify({code:v})});$('#claim-msg').textContent=r.moved?`已攞返 ${r.moved} 張注單。`:'搵唔到呢個記錄碼嘅注單，請檢查有冇貼錯。';if(r.moved)renderLog();}catch(e){$('#claim-msg').textContent='連線失敗，請再試。';}};}
+  $('#claim-btn').onclick=async()=>{const v=$('#claim-code').value.trim();if(!v)return;try{const r=await api('/api/claim',{method:'POST',body:JSON.stringify({code:v})});$('#claim-msg').textContent=r.same?'呢部機已經同嗰個記錄碼連埋咗。':r.linked?`已經連埋，兩部機而家共用 ${r.n} 張注單${r.moved?`（呢部機原有 ${r.moved} 張已併入）`:''}。`:'搵唔到呢個記錄碼嘅注單，請檢查有冇貼錯。';if(r.linked){renderLog();wireSync();}}catch(e){$('#claim-msg').textContent='連線失敗，請再試。';}};}
 async function loadBets(){try{BETS=await api('/api/bets');apiOk=true;}catch(e){apiOk=false;}}
 const effOdds=b=>b.kind==='parlay'?b.legsArr.filter(l=>l.status!=='走盤').reduce((a,l)=>a*l.odds,1):b.odds;
 const legMult=l=>({'贏':l.odds,'贏半':(1+l.odds)/2,'走盤':1,'輸半':0.5,'輸':0})[l.status];
