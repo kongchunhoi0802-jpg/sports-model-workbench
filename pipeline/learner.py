@@ -91,6 +91,14 @@ def ask(p):
             r.raise_for_status(); t = r.json()['choices'][0]['message']['content'] or ''
             g = re.search(r'\{.*\}', re.sub(r'<think>.*?</think>', '', t, flags=re.S), re.S); v = json.loads(g.group(0)); v['_mdl'] = mdl; return v
         except Exception as e: print('learner ai fail', mdl, repr(e)[:150])
+    K3 = os.environ.get('RELAY3_API_KEY')  # 平價 key 全部失敗先用優質 key（官方 Gemini，較穩定）
+    if K3:
+        try:
+            r = requests.post(BASE + '/v1/chat/completions', headers={'Authorization': 'Bearer ' + K3},
+                              json={'model': 'gemini-3.8-flash', 'temperature': .2, 'max_tokens': 16000, 'messages': [{'role': 'system', 'content': '只輸出有效 JSON。'}, {'role': 'user', 'content': p}]}, timeout=300)
+            r.raise_for_status(); t = r.json()['choices'][0]['message']['content'] or ''
+            v = json.loads(re.search(r'\{.*\}', t, re.S).group(0)); v['_mdl'] = '優質 gemini-3.8-flash'; return v
+        except Exception as e: print('learner ai fail premium', repr(e)[:150])
     return None
 IDX = {}
 def prompt():
