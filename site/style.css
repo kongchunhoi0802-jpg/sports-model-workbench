@@ -424,3 +424,6 @@ details.pk-safe>summary{color:inherit}
 .rv-st{margin:6px 0;max-width:320px}
 .rv-ai{margin-top:6px;padding:8px 10px;border-radius:8px;background:rgba(80,140,255,.08);font-size:.9rem;line-height:1.5}
 .pk-more{font-size:.8rem;color:var(--mut,#8a93a6);margin-top:6px;text-align:right}
+.pv-bet{align-items:flex-end;text-align:right;margin-left:auto}
+#pk-seg{margin-bottom:12px}
+@media (max-width:520px){.pv-bet{align-items:flex-start;text-align:left;margin-left:0}}
