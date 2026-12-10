@@ -3061,5 +3061,129 @@
    }
   },
   "arena_asof": "2026-12-10 13:25 HKT"
+ },
+ "nba|2026-12-11T03:30:00Z|Los Angeles Clippers|Houston Rockets": {
+  "summary": "快艇近10場輸足9場兼處於2連敗，加上主力Bradley Beal與Jordan Miller缺陣，戰力受挫；相反火箭正值6連勝且全員健康，戰績高達18勝5負。莊家開出火箭客讓8.5至9.5分，模型預期火箭淨勝6.9分，兩隊近況及陣容深度差距明顯。",
+  "risk": "火箭作客若早段大幅領先或會提前收起主力，末節垃圾時間易出現後門走盤風險。",
+  "src": [
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED4sfiJ5cAwSHkifTXsjsQZT5dwH2cHfgu9BQF28PTANKo5LQuEg7LunPrqkteOHrwBdDSvfQJkS8CfChybdJkWTezR_4RdAVaEqUVxBNZlRgDWMlcLC2EncWP4eNwNzJFv30gaCXbr6vCLV8hGCiwzxPlk-Hf-Pw4U8I="
+   },
+   {
+    "t": "athlonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG51LhN9aLuz75SuJxLyBc37PMk9cAlcdnAB-CHNs1kl0Hgi11ruufWzZ0H8CbhPqBHZ9e_pfGYQMQUQ12XTHWosckZPjd3JlSpW7eUfQC_StClkXVjUMv-T-ZrIvXkHIq1wsV6yKXDJemSWT8O0DaR_hOF_HIoGnUoECbPi1Lwiq3XTmUZLG1-2CRAlS4K57pF9POZ1d8VrEIkbQzGG5Q76o5uF7E="
+   },
+   {
+    "t": "fanduel.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9J0P6mKSkz1n4-C6nr6URDw3UtWwULbKMvOaA8FTjmF61EBBulX6YAc57MdTT9h_aHm9j6yXHz0XOzQ2cTSJDfH7Cn-mzKiDSBHHY6hK67B4y5ryUG_bNPUWG1M6Vv5WRCI37IDRj-o4nus46rHaU4MJDv7lleQqBQSfw7DuexTefrJ3JdTaisNVh84IcMqEa6paLeH4nHkbaUUo8OA=="
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.205,
+   0.795
+  ],
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-10 13:35 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "快艇戰績僅5勝17負且傷兵滿營，面對狀態火熱、防守嚴密的火箭，主場爆冷本錢嚴重不足。",
+   "m": "勝負",
+   "o": 4.22,
+   "ev": -0.1087,
+   "ps": 0.2112
+  },
+  "ou": {
+   "line": 221.5,
+   "over": 0.52
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": null,
+    "ml": [
+     0.15,
+     0.85
+    ],
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低至中"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "快艇傷兵滿營且近10場9負，火箭6連勝陣容完整，主勝實際機會低於賠率隱含。",
+     "m": "勝負",
+     "o": 4.22,
+     "ev": -0.1087,
+     "ps": 0.2112
+    },
+    "ou": {
+     "line": 221.5,
+     "over": 0.45
+    },
+    "summary": "快艇傷兵滿營，Beal、Miller確認缺陣，Niederhäuser在ESPN列為Out但最新消息指其成疑，此處依ESPN視為缺陣；近10場9負且2連敗。火箭無傷兵且6連勝，狀態差距明顯。讓球盤開客讓8.5分，快艇主場受讓未足以抵銷陣容劣勢。主勝賠率4.22隱含約24%，考慮傷兵與近況後估計僅約15%；客勝隱含約80%，估計高於此，因火箭陣容完整且狀態火熱。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.22,
+     0.78
+    ],
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "快艇嘅主場因素已計入 22% 嘅主勝估值，最高賠率 4.22 仍要約 23.7% 先保本。",
+     "m": "勝負",
+     "o": 4.22,
+     "ev": -0.1087,
+     "ps": 0.2112
+    },
+    "ou": {
+     "line": 221.5,
+     "over": 0.5
+    },
+    "summary": "所附搜尋摘要未有原文連結，指火箭冇傷兵，快艇 Bradley Beal 同 Jordan Miller 缺陣，而 Yanic Konan Niederhauser 喺 ESPN 列為缺陣、喺摘要就列為成疑。火箭今季 18 勝 5 負兼近 5 場全勝，快艇 5 勝 17 負兼兩連敗，計埋快艇主場後我估主勝 22%、客勝 78%。我對兩隊戰績同近況嘅差距畀較大權重，所以快艇估值較法系莊家去水後嘅 25.1% 至 25.8% 低，原盤水錢亦令呢幾間莊家兩邊嘅保本率比我估值高約 4 至 7 個百分點。欠缺首發、賽程密度、對賽同近期分差資料，快艇受讓 +8.5 至 +9.5 未有足夠依據推介，而 221.5 大分因欠節奏及投射數據暫估 50%，較 DraftKings 保本率低約 3.1 個百分點。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": null,
+    "ml": [
+     0.23,
+     0.77
+    ],
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "快艇戰績與近況明顯落後，又缺Beal，主場不足以抵銷火箭狀態；估主勝約23%，低過4.22保本所需約23.7%。",
+     "m": "勝負",
+     "o": 4.22,
+     "ev": -0.1087,
+     "ps": 0.2112
+    },
+    "ou": {
+     "line": 221.5,
+     "over": 0.5
+    },
+    "summary": "火箭18勝5負、近5場全勝並6連勝，搜尋顯示無傷兵；快艇5勝17負、近10場9負兼2連敗，Beal（膝）與Miller（肩）確定缺陣。Niederhäuser腳趾傷情矛盾：ESPN列Out，賽前摘要則成疑，但其輪換價值僅3.7，影響有限；雙方未公佈首發、亦無換帥。各莊主勝約3.45至4.22，我獨立估主勝23%、客勝77%，與DraftKings去水後大致相符，冷門未被明顯低估。讓分有8.5與9.5之分，惟無三分與投射效率數據，不宜單靠主場受讓；總分221.5各莊一致，缺乏節奏資料，估計接近五五。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-10 13:35 HKT"
  }
 }
