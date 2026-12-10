@@ -285,10 +285,12 @@ if prov and prov[0]=='RELAY_ANY':
             if v and v.get('auto') and not v.get('lu') and v.get('lp',0)<2 and 0<hrs<=1.3 and any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts']):
                 cache[k+'|old']=v;cache.pop(k)
                 if sp=='nba' and k in PKS: REDO_A.add(k)  # NBA 多數香港朝早開波，你醒咗睇得到，臨場連擂台重做
-    # 瞓前分析：每晚香港時間 22:00-22:45，今晚通宵至明早 11 點前開波嘅今日精選，連擂台重新分析一次（每場一次）
+    # 瞓前分析：每晚香港時間 22:00 起（最遲 01:59），今晚通宵至明早 11 點前開波嘅今日精選，連擂台重新分析一次（每場一次）
     hk=now+dt.timedelta(hours=8)
-    if (hk.hour==22 and hk.minute<45) or os.environ.get('AI_BED_FORCE'):
-        lim=(hk.replace(hour=11,minute=0,second=0,microsecond=0)+dt.timedelta(days=1))-dt.timedelta(hours=8)
+    # 時段放寬到 22:00-01:59：GitHub 排程有時延遲成個鐘，避免錯過
+    if hk.hour in(22,23,0,1) or os.environ.get('AI_BED_FORCE'):
+        b0=hk if hk.hour>=12 else hk-dt.timedelta(days=1)
+        lim=(b0.replace(hour=11,minute=0,second=0,microsecond=0)+dt.timedelta(days=1))-dt.timedelta(hours=8)
         for sp in('football','nba'):
             for m in M[sp]:
                 k=key(sp,m);v=cache.get(k)
