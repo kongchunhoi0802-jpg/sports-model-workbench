@@ -27,34 +27,6 @@
    "over": 0.452
   }
  },
- "football|2026-12-11T19:30:00Z|Hamburg|Schalke 04": {
-  "summary": "雙方未有具體傷病資料可影響盤口；漢堡主場預期入球略優（1.44 對 0.83），但勝負融合模型與莊家隱含差距小，主勝約四成。讓球客隊受讓 +0.5 的融合模型約 62.2%，高於莊家約 58.3%，但仍屬溫和。大小盤大球融合模型約 56.4%，與總預期入球 2.27 有矛盾，大分信心需下調。",
-  "risk": "主要風險是大小盤訊號與總預期入球不一致，客受讓雖有輕微模型支持但賠率回報有限；若漢堡主場把握較佳，讓球方向可能反轉。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": [
-   0.397,
-   0.274,
-   0.329
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-09 08:40 HKT",
-  "by": "deepseek-v4-pro（無上網，只用系統數據）",
-  "ou": {
-   "line": 2.5,
-   "over": 0.53
-  }
- },
  "football|2026-12-11T19:45:00Z|Udinese|Frosinone": {
   "summary": "系統資料未提供具體傷兵名單及缺陣價值，因此未就傷病作額外調整。賠率與融合模型大致一致：客勝約44%、和約26%、主勝約30%，烏甸尼斯主場受讓0.5球。預期入球總和約3.41，稍低於3.5大細盤口，與小盤機率約55%吻合。整體未見明顯值博優勢。",
   "risk": "臨場傷兵或正選變動未反映在現有盤口與模型中，若烏甸尼斯主場防守提升，可能令客勝及大盤概率下修。",
@@ -3960,5 +3932,232 @@
    }
   },
   "arena_asof": "2026-12-11 01:37 HKT"
+ },
+ "football|2026-12-11T19:30:00Z|Hamburg|Schalke 04": {
+  "summary": "漢堡近 5 場取得 2 勝 2 和 1 負表現平穩，但中後場有 Lokonga 等多名傷兵且 Vieira 成疑；史浩克04 近 5 場僅得 1 和 4 負且只入 1 球，進攻端極度低迷兼防線受傷患困擾。盤口開出漢堡讓半球高水，反映主隊陣容雖不整但史浩克客戰疲弱更難獲莊家支持。",
+  "risk": "漢堡有多名常規主力缺陣且 Vieira 帶傷成疑，中後場重組或削弱控場能力，提防賽果開出膠著和局。",
+  "src": [
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGldT6O2yw8npwMRifUCVpR3trMfBFGfmH9YADijkax-iR9oeXgZwXRVXBbb7n7fvyUnh4MGH806l7wbH1PzUwnPizPcEr5kWVlPDjUPDij6sJSs-7lEO_-hTWP5wdxhm2yShbyLiNB69i0ZARwAQRtZGJOyn0YEse7svzjUZcKnREco6LUb1TTQxr8WlEkbuJT8T4PZdb01JlPXai_NA=="
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUPBBm-eStWab80G3Q0UjxTNdSw4xHsrkurAwIRniC-So956GRhFFaP4D660I2txsQ2WsPFH_3bHU9g3xkXHQYTfvCH8MQ7JiNo7ql5vxchIjM6sUyZnKKEizBecK0RjboYmZyh14r9eA60Jul6zvxDzYfCGIx"
+   },
+   {
+    "t": "tips.gg",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGYefWlzlOvAegNSGac1MRC0Fkxm7w2fse0IJG2U4ruTqevv2zQKWVq3wiBFF8EzCoHWn6JuwSQpjjl-Yk0kUD1VySIWtUEfjz4dOq5fPTl40NUDWnwgTaqYLI3fA-fozRJ8LjkwOOw7ZAbP1c2Eqt7a6eVw=="
+   },
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFedXcuNPo3-IXT4o2-FsPxMU2RRiox3tYCZr_xagFq7Yg8ZFdhCjt5RgSmuKXE2TkpCT9Ff4NU_Rs-5NQ8ExJigy7Z3UV5r0MW8tYOtJMk99fz7oJESwPgY1EOXyG7lS6AeMXCMi46SGQfGC-mVz9QfDrkZCo27jJvusniYK_dq6piv6U="
+   }
+  ],
+  "p3": [
+   0.415,
+   0.28,
+   0.305
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-11 03:44 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "史浩克04 近 5 場聯賽 1 和 4 負且僅攻入 1 球，埋門效率同攻力極差，受制於進攻啞火在客場難以爆冷。",
+   "m": "勝負",
+   "o": 2.85,
+   "ev": -0.0446,
+   "ps": 0.3352
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-09 08:40 HKT",
+   "lean": [],
+   "p3": [
+    0.397,
+    0.274,
+    0.329
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.53
+   }
+  },
+  "first": {
+   "asof": "2026-12-09 08:40 HKT",
+   "lean": [],
+   "p3": [
+    0.397,
+    0.274,
+    0.329
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.53
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.48,
+     0.27,
+     0.25
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 2.25
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 2.25
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "史浩克近5場1和4負兼只入1球，客勝實際機會低過賠率所需約35%。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "漢堡主場近況平穩，但中後場傷兵多，Vieira 成疑為變數。史浩克近5場1和4負且只入1球，攻力明顯不足，作客難被看好。賠率方面客勝隱含約35%，明顯高估史浩克；主勝2.25則略低於我估算。總入球受史浩克啞火影響，小2.5輕微值博，但信心不高。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.43,
+     0.29,
+     0.28
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "史浩克近 5 場只入 1 球，客勝估計 28%，低於 2.85 賠率所需約 35% 機率。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.47
+    },
+    "summary": "漢堡近 5 場 2 勝 2 和 1 負，史浩克近 5 場 1 和 4 負且只入 1 球；所提供資料未列射正或埋門效率，故不能據此量化修正。雙方均有傷兵，漢堡的 Fábio Vieira 上仗傷出成疑，但預計首發仍列其正選；未有已公布首發可供核對主力缺席。我的客勝估計 28%，較去水市場約 32% 低逾 3 個百分點，主因史浩克近期攻力低迷；我估小 2.5 機率 53%，高於該選項約 49% 的賠率保本門檻。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.48,
+     0.29,
+     0.23
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.25
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "近五場僅入一球且四負，狀態與攻力均遠遜主隊，賠率未充分反映此差距。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.44
+    },
+    "summary": "史浩克近五場四負一和且只入一球，攻力明顯不足，漢堡近況較穩（兩勝兩和一負）並享主場之利，暫列第11對降班區第16。兩隊均有多名傷兵，漢堡費比奧·維埃拉上仗傷出仍列預計首發、成疑。獨立判斷主勝約48%，較賠率保本所需約44%略高，主因客隊近期幾乎無法破門；客勝則被明顯高估。進球方面偏向小球。",
+    "ind": 1
+   },
+   "Qwen Max": {
+    "p3": [
+     0.455,
+     0.275,
+     0.27
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 2.25
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "史浩克近5場只入1球且作客，傷兵未見改善，難以靠冷門賠率掩蓋攻力不足。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "漢堡主場近況平穩，近5場2勝2和1負，而史浩克04近5場1和4負僅入1球，攻力明顯不足。漢堡雖有穆海姆、洛克孔加、保臣等缺陣，維埃拉亦傷出成疑，但主場面對護級區且傷兵更多的史浩克仍佔優。我估計客勝機會低於賠率所示，主勝略高於市場，入球預期因史浩克攻力低迷而偏保守。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 03:44 HKT"
  }
 }
