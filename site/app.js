@@ -94,16 +94,18 @@ function fxVerdict(m,sp){
 function renderFixtures(){
   const sp=S.sport;let list=DATA[sp].fixtures.filter(f=>sp==='nba'||S.lg==='全部'||f.lg===S.lg);
   $('#fx-hint').innerHTML='<span class="fv-key go">綠＝建議落</span><span class="fv-key dog">黃＝冷門細注</span><span class="fv-key no">灰＝唔好落</span>撳一場睇原因。時間係香港時間。';
+  if(+S.ps)$('#fx-hint').innerHTML+=' 勝率高唔等於值博：賠率太低嘅話，期望值都可以係負數。';
   let items=list.map(f=>{const m=fxMkt(f,sp),v=fxVerdict(m,sp);const w=m&&m.mkts.filter(r=>r.m==='勝負'&&r.ps!=null);
     const p=w&&w.length===(sp==='nba'?2:3)?(sp==='nba'?[w.find(r=>r.s==='主勝').ps,w.find(r=>r.s==='客勝').ps]:['主勝','和','客勝'].map(k=>w.find(r=>r.s===k).ps)):probs(f,S.model,sp);
     return {f,d:hk(f.utc),p,v};});
   if(S.show==='bet')items=items.filter(x=>x.v.k==='go'||x.v.k==='dog');
-  if(!items.length){$('#fx-list').innerHTML=`<div class="empty">${S.show==='bet'?'暫時冇建議落或者冷門細注嘅場次。':'沒有符合的賽事'}</div>`;return;}
+  const PT=+S.ps||0;if(PT){items=items.map(x=>{const m=fxMkt(x.f,sp);if(m)m.sport=sp;const h=m?m.mkts.filter(r=>r.o&&r.ps!=null&&r.ev!=null&&PRIMS.has(r.pb)).map(r=>aiwAdj(sp,m,pkBest(m,r))).filter(r=>r.ps>=PT&&!(sp==='football'&&r.m==='大小'&&m.xg&&r.line!=null&&pkOU(m,r)<0.5)).sort((a,b)=>b.ps-a.ps):[];return Object.assign(x,{hp:h.length?{m,r:h[0],n:h.length}:null});}).filter(x=>x.hp);}
+  if(!items.length){$('#fx-list').innerHTML=`<div class="empty">${PT?`暫時冇勝率 ${Math.round(PT*100)}% 或以上、已開賠率嘅選項。`:S.show==='bet'?'暫時冇建議落或者冷門細注嘅場次。':'沒有符合的賽事'}</div>`;return;}
   const RK={go:0,dog:1,near:2,no:3,na:4};
   if(S.sort==='conf')items.sort((a,b)=>RK[a.v.k]-RK[b.v.k]||(b.v.ev||-9)-(a.v.ev||-9)||a.d-b.d);
   else items.sort((a,b)=>a.d-b.d);
   let html='',lastDay='';
-  items.forEach(({f,d,p,v},i)=>{
+  items.forEach(({f,d,p,v,hp},i)=>{
     const day=hkDay(d);
     if(S.sort==='time'&&day!==lastDay){html+=`<div class="day">${day}</div>`;lastDay=day;}
     const id=sp+'|'+f.utc+'|'+f.home+'|'+f.away;
@@ -112,7 +114,7 @@ function renderFixtures(){
       <div class="m-head" tabindex="0" role="button" aria-expanded="${openSet.has(id)}">
         <div class="m-time">${hkTime(d)}${S.sort==='conf'?`<small>${hkDay(d)}</small>`:''}${sub?`<small>${sub}</small>`:''}</div>
         <div class="m-teams"><span>${zh(f.home)} <em>主</em></span><span class="vs">對 ${zh(f.away)} <em>客</em>　${f.home===zh(f.home)?'':f.home+' / '+f.away}</span></div>
-        ${barHTML(p,sp)}
+        ${barHTML(p,sp)}${hp?`<div class="fx-hp small"><b class="amber">${esc(hp.r.m)}：${esc(recLabel(hp.m,hp.r))} ${fmtP(hp.r.ps)}</b>　賠率 ${hp.r.o.toFixed(2)}　<span class="${hp.r.ev>0?'pos':'neg'}">期望值 ${hp.r.ev>0?'+':''}${(hp.r.ev*100).toFixed(1)}%</span>${hp.n>1?`　<span class="mut">另有 ${hp.n-1} 個</span>`:''}</div>`:''}
         <div class="chev">›</div>
         <div class="fv ${v.k}"><b>${esc(v.t)}</b><span>${esc(v.s)}</span></div>
       </div>
@@ -1075,6 +1077,7 @@ async function init(){
   $('#lg-sel').addEventListener('change',e=>{S.lg=e.target.value;renderFixtures()});
   $('#sort-sel').addEventListener('change',e=>{S.sort=e.target.value;renderFixtures()});
   $('#fx-show').addEventListener('change',e=>{S.show=e.target.value;renderFixtures()});
+  $('#fx-ps').addEventListener('change',e=>{S.ps=e.target.value;renderFixtures()});
   $$('#ai-seg button').forEach(b=>b.addEventListener('click',()=>{AIS.f=b.dataset.f;$$('#ai-seg button').forEach(y=>y.classList.toggle('on',y===b));renderAI();}));
   $('#b-date').value=hkDate(new Date());
   $('#bet-form').addEventListener('submit',async e=>{

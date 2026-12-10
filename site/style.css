@@ -427,3 +427,4 @@ details.pk-safe>summary{color:inherit}
 .pv-bet{align-items:flex-end;text-align:right;margin-left:auto}
 #pk-seg{margin-bottom:12px}
 @media (max-width:520px){.pv-bet{align-items:flex-start;text-align:left;margin-left:0}}
+.fx-hp{grid-column:1/-1;order:9;line-height:1.5}
