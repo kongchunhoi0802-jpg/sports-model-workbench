@@ -4,7 +4,7 @@ f = 'usage.json'; L = json.load(open(f)) if os.path.exists(f) else []
 now = dt.datetime.now(dt.timezone.utc)
 if L and (now - dt.datetime.fromisoformat(L[-1]['t'])).total_seconds() < 3000: raise SystemExit
 row = {'t': now.isoformat(timespec='minutes')}
-for name, base in [('RELAY2', 'https://api.tiantoken.com'), ('RELAY3', 'https://api.tiantoken.com'), ('RELAY', 'https://sapi.zly168.cn')]:
+for name, base in [('RELAY2', 'https://api.tiantoken.com'), ('RELAY3', 'https://api.tiantoken.com')]:
     k = os.environ.get(name + '_API_KEY')
     if not k: continue
     try: row[name] = requests.get(base + '/api/usage/token', headers={'Authorization': 'Bearer ' + k}, timeout=20).json()['data']['total_used'] / 500000
