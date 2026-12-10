@@ -991,7 +991,7 @@ function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Ob
     else if(L.some(l=>l.m===r.m||(hv(l.m)&&hv(r.m))))k='n';else k='c';
     if(k==='y')y++;else if(k==='n')n++;else c++;W.push([nm,k,p]);});return {y,n,c,t:E.length,W};}
 function aiShort(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析</div>';const k=v.y+v.n;
-  if(!k)return '<div class="pk-ai mut">AI：冇獨立意見</div>';const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut';const g=aiChg(m);return `<div class="pk-ai"><b class="${c}">AI ${v.y}/${k} 同意</b>${g&&!g.same?` <span class="amber small">${m.ai.stage==='bed'?'瞓前':'臨場'}改口</span>`:''}</div>`;}
+  if(!k)return '<div class="pk-ai mut">AI：冇獨立意見</div>';const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut';const g=aiChg(m);return `<div class="pk-ai"><b class="${c}">AI：${v.y} 同意、${v.n} 唔同意</b>${v.c?`<span class="small mut">（${v.c} 個冇講呢個盤）</span>`:''}${g&&!g.same?` <span class="amber small">${m.ai.stage==='bed'?'瞓前':'臨場'}改口</span>`:''}</div>`;}
 function pkWhy1(x){const t=pkWhy(x),i=t.indexOf('。');return i>0?t.slice(0,i+1):t;}
 function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（足球開波前 12 小時、NBA 22 小時內先會分析）</div>';
   const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';

@@ -171,7 +171,7 @@ def arena_one(mdl,p):
     for t in range(2):
         r=requests.post(base.rstrip('/')+'/v1/chat/completions',
             headers={'Authorization':'Bearer '+key,'Content-Type':'application/json'},
-            json={'model':mdl,'temperature':0.2,'max_tokens':3000 if 'claude' in mdl else 16000,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':p}]},timeout=180)
+            json={'model':mdl,'temperature':0.2,'max_tokens':3000 if 'claude' in mdl else 16000,'messages':[{'role':'system','content':'只輸出有效 JSON。'},{'role':'user','content':p}]},timeout=(300 if 'qwen' in mdl else 180))
         if r.status_code in(429,500,502,503,504): time.sleep(5*(t+1));continue
         r.raise_for_status();txt=r.json()['choices'][0]['message']['content'] or ''
         txt=re.sub(r'<think>.*?</think>','',txt,flags=re.S);g=re.search(r'\{.*\}',txt,re.S)
