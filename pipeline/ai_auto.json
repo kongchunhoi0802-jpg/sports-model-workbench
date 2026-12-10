@@ -1956,5 +1956,216 @@
    }
   },
   "arena_asof": "2026-12-10 10:19 HKT"
+ },
+ "nba|2026-12-11T00:30:00Z|Brooklyn Nets|New Orleans Pelicans": {
+  "summary": "籃網近況回暖取得2連勝，主場迎戰近5戰4負且處於2連敗的鵜鶘。傷兵方面籃網續有M. Wagner缺陣，鵜鶘則有B. Mathurin等多名輪換球員出戰成疑。盤口開出籃網微讓1.5分，與模型預測淨勝2.4分相當接近，雙方實力接近未見明顯盤口漏洞。",
+  "risk": "兩隊實力與戰績均處下遊，臨場三分手風波動大，且鵜鶘受傷輪換球員之出戰狀態直接影響板凳深度。",
+  "src": [
+   {
+    "t": "sportsline.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWdZdlJ1YwtKvnfrRD-Ix74Tu05LyfMh9UThnjz7mdcCASk9Vi9wXzi-yydb8ANTBytxmxYQcaIb6aG2lDqVenVDzgJzFdg9M_2ftmY2sywGpbt-b4hRIp_CfxTPl4rjqk5zgPBBhhPvYb3Xt1BqqEuh9-8gztZA=="
+   },
+   {
+    "t": "joxfm.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOQ0nhY0OvfRgere4O5vop1iB_2u58LbGDNYSpjam0gyPI_hN3XCJNXXcTC1mEbmiF_0aP0JwSXJIde0IGfZTgkwlQsRwYubjqmJ3ABSCYRo0XfRNMQV0tk2UnxsrnT85AFG75Hs7-0S32pG5oeysYZz8jcsf9iE1355TkAhg3QH79S3xRDb0Ahl4u_JqOlcaxFnUP_6yo69Kb__WtRQ=="
+   },
+   {
+    "t": "kmjnow.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6OL6d3F6s3Yxu7t9-3CQ2I5URv5xw5LvyKRbGOV2jNg48Oh_2M_-LHNQ-A5mlaCW8lXWyw6xaz9_eAcocDXbkpfnXhRt5Guzwo_N73TXEIGymHi99mMPLXujT8v6rV26CnyWcvl1RY5ko7_bOFoS-LYKmkMv-JC0oHVUWWFv-jI7Njxk6fk22Z6uzfxED2HpKIqQTxZZ2qMLnMfiriyk="
+   },
+   {
+    "t": "docsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3CQHu23KWhoLRFIV-wEbRNPUMwOEgqqaRc6EMgVEed6hz6a4R4ZE9jhIgp0EEZu4Q9x6cILd_alfeUql9_FPNKwZkAxXBKUxH6Fk2p46mt8sybbI2BSGP9iwvw7WYv0OH59lEa24rFzYAsYIrtvfNFPQo4HEo_XYeYZ2W2YrRYVsUqEHEhUaRUD7HCIda99g0eBPhK5UG5yp-YGim8XVmUcactRnETrUDxNKGz6FbPB7A9iqT"
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.515,
+   0.485
+  ],
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-10 10:44 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "本場兩隊賠率接近均未達2.5冷門標準，鵜鶘近況低迷且多名輪換成疑，客勝值博率平平。",
+   "m": "勝負",
+   "o": 1.98,
+   "ev": -0.0326,
+   "ps": 0.4885
+  },
+  "ou": {
+   "line": 231.5,
+   "over": 0.505
+  },
+  "arena": {
+   "Claude": {
+    "p3": null,
+    "ml": [
+     0.56,
+     0.44
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "鵜鶘2連敗、3名球員出戰成疑、客場作戰，籃網狀態回升且主場優勢明顯",
+     "m": "勝負",
+     "o": 1.98,
+     "ev": -0.0326,
+     "ps": 0.4885
+    },
+    "ou": {
+     "line": 231.5,
+     "over": 0.46
+    },
+    "summary": "籃網近況回暖處於2連勝，鵜鶘則2連敗且客場作戰。鵜鶘有3名球員出戰成疑（Mathurin、Matkovic、Reese），籃網傷兵影響較小。盤口僅讓1.5分反映雙方實力接近，但籃網近6戰4勝、主場優勢及鵜鶘傷兵不確定性支持主隊，我估主勝機會率約56%，高於賠率隱含的53.7%。大小盤231.5分偏高，兩隊防守近況普通但進攻效率未見特別火熱，傾向小分。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.52,
+     0.48
+    ],
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "所列客勝賠率最高為2.08，未達2.5，故沒有符合題目所指的高賠冷門選項；以現有資料估計客勝機率亦不足以支持值博判斷。",
+     "m": "勝負",
+     "o": 1.98,
+     "ev": -0.0326,
+     "ps": 0.4885
+    },
+    "ou": {
+     "line": 231.5,
+     "over": 0.5
+    },
+    "summary": "籃網近況較佳（近6場4勝、正2連勝），鵜鶘近5場1勝4負並正2連敗；主場及近期表現令我略看好籃網，但未有首發資料，亦無法確認賽程密度或完整輪換。籃網 Moritz Wagner、Nolan Traore 缺陣；鵜鶘 Mathurin、Matkovic、J. Reese 出戰成疑，當中 Mathurin、Matkovic 的狀態與前述輪換球員缺陣資料不完全一致。我的主勝估計為52%，與盤口保本率相差不足3個百分點；總分盤在不同莊家見到230.5至231.5，缺乏足夠資料支持投注方向。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-10 10:44 HKT"
+ },
+ "nba|2026-12-11T00:30:00Z|Miami Heat|Cleveland Cavaliers": {
+  "summary": "熱火近期取得 4 勝 1 負且對賽 2 戰全勝，但核心 Giannis 與 Klay Thompson 均被列為出戰成疑；騎士近 5 場僅 1 勝，但主力內線 Mobley 傳出大概率復出（與 ESPN 傷兵名單顯示 Out 存在矛盾）。讓球盤僅開出熱火讓 1.5 分，反映雙方傷兵不確定性極高，盤口呈現膠著狀態。",
+  "risk": "ESPN 傷兵名單與最新賽前消息就 Mobley 是否出戰出現矛盾，且熱火主力 Giannis 臨場狀態未明，對攻防節奏影響極大。",
+  "src": [
+   {
+    "t": "cavaliersnation.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYnpw5tFWlRZzlGfI19XRa97Hr9o3cOMxiETxGEKq4ro8r6nypBjPlJjtP4iFGqQzGlJnCxIx64m5bRQ88I1AVq8kO1h0l4Zko-hzo_ut9ySHy2g6PJB4pYeP2h5w0hAggqnqTYYezb-BKAOqWnbYriR02zMQP9IPuTqKRY0slBM0h_SeAXmuj2SqzEvJtWufF8_djtYTjQBW0vWSL"
+   },
+   {
+    "t": "basketnews.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFagSiznLi7jzCVtJQ4QL68tuXZNXsdEhLwrBy2XG4vzCOG9Fuw-niqpPOBMXzAoLEQDCPnkg-1dTlvCWFsrEQijz3uBb-qaWnJa0Abz2Iouem01pSZxZ5aGGogIfzwNMSOzoHagxrSsDTSPotvkZPvVU_rtvMzx2jz7GQFMm8v-32AOTU6W7JQY8mkrsdy9o9Ik9TYmlJuc109nWlV81wFt1YrVLXnjw8="
+   },
+   {
+    "t": "nba.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDm0LK2zYkLXQhadcQ5yRmvglQLTlgGDKgL7RH6q0NyQHWoY8R3k764YfzyJBQH1v530DYmVk2s2oOcAa27WzhicerJ8MY8WxnsTnHgtM5WQ2mJd64k2MlzTgKPYGb0gQsHwX_hz5YkxBCRfwq27cecUPR0eXimVkCeu2RJvpwUsEh4byuOAA="
+   },
+   {
+    "t": "og.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSgzP5Pz6MPAT6M5NUCvZRGB_mfSgrrOOc-qmW5z408Fs_oHmMAwzqVK7YLKK7JCsorMf7_w__hCQNOBFb_EHljG7tyCGJBGtQTVLiUQwOTAzuZsTn24ZFx1tEG5H12xAa-wjkRgeQ1jujBe695EMi"
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.525,
+   0.475
+  ],
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-10 10:47 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "騎士賠率 2.05 並非深度冷門，若 Mobley 確定復出而熱火 Giannis 缺陣則具備偷襲條件，但在近況 1 勝 4 負且客戰劣勢下值博率未算突出。",
+   "m": "勝負",
+   "o": 2.05,
+   "ev": -0.0296,
+   "ps": 0.4734
+  },
+  "ou": {
+   "line": 235.5,
+   "over": 0.528
+  },
+  "arena": {
+   "Claude": {
+    "p3": null,
+    "ml": [
+     0.52,
+     0.48
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "騎士 2.05 賠率隱含 48.8% 勝率，但 Mobley 復出、熱火兩主力成疑，實際勝算接近 48%，盤口略為低估",
+     "m": "勝負",
+     "o": 2.05,
+     "ev": -0.0296,
+     "ps": 0.4734
+    },
+    "ou": {
+     "line": 235.5,
+     "over": 0.49
+    },
+    "summary": "騎士 Mobley 大機會復出補強內線，但近 5 場僅 1 勝狀態低迷；熱火 Giannis 同 Klay 出戰成疑削弱火力。熱火今季 2:0 領先對賽但讓 1.5 球偏重，騎士客場反彈能力存疑。賠率隱含熱火 54% 勝率，但考慮 Giannis 傷患風險及騎士內線回歸，實際接近五五波。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.54,
+     0.46
+    ],
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "客勝賠率2.05，低於題目所指2.5或以上的冷門範圍；Mobley能否上陣存在資料矛盾，現有資訊不足以判定騎士勝出有明確值博空間。",
+     "m": "勝負",
+     "o": 2.05,
+     "ev": -0.0296,
+     "ps": 0.4734
+    },
+    "ou": {
+     "line": 235.5,
+     "over": 0.49
+    },
+    "summary": "熱火近5場4勝1負、今季對賽2戰全勝；騎士近5場1勝4負，但 Mobley 狀態資料互相矛盾：ESPN 傷兵名單列為缺陣，另一則消息稱大概率復出，因此不宜把復出視為確定。Giannis 與 Klay 均被列為出戰成疑，而預計首發尚未正式確認；綜合後估熱火勝率54%，與盤口去水後約53%相差不足3個百分點。235.5總分估大分49%，現有資料不足以支持明確大小分或讓球優勢。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-10 10:47 HKT"
  }
 }
