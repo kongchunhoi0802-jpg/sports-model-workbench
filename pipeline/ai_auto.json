@@ -3591,225 +3591,6 @@
   "arena_asof": "2026-12-11 01:33 HKT",
   "arr": 1
  },
- "football|2026-12-10T20:00:00Z|Leicester|Sheffield Weds": {
-  "summary": "李斯特城足總盃輪換後主力回歸，近5場取得3勝且剛大勝5:0，雖有溫克斯停賽及史摩邦傷缺，但整體戰力完整。錫菲星期三防線受傷潮困擾（洛維、占士等缺陣）且聯賽遭逢兩連敗，客場防守壓力巨大，盤口開出主讓半/一屬合理反映實力差距。",
-  "risk": "李斯特城中場核心溫克斯停賽可能削弱中場控制力，且融合模型預期客隊有一定入球能力。",
-  "src": [
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDj3VOMJjAS1rZSkBZonVtvo8-bu4rB3VKSFuPqAI98XKF7APQlQCzVL7QYqViM4iSwT8pNMmaypdQ9dtg4XAlc3k2JbHQa0Yd-26r6WNe9Z6LnLBanCzSq1xljReGe3V17IsyqGuX7OSOyjd1-szXcOK0t3a2YGm5yEP43y_qo7FkbITKy4X9bnICUXXT1Ges5D2wkDoWPBGHdyy3Y3BnujKVyJbrKP-1OFkgkY-TJUrGoXNtf6HRA-_eAA=="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAEwf3oeVu0YH0WoGUSUwmEzZC3CG3TdJr_8BBFj12UAv92AlFWwcLX82DU_5Qp2F3-HxeD4Ysx3KMgj6qVFRRPgz2KmFlcUAKhYfSHKj1TXJNzWR8rcoCrEPXbINedwN-w2LqHxaqUh-9XlOY9EGMkk1jRAAIBA6KoZmG_L038Yogbv_pMQuCWoINgxG55Xawsslbm2IvQTwQWNXv856FeP0xTz-yR0qgki3oUAvwVWPxsw=="
-   },
-   {
-    "t": "fa-cupfinals.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJlbLiCBY60abLgUkmW_lqOwvV4lpPy5SgTzaEi8d8JAjXg7ZaoUnt5-Fcu7gMa4ebqoSNd5UFJsCXILz0sX2caTn9t4je0HPyT37py_99rpkn_XN6ztwk4GzZzJVLBVK2FsTI8ACHwkm9LV1FaSULPLmFiiuOEHTzqlq9W6Znr1LYGx3Tik1EUNDj7d4W1ukXPA4Crmk7kh2BDQ=="
-   },
-   {
-    "t": "lastwordonsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMvjbFA0HrGT3xpDLZDWXlgpr-Af2kzXV-0Bi9B6ME3fzmwrls0kgt950vj0Xz5oby_FFFyw6VgtyWdkXZ9Diln26l4rsWvmjTdQ60m6FI5XKANANIhCkvwoiQ0AaUPZo8roXu2mjoum5_9JB-uFRrXXSHOYzGcMzCMSjBNXUx2gOYpSfzSwije4ZHlDLxHw=="
-   }
-  ],
-  "p3": [
-   0.58,
-   0.22,
-   0.2
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "conf": "低",
-    "o": 1.606
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-11 01:37 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "錫菲星期三聯賽近況兩連敗，後防受傷患打擊嚴重，面對近況回勇的李城難以偷雞。",
-   "m": "勝負",
-   "o": 4.7,
-   "ev": -0.0983,
-   "ps": 0.1918
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.64
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-10 15:39 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "主勝",
-     "conf": "低"
-    }
-   ],
-   "p3": [
-    0.575,
-    0.235,
-    0.19
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.64
-   }
-  },
-  "first": {
-   "asof": "2026-12-10 15:39 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "主勝",
-     "conf": "低"
-    }
-   ],
-   "p3": [
-    0.575,
-    0.235,
-    0.19
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.64
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.61,
-     0.23,
-     0.16
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 4.6
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "值博",
-     "why": "李城有Winks停賽及多名傷缺，錫周三換帥後作客或先求穩，4.6倍和局略高於約21.7%的保本點。",
-     "m": "勝負",
-     "o": 4.6,
-     "ev": 0.0287,
-     "ps": 0.2236
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.66
-    },
-    "summary": "李城有 Luke Thomas、Smallbone、Stolarczyk 傷缺，Winks 停賽，但 Okoli 預計回歸、Riis 在前線，足總盃大輪換後主力復出；錫周三則有 Bernard、Reece James、Max Lowe 等傷兵，11月改由 Challinor 執教，聯賽近兩連敗。近況上李城 3勝1和1負兼盃賽5:0大勝，主場優勢明顯，但短賠1.606的保本點約62.3%，我哋獨立估主勝61%，未算超值。和局4.6的保本點約21.7%，考慮李城自身中場及防線有人缺陣、首發僅屬預計，和局估23%略高，故小注傾向和。大小盤有2.5及3.5兩個線，以2.5為主；大分1.5要求66.7%，我哋估66%，接近但不放入lean；客勝及錫周三+0.5未見足夠爆冷理據。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.57,
-     0.24,
-     0.19
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 4.6
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "估計客勝機會率約 19%，低於 4.7 賠率所需的約 21.3%；客軍近期聯賽兩連敗，現有資料亦未顯示足以抵銷此劣勢的利好。",
-     "m": "勝負",
-     "o": 4.7,
-     "ev": -0.0983,
-     "ps": 0.1918
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.62
-    },
-    "summary": "傷停方面，李斯特城有 Luke Thomas、Smallbone、Stolarczyk 缺陣及 Winks 停賽；錫菲星期三亦有 Bernard、Reece James、Max Lowe 等傷兵。李城近 5 場 3 勝 1 和 1 負，並剛以 5:0 大勝；客軍同期 2 勝 1 和 2 負且聯賽兩連敗，預計李城主力回歸，但目前提供的是預計首發，並非已公布名單，故不能核實主力缺席情況。我的主勝估值 57% 低於 1.606 賠率的 62.3% 保本率逾 3 個百分點；客勝估值亦低於其保本率，惟和局估值 24% 高於 4.6 賠率的 21.7%，因此只列和局 lean。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.54,
-     0.27,
-     0.19
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 4.6
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "李城有停賽同多名傷缺，客勝未算完全沒機會，但錫菲星期三自身傷兵多且聯賽兩連敗，未見明顯被低估。",
-     "m": "勝負",
-     "o": 4.7,
-     "ev": -0.0983,
-     "ps": 0.1918
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.58
-    },
-    "summary": "李斯特城近五場3勝1和1負，並剛於盃賽5:0，Okoli預計回歸搭檔射手Riis，足總盃輪換後主力回歸；但Winks停賽，另有Luke Thomas、Smallbone、Stolarczyk傷缺。錫菲星期三11月改由Challinor執教，近況2勝1和2負且聯賽兩連敗，Bernard、Reece James、Max Lowe等多名球員缺陣，預計Liongola、Keillor-Dunn先發。主勝1.61隱含約62%，我獨立估主勝只約54%，因雙方中後場都有重要缺口，優勢未如最短盤咁極端，和局空間較大。",
-    "ind": 1
-   },
-   "Qwen Max": {
-    "p3": [
-     0.61,
-     0.23,
-     0.16
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.5
-     }
-    ],
-    "dog": {
-     "s": "小",
-     "view": "值博",
-     "why": "估計李城可控制比賽但客隊攻力有限，總入球未必超過2.5，而小2.5賠率約2.5的保本約40%，我估約44%。"
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.56
-    },
-    "summary": "李斯特城主場近況較佳，足總盃輪換後主力回歸，而錫菲星期三傷兵較多且聯賽兩連敗，因此我估主勝約61%。此數較 Betfair 交易所主勝隱含約56%高約5個百分點，主要因為客隊近況及傷兵壓力被計入。大小盤有2.5與3.5線不一致，在缺乏射正及埋門效率數據下，我只保守估大2.5約56%，並略偏小2.5。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-11 01:37 HKT"
- },
  "nba|2026-12-11T03:00:00Z|Golden State Warriors|Denver Nuggets": {
   "summary": "勇士多名主力包括 Butler、Porziņģis 及 Moody 缺陣，但 Curry 復出即轟 47 分展現強大火力；金塊陣容相對完整，Jokić 近期亦交出 30 分「大三元」，客隊在輪換深度稍佔優。模型預測總分 225.7 分顯著低於莊家開出的 232.5 分盤口，數據上傾向小分。",
   "risk": "Curry 與 Jokić 個人進攻狀態極佳，若勇士外線手風順暢或金塊進攻效率超水準，容易打穿大分。",
@@ -3966,5 +3747,218 @@
   },
   "arena_asof": "2026-12-11 01:50 HKT",
   "arr": 1
+ },
+ "football|2026-12-10T20:00:00Z|Leicester|Sheffield Weds": {
+  "summary": "李城上仗聯賽 0-3 不敵劍橋聯，陣中 Luke Thomas 及 Burns 缺陣，防線存有隱憂但主力在輪換後預計回歸；謝週三近期吞下兩連敗且有 Barry、Valery、Lowe 傷缺。雖然本地預期入球客隊略高（主 1.27 對 客 1.34），但盤口依然大幅看好李城主場讓半球至半一，兩隊近況皆有波動。",
+  "risk": "兩隊近期防守皆不穩且剛遭逢敗績，臨場埋門效率及防守失誤將成勝負關鍵變數。",
+  "src": [
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDTMIkTUUea_0lPAVKLesi_9bfXeYNi-wqKQCN7_f2DelNA1jFO86cSd5S7snP8uiW_-ycuS0r2tNU2NFmLOiYUMxfUltDK4R7hu554NPwizQ6wWSF8UxVb1CH10w5d7CRTDE3fHVPcD3cg3XxIyNywbfyFbo-mAdaFh937w5csNZRa1ui-5PsuRNahIvU8tE="
+   },
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDTMIkTUUea_0lPAVKLesi_9bfXeYNi-wqKQCN7_f2DelNA1jFO86cSd5S7snP8uiW_-ycuS0r2tNU2NFmLOiYUMxfUltDK4R7hu554NPwizQ6wWSF8UxVb1CH10w5d7CRTDE3fHVPcD3cg3XxIyNywbfyFbo-mAdaFh937w5csNZRa1ui-5PsuRNahIvU8tE="
+   },
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCUYlfc8tbbOHhlh1VWxMWa0oo2j2DEJGAN36GgUNHPH8rj5jpL9okYctAcpc0wVSf1efa4Lb_gNMtYHpvofLBF6on-c4xErPZ4dP2xdFjt_n59gwOVT7TWu9ZLOxrjKodINoZ2vyZvoYQ4e2XMr-OrMZCbI96R4tzdiMTz0ilX5eZJGkX4p2XYSwtmXAk"
+   },
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoYovG0_Of7D8PuFzTCuK4RR7yhG9k-ZwM95gHUWDY7-K9NtUZU0i6-5vMiuVsjmqCby35zdLJZ_rBdH8ew24reAB1iT9_m2U1QBjIgcytFL8-5c0j5vjDMi7egGMNYylU0em46I_K0X44TttHL8GnmBhTFipUCMb-Dcwml0Li3GiTDCwtLeBNZbhOFoRD"
+   }
+  ],
+  "p3": [
+   0.555,
+   0.235,
+   0.21
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-11 02:44 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "謝週三預期入球達 1.34 且賠率高達 4.7 具吸引力，惟作客兩連敗兼後防多員缺陣，取勝把握度偏低。",
+   "m": "勝負",
+   "o": 4.7,
+   "ev": -0.0983,
+   "ps": 0.1918
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.64
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-11 01:37 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "低",
+     "o": 1.606
+    }
+   ],
+   "p3": [
+    0.58,
+    0.22,
+    0.2
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.64
+   }
+  },
+  "first": {
+   "asof": "2026-12-10 15:39 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "低"
+    }
+   ],
+   "p3": [
+    0.575,
+    0.235,
+    0.19
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.64
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.61,
+     0.23,
+     0.16
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.6
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "李城有Winks停賽及多名傷缺，錫周三換帥後作客或先求穩，4.6倍和局略高於約21.7%的保本點。",
+     "m": "勝負",
+     "o": 4.6,
+     "ev": 0.0287,
+     "ps": 0.2236
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.66
+    },
+    "summary": "李城有 Luke Thomas、Smallbone、Stolarczyk 傷缺，Winks 停賽，但 Okoli 預計回歸、Riis 在前線，足總盃大輪換後主力復出；錫周三則有 Bernard、Reece James、Max Lowe 等傷兵，11月改由 Challinor 執教，聯賽近兩連敗。近況上李城 3勝1和1負兼盃賽5:0大勝，主場優勢明顯，但短賠1.606的保本點約62.3%，我哋獨立估主勝61%，未算超值。和局4.6的保本點約21.7%，考慮李城自身中場及防線有人缺陣、首發僅屬預計，和局估23%略高，故小注傾向和。大小盤有2.5及3.5兩個線，以2.5為主；大分1.5要求66.7%，我哋估66%，接近但不放入lean；客勝及錫周三+0.5未見足夠爆冷理據。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.57,
+     0.24,
+     0.19
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.6
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "估計客勝機會率約 19%，低於 4.7 賠率所需的約 21.3%；客軍近期聯賽兩連敗，現有資料亦未顯示足以抵銷此劣勢的利好。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.0983,
+     "ps": 0.1918
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.62
+    },
+    "summary": "傷停方面，李斯特城有 Luke Thomas、Smallbone、Stolarczyk 缺陣及 Winks 停賽；錫菲星期三亦有 Bernard、Reece James、Max Lowe 等傷兵。李城近 5 場 3 勝 1 和 1 負，並剛以 5:0 大勝；客軍同期 2 勝 1 和 2 負且聯賽兩連敗，預計李城主力回歸，但目前提供的是預計首發，並非已公布名單，故不能核實主力缺席情況。我的主勝估值 57% 低於 1.606 賠率的 62.3% 保本率逾 3 個百分點；客勝估值亦低於其保本率，惟和局估值 24% 高於 4.6 賠率的 21.7%，因此只列和局 lean。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.54,
+     0.27,
+     0.19
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.6
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "李城有停賽同多名傷缺，客勝未算完全沒機會，但錫菲星期三自身傷兵多且聯賽兩連敗，未見明顯被低估。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.0983,
+     "ps": 0.1918
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    },
+    "summary": "李斯特城近五場3勝1和1負，並剛於盃賽5:0，Okoli預計回歸搭檔射手Riis，足總盃輪換後主力回歸；但Winks停賽，另有Luke Thomas、Smallbone、Stolarczyk傷缺。錫菲星期三11月改由Challinor執教，近況2勝1和2負且聯賽兩連敗，Bernard、Reece James、Max Lowe等多名球員缺陣，預計Liongola、Keillor-Dunn先發。主勝1.61隱含約62%，我獨立估主勝只約54%，因雙方中後場都有重要缺口，優勢未如最短盤咁極端，和局空間較大。",
+    "ind": 1
+   },
+   "Qwen Max": {
+    "p3": [
+     0.61,
+     0.23,
+     0.16
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.5
+     }
+    ],
+    "dog": {
+     "s": "小",
+     "view": "值博",
+     "why": "估計李城可控制比賽但客隊攻力有限，總入球未必超過2.5，而小2.5賠率約2.5的保本約40%，我估約44%。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "summary": "李斯特城主場近況較佳，足總盃輪換後主力回歸，而錫菲星期三傷兵較多且聯賽兩連敗，因此我估主勝約61%。此數較 Betfair 交易所主勝隱含約56%高約5個百分點，主要因為客隊近況及傷兵壓力被計入。大小盤有2.5與3.5線不一致，在缺乏射正及埋門效率數據下，我只保守估大2.5約56%，並略偏小2.5。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 01:37 HKT"
  }
 }
