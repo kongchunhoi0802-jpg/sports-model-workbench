@@ -276,11 +276,22 @@ if prov and prov[0]=='RELAY_ANY':
             cache[k+'|old']=v;cache.pop(k);print('擂台補做',k)
 if prov:
     HN=max(H,float(os.environ.get('AI_HOURS_NBA',22)))  # NBA 多數喺香港早上開波，提早分析
-    for sp,m in sorted([(sp,m) for sp in('football','nba') for m in M[sp]],key=lambda x:(x[0]!='nba',x[1]['utc'])):
+    # 今日精選（未來 24 小時、勝率 50%+ 嘅主推按期望值排頭 10 場）一定分析，唔受篩選限制，並且優先做
+    def _pev(r): return max(r.get('ev') if r.get('ev') is not None else -9,r.get('evb') if r.get('evb') is not None else -9)
+    PKS=[]
+    for sp in('football','nba'):
+        for m in M[sp]:
+            hrs=(ts(m)-now).total_seconds()/3600
+            if not(0<hrs<=24): continue
+            c=[_pev(r) for r in m['mkts'] if r.get('o') and r.get('pb') in('Blend','Blend-Plus','Auto') and r.get('ev') is not None and (r.get('ps') or 0)>=.5]
+            if c: PKS.append((max(c),key(sp,m)))
+    PKS={k for _,k in sorted(PKS,reverse=True)[:int(os.environ.get('AI_PICKS',10))]};print('今日精選必分析',len(PKS))
+    for sp,m in sorted([(sp,m) for sp in('football','nba') for m in M[sp]],key=lambda x:(key(*x) not in PKS,x[0]!='nba',x[1]['utc'])):
         if True:
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
-            if k in cache or not (0<hrs<=(HN if sp=='nba' else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
-            if sp=='football' and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
+            pk_=k in PKS
+            if k in cache or not (0<hrs<=(24 if pk_ else HN if sp=='nba' else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
+            if sp=='football' and not pk_ and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             try:
                 raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;print('AI ok',k)
                 if k+'|old' in cache:
