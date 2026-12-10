@@ -35,7 +35,7 @@ function barHTML(p,sport){
   const cls=sport==='nba'?['h','a']:['h','d','a'];
   return '<div class="bar">'+p.map((x,i)=>`<div class="${cls[i]}${x===mx?' pick':''}" style="width:${x*100}%">${x>=0.12?Math.round(x*100):''}</div>`).join('')+'</div>';
 }
-const TAB2=new Set(['rec','board','review','backtest','lab','about']);
+const TAB2=new Set(['rec','board','review','backtest','lab','about','ai','live']);const DT=new Set(['board','review','backtest','lab']);
 function setTab(t){
   const t2=$('#tabs2'),mb=$('#tabs button[data-tab="more"]');
   if(t==='more'){const o=t2.hidden;t2.hidden=!o;mb.setAttribute('aria-expanded',o);return;}
@@ -43,6 +43,7 @@ function setTab(t){
   S.tab=t;
   $$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===t||(b.dataset.tab==='more'&&TAB2.has(t))));
   $$('.panel').forEach(p=>p.classList.toggle('on',p.id==='tab-'+t));
+  $$('.dnav button').forEach(b=>b.classList.toggle('on',b.dataset.dt===t));$$('#tabs2 button').forEach(b=>b.classList.toggle('on',b.dataset.tab===t||(b.dataset.tab==='backtest'&&DT.has(t))));
   if(t==='review')renderReview();
   if(t==='backtest')renderBacktest();
   if(t==='log')renderLog();
@@ -327,7 +328,7 @@ async function renderLog(reload=true){
    <div class="card"><div class="k">回報率</div><div class="v ${profit>=0?'pos':'neg'}">${staked?(profit/staked*100).toFixed(1)+'%':'-'}</div><div class="s">已結算注額 ${staked.toFixed(0)}</div></div>
    <div class="card"><div class="k">命中率</div><div class="v">${settled.length?fmtP(wins/settled.length):'-'}</div><div class="s">${wins} / ${settled.length}</div></div>
    <div class="card"><div class="k">按日命中</div><div class="v">${dDone.length?fmtP(dWin/dDone.length):'-'}</div><div class="s">賺 ${dWin} 日 / 蝕 ${dLose} 日${dDone.length-dWin-dLose?' / 打和 '+(dDone.length-dWin-dLose)+' 日':''}${(()=>{const f=(((DATA||{}).markets||{}).backtest||{}).filters;const q=f&&f.find(x=>x.dn);return q?`<br>回測（足球勝負）：${fmtP(q.dwin/q.dn)}（${q.dn} 日）`:'';})()}</div></div>
-   <div class="card"><div class="k">待定</div><div class="v">${pend.length}</div><div class="s">注額 ${pend.reduce((a,b)=>a+b.stake,0).toFixed(0)}</div></div>`;
+   <div class="card"><div class="k">待定</div><div class="v">${pend.length}</div><div class="s">注額 ${pend.reduce((a,b)=>a+b.stake,0).toFixed(0)}</div></div>`;renderMyRev();
   const chron=bets.filter(b=>b.status!=='待定').slice().sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);let cum=0;
   drawChart('log',$('#log-chart'),{type:'line',data:{labels:chron.map(b=>b.date.slice(5)),datasets:[{label:'累計盈虧',data:chron.map(b=>+(cum+=pnl(b)).toFixed(2)),borderColor:'#3ecf8e',backgroundColor:'#3ecf8e22',fill:true,stepped:true,pointRadius:2}]},options:chartOpts({})});
   const gD={};bets.forEach(b=>{(gD[b.date]=gD[b.date]||[]).push(b);});
@@ -935,26 +936,39 @@ function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Ob
     else if(L.some(l=>(l.m===r.m&&l.s===r.s)||(hv(l.m)&&hv(r.m)&&sd(l.s||'')===sd(r.s)&&sd(r.s).length===1)))k='y';
     else if(L.some(l=>l.m===r.m||(hv(l.m)&&hv(r.m))))k='n';else k='c';
     if(k==='y')y++;else if(k==='n')n++;else c++;W.push([nm,k,p]);});return {y,n,c,t:E.length,W};}
+function aiShort(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析</div>';const k=v.y+v.n;
+  if(!k)return '<div class="pk-ai mut">AI：冇獨立意見</div>';const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut';return `<div class="pk-ai"><b class="${c}">AI ${v.y}/${k} 同意</b></div>`;}
+function pkWhy1(x){const t=pkWhy(x),i=t.indexOf('。');return i>0?t.slice(0,i+1):t;}
 function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（開波前 12 小時內先會分析）</div>';
   const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}
 function pkAiSum(){const P=(DATA.track||{}).pkai;if(!P)return '';const f=(l,x)=>x&&x.n?`${l} ${x.n} 注，命中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:`${l} 未有結果`;
   return `<p class="small mut pk-aisum">精選按 AI 意見分組至今：${f('AI 同意',P.yes)}；${f('AI 唔同意／一半半',P.no)}；${f('未分析',P.none)}。${P.decision==='ai_helps'?'AI 同意嗰組明顯好啲，可以優先揀。':P.decision==='ai_no_help'?'AI 同意嗰組冇明顯好啲，唔使理 AI 意見。':'每組要夠 100 注先知 AI 有冇幫到手，未夠之前只作參考。'}</p>`;}
-function reviewHTML(){const R=((DATA.track||{}).reviews||[]);if(!R.length)return '';
+let REVS=null,REVp=null;
+function loadRevs(){if(!REVp)REVp=(async()=>{try{const r=await fetch(DBASE+'reviews.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;REVS=await r.json();}catch(e){try{const r=await fetch('reviews.json');REVS=r.ok?await r.json():[];}catch(e2){REVS=[];}}return REVS;})();return REVp;}
+function revPickStr(v,p){const m={home:v.home,away:v.away,sport:v.sp};return p.m+' '+recLabel(m,p).replace(zh(v.home),v.home).replace(zh(v.away),v.away);}
+function myReviews(){if(!REVS||!REVS.length)return [];const legs=[];
+  BETS.forEach(b=>{if(b.status==='待定')return;let L=[];if(b.kind==='parlay'){try{L=JSON.parse(b.legs||'[]');}catch(e){}}else L=[{match:b.match,pick:b.pick}];L.forEach(l=>legs.push(l));});
+  const norm=t=>String(t||'').replace(/\s+/g,' ').trim().toLowerCase();
+  const out=[];REVS.forEach(v=>{const mk=norm(v.home+' vs '+v.away);const mine=legs.filter(l=>norm(l.match)===mk);if(!mine.length)return;
+    const want=new Set(mine.map(l=>norm(l.pick)));const ps=v.picks.filter(p=>want.has(norm(revPickStr(v,p))));
+    out.push({v,picks:ps,unk:ps.length?[]:mine.map(l=>l.pick)});});return out;}
+function reviewHTML(list){if(!list||!list.length)return '';
   const TC={'運氣':'rv-luck','模型估錯':'rv-bad','正常波動':'rv-mid','中得穩陣':'rv-ok','中得有啲運氣':'rv-ok','中咗':'rv-ok'};
-  const L=R.flatMap(v=>v.picks.filter(p=>p.pnl<0)),cnt=t=>L.filter(p=>p.tag===t).length;
-  const top=L.length?`<p class="small">最近 7 日輸咗嘅推介 ${L.length} 注：運氣 ${cnt('運氣')}、正常波動 ${cnt('正常波動')}、模型估錯 ${cnt('模型估錯')}。「模型估錯」多先要擔心；運氣同正常波動長遠會平均返。</p>`:'';
+  const L=list.flatMap(x=>x.picks.filter(p=>p.pnl<0)),cnt=t=>L.filter(p=>p.tag===t).length;
+  const top=L.length?`<p class="small">你最近輸咗 ${L.length} 注：運氣 ${cnt('運氣')}、正常波動 ${cnt('正常波動')}、模型估錯 ${cnt('模型估錯')}。「模型估錯」多先要擔心；運氣同正常波動長遠會平均返。</p>`:'';
   const nba=v=>v.sp==='nba',S=(v,k)=>`${esc(v.st.h[k]??'—')} : ${esc(v.st.a[k]??'—')}`;
-  const rows=R.map(v=>{const m={home:v.home,away:v.away,sport:v.sp};
+  const rows=list.map(({v,picks,unk})=>{const m={home:v.home,away:v.away,sport:v.sp};
     const st=nba(v)?[['命中率 %','fieldGoalPct'],['三分 %','threePointFieldGoalPct'],['籃板','totalRebounds'],['失誤','turnovers']]:[['射門','totalShots'],['射正','shotsOnTarget'],['角球','wonCorners'],['控球 %','possessionPct'],['撲救','saves']];
-    const ps=v.picks.map(p=>`<div class="rv-p"><span class="rv-r ${p.pnl>0?'pos':p.pnl<0?'neg':'mut'}">${p.pnl>0?'贏':p.pnl<0?'輸':'走盤'}</span><b>${esc(p.m)} ${esc(recLabel(m,p))} @${(+p.o).toFixed(2)}</b><span class="small mut">模型 ${Math.round(p.ps*100)}%</span><span class="rv-t ${TC[p.tag]||'rv-mid'}">${esc(p.tag)}</span><p class="small">${esc(p.why)}</p></div>`).join('');
+    const ps=picks.map(p=>`<div class="rv-p"><span class="rv-r ${p.pnl>0?'pos':p.pnl<0?'neg':'mut'}">${p.pnl>0?'贏':p.pnl<0?'輸':'走盤'}</span><b>${esc(p.m)} ${esc(recLabel(m,p))}</b><span class="small mut">模型 ${Math.round(p.ps*100)}%</span><span class="rv-t ${TC[p.tag]||'rv-mid'}">${esc(p.tag)}</span><p class="small">${esc(p.why)}</p></div>`).join('')+(unk.length?`<p class="small mut">你買咗：${unk.map(esc).join('、')}（呢個盤口冇自動檢討，可以參考下面嘅技術統計）</p>`:'');
     const gl=(v.ev||[]).length?`<p class="small mut">${v.ev.map(e=>esc(e[0]+' '+(e[1].includes('Red')?'紅牌':'入球')+'：'+e[2])).join('<br>')}</p>`:'';
-    const ai=v.ai?`<div class="rv-ai"><b>AI 檢討：</b>${esc(v.ai.why)}${v.ai.lesson?`<br><span class="mut">下次留意：${esc(v.ai.lesson)}</span>`:''}</div>`:'';
-    const lost=v.picks.some(p=>p.pnl<0);
-    return `<details class="rv${lost?' lost':''}"${lost&&+hk(v.utc)>Date.now()-36*3600e3?' open':''}><summary><b>${esc(zh(v.home))} ${v.res[0]} : ${v.res[1]} ${esc(zh(v.away))}</b><span class="small mut">${pkTime({utc:v.utc})}　${nba(v)?'NBA':esc(v.lg)}　${v.picks.filter(p=>p.pnl>0).length} 贏 ${v.picks.filter(p=>p.pnl<0).length} 輸</span></summary>${ps}
+    const ai=v.ai?`<div class="rv-ai"><b>AI 檢討（模型推介）：</b>${esc(v.ai.why)}${v.ai.lesson?`<br><span class="mut">下次留意：${esc(v.ai.lesson)}</span>`:''}</div>`:'';
+    const lost=picks.some(p=>p.pnl<0);
+    return `<details class="rv${lost?' lost':''}"><summary><b>${esc(zh(v.home))} ${v.res[0]} : ${v.res[1]} ${esc(zh(v.away))}</b><span class="small mut">${pkTime({utc:v.utc})}　${nba(v)?'NBA':esc(v.lg)}　${picks.filter(p=>p.pnl>0).length} 贏 ${picks.filter(p=>p.pnl<0).length} 輸</span></summary>${ps}
       <table class="mini rv-st"><thead><tr><th></th><th>${esc(zh(v.home))} : ${esc(zh(v.away))}</th></tr></thead><tbody>${st.filter(([,k])=>v.st.h[k]!=null).map(([n,k])=>`<tr><td>${n}</td><td class="mono">${S(v,k)}</td></tr>`).join('')}</tbody></table>${gl}${ai}</details>`;}).join('');
-  return `<details class="pk-safe fold rv-box"${L.length?' open':''}><summary><h3>最近推介賽後檢討　${R.length} 場</h3></summary><p class="small mut">完場後自動用 ESPN 技術統計分析推介點解贏／輸：射正多但入唔到、手風、紅牌等算「運氣」；表現同預期相反就算「模型估錯」。</p>${top}${rows}</details>`;}
+  return `<details class="pk-safe fold rv-box" open><summary><h3>賽後檢討（你買過嘅）　${list.length} 場</h3></summary><p class="small mut">只檢討你記錄咗、已經完場嘅注（包括串關每一關），用 ESPN 技術統計睇點解贏／輸。保留最近 7 日。</p>${top}${rows}</details>`;}
+async function renderMyRev(){const el=$('#log-review');if(!el)return;await loadRevs();el.innerHTML=reviewHTML(myReviews());}
 function pkParl(L){const G=L.filter(x=>x.main.ev>0&&x.main.ps>=0.5).map(x=>({m:x.m,r:x.main}));const C=[];
   if(G.length>=2)C.push(['精選 2 串 1','今日精選頭兩注（期望值正數、勝率 50% 以上）。',G.slice(0,2)]);
   if(G.length>=3)C.push(['精選 3 串 1','今日精選頭三注。',G.slice(0,3)]);
@@ -973,7 +987,7 @@ function pkFold(h){if(!h)return '';const n=(h.match(/class="ps-row"/g)||[]).leng
   h=h.replace('<div class="pk-safe"><h3>','<details class="pk-safe fold"><summary><h3>').replace('</h3>',`${n?'　'+n+' 場':'　冇'}</h3></summary>`);
   const k=h.lastIndexOf('</div>');return h.slice(0,k)+'</details>'+h.slice(k+6);}
 function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];const L=pkBuild();window._PK=L;
-  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`+reviewHTML()+pkFold(pkSafeHTML())+pkFold(pkDogHTML());$$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));return;}
+  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`+pkFold(pkSafeHTML())+pkFold(pkDogHTML());$$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));return;}
   const tot=L.reduce((a,x)=>a+x.stake,0),pos=L.filter(x=>x.main.ev>0).length;
   const rank=L.map((x,i)=>`<span>#${i+1} ${x.main.m==='大小'?esc(zh(x.m.home))+' ':''}${esc(pkLab(x.m,x.main))}</span>`).join('<i>›</i>');
   const buy=L.filter(x=>x.stake>0);
@@ -983,15 +997,13 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];const 
     <header><span class="pk-n">#${i+1}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>
     <div class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</div>
     <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span>${isDog(r)?'<span class="tg d">冷門值博</span>':''}</div>
-    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b><small class="${r.ev>0?'pos':'neg'}">EV ${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%</small></div></div>
-    <p class="pk-why">${esc(pkWhy(x))}</p>
-    ${moveHTML(r)}
-    ${aiVoteHTML(m,r)}
-    ${r.ev>0?pkActs(m,r,x.stake):''}
-    <dl><dt>比分</dt><dd>${pkScoreTxt(m)}</dd>${alt?`<dt class="b">次選</dt><dd>${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</dd>`:''}${avoid?`<dt class="r">避開</dt><dd>${esc(pkLab(m,avoid))}${avoid.o>=2.5?' 高賠':''}</dd>`:''}</dl>
+    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率 / 勝率</small><b class="mono">${r.o.toFixed(2)}</b><small class="amber">${fmtP(r.ps)}</small></div></div>
+    <p class="pk-why">${esc(pkWhy1(x))}</p>
+    ${aiShort(m,r)}
+    <div class="pk-more">撳入睇詳情、AI 意見同記錄 ›</div>
   </article>`;}).join('')}</div>${pkAiSum()}
   
-  ${pkParl(L)}${reviewHTML()}<h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkFold(pkSafeHTML())}${pkFold(pkNearHTML(L))}`;
+  ${pkParl(L)}<h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkFold(pkSafeHTML())}${pkFold(pkNearHTML(L))}`;
   $$('#pk-body .pk').forEach(c=>{const f=()=>pkDetail(L[+c.dataset.i],+c.dataset.i);c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))f();});});
   $$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkParlBind();}
 function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
@@ -1025,7 +1037,7 @@ async function init(){
     const ago=mi<1?'啱啱':mi<60?mi+' 分鐘前':Math.floor(mi/60)+' 小時 '+(mi%60)+' 分鐘前';e.className='stamp'+(mi>45?' old':'');
     e.textContent=`上次更新：${hkDate(t).slice(5).replace('-','月')}日 ${hkTime(t)}（${ago}）${live?'　每 15 分鐘自動更新':''}${mi>45?'　更新遲咗，可能 GitHub 排隊緊':''}`;};
   stamp();clearInterval(window._stT);window._stT=setInterval(stamp,60000);
-  $$('#tabs button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
+  $$('#tabs button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));$$('.dnav button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.dt)));
   $$('#rec-seg button').forEach(b=>b.addEventListener('click',()=>{RS.sport=b.dataset.sport;$$('#rec-seg button').forEach(x=>x.classList.toggle('on',x===b));renderRec();}));
   $('#rec-mkt').addEventListener('change',e=>{RS.mkt=e.target.value;renderRec();});
   $('#rec-view').addEventListener('change',e=>{RS.view=e.target.value;renderRec();});

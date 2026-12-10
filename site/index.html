@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261210j">
+<link rel="stylesheet" href="style.css?v=20261210k">
 <button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
@@ -30,16 +30,13 @@
   <nav class="tabs" id="tabs" role="tablist">
     <button data-tab="pick" class="on">今日精選</button>
     <button data-tab="fixtures">賽程</button>
-    <button data-tab="ai">AI 分析</button>
-    <button data-tab="live">NBA 走地</button>
     <button data-tab="log">我的記錄</button>
     <button data-tab="more" class="tab-more" aria-expanded="false">更多 ▾</button>
     <div class="tabs2" id="tabs2" hidden>
+      <button data-tab="ai">AI 分析</button>
+      <button data-tab="live">NBA 走地</button>
+      <button data-tab="backtest">模型數據</button>
       <button data-tab="rec">全部盤口</button>
-      <button data-tab="board">排行榜</button>
-      <button data-tab="review">賽果回顧</button>
-      <button data-tab="backtest">模型戰績</button>
-      <button data-tab="lab">篩選測試</button>
       <button data-tab="about">說明</button>
     </div>
   </nav>
@@ -136,6 +133,7 @@
 
   <!-- 賽果回顧 -->
   <section id="tab-review" class="panel">
+    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button></div>
     <div class="toolbar">
       <div class="seg" id="sport-seg2">
         <button data-sport="football" class="on">足球</button>
@@ -163,6 +161,7 @@
 
   <!-- 排行榜 -->
   <section id="tab-board" class="panel">
+    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button></div>
     <div class="toolbar">
       <div class="seg" id="bd-seg"><button data-sport="all" class="on">全部</button><button data-sport="football">足球</button><button data-sport="nba">NBA</button></div>
       <label>盤口<select id="bd-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
@@ -181,6 +180,7 @@
 
   <!-- 篩選測試 -->
   <section id="tab-lab" class="panel">
+    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button></div>
     <p class="hint">在歷史數據上測試一套選注條件，看看過去幾季如果照做會怎樣。只用融合模型的滾動預測和收盤賠率，每注 1 單位。條件越多越容易「湊出」好看的過去成績，所以請留意最新一季是否仍然成立。</p>
     <div class="lab-form">
       <div class="seg" id="lab-seg"><button data-sport="football" class="on">足球</button><button data-sport="nba">NBA</button></div>
@@ -199,6 +199,7 @@
   </section>
 
   <section id="tab-backtest" class="panel">
+    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button></div>
     <div class="toolbar">
       <div class="seg" id="sport-seg3">
         <button data-sport="football" class="on">足球</button>
@@ -220,6 +221,7 @@
   <section id="tab-log" class="panel">
     <div class="toolbar" id="log-filter"><label>日期<select id="lg-date"><option value="all">全部</option><option value="today">今日</option><option value="yday">昨日</option><option value="d7">近 7 日</option><option value="d30">近 30 日</option></select></label><label>賽前勝率<select id="lg-band"><option value="all">全部</option><option value="lt50">低於 50%</option><option value="ge50">50% 或以上</option><option value="b5060">50–60%</option><option value="b6070">60–70%</option><option value="ge70">70% 或以上</option><option value="ge80">80% 或以上</option><option value="none">未有勝率</option></select></label><label>類型<select id="lg-kind"><option value="all">全部</option><option value="single">單場</option><option value="parlay">串關</option></select></label><label>結果<select id="lg-res"><option value="all">全部</option><option>贏</option><option>輸</option><option>走盤</option><option>待定</option></select></label></div>
     <div class="cards" id="log-cards"></div>
+    <div id="log-review"></div>
     <div class="chart-box" id="log-daily-box"><h3>每日記錄</h3><div id="log-daily"></div></div>
     <form id="bet-form" class="bet-form">
       <label>日期<input type="date" id="b-date" required></label>
@@ -330,10 +332,10 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261210j"></script>
-<script src="app.js?v=20261210j"></script>
-<script src="live.js?v=20261210j"></script>
-<script src="sel.js?v=20261210j"></script>
+<script src="names.js?v=20261210k"></script>
+<script src="app.js?v=20261210k"></script>
+<script src="live.js?v=20261210k"></script>
+<script src="sel.js?v=20261210k"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>

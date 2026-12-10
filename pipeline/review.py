@@ -116,20 +116,25 @@ def ai(x, picks, st):
         print('review ai fail', repr(e)[:150]); return None
 n = 0
 for k, x in T['matches'].items():
-    if not x.get('res') or k in R or ts(x['utc']) < now - dt.timedelta(days=4): continue
-    picks = [dict(m=r['m'], s=r['s'], line=r['line'], o=r.get('ob') if (r.get('evb') or -1) > (r.get('ev') or -1) and r.get('ob') else r['o'], ps=r['ps'], pnl=r.get('pnl'))
-             for r in x['mkts'] if (r.get('ps') or 0) >= .5 and max(r.get('ev') or -1, r.get('evb') or -1) > (-.01 if 'evb' in r else -.03) and r.get('pnl') is not None]
+    if not x.get('res') or (k in R and R[k].get('v') == 2) or ts(x['utc']) < now - dt.timedelta(days=4): continue
+    # 所有盤口都檢討（網站只顯示用戶買咗嘅）；rec=1 係模型當時嘅推介
+    picks = [dict(m=r['m'], s=r['s'], line=r['line'], o=r['o'], ps=r.get('ps') or 0, pnl=r.get('pnl'),
+                  rec=int((r.get('ps') or 0) >= .5 and max(r.get('ev') or -1, r.get('evb') or -1) > (-.01 if 'evb' in r else -.03)))
+             for r in x['mkts'] if r.get('pnl') is not None and r.get('o')]
     if not picks: continue
+    old = R.get(k) or {}
     eid = find(x); st = stats(x, eid) if eid else None
     if not st: print('review: no stats', k); continue
     for p in picks: p['tag'], p['why'] = (nba_view if x['sp'] == 'nba' else fb_view)(p, st, x['res'])
     R[k] = {'sp': x['sp'], 'utc': x['utc'], 'lg': x['lg'], 'home': x['home'], 'away': x['away'], 'res': x['res'], 'picks': picks,
             'st': {s: {kk: st['t'][s].get(kk) for kk in ('totalShots', 'shotsOnTarget', 'wonCorners', 'possessionPct', 'saves', 'redCards', 'fieldGoalPct', 'threePointFieldGoalPct', 'totalRebounds', 'turnovers') if kk in st['t'][s]} for s in ('h', 'a')},
-            'ev': st['ev'], 'ai': ai(x, picks, st)}
-    if R[k]['ai']: R[k]['ai_day'] = DAY
+            'ev': st['ev'], 'v': 2, 'ai': old.get('ai') or (ai(x, [p for p in picks if p['rec']], st) if any(p['rec'] for p in picks) else None)}
+    if R[k]['ai'] and not old.get('ai'): R[k]['ai_day'] = DAY
+    elif old.get('ai_day'): R[k]['ai_day'] = old['ai_day']
     n += 1
 R = {k: v for k, v in R.items() if ts(v['utc']) > now - dt.timedelta(days=14)}
 json.dump(R, open('review.json', 'w'), ensure_ascii=False, indent=1)
-D.setdefault('track', {})['reviews'] = sorted(({'k': k, **v} for k, v in R.items() if ts(v['utc']) > now - dt.timedelta(days=7)), key=lambda v: v['utc'], reverse=True)
+D.setdefault('track', {}).pop('reviews', None)
+open('reviews.json', 'w').write(json.dumps(sorted(({'k': k, **v} for k, v in R.items() if ts(v['utc']) > now - dt.timedelta(days=7)), key=lambda v: v['utc'], reverse=True), ensure_ascii=False))
 open('data.json', 'w').write(json.dumps(D, ensure_ascii=False).replace('NaN', 'null'))
 print('review new', n, 'total', len(R), 'ai today', used)

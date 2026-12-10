@@ -11,5 +11,6 @@ python track.py
 python review.py || echo 'review skipped'
 python live_bt.py || echo 'live model update failed (kept previous)'
 cp data.json bt_rows.json ../data/
+[ -f reviews.json ] && cp reviews.json ../data/
 [ -f live_model.json ] && cp live_model.json ../data/
 echo "done: $(date -u +%FT%TZ)"
