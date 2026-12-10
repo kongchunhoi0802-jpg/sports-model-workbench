@@ -188,6 +188,7 @@ def _league_q():
 LQ=_league_q()
 # ---- 篩選方法比較：同一批滾動回測預測，不同落注條件的命中率與回報 ----
 def _filters():
+    global DAYK;DAYK=D['date'].dt.strftime('%Y-%m-%d').values
     won=np.eye(3)[y]==1;Bc=pick(D,['B365C','B365']).values;Bo_=pick(D,['B365']).values;Ao=pick(D,['Avg']).values
     pB=ml_p[PRIM['ml']];pX=ml_p['XGBoost'];pF=ml_p['Features-LR'];T=te_all[:,None]&np.isfinite(pB);out=[]
     def add(sel,o,name,note=''):
@@ -195,7 +196,8 @@ def _filters():
         if not n: return
         pnl=np.where(won[ok],o[ok]-1,-1.);ss=np.broadcast_to(sidx[:,None],ok.shape)[ok]
         bys=[float(pnl[ss==q].mean()) for q in sorted(set(ss))]
-        out.append(dict(name=name,note=note,n=n,hit=float(won[ok].mean()),odds=float(np.mean(o[ok])),roi=float(pnl.mean()),se=float(pnl.std()/np.sqrt(n)),pos=sum(v>0 for v in bys),ns=len(bys),by={q:[float(pnl[ss==q].sum()),int((ss==q).sum())] for q in sorted(set(ss))}))
+        dd=np.broadcast_to(DAYK[:,None],ok.shape)[ok];dp=pd.Series(pnl).groupby(dd).sum()
+        out.append(dict(dn=int(len(dp)),dwin=int((dp>1e-9).sum()),dlose=int((dp<-1e-9).sum()),davg=float(dp.mean()),name=name,note=note,n=n,hit=float(won[ok].mean()),odds=float(np.mean(o[ok])),roi=float(pnl.mean()),se=float(pnl.std()/np.sqrt(n)),pos=sum(v>0 for v in bys),ns=len(bys),by={q:[float(pnl[ss==q].sum()),int((ss==q).sum())] for q in sorted(set(ss))}))
     add(T&(pB>=.5)&(pB*Bc>1),Bc,'現行「優質賽事」：勝率≥50% 且 EV>0')
     add(T&(pB*Bc>1),Bc,'只要 EV>0（不限勝率）')
     add(T&(pB>=.5)&(pB*Bc>1.02),Bc,'勝率≥50% 且 EV>2%')

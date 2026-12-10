@@ -320,12 +320,13 @@ async function renderLog(reload=true){
   $('#store-note').textContent=apiOk?(window._AUTO_N?`已按賽果自動結算 ${window._AUTO_N} 張注單（可以手動改返）。`:'')+'完場後網站會按賽果自動結算待定注單；記錄存在伺服器資料庫，仍建議定期匯出 CSV 備份。':'無法連線到記錄資料庫，目前的新增不會被保存，請稍後重試。';
   const settled=bets.filter(b=>DONE.has(b.status)&&b.status!=='走盤'),staked=settled.reduce((a,b)=>a+b.stake,0),profit=bets.reduce((a,b)=>a+pnl(b),0);
   const wins=settled.filter(b=>WINS.has(b.status)).length,pend=bets.filter(b=>b.status==='待定');
-  const par=settled.filter(b=>b.kind==='parlay'),parW=par.filter(b=>WINS.has(b.status)).length;
+  const DY={};bets.forEach(b=>{const d=DY[b.date]||(DY[b.date]={p:0,open:0,n:0});d.n++;if(b.status==='待定')d.open++;else d.p+=pnl(b);});
+  const dDone=Object.values(DY).filter(d=>!d.open&&d.n),dWin=dDone.filter(d=>d.p>0.005).length,dLose=dDone.filter(d=>d.p<-0.005).length;
   $('#log-cards').innerHTML=fNote+`
    <div class="card"><div class="k">總盈虧</div><div class="v ${profit>=0?'pos':'neg'}">${profit>=0?'+':''}${profit.toFixed(0)}</div><div class="s">HK$</div></div>
    <div class="card"><div class="k">回報率</div><div class="v ${profit>=0?'pos':'neg'}">${staked?(profit/staked*100).toFixed(1)+'%':'-'}</div><div class="s">已結算注額 ${staked.toFixed(0)}</div></div>
    <div class="card"><div class="k">命中率</div><div class="v">${settled.length?fmtP(wins/settled.length):'-'}</div><div class="s">${wins} / ${settled.length}</div></div>
-   <div class="card"><div class="k">串關命中</div><div class="v">${par.length?fmtP(parW/par.length):'-'}</div><div class="s">${parW} / ${par.length}</div></div>
+   <div class="card"><div class="k">按日命中</div><div class="v">${dDone.length?fmtP(dWin/dDone.length):'-'}</div><div class="s">賺 ${dWin} 日 / 蝕 ${dLose} 日${dDone.length-dWin-dLose?' / 打和 '+(dDone.length-dWin-dLose)+' 日':''}${(()=>{const f=(((DATA||{}).markets||{}).backtest||{}).filters;const q=f&&f.find(x=>x.dn);return q?`<br>回測（足球勝負）：${fmtP(q.dwin/q.dn)}（${q.dn} 日）`:'';})()}</div></div>
    <div class="card"><div class="k">待定</div><div class="v">${pend.length}</div><div class="s">注額 ${pend.reduce((a,b)=>a+b.stake,0).toFixed(0)}</div></div>`;
   const chron=bets.filter(b=>b.status!=='待定').slice().sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);let cum=0;
   drawChart('log',$('#log-chart'),{type:'line',data:{labels:chron.map(b=>b.date.slice(5)),datasets:[{label:'累計盈虧',data:chron.map(b=>+(cum+=pnl(b)).toFixed(2)),borderColor:'#3ecf8e',backgroundColor:'#3ecf8e22',fill:true,stepped:true,pointRadius:2}]},options:chartOpts({})});
