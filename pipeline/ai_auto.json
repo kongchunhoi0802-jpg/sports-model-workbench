@@ -3185,5 +3185,146 @@
    }
   },
   "arena_asof": "2026-12-10 13:35 HKT"
+ },
+ "football|2026-12-10T20:00:00Z|Leicester|Sheffield Weds": {
+  "summary": "李斯特城近五場錄得三勝一和一負狀態平穩，雖然左閘 Luke Thomas 傷缺但陣容深度尚可；相反謝菲爾德星期三主力中堅 Di'Shon Bernard 賽季報銷，射手 Louie Barry 亦受傷成疑，聯賽近三輪僅得一分兼兩連敗，防線嚴重削弱。盤口全面偏向主隊讓球及大分，與客隊防守減員及低迷走勢相符。",
+  "risk": "本地模型顯示客隊預期入球（1.34）略高於主隊（1.27），若謝週三轉打防守反擊而李斯特城埋門把握力欠佳，賽果有機會開出和局。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmUxUaf9WEoIOt_zoLGd4HB-eBioPuKUN-QrsgnUpVr_sxfV7wdbgoozyRdtPpL0PesYWRB4mV4BKHjCSJ8IxILhhlJfVbqlbDGQCIVfuRE3w3inM0iNVCC0YHaGM7ao7WE64JWqZKZjBxys_6bRId_0xVMCYK0TTTye0ZjyAED8DUbRPsRSkdD5LO8daUeOWkmL3Ewzsob_EhKJB6mN92irI="
+   },
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFKg1qiHKBsDXlt-b2BvItxAUsE6jLdeey6kglP4NasPo2mAZ8UU4S-_EfCJ-D-r7XeHWe3qw-KwnVZ6s8q8b8mpVUP567ay0PmKBHe_VVozmWvdSClyASbCwH0pPJK-fV1V250PSawxEZrduUQbqXN1wjebkgG5gikKc5ql2NqNknUuxEJplazHGM2HWdpkTJrX4s3AROximI3WO_4Vge98Q2EJtM4wJL8Q=="
+   }
+  ],
+  "p3": [
+   0.575,
+   0.235,
+   0.19
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-10 15:39 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "謝菲爾德星期三處於聯賽兩連敗低谷，加上防線核心 Bernard 賽季報銷、前鋒 Barry 出戰成疑，攻防兩端受損難以在客場爆冷。",
+   "m": "勝負",
+   "o": 4.4,
+   "ev": -0.1559,
+   "ps": 0.1918
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.64
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.62,
+     0.22,
+     0.16
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中"
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "謝週三中堅Bernard賽季報銷、Barry成疑，而且聯賽近3場僅1分，作客難贏。",
+     "m": "勝負",
+     "o": 4.4,
+     "ev": -0.1559,
+     "ps": 0.1918
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "summary": "李斯特城近況較佳（近5場3勝1和1負），謝週三聯賽兩連敗且中堅Bernard賽季報銷、前鋒Barry成疑，攻守皆受削。主勝賠率1.69隱含約59%，我估算主勝約62%，略高於保本；讓球主-0.5亦可小注。大2.5賠率1.5偏熱，謝週三前場缺人下，李城可能控制節奏小勝，小2.5值博。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.57,
+     0.25,
+     0.18
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝估值約18%，低於4.2賠率的保本率約23.8%；謝週三近3場聯賽僅1分，且Bernard缺陣、Barry上陣成疑。",
+     "m": "勝負",
+     "o": 4.4,
+     "ev": -0.1559,
+     "ps": 0.1918
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.59
+    },
+    "summary": "李斯特城近5場3勝1和1負，謝週三2勝1和2負且聯賽近3場僅1分；Thomas缺陣，Bernard賽季報銷、Barry成疑，預計李斯特城左閘由Jayden Joseph頂上，但首發未公布。我的主勝估值57%，較主勝賠率去水後約56%只高約1個百分點，未達1.69的保本率；客勝估值18%，比市場去水後約21.5%低約3.5個百分點，考慮謝週三近期聯賽低迷及傷兵。大2.5估值59%，低於1.5賠率所需的66.7%；另DraftKings列出的大小球盤為3.5，與其他公司2.5盤不一致，故總入球判斷較不穩。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.53,
+     0.26,
+     0.21
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客隊要追前六但近況差、中堅整季缺陣且前鋒成疑，4.40隱含約23%已大致反映冷門，我只給21%，未見被低估。",
+     "m": "勝負",
+     "o": 4.4,
+     "ev": -0.1559,
+     "ps": 0.1918
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.61
+    },
+    "summary": "李斯特城近況較好（5場3勝1和1負），作客的謝菲爾德星期三近3場聯賽只得1分，且中堅Bernard半月板撕裂賽季報銷、前鋒Barry腿筋成疑，主勝方向合理。但正選未公佈，主隊左閘Thomas缺陣、右路只係預計Alves復任，又冇射正或入球效率可核對，我把主勝估在53%，低過1.69隱含約59%超過3個百分點；交易所主勝1.78亦長過零售，熱門未見被聰明錢完全確認。和局因此上調至26%。大小球方面DraftKings掛3.5、其餘莊家多為2.5，盤口互相矛盾，不宜當高入球已成定局。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-10 15:39 HKT"
  }
 }
