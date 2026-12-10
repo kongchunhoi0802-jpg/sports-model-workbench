@@ -1027,7 +1027,7 @@ function pkFold(h){if(!h)return '';const n=(h.match(/class="ps-row"/g)||[]).leng
   h=h.replace('<div class="pk-safe"><h3>','<details class="pk-safe fold"><summary><h3>').replace('</h3>',`${n?'　'+n+' 場':'　冇'}</h3></summary>`);
   const k=h.lastIndexOf('</div>');return h.slice(0,k)+'</details>'+h.slice(k+6);}
 function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];const L=pkBuild();window._PK=L;
-  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`+pkFold(pkSafeHTML())+pkFold(pkDogHTML());$$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));return;}
+  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`+pkFold(pkDogHTML());$$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));return;}
   const tot=L.reduce((a,x)=>a+x.stake,0),pos=L.filter(x=>x.main.ev>0).length;
   const rank=L.map((x,i)=>`<span>#${i+1} ${x.main.m==='大小'?esc(zh(x.m.home))+' ':''}${esc(pkLab(x.m,x.main))}</span>`).join('<i>›</i>');
   const buy=L.filter(x=>x.stake>0);
@@ -1043,7 +1043,7 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];const 
     <div class="pk-more">撳入睇詳情、AI 意見同記錄 ›</div>
   </article>`;}).join('')}</div>${pkAiSum()}
   
-  ${pkParl(L)}<h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkFold(pkSafeHTML())}${pkFold(pkNearHTML(L))}`;
+  ${pkParl(L)}<h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkFold(pkNearHTML(L))}`;
   $$('#pk-body .pk').forEach(c=>{const f=()=>pkDetail(L[+c.dataset.i],+c.dataset.i);c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))f();});});
   $$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkParlBind();}
 function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');

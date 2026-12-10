@@ -264,7 +264,16 @@ for sp in('football','nba'):
         if not(0<hrs<=24): continue
         c=[_pev(r) for r in m['mkts'] if r.get('o') and r.get('pb') in('Blend','Blend-Plus','Auto') and r.get('ev') is not None and (r.get('ps') or 0)>=.5]
         if c: PKS.append((max(c),key(sp,m)))
-PKS={k for _,k in sorted(PKS,reverse=True)[:int(os.environ.get('AI_PICKS',10))]};print('今日精選必分析',len(PKS))
+PKS={k for _,k in sorted(PKS,reverse=True)[:int(os.environ.get('AI_PICKS',10))]}
+# 今日精選入面嘅「冷門細注」（勝負賠率 2.5+、期望值正數）都一定有 AI 分析同擂台，按期望值排頭 AI_DOGS 場
+DG=[]
+for sp in('football','nba'):
+    for m in M[sp]:
+        hrs=(ts(m)-now).total_seconds()/3600
+        if not(0<hrs<=24): continue
+        c=[r['ev'] for r in m['mkts'] if r.get('m')=='勝負' and (r.get('o') or 0)>=2.5 and r.get('ev') is not None and r['ev']>0 and r.get('pb') in('Blend','Blend-Plus','Auto')]
+        if c and key(sp,m) not in PKS: DG.append((max(c),key(sp,m)))
+PKS|={k for _,k in sorted(DG,reverse=True)[:int(os.environ.get('AI_DOGS',6))]};print('今日精選必分析（連冷門）',len(PKS))
 if prov and prov[0]=='RELAY_ANY':
     H=float(os.environ.get('AI_HOURS',12));MAX=min(MAX,max(0,DCAP-dn));print('AI relay: 今日已分析',dn,'上限',DCAP)
     an=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('arena_asof') or '').startswith(DAY));ACAP=int(os.environ.get('ARENA_DAILY',20));print('AI 擂台今日',an,'上限',ACAP)
