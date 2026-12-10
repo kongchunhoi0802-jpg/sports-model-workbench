@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261210o">
+<link rel="stylesheet" href="style.css?v=20261210p">
 <button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
@@ -48,7 +48,7 @@
 
   <!-- AI 分析 -->
   <section id="tab-ai" class="panel">
-    <div class="pk-head"><h1>AI 分析</h1><p class="small mut">AI 會上網搵最新消息（傷病、近況、盤口），再同模型對比。只分析未來 12 小時、有賠率而且模型有興趣嘅場次，每小時更新。</p></div>
+    <div class="pk-head"><h1>AI 分析</h1><p class="small mut">AI 會上網搵最新消息（傷病、近況、盤口），再同模型對比。足球開波前 12 小時、NBA 22 小時內分析一次；有推介嘅場次開波前約 1 小時（首發公佈後）再分析一次，如果意見有變會標「臨場改口」。</p></div>
     <div class="toolbar"><div class="seg" id="ai-seg"><button data-f="all" class="on">全部</button><button data-f="agree">AI 同模型一致</button><button data-f="dog">AI 話冷門值博</button></div></div>
     <div id="ai-rec"></div>
     <div id="ai-list"></div>
@@ -332,10 +332,10 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261210o"></script>
-<script src="app.js?v=20261210o"></script>
-<script src="live.js?v=20261210o"></script>
-<script src="sel.js?v=20261210o"></script>
+<script src="names.js?v=20261210p"></script>
+<script src="app.js?v=20261210p"></script>
+<script src="live.js?v=20261210p"></script>
+<script src="sel.js?v=20261210p"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>

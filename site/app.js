@@ -449,10 +449,11 @@ function aiP(m,l){const a=m.ai;if(!a)return null;
   if(l.m==='勝負'){if(m.sport==='nba'&&a.ml)return l.s==='主勝'?a.ml[0]:a.ml[1];if(a.p3)return l.s==='主勝'?a.p3[0]:l.s==='客勝'?a.p3[2]:a.p3[1];}
   if(l.m==='大小'&&a.ou)return l.s==='大'?a.ou.over:1-a.ou.over;return null;}
 function aiRow(m,l){const rs=m.mkts.filter(r=>r.m===l.m&&r.s===l.s&&(l.m!=='大小'||!m.ai.ou||r.line===m.ai.ou.line));return rs[0];}
+function aiChg(m){const a=m.ai;if(!a||!a.prev)return null;const f=L=>(L||[]).map(l=>l.m+' '+l.s).sort().join('、');const A=f(a.prev.lean),B=f(a.lean);return A===B?{same:1,a:A,t:a.prev.asof}:{a:A||'冇明確傾向',b:B||'冇明確傾向',t:a.prev.asof};}
 function aiBlock(m){const a=m.ai;if(!a)return '';
   const chips=a.lean.length?a.lean.map(l=>{const r=aiRow(m,l),p=aiP(m,l);const ev=r&&r.o&&p!=null?p*r.o-1:null;
     return `<span class="aichip"><b>${esc(l.m)}：${esc(recLabel(m,r||{m:l.m,s:l.s,line:a.ou&&a.ou.line}))}</b>　信心 ${esc(l.conf)}${p!=null?'　AI 參考勝率 '+fmtP(p):''}${ev!=null?'　以此計期望值 <span class="'+(ev>0?'pos':'neg')+'">'+(ev>0?'+':'')+(ev*100).toFixed(1)+'%</span>':''}</span>`;}).join(''):'<span class="aichip">這場沒有明確傾向</span>';
-  return `<div class="aiv"><div class="aih"><b>AI 分析</b><span class="mut">（${esc(a.asof||DATA.markets.ai_asof||'')}${a.by?'，'+esc(a.by):''}${a.lu?'，已按首發陣容':''}）</span></div><p>${esc(a.summary)}</p><div class="aic">${chips}</div>${a.dog?`<p class="small aidog"><b>冷門判斷</b>（${esc(a.dog.s)}）：<span class="${a.dog.view==='值博'?'pos':a.dog.view==='不值博'?'neg':'mut'}">${esc(a.dog.view)}</span>　${esc(a.dog.why)}</p>`:''}<p class="small mut">風險：${esc(a.risk)}</p><p class="small mut">資料來源：${a.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join('、')}</p></div>`+arenaHTML(m);}
+  return `<div class="aiv"><div class="aih"><b>AI 分析</b><span class="mut">（${esc(a.asof||DATA.markets.ai_asof||'')}${a.by?'，'+esc(a.by):''}${a.lu?'，已按首發陣容':''}）</span></div><p>${esc(a.summary)}</p><div class="aic">${chips}</div>${(()=>{const c=aiChg(m);return !c?'':c.same?`<p class="small mut">臨場再分析：同 ${esc(c.t)} 嗰次意見一樣。</p>`:`<p class="small"><b class="amber">臨場改口</b>　${esc(c.t)} 嗰次傾向「${esc(c.a)}」，臨場改為「${esc(c.b)}」。</p>`;})()}${a.dog?`<p class="small aidog"><b>冷門判斷</b>（${esc(a.dog.s)}）：<span class="${a.dog.view==='值博'?'pos':a.dog.view==='不值博'?'neg':'mut'}">${esc(a.dog.view)}</span>　${esc(a.dog.why)}</p>`:''}<p class="small mut">風險：${esc(a.risk)}</p><p class="small mut">資料來源：${a.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join('、')}</p></div>`+arenaHTML(m);}
 function allRecItems(){const now=Date.now(),out=[];['football','nba'].forEach(sp=>(DATA.markets[sp]||[]).forEach(m=>{if(hk(m.utc).getTime()>now-3*3600e3){m.sport=sp;out.push(m);}}));return out;}
 function parlayCard(title,note,legs,tag){
   const O=legs.reduce((a,l)=>a*l.r.o,1),P=legs.reduce((a,l)=>a*l.r.ps,1),EV=P*O-1;
@@ -706,7 +707,7 @@ function pkDogHTML(){const L=pkDogs(),st=Math.max(10,Math.floor(PK.bank*0.005/10
   const rows=L.map(({m,r})=>{const v=aiDogView(m,r);const ar=m.ai&&m.ai.arena?Object.values(m.ai.arena).filter(z=>z.dog&&z.dog.view==='值博'&&aiDogView({ai:{dog:z.dog}},r)==='值博').length:null;
     const skip=helps&&v&&v!=='值博';
     return `<div class="ps-row"><div><b>${esc(zh(m.home))} vs ${esc(zh(m.away))}</b><span>${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</span></div><div class="ps-bet"><b>${esc(pkLab(m,r))} @${r.o.toFixed(2)}${r.bk?'（'+esc(r.bk)+'）':''}</b><span>勝率 ${fmtP(r.ps)}　EV <i class="pos">+${(r.ev*100).toFixed(1)}%</i>　AI：<i class="${v==='值博'?'pos':v==='不值博'?'neg':'mut'}">${v||(m.ai?'冇評論呢邊':'未分析')}</i>${ar!=null?`　擂台 ${ar}/${Object.keys(m.ai.arena).length} 話值博`:''}</span><span class="${skip?'neg':'pos'}">${skip?'AI 唔睇好，而數據顯示 AI 有用，今次唔建議':'只宜細注'}</span></div>
-    <details class="dg-more"><summary>撳開睇分析</summary><p class="small">${esc(pkWhy({m,main:r}))}</p>${moveHTML(r,1)}${m.ai?aiBlock(m):'<p class="small mut">呢場未有 AI 分析（開波前 12 小時內先會分析）。</p>'}</details>${skip?'':pkActs(m,r,st)}</div>`;}).join('');
+    <details class="dg-more"><summary>撳開睇分析</summary><p class="small">${esc(pkWhy({m,main:r}))}</p>${moveHTML(r,1)}${m.ai?aiBlock(m):'<p class="small mut">呢場未有 AI 分析（足球開波前 12 小時、NBA 22 小時內先會分析）。</p>'}</details>${skip?'':pkActs(m,r,st)}</div>`;}).join('');
   const ao=aiOnly.length?`<p class="small mut">只有 AI 話值博（模型唔同意，唔建議落，只係記錄）：${aiOnly.map(({m,r})=>esc(zh(m.home))+' vs '+esc(zh(m.away))+' '+esc(pkLab(m,r))+' @'+r.o.toFixed(2)).join('；')}</p>`:'';
   return `<div class="pk-safe"><h3>冷門細注（賠率 2.5 或以上）</h3>${rows||`<p class="small mut">未來 ${PK.win} 小時冇期望值正數嘅冷門。</p>`}${ao}${sum}<p class="small mut">冷門大約 4 場中 1 場，好容易連輸 10 場，每注只落只宜細注，唔好追。</p></div>`;}
 function renderLearn(){const el=$('#bd-learn');if(!el)return;const L=DATA.markets&&DATA.markets.backtest&&DATA.markets.backtest.learn;
@@ -963,9 +964,9 @@ function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Ob
     else if(L.some(l=>l.m===r.m||(hv(l.m)&&hv(r.m))))k='n';else k='c';
     if(k==='y')y++;else if(k==='n')n++;else c++;W.push([nm,k,p]);});return {y,n,c,t:E.length,W};}
 function aiShort(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析</div>';const k=v.y+v.n;
-  if(!k)return '<div class="pk-ai mut">AI：冇獨立意見</div>';const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut';return `<div class="pk-ai"><b class="${c}">AI ${v.y}/${k} 同意</b></div>`;}
+  if(!k)return '<div class="pk-ai mut">AI：冇獨立意見</div>';const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut';const g=aiChg(m);return `<div class="pk-ai"><b class="${c}">AI ${v.y}/${k} 同意</b>${g&&!g.same?' <span class="amber small">臨場改口</span>':''}</div>`;}
 function pkWhy1(x){const t=pkWhy(x),i=t.indexOf('。');return i>0?t.slice(0,i+1):t;}
-function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（開波前 12 小時內先會分析）</div>';
+function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（足球開波前 12 小時、NBA 22 小時內先會分析）</div>';
   const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}

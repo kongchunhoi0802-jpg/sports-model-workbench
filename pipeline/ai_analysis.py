@@ -285,6 +285,7 @@ if prov:
                 raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;print('AI ok',k)
                 if k+'|old' in cache:
                     o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+1
+                    if cache[k].get('lp') and o_.get('asof'): cache[k]['prev']=(o_.get('prev') or {k2:o_.get(k2) for k2 in('asof','lean','p3','ml','ou')})  # 保留最早一次分析，用嚟睇臨場有冇改口
                     if o_.get('arena'): cache[k]['arena']=o_['arena'];cache[k]['arena_asof']=o_.get('arena_asof')
                 if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and an<ACAP and any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts']):
                     A=arena(sp,m,raw['_p'])
