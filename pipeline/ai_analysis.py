@@ -253,6 +253,7 @@ if prov and prov[0]=='DEEPSEEK_API_KEY':
         if bal<float(os.environ.get('AI_MIN_BAL') or 1): print('AI: DeepSeek 餘額不足，暫停');MAX=0
     except Exception as e: print('AI balance check fail',repr(e)[:120])
     if now.weekday()<5 and (1<=now.hour<4 or 6<=now.hour<10): H=min(H,4.0);print('AI: DeepSeek 繁忙時段，只分析 4 小時內場次')
+BED=set();REDO_A=set()
 DAY=(now+dt.timedelta(hours=8)).strftime('%Y-%m-%d');DCAP=int(os.environ.get('AI_DAILY',60));dn=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('asof','')).startswith(DAY))
 # 今日精選（未來 24 小時、勝率 50%+ 嘅主推按期望值排頭 10 場）一定分析，唔受篩選限制，並且優先做
 def _pev(r): return max(r.get('ev') if r.get('ev') is not None else -9,r.get('evb') if r.get('evb') is not None else -9)
@@ -273,6 +274,19 @@ if prov and prov[0]=='RELAY_ANY':
             k=key(sp,m);v=cache.get(k);hrs=(ts(m)-now).total_seconds()/3600
             if v and v.get('auto') and not v.get('lu') and v.get('lp',0)<2 and 0<hrs<=1.3 and any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts']):
                 cache[k+'|old']=v;cache.pop(k)
+                if sp=='nba' and k in PKS: REDO_A.add(k)  # NBA 多數香港朝早開波，你醒咗睇得到，臨場連擂台重做
+    # 瞓前分析：每晚香港時間 22:00-22:45，今晚通宵至明早 11 點前開波嘅今日精選，連擂台重新分析一次（每場一次）
+    hk=now+dt.timedelta(hours=8)
+    if (hk.hour==22 and hk.minute<45) or os.environ.get('AI_BED_FORCE'):
+        lim=(hk.replace(hour=11,minute=0,second=0,microsecond=0)+dt.timedelta(days=1))-dt.timedelta(hours=8)
+        for sp in('football','nba'):
+            for m in M[sp]:
+                k=key(sp,m);v=cache.get(k)
+                if not(v and v.get('auto') and k in PKS and not v.get('bed') and now+dt.timedelta(hours=1.5)<ts(m)<=lim): continue
+                try: age=(now-dt.datetime.strptime(v.get('asof','')[:16],'%Y-%m-%d %H:%M').replace(tzinfo=dt.timezone(dt.timedelta(hours=8)))).total_seconds()/3600
+                except Exception: age=99
+                if age<2.5: v['bed']=1;continue  # 啱啱先分析過，唔使重做
+                cache[k+'|old']=v;cache.pop(k);BED.add(k);REDO_A.add(k);print('瞓前分析',k)
     # 補做擂台：早前分析咗但未有擂台、而家值得落（主推或冷門 EV>0）嘅場次，按 EV 高至低補，受每日擂台上限限制
     def _aq(m): return any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])
     def _bev(m): return max([max(r.get('ev') or -1,r.get('evb') or -1) for r in m['mkts'] if r.get('o')] or [-1])
@@ -307,16 +321,23 @@ if prov:
             pk_=k in PKS
             if k in cache or not (0<hrs<=(24 if pk_ else HN if sp=='nba' else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
             if sp=='football' and not pk_ and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
+            oldA=None
             try:
                 raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;print('AI ok',k)
                 if k+'|old' in cache:
-                    o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+1
-                    if cache[k].get('lp') and o_.get('asof'): cache[k]['prev']=(o_.get('prev') or {k2:o_.get(k2) for k2 in('asof','lean','p3','ml','ou')})  # 保留最早一次分析，用嚟睇臨場有冇改口
-                    if o_.get('arena'): cache[k]['arena']=o_['arena'];cache[k]['arena_asof']=o_.get('arena_asof')
+                    o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+(0 if k in BED else 1)
+                    if o_.get('asof'):
+                        snap={k2:o_.get(k2) for k2 in('asof','lean','p3','ml','ou')}
+                        cache[k]['prev']=snap;cache[k]['first']=o_.get('first') or o_.get('prev') or snap  # prev = 上一次分析（睇有冇改口）；first = 最早一次（日後比較早定遲分析準）
+                        cache[k]['stage']='bed' if k in BED else 'late'
+                    if k in BED or o_.get('bed'): cache[k]['bed']=1
+                    if o_.get('arena') and k not in REDO_A: cache[k]['arena']=o_['arena'];cache[k]['arena_asof']=o_.get('arena_asof')
+                    oldA=(o_.get('arena'),o_.get('arena_asof')) if k in REDO_A else None
                 if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and (pk_ or an<ACAP) and (pk_ or any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])):
                     A=arena(sp,m,raw['_p'])
                     if A: cache[k]['arena']=A;cache[k]['arena_asof']=cache[k]['asof'];an+=1;print('arena ok',k,list(A))
                     if len(A)<len(ARENA): cache[k]['ap']=raw['_p'];cache[k].pop('arr',None)  # 有 AI 冇回覆，下次更新補
+                    if not A and oldA and oldA[0]: cache[k]['arena'],cache[k]['arena_asof']=oldA  # 重做全部失敗就用返舊意見
             except Exception as e:
                 if k+'|old' in cache: cache[k]=cache.pop(k+'|old')
                 print('AI fail',k,repr(e)[:200]);continue
