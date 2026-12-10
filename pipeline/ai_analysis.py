@@ -261,7 +261,7 @@ if prov and prov[0]=='RELAY_ANY':
     for sp in('football','nba'):
         for m in M[sp]:
             k=key(sp,m);v=cache.get(k);hrs=(ts(m)-now).total_seconds()/3600
-            if v and v.get('auto') and not v.get('lu') and v.get('lp',0)<2 and 0<hrs<=1.3 and any(r.get('o') and (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01 for r in m['mkts']):
+            if v and v.get('auto') and not v.get('lu') and v.get('lp',0)<2 and 0<hrs<=1.3 and any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts']):
                 cache[k+'|old']=v;cache.pop(k)
     # 補做擂台：早前分析咗但未有擂台、而家值得落（主推或冷門 EV>0）嘅場次，按 EV 高至低補，受每日擂台上限限制
     def _aq(m): return any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])
@@ -280,7 +280,7 @@ if prov:
         if True:
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
             if k in cache or not (0<hrs<=(HN if sp=='nba' else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX: continue
-            if sp=='football' and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
+            if sp=='football' and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             try:
                 raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;print('AI ok',k)
                 if k+'|old' in cache:
