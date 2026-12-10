@@ -850,14 +850,14 @@ function aiwAdj(sp,m,r){const W=((DATA.track||{}).learner||{}).aiw;if(!W||!W.on|
   const P=[m.ai].concat(Object.values(m.ai.arena||{})).map(v=>v&&v[nba?'ml':'p3']).filter(p=>p&&p.length===ks.length);if(!P.length)return r;const ap=P.reduce((t,p)=>t+p[j],0)/P.length,ps=(1-W.w)*r.ps+W.w*ap;return Object.assign({},r,{ps,ev:ps*r.o-1});}
 function learnerHTML(){const L=(DATA.track||{}).learner;if(!L)return '';
   const dy=(L.diary||[]).slice(0,3).map(d=>`<p class="small"><b>${esc(d.day)}</b>　${esc(d.txt)}</p>`).join('');
-  const nt=(L.notes||[]).map(n=>{const b=n.bt&&n.bt.n>=30?`6 季回測同類推介 ${n.bt.n} 注，回報 ${n.bt.roi>=0?'+':''}${(n.bt.roi*100).toFixed(1)}%`:'';
+  const nt=(L.notes||[]).map(n=>{const b=n.bt&&n.bt.n>=30?`回測同類推介 ${n.bt.n} 注，回報 ${n.bt.roi>=0?'+':''}${(n.bt.roi*100).toFixed(1)}%`:'';
     const st=n.st==='bt_no'?`<span class="neg">回測唔支持，唔會用</span>`:n.st==='ok'?`<span class="pos">夠證據，賽前 AI 會參考</span>`:`<span class="amber">觀察中（${n.n||0}/5 場）</span>`;
     return `<li>${st}　${esc(n.text)}${b?`<br><span class="mut">${b}</span>`:''}</li>`;}).join('');
   const nm=p=>`${p.sp==='nba'?'NBA':'足球'}${p.lg?' '+esc(p.lg):''} ${esc(p.m)}${p.s?' '+esc(p.s):''}${p.odds_min?` 賠率≥${p.odds_min}`:''}${p.odds_max?` 賠率≤${p.odds_max}`:''}${p.ps_min?` 勝率≥${Math.round(p.ps_min*100)}%`:''}${p.ps_max?` 勝率≤${Math.round(p.ps_max*100)}%`:''}：${p.action==='block'?'暫停推介':'收緊'}`;
   const on=(L.rules||[]).filter(r=>r.on).map(r=>`<li><span class="pos">已採用</span> ${nm(r)}<br><span class="mut">${esc(r.res||'')}</span></li>`).join('');
   const pr=(L.props||[]).filter(p=>!p.ok).slice(0,5).map(p=>`<li><span class="mut">未採用</span> ${nm(p)}<br><span class="mut">${esc(p.why||'')}；驗證：${esc(p.res||'')}</span></li>`).join('');
   const W=L.aiw||{};const aw=W.on?`AI 意見而家佔勝負盤勝率 ${Math.round(W.w*100)}%（由 ${W.n} 場實盤計出，咁樣估得最準）。`:`AI 意見暫時唔計入勝率：要 ${W.need||150} 場有 AI 分析嘅實盤結果先可以計（而家 ${W.n||0} 場）。`;
-  return `<details class="pk-safe fold"><summary><h3>學習員日記</h3></summary><p class="small mut">學習員係一個獨立 AI，每日睇一次已完場推介嘅技術統計（射正、撲救、紅牌、命中率等），自己判斷每注係運氣定模型估錯，再寫低規律。筆記要有 5 場或以上支持、而且 6 季回測唔相反，先會交畀賽前 AI 參考。佢提出嘅改善會先用 6 季回測同實盤驗證，過關先會用；之後每日重新檢查，變差就自動取消。</p>
+  return `<details class="pk-safe fold"><summary><h3>學習員日記</h3></summary><p class="small mut">學習員係一個獨立 AI，每日睇一次已完場推介嘅技術統計（射正、撲救、紅牌、命中率等），自己判斷每注係運氣定模型估錯，再寫低規律。筆記要有 5 場或以上支持、而且歷史回測（足球 6 季、NBA 4 季）唔相反，先會交畀賽前 AI 參考。佢提出嘅改善會先用歷史回測同實盤驗證，過關先會用；之後每日重新檢查，變差就自動取消。</p>
     ${dy||'<p class="small mut">學習員未寫日記（每日更新一次）。</p>'}${nt?`<p class="small"><b>學習筆記</b></p><ul class="small">${nt}</ul>`:''}${on||pr?`<p class="small"><b>改善建議</b></p><ul class="small">${on}${pr}</ul>`:''}<p class="small"><b>AI 比重</b>　${aw}</p></details>`;}
 function learnHTML(){const Lr=(DATA.track||{}).learn;if(!Lr)return '';const C=Lr.cats||{};const MK={'football':'足球','nba':'NBA'};
   const rows=Object.entries(C).filter(([k])=>k.split('|').length===2).sort((a,b)=>b[1].n-a[1].n).map(([k,v])=>{const [sp,mk]=k.split('|');
