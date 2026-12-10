@@ -32,7 +32,11 @@ for sp in('football','nba'):
                 r['av']=int(r.get('ev') is not None and r['ev']>=.03 and (r.get('ag') or 0)>=-(-(r.get('n') or 0)//2))
             if r.get('lo') is None and late: r['lo']=r['o']
         T['matches'][k0]={'eid':m.get('eid') or old.get('eid'),'sp':sp,'utc':m['utc'],'lg':m.get('lg','NBA'),'home':m['home'],'away':m['away'],'snap':now.strftime('%Y-%m-%dT%H:%MZ'),
-            'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena')} if m.get('ai') else None),'res':None}
+            'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena','asof','stage')} if m.get('ai') else None),'res':None}
+        # 最早一次 AI 意見（之後重做都唔覆蓋），用嚟比較早分析同瞓前／臨場分析邊個準
+        if old.get('ai0'): T['matches'][k0]['ai0']=old['ai0']
+        elif m.get('ai'):
+            f_=m['ai'].get('first') or m['ai'];T['matches'][k0]['ai0']={k:f_.get(k) for k in('lean','p3','ml','asof')}
 # 將「第一次見到嘅賠率」放返入 data.json，俾前端顯示賠率走勢
 for sp in('football','nba'):
     for m in M[sp]:
@@ -178,6 +182,34 @@ for k,x in T['matches'].items():
 arena_out=[{'name':nm,'n':t['n'],'ll':round(t['ll']/t['n'],4),'llm':round(t['llm']/t['n'],4),'lls':round(t['lls']/t['n'],4),'hit':round(t['hit']/t['n'],4),
     'ln':t['ln'],'lroi':round(t['lp']/t['ln'],4) if t['ln'] else None,'dn':t['dn'],'droi':round(t['dp']/t['dn'],4) if t['dn'] else None,'dclv':round(t['dc']/t['dcn'],4) if t['dcn'] else None} for nm,t in AR.items() if t['n']]
 arena_out.sort(key=lambda r:r['ll'])
+# 早分析 vs 重做（瞓前／臨場）：只計有重做過嘅已完場場次
+EL={}
+for k,x in T['matches'].items():
+    a=x.get('ai') or {};a0=x.get('ai0') or {};r=x.get('res')
+    if not r or not a0 or not a.get('asof') or a0.get('asof')==a.get('asof'): continue
+    nba=x['sp']=='nba';hs,as_=r;i=(0 if hs>as_ else 1) if nba else (0 if hs>as_ else 1 if hs==as_ else 2)
+    w={z['s']:z for z in x['mkts'] if z['m']=='勝負'};keys=['主勝','客勝'] if nba else ['主勝','和','客勝']
+    if not all(s_ in w for s_ in keys): continue
+    pm=[w[s_]['pm'] or 0 for s_ in keys];sm=sum(pm) or 1;pm=[v/sm for v in pm]
+    p0=a0.get('ml' if nba else 'p3');p1=a.get('ml' if nba else 'p3')
+    if not p0 or not p1 or len(p0)!=len(keys) or len(p1)!=len(keys): continue
+    for g in('全部',{'bed':'瞓前','late':'臨場'}.get(a.get('stage'),'臨場')):
+        t=EL.setdefault(g,{'n':0,'ll0':0.,'ll1':0.,'llm':0.,'h0':0,'h1':0,'l0':0,'p0':0.,'l1':0,'p1':0.,'chg':0,'cw0':0,'cw1':0})
+        t['n']+=1;t['ll0']+=_ll(p0,i);t['ll1']+=_ll(p1,i);t['llm']+=_ll(pm,i)
+        t['h0']+=int(max(range(len(p0)),key=lambda j:p0[j])==i);t['h1']+=int(max(range(len(p1)),key=lambda j:p1[j])==i)
+        L0={(l.get('m'),l.get('s')) for l in a0.get('lean') or []};L1={(l.get('m'),l.get('s')) for l in a.get('lean') or []}
+        for L,c,q in((L0,'l0','p0'),(L1,'l1','p1')):
+            for mk,sd in L:
+                z=next((z for z in x['mkts'] if z['m']==mk and z['s']==sd),None)
+                if z and z.get('pnl') is not None: t[c]+=1;t[q]+=z['pnl']
+        if L0!=L1:
+            t['chg']+=1
+            for L,c in((L0,'cw0'),(L1,'cw1')):
+                for mk,sd in L:
+                    z=next((z for z in x['mkts'] if z['m']==mk and z['s']==sd),None)
+                    if z and (z.get('pnl') or 0)>0: t[c]+=1;break
+el_out={g:{'n':t['n'],'ll0':round(t['ll0']/t['n'],4),'ll1':round(t['ll1']/t['n'],4),'llm':round(t['llm']/t['n'],4),'h0':round(t['h0']/t['n'],4),'h1':round(t['h1']/t['n'],4),
+    'l0':t['l0'],'r0':round(t['p0']/t['l0'],4) if t['l0'] else None,'l1':t['l1'],'r1':round(t['p1']/t['l1'],4) if t['l1'] else None,'chg':t['chg'],'cw0':t['cw0'],'cw1':t['cw1']} for g,t in EL.items() if t['n']}
 # 冷門：AI 有冇幫到？（模型冷門按 AI 意見分組比較）
 def st(L):
     L=[p for p in L if p[7] is not None];n=len(L)
@@ -238,7 +270,7 @@ for k,x in T['matches'].items():
 CR.sort(key=lambda z:T['matches'][z[0]]['utc'],reverse=True)
 clv_out={'g':{g:clvst(L) for g,L in CG.items()},'early_late':clvst(EL),'late_close':clvst(LC),'recent':CR[:30],
          'since':min((r['at'] for x in T['matches'].values() for r in x['mkts'] if r.get('at')),default=None)}
-D['track']={'clv':clv_out,'arena':arena_out,'dogl':dogl,'pkai':pkai,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
+D['track']={'el':el_out,'clv':clv_out,'arena':arena_out,'dogl':dogl,'pkai':pkai,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
             'picks':picks,'parlays':[dict(p,k=pk) for pk,p in T['parlays'].items()]}
 open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
 st=sum(1 for x in T['matches'].values() if x['res']);print('track matches',len(T['matches']),'settled',st,'picks',len(picks),'parlays',len(T['parlays']))

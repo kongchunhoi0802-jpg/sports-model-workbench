@@ -20,6 +20,7 @@ NOSEARCH={'DEEPSEEK_API_KEY'}
 prov=next(((k,u,m) for k,u,m in P if os.environ.get(k)),None)
 D=json.load(open('data.json'));M=D['markets']
 cache=json.load(open('ai_auto.json')) if os.path.exists('ai_auto.json') else {}
+HL=dict(ok=0,fail=0,at=0,af=0,fm='',am='',nobal=0)  # 今次更新 AI 成功／失敗次數，用嚟做失靈提示
 now=dt.datetime.now(dt.timezone.utc);H=float(os.environ.get('AI_HOURS',36));MAX=int(os.environ.get('AI_MAX',12))
 def key(sp,m): return f"{sp}|{m['utc']}|{m['home']}|{m['away']}"
 def ts(m): return dt.datetime.fromisoformat(m['utc'].replace('Z','+00:00'))
@@ -181,12 +182,12 @@ def indep(p):
     p=p.replace('如果沒有明確優勢，lean 用空陣列。','lean 只放你估嘅機會率高過賠率保本所需（1/賠率）嘅選項；如果冇，用空陣列。')
     return p
 def arena(sp,m,p,only=None):
-    out={};p=indep(p)
+    out={};p=indep(p);HL['at']+=len(only or ARENA)
     for mdl in (only or ARENA):
         try:
             c=clean(sp,m,arena_one(mdl,p))
             out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary')},ind=1)
-        except Exception as e: print('arena fail',mdl,repr(e)[:120])
+        except Exception as e: print('arena fail',mdl,repr(e)[:120]);HL['af']+=1;HL['am']=f'{ARENA_NAME.get(mdl,mdl)}：{repr(e)[:80]}'
     return out
 def call(sp,m):
     if prov[0]=='RELAY_ANY':
@@ -250,7 +251,7 @@ if prov and prov[0]=='DEEPSEEK_API_KEY':
         b=requests.get('https://api.deepseek.com/user/balance',headers={'Authorization':'Bearer '+os.environ[prov[0]]},timeout=20).json()
         bal=sum(float(x['total_balance']) for x in b['balance_infos'] if x['currency']=='CNY')
         print('DeepSeek balance CNY',bal)
-        if bal<float(os.environ.get('AI_MIN_BAL') or 1): print('AI: DeepSeek 餘額不足，暫停');MAX=0
+        if bal<float(os.environ.get('AI_MIN_BAL') or 1): print('AI: DeepSeek 餘額不足，暫停');MAX=0;HL['nobal']=1
     except Exception as e: print('AI balance check fail',repr(e)[:120])
     if now.weekday()<5 and (1<=now.hour<4 or 6<=now.hour<10): H=min(H,4.0);print('AI: DeepSeek 繁忙時段，只分析 4 小時內場次')
 BED=set();REDO_A=set()
@@ -332,7 +333,7 @@ if prov:
             if sp=='football' and not pk_ and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             oldA=None
             try:
-                raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;print('AI ok',k)
+                raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;HL['ok']+=1;print('AI ok',k)
                 if k+'|old' in cache:
                     o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+(0 if k in BED else 1)
                     if o_.get('asof'):
@@ -349,7 +350,7 @@ if prov:
                     if not A and oldA and oldA[0]: cache[k]['arena'],cache[k]['arena_asof']=oldA  # 重做全部失敗就用返舊意見
             except Exception as e:
                 if k+'|old' in cache: cache[k]=cache.pop(k+'|old')
-                print('AI fail',k,repr(e)[:200]);continue
+                HL['fail']+=1;HL['fm']=repr(e)[:100];print('AI fail',k,repr(e)[:200]);continue
     for k in [k for k in cache if k.endswith('|old')]:
         b=k[:-4]
         if b not in cache: cache[b]=cache[k]
@@ -394,6 +395,25 @@ if len(du)>=2: auto_p.append({'name':'AI 冷門 2 串','note':'由 AI 認為被�
 M['ai_parlays']=auto_p
 M['ai_asof']=max([v['asof'] for v in cache.values()],default='')
 M['ai_enabled']=bool(prov)
+# 失靈提示：連續失敗次數跨次更新累計（health.json），有一次成功就歸零
+try: HP=json.load(open('health.json'))
+except Exception: HP={}
+if HL['ok']: HP['ai_streak']=0;HP['ai_ok']=now.strftime('%Y-%m-%dT%H:%M:%SZ')
+elif HL['fail']: HP['ai_streak']=HP.get('ai_streak',0)+HL['fail'];HP['ai_msg']=HL['fm']
+if HL['at']:
+    if HL['af']<HL['at']: HP['ar_streak']=0
+    else: HP['ar_streak']=HP.get('ar_streak',0)+1;HP['ar_msg']=HL['am']
+HP['nobal']=HL['nobal']
+_miss=[]
+for sp in('football','nba'):
+    for m in M[sp]:
+        k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
+        if k in PKS and 0<hrs<=3 and k not in cache: _miss.append([m["home"],m["away"]])
+HP['miss']=_miss[:5]
+_soon=[m for sp in('football','nba') for m in M[sp] if 0<(ts(m)-now).total_seconds()/3600<=24]
+HP['n24']=len(_soon);HP['o24']=sum(1 for m in _soon if any(r.get('o') for r in m['mkts']))
+json.dump(HP,open('health.json','w'),ensure_ascii=False)
+M['health']=dict(HP,enabled=bool(prov))
 D['generated_at']=now.strftime('%Y-%m-%dT%H:%M:%SZ')
 open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
 print('AI views attached',sum(1 for sp in('football','nba') for m in M[sp] if 'ai' in m),'parlays',len(M['ai_parlays']))

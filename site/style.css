@@ -428,3 +428,6 @@ details.pk-safe>summary{color:inherit}
 #pk-seg{margin-bottom:12px}
 @media (max-width:520px){.pv-bet{align-items:flex-start;text-align:left;margin-left:0}}
 .fx-hp{grid-column:1/-1;order:9;line-height:1.5}
+
+.hl-bar{margin:8px 0;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,#d9534f 12%,var(--surface));border:1px solid color-mix(in srgb,#d9534f 45%,transparent);font-size:14px;line-height:1.5}
+.hl-bar b{color:#ff7b72}.hl-bar p{margin:4px 0 0}

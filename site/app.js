@@ -332,7 +332,10 @@ async function renderLog(reload=true){
    <div class="card"><div class="k">按日命中</div><div class="v">${dDone.length?fmtP(dWin/dDone.length):'-'}</div><div class="s">賺 ${dWin} 日 / 蝕 ${dLose} 日${dDone.length-dWin-dLose?' / 打和 '+(dDone.length-dWin-dLose)+' 日':''}${(()=>{const f=(((DATA||{}).markets||{}).backtest||{}).filters;const q=f&&f.find(x=>x.dn);return q?`<br>回測（足球勝負）：${fmtP(q.dwin/q.dn)}（${q.dn} 日）`:'';})()}</div></div>
    <div class="card"><div class="k">待定</div><div class="v">${pend.length}</div><div class="s">注額 ${pend.reduce((a,b)=>a+b.stake,0).toFixed(0)}</div></div>`;renderMyRev();
   const chron=bets.filter(b=>b.status!=='待定').slice().sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);let cum=0;
-  drawChart('log',$('#log-chart'),{type:'line',data:{labels:chron.map(b=>b.date.slice(5)),datasets:[{label:'累計盈虧',data:chron.map(b=>+(cum+=pnl(b)).toFixed(2)),borderColor:'#3ecf8e',backgroundColor:'#3ecf8e22',fill:true,stepped:true,pointRadius:2}]},options:chartOpts({})});
+  const B0=PK.bank||1500,bk=[B0];chron.forEach(b=>bk.push(+(B0+(cum+=pnl(b))).toFixed(2)));
+  {let pk=B0,dd=0,ls=0,lsM=0;bk.forEach(v=>{pk=Math.max(pk,v);dd=Math.max(dd,pk-v);});chron.forEach(b=>{if(b.status==='輸'||b.status==='輸半'){ls++;lsM=Math.max(lsM,ls);}else if(WINS.has(b.status))ls=0;});
+   const now_=bk[bk.length-1],e=$('#log-bk');if(e)e.innerHTML=chron.length?`而家 <b class="${now_>=B0?'pos':'neg'}">${now_.toFixed(0)}</b>（起始 ${B0}）　最高 ${pk.toFixed(0)}　最大回落 <b class="${dd/pk>0.2?'neg':''}">${dd.toFixed(0)}（${(dd/pk*100).toFixed(0)}%）</b>　最長連輸 ${lsM} 注${dd/pk>0.2?'<br><span class="neg">回落超過兩成，建議減細注碼或者停一停。</span>':''}`:'未有已結算注單。';}
+  drawChart('log',$('#log-chart'),{type:'line',data:{labels:['起始'].concat(chron.map(b=>b.date.slice(5))),datasets:[{label:'本金',data:bk,borderColor:'#3ecf8e',backgroundColor:'#3ecf8e22',fill:true,stepped:true,pointRadius:2},{label:'起始本金',data:bk.map(()=>B0),borderColor:'#8d9aa8',borderDash:[4,4],pointRadius:0,fill:false}]},options:chartOpts({})});
   const gD={};bets.forEach(b=>{(gD[b.date]=gD[b.date]||[]).push(b);});
   const dk=Object.keys(gD).sort().reverse().slice(0,30);
   $('#log-daily').innerHTML=dk.length?`<div class="table-wrap"><table class="mini"><thead><tr><th>日期</th><th>注單</th><th>贏</th><th>輸</th><th>待定</th><th>注額</th><th>盈虧</th><th>回報率</th></tr></thead><tbody>${dk.map(d=>{const L=gD[d],st=L.filter(b=>b.status==='贏'||b.status==='輸'),sk=st.reduce((a,b)=>a+b.stake,0),pr=L.reduce((a,b)=>a+pnl(b),0);
@@ -854,6 +857,13 @@ function clvHTML(){const C=(DATA.track||{}).clv;if(!C)return '';const G=C.g||{};
     <p class="small"><b>結論</b>　${vd}</p><p class="small">${tm}</p>
     <div class="table-wrap"><table class="mini"><thead><tr><th>類別</th><th>注數</th><th>贏收盤</th><th>平均 CLV</th></tr></thead><tbody>${row('模型值博',V)}${row('今日精選',J)}${row('AI 傾向',G['AI'])}${row('臨場價 vs 收盤',L)}</tbody></table></div>
     ${rc?`<p class="small"><b>最近</b></p><div class="table-wrap"><table class="mini"><thead><tr><th>場次</th><th>賠率</th><th>CLV</th></tr></thead><tbody>${rc}</tbody></table></div>`:''}</details>`;}
+function elHTML(){const E=(DATA.track||{}).el||{};const A=E['全部']||{};const need=30,sg=v=>v==null?'—':(v>=0?'+':'')+(v*100).toFixed(1)+'%';
+  const vd=!A.n||A.n<need?`未夠數據：要約 ${need} 場重做過嘅已完場賽事先有結論（而家 ${A.n||0} 場）。`:
+    (A.ll1<A.ll0-0.01?'<span class="pos">重做（瞓前／臨場）嘅意見明顯準啲，有改口就跟改口後嘅意見，可以等重做先落注。</span>':A.ll1>A.ll0+0.01?'<span class="neg">早分析反而準啲，改口未必值得跟，可以照早分析落注。</span>':'<span class="amber">早分析同重做準確度差唔多，唔使特登等重做先落注。</span>');
+  const row=(g,t)=>t&&t.n?`<tr><td>${g}</td><td class="mono">${t.n}</td><td class="mono">${t.ll0.toFixed(3)} → <b class="${t.ll1<t.ll0?'pos':t.ll1>t.ll0?'neg':''}">${t.ll1.toFixed(3)}</b></td><td class="mono">${fmtP(t.h0)} → ${fmtP(t.h1)}</td><td class="mono">${sg(t.r0)} → ${sg(t.r1)}</td></tr>`:'';
+  return `<details class="pk-safe fold"><summary><h3>早分析定臨場分析準</h3></summary><p class="small mut">同一場波，比較 AI 第一次分析同之後瞓前或臨場重做嘅意見，邊次準啲。只計有重做過、已完場嘅場次。「預測誤差」越細越準，莊家水平大約係 ${A.n?A.llm.toFixed(3):'—'}。</p>
+    <p class="small"><b>結論</b>　${vd}</p>
+    ${A.n?`<div class="table-wrap"><table class="mini"><thead><tr><th></th><th>場數</th><th>預測誤差</th><th>首選命中</th><th>傾向回報</th></tr></thead><tbody>${row('全部',A)}${row('瞓前',E['瞓前'])}${row('臨場',E['臨場'])}</tbody></table></div><p class="small">箭咀左邊係早分析，右邊係重做。改口 ${A.chg} 場：早意見中 ${A.cw0} 場，改口後中 ${A.cw1} 場。</p>`:''}</details>`;}
 function learnerHTML(){const L=(DATA.track||{}).learner;if(!L)return '';
   const dy=(L.diary||[]).slice(0,3).map(d=>`<p class="small"><b>${esc(d.day)}</b>　${esc(d.txt)}</p>`).join('');
   const nt=(L.notes||[]).map(n=>{const b=n.bt&&n.bt.n>=30?`回測同類推介 ${n.bt.n} 注，回報 ${n.bt.roi>=0?'+':''}${(n.bt.roi*100).toFixed(1)}%`:'';
@@ -1000,7 +1010,7 @@ function reviewHTML(list){if(!list||!list.length)return '';
     return `<details class="rv${lost?' lost':''}"><summary><b>${esc(zh(v.home))} ${v.res[0]} : ${v.res[1]} ${esc(zh(v.away))}</b><span class="small mut">${pkTime({utc:v.utc})}　${nba(v)?'NBA':esc(v.lg)}　${picks.filter(p=>p.pnl>0).length} 贏 ${picks.filter(p=>p.pnl<0).length} 輸</span></summary>${ps}
       <table class="mini rv-st"><thead><tr><th></th><th>${esc(zh(v.home))} : ${esc(zh(v.away))}</th></tr></thead><tbody>${st.filter(([,k])=>v.st.h[k]!=null).map(([n,k])=>`<tr><td>${n}</td><td class="mono">${S(v,k)}</td></tr>`).join('')}</tbody></table>${gl}${ai}</details>`;}).join('');
   return `<details class="pk-safe fold rv-box" open><summary><h3>賽後檢討（你買過嘅）　${list.length} 場</h3></summary><p class="small mut">只檢討你記錄咗、已經完場嘅注（包括串關每一關），用 ESPN 技術統計睇點解贏／輸。保留最近 7 日。</p>${top}${rows}</details>`;}
-async function renderMyRev(){const el=$('#log-review');if(!el)return;await loadRevs();el.innerHTML=reviewHTML(myReviews())+learnHTML()+clvHTML()+learnerHTML();}
+async function renderMyRev(){const el=$('#log-review');if(!el)return;await loadRevs();el.innerHTML=reviewHTML(myReviews())+learnHTML()+clvHTML()+elHTML()+learnerHTML();}
 function pkParl(L){const G=L.filter(x=>x.main.ev>0&&x.main.ps>=0.5).map(x=>({m:x.m,r:x.main}));const C=[];
   if(G.length>=2)C.push(['精選 2 串 1','今日精選頭兩注（期望值正數、勝率 50% 以上）。',G.slice(0,2)]);
   if(G.length>=3)C.push(['精選 3 串 1','今日精選頭三注。',G.slice(0,3)]);
@@ -1060,6 +1070,15 @@ function wirePick(){const g=(id,k,num)=>{const e=$(id);if(!e)return;e.addEventLi
   g('#pk-win','win',1);g('#pk-n','n',1);g('#pk-bank','bank',1);g('#pk-mode','mode');g('#pk-sp','sp');$$('#pk-seg button').forEach(b=>b.addEventListener('click',()=>{const sel=$('#pk-sp');sel.value=b.dataset.sp;if(b.dataset.sp==='nba'&&PK.win<48){$('#pk-win').value='48';PK.win=48;}sel.dispatchEvent(new Event('change'));$$('#pk-seg button').forEach(x=>x.classList.toggle('on',x===b));}));
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#pk-modal').hidden){$('#pk-modal').hidden=true;document.body.classList.remove('noscroll');}});}
 
+function healthBar(){const el=$('#hlbar');if(!el||!DATA)return;const H=(DATA.markets||{}).health||{},P=[];
+  const mi=DATA.generated_at?Math.round((Date.now()-hk(DATA.generated_at))/60000):0;
+  if(mi>90)P.push(`數據已經 ${mi>=120?Math.floor(mi/60)+' 小時':mi+' 分鐘'}冇更新，賠率同推介可能過時，落注前請自己再核對。`);
+  if(H.enabled){if(H.nobal)P.push('AI 服務餘額不足，AI 分析暫停咗。');
+    else if((H.ai_streak||0)>=3)P.push(`AI 分析連續失敗 ${H.ai_streak} 次${H.ai_ok?'（上次成功：'+hkDate(hk(H.ai_ok)).slice(5).replace('-','月')+'日 '+hkTime(hk(H.ai_ok))+'）':''}，新場次可能未有 AI 意見。`);
+    if((H.ar_streak||0)>=3)P.push(`AI 擂台連續 ${H.ar_streak} 次全部冇回覆。`);
+    if((H.miss||[]).length)P.push(`今日精選有 ${H.miss.length} 場 3 小時內開波但未有 AI 分析：${H.miss.map(z=>Array.isArray(z)?esc(zh(z[0]))+' vs '+esc(zh(z[1])):esc(z)).join('、')}。`);}
+  if(H.n24>=3&&!H.o24)P.push('未來 24 小時嘅場次全部冇賠率，賠率來源可能出咗問題。');
+  el.hidden=!P.length;el.innerHTML=P.length?'<b>系統提示</b>'+P.map(x=>`<p>${x}</p>`).join(''):'';}
 async function init(){
   const LIVE='https://raw.githubusercontent.com/kongchunhoi0802-jpg/sports-model-workbench/main/data/data.json';
   let live=false;
@@ -1068,7 +1087,8 @@ async function init(){
   const stamp=()=>{const e=$('#stamp');if(!e)return;if(!DATA.generated_at){e.textContent='數據快照 '+DATA.generated;return;}const t=hk(DATA.generated_at),mi=Math.max(0,Math.round((Date.now()-t)/60000));
     const ago=mi<1?'啱啱':mi<60?mi+' 分鐘前':Math.floor(mi/60)+' 小時 '+(mi%60)+' 分鐘前';e.className='stamp'+(mi>45?' old':'');
     e.textContent=`上次更新：${hkDate(t).slice(5).replace('-','月')}日 ${hkTime(t)}（${ago}）${live?'　每 15 分鐘自動更新':''}${mi>45?'　更新遲咗，可能 GitHub 排隊緊':''}`;};
-  stamp();clearInterval(window._stT);window._stT=setInterval(stamp,60000);
+  healthBar();
+  stamp();clearInterval(window._stT);window._stT=setInterval(()=>{stamp();healthBar();},60000);
   $$('#tabs button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));$$('.dnav button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.dt)));
   $$('#rec-seg button').forEach(b=>b.addEventListener('click',()=>{RS.sport=b.dataset.sport;$$('#rec-seg button').forEach(x=>x.classList.toggle('on',x===b));renderRec();}));
   $('#rec-mkt').addEventListener('change',e=>{RS.mkt=e.target.value;renderRec();});
