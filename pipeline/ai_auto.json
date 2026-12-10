@@ -2563,5 +2563,503 @@
    }
   },
   "arena_asof": "2026-12-10 12:15 HKT"
+ },
+ "nba|2026-12-11T03:00:00Z|Golden State Warriors|Denver Nuggets": {
+  "summary": "勇士受傷兵問題困擾，Jimmy Butler、Moses Moody 及 Kristaps Porzingis 確認缺陣，Gary Payton II 亦列每日觀察，戰力折損明顯；金塊陣容相對完整，僅 Jamal Murray 列每日觀察。盤口開出金塊客讓 1.5 分、總分 231.5 分，本地模型預期總分 225.7 分顯著低於莊家盤口，在勇士陣容缺損下小分略具數據優勢。",
+  "risk": "Jamal Murray 若最終缺陣將削弱金塊進攻火力，反之若雙方手感爆發三分命中率異常偏高則可能擊穿小分。",
+  "src": [
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHizNgBBPXBLjEngMoloClIudn8kbzcM_YEptz1vdAjL0lb3pdT1lOg7UlA-ekWPF_VUff_1tM4RXomUAOcCrs56SQucLOdcx5LcUei0ZEwh2qSJQ39NIHq345VQZiyLlu_Xq6UJqgLN8pXuO98InEAjMMkrnoKBGu7tMo="
+   },
+   {
+    "t": "realgm.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhGAe5Wwfi2Zd6EA_KB3v8nffIsYv8lheF3BAiddI7EdrM9Y5thlYaXu4WjocjshOGmgevCFaP6ftap4rUAv4aSo2EEw_psIqJGroeuvw9ePhZdzMSm0UL222pIxL9WyqrajnfRskreFXlh5zeVM-VqdfgfxWGOTSE3mxVd7ZasWwO1wZXD3nW4QCnMSyrdY1whYruPzhsK3Usce_rgFv7"
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.475,
+   0.525
+  ],
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低至中"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-10 13:15 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "勇士受傷兵名單嚴重打擊，多名核心輪換缺陣，面對戰力較完整的金塊缺乏足夠勝算，賠率約 1.97 亦非大冷門且無值博空間。",
+   "m": "勝負",
+   "o": 1.971,
+   "ev": -0.0398,
+   "ps": 0.4872
+  },
+  "ou": {
+   "line": 231.5,
+   "over": 0.475
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": null,
+    "ml": [
+     0.45,
+     0.55
+    ],
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主勝賠率1.971未達2.5冷門定義，且勇士三大主力缺陣，主勝概率約45%低於保本約50.7%",
+     "m": "勝負",
+     "o": 1.971,
+     "ev": -0.0398,
+     "ps": 0.4872
+    },
+    "ou": {
+     "line": 231.5,
+     "over": 0.49
+    },
+    "summary": "勇士缺少Butler、Porzingis與Moody三大主力，主場殘陣難高估；金塊僅Spencer Jones缺陣，Jamal Murray雖每日觀察但未確認缺陣。主勝賠率1.971隱含約48.7%無水位概率，我估算勇士主勝約45%、客勝約55%，客勝略被低估。讓球勇士受讓1.5分有輕微值博，因為主場受讓且金塊近況不穩。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.48,
+     0.52
+    ],
+    "lean": [],
+    "dog": {
+     "s": "無",
+     "view": "不確定",
+     "why": "所列選項全部低於 2.5，冇符合門檻嘅冷門選項。"
+    },
+    "ou": {
+     "line": 231.5,
+     "over": 0.49
+    },
+    "summary": "按你提供嘅名單，勇士有 Butler、Moody 同 Porziņģis 缺陣，金塊有 Spencer Jones 缺陣，Murray 同 Gary Payton II 仍屬每日觀察，兩份傷兵資料未見直接矛盾。兩隊近五場同為兩勝三負，考慮勇士主場同雙方缺陣情況，我估金塊有 52% 勝算，略為佔優。未有首發、賽程密度、近期對賽、勇士整體投射效率同兩隊三分表現嘅可核實資料，所以主隊受讓 1.5 同大小 231.5 都未見有足夠優勢。消息未附可核實嘅日期或原文連結，估算以所提供資料準確為前提。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": null,
+    "ml": [
+     0.44,
+     0.56
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主勝賠率約1.97，未到2.5冷門線；勇士三名重要球員同時傷缺，主場直勝未見被低估。",
+     "m": "勝負",
+     "o": 1.971,
+     "ev": -0.0398,
+     "ps": 0.4872
+    },
+    "ou": {
+     "line": 231.5,
+     "over": 0.47
+    },
+    "summary": "勇士主場迎戰，但ESPN確認Butler（膝）、Porziņģis（病）同Moody（膝）全部傷缺，Payton II膝傷只係每日觀察、未算確定缺陣；金塊方面ESPN只列Spencer Jones拇指傷缺，搜尋另指Murray腳踝每日觀察，兩項資料有出入，故唔當Murray已缺陣。兩邊近五場都係兩勝三負，首發未公佈，主場只能部分抵銷勇士鋒線同內線缺口。獨立估計客勝約56%，較盤口公平機率約51%高出逾3個百分點，主因係勇士同時少三名有角色球員而金塊確認缺陣價值較低；若Murray最終缺席，呢個差距會明顯收窄。總分231.5欠缺節奏同投射數據，只略偏細，未夠支持傾向。",
+    "ind": 1
+   },
+   "Qwen Max": {
+    "p3": null,
+    "ml": [
+     0.48,
+     0.52
+    ],
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主勝賠率未達冷門門檻，且勇士多名主力缺陣，主場優勢未足以形成明顯冷門值博。",
+     "m": "勝負",
+     "o": 1.971,
+     "ev": -0.0398,
+     "ps": 0.4872
+    },
+    "ou": {
+     "line": 231.5,
+     "over": 0.49
+    },
+    "summary": "勇士主場但 Porzingis、Moody 及 Butler III 均缺陣，輪換深度受壓；金塊主要缺陣為 Spencer Jones，而 Murray 每日觀察帶來不確定性。兩隊近5場同為2勝3負，狀態接近，我因此只給予客隊輕微優勢，估客勝約52%、主勝約48%。與部分歐盤客勝隱含約55%相比，我的客勝機率低逾3個百分點，因主場因素及 Murray 未明抵銷部分客隊優勢；主要讓球與大小未見明顯值博。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-10 13:15 HKT"
+ },
+ "nba|2026-12-11T03:00:00Z|Los Angeles Lakers|Utah Jazz": {
+  "summary": "湖人當家球星 Luka Dončić 因右小腿受傷缺陣，進攻火力大打折扣；然而爵士傷兵情況同樣嚴重，包括得分主力 Lauri Markkanen 及 Jaren Jackson 等多人缺陣。雖然爵士上仗大勝公鹿，但陣容深度殘缺，作客面對整體戰績 18 勝 5 負的湖人依然面臨嚴峻考驗。",
+  "risk": "Dončić 缺陣令湖人進攻組織及外線投射穩定性大減，若爵士外線手風延續上仗火熱狀態，有爆冷或守住受讓盤的可能。",
+  "src": [
+   {
+    "t": "wtvbam.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESXbEpyfixvvUvQCUc8ZVFg1Jn67_-dYA-NzRcvXfRLaD9nz2LCpQJJNID8BKxgpWznDQevCvSBUZfhpr-xBcgJm-a7ZCsmMsqaypfnBE-1R5FLFreHlHnFoKIdqr0CAeyQX1GBy9zHB_awgz0N6BczKPz9CxKMkvaq5DOy_2ndOzuL1OiPas="
+   },
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8IiGja9nzfg1fYvt7A8W3zKVqpbHcnGfd-U0faVUjk7JEZWRWo0-S4SOTCAJPBTOwYZ7Ln4TUWtnScGkvoQqWgWwgytpzo5uw17dOubMFyzQbsbLcYP06pzVNsJ21CoB53JYxL1vr7WyklAhE07dPGtTgvDM="
+   },
+   {
+    "t": "saintpicks.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6fLQUMZ4rV8lDV54nYFztzNWj_ZOnkboJv8vA5iYLi3opEXGBB_3VSEtPTWfBLwUhpZ1IrPTTYnmMPCw1lPaFUrbW-PZpVzzqbWcT1aGbv8W8Ffk2p5IQc9928TNZTudnDkhWEleHA2NIdUFj9bhkVjsFrPaJDEP3v6f_"
+   },
+   {
+    "t": "rotowire.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElsYP0KTEWmvdxPdYnKlMM2P9Sx6i-Qe7NATDNb8TQVWvdVzewkrWQfcxBd22rbHoydcDcEKXYwCsygNwgcrLOCGh21_ALH0tzM8WrpdRavyX6xOcLEmrZT2wUHxOWkU4w0C2-_nfwRd4uA6j6QOJWy-SfIJpBkgaFQV2RIWPhZ7FvwXmEPECw1SVvmXD4a0mirKmb2qM="
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.665,
+   0.335
+  ],
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-10 13:21 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "雖然 Dončić 缺陣令冷門有想像空間，但爵士自身缺少 Markkanen 及 Jackson 等核心主力，客戰戰力受損嚴重，2.98 賠率未見足夠值博空間。",
+   "m": "勝負",
+   "o": 2.98,
+   "ev": -0.0328,
+   "ps": 0.3246
+  },
+  "ou": {
+   "line": 222.5,
+   "over": 0.505
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": null,
+    "ml": [
+     0.73,
+     0.27
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "爵士缺少Markkanen、Jackson等主力，客場6勝18負，爆冷機會低。",
+     "m": "勝負",
+     "o": 2.98,
+     "ev": -0.0328,
+     "ps": 0.3246
+    },
+    "ou": {
+     "line": 222.5,
+     "over": 0.46
+    },
+    "summary": "湖人缺少Doncic，但主場對爵士仍具明顯優勢；爵士多名主力缺陣（ESPN列Mykhailiuk為Out，消息則成疑，本文按Out處理），客場戰績差，客勝概率約27%低於賠率隱含。總分方面，雙方核心得分手缺陣，大分概率僅約46%，低於盤口五五。讓分盤接近五五，因Doncic缺陣令湖人大勝能力存疑。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.68,
+     0.32
+    ],
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "Dončić 缺陣令爵士有較大爆冷空間，但爵士亦有多名主力缺陣，估計客勝機率 32%，低過 2.98 賠率所需嘅 33.6%。",
+     "m": "勝負",
+     "o": 2.98,
+     "ev": -0.0328,
+     "ps": 0.3246
+    },
+    "ou": {
+     "line": 222.5,
+     "over": 0.49
+    },
+    "summary": "湖人同爵士近五場都係 3 勝 2 負，湖人今季整體戰績較好，加上主場優勢，我估主勝 68%。Dončić 缺陣削弱湖人得分能力，但爵士亦缺少 Markkanen、Jackson 同 Green，而 Mykhailiuk 喺 ESPN 名單列為缺陣、搜尋摘要就列為成疑。兩隊都未有確認首發，亦缺乏可核實嘅近期投射效率同三分數據，所以對湖人讓 6.5 分保持審慎。兩邊都有主要得分球員缺陣，222.5 分偏向小分，但估計機率未達保本門檻。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": null,
+    "ml": [
+     0.65,
+     0.35
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "客勝保本只需約33.6%，Dončić缺陣令湖人進攻上限明顯下降，我估客勝約35%，略高於保本線；但爵士同樣缺多名主力，優勢很薄。",
+     "m": "勝負",
+     "o": 2.98,
+     "ev": -0.0328,
+     "ps": 0.3246
+    },
+    "ou": {
+     "line": 222.5,
+     "over": 0.44
+    },
+    "summary": "湖人主場、累計18勝5負且剛勝塘鵝、雷霆，但得分王Dončić（場均35.9、右小腿）確定缺陣，本季已第3次缺席，短盤主勝1.418要約70.5%先保本，我只獨立估約65%，差距逾3個百分點。爵士僅6勝18負，亦缺Markkanen、Jaren Jackson、Josh Green；Mykhailiuk被ESPN列作缺陣，搜尋卻寫成疑，兩者矛盾。正式首發未公佈，外媒只預計湖人Reaves、Kessler、爵士George、Bailey等，亦無換帥。雙方核心都缺陣，我偏向小222.5；讓球欠三分與整體投射數據，按過往教訓不靠主場受讓、維持保守。",
+    "ind": 1
+   },
+   "Qwen Max": {
+    "p3": null,
+    "ml": [
+     0.68,
+     0.32
+    ],
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "爵士多名主力缺陣且客場作戰，即使湖人缺少 Luka Dončić，爵士要穩定爆冷仍不足。",
+     "m": "勝負",
+     "o": 2.98,
+     "ev": -0.0328,
+     "ps": 0.3246
+    },
+    "ou": {
+     "line": 222.5,
+     "over": 0.46
+    },
+    "summary": "湖人主場對爵士，雖然 Luka Dončić 缺陣會明顯削弱進攻，但爵士缺 Lauri Markkanen、Jaren Jackson Jr.、Josh Green，而 Svi Mykhailiuk 的資料出現成疑與 Out 矛盾，本分析按較保守缺陣處理。湖人戰績與主場優勢仍較明顯，預期勝算較高，但缺少 Luka 後要贏穿 -6.5 仍有不確定性。大小分方面，兩隊主要得分點缺陣，加上爵士上仗高分可能屬手風異常，傾向保守看小。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-10 13:21 HKT"
+ },
+ "nba|2026-12-11T03:00:00Z|Sacramento Kings|Minnesota Timberwolves": {
+  "summary": "帝王正遭遇5連敗且日前剛解僱主教練，主力得分手Zach LaVine繼續缺陣，球隊處於動盪期。灰狼雖然有Anthony Edwards等主力缺陣（LaMelo Ball在ESPN列缺陣但新聞列成疑），但仍保持4連勝佳態。盤口開出客讓9.5分，模型預期灰狼淨勝11.5分，整體戰力依然明顯佔優。",
+  "risk": "灰狼核心Anthony Edwards缺陣令進攻火力打折，若外線三分命中率欠佳可能無法拉開比分覆蓋讓分盤。",
+  "src": [
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMMtka6etuxqSqC7lzQVE9O5bUxgweJZ7iQdZkyjt9ntvfuotSeH6edChx72UUKa1RzG7nz5kI3Z84hHH0r2omv9gXz8K0In0xZ6Fp0ltUWidV8HoQLHG71fb2XkHR4yd4eAub92Xw-Hs1l_zlnSyok6cVQI6s6BIclFjgBw=="
+   },
+   {
+    "t": "rotowire.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFglfjPHFXAi7Cd-NGoAgS3AnongqlIVcJwF13KXkjgHTcA3hFa8o0rPq2uwLjX3sIag8-wlc0TLhGDtKeCV0PxosZ1nAKozift_mHt6-wZEZ7V82o4ETwMDCqkWm9daMJcdA6gb9U_ylHkjEvzqCJtEH9duv6csv1qLkTUutbG7wxtG8ASHviBdd14Olp-qh1JbTiRDSjEnmQxz_mFITxbC2k="
+   },
+   {
+    "t": "sactownsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG4MYxyzNss1YOv6PNu-Dpcpgul_nJF6mv9rb4tTUUCL0A-VCKMwF-XdSwQh6VZtDPT1elOhTqw9jcwXU75T57X6Z_PALgpQHUzetZYYx7vdowCaOt_uoqRaL6WivtZ0-So7LeXxYeN9Ya5G-SWbN8bKtiZb_BQNnm3__g"
+   },
+   {
+    "t": "rotowire.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFglfjPHFXAi7Cd-NGoAgS3AnongqlIVcJwF13KXkjgHTcA3hFa8o0rPq2uwLjX3sIag8-wlc0TLhGDtKeCV0PxosZ1nAKozift_mHt6-wZEZ7V82o4ETwMDCqkWm9daMJcdA6gb9U_ylHkjEvzqCJtEH9duv6csv1qLkTUutbG7wxtG8ASHviBdd14Olp-qh1JbTiRDSjEnmQxz_mFITxbC2k="
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.21,
+   0.79
+  ],
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低"
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-10 13:25 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "帝王深陷連敗且換帥陣容不整，缺乏穩定進攻點，即使灰狼主力缺陣亦難有足夠本錢爆冷勝出。",
+   "m": "勝負",
+   "o": 4.31,
+   "ev": -0.085,
+   "ps": 0.2123
+  },
+  "ou": {
+   "line": 217.5,
+   "over": 0.51
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": null,
+    "ml": [
+     0.27,
+     0.73
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低"
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低至中"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "灰狼缺少Anthony Edwards等主力，讓球深且帝王主場受讓；主勝賠率4.31已反映弱勢，但獨立估約27%高於保本23.2%。",
+     "m": "勝負",
+     "o": 4.31,
+     "ev": -0.085,
+     "ps": 0.2123
+    },
+    "ou": {
+     "line": 217.5,
+     "over": 0.46
+    },
+    "summary": "灰狼雖近4連勝，但Anthony Edwards、Donte DiVincenzo等主力缺陣，McDaniels又列成疑但預計首發，資訊有矛盾，讓9.5分偏深。帝王5連敗兼換帥，LaVine與Simmons缺陣，基本面差，但主場受讓有邊際值博；我獨立估主勝約27%，較客勝賠率隱含約81%低約8個百分點，主勝保本只需23.2%。總分217.5在雙方缺兵下我略估小分，但只屬低信心。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.27,
+     0.73
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低"
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "灰狼兩名主要後場球員缺陣，令帝王有較大機會喺主場爆冷，我估主勝率比保本門檻高約 3.8 個百分點。帝王五連敗兼缺 LaVine，呢個差距有可能落喺估算誤差之內。",
+     "m": "勝負",
+     "o": 4.31,
+     "ev": -0.085,
+     "ps": 0.2123
+    },
+    "ou": {
+     "line": 217.5,
+     "over": 0.49
+    },
+    "summary": "按你提供嘅近五場資料，灰狼四連勝、帝王五連敗，帝王亦啱啱換帥，所以我仍估灰狼較大機會贏。灰狼缺 Edwards 同 DiVincenzo，帝王亦缺 LaVine，但我估灰狼後場嘅進攻同投射損失會拉近差距，因此帝王主勝估 27%，高過保本所需嘅 23.2%，灰狼客勝估 73%，低過所需嘅 80.9%。我估帝王 +9.5 過盤率係 56%，高過保本所需嘅 52.4%，主要因為灰狼後場缺員削弱拉開比分嘅把握，但缺乏兩隊近期整體投射效率同三分數據，信心偏低。LaMelo Ball 喺 ESPN 名單列缺陣，但搜尋摘要列出戰成疑，McDaniels 亦係出戰成疑但列入預計首發，加上未有可核實嘅近期節奏、主客場效率、賽程密度或對賽數據，217.5 大小盤未見優勢。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": null,
+    "ml": [
+     0.34,
+     0.66
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中"
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低"
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "Edwards、DiVincenzo、Clark同時缺陣，但客勝賠率仍只有1.236；帝王雖5連敗兼換帥，主場仍有Sabonis、Murray、Hunter，主勝機會高過保本所需。",
+     "m": "勝負",
+     "o": 4.31,
+     "ev": -0.085,
+     "ps": 0.2123
+    },
+    "ou": {
+     "line": 217.5,
+     "over": 0.41
+    },
+    "summary": "雙方來源都確認灰狼缺Anthony Edwards、Donte DiVincenzo、Jaylen Clark，帝王缺Zach LaVine、Ben Simmons；LaMelo Ball在ESPN列Out、搜尋則成疑且不在預計首發，故當缺陣，Jaden McDaniels成疑但仍列正選，係主要矛盾。灰狼近況4勝1負、帝王0勝5負兼剛解僱Doug Christie，但客隊同時少咗主要進攻核心同側翼，盤口仍把灰狼定成約81%熱門兼讓9.5，我獨立估計主勝約34%、客勝約66%，同隱含機會率相差超過3個百分點，原因係缺陣未充分反映、而帝王自身低迷又限制咗冷門上調幅度。總分方面雙方主要得分手缺陣加上Gobert，傾向低於217.5；讓球沒有三分命中率同投射效率數據，按過往教訓不因主場受讓而納入。",
+    "ind": 1
+   },
+   "Qwen Max": {
+    "p3": null,
+    "ml": [
+     0.21,
+     0.79
+    ],
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "帝王五連敗、教練易帥並缺LaVine與Simmons，即使灰狼有主力傷兵，主勝機會仍難高於保本。",
+     "m": "勝負",
+     "o": 4.31,
+     "ev": -0.085,
+     "ps": 0.2123
+    },
+    "ou": {
+     "line": 217.5,
+     "over": 0.49
+    },
+    "summary": "帝王近5場全敗且剛解僱教練，主場面對4連勝灰狼，整體形勢明顯偏客。傷兵資訊有矛盾：LaMelo Ball被列缺陣又稱成疑，Jaden McDaniels成疑但預計首發；帝王亦缺LaVine與Simmons。我估計灰狼仍較大概率贏波，但因客隊後場傷兵令讓球與總分不宜進取。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-10 13:25 HKT"
  }
 }
