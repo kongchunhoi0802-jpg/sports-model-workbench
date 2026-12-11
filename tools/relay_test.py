@@ -1,3 +1,4 @@
+import json
 """測試中轉站：AI 擂台模型（zly168 chat）同詞元流墟 Gemini 搜尋。唔會印出 key。"""
 import os,json,requests,time
 def chat(base,key,mdl):
@@ -35,6 +36,7 @@ if TT is not None:
         if not k: continue
         try:
             j=requests.get('https://api.tiantoken.com/api/log/token',params={'key':k},headers={'Authorization':'Bearer '+k},timeout=60).json()
+            print('LOGRAW',nm,{k:(v if k!='data' else None) for k,v in j.items()},type(j.get('data')).__name__,len(j.get('data') or []),json.dumps((j.get('data') or [{}])[0],ensure_ascii=False)[:600])
             for x in (j.get('data') or [])[:12]: print('LOG',nm,x.get('model_name'),'quota',x.get('quota'),'¥',round((x.get('quota') or 0)/500000,4),'in',x.get('prompt_tokens'),'out',x.get('completion_tokens'))
         except Exception as e: print('LOG',nm,'ERR',repr(e)[:120])
     raise SystemExit
