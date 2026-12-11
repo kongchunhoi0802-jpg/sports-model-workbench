@@ -4352,5 +4352,127 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-12"
+ },
+ "football|2026-12-11T20:15:00Z|Academico Viseu|Arouca": {
+  "sp": "football",
+  "utc": "2026-12-11T20:15:00Z",
+  "lg": "葡超",
+  "home": "Academico Viseu",
+  "away": "Arouca",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.85,
+    "ps": 0.3337,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.15,
+    "ps": 0.2919,
+    "pnl": 2.15,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.55,
+    "ps": 0.3743,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.4982,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 7 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.5018,
+    "pnl": 0.769,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.513,
+    "ps": 0.6141,
+    "pnl": 0.513,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.4,
+    "ps": 0.3859,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "19",
+    "shotsOnTarget": "4",
+    "wonCorners": "11",
+    "possessionPct": "52.8",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "5",
+    "shotsOnTarget": "3",
+    "wonCorners": "3",
+    "possessionPct": "47.2",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "20'",
+    "Penalty - Scored",
+    "Goal! Académico de Viseu 0, Arouca 1. Barbero (Arouca) converts the penalty with a right footed shot to the bo"
+   ],
+   [
+    "81'",
+    "Goal",
+    "Goal! Académico de Viseu 1, Arouca 1. João Guilherme (Académico de Viseu) right footed shot from the centre of"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
