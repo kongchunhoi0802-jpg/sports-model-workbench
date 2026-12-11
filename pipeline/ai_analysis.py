@@ -332,7 +332,9 @@ if prov and prov[0]=='RELAY_ANY':
             if miss and not _late():
                 B=arena(sp,m,v['ap'],miss);A.update(B);print('擂台補缺',k,list(B),'仍缺',[x for x in miss if ARENA_NAME.get(x,x) not in B])
                 if A: v['arena']=A;v.setdefault('arena_asof',v.get('asof'))
-            v['arr']=v.get('arr',0)+1;v.pop('ap',None)
+            v['arr']=v.get('arr',0)+1
+            A=v.get('arena') or {}
+            if v['arr']>=int(os.environ.get('ARENA_RETRY',3)) or all(ARENA_NAME.get(x,x) in A for x in ARENA): v.pop('ap',None)  # 缺咗嘅 AI 最多補 3 次
 if prov:
     HN=max(H,float(os.environ.get('AI_HOURS_NBA',22)))  # NBA 多數喺香港早上開波，提早分析
     for sp,m in sorted([(sp,m) for sp in('football','nba') for m in M[sp]],key=lambda x:(key(*x) not in PKS,x[0]!='nba',x[1]['utc'])):
