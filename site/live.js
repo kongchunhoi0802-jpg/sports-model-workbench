@@ -115,8 +115,8 @@ function renderSum(evs){const el=$('#lv-sum');if(!el)return;
     let k,lab,rank;
     if(pf>=0.9||(g.rem<3&&Math.abs(g.m)>=8)){k='done';lab='大局已定，唔使睇';rank=4;}
     else if(g.rem<6){k='end';lab='尾段，風險高';rank=3;}
-    else if(pf>=0.6&&pf<=0.85){k='hot';lab='可以考慮';rank=1;}
-    else if(pf<0.6){k='mid';lab='膠著，太難估';rank=2;}
+    else if(pf>=0.7&&pf<=0.85){k='hot';lab='可以考慮';rank=1;}
+    else if(pf<0.7){k='mid';lab='未夠把握，唔好落';rank=2;}
     else{k='mid';lab='領先太多，賠率太低';rank=2.5;}
     const sd=hf?1:-1;return{ev,g,p,pf,team,k,lab,rank,need:1.04/pf,why:F.why.filter(y=>y.d*sd>0),risk:F.why.filter(y=>y.d*sd<0),has:!!sum};}).sort((a,b)=>a.rank-b.rank||(a.k==='hot'?(b.g.rem>=12)-(a.g.rem>=12)||b.pf-a.pf:a.pf-b.pf));
   const best=R.find(x=>x.k==='hot');
@@ -126,12 +126,12 @@ function renderSum(evs){const el=$('#lv-sum');if(!el)return;
      <div class="lv-best1"><b>${nm(best)}</b><span class="small mut">${esc(best.g.detail)}</span></div>
      <div class="lv-best2">落：<b>${esc(best.team)} 獨贏</b></div>
      <div class="lv-best2">條件：馬會賠率 <b class="pos">${best.need.toFixed(2)} 或以上</b>先落，低過就唔好落</div>
-     <div class="small"><b>點解揀呢場：</b>模型勝率 ${pc(best.pf)}，喺可以考慮嘅範圍（60%–85%）入面最有把握${best.g.rem>=12?'，仲有充足時間':''}。即係大約每 10 次輸 ${Math.round((1-best.pf)*10)} 次。</div>${cbk(best.g)}
+     <div class="small"><b>點解揀呢場：</b>模型勝率 ${pc(best.pf)}，喺穩陣範圍（70%–85%）入面最有把握${best.g.rem>=12?'，仲有充足時間':''}。即係大約每 10 次輸 ${Math.round((1-best.pf)*10)} 次。</div>${cbk(best.g)}
      ${best.why.length||best.risk.length?`<div class="small mut"><b>臨場情況（參考）：</b><ul class="lv-why">${best.why.concat(best.risk).slice(0,3).map(y=>`<li>${esc(y.t)}</li>`).join('')}</ul>呢啲用 1,500 場歷史比賽測試過，證實唔到會改變結果，所以冇計入勝率。</div>`:''}</div>`
-    :`<div class="lv-best none"><div class="small mut">而家最值得考慮</div><div class="lv-best2"><b>暫時冇一場啱落，建議睇住先。</b></div><div class="small mut">要有一隊勝率去到 60%–85% 先會出建議：低過太難估，高過賠率太低。</div></div>`;
+    :`<div class="lv-best none"><div class="small mut">而家最值得考慮</div><div class="lv-best2"><b>暫時冇一場啱落，建議睇住先。</b></div><div class="small mut">穩陣模式：要有一隊勝率去到 70%–85% 先會出建議。低過未夠把握，高過賠率太低。</div></div>`;
   const rows=R.filter(x=>x!==best).map(x=>`<button type="button" class="lv-sr ${x.k}" data-id="${x.ev.id}"><div class="lv-sr1"><b>${nm(x)}</b><span class="small mut">${esc(x.g.detail)}</span></div>
     <div class="lv-sr2"><span class="lv-k">${x.lab}</span></div>
-    <div class="lv-sr3">${x.k==='done'?`<span class="mut">${esc(x.team)} 勝率 ${pc(x.pf)}，賠率太低唔值得落</span>`:`睇好 <b>${esc(x.team)}</b>（${pc(x.pf)}）：賠率 <b class="pos">${x.need.toFixed(2)}+</b> 先落`}</div>
+    <div class="lv-sr3">${x.k==='done'?`<span class="mut">${esc(x.team)} 勝率 ${pc(x.pf)}，賠率太低唔值得落</span>`:(x.k==='hot'?`睇好 <b>${esc(x.team)}</b>（${pc(x.pf)}）：賠率 <b class="pos">${x.need.toFixed(2)}+</b> 先落`:`<span class="mut">${esc(x.team)} 勝率 ${pc(x.pf)}，${x.k==='end'?'尾段變數大':x.pf<0.7?'未夠 70%':'賠率太低'}，唔好落</span>`)}</div>
     </button>`).join('');
   el.innerHTML=`<div class="lv-verdict"><h3>走地總覽（${live.length} 場進行中）</h3>${top}${rows?'<div class="small mut" style="margin:10px 0 4px">其他場</div>'+rows:''}<p class="small mut">模型只計比分、剩餘時間同賽前盤口，用 1,500 場歷史比賽校準：佢話 70% 嘅時候實際大約贏 69%。即係有把握都會輸，唔好一場落大注。睇唔到：中途傷退、馬會即時賠率，所以一定要自己對賠率。撳一場睇詳情。</p>${logHTML()}</div>`;
   if(best){const bb=el.querySelector('.lv-best');bb.dataset.id=best.ev.id;bb.style.cursor='pointer';}
@@ -233,7 +233,7 @@ function renderDetail(){
   const nA=need(1-p),nH=need(p);
   const vrow=(name,pp,n)=>`<div class="lv-need"><span>${esc(name)}<small>模型勝率 ${pc(pp)}</small></span>${n?`<b>賠率 ${n.toFixed(2)} 或以上先落</b>`:'<b class="mut">唔好落（勝負已經好明顯）</b>'}</div>`;
   const fH=p>=0.5,fp=fH?p:1-p,fN=fH?H:A,dN=fH?A:H,fn=fH?nH:nA;
-  const verdict=g.st==='in'?`<div class="lv-verdict"><h3>落邊隊</h3>${fp>0.85?`<div class="lv-need"><span>${esc(fN)}<small>模型勝率 ${pc(fp)}</small></span><b class="mut">唔好落（賠率太低）</b></div>`:fp<0.6?`<div class="lv-need"><span>${esc(fN)}<small>模型勝率 ${pc(fp)}</small></span><b class="mut">太接近，唔好落</b></div>`:`<div class="lv-need"><span>只考慮 <b>${esc(fN)}</b> 獨贏<small>模型勝率 ${pc(fp)}</small></span><b>馬會賠率 ${fn.toFixed(2)} 或以上先落</b></div>`}<p class="small mut">${esc(dN)} 勝率 ${pc(1-fp)}，低過 50%，唔考慮。每場最多只會建議一隊；勝率要喺 60%–85% 先會建議。數字每 30 秒跟比分更新。</p></div>`
+  const verdict=g.st==='in'?`<div class="lv-verdict"><h3>落邊隊</h3>${fp>0.85?`<div class="lv-need"><span>${esc(fN)}<small>模型勝率 ${pc(fp)}</small></span><b class="mut">唔好落（賠率太低）</b></div>`:fp<0.7?`<div class="lv-need"><span>${esc(fN)}<small>模型勝率 ${pc(fp)}</small></span><b class="mut">未夠把握（要 70% 以上），唔好落</b></div>`:`<div class="lv-need"><span>只考慮 <b>${esc(fN)}</b> 獨贏<small>模型勝率 ${pc(fp)}</small></span><b>馬會賠率 ${fn.toFixed(2)} 或以上先落</b></div>`}<p class="small mut">${esc(dN)} 勝率 ${pc(1-fp)}，低過 50%，唔考慮。每場最多只會建議一隊；穩陣模式：勝率要喺 70%–85% 先會建議。數字每 30 秒跟比分更新。</p></div>`
     :g.st==='pre'?`<div class="lv-verdict pre"><h3>未開賽</h3><p class="small">走地要開波後先用。想賽前落注，去「今日精選」或「賽程」睇建議。</p></div>`
     :`<div class="lv-verdict pre"><h3>已完場</h3><p class="small">揀另一場進行中嘅比賽。</p></div>`;
   el.innerHTML=`

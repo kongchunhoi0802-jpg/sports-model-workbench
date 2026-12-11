@@ -68,7 +68,7 @@ def main():
                 per = st.get('period') or 1; clk = st.get('displayClock'); rem = remain(per, clk)
                 hs, as_ = int(h.get('score') or 0), int(a.get('score') or 0)
                 p = winp(hs - as_, mu, rem); hf = p >= 0.5; pf = p if hf else 1 - p
-                if rem >= 6 and pf < 0.9:  # 同網頁一樣：尾段 6 分鐘內同大局已定唔建議
+                if rem >= 6 and 0.7 <= pf <= 0.85:  # 同網頁一樣（穩陣模式）：勝率 70%–85%、剩 6 分鐘以上先建議
                     lab = ('第%d節 %s' % (per, clk)) if per <= 4 else ('加時 %s' % clk)
                     if not g['recs'] or g['recs'][-1][0] != lab:
                         g['recs'].append([lab, as_, hs, 'h' if hf else 'a', round(pf, 3), round(1.04 / pf, 2), now.strftime('%H:%MZ')])
