@@ -68,6 +68,12 @@ def main():
                 per = st.get('period') or 1; clk = st.get('displayClock'); rem = remain(per, clk)
                 hs, as_ = int(h.get('score') or 0), int(a.get('score') or 0)
                 p = winp(hs - as_, mu, rem); hf = p >= 0.5; pf = p if hf else 1 - p
+                el = 48 - rem if per <= 4 else 48
+                if 10 <= el <= 24.01 and rem >= 6 and hs != as_ and 0.2 <= 1 - pf <= 0.45:  # 走地冷門細注：第 1 節完至半場
+                    g.setdefault('dogs', [])
+                    lab = ('第%d節 %s' % (per, clk))
+                    if not g['dogs'] or g['dogs'][-1][0] != lab:
+                        g['dogs'].append([lab, as_, hs, 'a' if hf else 'h', round(1 - pf, 3), round(1.04 / (1 - pf), 2), now.strftime('%H:%MZ')])
                 if rem >= 6 and 0.7 <= pf <= 0.85:  # 同網頁一樣（穩陣模式）：勝率 70%–85%、剩 6 分鐘以上先建議
                     lab = ('第%d節 %s' % (per, clk)) if per <= 4 else ('加時 %s' % clk)
                     if not g['recs'] or g['recs'][-1][0] != lab:
@@ -88,9 +94,13 @@ def main():
             won = (r[3] == 'h') == hw
             allr.append((r[4], won))
             if i == 0: first.append((r[4], won))
+    dogs = []
+    for v in L['games'].values():
+        if 'fin' in v and v.get('dogs'):
+            r = v['dogs'][0]; dogs.append((r[4], (r[3] == 'h') == (v['fin'][1] > v['fin'][0])))
     S = lambda X: dict(n=len(X), hit=round(sum(w for _, w in X) / len(X), 3) if X else None, exp=round(sum(p for p, _ in X) / len(X), 3) if X else None)
-    out = dict(asof=now.strftime('%Y-%m-%dT%H:%MZ'), first=S(first), all=S(allr),
-               games=sorted(([k] + [v['date'], v['a'], v['h'], v.get('fin'), v['recs'][-12:]] for k, v in L['games'].items() if v['recs']),
+    out = dict(asof=now.strftime('%Y-%m-%dT%H:%MZ'), first=S(first), all=S(allr), dog=S(dogs),
+               games=sorted(([k] + [v['date'], v['a'], v['h'], v.get('fin'), v['recs'][-12:], v.get('dogs', [])[:3]] for k, v in L['games'].items() if v['recs'] or v.get('dogs')),
                             key=lambda x: (x[1], x[0]), reverse=True)[:25])
     if os.path.exists('data.json'):
         D = json.load(open('data.json')); D['live_log'] = out

@@ -458,3 +458,6 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .lv-why{margin:4px 0 0 18px;padding:0}.lv-why li{margin:2px 0}
 
 .lv-lg{padding:6px 0;border-top:1px solid var(--line,#334)}
+
+.lv-dog{border:1px dashed #d4a72c;border-radius:12px;padding:10px 12px;margin:8px 0;background:rgba(212,167,44,.07)}
+.lv-dg{padding:6px 0;border-top:1px solid var(--line,#334);cursor:pointer}
