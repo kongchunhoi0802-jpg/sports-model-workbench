@@ -2559,233 +2559,6 @@
   },
   "arena_asof": "2026-12-11 01:37 HKT"
  },
- "football|2026-12-11T19:30:00Z|Hamburg|Schalke 04": {
-  "summary": "漢堡近 5 場取得 2 勝 2 和 1 負表現平穩，但中後場有 Lokonga 等多名傷兵且 Vieira 成疑；史浩克04 近 5 場僅得 1 和 4 負且只入 1 球，進攻端極度低迷兼防線受傷患困擾。盤口開出漢堡讓半球高水，反映主隊陣容雖不整但史浩克客戰疲弱更難獲莊家支持。",
-  "risk": "漢堡有多名常規主力缺陣且 Vieira 帶傷成疑，中後場重組或削弱控場能力，提防賽果開出膠著和局。",
-  "src": [
-   {
-    "t": "foxsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGldT6O2yw8npwMRifUCVpR3trMfBFGfmH9YADijkax-iR9oeXgZwXRVXBbb7n7fvyUnh4MGH806l7wbH1PzUwnPizPcEr5kWVlPDjUPDij6sJSs-7lEO_-hTWP5wdxhm2yShbyLiNB69i0ZARwAQRtZGJOyn0YEse7svzjUZcKnREco6LUb1TTQxr8WlEkbuJT8T4PZdb01JlPXai_NA=="
-   },
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUPBBm-eStWab80G3Q0UjxTNdSw4xHsrkurAwIRniC-So956GRhFFaP4D660I2txsQ2WsPFH_3bHU9g3xkXHQYTfvCH8MQ7JiNo7ql5vxchIjM6sUyZnKKEizBecK0RjboYmZyh14r9eA60Jul6zvxDzYfCGIx"
-   },
-   {
-    "t": "tips.gg",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGYefWlzlOvAegNSGac1MRC0Fkxm7w2fse0IJG2U4ruTqevv2zQKWVq3wiBFF8EzCoHWn6JuwSQpjjl-Yk0kUD1VySIWtUEfjz4dOq5fPTl40NUDWnwgTaqYLI3fA-fozRJ8LjkwOOw7ZAbP1c2Eqt7a6eVw=="
-   },
-   {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFedXcuNPo3-IXT4o2-FsPxMU2RRiox3tYCZr_xagFq7Yg8ZFdhCjt5RgSmuKXE2TkpCT9Ff4NU_Rs-5NQ8ExJigy7Z3UV5r0MW8tYOtJMk99fz7oJESwPgY1EOXyG7lS6AeMXCMi46SGQfGC-mVz9QfDrkZCo27jJvusniYK_dq6piv6U="
-   }
-  ],
-  "p3": [
-   0.415,
-   0.28,
-   0.305
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-11 03:44 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "史浩克04 近 5 場聯賽 1 和 4 負且僅攻入 1 球，埋門效率同攻力極差，受制於進攻啞火在客場難以爆冷。",
-   "m": "勝負",
-   "o": 2.85,
-   "ev": -0.0446,
-   "ps": 0.3352
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.51
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-09 08:40 HKT",
-   "lean": [],
-   "p3": [
-    0.397,
-    0.274,
-    0.329
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.53
-   }
-  },
-  "first": {
-   "asof": "2026-12-09 08:40 HKT",
-   "lean": [],
-   "p3": [
-    0.397,
-    0.274,
-    0.329
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.53
-   }
-  },
-  "stage": "late",
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.48,
-     0.27,
-     0.25
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 2.25
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低",
-      "o": 2.25
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "史浩克近5場1和4負兼只入1球，客勝實際機會低過賠率所需約35%。",
-     "m": "勝負",
-     "o": 2.85,
-     "ev": -0.0446,
-     "ps": 0.3352
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.49
-    },
-    "summary": "漢堡主場近況平穩，但中後場傷兵多，Vieira 成疑為變數。史浩克近5場1和4負且只入1球，攻力明顯不足，作客難被看好。賠率方面客勝隱含約35%，明顯高估史浩克；主勝2.25則略低於我估算。總入球受史浩克啞火影響，小2.5輕微值博，但信心不高。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.43,
-     0.29,
-     0.28
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低至中",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "史浩克近 5 場只入 1 球，客勝估計 28%，低於 2.85 賠率所需約 35% 機率。",
-     "m": "勝負",
-     "o": 2.85,
-     "ev": -0.0446,
-     "ps": 0.3352
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.47
-    },
-    "summary": "漢堡近 5 場 2 勝 2 和 1 負，史浩克近 5 場 1 和 4 負且只入 1 球；所提供資料未列射正或埋門效率，故不能據此量化修正。雙方均有傷兵，漢堡的 Fábio Vieira 上仗傷出成疑，但預計首發仍列其正選；未有已公布首發可供核對主力缺席。我的客勝估計 28%，較去水市場約 32% 低逾 3 個百分點，主因史浩克近期攻力低迷；我估小 2.5 機率 53%，高於該選項約 49% 的賠率保本門檻。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.48,
-     0.29,
-     0.23
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 2.25
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "近五場僅入一球且四負，狀態與攻力均遠遜主隊，賠率未充分反映此差距。",
-     "m": "勝負",
-     "o": 2.85,
-     "ev": -0.0446,
-     "ps": 0.3352
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.44
-    },
-    "summary": "史浩克近五場四負一和且只入一球，攻力明顯不足，漢堡近況較穩（兩勝兩和一負）並享主場之利，暫列第11對降班區第16。兩隊均有多名傷兵，漢堡費比奧·維埃拉上仗傷出仍列預計首發、成疑。獨立判斷主勝約48%，較賠率保本所需約44%略高，主因客隊近期幾乎無法破門；客勝則被明顯高估。進球方面偏向小球。",
-    "ind": 1
-   },
-   "Qwen Max": {
-    "p3": [
-     0.455,
-     0.275,
-     0.27
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 2.25
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "史浩克近5場只入1球且作客，傷兵未見改善，難以靠冷門賠率掩蓋攻力不足。",
-     "m": "勝負",
-     "o": 2.85,
-     "ev": -0.0446,
-     "ps": 0.3352
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.46
-    },
-    "summary": "漢堡主場近況平穩，近5場2勝2和1負，而史浩克04近5場1和4負僅入1球，攻力明顯不足。漢堡雖有穆海姆、洛克孔加、保臣等缺陣，維埃拉亦傷出成疑，但主場面對護級區且傷兵更多的史浩克仍佔優。我估計客勝機會低於賠率所示，主勝略高於市場，入球預期因史浩克攻力低迷而偏保守。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-11 03:44 HKT"
- },
  "nba|2026-12-11T00:00:00Z|Charlotte Hornets|New York Knicks": {
   "summary": "紐約人近期陷入5連敗低谷，且防守核心OG Anunoby及Clarkson受傷患困擾（ESPN列缺陣但最新消息指存疑）；黃蜂近10場輸9場走勢同樣疲弱。雖然客隊狀態差，但黃蜂把握力不足，客讓4.5分各項指標與盤口極為接近。",
   "risk": "OG Anunoby傷勢狀態在ESPN缺陣名單與最新報導（出戰成疑）出現矛盾，其防守端缺席對紐約人影響甚大。",
@@ -7072,309 +6845,6 @@
   "arena_asof": "2026-12-11 21:47 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德乙　主隊 Holstein Kiel 對 客隊 Hannover，開賽 UTC 2026-12-12T12:00:00Z\n本地模型預期入球：主 1.35　客 1.11\n- 勝負 主勝 ：賠率 2.5，莊家隱含 37.9%，融合模型 36.8%\n- 勝負 和 ：賠率 3.6，莊家隱含 26.3%，融合模型 27.8%\n- 勝負 客勝 ：賠率 2.65，莊家隱含 35.8%，融合模型 35.5%\n- 大小 大 2.5：賠率 1.667，莊家隱含 55.8%，融合模型 58.9%\n- 大小 小 2.5：賠率 2.1，莊家隱含 44.2%，融合模型 41.1%\n- 讓球 主 -0.5：賠率 2.35，莊家隱含 39.4%，融合模型 37.4%\n- 讓球 客 0.5：賠率 1.526，莊家隱含 60.6%，融合模型 62.6%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [2.5, 3.6, 2.65]；sp [-0.5, 2.35, 1.526315789473684]；tot [2.5, 1.6666666666666665, 2.1]\n莊家 Bet365：ml [2.5, 3.6, 2.6]；tot [2.5, 1.7, 2.1]；sp [0.0, 1.83, 1.98]\n莊家 Bet&Win：ml [2.5, 3.5, 2.65]\n莊家 BetVictor：ml [2.4, 3.5, 2.6]\n莊家 Betfred：ml [2.4, 3.5, 2.5]\n莊家 Paddy Power：ml [2.4, 3.4, 2.63]\n莊家 Sky Bet：ml [2.38, 3.25, 2.5]\n莊家 Betfair 交易所：ml [2.54, 3.7, 2.8]；tot [2.5, 1.77, 2.16]；sp [0.0, 1.88, 2.06]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Michael Olise scores in 6-1 win but Bayern have new goalkeeper injury concern\nESPN 新聞標題：Transfer rumors, news: Chelsea, Tottenham eye move for Wolfsburg's Kumbedi\nESPN 新聞標題：Ingolstadt sack pioneering female coach Sabrina Wittman\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：漢諾威後衛休戈內（Jean Hugonet）停賽一場；基爾無新增重大傷兵。  \n**首發陣容**：已公佈或完整預計首發搵唔到。  \n**換教練或輪換**：搵唔到。  \n**最近 5 場成績**：  \n- **基爾**：各項賽事 3 連勝回勇（1-0 卡爾斯魯厄、5-2 科隆、3-0 凱沙羅頓；此前 0-3 禾夫斯堡、1-2 比勒費爾德）。  \n- **漢諾威**：聯賽近 5 場不敗（3-3 哈化柏林、1-0 奧斯納貝克、2-1 菲爾特、2-2 海登咸、2-1 德雷斯頓）。  \n**其他重要新聞**：搵唔到。\n\n只輸出 JSON。"
  },
- "football|2026-12-11T19:30:00Z|Almeria|Albacete": {
-  "summary": "阿爾梅里亞聯賽主場錄得7勝1和的極佳走勢，但防線有Rodrigo Ely等缺陣且剛吞下兩連敗；阿爾巴塞特雖近3場不敗迎回Higinio Marín，但客場已有6敗且仍有Moreno等多名傷兵。主隊主場優勢明顯但狀態需審慎，莊家開出主讓半球合理反映兩隊主客場戰績差異。",
-  "risk": "阿爾梅里亞正處於兩連敗的低潮，且防線主力Ely缺陣可能導致失球風險增高。",
-  "src": [
-   {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc3LvaZ8KyjeK7AZO2q1lbIcrx6n9p-_E-Q1pIxgW-1O-nlrtkyFJyju_fZXwIQi-6iHyzdYi_BxlPYxsFdHgm9OU3B1wgBiTlZnNtK883rnssVmSWDACFGYzoKJ5SlKQIfMRmyYetkQbONq_DVx7S-WjUyKsOyWMyMzjcTRV4qXoDYMLNeuSxBNktG81TJmp_jej5Lixyc4_ZOqoGSDqPbRyaB4D7zgZphe2TejcGue8="
-   },
-   {
-    "t": "betzona.ru",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5fTSHkQHaO66gonqYdHOjJS5KC0Apq5SL3qVBJoFgZ_S2PNvuQIU1mcmlr0QQNMc7Y_h-EwEn75eX3oemGFf6Za_rmRfzSy-1A9W7IE-Mu4-SSgPVgsMhoN21XMbW4LEe-O9VHzB8kbiOTGkO996RfXjlR4E="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6F0xUl-djdBfb6Ut4QYY2GQPpHVsCW3xuIWLUiCjFkwh9VQNaPWjG75Tf0IzSqYrAnvrKUfVpo8O_bSmG8HTkl-mgtn9acbIZelmQsZ7N9RMOcpPqhn3J3wroad1DDX5hzbymQmtnPCbcRCZEZmm-0Qn-MZ13tbaBMdAq2sbxfFSGW52CbiqrkY_iuXb-PhlTtjFsnMhJeyaxWvXzwZvxzg=="
-   },
-   {
-    "t": "foxsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdr62JhU1CWsnMRcnNpdCV4R4ydEtPqifVgDDo0raE5wwwM89VL1YfctWd9q-HZ1HYnXSFFMZt2uIj_vbgHemL465en8xvjV7CG8zmh5l0-fwe5IE6UBLrlBuwM_7kFYiswArt4Pv5paalnfU5GvFMZJxJ92hp5xnZpmL-wVaZP1QPYxbxffaCOE5hYt7nm_5cPe-6"
-   }
-  ],
-  "p3": [
-   0.495,
-   0.26,
-   0.245
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-11 22:08 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "阿爾巴塞特今季作客已錄得6場敗仗且陣中傷兵偏多，難以有力威脅主場7勝1和的阿爾梅里亞。",
-   "m": "勝負",
-   "o": 4.0,
-   "ev": -0.0035,
-   "ps": 0.2491
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.565
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-11 06:53 HKT",
-   "lean": [],
-   "p3": [
-    0.52,
-    0.26,
-    0.22
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "first": {
-   "asof": "2026-12-11 06:53 HKT",
-   "lean": [],
-   "p3": [
-    0.52,
-    0.26,
-    0.22
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.52,
-     0.26,
-     0.22
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "阿爾梅里亞近期兩連敗及中堅傷缺提供冷門因素，但主隊主場7勝1和、阿爾巴塞特作客6敗，客勝估計22%仍低於主要盤口約25%至28%的保本要求。",
-     "m": "勝負",
-     "o": 4.0,
-     "ev": -0.0035,
-     "ps": 0.2491
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.54
-    },
-    "summary": "阿爾梅里亞今季主場7勝1和、阿爾巴塞特作客已有6場敗仗，主隊基本面仍較強；但阿爾梅里亞近期兩連敗，Pulido及Rodrigo Ely傷缺，而阿爾巴塞特近3場不敗且Higinio Marín復出，令主勝機率低於盤口約3.6個百分點。現有資料沒有射正次數或實際埋門效率，不能確認兩隊近期攻力是否支持大球，因此我把大2.5估至54%，較DraftKings保本率60%低約6個百分點。正式首發未公布，亦沒有可核實的主力落選比較。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.5,
-     0.27,
-     0.23
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 3.9
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "作客六敗加上四名傷兵，抵銷近三場不敗同 Higinio Marín 復出，客勝機會未高過 4.00 保本線。",
-     "m": "勝負",
-     "o": 4.0,
-     "ev": -0.0035,
-     "ps": 0.2491
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.53
-    },
-    "summary": "阿爾梅里亞今季聯賽主場七勝一和，阿爾巴塞特作客已有六敗，主隊場面底子仍較厚。但主隊近五場三勝二負且剛兩連敗，Pulido 與 Rodrigo Ely 續缺，我因此把主勝放在約五成，低過 1.80 隱含的約五成六。客隊近三場不敗、Higinio Marín 傷癒入選，惟 Moreno、Obeng、Puertas、San Bartolomé 仍缺，作客劣勢未改。正式首發未公佈、亦無射正數據，和局只略高過 3.90 保本線。",
-    "ind": 1
-   },
-   "GLM": {
-    "p3": [
-     0.56,
-     0.23,
-     0.21
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 1.8
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "Albacete 雖有 Marín 復出，但作客 6 敗加 4 名傷兵，我估客勝只有約 21%，遠低過 4.0 賠率所需嘅 25%。",
-     "m": "勝負",
-     "o": 4.0,
-     "ev": -0.0035,
-     "ps": 0.2491
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.57
-    },
-    "summary": "阿爾梅里亞今季主場 7 勝 1 和極之強勢，但剛遇 2 連敗（相信係作客失分），狀態有暗湧；Albacete 作客已錄 6 敗，不過近 3 場不敗兼主力前鋒 Higinio Marín 傷癒復出，攻力有返啲保證。傷兵方面 Almeria 缺 Pulido、Rodrigo Ely，Albacete 傷兵更多（Moreno、Obeng、Puertas、San Bartolomé），客隊輪換深度明顯較蝕。我估主勝約 56%，高過市場最筍價（Betfair 1.97 隱含約 51%）約 5 個百分點，主因主客場數據懸殊；但今次冇射正次數同埋門效率數據可核實，按上次檢討教訓唔敢再推高。大 2.5 我估約 57%，低過 1.667 所需嘅 60%，唔算值博。",
-    "ind": 1
-   },
-   "Claude Sonnet": {
-    "p3": [
-     0.6,
-     0.23,
-     0.17
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "中",
-      "o": 1.8
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "中",
-      "o": 1.769
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "Albacete 客場已6敗，即使近況不錯和前鋒復出，客場記錄太差，我估17%遠低於賠率隱含25%",
-     "m": "勝負",
-     "o": 4.0,
-     "ev": -0.0035,
-     "ps": 0.2491
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.55
-    },
-    "summary": "Almeria 主場極強（7勝1和）面對客場極差的 Albacete（6敗）。雖然 Almeria 剛2連敗，但主場優勢應能壓過 Albacete 近3場不敗的客場劣勢。Albacete 傷兵較多但主力前鋒 Higinio Marín 復出。我估主勝60%高於賠率隱含55%，主場優勢是關鍵。",
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.54,
-     0.25,
-     0.21
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客隊近況較好，但作客已有6敗，Higinio能否正選亦未明，客勝估21%，低過4.00所需嘅25%；和局估25%，亦略低過3.90所需嘅25.6%。",
-     "m": "勝負",
-     "o": 4.0,
-     "ev": -0.0035,
-     "ps": 0.2491
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.54
-    },
-    "summary": "按所附摘要，阿爾梅里亞今季主場7勝1和，阿爾巴塞特作客已輸6場，但主隊啱啱連輸兩場，客隊就連續3場不敗，主勝粗估54%，未過1.80嘅55.6%保本線。主隊有Pulido同Rodrigo Ely傷缺；客隊雖有4人傷缺，但前鋒Higinio Marín已復出入選，正式首發仍未公佈。兩隊近況只列勝負，冇射正次數或入球轉化率，而入選亦唔代表會踢足；大2.5只粗估54%，比1.667所需嘅60%低6個百分點，但小2.5亦未過2.10嘅47.6%保本線。",
-    "ind": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.48,
-     0.28,
-     0.24
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "低至中",
-      "o": 1.952
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.1
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "阿爾巴塞特今季作客已錄得6場敗仗，面對主場勝率極高的阿爾梅里亞，全取三分難度極高。",
-     "m": "勝負",
-     "o": 4.0,
-     "ev": -0.0035,
-     "ps": 0.2491
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.53
-    },
-    "summary": "阿爾梅里亞主場極具統治力（7勝1和），但近期遭遇兩連敗，狀態成疑。阿爾巴塞特作客成績差劣，但近三場不敗且有主力前鋒 Higinio Marín 復出。考慮到主隊近況回落，我們將主勝機率調低；同時雙方近期埋門效率不穩，大分機率（53%）亦低於盤口預期（約56%），客隊受讓及小分較具價值。",
-    "ind": 1
-   },
-   "DeepSeek Pro": {
-    "p3": [
-     0.57,
-     0.22,
-     0.21
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 1.8
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低至中",
-      "o": 1.741
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "阿爾巴塞特作客已6敗兼有多名傷兵，客勝實際機會料低於4.0賠率所需約25%；和局同樣未見明顯值博。",
-     "m": "勝負",
-     "o": 4.0,
-     "ev": -0.0035,
-     "ps": 0.2491
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.58
-    },
-    "summary": "阿爾梅里亞今季聯賽主場7勝1和，明顯強於作客6敗兼有多名傷兵嘅阿爾巴塞特；不過阿爾梅里亞近期2連敗且Pulido與Rodrigo Ely缺陣，令主勝預期略受壓制。我估算主勝約57%，較DraftKings歸一化主勝高約4-5個百分點，主要因主客場差距明顯，但未高至可重注。大小盤大2.5賠率需求約60%，我估算約58%，冇明顯值博。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-11 22:08 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西乙　主隊 Almeria 對 客隊 Albacete，開賽 UTC 2026-12-11T19:30:00Z\n本地模型預期入球：主 1.77　客 0.93\n- 勝負 主勝 ：賠率 1.8，莊家隱含 52.3%，融合模型 47.9%\n- 勝負 和 ：賠率 3.9，莊家隱含 24.1%，融合模型 27.2%\n- 勝負 客勝 ：賠率 4.0，莊家隱含 23.5%，融合模型 24.9%\n- 大小 大 2.5：賠率 1.667，莊家隱含 55.8%，融合模型 57.4%\n- 大小 小 2.5：賠率 2.1，莊家隱含 44.2%，融合模型 42.6%\n- 讓球 主 -0.5：賠率 1.769，莊家隱含 52.5%，融合模型 51.3%\n- 讓球 客 0.5：賠率 1.952，莊家隱含 47.5%，融合模型 48.7%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.8, 3.9, 4.0]；sp [-0.5, 1.7692307692307692, 1.9523809523809523]；tot [2.5, 1.6666666666666665, 2.1]\n莊家 Bet365：ml [1.86, 3.5, 3.9]；tot [2.5, 1.7, 2.1]；sp [-0.5, 1.88, 1.93]\n莊家 Bet&Win：ml [1.85, 3.6, 3.6]\n莊家 BetVictor：ml [1.87, 3.6, 3.6]\n莊家 Betfred：ml [1.9, 3.5, 3.5]\n莊家 Paddy Power：ml [1.83, 3.6, 3.6]\n莊家 Sky Bet：ml [1.8, 3.5, 3.5]\n莊家 Betfair 交易所：ml [1.97, 4.0, 4.0]；tot [2.5, 1.78, 2.24]；sp [-0.5, 1.96, 2.02]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Gerard Piqué criticised for questioning ban length after Spanish player's death\nESPN 新聞標題：Tenerife pay tribute to Jesús de Miguel in first match since his death\nESPN 新聞標題：Goalkeeper banned 12 games for collision that led to Spanish player's death\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**阿爾梅里亞 vs 阿爾巴塞特（西乙）賽前最新消息**\n\n* **傷兵及停賽**：阿爾梅里亞的 Pulido 與 Rodrigo Ely 繼續傷缺；阿爾巴塞特則有 Moreno、Obeng、Puertas、San Bartolomé 因傷缺陣，主力前鋒 Higinio Marín 傷癒復出入選。雙方無停賽消息。\n* **首發陣容**：正式首發未公佈，阿爾梅里亞預計排 4-2-3-1。\n* **換帥或輪換**：搵唔到（阿爾梅里亞由 Pimienta 執教，阿爾巴塞特由 Etxeberría 領軍）。\n* **近 5 場狀態**：阿爾梅里亞 3 勝 2 負（剛遭遇 2 連敗）；阿爾巴塞特 3 勝 1 和 1 負（近 3 場不敗）。\n* **其他新聞**：阿爾梅里亞今季聯賽主場強勁（7勝1和），阿爾巴塞特作客已錄得 6 場敗仗。\n\n只輸出 JSON。",
-  "arr": 3
- },
  "football|2026-12-11T19:45:00Z|Auxerre|Toulouse": {
   "summary": "歐塞爾近6場各項賽事不勝且主場連續兩場零入球，加上後衛杜安斯比持續停賽，進攻與防守效率俱低。圖盧茲上輪不敵榜首巴黎聖日耳門屬非戰之罪，客場表現具一定抗跌力，面對低迷的主隊坐和望贏。盤口與模型均傾向客勝，數據與基本面走向一致。",
   "risk": "圖盧茲主力中堅歷高拉臣傷缺，迪亞路亦有傷在身，若後防失誤被歐塞爾前鋒阿查突襲得手恐陷入被動。",
@@ -11372,11 +10842,48 @@
     },
     "summary": "馬里迪莫聯賽10場不勝兼5連敗，雖然剛換上新帥祖奧彭利拿，但要立即反彈有難度。雙方雖同為葡超失球最多球隊，但近況攻力及埋門效率極差。莊家開出主勝賠率約2.0（隱含近50%勝率），但我評估主勝機率僅約42%，相差超過3個百分點，主因是主隊長期積弱且有主力傷停，市場過度高估了新帥效應。",
     "ind": 1
+   },
+   "DeepSeek Pro": {
+    "p3": [
+     0.44,
+     0.31,
+     0.25
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低至中",
+      "o": 3.45
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低",
+      "o": 1.952
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "兩隊長期不勝、同為失球最多，護級戰易拉鋸；和局賠率3.45高於我估約31%的保本要求。",
+     "m": "勝負",
+     "o": 3.45,
+     "ev": 0.0187,
+     "ps": 0.2953
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.53
+    },
+    "summary": "馬里迪莫聯賽5連敗、10場不勝兼剛換帥，Santiago、Alani及Guzzo缺陣，Fernandes成疑，主勝把握低於莊家定價。里奧艾維同樣6場不勝，Liavas停賽、門將Miszta等傷缺，作客亦無明顯優勢。兩隊同失26球、僅差1分，護級戰節奏可能拉鋸，我估和局約31%，高於3.45賠率的保本線；大2.5亦略高於保本。主勝我估約44%，較市場隱含約50%低逾3個百分點，原因係主隊狀態極差兼新帥首戰不確定。",
+    "ind": 1
    }
   },
   "arena_asof": "2026-12-12 02:13 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：葡超　主隊 Maritimo 對 客隊 Rio Ave，開賽 UTC 2026-12-12T18:00:00Z\n本地模型預期入球：主 1.75　客 1.14\n- 勝負 主勝 ：賠率 2.0，莊家隱含 47.0%，融合模型 44.2%\n- 勝負 和 ：賠率 3.45，莊家隱含 27.3%，融合模型 29.5%\n- 勝負 客勝 ：賠率 3.65，莊家隱含 25.8%，融合模型 26.2%\n- 大小 大 2.5：賠率 1.952，莊家隱含 48.0%，融合模型 46.1%\n- 大小 小 2.5：賠率 1.8，莊家隱含 52.0%，融合模型 53.9%\n- 讓球 主 -0.5：賠率 1.952，莊家隱含 47.5%，融合模型 46.0%\n- 讓球 客 0.5：賠率 1.769，莊家隱含 52.5%，融合模型 54.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [2.0, 3.45, 3.65]；sp [-0.5, 1.9523809523809523, 1.7692307692307692]；tot [2.5, 1.9523809523809523, 1.8]\n莊家 Bet365：ml [2.0, 3.3, 3.6]；tot [2.5, 2.0, 1.8]；sp [-0.5, 2.05, 1.8]\n莊家 Bet&Win：ml [2.1, 3.3, 3.3]\n莊家 BetVictor：ml [2.0, 3.3, 3.4]\n莊家 Betfred：ml [2.0, 3.25, 3.4]\n莊家 Paddy Power：ml [2.05, 3.4, 3.5]\n莊家 Sky Bet：ml [2.05, 3.3, 3.4]\n莊家 Betfair 交易所：ml [2.08, 3.5, 3.7]；tot [2.5, 2.02, 1.83]；sp [-0.5, 2.08, 1.84]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Ogden: Time catches up with everyone, even Cristiano Ronaldo\nESPN 新聞標題：Source: Sporting agree buyout with Lyon for Fonseca to replace Borges\nESPN 新聞標題：Weekend predictions: Madrid derby heats up LaLiga, Brighton to stun Arsenal?\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：\n* **馬里迪莫**：Santiago、Alani 傷缺，Guzzo 養傷兼停賽，Fernandes 上陣成疑；Correia 停賽期滿復出。\n* **里奧艾維**：Liavas 停賽；門將 Miszta、Ze Carlos、Vrousai 因傷缺陣。\n\n**已公佈或預計首發**（未正式公佈，預計如下）：\n* **馬里迪莫**：Vieites；Tavares、Correia、Szalai、Henrique；Andrade、Dominguez、Danilovic；Tejon、Butzke、Bamba。\n* **里奧艾維**：Van der Gouw；Petrasso、Mancha、Lomboto、Ntoi、Abbey；Galcik、Nascimento、Guilherme、Bezerra；Monteiro。\n\n**換教練或輪換**：\n* 馬里迪莫剛換帥，新領隊 Joao Pereira 接替被炒的 Mitchell van der Gaag 首度執教。\n\n**最近 5 場成績及狀態**：\n* **馬里迪莫**：聯賽 5 連敗，已連續 10 場聯賽不勝，排第 17 位。\n* **里奧艾維**：各項賽事連續 6 場不勝（聯賽 5 場不勝），排第 16 位。\n\n**其他重要新聞**：\n* 本場為護級戰，兩隊僅差 1 分，且同失 26 球並列葡超失球最多球隊。\n\n只輸出 JSON。",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：葡超　主隊 Maritimo 對 客隊 Rio Ave，開賽 UTC 2026-12-12T18:00:00Z\n本地模型預期入球：主 1.75　客 1.14\n- 勝負 主勝 ：賠率 2.0，莊家隱含 47.0%，融合模型 44.2%\n- 勝負 和 ：賠率 3.45，莊家隱含 27.3%，融合模型 29.5%\n- 勝負 客勝 ：賠率 3.65，莊家隱含 25.8%，融合模型 26.2%\n- 大小 大 2.5：賠率 1.952，莊家隱含 48.0%，融合模型 46.1%\n- 大小 小 2.5：賠率 1.8，莊家隱含 52.0%，融合模型 53.9%\n- 讓球 主 -0.5：賠率 1.952，莊家隱含 47.5%，融合模型 46.0%\n- 讓球 客 0.5：賠率 1.769，莊家隱含 52.5%，融合模型 54.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [2.0, 3.45, 3.65]；sp [-0.5, 1.9523809523809523, 1.7692307692307692]；tot [2.5, 1.9523809523809523, 1.8]\n莊家 Bet365：ml [2.0, 3.3, 3.6]；tot [2.5, 2.0, 1.8]；sp [-0.5, 2.05, 1.8]\n莊家 Bet&Win：ml [2.1, 3.3, 3.3]\n莊家 BetVictor：ml [2.0, 3.3, 3.4]\n莊家 Betfred：ml [2.0, 3.25, 3.4]\n莊家 Paddy Power：ml [2.05, 3.4, 3.5]\n莊家 Sky Bet：ml [2.05, 3.3, 3.4]\n莊家 Betfair 交易所：ml [2.08, 3.5, 3.7]；tot [2.5, 2.02, 1.83]；sp [-0.5, 2.08, 1.84]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Ogden: Time catches up with everyone, even Cristiano Ronaldo\nESPN 新聞標題：Source: Sporting agree buyout with Lyon for Fonseca to replace Borges\nESPN 新聞標題：Weekend predictions: Madrid derby heats up LaLiga, Brighton to stun Arsenal?\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：\n* **馬里迪莫**：Santiago、Alani 傷缺，Guzzo 養傷兼停賽，Fernandes 上陣成疑；Correia 停賽期滿復出。\n* **里奧艾維**：Liavas 停賽；門將 Miszta、Ze Carlos、Vrousai 因傷缺陣。\n\n**已公佈或預計首發**（未正式公佈，預計如下）：\n* **馬里迪莫**：Vieites；Tavares、Correia、Szalai、Henrique；Andrade、Dominguez、Danilovic；Tejon、Butzke、Bamba。\n* **里奧艾維**：Van der Gouw；Petrasso、Mancha、Lomboto、Ntoi、Abbey；Galcik、Nascimento、Guilherme、Bezerra；Monteiro。\n\n**換教練或輪換**：\n* 馬里迪莫剛換帥，新領隊 Joao Pereira 接替被炒的 Mitchell van der Gaag 首度執教。\n\n**最近 5 場成績及狀態**：\n* **馬里迪莫**：聯賽 5 連敗，已連續 10 場聯賽不勝，排第 17 位。\n* **里奧艾維**：各項賽事連續 6 場不勝（聯賽 5 場不勝），排第 16 位。\n\n**其他重要新聞**：\n* 本場為護級戰，兩隊僅差 1 分，且同失 26 球並列葡超失球最多球隊。\n\n只輸出 JSON。"
+  "arr": 1
  },
  "football|2026-12-11T19:00:00Z|Boulogne|Rodez": {
   "summary": "Boulogne 上輪以 4-3 擊退波城展現不俗進攻火力，近 5 場攻入 8 球；Rodez 則有前鋒 Hermann Tebily 因十字韌帶撕裂長休，進攻受損且剛以 0-1 不敵蘭斯。兩軍均排出 5-3-2 陣式，主隊憑進攻穩定性佔據微弱心理與主場優勢。",
@@ -12145,5 +11652,540 @@
    }
   },
   "arena_asof": "2026-12-11 08:21 HKT"
+ },
+ "football|2026-12-11T19:30:00Z|Almeria|Albacete": {
+  "summary": "艾美利亞聯賽高居次席且主場未嘗敗績，但近況遭逢兩連敗走勢轉弱；阿爾巴塞特自艾斯巴利亞接手後近7場狂搶16分，前鋒希希尼奧傷癒復出令鋒線更完整。盤口主勝賠率約1.80-1.85，但融合模型顯示主勝概率僅約48%，莊家盤口有高估主隊強勢之嫌。",
+  "risk": "艾美利亞今季西乙主場仍保持不敗，整體實力與排名明顯佔優，隨時能憑藉地利反彈反彈取勝。",
+  "src": [
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtgaPCCRG4HtV3t7S4hy9X-h7yHdEKCMftRrxusvREkh3tulqV2pcWyetYgj4UBZ5DeUtoCUlWbkLvWk0Pnn-gGzv9nBFl2F8lVid7f0_JTSTKLGxH9eFt_qKHR41jr8n4_BQ1juoAnx1gxDBdKFs="
+   },
+   {
+    "t": "bet365.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMayNFI5qxaqjsky_kVjDyL_iok7SkCPvVSJ-607_LZ3NBI3hxKmTWE4ctgouzQpxmFpCsWEK_jUWNz-rVQTFWeIKMHfG6nVJwBC20QRWX8mEkLY2319ki7_S5FugC0idCqEFkoe5XcXoocj_Ldam4ZDGwnpYiLS3kN-R-YNMAbt1iVJ3VIcQ-7NpS2LBD3dO9_QkaI_TGW3DLKQQXVutBs-oQ1Sam1JWS3nP1Ga399w=="
+   },
+   {
+    "t": "cadenaser.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU9e9_06sKoERz23vlNcl5KZ1qmiThfsV4-x4tzFgOfXzjQM5TOIurppfFQQVxFYVgdBoAoiKuBumH31xQFzoyyslOgugQsFupYnWTxXo3mAG-m63OtDJlC8fxfe3Cn0MSYpbJCw=="
+   },
+   {
+    "t": "sportytrader.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZRthIp6yI9HV-Bqf0HRxlpdErd-qqeLmEq1P_hOhGSNd19drivaUiwvo2rm4Goly_4vALhHwa9C0YM8zwwvDAIhgljbGY-tYT6ZQXgdVyl8TCfZU1FGb5R9f9QkdxlIELQeG8XOsiRWu9NTrqxxvwoekBr6h-WvdOFJVxreQ="
+   }
+  ],
+  "p3": [
+   0.48,
+   0.27,
+   0.25
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低",
+    "o": 1.952
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-12 02:27 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "阿爾巴塞特換帥後近7場搶下16分狀態極佳，加上主力射手復出，面對近兩場皆北的艾美利亞，客勝賠率達4.0具備博取空間。",
+   "m": "勝負",
+   "o": 4.0,
+   "ev": -0.0035,
+   "ps": 0.2491
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.57
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-11 22:08 HKT",
+   "lean": [],
+   "p3": [
+    0.495,
+    0.26,
+    0.245
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.565
+   }
+  },
+  "first": {
+   "asof": "2026-12-11 06:53 HKT",
+   "lean": [],
+   "p3": [
+    0.52,
+    0.26,
+    0.22
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.56
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.52,
+     0.26,
+     0.22
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "阿爾梅里亞近期兩連敗及中堅傷缺提供冷門因素，但主隊主場7勝1和、阿爾巴塞特作客6敗，客勝估計22%仍低於主要盤口約25%至28%的保本要求。",
+     "m": "勝負",
+     "o": 4.0,
+     "ev": -0.0035,
+     "ps": 0.2491
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.54
+    },
+    "summary": "阿爾梅里亞今季主場7勝1和、阿爾巴塞特作客已有6場敗仗，主隊基本面仍較強；但阿爾梅里亞近期兩連敗，Pulido及Rodrigo Ely傷缺，而阿爾巴塞特近3場不敗且Higinio Marín復出，令主勝機率低於盤口約3.6個百分點。現有資料沒有射正次數或實際埋門效率，不能確認兩隊近期攻力是否支持大球，因此我把大2.5估至54%，較DraftKings保本率60%低約6個百分點。正式首發未公布，亦沒有可核實的主力落選比較。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.5,
+     0.27,
+     0.23
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.9
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "作客六敗加上四名傷兵，抵銷近三場不敗同 Higinio Marín 復出，客勝機會未高過 4.00 保本線。",
+     "m": "勝負",
+     "o": 4.0,
+     "ev": -0.0035,
+     "ps": 0.2491
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.53
+    },
+    "summary": "阿爾梅里亞今季聯賽主場七勝一和，阿爾巴塞特作客已有六敗，主隊場面底子仍較厚。但主隊近五場三勝二負且剛兩連敗，Pulido 與 Rodrigo Ely 續缺，我因此把主勝放在約五成，低過 1.80 隱含的約五成六。客隊近三場不敗、Higinio Marín 傷癒入選，惟 Moreno、Obeng、Puertas、San Bartolomé 仍缺，作客劣勢未改。正式首發未公佈、亦無射正數據，和局只略高過 3.90 保本線。",
+    "ind": 1
+   },
+   "GLM": {
+    "p3": [
+     0.56,
+     0.23,
+     0.21
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.8
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "Albacete 雖有 Marín 復出，但作客 6 敗加 4 名傷兵，我估客勝只有約 21%，遠低過 4.0 賠率所需嘅 25%。",
+     "m": "勝負",
+     "o": 4.0,
+     "ev": -0.0035,
+     "ps": 0.2491
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.57
+    },
+    "summary": "阿爾梅里亞今季主場 7 勝 1 和極之強勢，但剛遇 2 連敗（相信係作客失分），狀態有暗湧；Albacete 作客已錄 6 敗，不過近 3 場不敗兼主力前鋒 Higinio Marín 傷癒復出，攻力有返啲保證。傷兵方面 Almeria 缺 Pulido、Rodrigo Ely，Albacete 傷兵更多（Moreno、Obeng、Puertas、San Bartolomé），客隊輪換深度明顯較蝕。我估主勝約 56%，高過市場最筍價（Betfair 1.97 隱含約 51%）約 5 個百分點，主因主客場數據懸殊；但今次冇射正次數同埋門效率數據可核實，按上次檢討教訓唔敢再推高。大 2.5 我估約 57%，低過 1.667 所需嘅 60%，唔算值博。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.6,
+     0.23,
+     0.17
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "中",
+      "o": 1.8
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "中",
+      "o": 1.769
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "Albacete 客場已6敗，即使近況不錯和前鋒復出，客場記錄太差，我估17%遠低於賠率隱含25%",
+     "m": "勝負",
+     "o": 4.0,
+     "ev": -0.0035,
+     "ps": 0.2491
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "summary": "Almeria 主場極強（7勝1和）面對客場極差的 Albacete（6敗）。雖然 Almeria 剛2連敗，但主場優勢應能壓過 Albacete 近3場不敗的客場劣勢。Albacete 傷兵較多但主力前鋒 Higinio Marín 復出。我估主勝60%高於賠率隱含55%，主場優勢是關鍵。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.54,
+     0.25,
+     0.21
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客隊近況較好，但作客已有6敗，Higinio能否正選亦未明，客勝估21%，低過4.00所需嘅25%；和局估25%，亦略低過3.90所需嘅25.6%。",
+     "m": "勝負",
+     "o": 4.0,
+     "ev": -0.0035,
+     "ps": 0.2491
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.54
+    },
+    "summary": "按所附摘要，阿爾梅里亞今季主場7勝1和，阿爾巴塞特作客已輸6場，但主隊啱啱連輸兩場，客隊就連續3場不敗，主勝粗估54%，未過1.80嘅55.6%保本線。主隊有Pulido同Rodrigo Ely傷缺；客隊雖有4人傷缺，但前鋒Higinio Marín已復出入選，正式首發仍未公佈。兩隊近況只列勝負，冇射正次數或入球轉化率，而入選亦唔代表會踢足；大2.5只粗估54%，比1.667所需嘅60%低6個百分點，但小2.5亦未過2.10嘅47.6%保本線。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.48,
+     0.28,
+     0.24
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低至中",
+      "o": 1.952
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.1
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "阿爾巴塞特今季作客已錄得6場敗仗，面對主場勝率極高的阿爾梅里亞，全取三分難度極高。",
+     "m": "勝負",
+     "o": 4.0,
+     "ev": -0.0035,
+     "ps": 0.2491
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.53
+    },
+    "summary": "阿爾梅里亞主場極具統治力（7勝1和），但近期遭遇兩連敗，狀態成疑。阿爾巴塞特作客成績差劣，但近三場不敗且有主力前鋒 Higinio Marín 復出。考慮到主隊近況回落，我們將主勝機率調低；同時雙方近期埋門效率不穩，大分機率（53%）亦低於盤口預期（約56%），客隊受讓及小分較具價值。",
+    "ind": 1
+   },
+   "DeepSeek Pro": {
+    "p3": [
+     0.57,
+     0.22,
+     0.21
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.8
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低至中",
+      "o": 1.741
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "阿爾巴塞特作客已6敗兼有多名傷兵，客勝實際機會料低於4.0賠率所需約25%；和局同樣未見明顯值博。",
+     "m": "勝負",
+     "o": 4.0,
+     "ev": -0.0035,
+     "ps": 0.2491
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    },
+    "summary": "阿爾梅里亞今季聯賽主場7勝1和，明顯強於作客6敗兼有多名傷兵嘅阿爾巴塞特；不過阿爾梅里亞近期2連敗且Pulido與Rodrigo Ely缺陣，令主勝預期略受壓制。我估算主勝約57%，較DraftKings歸一化主勝高約4-5個百分點，主要因主客場差距明顯，但未高至可重注。大小盤大2.5賠率需求約60%，我估算約58%，冇明顯值博。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 22:08 HKT"
+ },
+ "football|2026-12-11T19:30:00Z|Hamburg|Schalke 04": {
+  "summary": "漢堡後衛奧馬利因傷長休，進攻主力法比奧韋拉出戰成疑但列入預計首發，球隊近5場2勝1和2負表現平穩；史浩克04近5場僅得1和4負且進攻乏力，但莊家盤口由主讓半球回落至平半，市場對漢堡主勝存有戒心。",
+  "risk": "法比奧韋拉若未能及時復出將嚴重打擊漢堡中場創造力，增加和局機率。",
+  "src": [
+   {
+    "t": "bundesliga.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGknN240lLRIb5EXjXo1xUu0SIb5hU59iOnFbsI6hq0_oPMV7oS_YrnL2U2yH7wy3I2iD1JYMYutIiWnHZP40UCreVxZ8-u4QggXVK388rHknkW5E3BmQffQlXS5pCfV1rrCraMi38uBgu_hdJehqtXcC2ZMVWAQ_6tbHkQpZGaPDcO9iqYcT78E_t-ZRpaHlzX8vUdyLKxgK66MSbG"
+   },
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk_a0IA5YG0jA_qleqZuaS5kGrKnzct7c0UR6NdRlLL1tD8-UFnlMWK8fKT8G7OE0MdJNnofmNT3_1ABd7_GCH3xBcymLY-Y_VNEHRh-h9bBZjcJsZ8OpC_fqmRUbZ947HGrG9tCYqe13374RA0EeaF9HhqTU1LDJOYV97XyW9lwKlRlZlSzeS6aRukls20PU3wAX0hASeFsx8jpTjjw=="
+   },
+   {
+    "t": "oddschecker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErukB3ADITAIhBjlCjunnnQgrrZgKTgVaB7yQmQGuLDT_wvuBj2VCup8FwV5JJ925_YIqJ2luhpZAXDFEEB8YDSDNbewhZvyclmI89owBU2AdKlXfyMdBHxv2_6bZKbwL6MG7_wNGFpek79o6bD-J30nNS19O6XRCEiIg8rbZik3IFuohvv4MNuJcHKuW2CHq5Eq8_kaoCJLg1HIv8pqEVdS_YkHBAOeU5abbuV0WXeNRxYYW9PpaxXZ4kJi8t"
+   },
+   {
+    "t": "mylineups.app",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHem121zNz2tW5YGLhuAnmlmXd3mX3aT3QESrgNvQ-0V7SU_Y1n7feAUhvK7rBjEIP2MBE5p3dLZzQ0-lslAK2osZr0jVI7ggOOdU4LoK29H5m4arV4Vxo6JCyRdj-XDzPt1lRRryIQU3BQBZQqyFVYtuDsV94IlMtthl3Y5Zhluf7Wb0s="
+   }
+  ],
+  "p3": [
+   0.415,
+   0.285,
+   0.3
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 02:28 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "史浩克近5場1和4負且客場攻力薄弱，即使融合模型概率略高於盤口，客勝爆冷說服力依然不足。",
+   "m": "勝負",
+   "o": 3.1,
+   "ev": -0.0103,
+   "ps": 0.3193
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-11 03:44 HKT",
+   "lean": [],
+   "p3": [
+    0.415,
+    0.28,
+    0.305
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.51
+   }
+  },
+  "first": {
+   "asof": "2026-12-09 08:40 HKT",
+   "lean": [],
+   "p3": [
+    0.397,
+    0.274,
+    0.329
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.53
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.48,
+     0.27,
+     0.25
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 2.25
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 2.25
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "史浩克近5場1和4負兼只入1球，客勝實際機會低過賠率所需約35%。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "漢堡主場近況平穩，但中後場傷兵多，Vieira 成疑為變數。史浩克近5場1和4負且只入1球，攻力明顯不足，作客難被看好。賠率方面客勝隱含約35%，明顯高估史浩克；主勝2.25則略低於我估算。總入球受史浩克啞火影響，小2.5輕微值博，但信心不高。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.43,
+     0.29,
+     0.28
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "史浩克近 5 場只入 1 球，客勝估計 28%，低於 2.85 賠率所需約 35% 機率。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.47
+    },
+    "summary": "漢堡近 5 場 2 勝 2 和 1 負，史浩克近 5 場 1 和 4 負且只入 1 球；所提供資料未列射正或埋門效率，故不能據此量化修正。雙方均有傷兵，漢堡的 Fábio Vieira 上仗傷出成疑，但預計首發仍列其正選；未有已公布首發可供核對主力缺席。我的客勝估計 28%，較去水市場約 32% 低逾 3 個百分點，主因史浩克近期攻力低迷；我估小 2.5 機率 53%，高於該選項約 49% 的賠率保本門檻。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.48,
+     0.29,
+     0.23
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.25
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "近五場僅入一球且四負，狀態與攻力均遠遜主隊，賠率未充分反映此差距。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.44
+    },
+    "summary": "史浩克近五場四負一和且只入一球，攻力明顯不足，漢堡近況較穩（兩勝兩和一負）並享主場之利，暫列第11對降班區第16。兩隊均有多名傷兵，漢堡費比奧·維埃拉上仗傷出仍列預計首發、成疑。獨立判斷主勝約48%，較賠率保本所需約44%略高，主因客隊近期幾乎無法破門；客勝則被明顯高估。進球方面偏向小球。",
+    "ind": 1
+   },
+   "Qwen Max": {
+    "p3": [
+     0.455,
+     0.275,
+     0.27
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 2.25
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "史浩克近5場只入1球且作客，傷兵未見改善，難以靠冷門賠率掩蓋攻力不足。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "漢堡主場近況平穩，近5場2勝2和1負，而史浩克04近5場1和4負僅入1球，攻力明顯不足。漢堡雖有穆海姆、洛克孔加、保臣等缺陣，維埃拉亦傷出成疑，但主場面對護級區且傷兵更多的史浩克仍佔優。我估計客勝機會低於賠率所示，主勝略高於市場，入球預期因史浩克攻力低迷而偏保守。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 03:44 HKT"
  }
 }
