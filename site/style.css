@@ -447,3 +447,6 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .gate-reg{margin-top:14px}.gate-reg summary{cursor:pointer;color:var(--muted);font-size:14px}.gate-reg button{width:100%;padding:10px;margin-top:6px}
 .gate[hidden]{display:none!important}
 .aiwhen{display:inline-block;background:rgba(62,207,142,.12);border:1px solid rgba(62,207,142,.35);border-radius:8px;padding:3px 8px}.aiwhen b{color:#3ecf8e}
+.lv-sr{display:block;width:100%;text-align:left;background:#141a21;border:1px solid #2a3440;border-radius:10px;padding:10px 12px;margin:8px 0;color:inherit;font:inherit;cursor:pointer}
+.lv-sr.hot{border-color:#3ecf8e}.lv-sr.done{opacity:.6}.lv-sr1{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.lv-sr2{margin:4px 0}.lv-sr3{font-size:14px}
+.lv-k{display:inline-block;font-size:12px;padding:2px 8px;border-radius:6px;background:#2a3440;margin-right:6px}.lv-sr.hot .lv-k{background:#1d4d36;color:#3ecf8e}.lv-sr.end .lv-k{background:#4d3a1d;color:#f0b44c}

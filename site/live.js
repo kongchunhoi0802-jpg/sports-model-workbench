@@ -67,6 +67,25 @@ async function refresh(force){
   render();
 }
 
+// ---------- 走地總覽：一眼睇晒邊場值得睇、要幾高賠率先落 ----------
+function renderSum(evs){const el=$('#lv-sum');if(!el)return;
+  const live=evs.filter(ev=>ev.competitions[0].status.type.state==='in');
+  if(!live.length){const nx=evs.filter(ev=>ev.competitions[0].status.type.state==='pre').map(ev=>new Date(ev.date)).sort((a,b)=>a-b)[0];
+    el.innerHTML=`<div class="lv-verdict pre"><h3>走地總覽</h3><p class="small">而家冇進行中嘅比賽。${nx?'下一場香港時間 '+nx.toLocaleTimeString('zh-HK',{timeZone:'Asia/Hong_Kong',hour:'2-digit',minute:'2-digit',hour12:false})+' 開波。':''}</p></div>`;return;}
+  const R=live.map(ev=>{const g=gameState(ev);const{sp}=preSpread(ev,ev.id===L.sel?L.sum:null);const mu=sp==null?0:-sp;const p=winP(g.m,mu,g.rem);
+    const hf=p>=0.5,pf=hf?p:1-p,team=zh((hf?g.h:g.a).team.displayName);
+    const trail=g.m<0?'h':g.m>0?'a':null,favH=mu>0,comeback=trail&&((trail==='h')===favH)&&Math.abs(g.m)>=8&&Math.abs(mu)>=3;
+    let k,lab,rank;
+    if(pf>=0.9||(g.rem<3&&Math.abs(g.m)>=8)){k='done';lab='大局已定，唔使睇';rank=3;}
+    else if(pf<0.62&&g.rem>=6){k='hot';lab='膠著，最值得睇';rank=1;}
+    else if(g.rem<6){k='end';lab='尾段，風險高';rank=2.5;}
+    else{k='mid';lab='有一方領先，留意賠率';rank=2;}
+    const need=1.04/pf;return{ev,g,p,pf,team,k,lab,rank:rank+(comeback?-0.5:0),need,comeback};}).sort((a,b)=>a.rank-b.rank||a.pf-b.pf);
+  const rows=R.map(x=>`<button type="button" class="lv-sr ${x.k}" data-id="${x.ev.id}"><div class="lv-sr1"><b>${esc(zh(x.g.a.team.displayName))} ${x.g.as} : ${x.g.hs} ${esc(zh(x.g.h.team.displayName))}</b><span class="small mut">${esc(x.g.detail)}</span></div>
+    <div class="lv-sr2"><span class="lv-k">${x.lab}</span>${x.comeback?'<span class="lv-tag">賽前熱門落後</span>':''}</div>
+    <div class="lv-sr3">${x.k==='done'?`<span class="mut">${esc(x.team)} 勝率 ${pc(x.pf)}，賠率太低唔值得落</span>`:`模型睇好 <b>${esc(x.team)}</b>（勝率 ${pc(x.pf)}）：馬會賠率 <b class="pos">${x.need.toFixed(2)} 或以上</b>先落，低過就唔好落`}</div></button>`).join('');
+  el.innerHTML=`<div class="lv-verdict"><h3>走地總覽（${live.length} 場進行中）</h3><p class="small mut">由最值得睇排先。只會建議勝率 50% 以上嗰邊；你喺馬會睇嗰隊嘅獨贏賠率，夠高先落。</p>${rows}<p class="small mut">注意：走地模型只計比分、時間同賽前盤口，莊家都知道呢啲，所以大部分時間賠率唔會夠高；唔夠就唔好落，唔落都係一個好決定。撳一場睇詳情。</p></div>`;
+  $$('#lv-sum .lv-sr').forEach(b=>b.addEventListener('click',()=>{L.sel=b.dataset.id;L.sum=null;L.last=0;refresh(true);const d=$('#lv-detail');if(d)d.scrollIntoView({behavior:'smooth'});}));}
 function render(){
   const box=$('#lv-list');if(!box)return;
   const evs=(L.sb&&L.sb.events)||[];
@@ -87,6 +106,7 @@ function render(){
     </button>`;}).join('');
   $$('#lv-list .lv-g').forEach(b=>b.addEventListener('click',()=>{L.sel=b.dataset.id;L.sum=null;L.last=0;refresh(true);}));
   renderDetail();
+  try{renderSum(evs);}catch(e){}
 }
 
 function teamStats(sum,tid){
