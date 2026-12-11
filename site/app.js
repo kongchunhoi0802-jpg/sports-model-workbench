@@ -257,11 +257,11 @@ async function wireSync(){const el=$('#acct');if(!el||!apiOk)return;let me={};tr
     $('#acct-out').onclick=async()=>{if(!confirm('登出之後，呢部機會睇唔到帳戶入面嘅記錄（記錄唔會刪除，再登入就見返）。確定登出？'))return;try{await api('/api/logout',{method:'POST'});}catch(e){}location.reload();};return;}
   el.className='acct';el.innerHTML=`<p class="small"><b>登入帳戶</b>　登入之後，手機、電腦、iPad 都會見到同一份記錄。每部機只需要登入一次。</p>
     <div class="acct-f"><input type="text" id="acct-n" placeholder="帳戶名" autocomplete="username" autocapitalize="off"><input type="password" id="acct-p" placeholder="密碼（最少 6 個字）" autocomplete="current-password"></div>
-    <div class="acct-b"><button type="button" class="primary" id="acct-in">登入</button><button type="button" id="acct-reg">建立新帳戶</button></div>
-    <p class="small mut" id="acct-msg">${me.n?`呢部機而家有 ${me.n} 張注單，登入或者建立帳戶後會自動併入帳戶。`:'第一次用就撳「建立新帳戶」，之後其他機用同一個帳戶名同密碼登入。'}</p>`;
+    <div class="acct-b"><button type="button" class="primary" id="acct-in">登入</button></div>
+    <p class="small mut" id="acct-msg">${me.n?`呢部機而家有 ${me.n} 張注單，登入後會自動併入帳戶。`:'用網站主人畀你嘅帳戶名同密碼登入。'}</p>`;
   const go=async(path)=>{const n=$('#acct-n').value.trim(),pw=$('#acct-p').value;if(!n||!pw){$('#acct-msg').textContent='請輸入帳戶名同密碼。';return;}
     $('#acct-msg').textContent='處理緊…';try{const r=await api(path,{method:'POST',body:JSON.stringify({name:n,pw})});if(!r.ok){$('#acct-msg').textContent=r.err||'失敗，請再試。';return;}renderLog();}catch(e){$('#acct-msg').textContent='連線失敗，請再試。';}};
-  $('#acct-in').onclick=()=>go('/api/login');$('#acct-reg').onclick=()=>go('/api/register');
+  $('#acct-in').onclick=()=>go('/api/login');
   $('#acct-p').onkeydown=e=>{if(e.key==='Enter')go('/api/login');};}
 async function loadBets(){try{BETS=await api('/api/bets');apiOk=true;}catch(e){apiOk=false;}}
 const effOdds=b=>b.kind==='parlay'?b.legsArr.filter(l=>l.status!=='走盤').reduce((a,l)=>a*l.odds,1):b.odds;
@@ -1168,11 +1168,11 @@ async function gate(){const g=$('#gate');let me=null,err=false;
     <div class="acct-f"><input type="text" id="g-n" placeholder="帳戶名" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false"><input type="password" id="g-p" placeholder="密碼" autocomplete="current-password"></div>
     <button type="button" class="primary gate-in" id="g-in">登入</button>
     <p class="small" id="g-msg">${err?'<span class="neg">連線失敗，請檢查網絡再試。</span>':''}</p>
-    <details class="gate-reg"><summary>未有帳戶？建立新帳戶</summary><p class="small mut">輸入想用嘅帳戶名同密碼（最少 6 個字），然後撳下面個掣。</p><button type="button" id="g-reg">用上面嘅帳戶名同密碼建立帳戶</button></details></div>`;
+    <p class="small mut">未有帳戶？請向網站主人索取。</p></div>`;
   const go=async(path)=>{const n=$('#g-n').value.trim(),pw=$('#g-p').value;if(!n||!pw){$('#g-msg').textContent='請輸入帳戶名同密碼。';return;}
     $('#g-msg').textContent='處理緊…';try{const r=await api(path,{method:'POST',body:JSON.stringify({name:n,pw})});if(!r.ok){$('#g-msg').innerHTML=`<span class="neg">${esc(r.err||'失敗，請再試。')}</span>`;return;}gate();}
     catch(e){$('#g-msg').innerHTML='<span class="neg">連線失敗，請再試。</span>';}};
-  $('#g-in').onclick=()=>go('/api/login');$('#g-reg').onclick=()=>go('/api/register');$('#g-p').onkeydown=e=>{if(e.key==='Enter')go('/api/login');};}
+  $('#g-in').onclick=()=>go('/api/login');$('#g-p').onkeydown=e=>{if(e.key==='Enter')go('/api/login');};}
 gate();
 /* mobile: floating parlay button + tap-to-read tooltips */
 (function(){
