@@ -106,6 +106,12 @@ function logHTML(){const G=L.D&&L.D.live_log;if(!G)return '';const f=G.first||{}
   const dg=G.dog||{};const dh=dg.n?`<p class="small">走地冷門細注：已完場 ${dg.n} 場，中 ${Math.round(dg.hit*100)}%（模型預計 ${Math.round(dg.exp*100)}%）。</p>`:'<p class="small mut">走地冷門細注：未有完場記錄。</p>';
   return `<details class="fold"><summary>走地建議記錄（${head}）</summary><p class="small mut">網站每 15 分鐘自動記低進行中比賽嘅建議，完場後對結果。每場只計第一個建議。要累積 50 場以上先睇得出準唔準。</p>${dh}${rows||'<p class="small mut">暫時冇記錄。</p>'}</details>`;}
 // ---------- 走地總覽：一眼睇晒邊場值得睇、要幾高賠率先落 ----------
+// 賽前弱隊落後時嘅歷史反勝率（由 comeback 表減去賽前熱門嘅場次）
+const CBN={12:'第1節完',24:'半場',36:'第3節完',42:'第4節剩 6 分鐘'};
+function dogRows(){const T=(L.M&&L.M.comeback)||[];return T.map(r=>{const nf=r.nf||0,fw=r.actf==null?nf*r.act:nf*r.actf,n=r.n-nf;return n>=20?{t:r.t,lo:r.lo,hi:r.hi,n,p:Math.max(0,(r.n*r.act-fw)/n)}:null;}).filter(Boolean);}
+function dogHist(el,d){const ts=[12,24,36,42];let t=ts.filter(x=>x<=el+0.01).pop()||12;return dogRows().find(x=>x.t===t&&d>=x.lo&&d<=x.hi)||null;}
+function dogTable(){const D=dogRows().filter(x=>x.t<=36);if(!D.length)return '';
+  return `<details class="lv-dt"><summary class="small">弱隊落後反勝率（歷史）</summary><table class="small"><thead><tr><th>時間</th><th>落後</th><th>反勝</th><th>要幾多賠率</th></tr></thead><tbody>${D.map(x=>`<tr><td>${CBN[x.t]}</td><td>${x.lo}–${x.hi>50?'20+':x.hi} 分</td><td>${Math.round(x.p*100)}%</td><td>${x.p>0.01?(1.04/x.p).toFixed(1)+'+':'唔好追'}</td></tr>`).join('')}</tbody></table><p class="small mut">只計賽前弱隊（盤口睇淡嗰隊），約 1,500 場歷史比賽，場數少嘅格會唔準。反勝嗰場會記得好清楚，冇反到嘅八成好易唔記得，所以要睇數字。</p></details>`;}
 function renderSum(evs){const el=$('#lv-sum');if(!el)return;
   const live=evs.filter(ev=>ev.competitions[0].status.type.state==='in');
   if(!live.length){const nx=evs.filter(ev=>ev.competitions[0].status.type.state==='pre').map(ev=>new Date(ev.date)).sort((a,b)=>a-b)[0];
@@ -119,7 +125,7 @@ function renderSum(evs){const el=$('#lv-sum');if(!el)return;
     else if(pf>=0.7&&pf<=0.85){k='hot';lab='可以考慮';rank=1;}
     else if(pf<0.7){k='mid';lab='未夠把握，唔好落';rank=2;}
     else{k='mid';lab='領先太多，賠率太低';rank=2.5;}
-    const sd=hf?1:-1;return{ev,g,p,pf,team,k,lab,rank,need:1.04/pf,why:F.why.filter(y=>y.d*sd>0),risk:F.why.filter(y=>y.d*sd<0),has:!!sum};}).sort((a,b)=>a.rank-b.rank||(a.k==='hot'?(b.g.rem>=12)-(a.g.rem>=12)||b.pf-a.pf:a.pf-b.pf));
+    const sd=hf?1:-1;const tdog=g.m!==0&&(g.m<0?mu0<0:mu0>0);return{ev,g,p,pf,team,k,lab,rank,mu0,tdog,need:1.04/pf,why:F.why.filter(y=>y.d*sd>0),risk:F.why.filter(y=>y.d*sd<0),has:!!sum};}).sort((a,b)=>a.rank-b.rank||(a.k==='hot'?(b.g.rem>=12)-(a.g.rem>=12)||b.pf-a.pf:a.pf-b.pf));
   const best=R.find(x=>x.k==='hot');
   const nm=x=>`${esc(zh(x.g.a.team.displayName))} ${x.g.as} : ${x.g.hs} ${esc(zh(x.g.h.team.displayName))}`;
   const whyList=x=>{const w=x.why.slice(0,3).map(y=>`<li>${esc(y.t)}</li>`);return w.length?w.join(''):'<li>臨場數據冇明顯異常</li>';};
@@ -130,8 +136,11 @@ function renderSum(evs){const el=$('#lv-sum');if(!el)return;
      <div class="small"><b>點解揀呢場：</b>模型勝率 ${pc(best.pf)}，喺穩陣範圍（70%–85%）入面最有把握${best.g.rem>=12?'，仲有充足時間':''}。即係大約每 10 次輸 ${Math.round((1-best.pf)*10)} 次。</div>${cbk(best.g)}
      ${best.why.length||best.risk.length?`<div class="small mut"><b>臨場情況（參考）：</b><ul class="lv-why">${best.why.concat(best.risk).slice(0,3).map(y=>`<li>${esc(y.t)}</li>`).join('')}</ul>呢啲用 1,500 場歷史比賽測試過，證實唔到會改變結果，所以冇計入勝率。</div>`:''}</div>`
     :`<div class="lv-best none"><div class="small mut">而家最值得考慮</div><div class="lv-best2"><b>暫時冇一場啱落，建議睇住先。</b></div><div class="small mut">穩陣模式：要有一隊勝率去到 70%–85% 先會出建議。低過未夠把握，高過賠率太低。</div></div>`;
-  const DG=R.filter(x=>x.g.el>=10&&x.g.el<=24.01&&x.g.rem>=6&&x.g.m!==0&&(1-x.pf)>=0.2&&(1-x.pf)<=0.45).map(x=>{const pd=1-x.pf,tr=x.g.m<0?x.g.h:x.g.a;return Object.assign({},x,{pd,dn:zh(tr.team.displayName),dneed:1.04/pd});});
-  const dogH=DG.length?`<div class="lv-dog"><div class="small"><b>走地冷門細注</b>（只宜細注）</div>${DG.map(x=>`<div class="lv-dg" data-id="${x.ev.id}"><b>${nm(x)}</b> <span class="small mut">${esc(x.g.detail)}</span><div>${esc(x.dn)} 落後 ${Math.abs(x.g.m)} 分，模型勝率 ${pc(x.pd)}：馬會賠率 <b class="pos">${x.dneed.toFixed(2)} 或以上</b>先落</div></div>`).join('')}<p class="small mut">只喺第 1 節完至半場出現：歷史上呢段時間落後隊反勝比模型估高少少（約 3–4%），但未證實。大約每 10 次中 2–4 次，連輸好正常，每注只可以落好細。</p></div>`:'';
+  const DG=R.filter(x=>x.g.el>=10&&x.g.el<=24.01&&x.g.rem>=6&&x.g.m!==0&&(1-x.pf)>=0.2&&(1-x.pf)<=0.45).map(x=>{const pd=1-x.pf,tr=x.g.m<0?x.g.h:x.g.a;return Object.assign({},x,{pd,dn:zh(tr.team.displayName),dneed:1.04/pd,hh:x.tdog?dogHist(x.g.el,Math.abs(x.g.m)):null});});
+  // 唔好追：賽前弱隊半場前落後 15 分以上，或者第 3 節之後落後 10 分以上
+  const NO=R.filter(x=>x.tdog&&x.k!=='done'&&((x.g.el<=24.01&&Math.abs(x.g.m)>=15)||(x.g.el>=36&&Math.abs(x.g.m)>=10))).map(x=>{const tr=x.g.m<0?x.g.h:x.g.a;return{x,dn:zh(tr.team.displayName),hh:dogHist(x.g.el,Math.abs(x.g.m))};});
+  const noH=NO.length?`<div class="lv-no small"><b class="neg">唔好追</b>${NO.map(o=>`<div>${esc(o.dn)} 落後 ${Math.abs(o.x.g.m)} 分（${esc(o.x.g.detail)}）：${o.hh?`歷史上同類情況只有 ${Math.round(o.hh.p*100)}% 反勝`:'歷史上好少反勝'}，賠率再高都唔抵。</div>`).join('')}</div>`:'';
+  const dogH=DG.length?`<div class="lv-dog"><div class="small"><b>走地冷門細注</b>（只宜細注）</div>${DG.map(x=>`<div class="lv-dg" data-id="${x.ev.id}"><b>${nm(x)}</b> <span class="small mut">${esc(x.g.detail)}</span><div>${esc(x.dn)} 落後 ${Math.abs(x.g.m)} 分，模型勝率 ${pc(x.pd)}：馬會賠率 <b class="pos">${x.dneed.toFixed(2)} 或以上</b>先落</div>${x.hh?`<div class="small mut">歷史：賽前弱隊喺${CBN[x.hh.t]}落後 ${x.hh.lo}–${x.hh.hi>50?'20+':x.hh.hi} 分，約 ${Math.round(x.hh.p*100)}% 最後反勝（${x.hh.n} 場）。</div>`:''}</div>`).join('')}<p class="small mut">只喺第 1 節完至半場出現：歷史上呢段時間落後隊反勝比模型估高少少（約 3–4%），但未證實。大約每 10 次中 2–4 次，連輸好正常，每注只可以落好細，建議唔好超過本金 0.5%。</p>${noH}${dogTable()}</div>`:`<div class="lv-dog"><div class="small"><b>走地冷門細注</b></div><p class="small mut">而家冇合適場次（要第 1 節完至半場、落後隊模型勝率 20%–45%）。</p>${noH}${dogTable()}</div>`;
   const rows=R.filter(x=>x!==best).map(x=>`<button type="button" class="lv-sr ${x.k}" data-id="${x.ev.id}"><div class="lv-sr1"><b>${nm(x)}</b><span class="small mut">${esc(x.g.detail)}</span></div>
     <div class="lv-sr2"><span class="lv-k">${x.lab}</span></div>
     <div class="lv-sr3">${x.k==='done'?`<span class="mut">${esc(x.team)} 勝率 ${pc(x.pf)}，賠率太低唔值得落</span>`:(x.k==='hot'?`睇好 <b>${esc(x.team)}</b>（${pc(x.pf)}）：賠率 <b class="pos">${x.need.toFixed(2)}+</b> 先落`:`<span class="mut">${esc(x.team)} 勝率 ${pc(x.pf)}，${x.k==='end'?'尾段變數大':x.pf<0.7?'未夠 70%':'賠率太低'}，唔好落</span>`)}</div>

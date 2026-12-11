@@ -461,3 +461,5 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 
 .lv-dog{border:1px dashed #d4a72c;border-radius:12px;padding:10px 12px;margin:8px 0;background:rgba(212,167,44,.07)}
 .lv-dg{padding:6px 0;border-top:1px solid var(--line,#334);cursor:pointer}
+.lv-dt{margin-top:6px}.lv-dt summary{cursor:pointer;color:var(--accent,#d4a72c)}.lv-dt table{width:100%;border-collapse:collapse;margin-top:4px}.lv-dt th,.lv-dt td{padding:3px 4px;text-align:left;border-bottom:1px solid var(--line,#334)}
+.lv-no{margin-top:6px;padding:6px 8px;border-radius:8px;background:rgba(220,80,80,.08)}.lv-no div{margin-top:3px}
