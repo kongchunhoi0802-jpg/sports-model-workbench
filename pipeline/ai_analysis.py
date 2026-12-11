@@ -326,6 +326,13 @@ if prov and prov[0]=='RELAY_ANY':
             cache[k+'|old']=v;cache.pop(k);print('擂台補做',k)
         # 擂台有 AI 冇回覆：下一次更新只補返缺咗嗰幾個（每場補一次）
         MM={key(sp,m):(sp,m) for sp in('football','nba') for m in M[sp]}
+        # 新加入擂台嘅 AI：用返同一份題目補做（每場一次），等全部場次都有齊所有 AI
+        for k,v in list(cache.items()):
+            if not(isinstance(v,dict) and v.get('ap0') and v.get('arena') and not v.get('ap')) or k not in MM: continue
+            sp,m=MM[k]
+            if ts(m)<=now: v.pop('ap0',None);continue
+            miss=[x for x in ARENA if ARENA_NAME.get(x,x) not in v['arena']]
+            if miss and v.get('newfill')!=len(ARENA): v['ap']=v['ap0'];v['arr']=max(0,int(os.environ.get('ARENA_RETRY',3))-1);v['newfill']=len(ARENA);print('擂台補新 AI',k,miss)
         for k,v in list(cache.items()):
             if not(isinstance(v,dict) and v.get('ap')) or k not in MM: continue
             sp,m=MM[k]
@@ -360,6 +367,7 @@ if prov:
                 if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and (pk_ or an<ACAP) and (pk_ or any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])):
                     A=arena(sp,m,raw['_p'])
                     if A: cache[k]['arena']=A;cache[k]['arena_asof']=cache[k]['asof'];an+=1;print('arena ok',k,list(A))
+                    if A: cache[k]['ap0']=raw['_p']  # 保留題目：日後加新 AI 可以用同一份資料補做
                     if len(A)<len(ARENA): cache[k]['ap']=raw['_p'];cache[k].pop('arr',None)  # 有 AI 冇回覆，下次更新補
                     if not A and oldA and oldA[0]: cache[k]['arena'],cache[k]['arena_asof']=oldA  # 重做全部失敗就用返舊意見
             except Exception as e:
