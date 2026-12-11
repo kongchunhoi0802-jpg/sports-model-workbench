@@ -17,5 +17,6 @@ jobs:
           T_ARENA: ${{ inputs.arena }}
           T_GEM: ${{ inputs.gem }}
           RELAY3_API_KEY: ${{ secrets.RELAY3_API_KEY }}
+          RELAY4_API_KEY: ${{ secrets.RELAY4_API_KEY }}
           T_TT: ${{ inputs.tt }}
           T_MAXTOK: '2500'

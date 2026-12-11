@@ -17,21 +17,21 @@ def gem(base,key,mdl):
         txt=''.join(p.get('text','') for p in (c.get('content') or {}).get('parts',[]) if not p.get('thought'))
         print('GEM',mdl,r.status_code,f'{time.time()-t:.0f}s','grounding',len(gm.get('groundingChunks',[])),'usage',j.get('usageMetadata'),repr((txt or str(j))[:120]))
     except Exception as e: print('GEM',mdl,'ERR',repr(e)[:150])
-k1=os.environ.get('RELAY_API_KEY');k2=os.environ.get('RELAY2_API_KEY');k3=os.environ.get('RELAY3_API_KEY')
+k1=os.environ.get('RELAY_API_KEY');k2=os.environ.get('RELAY2_API_KEY');k3=os.environ.get('RELAY3_API_KEY');k4=os.environ.get('RELAY4_API_KEY')
 TT=os.environ.get('T_TT')
 if TT is not None:
     import re
-    for nm,base,k in [('zly168','https://sapi.zly168.cn',k1),('tt-normal','https://api.tiantoken.com',k2),('tt-premium','https://api.tiantoken.com',k3)]:
+    for nm,base,k in [('zly168','https://sapi.zly168.cn',k1),('tt-normal','https://api.tiantoken.com',k2),('tt-premium','https://api.tiantoken.com',k3),('tt4','https://api.tiantoken.com',k4),('zly4','https://sapi.zly168.cn',k4)]:
         if not k: continue
         try:
             ids=[x['id'] for x in requests.get(base+'/v1/models',headers={'Authorization':'Bearer '+k},timeout=60).json().get('data',[])]
             print('MODELS',nm,len(ids),ids)
         except Exception as e: print('MODELS',nm,'ERR',repr(e)[:120])
     for spec in [x for x in TT.split(',') if x]:
-        nm,m=spec.split(':',1);base='https://sapi.zly168.cn' if nm=='zly168' else 'https://api.tiantoken.com';k={'zly168':k1,'tt-normal':k2,'tt-premium':k3}[nm]
+        nm,m=spec.split(':',1);base='https://sapi.zly168.cn' if nm=='zly168' else 'https://api.tiantoken.com';k={'zly168':k1,'tt-normal':k2,'tt-premium':k3,'tt4':k4,'zly4':k4}[nm]
         if k: chat(base,k,m)
     time.sleep(5)
-    for nm,k in [('tt-normal',k2),('tt-premium',k3)]:
+    for nm,k in [('tt-normal',k2),('tt-premium',k3),('tt4',k4)]:
         if not k: continue
         try:
             j=requests.get('https://api.tiantoken.com/api/log/token',params={'key':k},headers={'Authorization':'Bearer '+k},timeout=60).json()
