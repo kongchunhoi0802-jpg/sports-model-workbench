@@ -232,7 +232,8 @@ function renderDetail(){
   const need=pp=>pp<0.04||pp>0.97?null:1.04/pp;
   const nA=need(1-p),nH=need(p);
   const vrow=(name,pp,n)=>`<div class="lv-need"><span>${esc(name)}<small>模型勝率 ${pc(pp)}</small></span>${n?`<b>賠率 ${n.toFixed(2)} 或以上先落</b>`:'<b class="mut">唔好落（勝負已經好明顯）</b>'}</div>`;
-  const verdict=g.st==='in'?`<div class="lv-verdict"><h3>要幾高賠率先落</h3>${vrow(A,1-p,nA)}${vrow(H,p,nH)}<p class="small mut">莊家走地賠率低過呢個數就唔好落。數字每 30 秒跟比分更新。</p></div>`
+  const fH=p>=0.5,fp=fH?p:1-p,fN=fH?H:A,dN=fH?A:H,fn=fH?nH:nA;
+  const verdict=g.st==='in'?`<div class="lv-verdict"><h3>落邊隊</h3>${fp>0.85?`<div class="lv-need"><span>${esc(fN)}<small>模型勝率 ${pc(fp)}</small></span><b class="mut">唔好落（賠率太低）</b></div>`:fp<0.6?`<div class="lv-need"><span>${esc(fN)}<small>模型勝率 ${pc(fp)}</small></span><b class="mut">太接近，唔好落</b></div>`:`<div class="lv-need"><span>只考慮 <b>${esc(fN)}</b> 獨贏<small>模型勝率 ${pc(fp)}</small></span><b>馬會賠率 ${fn.toFixed(2)} 或以上先落</b></div>`}<p class="small mut">${esc(dN)} 勝率 ${pc(1-fp)}，低過 50%，唔考慮。每場最多只會建議一隊；勝率要喺 60%–85% 先會建議。數字每 30 秒跟比分更新。</p></div>`
     :g.st==='pre'?`<div class="lv-verdict pre"><h3>未開賽</h3><p class="small">走地要開波後先用。想賽前落注，去「今日精選」或「賽程」睇建議。</p></div>`
     :`<div class="lv-verdict pre"><h3>已完場</h3><p class="small">揀另一場進行中嘅比賽。</p></div>`;
   el.innerHTML=`
