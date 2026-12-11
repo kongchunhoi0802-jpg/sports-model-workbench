@@ -6338,5 +6338,310 @@
    }
   },
   "arena_asof": "2026-12-11 11:12 HKT"
+ },
+ "football|2026-12-11T17:30:00Z|Magdeburg|Nurnberg": {
+  "summary": "馬格德堡近況火熱，近5場取得4勝1和兼錄得主場6連勝；反觀紐倫堡走勢低迷慘遭3連敗，且面臨Fernández與Kalogeropoulos停賽及多名傷兵缺陣，陣容被迫大幅調動。基本面及近況均全面傾向主隊，盤口開出主讓半球合理反映兩隊差距。",
+  "risk": "馬格德堡後防T. Müller上陣成疑，若紐倫堡防守反擊戰術得手，存在被逼和風險。",
+  "src": [
+   {
+    "t": "magdeburg-fussball.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgc8oGaqDTuwu_DTPEFCiCuDknutjXauHUqH4WwM1LunafbpNB9UXAhwDLSzMnyMm3M37WXrXii2U_eBO3fa85_ZX8EkL43HY7HIfZyQoPrYLKEKg55nADiIndVO2lsDWlG_1mQDrBZD1v1SaunVmwf4-jeja_SupOtYPjW6WV08UKZZ8o9mFICMeJ0nd4nvymLkG9DTslnS9A_0TbKr8="
+   },
+   {
+    "t": "wetttipps-heute.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ5uPGltHu44mQ2w-TmmhRGU9GbiWxhOiNyFRRtk6e-luhiFoZsi6efMBtPKL9S8PMKMzclvqJeg9UEWupTGoTk-oZClZfgHjlSleZWyQpIvZ_AFxjaP35lWx9eQCkCedCLDdnzJ5gtRSz6MzQ9TSkmH3tqpYW4rjIW0eXpSUTx86T6CA52LjKRA=="
+   },
+   {
+    "t": "footballpredictions.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsGmnh-4rdpFVsIAip9ZZjEW-F9qsFLy1POT1bbNmoJDanKY07RhpOrEctRDPvNY1Zz2KgqQCPycZKzKMh0irVuv77RDfZJnDE1xtoL-jftgU5NORNdQjE9-YDXSZ1HytWvL24zEjMfgwgV8BD1DF547lu0It-eT3pdOFmmrKq8lNk1kWTc4Y5r8slzlFZRa2s8vLUOwpmNp5TuZqGjCHc3-TZVGzmd2nMPsoJ6X8="
+   },
+   {
+    "t": "tipico.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc49uympMjcWvjW0yvrWllOHOIGa4-mM0lvA57gU7VJLRD064r7Kn_kt3HdA0kYbfwY-kX4SHWrYengxF20ALb4tOcAbARymAJSGzzgsDYIV7aZ2RP5oSKImgb7PXIDdlcYJ2ymioFMw0geRusJ8Wjh32E6SZuGTB1_YxDK2HNWnd9-Y0YiPrWeG4bPlmd8lCfiK2HxfCNyChL_9JRE5iNX0JI2vrFlA=="
+   }
+  ],
+  "p3": [
+   0.55,
+   0.23,
+   0.22
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "中",
+    "o": 1.769
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-11 12:45 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "紐倫堡主力停賽且傷兵滿營，近況3連敗攻防失衡，難以在主場強勢的馬格德堡身上爆冷。",
+   "m": "勝負",
+   "o": 3.95,
+   "ev": -0.0783,
+   "ps": 0.2333
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.65
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.6,
+     0.22,
+     0.18
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "中",
+      "o": 1.769
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低",
+      "o": 1.45
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "紐倫堡3連敗兼多人停賽或傷缺，作客面對主場6連勝的馬格德堡，反彈條件不足。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.0783,
+     "ps": 0.2333
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.7
+    },
+    "summary": "馬格德堡近5場4勝1和、主場6連勝，狀態明顯優於3連敗的紐倫堡；紐倫堡有Fernández、Kalogeropoulos停賽及Zoma、Grimaldi、Becker傷缺，被迫變陣。馬格德堡本身缺Musonda、Nadjombe、Müsel，T. Müller上陣成疑，並非完整陣容。主勝賠率1.769隱含約56.5%，我按主場強勢及客隊傷停上調至約60%，差距逾3個百分點，故取主勝；大2.5約七成，僅略高於賠率保本線，屬低信心。未有射正數據，已用近期比分及傷停修正。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.59,
+     0.2,
+     0.21
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 1.769
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "估計客勝21%，低過3.95賠率所需嘅25.3%；紐軍近三仗全輸，今場仲要因傷停變陣。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.0783,
+     "ps": 0.2333
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.66
+    },
+    "summary": "首發未公佈；按你提供嘅消息，馬格德堡有傷兵但預計大致沿用勝陣，紐倫堡就因傷停要變陣。若所列近況確屬今季最近兩星期，馬軍近五仗四勝一和兼主場六連勝，對照紐軍三連敗，我估主勝59%、和局20%、客勝21%；主場走勢令我將和局評得比保本門檻低4.4個百分點，客軍連敗兼被迫變陣，就令客勝低4.3個百分點。兩隊所列近五仗各有四場開大2.5，但冇射正同入球轉化率資料，唔宜直接外推，我只估大分66%。近期比分仍偏向多波，所以小分估34%，比38.8%嘅保本門檻低4.8個百分點；主勝同主讓半球都要馬軍贏波，只取賠率較高嘅主勝。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.6,
+     0.22,
+     0.18
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "中",
+      "o": 1.769
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低至中",
+      "o": 1.714
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低至中",
+      "o": 1.45
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "紐倫堡停賽加傷兵要變陣，又三連敗作客碰主場六連勝，3.95未反映足夠劣勢。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.0783,
+     "ps": 0.2333
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.72
+    },
+    "summary": "馬格德堡近五場四勝一和、主場六連勝，預計大致維持贏波陣容，只係Musonda、Nadjombe、Müsel缺陣，T. Müller成疑。紐倫堡三連敗跌至第四，Fernández、Kalogeropoulos停賽，Zoma、Grimaldi、Becker傷缺，被迫變陣。近況入球方面，馬格德堡五場打入3、2、2、4、1球，紐倫堡五場有四場總入球至少3球，所以我把主勝估到約六成、大2.5約七成二，分別高過1.769同1.45隱含機會率超過三個百分點；客勝則因傷停同連敗被壓到約一成八，明顯低過3.95隱含。首發仍未正式公佈，只按預計名單同近兩週狀態判斷。",
+    "ind": 1
+   },
+   "GLM": {
+    "p3": [
+     0.58,
+     0.21,
+     0.21
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.769
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低",
+      "o": 1.45
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "紐倫堡3連敗兼兩員停賽、多名傷兵被迫變陣，馬格德堡主場6連勝氣勢強勁，客勝賠率未見被低估。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.0783,
+     "ps": 0.2333
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.7
+    },
+    "summary": "馬格德堡近5仗4勝1和、聯賽主場6連勝排第2，預計維持贏波陣容，傷兵名單（Musonda、Nadjombe、Müsel）未影響預計首發，僅T. Müller上陣成疑。紐倫堡3連敗跌至第4，Fernández、Kalogeropoulos停賽加Zoma、Grimaldi、Becker傷缺，被迫變陣，我估客勝僅21%，明顯低於賠率隱含嘅約25%，客勝不值博。兩隊近5仗各有4場總入球超過2.5，紐軍近3仗共失8球，大2.5我估約70%，較保本所需69%只屬薄利。主勝我估58%對保本56.5%優勢有限，只宜低注；讓球主-0.5保本需58.3%更冇值博，寧買勝負主勝。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.6,
+     0.23,
+     0.17
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "中至高",
+      "o": 1.769
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "中",
+      "o": 1.45
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "紐倫堡3連敗且多名主力缺陣，馬格德堡主場6連勝，狀態差距明顯，客勝賠率3.4-3.95隱含25-29%但實際只約17%",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.0783,
+     "ps": 0.2333
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.72
+    },
+    "summary": "馬格德堡主場6連勝且近況極佳（4勝1和），紐倫堡則3連敗跌勢且有Fernández、Kalogeropoulos停賽，多名主力傷缺被迫變陣。主隊近期攻力強勁（4-1、3-0），客軍防守問題明顯（3場連續失球）。賠率主勝約1.77隱含56%，我估主場優勢及狀態差距下約60%，略被低估。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.58,
+     0.22,
+     0.2
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 1.769
+     }
+    ],
+    "dog": {
+     "s": "小 2.5",
+     "view": "不值博",
+     "why": "紐倫堡近三仗每場只入一球，但同期每場至少失兩球。小 2.5 估計有 33% 機會，低過 2.58 所需嘅 38.8%；和局估計有 22% 機會，亦低過 4.1 所需嘅 24.4%。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.67
+    },
+    "summary": "按所附近況摘要，馬格德堡主場六連勝，紐倫堡近三仗全敗、每場只入一球，主隊近況佔優。紐倫堡有 Fernández 同 Kalogeropoulos 停賽，另有三人傷缺，預計要變陣；即使馬格德堡亦有人缺陣，我仍估客勝得 20%，比 3.95 賠率嘅保本率 25.3% 低 5.3 個百分點。主勝估 58%，略高過 1.769 嘅保本率 56.5%，但同樣要馬格德堡贏波嘅主讓半球要 58.3% 先保本，只有主勝入選。兩隊所列近五仗各有四場開大 2.5，但欠射正數據核對埋門效率，大 2.5 暫估 67%，低過 1.45 所需嘅 69.0%。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.62,
+     0.22,
+     0.16
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "中至高",
+      "o": 1.769
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "中至高",
+      "o": 1.714
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "紐倫堡正值三連敗且有多名主力傷停，作客難以反彈。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.0783,
+     "ps": 0.2333
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.72
+    },
+    "summary": "馬格德堡近期狀態大勇，豪取主場六連勝且近五仗攻入12球，埋門效率極高。紐倫堡正值三連敗低谷，加上有兩名球員停賽及多名傷兵，防線隱患極大。考慮到雙方近況攻力及陣容完整度差距，我評估主勝機率達62%，高於賠率暗示的56.5%，主勝極具投資價值。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 12:45 HKT"
  }
 }
