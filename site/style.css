@@ -456,3 +456,5 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .lv-best1{display:flex;justify-content:space-between;gap:8px;margin:4px 0}
 .lv-best2{margin:4px 0}
 .lv-why{margin:4px 0 0 18px;padding:0}.lv-why li{margin:2px 0}
+
+.lv-lg{padding:6px 0;border-top:1px solid var(--line,#334)}

@@ -289,6 +289,23 @@ def main():
         if idx.sum() >= 20:
             cal.append(dict(lo=round(lo_, 1), n=int(idx.sum()), p=round(float(p_te[idx].mean()), 3), y=round(float(yte[idx].mean()), 3)))
     out['calib'] = cal
+    # 正式用嘅公式（2026-12 改良）：z = c × (分差 + a×賽前預期分差×r) / (σ × r^g)
+    # g 讓「剩餘時間」影響更貼近實際；c 係交叉驗證後嘅信心收縮（<1 = 唔好太有信心）
+    def zpow(th, R):
+        m, mu, r = (np.array([x[k] for x in R], float) for k in ('m', 'mu', 'r'))
+        return (m + th[0] * mu * r) / (th[1] * np.maximum(r, 1e-3) ** th[2])
+    def fitpow(R):
+        y = np.array([x['y'] for x in R], float)
+        return minimize(lambda th: ll(norm.cdf(zpow(th, R)), y), [a, sig, 0.5], method='Nelder-Mead',
+                        options=dict(maxiter=4000, xatol=1e-4, fatol=1e-8)).x
+    Zcv = np.zeros(len(rows))
+    for k in range(5):
+        trk = list(R[F != k]); idx = np.where(F == k)[0]
+        Zcv[idx] = zpow(fitpow(trk), [rows[i] for i in idx])
+    c = float(minimize(lambda v: ll(norm.cdf(v[0] * Zcv), yall), [1.0], method='Nelder-Mead').x[0])
+    thA = fitpow(rows)
+    out.update(a=round(float(thA[0]), 4), sig=round(float(thA[1]), 3), g=round(float(thA[2]), 4), c=round(min(1.0, c), 4),
+               ll_cv_pow=round(float(ll(norm.cdf(min(1.0, c) * Zcv), yall)), 4))
     # 本季各隊命中率（給網頁比較手風用）
     cur = {}
     for (sea, tid), t in tot.items():
