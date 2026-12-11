@@ -3804,179 +3804,6 @@
   },
   "arena_asof": "2026-12-10 11:14 HKT"
  },
- "football|2026-12-11T19:45:00Z|Genk|Oud-Heverlee Leuven": {
-  "summary": "亨克主場攻力不俗且剛在盃賽大勝，陣中主力未受嚴重傷病影響；客隊奧特海維利雖由名宿古治走馬上任並在盃賽贏波提振士氣，但防線有羅倫斯停賽隱憂。兩隊預期總入球約2.73球，莊家3.5球盤線明顯偏高。",
-  "risk": "古治剛接掌奧特海維利帶出新帥效應，若球隊延續上仗擊敗安特衛普的氣勢，或會對亨克造成極大威脅。",
-  "src": [
-   {
-    "t": "mightytips.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnEyJjopIpDDvgdfKEhvmDCKHCEoYm3E5nCKYL9aJ7nXCRsTlsQLfGCI1jW6YhbQxeLxb_hvJ3zgOiD5pj9pRcL6fToz2hLlzulXW_J-0ubNUmgVX6Wf4hMnSXOkP6AZqwU0tPAmI-Vf26fwZOG5-8hR_ZQeJ3uqz5J6iJwna3shkilpxSe_RRC4ThI40="
-   },
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-WuBtyDbD_nF9oZivGA4tSCcIHaNcSJzkPpBt8MuVepnQB83P6oz7Oo7MImS473Eo6CI9cXDY-E8KH9Bv8rG_iKQzsrMaOF7ilWDB4EP2sJbHD-5Sp47vQonxgprt7klP-jx8XcwSVveYYhQ="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAOmCuKz-EI69zniPwCODMks776bMfiQaSB2_JdYIKwuReo7iS3JODv9MqHxpQB9aGNsE5HQFaJVdTgrlM1jFcGM25FZ7S8lIhxLwZ3D42l1rz8dPRIX-BJN7YJXTVewtPnxJ90kOxo8_7h1u6RKq9IdW7eFqTQZhW1GV-dR_aqms2ue9kkKlTYdfoHnbyBc1tI4Yrv8L5o-Qpubteew=="
-   },
-   {
-    "t": "dongqiudi.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ8HcohkUMVdl8meqMQQHilFX8t_lpyngRBjHE1qSi-O0MQsvODWWZc0zX80Ihru4NM59EQVwK6CI62xXpXY5Nw2GO_LgmxLeHwjoTnl-X65Ym9u9bZn2fL_dN2g=="
-   }
-  ],
-  "p3": [
-   0.61,
-   0.22,
-   0.17
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "小",
-    "conf": "中",
-    "o": 1.645
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-11 08:26 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "雖然古治上任首戰即帶隊獲勝，但客隊作客防線有主力停賽，面對亨克主場強勢難以全身而退。",
-   "m": "勝負",
-   "o": 5.0,
-   "ev": -0.143,
-   "ps": 0.1714
-  },
-  "ou": {
-   "line": 3.5,
-   "over": 0.31
-  },
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.61,
-     0.22,
-     0.17
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客隊前場缺人且作客亨克，我估客勝約17%，低於5.0賠率所需的約20%；換帥反彈未足以令冷門值博。",
-     "m": "勝負",
-     "o": 5.0,
-     "ev": -0.143,
-     "ps": 0.1714
-    },
-    "ou": {
-     "line": 3.5,
-     "over": 0.44
-    },
-    "summary": "首發未正式公布，按預計陣容，亨克的伊東純也、卡耶貝等攻擊線仍在，而傷兵集中在恩古巴、阿克潘、哈倫；主勝概率只較賠率隱含值略低。奧特海維利換帥古治後有士氣反彈，但羅倫斯停賽與維連頓、泰克拉布等缺陣削弱作客搶分力。綜合看主勝仍最合理，和、客勝及大3.5都未到值博。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.59,
-     0.23,
-     0.18
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 4.5
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "奧特海維利有換帥後首戰取勝的利好，但羅倫斯停賽及多名傷缺削弱陣容；我估客勝18%，低於5.0賠率所需的20%。",
-     "m": "勝負",
-     "o": 5.0,
-     "ev": -0.143,
-     "ps": 0.1714
-    },
-    "ou": {
-     "line": 3.5,
-     "over": 0.4
-    },
-    "summary": "亨克有恩古巴、阿克潘及哈倫傷缺，奧特海維利則有羅倫斯停賽及維連頓、泰克拉布等傷缺；目前未有已公佈首發，無法核對預計主力是否缺席。兩隊近5場同樣只輸1場，但亨克上仗盃賽4:0、奧特海維利古治上任首戰2:1，客隊換帥後有即時反彈訊號。因未提供完整埋門效率及射正數據，我把主勝估至59%，較1/1.571的63.6%低約4.6個百分點；小3.5估60%，與盤口保本率60.8%相近，未構成明顯價值。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.59,
-     0.24,
-     0.17
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 4.5
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "我估客勝約17%，低過賠率5.0保本所需的20%；換帥同近況只係輕微利好，未見足以抵銷亨克主場優勢。",
-     "m": "勝負",
-     "o": 5.0,
-     "ev": -0.143,
-     "ps": 0.1714
-    },
-    "ou": {
-     "line": 3.5,
-     "over": 0.41
-    },
-    "summary": "亨克主場對奧特海維利，主勝賠率1.571表面隱含約64%，但近五場亨克只係2勝1和2負，客隊2勝2和1負略好；亨克仲有恩古巴、阿克潘、哈倫傷缺，所以我將主勝下調到約59%，和局約24%。客隊有羅倫斯停賽，維連頓、泰克拉布傷出，不過古治上任後盃賽先勝安特衛普，只夠支持多一個和局，不足以抬高客勝。首發未正式公佈，搜尋只係預計亨克有杜路辛米、伊東純也、卡耶貝，客隊有雲登荷維、史賴華斯、伊克韋美斯，未能核實邊個主力冇上。大3.5方面兩隊最近盃賽有入波，但門檻高而樣本得兩場，我估大約41%，未高過賠率保本。",
-    "ind": 1
-   },
-   "Qwen Max": {
-    "p3": [
-     0.61,
-     0.21,
-     0.18
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 1.645
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客隊雖換帥後有勝仗，但作客亨克並有停賽傷兵，要爆冷取勝仍難。",
-     "m": "勝負",
-     "o": 5.0,
-     "ev": -0.143,
-     "ps": 0.1714
-    },
-    "ou": {
-     "line": 3.5,
-     "over": 0.39
-    },
-    "summary": "亨克主場同陣容深度仍佔優，但近5場2勝1和2負、上仗盃賽4:0後要防輪換，主勝我估約六成，略低於賠率隱含。奧特海維利換帥後有反彈，惟作客加上羅倫斯停賽同多名球員傷缺，客勝機會偏低。3.5盤口偏高，在缺乏射正數據下我傾向入球不多，細界唔算值博。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-11 08:26 HKT"
- },
  "nba|2026-12-12T01:00:00Z|Boston Celtics|San Antonio Spurs": {
   "summary": "NBA Cup 決賽於中立場進行，雙方近況皆處於高檔。馬刺近期受傷病困擾，Dylan Harper、Keldon Johnson 及 Tobias Harris 等多名主力輪換缺陣，戰力深度受損；塞爾特人陣容完整且豪取4連勝，但盤口仍微幅傾向馬刺讓分。",
   "risk": "中立場決賽戰意高昂且節奏偏緊湊，若馬刺內線核心發揮壓倒性優勢且綠軍外線手風失準，受讓盤口易落空。",
@@ -6844,328 +6671,6 @@
   },
   "arena_asof": "2026-12-11 21:47 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德乙　主隊 Holstein Kiel 對 客隊 Hannover，開賽 UTC 2026-12-12T12:00:00Z\n本地模型預期入球：主 1.35　客 1.11\n- 勝負 主勝 ：賠率 2.5，莊家隱含 37.9%，融合模型 36.8%\n- 勝負 和 ：賠率 3.6，莊家隱含 26.3%，融合模型 27.8%\n- 勝負 客勝 ：賠率 2.65，莊家隱含 35.8%，融合模型 35.5%\n- 大小 大 2.5：賠率 1.667，莊家隱含 55.8%，融合模型 58.9%\n- 大小 小 2.5：賠率 2.1，莊家隱含 44.2%，融合模型 41.1%\n- 讓球 主 -0.5：賠率 2.35，莊家隱含 39.4%，融合模型 37.4%\n- 讓球 客 0.5：賠率 1.526，莊家隱含 60.6%，融合模型 62.6%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [2.5, 3.6, 2.65]；sp [-0.5, 2.35, 1.526315789473684]；tot [2.5, 1.6666666666666665, 2.1]\n莊家 Bet365：ml [2.5, 3.6, 2.6]；tot [2.5, 1.7, 2.1]；sp [0.0, 1.83, 1.98]\n莊家 Bet&Win：ml [2.5, 3.5, 2.65]\n莊家 BetVictor：ml [2.4, 3.5, 2.6]\n莊家 Betfred：ml [2.4, 3.5, 2.5]\n莊家 Paddy Power：ml [2.4, 3.4, 2.63]\n莊家 Sky Bet：ml [2.38, 3.25, 2.5]\n莊家 Betfair 交易所：ml [2.54, 3.7, 2.8]；tot [2.5, 1.77, 2.16]；sp [0.0, 1.88, 2.06]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Michael Olise scores in 6-1 win but Bayern have new goalkeeper injury concern\nESPN 新聞標題：Transfer rumors, news: Chelsea, Tottenham eye move for Wolfsburg's Kumbedi\nESPN 新聞標題：Ingolstadt sack pioneering female coach Sabrina Wittman\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：漢諾威後衛休戈內（Jean Hugonet）停賽一場；基爾無新增重大傷兵。  \n**首發陣容**：已公佈或完整預計首發搵唔到。  \n**換教練或輪換**：搵唔到。  \n**最近 5 場成績**：  \n- **基爾**：各項賽事 3 連勝回勇（1-0 卡爾斯魯厄、5-2 科隆、3-0 凱沙羅頓；此前 0-3 禾夫斯堡、1-2 比勒費爾德）。  \n- **漢諾威**：聯賽近 5 場不敗（3-3 哈化柏林、1-0 奧斯納貝克、2-1 菲爾特、2-2 海登咸、2-1 德雷斯頓）。  \n**其他重要新聞**：搵唔到。\n\n只輸出 JSON。"
- },
- "football|2026-12-11T19:45:00Z|Auxerre|Toulouse": {
-  "summary": "歐塞爾近6場各項賽事不勝且主場連續兩場零入球，加上後衛杜安斯比持續停賽，進攻與防守效率俱低。圖盧茲上輪不敵榜首巴黎聖日耳門屬非戰之罪，客場表現具一定抗跌力，面對低迷的主隊坐和望贏。盤口與模型均傾向客勝，數據與基本面走向一致。",
-  "risk": "圖盧茲主力中堅歷高拉臣傷缺，迪亞路亦有傷在身，若後防失誤被歐塞爾前鋒阿查突襲得手恐陷入被動。",
-  "src": [
-   {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzwhbA0VeIWoZ1M58Smp45LsJA8J3wUb-KgN7v1eSqc28M3fOOFOeKfJWZx3lZIveqBQYBZvU4cYAi0gqB_YCU7yo-3IPYRWlCi3nBGuVQfgh3ar7rAYXhCr4GU8OoT7ejPz73xBXC8S-wJaF3UpHwpkpzjsvjLibLmISBGeTQ0Ut8knNse0MWuRCXwr4X8VdpAcTwQS86a8vbsuS1Dsg177wTAg1P"
-   },
-   {
-    "t": "flashscore.fr",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1gJ1VMUWlszaXmBgCC5z1EVBmZJBkfPb5aKt1zXXlsaMwXbijCrlCZh6CJsx9jKnqZX5XFLGI4n9KVKtPNl6Bhz8kcKoXHLZHf4KiJN1KoRigfnDsNJ4IqwecNrkL0u0CBOroPtypk5XSgH9FmZARV1nYxxOxyYpvVbfIsrnydRGN"
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwiCuS4uc6zo_NenN7emLTt6v7kfHYYwnI8MHHgBz_3DH8ISUnL53D1yARbe-Hl-yy29w2OcnzxvE3qIhhq8ka0L2nlkH6s-pFAs-ZJY676X4pcdMFbtB8jSYMNsxjqHPTV9UQVsB5q-DPqZsXCHX-KJ1bsf7UywY_oiJb_TcjSoVqfX_cgvPsEwiRj4aKAv_lPGb8tg12Ap_MqhkxMaXFkQrTSiYKRp54lxeqz2w="
-   },
-   {
-    "t": "theguardian.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKwPgWLKJF3VJKw9dZrO2Lzjh6VrfvaeiWQHRpfTdL9GPKrts48LIh_Kc-DX9q_-vC7tVfvU19OVKnsSC6c46ZxC9uCar_alm8s8q79Ab7ZcAgHS3ga4024T-lhmzfIyc5uCoWkHifm02BdliErGH9TfgykB-x7mxwxBhFDKvH"
-   }
-  ],
-  "p3": [
-   0.22,
-   0.25,
-   0.53
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "conf": "低至中",
-    "o": 1.87
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-11 22:11 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "歐塞爾近況攻力嚴重疲弱且主場連續交白卷，防線又有主力停賽，賠率雖高但缺乏爆冷支持點。",
-   "m": "勝負",
-   "o": 3.95,
-   "ev": -0.1478,
-   "ps": 0.2157
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.54
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-11 04:00 HKT",
-   "lean": [
-    {
-     "m": "讓球",
-     "s": "客",
-     "conf": "低",
-     "o": 1.8
-    }
-   ],
-   "p3": [
-    0.22,
-    0.25,
-    0.53
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.55
-   }
-  },
-  "first": {
-   "asof": "2026-12-08 23:30 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "conf": "低至中"
-    }
-   ],
-   "p3": [
-    0.22,
-    0.26,
-    0.52
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.52
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.22,
-     0.27,
-     0.51
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "中",
-      "o": 1.87
-     },
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "中",
-      "o": 1.8
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低至中",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "歐塞爾主場近兩場零入球兼6場不勝，後防有停賽，賠率3.95雖高但基本面不支持反彈。",
-     "m": "勝負",
-     "o": 3.95,
-     "ev": -0.1478,
-     "ps": 0.2157
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.46
-    },
-    "summary": "歐塞爾各項賽事6場不勝，主場近兩場吞敗兼零入球，加上後衛杜安斯比停賽，攻守兩端都令人擔心。圖盧茲上輪0-2負巴黎聖日耳門，但整體近況較佳，作客抗跌力亦較強，中場卡斯里斯6次助攻具威脅。盤口客勝約1.85至1.93，與我估算相若，未見明顯偏差；反而主勝賠率偏高，反映市場對歐塞爾主場反彈信心不足。考慮到歐塞爾主場啞火，我對大分審慎，傾向小分。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.23,
-     0.254,
-     0.516
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "圖盧茲後防缺人令主勝有一定機會，但歐塞爾最近兩場主場零入球，我估主勝 23%，略低於所列最高賠率 4.30 嘅保本門檻 23.3%。和局估 25.4%，亦略低於最高賠率 3.90 嘅保本門檻 25.6%。",
-     "m": "勝負",
-     "o": 3.95,
-     "ev": -0.1478,
-     "ps": 0.2157
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.55
-    },
-    "summary": "按你提供嘅賽前消息，歐塞爾後衛杜安斯比停賽，圖盧茲後衛歷高拉臣缺陣、迪亞路上陣成疑，兩隊後防都有變數，官方正選仍未公佈。歐塞爾近五場兩和三負，最近兩場主場全敗兼零入球，圖盧茲同期兩勝一和兩負，所以我估客勝機會最高。阿查今季聯賽有七球，但缺少兩隊近兩星期嘅射正同射正轉化率，未能確認近期埋門效率，所以我只估大 2.5 球有 55% 機會。我估客勝 51.6%、主隊受讓半球過關 48.4%，分別比 DraftKings 讓球盤嘅保本門檻低約 4.0 同 4.0 個百分點，而客勝亦比 Betfred 嘅保本門檻低約 4.0 個百分點，主要因為圖盧茲近五場只贏兩場，後防人腳亦有變數。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.23,
-     0.3,
-     0.47
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低至中",
-      "o": 3.8
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "六場不勝兼主場近兩仗零入球，圖盧茲後防有缺仍未足以令主勝高過3.95保本線。",
-     "m": "勝負",
-     "o": 3.95,
-     "ev": -0.1478,
-     "ps": 0.2157
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.48
-    },
-    "summary": "歐塞爾各項賽事六場不勝，主場近兩仗落敗兼零入球，後衛杜安斯比要執行禁賽第二場；圖盧茲近五場兩勝一和兩負，上輪0-2負巴黎，作客較穩，但中堅歷高拉臣膝傷缺陣、迪亞路撞傷成疑，正選仍未公布。我估主勝23%、和30%、客勝47%：和局高過賠率隱含約四至五個百分點，客勝低約四個百分點，因為圖盧茲并非強勢，歐塞爾雖有阿查七球但主場入波乏力。大2.5只估約48%，低過盤口，兩邊後防有缺，但缺乏射正數據，不宜把冷門主勝當值博。",
-    "ind": 1
-   },
-   "GLM": {
-    "p3": [
-     0.25,
-     0.27,
-     0.48
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "歐塞爾6場不勝、主場兩連敗零入球，杜安斯比仲要停賽；即使圖盧茲中堅唔齊，3.95已大致反映主隊頹勢，未見明顯低估。",
-     "m": "勝負",
-     "o": 3.95,
-     "ev": -0.1478,
-     "ps": 0.2157
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.48
-    },
-    "summary": "歐塞爾近5場2和3負、各項賽事6場不勝，主場近兩場全敗兼零入球，仲有杜安斯比執行停賽第2場，攻守兩端都支撐唔起3.95呢個主勝價。圖盧茲雖然有歷高拉臣膝傷缺陣、迪亞路成疑，中路防守減弱，但作客抗跌力強、卡斯里斯6次助攻供應穩定，我估客勝約48%，略低於市場歸一化後約51%，所以客勝冇明顯水位。歐塞爾主場連續兩場食白果，配合圖盧茲作客偏穩守嘅打法，我估小2.5約52%，高過2.05所需嘅48.8%，可以低信心小注博小。官方正選未公佈，若迪亞路最終缺陣令圖盧茲中堅更殘，阿查（7球）有機會打破主隊入球荒，係小分同客勝嘅最大變數。",
-    "ind": 1
-   },
-   "Claude Sonnet": {
-    "p3": [
-     0.2,
-     0.25,
-     0.55
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低至中",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "歐塞爾主場近兩場零入球、6 場不勝，狀態極差難支持冷門價值",
-     "m": "勝負",
-     "o": 3.95,
-     "ev": -0.1478,
-     "ps": 0.2157
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.48
-    },
-    "summary": "歐塞爾主場 6 場不勝且近兩場零入球，狀態極差；圖盧茲作客抗跌力強，後防雖有傷兵但整體優勢明顯。賠率反映客勝熱門合理，但歐塞爾進攻困境支持小分。",
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.23,
-     0.27,
-     0.5
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "估計主勝機率 23%，低於 DraftKings 3.95 的保本率約 25.3%；歐塞爾近況與主場攻力偏弱，杜安斯比停賽亦削弱防守。",
-     "m": "勝負",
-     "o": 3.95,
-     "ev": -0.1478,
-     "ps": 0.2157
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.54
-    },
-    "summary": "圖盧茲近 5 場 2 勝 1 和 2 負，歐塞爾近 5 場 2 和 3 負、各項賽事 6 場不勝，主場近兩仗更零入球；歐塞爾射手阿查聯賽有 7 球，但後衛杜安斯比停賽，圖盧茲則有歷高拉臣缺陣、迪亞路上陣成疑。官方首發未公布，以下按預計陣容估算；現有資料沒有射正數據，無法按實際埋門效率進一步修正。估計客勝機率 50%，比 DraftKings 1.87 的保本率約 53.5%低 3.5 個百分點，主要考慮圖盧茲的後防缺員及歐塞爾阿查的入球威脅；其餘選項與所列賠率保本率差距均未超過 3 個百分點。",
-    "ind": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.23,
-     0.27,
-     0.5
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "中",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "歐塞爾近期主場啞火，6場不勝反映狀態極差，缺乏爆冷本錢。",
-     "m": "勝負",
-     "o": 3.95,
-     "ev": -0.1478,
-     "ps": 0.2157
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.45
-    },
-    "summary": "歐塞爾近況低迷，連續6場不勝且近兩次主場皆交白卷，攻力疲弱。圖盧茲作客抗跌力較強，但因後防有歷高拉臣缺陣，客勝機率（50%）略低於賠率預期。考慮到主隊近期的埋門效率極低，配合過往教訓，我將小球機率調高至55%，與莊家預期相差超過3個百分點。整體而言，今場入球預計不多，小球較具值博率。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-11 22:11 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-11（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：法甲　主隊 Auxerre 對 客隊 Toulouse，開賽 UTC 2026-12-11T19:45:00Z\n本地模型預期入球：主 1.32　客 1.36\n- 勝負 主勝 ：賠率 3.95，莊家隱含 24.1%，融合模型 21.6%\n- 勝負 和 ：賠率 3.8，莊家隱含 25.0%，融合模型 25.4%\n- 勝負 客勝 ：賠率 1.87，莊家隱含 50.9%，融合模型 53.0%\n- 大小 大 2.5：賠率 1.769，莊家隱含 53.7%，融合模型 55.5%\n- 大小 小 2.5：賠率 2.05，莊家隱含 46.3%，融合模型 44.5%\n- 讓球 主 0.5：賠率 1.909，莊家隱含 48.5%，融合模型 46.3%\n- 讓球 客 -0.5：賠率 1.8，莊家隱含 51.5%，融合模型 53.7%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [3.95, 3.8, 1.8695652173913042]；sp [0.5, 1.9090909090909092, 1.8]；tot [2.5, 1.7692307692307692, 2.05]\n莊家 Bet365：ml [4.2, 3.6, 1.85]；tot [2.5, 1.73, 2.1]；sp [0.5, 2.0, 1.85]\n莊家 Bet&Win：ml [4.0, 3.7, 1.85]\n莊家 BetVictor：ml [3.8, 3.6, 1.83]\n莊家 Betfred：ml [3.75, 3.6, 1.8]\n莊家 Paddy Power：ml [3.8, 3.6, 1.9]\n莊家 Sky Bet：ml [3.8, 3.7, 1.87]\n莊家 Betfair 交易所：ml [4.3, 3.9, 1.93]；tot [2.5, 1.8, 2.2]；sp [0.5, 2.06, 1.93]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?\nESPN 新聞標題：Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win\nESPN 新聞標題：Luis Enrique reveals he has 'already finished' GTA VI\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n* **傷兵及停賽**：歐塞爾後衛杜安斯比（Axel Tuanzebe）執行兩場禁賽的第 2 場；圖盧茲後衛歷高拉臣（Rasmus Nicolaisen）膝傷缺陣，迪亞路（Ismaïl Diallo）撞傷成疑。\n* **首發陣容**：官方正選未公佈。圖盧茲預計排 4-4-2，由門將列斯迪斯（Guillaume Restes）及前鋒天斯迪（Casper Tengstedt）領銜；歐塞爾預計排 4-1-4-1，由阿查（Cameron Archer）單箭頭掛帥。\n* **換教練或輪換**：兩隊近期無換帥（歐塞爾為 Still、圖盧茲為 Berthel Askou）；輪換消息「搵唔到」。\n* **近 5 場成績及狀態**：歐塞爾 2 和 3 負（各項賽事 6 場不勝），主場近兩場吞敗兼零入球；圖盧茲 2 勝 1 和 2 負，上輪 0-2 負巴黎，但作客抗跌力較強。\n* **其他新聞**：歐塞爾射手阿查聯賽已攻入 7 球；圖盧茲中場卡斯里斯（Cristian Cásseres）已累積 6 次助攻。\n\n只輸出 JSON。"
  },
  "football|2026-12-11T20:00:00Z|Elche|Sevilla": {
   "summary": "艾爾切近況低迷（近 5 場 1 和 4 負）排聯賽第 19 位並剛解僱主教練，目前由總監暫代領軍，且有主力波拿諾迪停賽；西維爾近 5 場不敗且上輪以 6:1 大勝，進攻火力與埋門把握力正處高峰。客隊實力與士氣明顯佔優，盤口開出客讓半球具足夠支持度。",
@@ -11653,31 +11158,258 @@
   },
   "arena_asof": "2026-12-11 08:21 HKT"
  },
- "football|2026-12-11T19:30:00Z|Almeria|Albacete": {
-  "summary": "艾美利亞聯賽高居次席且主場未嘗敗績，但近況遭逢兩連敗走勢轉弱；阿爾巴塞特自艾斯巴利亞接手後近7場狂搶16分，前鋒希希尼奧傷癒復出令鋒線更完整。盤口主勝賠率約1.80-1.85，但融合模型顯示主勝概率僅約48%，莊家盤口有高估主隊強勢之嫌。",
-  "risk": "艾美利亞今季西乙主場仍保持不敗，整體實力與排名明顯佔優，隨時能憑藉地利反彈反彈取勝。",
+ "football|2026-12-11T19:30:00Z|Hamburg|Schalke 04": {
+  "summary": "漢堡後衛奧馬利因傷長休，進攻主力法比奧韋拉出戰成疑但列入預計首發，球隊近5場2勝1和2負表現平穩；史浩克04近5場僅得1和4負且進攻乏力，但莊家盤口由主讓半球回落至平半，市場對漢堡主勝存有戒心。",
+  "risk": "法比奧韋拉若未能及時復出將嚴重打擊漢堡中場創造力，增加和局機率。",
   "src": [
    {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtgaPCCRG4HtV3t7S4hy9X-h7yHdEKCMftRrxusvREkh3tulqV2pcWyetYgj4UBZ5DeUtoCUlWbkLvWk0Pnn-gGzv9nBFl2F8lVid7f0_JTSTKLGxH9eFt_qKHR41jr8n4_BQ1juoAnx1gxDBdKFs="
+    "t": "bundesliga.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGknN240lLRIb5EXjXo1xUu0SIb5hU59iOnFbsI6hq0_oPMV7oS_YrnL2U2yH7wy3I2iD1JYMYutIiWnHZP40UCreVxZ8-u4QggXVK388rHknkW5E3BmQffQlXS5pCfV1rrCraMi38uBgu_hdJehqtXcC2ZMVWAQ_6tbHkQpZGaPDcO9iqYcT78E_t-ZRpaHlzX8vUdyLKxgK66MSbG"
    },
    {
-    "t": "bet365.es",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMayNFI5qxaqjsky_kVjDyL_iok7SkCPvVSJ-607_LZ3NBI3hxKmTWE4ctgouzQpxmFpCsWEK_jUWNz-rVQTFWeIKMHfG6nVJwBC20QRWX8mEkLY2319ki7_S5FugC0idCqEFkoe5XcXoocj_Ldam4ZDGwnpYiLS3kN-R-YNMAbt1iVJ3VIcQ-7NpS2LBD3dO9_QkaI_TGW3DLKQQXVutBs-oQ1Sam1JWS3nP1Ga399w=="
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk_a0IA5YG0jA_qleqZuaS5kGrKnzct7c0UR6NdRlLL1tD8-UFnlMWK8fKT8G7OE0MdJNnofmNT3_1ABd7_GCH3xBcymLY-Y_VNEHRh-h9bBZjcJsZ8OpC_fqmRUbZ947HGrG9tCYqe13374RA0EeaF9HhqTU1LDJOYV97XyW9lwKlRlZlSzeS6aRukls20PU3wAX0hASeFsx8jpTjjw=="
    },
    {
-    "t": "cadenaser.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU9e9_06sKoERz23vlNcl5KZ1qmiThfsV4-x4tzFgOfXzjQM5TOIurppfFQQVxFYVgdBoAoiKuBumH31xQFzoyyslOgugQsFupYnWTxXo3mAG-m63OtDJlC8fxfe3Cn0MSYpbJCw=="
+    "t": "oddschecker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErukB3ADITAIhBjlCjunnnQgrrZgKTgVaB7yQmQGuLDT_wvuBj2VCup8FwV5JJ925_YIqJ2luhpZAXDFEEB8YDSDNbewhZvyclmI89owBU2AdKlXfyMdBHxv2_6bZKbwL6MG7_wNGFpek79o6bD-J30nNS19O6XRCEiIg8rbZik3IFuohvv4MNuJcHKuW2CHq5Eq8_kaoCJLg1HIv8pqEVdS_YkHBAOeU5abbuV0WXeNRxYYW9PpaxXZ4kJi8t"
    },
    {
-    "t": "sportytrader.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZRthIp6yI9HV-Bqf0HRxlpdErd-qqeLmEq1P_hOhGSNd19drivaUiwvo2rm4Goly_4vALhHwa9C0YM8zwwvDAIhgljbGY-tYT6ZQXgdVyl8TCfZU1FGb5R9f9QkdxlIELQeG8XOsiRWu9NTrqxxvwoekBr6h-WvdOFJVxreQ="
+    "t": "mylineups.app",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHem121zNz2tW5YGLhuAnmlmXd3mX3aT3QESrgNvQ-0V7SU_Y1n7feAUhvK7rBjEIP2MBE5p3dLZzQ0-lslAK2osZr0jVI7ggOOdU4LoK29H5m4arV4Vxo6JCyRdj-XDzPt1lRRryIQU3BQBZQqyFVYtuDsV94IlMtthl3Y5Zhluf7Wb0s="
    }
   ],
   "p3": [
-   0.48,
-   0.27,
-   0.25
+   0.415,
+   0.285,
+   0.3
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 02:28 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "史浩克近5場1和4負且客場攻力薄弱，即使融合模型概率略高於盤口，客勝爆冷說服力依然不足。",
+   "m": "勝負",
+   "o": 3.1,
+   "ev": -0.0103,
+   "ps": 0.3193
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-11 03:44 HKT",
+   "lean": [],
+   "p3": [
+    0.415,
+    0.28,
+    0.305
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.51
+   }
+  },
+  "first": {
+   "asof": "2026-12-09 08:40 HKT",
+   "lean": [],
+   "p3": [
+    0.397,
+    0.274,
+    0.329
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.53
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.48,
+     0.27,
+     0.25
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 2.25
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 2.25
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "史浩克近5場1和4負兼只入1球，客勝實際機會低過賠率所需約35%。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "漢堡主場近況平穩，但中後場傷兵多，Vieira 成疑為變數。史浩克近5場1和4負且只入1球，攻力明顯不足，作客難被看好。賠率方面客勝隱含約35%，明顯高估史浩克；主勝2.25則略低於我估算。總入球受史浩克啞火影響，小2.5輕微值博，但信心不高。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.43,
+     0.29,
+     0.28
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "史浩克近 5 場只入 1 球，客勝估計 28%，低於 2.85 賠率所需約 35% 機率。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.47
+    },
+    "summary": "漢堡近 5 場 2 勝 2 和 1 負，史浩克近 5 場 1 和 4 負且只入 1 球；所提供資料未列射正或埋門效率，故不能據此量化修正。雙方均有傷兵，漢堡的 Fábio Vieira 上仗傷出成疑，但預計首發仍列其正選；未有已公布首發可供核對主力缺席。我的客勝估計 28%，較去水市場約 32% 低逾 3 個百分點，主因史浩克近期攻力低迷；我估小 2.5 機率 53%，高於該選項約 49% 的賠率保本門檻。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.48,
+     0.29,
+     0.23
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.25
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "近五場僅入一球且四負，狀態與攻力均遠遜主隊，賠率未充分反映此差距。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.44
+    },
+    "summary": "史浩克近五場四負一和且只入一球，攻力明顯不足，漢堡近況較穩（兩勝兩和一負）並享主場之利，暫列第11對降班區第16。兩隊均有多名傷兵，漢堡費比奧·維埃拉上仗傷出仍列預計首發、成疑。獨立判斷主勝約48%，較賠率保本所需約44%略高，主因客隊近期幾乎無法破門；客勝則被明顯高估。進球方面偏向小球。",
+    "ind": 1
+   },
+   "Qwen Max": {
+    "p3": [
+     0.455,
+     0.275,
+     0.27
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 2.25
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "史浩克近5場只入1球且作客，傷兵未見改善，難以靠冷門賠率掩蓋攻力不足。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": -0.0446,
+     "ps": 0.3352
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "漢堡主場近況平穩，近5場2勝2和1負，而史浩克04近5場1和4負僅入1球，攻力明顯不足。漢堡雖有穆海姆、洛克孔加、保臣等缺陣，維埃拉亦傷出成疑，但主場面對護級區且傷兵更多的史浩克仍佔優。我估計客勝機會低於賠率所示，主勝略高於市場，入球預期因史浩克攻力低迷而偏保守。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 03:44 HKT"
+ },
+ "football|2026-12-11T19:30:00Z|Almeria|Albacete": {
+  "summary": "阿爾梅里亞近期走勢回落遭遇兩連敗且連續兩場交白卷，進攻埋門效率明顯下滑。艾巴切特換帥後狀態顯著反彈，近7場搶得16分，士氣正盛。在主隊攻力短暫受阻而客隊搶分保級動力充足下，盤口主讓半球存在過度托大主隊的風險。",
+  "risk": "阿爾梅里亞整體實力及主場戰力依然名列西乙前茅，若能及時調整把握力，隨時可憑個別球員質素重回勝軌。",
+  "src": [
+   {
+    "t": "xscores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE8Ooi8yD4qtAGj7-hYoNfUHpbj0I2vJjetTUTkK__GU7ZSyipnDbM52Cl8TMzjv2TEmDpP7TS9lSox3RZ-OJQxZOHv6lkG2WxEN0xxFa1ATTU-2SCY04OT9MTj2clKs4rVBoke2VhUPYK9uuCXsGEiobcSupc7MbHWtKvRaUWmzdj4J5l_w=="
+   },
+   {
+    "t": "diariodealmeria.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ_289S0SGAJ1ZAu9rvCk4Dzxrx_-toU-JM0Ai0iWnuN0-cSl2qUIUT47Fx577YfblC77DJr6PFZtPexoNC87qHy1kX0g8Yemr3yNF-zEJ2OrIAiyaxxp3UyBUEnGXMuYHjzgGjOk9ohEmw70Htfmkn3IOOa-gTnOJUsX5wyhnq4JrI2orlAi3j7qbgJdte5Kfi6vv-iS4RZMP"
+   },
+   {
+    "t": "goal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJwM2sn8m37WNI-3UN-YN5bbXho9o7WVyr93AXEI79eVTUvdQu0UHSc811eR4V_sUjZr30_X6hIXccLSRpWoOTNpMPvfNH1vvXUzpr11h1-hQ7br8xLyVvP8Yu-o2KWZvsvJiKyheon3W8FB7mQtWrMFV3epaTSyxgus2hAiz6PTlBlRFTUzUI39iRQrxkw5Swd1rw6MZmPOpN1H932RHryz2O2cDlRkhXcZn9Z5cuHNZ-pAFCYf28DcEPS4Hr"
+   },
+   {
+    "t": "betexplorer.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdgXl8X12Bjyl1x2EfxR_8r76W5JOhxDu0SIWz8WIrPpYdfgWEWiskXsRfAh3WoovEZ9itzyp4Es1u4j5BlM3UP6BnqUG-UwFggHZU9IucldvhPzQCBVmE5L_sR91XUdhRYUICuZo0S-kfkFDO593wbx2mObqHFZhv34aE91SX4ymcxw=="
+   }
+  ],
+  "p3": [
+   0.46,
+   0.28,
+   0.26
   ],
   "ml": null,
   "lean": [
@@ -11685,17 +11417,17 @@
     "m": "讓球",
     "s": "客",
     "conf": "低",
-    "o": 1.952
+    "o": 1.909
    }
   ],
   "auto": true,
-  "asof": "2026-12-12 02:27 HKT",
-  "lu": false,
+  "asof": "2026-12-12 02:41 HKT",
+  "lu": true,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
-   "view": "值博",
-   "why": "阿爾巴塞特換帥後近7場搶下16分狀態極佳，加上主力射手復出，面對近兩場皆北的艾美利亞，客勝賠率達4.0具備博取空間。",
+   "view": "不確定",
+   "why": "艾巴切特換帥後搶分效率極高，但作客挑戰聯賽次席的阿爾梅里亞仍處劣勢，博客勝風險偏高，客隊受讓更有價值。",
    "m": "勝負",
    "o": 4.0,
    "ev": -0.0035,
@@ -11703,21 +11435,28 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.57
+   "over": 0.54
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-11 22:08 HKT",
-   "lean": [],
+   "asof": "2026-12-12 02:27 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低",
+     "o": 1.952
+    }
+   ],
    "p3": [
-    0.495,
-    0.26,
-    0.245
+    0.48,
+    0.27,
+    0.25
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.565
+    "over": 0.57
    }
   },
   "first": {
@@ -11961,231 +11700,535 @@
   },
   "arena_asof": "2026-12-11 22:08 HKT"
  },
- "football|2026-12-11T19:30:00Z|Hamburg|Schalke 04": {
-  "summary": "漢堡後衛奧馬利因傷長休，進攻主力法比奧韋拉出戰成疑但列入預計首發，球隊近5場2勝1和2負表現平穩；史浩克04近5場僅得1和4負且進攻乏力，但莊家盤口由主讓半球回落至平半，市場對漢堡主勝存有戒心。",
-  "risk": "法比奧韋拉若未能及時復出將嚴重打擊漢堡中場創造力，增加和局機率。",
+ "football|2026-12-11T19:45:00Z|Auxerre|Toulouse": {
+  "summary": "歐塞爾近況低迷，近6場聯賽不勝且主場連續兩場零入球，今仗更有主力後衛圖安澤比停賽，防線隱憂增加；圖盧茲近況相對平穩且陣容較完整。莊家開出圖盧茲讓半球低水，盤口充分反映客隊優勢，歐塞爾薄弱的埋門效率難以在主場製造威脅。",
+  "risk": "圖盧茲客場偶有鋒力不穩問題，若歐塞爾主場全軍退守死守逼和，客勝仍有失分風險。",
   "src": [
    {
-    "t": "bundesliga.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGknN240lLRIb5EXjXo1xUu0SIb5hU59iOnFbsI6hq0_oPMV7oS_YrnL2U2yH7wy3I2iD1JYMYutIiWnHZP40UCreVxZ8-u4QggXVK388rHknkW5E3BmQffQlXS5pCfV1rrCraMi38uBgu_hdJehqtXcC2ZMVWAQ_6tbHkQpZGaPDcO9iqYcT78E_t-ZRpaHlzX8vUdyLKxgK66MSbG"
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtVf5BYrGW8e3izYyBs6S-ylTp74xJAPDRcEmVOO7g8Vn9erwUMPMXu2gX_6ieB984j3f2-xRDCHLfAtcBHAECFjLE4s2ufK59Ydx4pOnYD-LiCDfT4HGC0SwfFE5clxjS8VMFQRA8CfvHqcmnRw4o13XYU2VWB6T1jirTrpXzPK1WKg1KiS8yF2qQeKnpjNNxgFNpuFJf8KwwVkdmZACZcSO52jM="
    },
    {
-    "t": "foxsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk_a0IA5YG0jA_qleqZuaS5kGrKnzct7c0UR6NdRlLL1tD8-UFnlMWK8fKT8G7OE0MdJNnofmNT3_1ABd7_GCH3xBcymLY-Y_VNEHRh-h9bBZjcJsZ8OpC_fqmRUbZ947HGrG9tCYqe13374RA0EeaF9HhqTU1LDJOYV97XyW9lwKlRlZlSzeS6aRukls20PU3wAX0hASeFsx8jpTjjw=="
+    "t": "getfootballnewsfrance.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4qG0BxYxe7ammrTeTHFaoE0bgV_2qnd7fWURfuh3LNSJEcrejWipomCORbZ3rUoaA9CZiXGm3-WQK4mOnGdUGm6QdBUu-WVUA87fFD0F9SqulEBpz4dK0QEV8QLWsduiuhijmw9Lm37xU74lE_SwNeDxLbwvZVj7piy94-hgcy023imFvJHEZygrxnvu5PIkuqW6mTafgoYXXuKW1nAel-sl0nM-mq40ICOZZ_Yt59CXIjCVjtywRv5M="
    },
    {
-    "t": "oddschecker.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErukB3ADITAIhBjlCjunnnQgrrZgKTgVaB7yQmQGuLDT_wvuBj2VCup8FwV5JJ925_YIqJ2luhpZAXDFEEB8YDSDNbewhZvyclmI89owBU2AdKlXfyMdBHxv2_6bZKbwL6MG7_wNGFpek79o6bD-J30nNS19O6XRCEiIg8rbZik3IFuohvv4MNuJcHKuW2CHq5Eq8_kaoCJLg1HIv8pqEVdS_YkHBAOeU5abbuV0WXeNRxYYW9PpaxXZ4kJi8t"
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTbInv9a-iQSGkxyh2BRhKLSgSjr77b2C_x34t7JLFg5RWlf27BFN1HXaAnUmQRVaRxXjyot5s5nepiR4ty7F_PB98AriupB6D-2reoX55lWqNPz-1blc0K-pFpiAmYPPATajPw5eOIWbL813QWmEm3Gk3gzPlD9EFFuJGM4vftK7_9buDuRHcM_SfBX9hjF3URGh21W-yxyll65FI94wpxe32DJlRgXLkPNeVF_k="
    },
    {
-    "t": "mylineups.app",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHem121zNz2tW5YGLhuAnmlmXd3mX3aT3QESrgNvQ-0V7SU_Y1n7feAUhvK7rBjEIP2MBE5p3dLZzQ0-lslAK2osZr0jVI7ggOOdU4LoK29H5m4arV4Vxo6JCyRdj-XDzPt1lRRryIQU3BQBZQqyFVYtuDsV94IlMtthl3Y5Zhluf7Wb0s="
+    "t": "footballpredictions.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7-C1F1iXuyzth63ZeuOHjiIU6w5oQRFKqKdTBg7uoNL1dsYnGPA4dovlG2radsFdB0x0vbNaOJXj2BVJjsNpiXmvcMYOJ4GXBgbH283qgW6QSZxEIx9sqDp-hCbrttRk0-ihniQ4T_v_dh05V2G1tzV-xNEUSaTlQPD0IIt36BsqOxhftFkyE03SqWyvIGnCHDK6sTg6mhV3sH8dGgREVvDNqn342"
    }
   ],
   "p3": [
-   0.415,
-   0.285,
-   0.3
+   0.21,
+   0.255,
+   0.535
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低",
+    "o": 1.833
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-12 02:42 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "歐塞爾進攻啞火且近6戰不勝，後防亦有主力停賽，欠缺爆冷取勝的攻防本錢。",
+   "m": "勝負",
+   "o": 4.2,
+   "ev": -0.0939,
+   "ps": 0.2157
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-11 22:11 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "低至中",
+     "o": 1.87
+    }
+   ],
+   "p3": [
+    0.22,
+    0.25,
+    0.53
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.54
+   }
+  },
+  "first": {
+   "asof": "2026-12-08 23:30 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "低至中"
+    }
+   ],
+   "p3": [
+    0.22,
+    0.26,
+    0.52
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.52
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.22,
+     0.27,
+     0.51
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "中",
+      "o": 1.87
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "中",
+      "o": 1.8
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "歐塞爾主場近兩場零入球兼6場不勝，後防有停賽，賠率3.95雖高但基本面不支持反彈。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.1478,
+     "ps": 0.2157
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "歐塞爾各項賽事6場不勝，主場近兩場吞敗兼零入球，加上後衛杜安斯比停賽，攻守兩端都令人擔心。圖盧茲上輪0-2負巴黎聖日耳門，但整體近況較佳，作客抗跌力亦較強，中場卡斯里斯6次助攻具威脅。盤口客勝約1.85至1.93，與我估算相若，未見明顯偏差；反而主勝賠率偏高，反映市場對歐塞爾主場反彈信心不足。考慮到歐塞爾主場啞火，我對大分審慎，傾向小分。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.23,
+     0.254,
+     0.516
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "圖盧茲後防缺人令主勝有一定機會，但歐塞爾最近兩場主場零入球，我估主勝 23%，略低於所列最高賠率 4.30 嘅保本門檻 23.3%。和局估 25.4%，亦略低於最高賠率 3.90 嘅保本門檻 25.6%。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.1478,
+     "ps": 0.2157
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "summary": "按你提供嘅賽前消息，歐塞爾後衛杜安斯比停賽，圖盧茲後衛歷高拉臣缺陣、迪亞路上陣成疑，兩隊後防都有變數，官方正選仍未公佈。歐塞爾近五場兩和三負，最近兩場主場全敗兼零入球，圖盧茲同期兩勝一和兩負，所以我估客勝機會最高。阿查今季聯賽有七球，但缺少兩隊近兩星期嘅射正同射正轉化率，未能確認近期埋門效率，所以我只估大 2.5 球有 55% 機會。我估客勝 51.6%、主隊受讓半球過關 48.4%，分別比 DraftKings 讓球盤嘅保本門檻低約 4.0 同 4.0 個百分點，而客勝亦比 Betfred 嘅保本門檻低約 4.0 個百分點，主要因為圖盧茲近五場只贏兩場，後防人腳亦有變數。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.23,
+     0.3,
+     0.47
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低至中",
+      "o": 3.8
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "六場不勝兼主場近兩仗零入球，圖盧茲後防有缺仍未足以令主勝高過3.95保本線。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.1478,
+     "ps": 0.2157
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "歐塞爾各項賽事六場不勝，主場近兩仗落敗兼零入球，後衛杜安斯比要執行禁賽第二場；圖盧茲近五場兩勝一和兩負，上輪0-2負巴黎，作客較穩，但中堅歷高拉臣膝傷缺陣、迪亞路撞傷成疑，正選仍未公布。我估主勝23%、和30%、客勝47%：和局高過賠率隱含約四至五個百分點，客勝低約四個百分點，因為圖盧茲并非強勢，歐塞爾雖有阿查七球但主場入波乏力。大2.5只估約48%，低過盤口，兩邊後防有缺，但缺乏射正數據，不宜把冷門主勝當值博。",
+    "ind": 1
+   },
+   "GLM": {
+    "p3": [
+     0.25,
+     0.27,
+     0.48
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "歐塞爾6場不勝、主場兩連敗零入球，杜安斯比仲要停賽；即使圖盧茲中堅唔齊，3.95已大致反映主隊頹勢，未見明顯低估。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.1478,
+     "ps": 0.2157
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "歐塞爾近5場2和3負、各項賽事6場不勝，主場近兩場全敗兼零入球，仲有杜安斯比執行停賽第2場，攻守兩端都支撐唔起3.95呢個主勝價。圖盧茲雖然有歷高拉臣膝傷缺陣、迪亞路成疑，中路防守減弱，但作客抗跌力強、卡斯里斯6次助攻供應穩定，我估客勝約48%，略低於市場歸一化後約51%，所以客勝冇明顯水位。歐塞爾主場連續兩場食白果，配合圖盧茲作客偏穩守嘅打法，我估小2.5約52%，高過2.05所需嘅48.8%，可以低信心小注博小。官方正選未公佈，若迪亞路最終缺陣令圖盧茲中堅更殘，阿查（7球）有機會打破主隊入球荒，係小分同客勝嘅最大變數。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.2,
+     0.25,
+     0.55
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "歐塞爾主場近兩場零入球、6 場不勝，狀態極差難支持冷門價值",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.1478,
+     "ps": 0.2157
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "歐塞爾主場 6 場不勝且近兩場零入球，狀態極差；圖盧茲作客抗跌力強，後防雖有傷兵但整體優勢明顯。賠率反映客勝熱門合理，但歐塞爾進攻困境支持小分。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.23,
+     0.27,
+     0.5
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "估計主勝機率 23%，低於 DraftKings 3.95 的保本率約 25.3%；歐塞爾近況與主場攻力偏弱，杜安斯比停賽亦削弱防守。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.1478,
+     "ps": 0.2157
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.54
+    },
+    "summary": "圖盧茲近 5 場 2 勝 1 和 2 負，歐塞爾近 5 場 2 和 3 負、各項賽事 6 場不勝，主場近兩仗更零入球；歐塞爾射手阿查聯賽有 7 球，但後衛杜安斯比停賽，圖盧茲則有歷高拉臣缺陣、迪亞路上陣成疑。官方首發未公布，以下按預計陣容估算；現有資料沒有射正數據，無法按實際埋門效率進一步修正。估計客勝機率 50%，比 DraftKings 1.87 的保本率約 53.5%低 3.5 個百分點，主要考慮圖盧茲的後防缺員及歐塞爾阿查的入球威脅；其餘選項與所列賠率保本率差距均未超過 3 個百分點。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.23,
+     0.27,
+     0.5
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "中",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "歐塞爾近期主場啞火，6場不勝反映狀態極差，缺乏爆冷本錢。",
+     "m": "勝負",
+     "o": 3.95,
+     "ev": -0.1478,
+     "ps": 0.2157
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    },
+    "summary": "歐塞爾近況低迷，連續6場不勝且近兩次主場皆交白卷，攻力疲弱。圖盧茲作客抗跌力較強，但因後防有歷高拉臣缺陣，客勝機率（50%）略低於賠率預期。考慮到主隊近期的埋門效率極低，配合過往教訓，我將小球機率調高至55%，與莊家預期相差超過3個百分點。整體而言，今場入球預計不多，小球較具值博率。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 22:11 HKT"
+ },
+ "football|2026-12-11T19:45:00Z|Genk|Oud-Heverlee Leuven": {
+  "summary": "亨克雖有 Ken Nkuba 等傷員缺陣，但整體陣容深度充裕，主場戰力穩定；奧特海維利防線面臨中堅 Jamie Lawrence 停賽及 Verlinden 等多名主力傷缺，客場防守隱憂顯著。盤口主勝與大球機率與模型高度重疊，反映市場對主隊實力佔優的充分預期。",
+  "risk": "奧特海維利剛於盃賽反勝安特衛普士氣回升，若借將 Mirisola 倒戈打出高效率突擊，亨克或陷入苦戰。",
+  "src": [
+   {
+    "t": "soccer6.co.za",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEpQnGSq9kPyJ_oiVpa_r2Z1zu6FyeGXiCD4UWxPAz5UKrjjsrpjTOR03UUCg87Fy1Pkwju5k8gRwH2BPXDjaNwnDjBcS244SijuFKDk4pKqtmgEqRit0Kl4gx2d9SxLWnrf3s02i1Af5i"
+   },
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPWtS5dAMssIlIeSuXDOyGTkK3kYKbhlJnT4s5rfcxtorhXti6JG5kQOMf-GvcEWQxfnbkhYHLHh1um4YSFy6lvl_n-PruNICFQKw8Lg2IKCzK-U-Iofgx-7rsdgCqymRU_eYNhpOOhW63y6RuzNq0yf5MtOC-2TU1NM668g=="
+   },
+   {
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa2-o66C14HS7iBfmIACMu0T8Rk4jQqNgmvGzQgn4sBy8Mw-ox3kGSF8Fnk6KVnurr33aTU1iCn8mDjXRS4zLMkrhTT0G-rggdimTyYtcLehMgxhDvWGOxobvgmrGhchIR9A2Rk_0PlVZollmQrO5aZOvGyYJbfSQwUFBiKsiTHrxf9KZRV985VJVJAAXq5g=="
+   },
+   {
+    "t": "mightytips.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKsegMyO-zfuuRX-EGi8Q0VmOXRixEusdc6cpgqq3ZU8zTYfQSEj7ifW5p8dyQ0HLOyKZjwC6Yu_wgLB7zdz67UuLlhMNtIt5apuT7hSlTl8LgTy2azCzxSStPaXcNgOXs3M30cd5kt-fwcYwI8ltbMvdyDTbCF0R8aAS_38MGl2f5qXs6qDWhEE6BQCQ="
+   }
+  ],
+  "p3": [
+   0.61,
+   0.22,
+   0.17
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-12 02:28 HKT",
+  "asof": "2026-12-12 02:42 HKT",
   "lu": false,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "史浩克近5場1和4負且客場攻力薄弱，即使融合模型概率略高於盤口，客勝爆冷說服力依然不足。",
+   "why": "奧特海維利聯賽排名第 14 且作客表現疲弱，加上後防主力 Lawrence 停賽及多名傷兵，爆冷取勝機會偏低且賠率未見明顯值博空間。",
    "m": "勝負",
-   "o": 3.1,
-   "ev": -0.0103,
-   "ps": 0.3193
+   "o": 5.25,
+   "ev": -0.1067,
+   "ps": 0.1702
   },
   "ou": {
    "line": 2.5,
-   "over": 0.55
+   "over": 0.61
   },
-  "lp": 2,
+  "lp": 1,
   "prev": {
-   "asof": "2026-12-11 03:44 HKT",
-   "lean": [],
+   "asof": "2026-12-11 08:26 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "中",
+     "o": 1.645
+    }
+   ],
    "p3": [
-    0.415,
-    0.28,
-    0.305
+    0.61,
+    0.22,
+    0.17
    ],
    "ml": null,
    "ou": {
-    "line": 2.5,
-    "over": 0.51
+    "line": 3.5,
+    "over": 0.31
    }
   },
   "first": {
-   "asof": "2026-12-09 08:40 HKT",
-   "lean": [],
+   "asof": "2026-12-11 08:26 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "中",
+     "o": 1.645
+    }
+   ],
    "p3": [
-    0.397,
-    0.274,
-    0.329
+    0.61,
+    0.22,
+    0.17
    ],
    "ml": null,
    "ou": {
-    "line": 2.5,
-    "over": 0.53
+    "line": 3.5,
+    "over": 0.31
    }
   },
   "stage": "late",
   "arena": {
    "DeepSeek Pro": {
     "p3": [
-     0.48,
-     0.27,
-     0.25
+     0.61,
+     0.22,
+     0.17
     ],
     "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 2.25
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低",
-      "o": 2.25
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.05
-     }
-    ],
+    "lean": [],
     "dog": {
      "s": "客勝",
      "view": "不值博",
-     "why": "史浩克近5場1和4負兼只入1球，客勝實際機會低過賠率所需約35%。",
+     "why": "客隊前場缺人且作客亨克，我估客勝約17%，低於5.0賠率所需的約20%；換帥反彈未足以令冷門值博。",
      "m": "勝負",
-     "o": 2.85,
-     "ev": -0.0446,
-     "ps": 0.3352
+     "o": 5.0,
+     "ev": -0.143,
+     "ps": 0.1714
     },
     "ou": {
-     "line": 2.5,
-     "over": 0.49
+     "line": 3.5,
+     "over": 0.44
     },
-    "summary": "漢堡主場近況平穩，但中後場傷兵多，Vieira 成疑為變數。史浩克近5場1和4負且只入1球，攻力明顯不足，作客難被看好。賠率方面客勝隱含約35%，明顯高估史浩克；主勝2.25則略低於我估算。總入球受史浩克啞火影響，小2.5輕微值博，但信心不高。",
+    "summary": "首發未正式公布，按預計陣容，亨克的伊東純也、卡耶貝等攻擊線仍在，而傷兵集中在恩古巴、阿克潘、哈倫；主勝概率只較賠率隱含值略低。奧特海維利換帥古治後有士氣反彈，但羅倫斯停賽與維連頓、泰克拉布等缺陣削弱作客搶分力。綜合看主勝仍最合理，和、客勝及大3.5都未到值博。",
     "ind": 1
    },
    "GPT": {
     "p3": [
-     0.43,
-     0.29,
-     0.28
+     0.59,
+     0.23,
+     0.18
     ],
     "ml": null,
     "lean": [
      {
-      "m": "大小",
-      "s": "小",
-      "conf": "低至中",
-      "o": 2.05
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.5
      }
     ],
     "dog": {
      "s": "客勝",
      "view": "不值博",
-     "why": "史浩克近 5 場只入 1 球，客勝估計 28%，低於 2.85 賠率所需約 35% 機率。",
+     "why": "奧特海維利有換帥後首戰取勝的利好，但羅倫斯停賽及多名傷缺削弱陣容；我估客勝18%，低於5.0賠率所需的20%。",
      "m": "勝負",
-     "o": 2.85,
-     "ev": -0.0446,
-     "ps": 0.3352
+     "o": 5.0,
+     "ev": -0.143,
+     "ps": 0.1714
     },
     "ou": {
-     "line": 2.5,
-     "over": 0.47
+     "line": 3.5,
+     "over": 0.4
     },
-    "summary": "漢堡近 5 場 2 勝 2 和 1 負，史浩克近 5 場 1 和 4 負且只入 1 球；所提供資料未列射正或埋門效率，故不能據此量化修正。雙方均有傷兵，漢堡的 Fábio Vieira 上仗傷出成疑，但預計首發仍列其正選；未有已公布首發可供核對主力缺席。我的客勝估計 28%，較去水市場約 32% 低逾 3 個百分點，主因史浩克近期攻力低迷；我估小 2.5 機率 53%，高於該選項約 49% 的賠率保本門檻。",
+    "summary": "亨克有恩古巴、阿克潘及哈倫傷缺，奧特海維利則有羅倫斯停賽及維連頓、泰克拉布等傷缺；目前未有已公佈首發，無法核對預計主力是否缺席。兩隊近5場同樣只輸1場，但亨克上仗盃賽4:0、奧特海維利古治上任首戰2:1，客隊換帥後有即時反彈訊號。因未提供完整埋門效率及射正數據，我把主勝估至59%，較1/1.571的63.6%低約4.6個百分點；小3.5估60%，與盤口保本率60.8%相近，未構成明顯價值。",
     "ind": 1
    },
    "Grok": {
     "p3": [
-     0.48,
-     0.29,
-     0.23
+     0.59,
+     0.24,
+     0.17
     ],
     "ml": null,
     "lean": [
      {
       "m": "勝負",
-      "s": "主勝",
+      "s": "和",
       "conf": "低",
-      "o": 2.25
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.05
+      "o": 4.5
      }
     ],
     "dog": {
      "s": "客勝",
      "view": "不值博",
-     "why": "近五場僅入一球且四負，狀態與攻力均遠遜主隊，賠率未充分反映此差距。",
+     "why": "我估客勝約17%，低過賠率5.0保本所需的20%；換帥同近況只係輕微利好，未見足以抵銷亨克主場優勢。",
      "m": "勝負",
-     "o": 2.85,
-     "ev": -0.0446,
-     "ps": 0.3352
+     "o": 5.0,
+     "ev": -0.143,
+     "ps": 0.1714
     },
     "ou": {
-     "line": 2.5,
-     "over": 0.44
+     "line": 3.5,
+     "over": 0.41
     },
-    "summary": "史浩克近五場四負一和且只入一球，攻力明顯不足，漢堡近況較穩（兩勝兩和一負）並享主場之利，暫列第11對降班區第16。兩隊均有多名傷兵，漢堡費比奧·維埃拉上仗傷出仍列預計首發、成疑。獨立判斷主勝約48%，較賠率保本所需約44%略高，主因客隊近期幾乎無法破門；客勝則被明顯高估。進球方面偏向小球。",
+    "summary": "亨克主場對奧特海維利，主勝賠率1.571表面隱含約64%，但近五場亨克只係2勝1和2負，客隊2勝2和1負略好；亨克仲有恩古巴、阿克潘、哈倫傷缺，所以我將主勝下調到約59%，和局約24%。客隊有羅倫斯停賽，維連頓、泰克拉布傷出，不過古治上任後盃賽先勝安特衛普，只夠支持多一個和局，不足以抬高客勝。首發未正式公佈，搜尋只係預計亨克有杜路辛米、伊東純也、卡耶貝，客隊有雲登荷維、史賴華斯、伊克韋美斯，未能核實邊個主力冇上。大3.5方面兩隊最近盃賽有入波，但門檻高而樣本得兩場，我估大約41%，未高過賠率保本。",
     "ind": 1
    },
    "Qwen Max": {
     "p3": [
-     0.455,
-     0.275,
-     0.27
+     0.61,
+     0.21,
+     0.18
     ],
     "ml": null,
     "lean": [
      {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 2.25
-     },
-     {
       "m": "大小",
       "s": "小",
       "conf": "低",
-      "o": 2.05
+      "o": 1.645
      }
     ],
     "dog": {
      "s": "客勝",
      "view": "不值博",
-     "why": "史浩克近5場只入1球且作客，傷兵未見改善，難以靠冷門賠率掩蓋攻力不足。",
+     "why": "客隊雖換帥後有勝仗，但作客亨克並有停賽傷兵，要爆冷取勝仍難。",
      "m": "勝負",
-     "o": 2.85,
-     "ev": -0.0446,
-     "ps": 0.3352
+     "o": 5.0,
+     "ev": -0.143,
+     "ps": 0.1714
     },
     "ou": {
-     "line": 2.5,
-     "over": 0.46
+     "line": 3.5,
+     "over": 0.39
     },
-    "summary": "漢堡主場近況平穩，近5場2勝2和1負，而史浩克04近5場1和4負僅入1球，攻力明顯不足。漢堡雖有穆海姆、洛克孔加、保臣等缺陣，維埃拉亦傷出成疑，但主場面對護級區且傷兵更多的史浩克仍佔優。我估計客勝機會低於賠率所示，主勝略高於市場，入球預期因史浩克攻力低迷而偏保守。",
+    "summary": "亨克主場同陣容深度仍佔優，但近5場2勝1和2負、上仗盃賽4:0後要防輪換，主勝我估約六成，略低於賠率隱含。奧特海維利換帥後有反彈，惟作客加上羅倫斯停賽同多名球員傷缺，客勝機會偏低。3.5盤口偏高，在缺乏射正數據下我傾向入球不多，細界唔算值博。",
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-11 03:44 HKT"
+  "arena_asof": "2026-12-11 08:26 HKT"
  }
 }
