@@ -95,6 +95,10 @@ function factors(g,mu,sum){
   const pi=playsInfo(sum,hid,aid,g);if(Math.abs(pi.run5)>=8)out.why.push({w:1,d:0,t:`近 5 分鐘 ${pi.run5>0?HN:AN} 打出 +${Math.abs(pi.run5)} 走勢（走勢多數係短暫，模型唔會因此加分）`});
   out.adj=Math.max(-6,Math.min(6,m2-mu));out.mu=mu+out.adj;out.why.sort((a,b)=>b.w-a.w);return out;
 }
+function cbk(g){const T=(L.M&&L.M.comeback)||[];const d=Math.abs(g.m);if(d<5||!T.length)return '';
+  const ts=[12,24,36,42];let t=ts.filter(x=>x<=g.el+0.01).pop();if(!t)t=12;
+  const r=T.find(x=>x.t===t&&d>=x.lo&&d<=x.hi);if(!r)return '';const nm={12:'第1節完',24:'半場',36:'第3節完',42:'第4節剩 6 分鐘'}[t];
+  return `<div class="small"><b>俾人追返嘅機會：</b>歷史上${nm}領先 ${r.lo}–${r.hi>50?'20+':r.hi} 分，有 <b class="neg">${Math.round(r.act*100)}%</b> 場數最後俾人追返反勝（${r.n} 場）。</div>`;}
 function logHTML(){const G=L.D&&L.D.live_log;if(!G)return '';const f=G.first||{};
   const head=f.n?`已完場 ${f.n} 場：中 ${Math.round(f.hit*100)}%（模型預計 ${Math.round(f.exp*100)}%）`:'未有完場記錄，由今日開始累積';
   const rows=(G.games||[]).slice(0,12).map(x=>{const[id,d,a,h,fin,recs]=x;const r=recs[0];const side=r[3]==='h'?h:a;const won=fin?((r[3]==='h')===(fin[1]>fin[0])):null;
@@ -122,7 +126,7 @@ function renderSum(evs){const el=$('#lv-sum');if(!el)return;
      <div class="lv-best1"><b>${nm(best)}</b><span class="small mut">${esc(best.g.detail)}</span></div>
      <div class="lv-best2">落：<b>${esc(best.team)} 獨贏</b></div>
      <div class="lv-best2">條件：馬會賠率 <b class="pos">${best.need.toFixed(2)} 或以上</b>先落，低過就唔好落</div>
-     <div class="small"><b>點解揀呢場：</b>模型勝率 ${pc(best.pf)}，喺可以考慮嘅範圍（60%–85%）入面最有把握${best.g.rem>=12?'，仲有充足時間':''}。即係大約每 10 次輸 ${Math.round((1-best.pf)*10)} 次。</div>
+     <div class="small"><b>點解揀呢場：</b>模型勝率 ${pc(best.pf)}，喺可以考慮嘅範圍（60%–85%）入面最有把握${best.g.rem>=12?'，仲有充足時間':''}。即係大約每 10 次輸 ${Math.round((1-best.pf)*10)} 次。</div>${cbk(best.g)}
      ${best.why.length||best.risk.length?`<div class="small mut"><b>臨場情況（參考）：</b><ul class="lv-why">${best.why.concat(best.risk).slice(0,3).map(y=>`<li>${esc(y.t)}</li>`).join('')}</ul>呢啲用 1,500 場歷史比賽測試過，證實唔到會改變結果，所以冇計入勝率。</div>`:''}</div>`
     :`<div class="lv-best none"><div class="small mut">而家最值得考慮</div><div class="lv-best2"><b>暫時冇一場啱落，建議睇住先。</b></div><div class="small mut">要有一隊勝率去到 60%–85% 先會出建議：低過太難估，高過賠率太低。</div></div>`;
   const rows=R.filter(x=>x!==best).map(x=>`<button type="button" class="lv-sr ${x.k}" data-id="${x.ev.id}"><div class="lv-sr1"><b>${nm(x)}</b><span class="small mut">${esc(x.g.detail)}</span></div>
