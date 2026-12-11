@@ -939,10 +939,10 @@ function pkSafeHTML(){const L=pkSafe(),st=Math.floor(PK.bank*0.03/10)*10;
   return `<div class="pk-safe"><h3>高勝率穩膽（勝率 70% 或以上）</h3>${rows}
    <p class="small">回測：${BT.football}；${BT.nba}。</p>
    <p class="small mut">命中率高唔等於賺錢：賠率 ${L[0].r.o.toFixed(2)} 輸一次，要再贏大約 ${lose} 次先追得返。長期大約打和，唔係穩定利息；馬會賠率通常再低啲，結果會更差。每注只用只宜細注，唔好加注追數。</p></div>`;}
-function oddsMove(r){const cur=r.o0||r.o,o1=r.o1;if(!o1||!cur)return null;const ch=cur/o1-1,pc=(ch>0?'+':'')+(ch*100).toFixed(1)+'%',bn=r.bk0?r.bk0+' ':'';
+function oddsMove(r){const cur=r.o0||r.o,o1=r.o1;if(!o1||!cur)return null;let path=`${o1.toFixed(2)} → ${cur.toFixed(2)}`;if(r.oh&&r.oh.length>2&&Math.abs(r.oh[r.oh.length-1]-cur)<0.005){let h=r.oh.slice();if(h.length>4)h=[h[0],'…'].concat(h.slice(-2));path=h.map(x=>typeof x==='number'?x.toFixed(2):x).join(' → ');}const ch=cur/o1-1,pc=(ch>0?'+':'')+(ch*100).toFixed(1)+'%',bn=r.bk0?r.bk0+' ':'';
   if(Math.abs(ch)<0.02)return {k:'flat',t:`${bn}賠率平穩：${o1.toFixed(2)} → ${cur.toFixed(2)}`,h:'市場冇乜郁，唔使急。'};
-  if(ch<0)return {k:'down',t:`${bn}賠率跌緊：${o1.toFixed(2)} → ${cur.toFixed(2)}（${pc}）`,h:'市場同模型同一方向，想落就早啲落，遲落通常攞到更低賠率。'};
-  return {k:'up',t:`${bn}賠率升咗：${o1.toFixed(2)} → ${cur.toFixed(2)}（${pc}）`,h:'市場同模型唔同方向，有人知道啲模型唔知嘅嘢（例如傷兵），要小心。'};}
+  if(ch<0)return {k:'down',t:`${bn}賠率跌緊：${path}（${pc}）`,h:'市場同模型同一方向，想落就早啲落，遲落通常攞到更低賠率。'};
+  return {k:'up',t:`${bn}賠率升咗：${path}（${pc}）`,h:'市場同模型唔同方向，有人知道啲模型唔知嘅嘢（例如傷兵），要小心。'};}
 function moveHTML(r,full){const v=oddsMove(r);if(!v)return '';return `<div class="mv mv-${v.k}"><b>${esc(v.t)}</b>${full?`<span>${esc(v.h)}</span><span class="mut">用網站參考嘅主要莊家計，左邊係網站第一次見到嘅賠率，唔一定係開盤價；上面推介用嘅係最好價，所以數字可能唔同。</span>`:`<span>${esc(v.h)}</span>`}</div>`;}
 function pkWhy(x){const {m,main:r}=x,nba=m.sport==='nba',pp=r.pp||0,oe=r.ps>0?1+(r.ev+1-r.ps-pp)/r.ps:r.o,be=(1-pp)/oe,d=(r.ps-be)*100,net=Math.abs(oe-r.o)>0.01;
   let s=`融合模型估「${pkLab(m,r)}」勝率 ${fmtP(r.ps)}；賠率 ${r.o.toFixed(2)}${r.bk?'（'+r.bk+'）':''}${net?`，扣佣金後實際約 ${oe.toFixed(2)}`:''}，要 ${fmtP(be)} 先保本，模型${d>=0?'高出':'低過'} ${Math.abs(d).toFixed(1)} 個百分點，所以期望值 ${(r.ev>0?'+':'')+(r.ev*100).toFixed(1)}%。`;

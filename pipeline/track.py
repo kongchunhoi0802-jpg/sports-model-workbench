@@ -18,6 +18,10 @@ for sp in('football','nba'):
             o_=next((z for z in old.get('mkts',[]) if z['m']==r['m'] and z['s']==r['s'] and z['line']==r['line']),None) or {}
             r['o1']=o_.get('o1') or o_.get('o') or r['o']  # 第一次見到嘅賠率
             r['t1']=o_.get('t1') or now.strftime('%Y-%m-%dT%H:%MZ')
+            # 賠率路線：每次變動 2% 以上就記一筆（最多保留 8 筆：第一筆 + 最近 7 筆）
+            oh=list(o_.get('oh') or [[r['o1'],r['t1']]])
+            if r.get('o') and abs(r['o']/oh[-1][0]-1)>=0.02: oh.append([r['o'],now.strftime('%Y-%m-%dT%H:%MZ')])
+            r['oh']=oh[:1]+oh[1:][-7:]
             if o_.get('qo'): r['qo']=o_['qo'];r['qt']=o_.get('qt');r['qev']=o_.get('qev')
             elif r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0 and r.get('pb') in('Blend','Auto','Blend-Plus'):
                 r['qo']=r['o'];r['qt']=now.strftime('%Y-%m-%dT%H:%MZ');r['qev']=r.get('ev')  # 第一次符合「模型冷門」條件嘅賠率（即係你落注嗰陣）
@@ -44,7 +48,9 @@ for sp in('football','nba'):
         if not x: continue
         for r in m['mkts']:
             z=next((z for z in x.get('mkts',[]) if z['m']==r['m'] and z['s']==r['s'] and z['line']==r.get('line')),None)
-            if z and z.get('o1') and r.get('o'): r['o1']=z['o1'];r['t1']=z.get('t1')
+            if z and z.get('o1') and r.get('o'):
+                r['o1']=z['o1'];r['t1']=z.get('t1')
+                if z.get('oh') and len(z['oh'])>2: r['oh']=[x[0] for x in z['oh']]
 # parlays (AI + model 穩健 2 串), frozen when first leg starts
 allm={(m['home'],m['away']):(sp,m) for sp in('football','nba') for m in M[sp]}
 def legrow(h,a,mk,s):
