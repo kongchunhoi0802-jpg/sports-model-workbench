@@ -25,7 +25,7 @@ if TT is not None:
         if not k: continue
         try:
             ids=[x['id'] for x in requests.get(base+'/v1/models',headers={'Authorization':'Bearer '+k},timeout=60).json().get('data',[])]
-            print('MODELS',nm,len(ids),[i for i in ids if re.search(r'grok|gpt|claude|o\d',i,re.I)])
+            print('MODELS',nm,len(ids),ids)
         except Exception as e: print('MODELS',nm,'ERR',repr(e)[:120])
     for spec in [x for x in TT.split(',') if x]:
         nm,m=spec.split(':',1);base='https://sapi.zly168.cn' if nm=='zly168' else 'https://api.tiantoken.com';k={'zly168':k1,'tt-normal':k2,'tt-premium':k3}[nm]
