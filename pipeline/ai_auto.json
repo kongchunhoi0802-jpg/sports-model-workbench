@@ -11436,5 +11436,279 @@
    }
   },
   "arena_asof": "2026-12-11 22:03 HKT"
+ },
+ "football|2026-12-12T17:30:00Z|Oviedo|Sociedad B": {
+  "summary": "奧維多新帥魯爾上任後4戰僅得1分兼且受球迷圍堵抗議，加上Chris Ramos及Dani Calvo等多名主力傷缺，球隊士氣低落。客隊皇家蘇斯達B隊上仗2:0贏波止血，狀態略有起色但主力Dani Díaz被抽調上一隊。奧維多近況攻力不振且讓半球偏深，客隊受讓值得關注。",
+  "risk": "皇社B隊始終身處降班邊緣且主力Dani Díaz缺陣，作客穩定性存在疑慮。",
+  "src": [
+   {
+    "t": "elcomercio.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6yoiwdv-xiNdGT3DuLMqvy0P8GkDUVycMYi6LiygE_pq7PofG0v6p1LvN84QorJMG5BscFIe3lnnK1l6PCkO26beaZxeaw5GBxBnup6xKwyN_y-zOJEffMzgTiTzDz9xjrUZv2-HoDmE-dI9Ti4PoQyyEDDXBEBwuBJkkUlq5g6lgwI52TOAmCdhsrN4T-27sVL9sQZxKlM-A93q8Qtk1BTfcS1vIG11J9Q=="
+   },
+   {
+    "t": "infobae.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoechWPLzDnjQdYh8zl3L4l74xCyZULLOIvFQVCP1GiZCU5_-78M1IggsNoJ2oAewr3JYslIMjT7ea6VkgmzZxIVWxQHc_RLha55rQkvFUqWU2PtNcj2YR1kdirQRW98BuCGFiC9EtgO6h7Cauo6jXS3W7lEtbyK-yaqRo9IW136ipycVM3ICWqhzwP6-37d6AiXvjd-snu2B5M_k7496fvnLc8NvpuPq8LUEwR5ixog0kPpcqa8KKhIgVkblRteI="
+   },
+   {
+    "t": "killerasturias.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELkFws0OxNGgc62AGibUbf2bCBUKEkbu9bpXMHVYE3aBT6YWRPROyyfe3jkEmfvfl-Ob4SGoKJRPTuQgFfIjO7O3oblR_0e345SqvV_tToyANEente5mwDTXfvRQkS_EuXWD18CiDqAiiWYmiIlADTGH9YPHYsVxD6_0kPRi7MdcHR0I4u7w=="
+   },
+   {
+    "t": "as.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpb9RG_2jqPHuMUeIegXiM3G--tPgURm8FZ9d-P1KDQCHhh3jV3Rpee1QIgVmrgvTptN38S0VSfyRe6DtHwNxG11lY6UXgJmS70XSdu7_tG-K4gH7ukbNO3nopOrmd5gUbZ-aV27vDGLvgMcoi6wDWkwnjK-3E2nVXpM5doeLjKg5FBeQm2tIf_BJOje-ae09wSRlJzjJb21Ngx7SllfKl3yAx"
+   }
+  ],
+  "p3": [
+   0.46,
+   0.29,
+   0.25
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低至中",
+    "o": 1.833
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-12 01:41 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "奧維多換帥後4戰不勝兼受主場球迷抗議壓力，攻守失衡，皇社B隊受讓半球或直取客勝賠率回報具吸引力。",
+   "m": "勝負",
+   "o": 3.75,
+   "ev": -0.113,
+   "ps": 0.2365
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.48
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.46,
+     0.3,
+     0.24
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.6
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "奧維多近況差兼缺員，但皇社B作客弱勢且Dani Díaz缺陣，冷門值博不明顯。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.113,
+     "ps": 0.2365
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "奧維多近4場1和3負，新帥魯爾未開勝，且Chris Ramos、Dani Calvo等缺陣兼防線輪換，令主勝盤口偏熱。皇社B上輪主場2:0終止不勝，但Dani Díaz被抽調一隊，作客穩定性未有證明。和局賠率3.6相對有輕微值博；兩隊攻力受損，稍看淡大球。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 3.75
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 1.833
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 1.909
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "估計客勝 27%，高過 Bet365 4.10 嘅 24.4% 保本門檻，但只略高過 DraftKings 3.75 嘅 26.7%。和局估 28%，低過 3.60 所需嘅 27.8% 嘅說法並不成立，兩者實際只差 0.2 個百分點。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.113,
+     "ps": 0.2365
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.47
+    },
+    "summary": "奧維多新帥上任後四場只得一分，Dani Calvo 傷缺兼預計後防輪換，令我將主勝估到 45%，較 DraftKings 主勝 1.952 嘅保本門檻 51.2% 低 6.2 個百分點。皇社B隊上輪贏利根尼斯 2:0 結束四場不勝，但主力 Dani Díaz 被抽調上一隊，客勝只估 27%。奧維多只有預計首發，皇社B隊未有可核對嘅陣容，雙方停賽情況亦未能確認。Chris Ramos 傷缺同 Dani Díaz 缺陣令我略為調低入球預期，大 2.5 估 47%，較 DraftKings 嘅 54.5% 保本門檻低 7.5 個百分點，但缺乏近兩星期嘅射正同轉化率數據，奧維多後防輪換亦可能推高失球。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.45,
+     0.3,
+     0.25
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.6
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "奧維多危機令客勝有冷門空間，但皇社B亦缺Díaz、作客且剛結束長不勝，3.75未高過我估的25%。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.113,
+     "ps": 0.2365
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "奧維多缺Chris Ramos、Dani Calvo、Aisar Ahmed、Estanis Pedrola，Pablo Sáenz復出；皇社B僅Ekain傷出，但主力Dani Díaz被抽上一隊。雙方停賽都搵唔到，皇社B首發未公佈，奧維多預計首發亦未見上述傷員。新帥魯爾4戰得1分仍未勝，近4場1和3負，再加球迷抗議，主場優勢被削弱；皇社B先以2:0結束4場不勝，但仍處降班邊緣。相對主勝約48%的公平盤，我估主勝45%、和局30%、客勝25%，和局上調主因係兩邊攻擊點同時缺人而奧維多難以取勝；大2.5只估48%，射正數據不足，未見明顯偏向。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.44,
+     0.28,
+     0.28
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 1.833
+     },
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 3.75
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "奧維多 4 戰 1 分、多名球員傷缺且內部動盪，客勝 3.75 的保本機率約 26.7%，我估 28%，優勢很薄，所以只算低信心的值博。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.113,
+     "ps": 0.2365
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "奧維多新帥上任後 4 戰只得 1 分，Chris Ramos、Dani Calvo、Aisar Ahmed、Pedrola 四人因傷缺陣，預計防線輪換，球迷又在機場圍堵球員，基地外出現抗議塗鴉，球隊內外都不穩。皇社B隊主力 Dani Díaz 被抽調上一隊，但上輪 2:0 贏利根尼斯，終止 4 場不勝，只有 Ekain 一人受傷。我估奧維多主勝約 44%，低於盤口去水後約 48.5%，差距超過 3 個百分點，原因是主隊近況差、缺陣多、防線輪換，主場優勢未必抵得過內部動盪。和局與客勝各估約 28%，略高於盤口。兩隊的射正次數、埋門效率及近期入球數都搜尋不到，大小球只能估 49% 大，與盤口相近。皇社B隊的預計首發也搜尋不到，無法對比主力名單。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.43,
+     0.3,
+     0.27
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.6
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 1.833
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "估計客勝率約 27%，僅略高於 3.75 賠率的保本率約 26.7%。皇社B隊剛止不勝，但 Dani Díaz 缺陣，資料不足以支持更強的冷門判斷。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.113,
+     "ps": 0.2365
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "奧維多近四場一和三負，新帥上任四戰只得一分，且 Chris Ramos、Dani Calvo、Aisar Ahmed、Estanis Pedrola 缺陣；Pablo Sáenz 復出，預計防線輪換，球迷抗議亦反映球隊近期壓力。皇社B隊上輪 2:0 勝利根尼斯，結束四場不勝，但主力 Dani Díaz 被抽調上一隊；目前未有其預計首發資料，亦未提供雙方近期射正或埋門效率數據，因此不宜高信心評估攻力。我的估計較市場略低看主勝、略高看和局及客勝：主隊近況和人員情況支持下修主勝，但客勝估值只略高於賠率保本線，冷門價值有限。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.42,
+     0.28,
+     0.3
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "中",
+      "o": 1.833
+     },
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中",
+      "o": 3.75
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "奧維多換帥後未嘗一勝兼有球迷抗議，內部壓力極大且有多名主力缺陣，皇社B隊剛贏波反彈，冷門客勝具備值博率。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.113,
+     "ps": 0.2365
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    },
+    "summary": "奧維多新帥魯爾上任後4戰僅得1分，攻力疲弱且防線預計輪換，加上 Chris Ramos 等主力缺陣，引發球迷激烈抗議，球隊內部壓力極大。皇社B隊上仗攻入2球贏波反彈，前線把握力有所改善。莊家開出主勝賠率約 1.95，明顯高估了內憂外患的奧維多，客軍受讓甚至直接贏波的冷門選項更具投資價值。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-12 01:41 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西乙　主隊 Oviedo 對 客隊 Sociedad B，開賽 UTC 2026-12-12T17:30:00Z\n本地模型預期入球：主 1.87　客 1.01\n- 勝負 主勝 ：賠率 1.952，莊家隱含 48.5%，融合模型 48.6%\n- 勝負 和 ：賠率 3.6，莊家隱含 26.3%，融合模型 27.8%\n- 勝負 客勝 ：賠率 3.75，莊家隱含 25.2%，融合模型 23.6%\n- 大小 大 2.5：賠率 1.833，莊家隱含 51.0%，融合模型 51.2%\n- 大小 小 2.5：賠率 1.909，莊家隱含 49.0%，融合模型 48.8%\n- 讓球 主 -0.5：賠率 1.87，莊家隱含 49.5%，融合模型 47.8%\n- 讓球 客 0.5：賠率 1.833，莊家隱含 50.5%，融合模型 52.2%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.9523809523809523, 3.6, 3.75]；sp [-0.5, 1.8695652173913042, 1.8333333333333335]；tot [2.5, 1.8333333333333335, 1.9090909090909092]\n莊家 Bet365：ml [1.86, 3.4, 4.1]；tot [2.5, 1.85, 1.95]；sp [-0.5, 1.93, 1.88]\n莊家 Bet&Win：ml [1.9, 3.4, 3.6]\n莊家 BetVictor：ml [1.9, 3.4, 3.6]\n莊家 Betfred：ml [1.83, 3.5, 3.75]\n莊家 Paddy Power：ml [1.85, 3.4, 3.7]\n莊家 Sky Bet：ml [1.83, 3.4, 3.6]\n莊家 Betfair 交易所：ml [2.04, 3.6, 4.0]；tot [2.5, 1.89, 1.96]；sp [-0.5, 2.04, 1.92]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Gerard Piqué criticised for questioning ban length after Spanish player's death\nESPN 新聞標題：Tenerife pay tribute to Jesús de Miguel in first match since his death\nESPN 新聞標題：Goalkeeper banned 12 games for collision that led to Spanish player's death\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**：\n* 奧維多：Chris Ramos、Dani Calvo、Aisar Ahmed、Estanis Pedrola 因傷缺陣；Pablo Sáenz 傷癒復出；停賽「搵唔到」。\n* 皇社B隊：傷兵僅 Ekain；主力 Dani Díaz 被抽調上一隊缺陣；停賽「搵唔到」。\n\n**已公佈或預計首發**：\n* 奧維多預計：Escandell；David Jiménez、Costas、Carlos Domínguez、Samu Rodríguez；Villahermosa；Chaira、Goti、Enzo Pérez、Jacobo；Ișfan。\n* 皇社B隊預計：「搵唔到」。\n\n**換教練／輪換**：\n* 奧維多新帥魯爾上任後 4 戰僅得 1 分未嘗勝績，高層已公開力撐；預計防線會輪換。皇社B隊教練為 Ansotegi。\n\n**近 5 場成績／狀態**：\n* 奧維多：近 4 場 1 和 3 負（排 13），第 5 場「搵唔到」。\n* 皇社B隊：上輪 2:0 贏利根尼斯終止 4 場不勝，處降班邊緣。\n\n**其他重要新聞**：\n* 奧維多球迷於機場圍堵球員要求交代，基地外出現抗議塗鴉。\n\n只輸出 JSON。",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西乙　主隊 Oviedo 對 客隊 Sociedad B，開賽 UTC 2026-12-12T17:30:00Z\n本地模型預期入球：主 1.87　客 1.01\n- 勝負 主勝 ：賠率 1.952，莊家隱含 48.5%，融合模型 48.6%\n- 勝負 和 ：賠率 3.6，莊家隱含 26.3%，融合模型 27.8%\n- 勝負 客勝 ：賠率 3.75，莊家隱含 25.2%，融合模型 23.6%\n- 大小 大 2.5：賠率 1.833，莊家隱含 51.0%，融合模型 51.2%\n- 大小 小 2.5：賠率 1.909，莊家隱含 49.0%，融合模型 48.8%\n- 讓球 主 -0.5：賠率 1.87，莊家隱含 49.5%，融合模型 47.8%\n- 讓球 客 0.5：賠率 1.833，莊家隱含 50.5%，融合模型 52.2%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.9523809523809523, 3.6, 3.75]；sp [-0.5, 1.8695652173913042, 1.8333333333333335]；tot [2.5, 1.8333333333333335, 1.9090909090909092]\n莊家 Bet365：ml [1.86, 3.4, 4.1]；tot [2.5, 1.85, 1.95]；sp [-0.5, 1.93, 1.88]\n莊家 Bet&Win：ml [1.9, 3.4, 3.6]\n莊家 BetVictor：ml [1.9, 3.4, 3.6]\n莊家 Betfred：ml [1.83, 3.5, 3.75]\n莊家 Paddy Power：ml [1.85, 3.4, 3.7]\n莊家 Sky Bet：ml [1.83, 3.4, 3.6]\n莊家 Betfair 交易所：ml [2.04, 3.6, 4.0]；tot [2.5, 1.89, 1.96]；sp [-0.5, 2.04, 1.92]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Gerard Piqué criticised for questioning ban length after Spanish player's death\nESPN 新聞標題：Tenerife pay tribute to Jesús de Miguel in first match since his death\nESPN 新聞標題：Goalkeeper banned 12 games for collision that led to Spanish player's death\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**：\n* 奧維多：Chris Ramos、Dani Calvo、Aisar Ahmed、Estanis Pedrola 因傷缺陣；Pablo Sáenz 傷癒復出；停賽「搵唔到」。\n* 皇社B隊：傷兵僅 Ekain；主力 Dani Díaz 被抽調上一隊缺陣；停賽「搵唔到」。\n\n**已公佈或預計首發**：\n* 奧維多預計：Escandell；David Jiménez、Costas、Carlos Domínguez、Samu Rodríguez；Villahermosa；Chaira、Goti、Enzo Pérez、Jacobo；Ișfan。\n* 皇社B隊預計：「搵唔到」。\n\n**換教練／輪換**：\n* 奧維多新帥魯爾上任後 4 戰僅得 1 分未嘗勝績，高層已公開力撐；預計防線會輪換。皇社B隊教練為 Ansotegi。\n\n**近 5 場成績／狀態**：\n* 奧維多：近 4 場 1 和 3 負（排 13），第 5 場「搵唔到」。\n* 皇社B隊：上輪 2:0 贏利根尼斯終止 4 場不勝，處降班邊緣。\n\n**其他重要新聞**：\n* 奧維多球迷於機場圍堵球員要求交代，基地外出現抗議塗鴉。\n\n只輸出 JSON。"
  }
 }
