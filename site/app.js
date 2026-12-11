@@ -253,7 +253,7 @@ const API=(()=>{const raw=window.__API_BASE__||'';if(raw.startsWith('__PORT_'))r
 let BETS=[],apiOk=true;
 async function api(path,opt){const r=await fetch(API+path,Object.assign({headers:{'Content-Type':'application/json'}},opt||{}));if(!r.ok)throw new Error(r.status);return r.json();}
 async function wireSync(){const el=$('#acct');if(!el||!apiOk)return;let me={};try{me=await api('/api/me');}catch(e){return;}
-  if(me.user){el.className='acct in';el.innerHTML=`<span class="small">已登入：<b>${esc(me.user)}</b>　手機、電腦、iPad 登入同一個帳戶都會見到呢份記錄。</span><button type="button" id="acct-out" class="lnk">登出</button>`;
+  if(me.user){el.className='acct in';el.innerHTML=`<span class="small">已登入：<b>${esc(me.user)}</b>　${me.expires?`限時體驗，到 ${new Date(me.expires*1000).toLocaleString('zh-HK',{timeZone:'Asia/Hong_Kong',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false})} 自動失效。`:'手機、電腦、iPad 登入同一個帳戶都會見到呢份記錄。'}</span><button type="button" id="acct-out" class="lnk">登出</button>`;
     $('#acct-out').onclick=async()=>{if(!confirm('登出之後，呢部機會睇唔到帳戶入面嘅記錄（記錄唔會刪除，再登入就見返）。確定登出？'))return;try{await api('/api/logout',{method:'POST'});}catch(e){}location.reload();};return;}
   el.className='acct';el.innerHTML=`<p class="small"><b>登入帳戶</b>　登入之後，手機、電腦、iPad 都會見到同一份記錄。每部機只需要登入一次。</p>
     <div class="acct-f"><input type="text" id="acct-n" placeholder="帳戶名" autocomplete="username" autocapitalize="off"><input type="password" id="acct-p" placeholder="密碼（最少 6 個字）" autocomplete="current-password"></div>
@@ -1160,7 +1160,8 @@ async function init(){
 // ---------- 登入閘：要登入先睇到內容 ----------
 async function gate(){const g=$('#gate');let me=null,err=false;
   try{me=await api('/api/me');}catch(e){err=true;}
-  if(me&&me.user){g.hidden=true;document.body.classList.remove('gated');init();return;}
+  if(me&&me.user){g.hidden=true;document.body.classList.remove('gated');init();
+    if(me.expires){const ms=me.expires*1000-Date.now();if(ms>0)setTimeout(()=>location.reload(),Math.min(ms+2000,2147483000));}return;}
   document.body.classList.add('gated');g.hidden=false;
   g.innerHTML=`<div class="gate-box"><div class="gate-brand"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15l4-4 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h1>賽事模型工作台</h1></div>
     <p class="small mut">請先登入。每部機只需要登入一次。</p>
