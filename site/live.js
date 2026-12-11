@@ -63,29 +63,70 @@ async function refresh(force){
   const evs=(L.sb&&L.sb.events)||[];
   if(!evs.length&&!L.err&&L.dayOff===0&&!L.auto){L.auto=1;L.dayOff=1;$$('#lv-day button').forEach(y=>y.classList.toggle('on',y.dataset.off==='1'));L.note='今日冇 NBA 比賽，已幫你跳到下一日。';return refresh(true);}
   if(!L.sel||!evs.find(e=>e.id===L.sel)){const live=evs.find(e=>e.competitions[0].status.type.state==='in');L.sel=(live||evs[0]||{}).id||null;}
-  if(L.sel){try{L.sum=await getJSON(ESPN+'summary?event='+L.sel+'&t='+Date.now());}catch(e){L.sum=null;}}
+  const liveIds=evs.filter(e=>e.competitions[0].status.type.state==='in').map(e=>e.id);
+  const want=[...new Set(liveIds.concat(L.sel?[L.sel]:[]))];L.sums=L.sums||{};
+  await Promise.all(want.map(async id=>{try{L.sums[id]=await getJSON(ESPN+'summary?event='+id+'&t='+Date.now());}catch(e){}}));
+  L.sum=L.sel?(L.sums[L.sel]||null):null;
   render();
 }
 
+// ---------- 臨場因素：手風運氣、犯規麻煩、籃板失誤、近期走勢 ----------
+function ts2(sum,tid){const o=teamStats(sum,tid);const[t3m,t3a]=mk(o['threePointFieldGoalsMade-threePointFieldGoalsAttempted']);const[ftm,fta]=mk(o['freeThrowsMade-freeThrowsAttempted']);const[fgm,fga]=mk(o['fieldGoalsMade-fieldGoalsAttempted']);
+  return{t3m,t3a,ftm,fta,fgm,fga,reb:+o.totalRebounds||0,oreb:+o.offensiveRebounds||0,to:+(o.totalTurnovers||o.turnovers)||0};}
+function factors(g,mu,sum){
+  const out={mu,why:[],adj:0};if(!sum||!sum.boxscore||g.el<6)return out;
+  const hid=g.h.team.id,aid=g.a.team.id,HN=zh(g.h.team.displayName),AN=zh(g.a.team.displayName);
+  const H=ts2(sum,hid),A=ts2(sum,aid);
+  // 1) 手風運氣：三分同罰球用聯盟平均（36%、78%）重算
+  const lk=t=>3*(t.t3m-0.36*t.t3a)+(t.ftm-0.78*t.fta);const lH=lk(H),lA=lk(A);
+  const adjM=g.m-(lH-lA);
+  const hot=(t,l,n,sg)=>{if(t.t3a>=8&&Math.abs(l)>=3)out.why.push({w:Math.abs(l),d:(l>0?-1:1)*sg,t:`${n} 三分 ${t.t3m}/${t.t3a}（${Math.round(t.t3m/t.t3a*100)}%），${l>0?'高過':'低過'}正常 36%，大約${l>0?'多':'少'}咗 ${Math.abs(l).toFixed(0)} 分係手風，${l>0?'之後好大機會回落':'之後有機會回升'}`});};
+  hot(H,lH,HN,1);hot(A,lA,AN,-1);
+  // 2) 今晚表現（扣走手風）輕微修正實力，最多佔 15%
+  const form=adjM*48/g.el;const w=0.15*Math.min(1,g.el/48);let m2=mu+w*(form-mu);
+  if(Math.abs(adjM)>=4)out.why.push({w:5,d:adjM>0?1:-1,t:`扣走手風之後，${adjM>0?HN:AN} 今晚仍然淨勝大約 ${Math.abs(adjM).toFixed(0)} 分，係真實力唔係靠運氣`});
+  const posH=(H.oreb-A.oreb)-(H.to-A.to);
+  if(Math.abs(posH)>=4)out.why.push({w:Math.abs(posH)/2,d:posH>0?1:-1,t:`${posH>0?HN:AN} 搶多 ${Math.abs(H.oreb-A.oreb)} 個進攻籃板、失誤${(posH>0?H.to-A.to:A.to-H.to)<=0?'少':'多'} ${Math.abs(H.to-A.to)} 個，多咗出手機會，表現唔係靠運氣`});
+  // 3) 主力犯規麻煩 / 被逐
+  const lim=g.per<=1?2:g.per===2?3:g.per===3?4:5;
+  const pen=(tid,n,sgn)=>{const ps=players(sum,tid).filter(p=>p.start);let d=0;ps.forEach(p=>{if(p.ej){d+=2.5;out.why.push({w:4,d:-sgn,t:`${n} 正選 ${p.n} 已被逐離場`});}else if(p.pf>=lim&&g.rem>=6){d+=1;out.why.push({w:3,d:-sgn,t:`${n} 正選 ${p.n} 已經 ${p.pf} 次犯規，之後要坐板凳或者唔敢防守`});}});d=Math.min(d,4);m2+=sgn*-d;};
+  pen(hid,HN,1);pen(aid,AN,-1);
+  // 4) 近 5 分鐘走勢（只作參考，唔計入勝率）
+  const pi=playsInfo(sum,hid,aid,g);if(Math.abs(pi.run5)>=8)out.why.push({w:1,d:0,t:`近 5 分鐘 ${pi.run5>0?HN:AN} 打出 +${Math.abs(pi.run5)} 走勢（走勢多數係短暫，模型唔會因此加分）`});
+  out.adj=Math.max(-6,Math.min(6,m2-mu));out.mu=mu+out.adj;out.why.sort((a,b)=>b.w-a.w);return out;
+}
 // ---------- 走地總覽：一眼睇晒邊場值得睇、要幾高賠率先落 ----------
 function renderSum(evs){const el=$('#lv-sum');if(!el)return;
   const live=evs.filter(ev=>ev.competitions[0].status.type.state==='in');
   if(!live.length){const nx=evs.filter(ev=>ev.competitions[0].status.type.state==='pre').map(ev=>new Date(ev.date)).sort((a,b)=>a-b)[0];
     el.innerHTML=`<div class="lv-verdict pre"><h3>走地總覽</h3><p class="small">而家冇進行中嘅比賽。${nx?'下一場香港時間 '+nx.toLocaleTimeString('zh-HK',{timeZone:'Asia/Hong_Kong',hour:'2-digit',minute:'2-digit',hour12:false})+' 開波。':''}</p></div>`;return;}
-  const R=live.map(ev=>{const g=gameState(ev);const{sp}=preSpread(ev,ev.id===L.sel?L.sum:null);const mu=sp==null?0:-sp;const p=winP(g.m,mu,g.rem);
-    const hf=p>=0.5,pf=hf?p:1-p,team=zh((hf?g.h:g.a).team.displayName);
-    const trail=g.m<0?'h':g.m>0?'a':null,favH=mu>0,comeback=trail&&((trail==='h')===favH)&&Math.abs(g.m)>=8&&Math.abs(mu)>=3;
+  const R=live.map(ev=>{const g=gameState(ev);const sum=(L.sums||{})[ev.id]||null;const{sp}=preSpread(ev,sum);const mu0=sp==null?0:-sp;
+    const pb=winP(g.m,mu0,g.rem);const F=factors(g,mu0,sum);const p=winP(g.m,F.mu,g.rem);
+    const hf=p>=0.5,pf=hf?p:1-p,pbf=hf?pb:1-pb,team=zh((hf?g.h:g.a).team.displayName),edge=pf-pbf;
     let k,lab,rank;
-    if(pf>=0.9||(g.rem<3&&Math.abs(g.m)>=8)){k='done';lab='大局已定，唔使睇';rank=3;}
-    else if(pf<0.62&&g.rem>=6){k='hot';lab='膠著，最值得睇';rank=1;}
-    else if(g.rem<6){k='end';lab='尾段，風險高';rank=2.5;}
-    else{k='mid';lab='有一方領先，留意賠率';rank=2;}
-    const need=1.04/pf;return{ev,g,p,pf,team,k,lab,rank:rank+(comeback?-0.5:0),need,comeback};}).sort((a,b)=>a.rank-b.rank||a.pf-b.pf);
-  const rows=R.map(x=>`<button type="button" class="lv-sr ${x.k}" data-id="${x.ev.id}"><div class="lv-sr1"><b>${esc(zh(x.g.a.team.displayName))} ${x.g.as} : ${x.g.hs} ${esc(zh(x.g.h.team.displayName))}</b><span class="small mut">${esc(x.g.detail)}</span></div>
-    <div class="lv-sr2"><span class="lv-k">${x.lab}</span>${x.comeback?'<span class="lv-tag">賽前熱門落後</span>':''}</div>
-    <div class="lv-sr3">${x.k==='done'?`<span class="mut">${esc(x.team)} 勝率 ${pc(x.pf)}，賠率太低唔值得落</span>`:`模型睇好 <b>${esc(x.team)}</b>（勝率 ${pc(x.pf)}）：馬會賠率 <b class="pos">${x.need.toFixed(2)} 或以上</b>先落，低過就唔好落`}</div></button>`).join('');
-  el.innerHTML=`<div class="lv-verdict"><h3>走地總覽（${live.length} 場進行中）</h3><p class="small mut">由最值得睇排先。只會建議勝率 50% 以上嗰邊；你喺馬會睇嗰隊嘅獨贏賠率，夠高先落。</p>${rows}<p class="small mut">注意：走地模型只計比分、時間同賽前盤口，莊家都知道呢啲，所以大部分時間賠率唔會夠高；唔夠就唔好落，唔落都係一個好決定。撳一場睇詳情。</p></div>`;
-  $$('#lv-sum .lv-sr').forEach(b=>b.addEventListener('click',()=>{L.sel=b.dataset.id;L.sum=null;L.last=0;refresh(true);const d=$('#lv-detail');if(d)d.scrollIntoView({behavior:'smooth'});}));}
+    if(pf>=0.9||(g.rem<3&&Math.abs(g.m)>=8)){k='done';lab='大局已定，唔使睇';rank=4;}
+    else if(g.rem<6){k='end';lab='尾段，風險高';rank=3;}
+    else if(edge>=0.04&&sum){k='hot';lab='臨場數據有著數';rank=1;}
+    else if(pf<0.62){k='mid';lab='膠著，值得睇';rank=2;}
+    else{k='mid';lab='有一方領先';rank=2.5;}
+    const sd=hf?1:-1;return{ev,g,p,pf,pbf,edge,team,k,lab,rank,need:1.04/pf,why:F.why.filter(y=>y.d*sd>0),risk:F.why.filter(y=>y.d*sd<0),has:!!sum};}).sort((a,b)=>a.rank-b.rank||b.edge-a.edge||a.pf-b.pf);
+  const best=R.find(x=>x.k==='hot');
+  const nm=x=>`${esc(zh(x.g.a.team.displayName))} ${x.g.as} : ${x.g.hs} ${esc(zh(x.g.h.team.displayName))}`;
+  const whyList=x=>{const w=x.why.slice(0,3).map(y=>`<li>${esc(y.t)}</li>`);return w.length?w.join(''):'<li>臨場數據冇明顯異常</li>';};
+  const top=best?`<div class="lv-best"><div class="small mut">而家最值得考慮</div>
+     <div class="lv-best1"><b>${nm(best)}</b><span class="small mut">${esc(best.g.detail)}</span></div>
+     <div class="lv-best2">落：<b>${esc(best.team)} 獨贏</b></div>
+     <div class="lv-best2">條件：馬會賠率 <b class="pos">${best.need.toFixed(2)} 或以上</b>先落，低過就唔好落</div>
+     <div class="small">模型勝率 ${pc(best.pf)}（單計比分只係 ${pc(best.pbf)}，臨場數據加咗 ${(best.edge*100).toFixed(1)}%）</div>
+     <div class="small"><b>點解：</b><ul class="lv-why">${whyList(best)}</ul></div>${best.risk.length?`<div class="small mut"><b>風險：</b><ul class="lv-why">${best.risk.slice(0,2).map(y=>`<li>${esc(y.t)}</li>`).join('')}</ul></div>`:''}</div>`
+    :`<div class="lv-best none"><div class="small mut">而家最值得考慮</div><div class="lv-best2"><b>暫時冇一場有明顯著數，建議睇住先，唔落。</b></div><div class="small">比分已經反映晒臨場表現；有新變化（例如主力犯規、手風轉冷）呢度會自動更新。</div><div class="small mut">臨場數據（手風、犯規、籃板失誤）同比分講緊同一件事，馬會賠率多數已經反映咗。</div></div>`;
+  const rows=R.filter(x=>x!==best).map(x=>`<button type="button" class="lv-sr ${x.k}" data-id="${x.ev.id}"><div class="lv-sr1"><b>${nm(x)}</b><span class="small mut">${esc(x.g.detail)}</span></div>
+    <div class="lv-sr2"><span class="lv-k">${x.lab}</span></div>
+    <div class="lv-sr3">${x.k==='done'?`<span class="mut">${esc(x.team)} 勝率 ${pc(x.pf)}，賠率太低唔值得落</span>`:`睇好 <b>${esc(x.team)}</b>（${pc(x.pf)}）：賠率 <b class="pos">${x.need.toFixed(2)}+</b> 先落`}</div>
+    ${x.why.length&&x.k!=='done'?`<div class="small mut">${esc(x.why[0].t)}</div>`:''}</button>`).join('');
+  el.innerHTML=`<div class="lv-verdict"><h3>走地總覽（${live.length} 場進行中）</h3>${top}${rows?'<div class="small mut" style="margin:10px 0 4px">其他場</div>'+rows:''}<p class="small mut">模型計：比分、時間、賽前盤口，再加臨場數據（三分同罰球手風會回落、主力犯規或被逐、進攻籃板同失誤）。睇唔到嘅：中途傷退、教練戰術、馬會即時賠率，所以一定要自己對賠率。只建議勝率 50% 以上嗰邊，唔夠賠率就唔落。撳一場睇詳情。</p></div>`;
+  if(best){const bb=el.querySelector('.lv-best');bb.dataset.id=best.ev.id;bb.style.cursor='pointer';}
+  $$('#lv-sum .lv-sr, #lv-sum .lv-best[data-id]').forEach(b=>b.addEventListener('click',()=>{L.sel=b.dataset.id;L.sum=null;L.last=0;refresh(true);const d=$('#lv-detail');if(d)d.scrollIntoView({behavior:'smooth'});}));}
 function render(){
   const box=$('#lv-list');if(!box)return;
   const evs=(L.sb&&L.sb.events)||[];

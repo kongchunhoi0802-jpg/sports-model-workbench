@@ -450,3 +450,9 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .lv-sr{display:block;width:100%;text-align:left;background:#141a21;border:1px solid #2a3440;border-radius:10px;padding:10px 12px;margin:8px 0;color:inherit;font:inherit;cursor:pointer}
 .lv-sr.hot{border-color:#3ecf8e}.lv-sr.done{opacity:.6}.lv-sr1{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.lv-sr2{margin:4px 0}.lv-sr3{font-size:14px}
 .lv-k{display:inline-block;font-size:12px;padding:2px 8px;border-radius:6px;background:#2a3440;margin-right:6px}.lv-sr.hot .lv-k{background:#1d4d36;color:#3ecf8e}.lv-sr.end .lv-k{background:#4d3a1d;color:#f0b44c}
+
+.lv-best{border:2px solid var(--pos,#3ecf8e);border-radius:12px;padding:12px;margin:8px 0;background:rgba(62,207,142,.08)}
+.lv-best.none{border-color:var(--line,#334);background:transparent}
+.lv-best1{display:flex;justify-content:space-between;gap:8px;margin:4px 0}
+.lv-best2{margin:4px 0}
+.lv-why{margin:4px 0 0 18px;padding:0}.lv-why li{margin:2px 0}
