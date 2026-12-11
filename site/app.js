@@ -322,7 +322,16 @@ function plTot(){
   $('#pl-create').textContent=BASKET.length<2?'建立串關（最少 2 關）':`建立 ${t?t.name.split('（')[0]:''}（${B.length} 張注單）`;
 }
 const LG={date:'all',band:'all',kind:'all',res:'all'};
-async function renderLog(reload=true){
+function renderCost(){const el=$('#cost-box');if(!el)return;const C=(DATA&&DATA.cost)||{},D=C.days||{},ks=Object.keys(D).sort().reverse();
+  if(!ks.length){el.innerHTML='<summary><h3>AI 費用</h3></summary><p class="small mut">未有記錄，下一次更新後就會出現。</p>';return;}
+  const tot=d=>Object.values(D[d]||{}).reduce((a,v)=>a+v[1],0),cnt=d=>Object.values(D[d]||{}).reduce((a,v)=>a+v[0],0),y=v=>'¥'+v.toFixed(2);
+  const today=new Date(Date.now()+8*3600e3).toISOString().slice(0,10),t0=tot(today),w=ks.slice(0,7),wk=w.reduce((a,d)=>a+tot(d),0);
+  const rows=w.map(d=>`<tr><td>${d.slice(5)}</td><td class="mono">${cnt(d)}</td><td class="mono">${y(tot(d))}</td></tr>`).join('');
+  const bm=Object.entries(D[today]||{}).sort((a,b)=>b[1][1]-a[1][1]).map(([m,v])=>`<tr><td>${esc(m)}</td><td class="mono">${v[0]}</td><td class="mono">${y(v[1])}</td></tr>`).join('');
+  el.innerHTML=`<summary><h3>AI 費用　今日 ${y(t0)}</h3></summary><p class="small mut">按 tiantoken 扣費記錄計（香港時間），每次更新自動加。近 7 日共 ${y(wk)}，平均每日 ${y(wk/w.length)}。更新時間 ${esc(C.asof||'')}。</p>
+  <div class="table-wrap"><table class="mini"><thead><tr><th>日期</th><th>次數</th><th>費用</th></tr></thead><tbody>${rows}</tbody></table></div>
+  ${bm?`<p class="small"><b>今日按 AI 分</b></p><div class="table-wrap"><table class="mini"><thead><tr><th>AI</th><th>次數</th><th>費用</th></tr></thead><tbody>${bm}</tbody></table></div>`:''}`;}
+async function renderLog(reload=true){try{renderCost();}catch(e){}
   if(reload){await loadBets();if(apiOk){const n=await autoSettle();if(n){await loadBets();window._AUTO_N=(window._AUTO_N||0)+n;}}}
   renderDraft();
   const allB=BETS.map(prep);const bets=allB.filter(b=>inD(b.date,LG.date)&&inB(b.prob==null?null:+b.prob,LG.band)&&(LG.kind==='all'||(b.kind||'single')===LG.kind)&&(LG.res==='all'||b.status===LG.res)).sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
