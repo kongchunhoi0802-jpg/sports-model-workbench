@@ -6924,5 +6924,256 @@
    }
   },
   "arena_asof": "2026-12-11 13:31 HKT"
+ },
+ "football|2026-12-11T20:15:00Z|Academico Viseu|Arouca": {
+  "summary": "維塞烏目前全員健康但各項賽事錄得3連敗，攻守狀態低迷；阿洛卡則有前鋒Puche等兩名傷員且客場連敗。各機構開盤主客勝賠率非常接近，雙方皆處低潮且入球效率存疑，整體呈現拉鋸均勢。",
+  "risk": "兩隊近期埋門把握力同樣差劣，阿洛卡缺少鋒線主力，比賽節奏偏慢隨時陷入低比分和局。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_FdKgwwpVn_y39pgBfnq9WE3A8IRRgxrPvj345PkTeqqpyizGZfs-8rRc_AweCZP1218cQvSQ0d1RWl0toOLiYirtZ0ZN8OEy8NcZsQxmUNfsiCu7xjRERmJXVUaCV3lTte3LpX-u3KgPP0RbKYGnoxKReD4CfQuY5jyzvONj4NYJUC0iNcQULB-ZDV0T20hJRKUzzF3HtaHi17AewA=="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV8HOp5Uqp-ANLULJc4FlE81FnWZ5qjhaPOK1Qq9CRCCashFAKjDdEjeIO2N_dJthnU7u_Et5KJb6Ag69sjeumd8IpMlYb6IFESvbViY5tSurF0XDbDjo7sDgOLU-fl8B6ZO7NStwxoD59AMJFnsMYVLexd1l0wtd6h_QCAH46stAQ1dvk_huJrPv0Rqg3KpWFJ84-b-y-KUj3qfygLA=="
+   },
+   {
+    "t": "btfstats.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFm_Jd315kYE3MvX84NHVJvpKCyBzDLcN8ph2RB6E9vFC3328TCsx5mxcTVw4aAQ2NjWGjQpu_dTL_C2VJJGy5N9ebO57-3_dhZqcFKRNvrh_jDrm7p_VIDTaLrCqRMP_1LVNeI3jZNQI6CuQlj0x1R_uDakQADSDKgFRc"
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZGGa-4D2YA9q1i6ig137b_0v1Af2nMh6Y9k20YaIqu20lbIZlY0NI6y9mZaLlKmi9A_fvcI90I7f6mkHiI6RBRWQQcOeDqx0yr00FKjSATqBWXcO3-PJBkCVws6lNiSmuGLEH-Z1J3yv12NS4nxI_SzUSSHaI9sidAYwgoNGlr6i1pSRot_9v3YCArm9soa_YWOJrGjn60_S18s1CQ7tZzDWD_dRcNA=="
+   }
+  ],
+  "p3": [
+   0.345,
+   0.305,
+   0.35
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-11 14:16 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "維塞烏雖然陣容完整且賠率達2.7，但近期3連敗走勢低迷，難以確認能在主場及時反彈。",
+   "m": "勝負",
+   "o": 2.7,
+   "ev": -0.0673,
+   "ps": 0.3454
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.35,
+     0.31,
+     0.34
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低",
+      "o": 1.833
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "和局賠率3.2，保本約31.25%；估計和局約31%，無明顯高於保本，雙方不穩但缺乏一口咬定和局理據。",
+     "m": "勝負",
+     "o": 3.2,
+     "ev": -0.0355,
+     "ps": 0.3014
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "summary": "維塞烏雖然全員可出戰兼有主場，但各項賽事三連敗，狀態明顯低迷；阿洛卡有 Miguel Puche 與 Pedro Santos 傷缺，且客場連敗，抵消部分作客優勢。勝負盤口接近均勢，主勝與客勝賠率差距細，和局略高但未見明顯值博。大小盤大球低水，配合雙方近期防守不穩，大球機會稍高於保本門檻，但信心有限。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.37,
+     0.29,
+     0.34
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "雖然客勝屬高賠率選項，但阿洛卡有兩名傷兵且客場連敗；在缺乏射正及實際埋門效率數據下，未足以證明其客勝機率高於約37.7%的保本線。",
+     "m": "勝負",
+     "o": 2.65,
+     "ev": -0.0641,
+     "ps": 0.3532
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "維塞烏報稱全員可出戰，但近況為各項賽事三連敗；阿洛卡有 Miguel Puche、Pedro Santos 缺陣，而且客場連敗，令其客勝吸引力受壓。現有資料只有預計首發，未有已公布首發可用來核對主力缺陣，亦沒有射正或埋門效率數據，因此對近期攻力只能保守處理。我的客勝估計約34%，較2.65賠率的保本線低約4個百分點；大2.5估計48%，較1.833的保本線低約7個百分點，兩者均不支持追入。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.35,
+     0.33,
+     0.32
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.2
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "全員健康及對手兩人傷缺只部分抵消三連敗，估計約35%，未高過2.7所需約37%。",
+     "m": "勝負",
+     "o": 2.7,
+     "ev": -0.0673,
+     "ps": 0.3454
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "維塞烏全員可出戰，但各項賽事三連敗、近五場兩勝三負，主場優勢被低迷近況抵消。阿洛卡缺Miguel Puche（膝）及Pedro Santos，預計4-2-3-1首發未見兩人，近五場兩勝一和兩負且客場連敗。各莊分歧明顯：DraftKings略偏客勝，PMU、Unibet等則略偏主勝，和局相對受壓。無射正或入球數據可核對埋門效率，獨立估計主勝、和、客勝約35%、33%、32%，和局高過3.2保本線，但只屬薄邊際。",
+    "ind": 1
+   },
+   "GLM": {
+    "p3": [
+     0.38,
+     0.28,
+     0.34
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.7
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "阿洛卡缺Puche同Pedro Santos兩個進攻點兼客場連敗，維塞烏主場全員上陣；DK開2.7，但歐洲莊家主勝共識只開2.40至2.55，2.7明顯有水位。",
+     "m": "勝負",
+     "o": 2.7,
+     "ev": -0.0673,
+     "ps": 0.3454
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "維塞烏全員可戰、主場出擊，但近5場2勝3負兼各項賽事3連敗，狀態低迷；阿洛卡有Miguel Puche（膝傷）同Pederto Santos缺陣，攻力受損兼客場連敗，兩邊都有明顯弱點。我自行估計主勝38%、和28%、客勝34%：主勝略高於DraftKings保本所需嘅37%，主因係阿洛卡傷缺削弱進攻串連、客場連敗，兼且歐洲莊家（PMU/Unibet 2.40–2.55）主勝明顯開得短過DK嘅2.7，反映2.7偏值。大小方面我估大2.5約52%，低過保本54.5%，而且今次冇射正次數數據可以修正攻力判斷（汲取上次教訓），所以唔入lean。綜合只可以低信心偏好主勝。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.38,
+     0.3,
+     0.32
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "阿洛卡客場連敗且有傷兵，狀態不支持客勝投注價值",
+     "m": "勝負",
+     "o": 2.65,
+     "ev": -0.0641,
+     "ps": 0.3532
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "兩隊近況皆差，維塞烏主場 3 連敗、阿洛卡客場連敗且傷缺 Puche 及 Santos。賠率顯示勢均力敵（主 2.7 vs 客 2.65），但維塞烏全員可戰加主場優勢略佔上風。兩隊攻力疲弱，傾向低分。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.37,
+     0.29,
+     0.34
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "主勝 2.70 最接近有值博空間，但估算同保本線只差約 0.04 個百分點。未有射正數據判斷維塞烏連敗期間仲有幾多埋門威脅。",
+     "m": "勝負",
+     "o": 2.7,
+     "ev": -0.0673,
+     "ps": 0.3454
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    },
+    "summary": "據所附消息，維塞烏全員可用，阿洛卡有 Miguel Puche 同 Pedro Santos 傷缺；兩隊都只得預計首發，未能確認有主力落選。維塞烏有主場之利，但所報三連敗令我只估主勝 37%，略低於 2.70 嘅保本線 37.04%。阿洛卡作客連敗兼有人腳缺口，我估客勝 34%，低過客勝 2.65 同客讓半球 2.50 嘅保本線 37.74% 同 40%。近五場資料無列日期，亦欠射正同入球轉化率，大 2.5 球只作 50% 中性估計，未有攻力證據支持 1.833 所需嘅 54.56%。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.33,
+     0.32,
+     0.35
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "中",
+      "o": 1.909
+     },
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低至中",
+      "o": 3.2
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "維塞烏雖有主場及全陣優勢，但三連敗反映攻守存在問題，不宜過份高估。",
+     "m": "勝負",
+     "o": 2.7,
+     "ev": -0.0673,
+     "ps": 0.3454
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    },
+    "summary": "維塞烏近期遭遇三連敗狀態低迷，但今仗擁有完整陣容優勢。阿洛卡作客連敗且有兩名傷兵缺陣。考慮到雙方近期攻力疲弱及過往教訓，預計今場入球不多，和局機會亦被低估。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-11 14:16 HKT"
  }
 }
