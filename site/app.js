@@ -725,7 +725,7 @@ function pkDogHTML(){const L=pkDogs(),st=Math.max(10,Math.floor(PK.bank*0.005/10
   const rows=L.map(({m,r})=>{const v=aiDogView(m,r);const ar=m.ai&&m.ai.arena?Object.values(m.ai.arena).filter(z=>z.dog&&z.dog.view==='值博'&&aiDogView({ai:{dog:z.dog}},r)==='值博').length:null;
     const skip=helps&&v&&v!=='值博';
     return `<div class="ps-row"><div><b>${esc(zh(m.home))} vs ${esc(zh(m.away))}</b><span>${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</span></div><div class="ps-bet"><b>${esc(pkLab(m,r))} @${r.o.toFixed(2)}${r.bk?'（'+esc(r.bk)+'）':''}</b><span>勝率 ${fmtP(r.ps)}　EV <i class="pos">+${(r.ev*100).toFixed(1)}%</i>　AI：<i class="${v==='值博'?'pos':v==='不值博'?'neg':'mut'}">${v||(m.ai?'冇評論呢邊':'未分析')}</i>${ar!=null?`　擂台 ${ar}/${Object.keys(m.ai.arena).length} 話值博`:''}</span><span class="${skip?'neg':'pos'}">${skip?'AI 唔睇好，而數據顯示 AI 有用，今次唔建議':'只宜細注'}</span></div>
-    <details class="dg-more"><summary>撳開睇分析</summary><p class="small">${esc(pkWhy({m,main:r}))}</p>${moveHTML(r,1)}${m.ai?aiBlock(m):'<p class="small mut">呢場未有 AI 分析（足球開波前 12 小時、NBA 22 小時內先會分析）。</p>'}</details>${skip?'':pkActs(m,r,st)}</div>`;}).join('');
+    <details class="dg-more"><summary>撳開睇分析</summary><p class="small">${esc(pkWhy({m,main:r}))}</p>${moveHTML(r,1)}${m.ai?aiBlock(m):'<p class="small mut">呢場未有 AI 分析（足球開波前 12 小時、NBA 開波前約 1 小時先會分析）。</p>'}</details>${skip?'':pkActs(m,r,st)}</div>`;}).join('');
   const ao=aiOnly.length?`<p class="small mut">只有 AI 話值博（模型唔同意，唔建議落，只係記錄）：${aiOnly.map(({m,r})=>esc(zh(m.home))+' vs '+esc(zh(m.away))+' '+esc(pkLab(m,r))+' @'+r.o.toFixed(2)).join('；')}</p>`:'';
   return `<div class="pk-safe"><h3>冷門細注（賠率 2.5 或以上）</h3>${rows||`<p class="small mut">未來 ${PK.win} 小時冇期望值正數嘅冷門。</p>`}${ao}${sum}<p class="small mut">冷門大約 4 場中 1 場，好容易連輸 10 場，每注只落只宜細注，唔好追。</p></div>`;}
 function renderLearn(){const el=$('#bd-learn');if(!el)return;const L=DATA.markets&&DATA.markets.backtest&&DATA.markets.backtest.learn;
@@ -1002,7 +1002,7 @@ function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Ob
 function aiShort(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析</div>';const k=v.y+v.n;
   if(!k)return '<div class="pk-ai mut">AI：冇獨立意見</div>';const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut';const g=aiChg(m);return `<div class="pk-ai"><b class="${c}">AI：${v.y} 同意、${v.n} 唔同意</b>${v.c?`<span class="small mut">（${v.c} 個冇講呢個盤）</span>`:''}${g&&!g.same?` <span class="amber small">${m.ai.stage==='bed'?'瞓前':'臨場'}改口</span>`:''}</div>`;}
 function pkWhy1(x){const t=pkWhy(x),i=t.indexOf('。');return i>0?t.slice(0,i+1):t;}
-function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（足球開波前 12 小時、NBA 22 小時內先會分析）</div>';
+function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（足球開波前 12 小時、NBA 開波前約 1 小時先會分析）</div>';
   const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}

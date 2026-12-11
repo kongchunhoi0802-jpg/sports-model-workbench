@@ -265,6 +265,10 @@ if prov and prov[0]=='DEEPSEEK_API_KEY':
     except Exception as e: print('AI balance check fail',repr(e)[:120])
     if now.weekday()<5 and (1<=now.hour<4 or 6<=now.hour<10): H=min(H,4.0);print('AI: DeepSeek 繁忙時段，只分析 4 小時內場次')
 BED=set();REDO_A=set()
+NBA_WIN=float(os.environ.get('AI_NBA_WIN',1.3))  # NBA 只喺開波前呢幾個鐘內做 AI 分析同擂台（用戶只會臨場睇）
+def _age(v):
+    try: return (now-dt.datetime.strptime(v.get('asof','')[:16],'%Y-%m-%d %H:%M').replace(tzinfo=dt.timezone(dt.timedelta(hours=8)))).total_seconds()/3600
+    except Exception: return 99
 DAY=(now+dt.timedelta(hours=8)).strftime('%Y-%m-%d');DCAP=int(os.environ.get('AI_DAILY',60));dn=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('asof','')).startswith(DAY))
 # 今日精選（未來 24 小時、勝率 50%+ 嘅主推按期望值排頭 10 場）一定分析，唔受篩選限制，並且優先做
 def _pev(r): return max(r.get('ev') if r.get('ev') is not None else -9,r.get('evb') if r.get('evb') is not None else -9)
@@ -292,6 +296,10 @@ if prov and prov[0]=='RELAY_ANY':
     for sp in('football','nba'):
         for m in M[sp]:
             k=key(sp,m);v=cache.get(k);hrs=(ts(m)-now).total_seconds()/3600
+            if sp=='nba':  # NBA 只做開波前一次：如果已經係開波前 2 小時內做嘅就唔使再做
+                if v and v.get('auto') and 0<hrs<=NBA_WIN and _age(v)>2 and not v.get('nbaone'):
+                    cache[k+'|old']=v;cache.pop(k);REDO_A.add(k)
+                continue
             if v and v.get('auto') and not v.get('lu') and v.get('lp',0)<2 and 0<hrs<=1.3 and any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts']):
                 cache[k+'|old']=v;cache.pop(k)
                 if sp=='nba' and k in PKS: REDO_A.add(k)  # NBA 多數香港朝早開波，你醒咗睇得到，臨場連擂台重做
@@ -304,7 +312,7 @@ if prov and prov[0]=='RELAY_ANY':
         for sp in('football','nba'):
             for m in M[sp]:
                 k=key(sp,m);v=cache.get(k)
-                if not(v and v.get('auto') and k in PKS and not v.get('bed') and now+dt.timedelta(hours=1.5)<ts(m)<=lim): continue
+                if sp=='nba' or not(v and v.get('auto') and k in PKS and not v.get('bed') and now+dt.timedelta(hours=1.5)<ts(m)<=lim): continue
                 try: age=(now-dt.datetime.strptime(v.get('asof','')[:16],'%Y-%m-%d %H:%M').replace(tzinfo=dt.timezone(dt.timedelta(hours=8)))).total_seconds()/3600
                 except Exception: age=99
                 if age<2.5: v['bed']=1;continue  # 啱啱先分析過，唔使重做
@@ -317,7 +325,7 @@ if prov and prov[0]=='RELAY_ANY':
         for sp in('football','nba'):
             for m in M[sp]:
                 k=key(sp,m);v=cache.get(k);hrs=(ts(m)-now).total_seconds()/3600
-                if v and not v.get('arena') and not v.get('ap') and not v.get('arr') and 0<hrs<=(24 if k in PKS else H) and (k in PKS or _aq(m)): cand.append((k in PKS,_bev(m),k,v))
+                if v and not v.get('arena') and not v.get('ap') and not v.get('arr') and 0<hrs<=(NBA_WIN if sp=='nba' else 24 if k in PKS else H) and (k in PKS or _aq(m)): cand.append((k in PKS,_bev(m),k,v))
         cand.sort(reverse=True);room=max(0,ACAP-an)
         for pk_,_,k,v in cand:
             if not pk_:
@@ -350,11 +358,12 @@ if prov:
         if True:
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
             pk_=k in PKS
-            if k in cache or not (0<hrs<=(24 if pk_ else HN if sp=='nba' else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX or _late(): continue
+            if k in cache or not (0<hrs<=(NBA_WIN if sp=='nba' else 24 if pk_ else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX or _late(): continue
             if sp=='football' and not pk_ and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             oldA=None
             try:
                 raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;HL['ok']+=1;print('AI ok',k)
+                if sp=='nba': cache[k]['nbaone']=1
                 if k+'|old' in cache:
                     o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+(0 if k in BED else 1)
                     if o_.get('asof'):
@@ -430,7 +439,7 @@ _miss=[]
 for sp in('football','nba'):
     for m in M[sp]:
         k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
-        if k in PKS and 0<hrs<=3 and k not in cache: _miss.append([m["home"],m["away"]])
+        if k in PKS and 0<hrs<=(0.75 if sp=='nba' else 3) and k not in cache: _miss.append([m["home"],m["away"]])
 HP['miss']=_miss[:5]
 _soon=[m for sp in('football','nba') for m in M[sp] if 0<(ts(m)-now).total_seconds()/3600<=24]
 HP['n24']=len(_soon);HP['o24']=sum(1 for m in _soon if any(r.get('o') for r in m['mkts']))
