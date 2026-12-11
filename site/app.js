@@ -908,7 +908,7 @@ function learnHTML(){const Lr=(DATA.track||{}).learn;if(!Lr)return '';const C=Lr
 function pkBuild(){
   if(!DATA||!DATA.markets)return [];const now=Date.now(),end=now+PK.win*3600e3;const out=[];
   ['football','nba'].forEach(sp=>{if(PK.sp!=='all'&&PK.sp!==sp)return;(DATA.markets[sp]||[]).forEach(m=>{const t=+hk(m.utc);if(!(t>now&&t<=end))return;
-    const c=m.mkts.filter(r=>r.o&&PRIMS.has(r.pb)&&r.ev!=null).map(r=>pkBest(m,r));if(!c.length)return;
+    const c=m.mkts.filter(r=>r.o&&PRIMS.has(r.pb)&&r.ev!=null&&!(sp==='nba'&&r.m==='讓球')).map(r=>pkBest(m,r));if(!c.length)return;  // NBA 讓分回測只有 49% 命中，唔推
     const ok=r=>!(sp==='football'&&r.m==='大小'&&m.xg&&r.line!=null&&pkOU(m,r)<0.5);  // 比分模型方向相反的大小球不做主推
     const main=c.filter(r=>r.ps>=0.5&&ok(r)&&lrnOK(sp,m,r)).sort((a,b)=>b.ev-a.ev)[0];if(!main)return;
     const alt=c.filter(r=>r.m!==main.m).sort((a,b)=>b.ev-a.ev)[0]||c.filter(r=>r!==main).sort((a,b)=>b.ev-a.ev)[0];

@@ -277,7 +277,7 @@ for sp in('football','nba'):
     for m in M[sp]:
         hrs=(ts(m)-now).total_seconds()/3600
         if not(0<hrs<=24): continue
-        c=[_pev(r) for r in m['mkts'] if r.get('o') and r.get('pb') in('Blend','Blend-Plus','Auto') and r.get('ev') is not None and (r.get('ps') or 0)>=.5]
+        c=[_pev(r) for r in m['mkts'] if r.get('o') and not(sp=='nba' and r.get('m')=='讓球') and r.get('pb') in('Blend','Blend-Plus','Auto') and r.get('ev') is not None and (r.get('ps') or 0)>=.5]
         if c: PKS.append((max(c),key(sp,m)))
 PKS={k for _,k in sorted(PKS,reverse=True)[:int(os.environ.get('AI_PICKS',10))]}
 # 今日精選入面嘅「冷門細注」（勝負賠率 2.5+、期望值正數）都一定有 AI 分析同擂台，全部都做（AI_DOGS 可設上限）
