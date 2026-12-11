@@ -3804,251 +3804,6 @@
   },
   "arena_asof": "2026-12-10 11:14 HKT"
  },
- "nba|2026-12-12T01:00:00Z|Boston Celtics|San Antonio Spurs": {
-  "summary": "NBA Cup 決賽於中立場進行，雙方近況皆處於高檔。馬刺近期受傷病困擾，Dylan Harper、Keldon Johnson 及 Tobias Harris 等多名主力輪換缺陣，戰力深度受損；塞爾特人陣容完整且豪取4連勝，但盤口仍微幅傾向馬刺讓分。",
-  "risk": "中立場決賽戰意高昂且節奏偏緊湊，若馬刺內線核心發揮壓倒性優勢且綠軍外線手風失準，受讓盤口易落空。",
-  "src": [
-   {
-    "t": "nbcsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmUT7gc21FOKJPSB_ID7zR5NriG8B8BcYkgny0JV0tqneuuPBuKCTq-zbxfH1P-ncwme_tgA-9FjEb3pnFSBlvx7t2LWPV-LPMqNbRCJ8-UQZuVhtnQrSJ30D3U4_aUPBYThyF945aApetPFnQscbCQIOYYldkRHLfUB5k8DIE6RaJ6q3dPgNmV12gj8e3pOAoievYbuPr8qK1kHY0IZTmMfU="
-   },
-   {
-    "t": "nbcsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUlHIUlAEoUSMXNBOXCC10HXypffvzih22cZu9bmaPkbb3UPTj9aAipyctn0OAA_ONh_oLVWkRW9IYBwUfdtFYxLU6c10kbanMCxkMltz722dpDNR4Y0_eCzYO-JW7RhdivzzX_5DAutgfjZS-on19lzKkNRBSGHjeIG4PGCYtIFhO9wOSxEKwaiHWMcfLMw0qlqWhcQ8UiOa9abpSEcRRP4s-AWRzP4Uz"
-   },
-   {
-    "t": "aroundprague.cz",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEl9PNjEhSyB7lpvYHH3X7ewVDXVaslANU2l-e71Tc1dLTHwkt6lQcLrPD4dILrhIU6Gr-tBEUkcjV1LqA-kXufWV8T3T3ND5vM6744TmSy1qMimGtzN0QhVkwDc3aGX-xZ8erX_lzKHbuKBVdZni7dKVn-ECnx95WYRhych8k47ShRiGDJB_UHbNYDZhhHJeKf-YzyvKIDttQhGvDSplwaLg=="
-   },
-   {
-    "t": "foxsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRe7V14S3iR8bdQJt4fr3TnXLls-XK0RCHo3yRQxK9T8RBQIcgngH-t0Z8m4_cc84-G8Bg9EG7UT6IFClwhP4UsmRBL_yuQTXFT6ay_skWrHevoZaw32AwjevddYzuWUkdbAocB-TBnPFrk9pO6Q94MNkaVdodttnWOR3mWMD8Ui9jD5Kpl0vtnNs5Iav67EHNxtabXmTG00A0im_6U-yodQ3Svi3gZvBRQhXTeBj0z7CEqBPN88j35DSM"
-   }
-  ],
-  "p3": null,
-  "ml": [
-   0.465,
-   0.535
-  ],
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "主",
-    "conf": "低",
-    "o": 1.909
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-11 09:11 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "值博",
-   "why": "馬刺多名主力輪換缺陣，塞爾特人全員健康且處於4連勝強勢，作為受讓方具備防守與陣容深度的反擊空間。",
-   "m": "勝負",
-   "o": 2.1,
-   "ev": -0.0594,
-   "ps": 0.4479
-  },
-  "ou": {
-   "line": 211.5,
-   "over": 0.51
-  },
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": null,
-    "ml": [
-     0.5,
-     0.5
-    ],
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 2.1
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "馬刺多名輪換缺陣而塞爾特人未見傷兵，主勝 2.1 有少許風險回報；但 Wembanyama 出戰與否則限制信心。",
-     "m": "勝負",
-     "o": 2.1,
-     "ev": -0.0594,
-     "ps": 0.4479
-    },
-    "ou": {
-     "line": 211.5,
-     "over": 0.51
-    },
-    "summary": "系統標示塞爾特人主場，但最新消息指本場為印第安納波利斯中立場 NBA Cup 決賽，主場優勢應大幅削弱。馬刺有 Keldon Johnson、Kornet、Harper 等輪換缺陣，Tobias Harris 亦未復出；塞爾特人則找不到傷兵，兩隊近5場同為4勝1負。盤口仍以馬刺 -1.5/-2.5 受讓，反映市場高度重視 Wembanyama 出戰；我獨立估勝負接近五五，馬刺 ML 1.769 的隱含機率偏高，所以主勝 2.1 有少許值博。讓球盤因缺乏投射效率數據且中立場，保守不取；大小分亦不強行取邊。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": null,
-    "ml": [
-     0.48,
-     0.52
-    ],
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 2.1
-     }
-    ],
-    "dog": {
-     "s": "無符合門檻嘅選項",
-     "view": "不確定",
-     "why": "所列選項嘅賠率全部低過 2.50，讓球盤嘅 +2.5 係分差。"
-    },
-    "ou": {
-     "line": 211.5,
-     "over": 0.5
-    },
-    "summary": "兩隊近五場同為 4 勝 1 負，按所附消息，決賽喺中立場打，波士頓嘅主隊名義唔加主場分。兩份傷兵資料同列 Keldon Johnson 缺陣，但 Dylan Harper 一邊報缺陣，另一邊只列 0.3 缺陣權重，而 Wembanyama 嘅 0.3 權重亦未有明確出賽狀態支持。我將呢場估為接近五五波，馬刺微優，但兩隊近況相若，加上馬刺輪換有變數，客勝粗估 52%，比 DraftKings 賠率 1.769 嘅保本率 56.5% 低 4.5 個百分點。波士頓獨贏 2.10 嘅估計優勢好薄，而首發、休息日、整體投射效率同三分數據未齊，讓球同 211.5 大小盤都欠足夠依據。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": null,
-    "ml": [
-     0.48,
-     0.52
-    ],
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不確定",
-     "why": "主勝賠率約2.1未達2.5門檻；Harper出勤與Wembanyama狀態資料互相矛盾，不足以確認冷門被明顯低估。",
-     "m": "勝負",
-     "o": 2.1,
-     "ev": -0.0594,
-     "ps": 0.4479
-    },
-    "ou": {
-     "line": 211.5,
-     "over": 0.5
-    },
-    "summary": "本場係2026 NBA Cup決賽，印第安納波利斯中立場，名義主場優勢有限。兩隊近況同為4勝1負，塞爾特人四連勝、馬刺四強勝灰熊。馬刺Johnson、Kornet、Harris及Quaintance列缺陣，搜尋另指Harper腳踝缺陣，但輪換缺陣權重只得0.3，與「缺陣」表述有出入；Wembanyama缺陣權重0.3、出勤未明，塞爾特人則未見傷停。中立場加馬刺輪換缺口，我估主勝約48%，較主要賠率隱含約46%略高但未超過明顯門檻，總分缺乏可核實攻防數據故維持中性。",
-    "ind": 1
-   },
-   "GLM": {
-    "p3": null,
-    "ml": [
-     0.47,
-     0.53
-    ],
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不確定",
-     "why": "馬刺缺咗 Johnson、Kornet、Harris 三個輪換，加上中立場沖淡主客因素，塞爾特人 2.1 略有被低估嘅跡象；但 Harper 出戰狀態矛盾、塞爾特人亦無傷兵資料核實，我估約 47% 未過 47.6% 保本線。",
-     "m": "勝負",
-     "o": 2.1,
-     "ev": -0.0594,
-     "ps": 0.4479
-    },
-    "ou": {
-     "line": 211.5,
-     "over": 0.48
-    },
-    "summary": "本場係 NBA Cup 決賽，喺印第安納波利斯中立場舉行，『主隊』名義上嘅主場優勢基本上唔存在。馬刺傷兵問題嚴重：Keldon Johnson、Luke Kornet、Tobias Harris 確定缺陣；Dylan Harper 嘅狀態有矛盾——搜尋新聞指佢因腳踝缺陣，但 ESPN 傷兵名單冇列佢，輪換缺陣權重 0.3 顯示佢仍有機上陣，而 Wembanyama 預計正常出賽。兩隊近 5 場都係 4 勝 1 負兼帶住晉級氣勢，狀態相若，塞爾特人唔見傷兵消息可視為較完整陣容。市場隱含約 55% 睇好馬刺，我獨立估計馬刺約 53%、塞爾特人約 47%，同主勝保本位（47.6%）爭啲啲，未構成明顯值博；另外留意讓球盤有分歧（DraftKings 開 1.5，其餘莊家多數開 2.5），按過往教訓寧可保守。",
-    "ind": 1
-   },
-   "Claude Sonnet": {
-    "p3": null,
-    "ml": [
-     0.46,
-     0.54
-    ],
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不確定",
-     "why": "塞爾特人最佳賠率 2.2（Unibet）要求 45.5% 勝率，同我估嘅 46% 幾乎一樣，優勢太細，而且缺乏塞爾特人傷兵同首發資料。",
-     "m": "勝負",
-     "o": 2.1,
-     "ev": -0.0594,
-     "ps": 0.4479
-    },
-    "ou": {
-     "line": 211.5,
-     "over": 0.5
-    },
-    "summary": "呢場係 NBA Cup 決賽，場地中立，所以「主隊」身份只係名義，主場優勢可忽略。馬刺方面，ESPN 列 Kornet、Harris、K. Johnson、Quaintance 缺陣，但新聞指 Dylan Harper（腳踝）缺陣，而 ESPN 名單冇 Harper，兩邊資料矛盾。塞爾特人傷兵同兩隊首發都搵唔到資料，Wembanyama 亦冇傷病紀錄。兩隊近 5 場都係 4 勝 1 負，狀態相近。我估馬刺勝率 54%，同去水後市場約 54% 相若，而大部分選項賠率都唔夠保本門檻，加上冇三分命中率同投射效率數據，按過往教訓保守處理，所以冇 lean。",
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": null,
-    "ml": [
-     0.43,
-     0.57
-    ],
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "塞爾特人雖然近況強勢，但中立場削弱主場因素，且傷兵及首發資訊不完整；我估主勝43%，低於2.1賠率所需的47.6%。",
-     "m": "勝負",
-     "o": 2.1,
-     "ev": -0.0594,
-     "ps": 0.4479
-    },
-    "ou": {
-     "line": 211.5,
-     "over": 0.5
-    },
-    "summary": "馬刺近5場4勝1負、塞爾特人4連勝，兩隊狀態相若；賽事在印第安納波利斯中立場，塞爾特人沒有主場優勢。傷兵資料互有矛盾：ESPN列Luke Kornet、Tobias Harris、Keldon Johnson及Jayden Quaintance缺陣，而賽前摘要另列Dylan Harper、Keldon Johnson及Tobias Harris，且未有確認首發；Wembanyama亦未被列為確定缺陣。綜合中立場、馬刺整體市場優勢及可用性不確定性，我估馬刺勝率57%，較DraftKings客勝保本率56.5%只高約0.5個百分點；主勝估43%，比其保本率47.6%低約4.6個百分點，主勝差距超過3個百分點。大小分缺乏近期投射及首發資料支持，採取保守判斷。",
-    "ind": 1
-   },
-   "Gemini Pro": {
-    "p3": null,
-    "ml": [
-     0.52,
-     0.48
-    ],
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "中",
-      "o": 2.1
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "中",
-      "o": 1.909
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "中至高",
-      "o": 1.909
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "馬刺多名主力及輪換球員缺陣，塞爾特人陣容完整且於中立場作賽，作為受讓方具備相當吸引力。",
-     "m": "勝負",
-     "o": 2.1,
-     "ev": -0.0594,
-     "ps": 0.4479
-    },
-    "ou": {
-     "line": 211.5,
-     "over": 0.45
-    },
-    "summary": "本場為NBA盃決賽，於中立場舉行，雙方均無主場優勢。馬刺雖然近期狀態出色，但陣容嚴重不整，Keldon Johnson及Dylan Harper等主力缺陣大幅削弱了輪換深度。相反塞爾特人目前全員健康且處於四連勝強勢，莊家開出馬刺讓步略嫌忽視了傷兵影響，塞爾特人勝率應高於賠率預期。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-11 09:11 HKT"
- },
  "football|2026-12-11T17:00:00Z|Corum|Amedspor": {
   "summary": "主隊Corum近況低迷錄得4連敗，雖有迪奧文迪停賽復出，但貝拉特缺陣且雲達等出戰成疑；客隊Amedspor聯賽排名雖高居第4，惟中場主力沙比亞與蘇耶普雙雙停賽嚴重削弱進攻組織。雙方攻力受陣容殘缺影響，盤口勢均力敵。",
   "risk": "客隊臨場替補中場發揮超預期，或主隊後防延續連敗時期的崩潰表現導致大比分落敗。",
@@ -14749,6 +14504,278 @@
   "arena_asof": "2026-12-12 07:15 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：荷甲　主隊 Heerenveen 對 客隊 Go Ahead Eagles，開賽 UTC 2026-12-12T17:45:00Z\n本地模型預期入球：主 2.51　客 1.14\n- 勝負 主勝 ：賠率 1.625，莊家隱含 58.3%，融合模型 55.8%\n- 勝負 和 ：賠率 4.4，莊家隱含 21.5%，融合模型 22.3%\n- 勝負 客勝 ：賠率 4.7，莊家隱含 20.2%，融合模型 21.8%\n- 大小 大 2.5：賠率 1.4，莊家隱含 67.3%，融合模型 69.3%\n- 大小 小 2.5：賠率 2.88，莊家隱含 32.7%，融合模型 30.7%\n- 讓球 主 -0.5：賠率 1.588，莊家隱含 58.6%，融合模型 57.6%\n- 讓球 客 0.5：賠率 2.25，莊家隱含 41.4%，融合模型 42.4%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.625, 4.4, 4.7]；sp [-0.5, 1.5882352941176472, 2.25]；tot [3.5, 1.9523809523809523, 1.8]\n莊家 Bet365：ml [1.7, 4.1, 4.5]；tot [2.5, 1.4, 2.88]；sp [-0.75, 1.85, 1.95]\n莊家 Bet&Win：ml [1.71, 4.33, 4.2]\n莊家 BetVictor：ml [1.67, 4.33, 4.2]\n莊家 Betfred：ml [1.67, 4.0, 4.2]\n莊家 Paddy Power：ml [1.62, 4.2, 4.2]\n莊家 Sky Bet：ml [1.6, 4.0, 4.0]\n莊家 Betfair 交易所：ml [1.72, 4.5, 4.5]；tot [2.5, 1.42, 3.05]；sp [-0.75, 1.88, 2.01]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December\nESPN 新聞標題：Soccer's best 2026-27 kits: The most stylish jerseys you probably missed\nESPN 新聞標題：Ricardo Pepi's injury in PSV match a concern for USMNT\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**海倫芬 vs 前進之鷹最新消息：**\n\n* **傷兵及停賽**：海倫芬僅後衛 Maas Willemsen 因病缺陣；前進之鷹有 Pim Saathof、Nick Marsman、Dean James、Melle Meulensteen 等傷缺，雙方均無停賽。\n* **首發名單**：已公佈首發「搵唔到」（開賽前約1小時公佈）。\n* **換教練／輪換**：搵唔到。\n* **近5場成績與狀態**：海倫芬5戰全勝（聯賽豪取7連勝，排第4位狀態大勇）；前進之鷹3勝2負（作客表現差，近4場作客共失12球）。\n* **其他重要新聞**：搵唔到。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
   "ap": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：荷甲　主隊 Heerenveen 對 客隊 Go Ahead Eagles，開賽 UTC 2026-12-12T17:45:00Z\n本地模型預期入球：主 2.51　客 1.14\n- 勝負 主勝 ：賠率 1.625，莊家隱含 58.3%，融合模型 55.8%\n- 勝負 和 ：賠率 4.4，莊家隱含 21.5%，融合模型 22.3%\n- 勝負 客勝 ：賠率 4.7，莊家隱含 20.2%，融合模型 21.8%\n- 大小 大 2.5：賠率 1.4，莊家隱含 67.3%，融合模型 69.3%\n- 大小 小 2.5：賠率 2.88，莊家隱含 32.7%，融合模型 30.7%\n- 讓球 主 -0.5：賠率 1.588，莊家隱含 58.6%，融合模型 57.6%\n- 讓球 客 0.5：賠率 2.25，莊家隱含 41.4%，融合模型 42.4%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.625, 4.4, 4.7]；sp [-0.5, 1.5882352941176472, 2.25]；tot [3.5, 1.9523809523809523, 1.8]\n莊家 Bet365：ml [1.7, 4.1, 4.5]；tot [2.5, 1.4, 2.88]；sp [-0.75, 1.85, 1.95]\n莊家 Bet&Win：ml [1.71, 4.33, 4.2]\n莊家 BetVictor：ml [1.67, 4.33, 4.2]\n莊家 Betfred：ml [1.67, 4.0, 4.2]\n莊家 Paddy Power：ml [1.62, 4.2, 4.2]\n莊家 Sky Bet：ml [1.6, 4.0, 4.0]\n莊家 Betfair 交易所：ml [1.72, 4.5, 4.5]；tot [2.5, 1.42, 3.05]；sp [-0.75, 1.88, 2.01]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December\nESPN 新聞標題：Soccer's best 2026-27 kits: The most stylish jerseys you probably missed\nESPN 新聞標題：Ricardo Pepi's injury in PSV match a concern for USMNT\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**海倫芬 vs 前進之鷹最新消息：**\n\n* **傷兵及停賽**：海倫芬僅後衛 Maas Willemsen 因病缺陣；前進之鷹有 Pim Saathof、Nick Marsman、Dean James、Melle Meulensteen 等傷缺，雙方均無停賽。\n* **首發名單**：已公佈首發「搵唔到」（開賽前約1小時公佈）。\n* **換教練／輪換**：搵唔到。\n* **近5場成績與狀態**：海倫芬5戰全勝（聯賽豪取7連勝，排第4位狀態大勇）；前進之鷹3勝2負（作客表現差，近4場作客共失12球）。\n* **其他重要新聞**：搵唔到。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
-  "arr": 1
+  "arr": 2
+ },
+ "nba|2026-12-12T01:00:00Z|Boston Celtics|San Antonio Spurs": {
+  "summary": "NBA Cup 決賽於印第安納中立場進行，塞爾特人陣容齊整且處於 4 連勝；馬刺雖有 3 連勝，但輪換有多名傷兵，主力 Wembanyama 及 Harper 亦帶傷出戰成疑。莊家開出馬刺微讓 2.5 分，在中立場及傷病隱患下，綠軍受讓具一定抵抗力，惟雙方近況皆佳、盤口分歧極小。",
+  "risk": "Victor Wembanyama 的禁區防守統治力若不受傷勢影響，將直接壓制塞爾特人的禁區得分與籃板保護。",
+  "src": [
+   {
+    "t": "draftkings.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqMj26dwo9SDuz1fw2y_ra2LG-xS5uVLMhSTzfHl7ByUd-gHVWUPsjboxj7IxaTRMIkKndnrS8rCvpieOy410dEveqHmn4WZ3IH61Rj6K7udjbr_bREv5Y0OYUnQ2BYG3vglvH4ul9xJLkZkfFhdSlgAkYcyuVU_DCjMLUbric0xEJ4o-HOO1p0bF5WD8VZeWM-tP0QwIy-GB_yhSoVNJycV1T0NXg7rdtX-dhtYmAD1KH6waRvZY4iEm4xoi3FA=="
+   },
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5f_erhFJCznXhpCY450Ma86rOtJfKLnYkkdb6y-JqTu4p4qCW4XUeuMShGy7tU7Uos1b062uP9HdBFg9IzQxYf9rsuska1kCNtf6S_VA3jsFjJRCi5dFIYfp5r8f8B_UjNVfVtLzd9ByG87wwrHUOY9ytoUEQUMe3gyY7GSyI2b088rvsE5Jr7awE8aRJmmLBP7l3NEkWvKZgnm7BwgsmXrDpI8fiOzeeOBn1r5PkPyTeZvCVsewcSa61"
+   },
+   {
+    "t": "goonersguide.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExtxjJED7f1je8SkoXehybZtYoDmu-QFCRZd3mcU7H49koM84uLPiZgGU1ug4tp7QH68fPtByXFrZbGvcOWJsF1xWl9NTOIurRIexdpNCrlhqvC_-zJm8xRpzvh4Z5ZU9A6TXGLRLQcZagifoQSYkfm3xxOMKC5vespKWaGcBL7z0PuktYZATsSLbPJp5yXd8="
+   },
+   {
+    "t": "bleachernation.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDCHTLEFwyPMVvHE4Ox9LBWjBoWHPwkxwPpSEb5COBrfAp5eo4do74WX7KM8T-zAEhot7x-mnG4MUkt_OMmD7H7NgO9wxocUR-UZeXx5pLvw_4wwG85E7CeVY7yA3my_37lptG0R1KXz5pwq9gERAa3_mpxR38AiFzaI1TSNIzPQ=="
+   }
+  ],
+  "p3": null,
+  "ml": [
+   0.46,
+   0.54
+  ],
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 07:45 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "本場無賠率達 2.5 的冷門，綠軍作為名義主隊賠率約 2.1-2.2，雖有健康優勢但中立場失去主場威力，優勢並不明顯。",
+   "m": "勝負",
+   "o": 2.1,
+   "ev": -0.0593,
+   "ps": 0.448
+  },
+  "ou": {
+   "line": 213.5,
+   "over": 0.495
+  },
+  "nbaone": 1,
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-11 09:11 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "主",
+     "conf": "低",
+     "o": 1.909
+    }
+   ],
+   "p3": null,
+   "ml": [
+    0.465,
+    0.535
+   ],
+   "ou": {
+    "line": 211.5,
+    "over": 0.51
+   }
+  },
+  "first": {
+   "asof": "2026-12-11 09:11 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "主",
+     "conf": "低",
+     "o": 1.909
+    }
+   ],
+   "p3": null,
+   "ml": [
+    0.465,
+    0.535
+   ],
+   "ou": {
+    "line": 211.5,
+    "over": 0.51
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": null,
+    "ml": [
+     0.49,
+     0.51
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.1
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "雖賠率2.1未達2.5冷門門檻，但馬刺多名輪換缺陣，Wembanyama、Harper 帶傷預計上陣，綠軍全員健康且中立場，主勝有輕微值博，只屬低信心。",
+     "m": "勝負",
+     "o": 2.1,
+     "ev": -0.0593,
+     "ps": 0.448
+    },
+    "ou": {
+     "line": 213.5,
+     "over": 0.5
+    },
+    "summary": "賽前資料顯示馬刺有 Keldon Johnson、Kornet、Tobias Harris、Quaintance 缺陣，Wembanyama（膝）與 Harper（腳踝）成疑但預計上陣；塞爾特人則全員健康。消息指比賽在印第安納波利斯中立場舉行，與系統所列「主隊波士頓」有出入，主場優勢應打折扣。市場普遍把馬刺定為約56%熱門，但我考慮馬刺多名輪換缺陣及 Wembanyama、Harper 帶傷，獨立估計綠軍約49%、馬刺約51%，與莊家隱含概率相差約3至5個百分點。大小分213.5缺乏明確方向，讓球盤亦因禁區保護與籃板差距及三分波動而只宜保守。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": null,
+    "ml": [
+     0.48,
+     0.52
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.1
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "塞爾特人是勝負盤較冷一方，但賠率 2.1 未達題目所指的 2.5 門檻；估計勝率只略高於保本率，且傷兵資料矛盾、中立場增加判斷不確定性。",
+     "m": "勝負",
+     "o": 2.1,
+     "ev": -0.0593,
+     "ps": 0.448
+    },
+    "ou": {
+     "line": 213.5,
+     "over": 0.49
+    },
+    "summary": "馬刺的傷兵資料互相矛盾：系統列出 Kornet、Tobias Harris、Keldon Johnson、Quaintance 缺陣，賽前消息則列 Keldon 缺陣、Wembanyama 與 Harper 出戰成疑並預計上陣；因此我把兩人的上陣不確定性納入估算。兩隊分別有四連勝及三連勝，但沒有近五場比分或官方首發可核實；賽事又在中立場舉行，主客場資訊不宜照常解讀。我的勝負估計為塞爾特人 48%、馬刺 52%，與盤口保本率相比，主勝高約 0.4 個百分點，幅度不足以形成明確優勢；總分估計大分 49%，亦未高過兩邊約 52.4% 的保本率。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": null,
+    "ml": [
+     0.47,
+     0.53
+    ],
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "主勝賠率2.1保本要約47.6%，我只估約47%；中立場同馬刺傷兵限制熱門，但文班預計上陣，未見冷門明確被低估。",
+     "m": "勝負",
+     "o": 2.1,
+     "ev": -0.0593,
+     "ps": 0.448
+    },
+    "ou": {
+     "line": 213.5,
+     "over": 0.48
+    },
+    "summary": "呢場係NBA盃決賽，喺印第安納波利斯中立場進行，標示主隊嘅主場優勢要大幅折扣。ESPN列馬刺Kornet、Harris、Johnson、Quaintance缺陣；搜尋補充Johnson缺陣，Wembanyama膝傷同Harper腳踝出戰成疑但預計上陣，兩組資料大致可並存，官方首發則搵唔到，塞爾特人據報全員健康。綠軍4連勝、馬刺3連勝，但近5場比分、禁區、籃板同三分效率都冇可核對數字，讓球同大分不宜進取。我獨立估主勝0.47、客勝0.53，客勝比1.769隱含約56.5%低超過3個百分點，因中立場、輪換缺兵同兩核成疑，但文班預計出戰，馬刺仍只係略優。",
+    "ind": 1
+   },
+   "GLM": {
+    "p3": null,
+    "ml": [
+     0.5,
+     0.5
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.1
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "今場冇 2.5 或以上嘅冷門，主勝 2.1 已係最大冷門；馬刺四人確定缺陣、兩名主力出戰成疑，塞爾特人全員健康，中立場又抵銷咗馬刺嘅名義讓分基礎，2.1 只需約 47.6% 保本，我估約 50%，屬邊際值博。",
+     "m": "勝負",
+     "o": 2.1,
+     "ev": -0.0593,
+     "ps": 0.448
+    },
+    "ou": {
+     "line": 213.5,
+     "over": 0.49
+    },
+    "summary": "馬刺確定缺陣 Kornet、Tobias Harris、Keldon Johnson 同 Jayden Quaintance，Wembanyama（膝）同 Harper（踝）出戰成疑（預計上陣），禁區深度同籃板輪換明顯受損；塞爾特人則全員健康兼近 4 連勝，馬刺亦近 3 連勝，狀態上冇明顯高下。要指出資料矛盾：名義上塞爾特人係主隊，但此役係 NBA Cup 決賽，喺印第安納波利斯中立場舉行，主場優勢基本唔存在。我估兩隊接近五五波（主勝約 50%），比市場隱含嘅約 46% 高超過 3 個百分點，主因係馬刺傷兵負擔較重、後備戰力折損大。總分 213.5 缺乏今季效率數據支持，加上決賽強度同 Wembanyama 嘅護框，傾向唔掂或小注。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": null,
+    "ml": [
+     0.48,
+     0.52
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.1
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "塞爾特人健康且近期連勝，中立場令主場劣勢不適用；估計勝率只略高於賠率保本率，優勢非常有限。",
+     "m": "勝負",
+     "o": 2.1,
+     "ev": -0.0593,
+     "ps": 0.448
+    },
+    "ou": {
+     "line": 213.5,
+     "over": 0.5
+    },
+    "summary": "塞爾特人近況為四連勝、馬刺三連勝；消息稱塞爾特人全員健康，Wembanyama 預計上陣但仍屬出戰成疑。傷兵資料有落差：ESPN 名單另列 Tobias Harris、Luke Kornet、Jayden Quaintance 缺陣，新聞摘要未提及；首發亦未官方確認。中立場及缺乏近期比分、賽程細節令估值不確定；我估主勝 48%，較 2.1 賠率保本率高約 0.4 個百分點，僅屬微弱價值。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": null,
+    "ml": [
+     0.49,
+     0.51
+    ],
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 2.1
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 1.909
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "綠軍全員健康且於中立場作賽，馬刺多名主力缺陣或帶傷，主勝 2.1 賠率具備下剋上價值。",
+     "m": "勝負",
+     "o": 2.1,
+     "ev": -0.0593,
+     "ps": 0.448
+    },
+    "ou": {
+     "line": 213.5,
+     "over": 0.47
+    },
+    "summary": "此役為季中錦標賽決賽，於印第安納波利斯中立場舉行，雙方均無主場優勢。塞爾特人目前全員健康且處於四連勝，陣容完整度極高；相反馬刺有 K. Johnson 及 L. Kornet 等多名輪換缺陣，核心 Wembanyama 與 D. Harper 亦帶傷上陣。莊家賠率過度傾斜馬刺，預計綠軍實際勝率可達 49%，高於賠率暗示的 45% 約四個百分點。決賽性質通常防守強度較高，加上兩隊皆具備優秀防守資源，有利開出小分。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-12 07:45 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Boston Celtics 對 客隊 San Antonio Spurs，開賽 UTC 2026-12-12T01:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 +3.4 分，總分 214.9\n- 勝負 主勝 ：賠率 2.1，莊家隱含 45.7%，融合模型 44.8%\n- 勝負 客勝 ：賠率 1.769，莊家隱含 54.3%，融合模型 55.2%\n- 讓球 主 2.5：賠率 1.862，莊家隱含 51.2%，融合模型 55.1%\n- 讓球 客 -2.5：賠率 1.952，莊家隱含 48.8%，融合模型 44.9%\n- 大小 大 213.5：賠率 1.909，莊家隱含 50.0%，融合模型 49.5%\n- 大小 小 213.5：賠率 1.909，莊家隱含 50.0%，融合模型 50.5%\nESPN 傷兵 San Antonio Spurs：Luke Kornet(Out)、Tobias Harris(Out)、Keldon Johnson(Out)、Jayden Quaintance(Out)\n本地缺陣調整：模型讓分因傷病變動 +1.9 分（以主隊計）\n- San Antonio Spurs 輪換球員 V. Wembanyama：價值 30.5，缺陣權重 0.3\n- San Antonio Spurs 輪換球員 K. Johnson：價值 6.4，缺陣權重 1.0\n- San Antonio Spurs 輪換球員 L. Kornet：價值 4.9，缺陣權重 1.0\n- San Antonio Spurs 輪換球員 D. Harper：價值 14.7，缺陣權重 0.3\n本系統過往實盤（模型推介）：勝負 實盤 10 注、回報 +5.3%；讓球 實盤 11 注、回報 -65.3%\n過往賽後檢討教訓（請參考，避免重犯）：下次要多加留意兩隊禁區保護同籃板能力嘅差距。 / 下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 Draft Kings：ml [2.1, 1.7692307692307692]；sp [2.5, 1.8620689655172413, 1.9523809523809523]；tot [213.5, 1.9090909090909092, 1.9090909090909092]\n莊家 Unibet (SE)：ml [2.2, 1.7]；sp [2.5, 1.91, 1.89]\n莊家 PMU (FR)：ml [2.1, 1.61]；tot [212.5, 1.75, 1.68]\n莊家 LeoVegas (SE)：ml [2.18, 1.67]；sp [2.5, 1.89, 1.88]\n莊家 Unibet (NL)：ml [2.2, 1.7]；sp [2.5, 1.91, 1.89]；tot [212.5, 1.93, 1.87]\n莊家 1xBet：ml [2.17, 1.74]；sp [2.5, 1.88, 1.98]；tot [211.5, 1.91, 1.95]\n莊家 William Hill：ml [2.15, 1.7]；sp [2.5, 1.91, 1.91]；tot [212.5, 1.95, 1.8]\n莊家 888sport：ml [2.15, 1.7]；sp [2.5, 1.91, 1.91]；tot [212.5, 1.95, 1.8]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":213.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**Boston Celtics vs San Antonio Spurs（2026-12-12 NBA Cup 決賽）賽前消息：**\n\n* **傷兵與停賽**：馬刺隊 Keldon Johnson 缺陣；Victor Wembanyama（膝傷）及 Dylan Harper（腳踝）出戰成疑，但預計皆會上場。塞爾特人全員健康無傷兵。雙方停賽：搵唔到。\n* **已公佈/預計首發**：官方首發搵唔到；塞爾特人預計由 Jayson Tatum、Paul George、Derrick White 領銜；馬刺由 Wembanyama、De'Aaron Fox、Stephon Castle 擔綱。\n* **換教練/輪換**：搵唔到。\n* **近 5 場成績與狀態**：近 5 場具體比分搵唔到。馬刺近期 3 連勝（四強勝灰熊）；綠軍近期 4 連勝（四強勝老鷹）。\n* **其他新聞**：此役為 NBA Cup 冠軍戰，於印第安納波利斯中立場舉行。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Boston Celtics 對 客隊 San Antonio Spurs，開賽 UTC 2026-12-12T01:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 +3.4 分，總分 214.9\n- 勝負 主勝 ：賠率 2.1，莊家隱含 45.7%，融合模型 44.8%\n- 勝負 客勝 ：賠率 1.769，莊家隱含 54.3%，融合模型 55.2%\n- 讓球 主 2.5：賠率 1.862，莊家隱含 51.2%，融合模型 55.1%\n- 讓球 客 -2.5：賠率 1.952，莊家隱含 48.8%，融合模型 44.9%\n- 大小 大 213.5：賠率 1.909，莊家隱含 50.0%，融合模型 49.5%\n- 大小 小 213.5：賠率 1.909，莊家隱含 50.0%，融合模型 50.5%\nESPN 傷兵 San Antonio Spurs：Luke Kornet(Out)、Tobias Harris(Out)、Keldon Johnson(Out)、Jayden Quaintance(Out)\n本地缺陣調整：模型讓分因傷病變動 +1.9 分（以主隊計）\n- San Antonio Spurs 輪換球員 V. Wembanyama：價值 30.5，缺陣權重 0.3\n- San Antonio Spurs 輪換球員 K. Johnson：價值 6.4，缺陣權重 1.0\n- San Antonio Spurs 輪換球員 L. Kornet：價值 4.9，缺陣權重 1.0\n- San Antonio Spurs 輪換球員 D. Harper：價值 14.7，缺陣權重 0.3\n本系統過往實盤（模型推介）：勝負 實盤 10 注、回報 +5.3%；讓球 實盤 11 注、回報 -65.3%\n過往賽後檢討教訓（請參考，避免重犯）：下次要多加留意兩隊禁區保護同籃板能力嘅差距。 / 下次留意讓球盤嘅勝負好睇三分命中率，手風異常時要更保守啲。 / 下次讓球盤要睇埋主隊整體投射效率同客隊三分優勢，唔好只靠主場受讓。\n莊家 Draft Kings：ml [2.1, 1.7692307692307692]；sp [2.5, 1.8620689655172413, 1.9523809523809523]；tot [213.5, 1.9090909090909092, 1.9090909090909092]\n莊家 Unibet (SE)：ml [2.2, 1.7]；sp [2.5, 1.91, 1.89]\n莊家 PMU (FR)：ml [2.1, 1.61]；tot [212.5, 1.75, 1.68]\n莊家 LeoVegas (SE)：ml [2.18, 1.67]；sp [2.5, 1.89, 1.88]\n莊家 Unibet (NL)：ml [2.2, 1.7]；sp [2.5, 1.91, 1.89]；tot [212.5, 1.93, 1.87]\n莊家 1xBet：ml [2.17, 1.74]；sp [2.5, 1.88, 1.98]；tot [211.5, 1.91, 1.95]\n莊家 William Hill：ml [2.15, 1.7]；sp [2.5, 1.91, 1.91]；tot [212.5, 1.95, 1.8]\n莊家 888sport：ml [2.15, 1.7]；sp [2.5, 1.91, 1.91]；tot [212.5, 1.95, 1.8]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":213.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**Boston Celtics vs San Antonio Spurs（2026-12-12 NBA Cup 決賽）賽前消息：**\n\n* **傷兵與停賽**：馬刺隊 Keldon Johnson 缺陣；Victor Wembanyama（膝傷）及 Dylan Harper（腳踝）出戰成疑，但預計皆會上場。塞爾特人全員健康無傷兵。雙方停賽：搵唔到。\n* **已公佈/預計首發**：官方首發搵唔到；塞爾特人預計由 Jayson Tatum、Paul George、Derrick White 領銜；馬刺由 Wembanyama、De'Aaron Fox、Stephon Castle 擔綱。\n* **換教練/輪換**：搵唔到。\n* **近 5 場成績與狀態**：近 5 場具體比分搵唔到。馬刺近期 3 連勝（四強勝灰熊）；綠軍近期 4 連勝（四強勝老鷹）。\n* **其他新聞**：此役為 NBA Cup 冠軍戰，於印第安納波利斯中立場舉行。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。"
  }
 }
