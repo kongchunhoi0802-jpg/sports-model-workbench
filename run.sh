@@ -15,6 +15,7 @@ python ../tools/usage_log.py || echo 'usage log skipped'
 python ../tools/cost_log.py || echo 'cost log skipped'
 python live_bt.py || echo 'live model update failed (kept previous)'
 python live_log.py || echo 'live log skipped'
+python pk_drop.py || echo 'pk drop skipped'
 cp data.json bt_rows.json ../data/
 [ -f reviews.json ] && cp reviews.json ../data/
 [ -f live_model.json ] && cp live_model.json ../data/

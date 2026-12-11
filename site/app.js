@@ -345,7 +345,7 @@ async function renderLog(reload=true){try{renderCost();}catch(e){}
   $('#log-cards').innerHTML=fNote+`
    <div class="card"><div class="k">總盈虧</div><div class="v ${profit>=0?'pos':'neg'}">${profit>=0?'+':''}${profit.toFixed(0)}</div><div class="s">HK$</div></div>
    <div class="card"><div class="k">回報率</div><div class="v ${profit>=0?'pos':'neg'}">${staked?(profit/staked*100).toFixed(1)+'%':'-'}</div><div class="s">已結算注額 ${staked.toFixed(0)}</div></div>
-   <div class="card"><div class="k">命中率</div><div class="v">${settled.length?fmtP(wins/settled.length):'-'}</div><div class="s">${wins} / ${settled.length}</div></div>
+   <div class="card"><div class="k">命中率</div><div class="v">${settled.length?fmtP(wins/settled.length):'-'}</div><div class="s">${wins} / ${settled.length}</div></div>${hitCards(bets)}
    <div class="card"><div class="k">按日命中</div><div class="v">${dDone.length?fmtP(dWin/dDone.length):'-'}</div><div class="s">賺 ${dWin} 日 / 蝕 ${dLose} 日${dDone.length-dWin-dLose?' / 打和 '+(dDone.length-dWin-dLose)+' 日':''}${(()=>{const f=(((DATA||{}).markets||{}).backtest||{}).filters;const q=f&&f.find(x=>x.dn);return q?`<br>回測（足球勝負）：${fmtP(q.dwin/q.dn)}（${q.dn} 日）`:'';})()}</div></div>
    <div class="card"><div class="k">待定</div><div class="v">${pend.length}</div><div class="s">注額 ${pend.reduce((a,b)=>a+b.stake,0).toFixed(0)}</div></div>`;renderMyRev();
   const chron=bets.filter(b=>b.status!=='待定').slice().sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);let cum=0;
@@ -738,6 +738,10 @@ function renderLearn(){const el=$('#bd-learn');if(!el)return;const L=DATA.market
   const P=L.params||{};h+=`<p class="small mut">Dixon-Coles 低比分修正 ρ = ${P.rho}（負數代表 0-0、1-1 比純 Poisson 估計多）；雙變量 Poisson 入球相關係數 ${P.bp_c}。今日精選的「合理比分」已改用 Dixon-Coles。</p>`;
   const R=L.rules;if(R&&R.wf){h+=`<h4>規則自動揀（逐季驗證）</h4><div class="table-wrap"><table class="mini"><thead><tr><th>季度</th><th>用之前季度揀中的規則</th><th>該季注數</th><th>該季回報率</th></tr></thead><tbody>${R.wf.map(r=>`<tr><td>${esc(r.season)}</td><td>${esc(r.rule)}</td><td class="mono">${r.n}</td><td class="mono ${r.roi>0?'pos':'neg'}">${r.roi==null?'—':sgn(r.roi)}</td></tr>`).join('')}</tbody></table></div><p class="small mut">合共 ${R.n} 注，回報率 <b class="${R.roi>0?'pos':'neg'}">${R.roi==null?'—':sgn(R.roi)}</b>。目前歷史表現最好的規則：${esc(R.now||'—')}。${R.roi!=null&&R.roi<0?'自動揀出來的規則去到下一季未能保持盈利，所以暫時只作參考，不會自動用來落注。':''}</p>`;}
   el.innerHTML=h;}
+// 單場 vs 串關命中率（走盤唔計）
+function hitCards(L){const one=b=>b.kind!=='parlay'||(b.legsArr||[]).length===1;const f=(nm,A)=>{const d=A.filter(b=>DONE.has(b.status)&&b.status!=='走盤'),w=d.filter(b=>WINS.has(b.status)).length,st=d.reduce((a,b)=>a+b.stake,0),pr=d.reduce((a,b)=>a+pnl(b),0);
+  return `<div class="card"><div class="k">${nm}命中</div><div class="v">${d.length?fmtP(w/d.length):'-'}</div><div class="s">${w} / ${d.length}${st?`　回報 <span class="${pr>0?'pos':pr<0?'neg':''}">${sgn(pr/st)}</span>`:''}</div></div>`;};
+  return f('單場',L.filter(one))+f('串關',L.filter(b=>!one(b)));}
 async function renderMyBoard(){
   const el=$('#bd-me');if(!BETS.length&&apiOk){await loadBets();}
   const bets=BETS.map(prep).filter(b=>DONE.has(b.status)&&(BD.sport==='all'||(BD.sport==='nba'?b.sport==='NBA':b.sport==='足球')));
@@ -1046,11 +1050,16 @@ function pkAct(e){e.stopPropagation();e.preventDefault();const b=e.currentTarget
   const pick=r.m+' '+recLabel(m,r).replace(zh(m.home),m.home).replace(zh(m.away),m.away);
   if(b.classList.contains('pa-add')){BASKET.push({date:hkDate(hk(m.utc)),sport:m.sport==='nba'?'NBA':'足球',match:m.home+' vs '+m.away,pick,odds:r.o,status:'待定',p:r.ps});b.textContent='已加入（'+BASKET.length+'）';updFab();setTimeout(()=>b.textContent='加入串關',1600);return;}
   $('#b-date').value=hkDate(hk(m.utc));$('#b-sport').value=m.sport==='nba'?'NBA':'足球';$('#b-match').value=m.home+' vs '+m.away;$('#b-pick').value=pick;$('#b-odds').value=r.o;$('#b-stake').value='';$('#b-prob').value=r.ps!=null?(r.ps*100).toFixed(1):'';setTab('log');$('#b-stake').focus();}
+// 跌出榜：曾經入過今日精選頭 6 名（期望值正數），之後跌出咗
+function pkDropHTML(){const L=((DATA&&DATA.pk_drop)||[]).filter(x=>+new Date(x.utc)>Date.now()&&(PK.sp==='all'||PK.sp===x.sp));if(!L.length)return '';
+  const ev=v=>v==null?'—':`<i class="${v>0?'pos':'neg'}">${v>0?'+':''}${(v*100).toFixed(1)}%</i>`;
+  return `<details class="pk-safe fold pk-drop"><summary><h3>跌出榜（之前有推介）　${L.length} 場</h3></summary><p class="small mut">呢啲場次早前入過今日精選，之後因為賠率或者勝率變咗而跌出。唔代表唔睇好，只係而家個價冇咁抵。早前已經用較高賠率買咗係好事；未買就唔好追低價。</p>${L.map(x=>{const m={sport:x.sp,home:x.home,away:x.away},r={m:x.m,s:x.s,line:x.line};const t=hk(x.utc);
+    return `<div class="ps-row"><div><b>${esc(zh(x.home))} vs ${esc(zh(x.away))}</b><span>${hkDay(t)} ${hkTime(t)}　${x.sp==='nba'?'NBA':esc(x.lg||'')}</span></div><div class="ps-bet"><b>${esc(recLabel(m,r))}</b><span>之前：賠率 ${x.o0.toFixed(2)}　勝率 ${fmtP(x.ps0)}　EV ${ev(x.ev0)}</span><span>而家：賠率 ${x.o!=null?x.o.toFixed(2):'—'}　勝率 ${x.ps!=null?fmtP(x.ps):'—'}　EV ${ev(x.ev)}</span>${x.why&&x.why.length?`<span class="mut">原因：${esc(x.why.join('；'))}</span>`:''}</div></div>`;}).join('')}</details>`;}
 function pkFold(h){if(!h)return '';const n=(h.match(/class="ps-row"/g)||[]).length;
   h=h.replace('<div class="pk-safe"><h3>','<details class="pk-safe fold"><summary><h3>').replace('</h3>',`${n?'　'+n+' 場':'　冇'}</h3></summary>`);
   const k=h.lastIndexOf('</div>');return h.slice(0,k)+'</details>'+h.slice(k+6);}
 function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];const L=pkBuild();window._PK=L;
-  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`+pkFold(pkDogHTML());$$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));return;}
+  if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、已開賠率的選項。可以把時間範圍調長。</div>`+pkFold(pkDogHTML())+pkDropHTML();$$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));return;}
   const tot=L.reduce((a,x)=>a+x.stake,0),pos=L.filter(x=>x.main.ev>0).length;
   const rank=L.map((x,i)=>`<span>#${i+1} ${x.main.m==='大小'?esc(zh(x.m.home))+' ':''}${esc(pkLab(x.m,x.main))}</span>`).join('<i>›</i>');
   const buy=L.filter(x=>x.stake>0);
@@ -1066,9 +1075,9 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];const 
     <div class="pk-more">撳入睇詳情、AI 意見同記錄 ›</div>
   </article>`;}).join('')}</div>${pkAiSum()}
   
-  ${pkParl(L)}<h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkFold(pkNearHTML(L))}`;
+  <h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkDropHTML()}`;
   $$('#pk-body .pk').forEach(c=>{const f=()=>pkDetail(L[+c.dataset.i],+c.dataset.i);c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))f();});});
-  $$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkParlBind();}
+  $$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));}
 function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
   box.innerHTML=`<div class="pkm"><button type="button" class="pkm-x" aria-label="關閉">×</button>
    ${i==null?'':`<div class="pk-n">第 ${i+1} 場</div>`}<h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
