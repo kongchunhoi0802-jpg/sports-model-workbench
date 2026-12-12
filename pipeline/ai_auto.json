@@ -17141,52 +17141,6 @@
    "over": 0.55
   }
  },
- "football|2026-12-12T15:00:00Z|Huddersfield|Leyton Orient": {
-  "summary": "哈特斯菲雖然高居英甲次席兼各項賽事 3 連勝，但目前陣中多達 7 名球員傷缺（包括 Collins、Whatmough 及 Kane 等），陣容完整度大受打擊。客隊奧連特近況同樣火熱，聯賽豪取 4 連勝且僅有中場 O'Neill 一名傷兵。在哈隊陣容嚴重殘缺下，莊家開出主讓 1.25 至 1.5 球深盤明顯偏高。",
-  "risk": "哈特斯菲主場戰力強大且排名第 2，即便殘陣亦具備憑主場氣勢壓制對手並提早鎖定勝局的能力。",
-  "src": [
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyAvK5aX9-p_G2_B8pf02DymLKxwAWCSP1n_IpZQd1W2hRo-8pOczT0-9S6zsenm0jZenGNhAlGKJzgWVKFIddzh5BIJi5r7BYcQ5_egp6jo8ZNH17YpqNHxwyUmZDEG2klQwazsleZ5qPKBHeWpMAYj9T1AF4B899CHdGKD491-MNksqipr2pOS66G2AXS0MCqVqb30hQ1AaFNJKUaVc_RYs1MPYKHIrWpJ0dHOplNm1DLdDHvNAxq1S4Z3w="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyAvK5aX9-p_G2_B8pf02DymLKxwAWCSP1n_IpZQd1W2hRo-8pOczT0-9S6zsenm0jZenGNhAlGKJzgWVKFIddzh5BIJi5r7BYcQ5_egp6jo8ZNH17YpqNHxwyUmZDEG2klQwazsleZ5qPKBHeWpMAYj9T1AF4B899CHdGKD491-MNksqipr2pOS66G2AXS0MCqVqb30hQ1AaFNJKUaVc_RYs1MPYKHIrWpJ0dHOplNm1DLdDHvNAxq1S4Z3w="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyAvK5aX9-p_G2_B8pf02DymLKxwAWCSP1n_IpZQd1W2hRo-8pOczT0-9S6zsenm0jZenGNhAlGKJzgWVKFIddzh5BIJi5r7BYcQ5_egp6jo8ZNH17YpqNHxwyUmZDEG2klQwazsleZ5qPKBHeWpMAYj9T1AF4B899CHdGKD491-MNksqipr2pOS66G2AXS0MCqVqb30hQ1AaFNJKUaVc_RYs1MPYKHIrWpJ0dHOplNm1DLdDHvNAxq1S4Z3w="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyAvK5aX9-p_G2_B8pf02DymLKxwAWCSP1n_IpZQd1W2hRo-8pOczT0-9S6zsenm0jZenGNhAlGKJzgWVKFIddzh5BIJi5r7BYcQ5_egp6jo8ZNH17YpqNHxwyUmZDEG2klQwazsleZ5qPKBHeWpMAYj9T1AF4B899CHdGKD491-MNksqipr2pOS66G2AXS0MCqVqb30hQ1AaFNJKUaVc_RYs1MPYKHIrWpJ0dHOplNm1DLdDHvNAxq1S4Z3w="
-   }
-  ],
-  "p3": [
-   0.63,
-   0.22,
-   0.15
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-12 11:04 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "奧連特聯賽 4 連勝狀態極佳，加上主隊傷兵滿營，受讓 +1.5 甚有保障，但獨贏客勝賠率 6.0 始終受制於主隊主場強勢，爆冷全取三分難度偏高。",
-   "m": "勝負",
-   "o": 6.0,
-   "ev": -0.2294,
-   "ps": 0.1284
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.62
-  }
- },
  "football|2026-12-12T15:00:00Z|Luton|Wigan": {
   "summary": "盧頓近期火力強勁並錄得各項賽事 4 勝 1 和升至第 4 位，但前場莫里斯等主力傷缺兼有高亞停賽；韋根近 6 場聯賽不敗且翼衛美利殊近況大勇。盤口主讓深盤且大分偏熱，但雙方傷停及防守考量令大勝或大比分存在變數。",
   "risk": "盧頓前場傷兵較多且中場高亞停賽，若進攻遇阻恐被韋根密集防守悶和。",
@@ -17508,5 +17462,233 @@
    "line": 2.5,
    "over": 0.62
   }
+ },
+ "football|2026-12-12T15:00:00Z|Huddersfield|Leyton Orient": {
+  "summary": "哈特斯菲近 5 場斬獲 4 勝高踞英甲次席，主力 Mumba 停賽期滿復出加強邊路戰力，雖有 Collins 傷缺但陣容相對完整。奧連特缺少中場主力 Ollie O'Neill，作客面對強勢主隊難有優勢。盤口普遍深開至主讓 1.25 至 1.5 球，反映實力差距但大炒難度偏高。",
+  "risk": "哈特斯菲讓球盤口偏深，若前線把握力欠佳，容易出現僅小勝一球而輸盤的情況。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoAR7_DYLt-gfvcpBFTmnHSGqBsmumYT7rMmOXuRep-3WRXmcrJdpS2MQYTIUyvm4yUSKsbNAyQlVsgiF6CXFmxMPhDGXbRbrO6I3tjDKbopvk5k2xUElnQiPp5MsSSZIAdLVHZSEV3DQhIIum1cm1tAMbToftUc28owflY-nQP898srGw2k9P_7pVqklINQ0QEgRJr9HUXw5bfpifmwX4AwBBQWO4iK62hfoOSUrKUcU17-HLFa4byJIUWSA="
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQb69BBqsFBMwC48aUAGIMrffursMbmtB5tkgcxBP8tEO-ODN2rAZWUZCMMcky3KWYu5oB29XiuUEuW3BOKyJzkGvXQ55mzDFKt49elPpKIPyZLQVTVVqvBiptOGQP1GmChhWleugfvx5Fvtv5ZJ3mJ8qrH2CTqVwovQrVu94="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHjHwb42erFtVoW6pW-E7Knn9zlqJUy8Z9a4w0YuOvADvLyZp6ivNJVnk8eriFgX63waXRAv8y_Z0gESqjkHkYz-PRKnt3FKMFcACmMZpDciMhVTZAa_6nQJAgVbQQB87c0tcI0Y7LkRDqc6SJwYf3p-T6gdp1Sr8Pl3IQoK3rUyRz6ZQ="
+   }
+  ],
+  "p3": [
+   0.66,
+   0.21,
+   0.13
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:32 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "哈特斯菲近況銳利兼主場氣勢強，奧連特缺少核心中場，攻守數據與模型均不支持客隊爆冷。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.2294,
+   "ps": 0.1284
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.61
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-12 11:04 HKT",
+   "lean": [],
+   "p3": [
+    0.63,
+    0.22,
+    0.15
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.62
+   }
+  },
+  "first": {
+   "asof": "2026-12-12 11:04 HKT",
+   "lean": [],
+   "p3": [
+    0.63,
+    0.22,
+    0.15
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.62
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.64,
+     0.21,
+     0.15
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "奧連特中場O'Neill缺陣，近況未明，作客聯賽次席哈特斯菲，爆冷理據不足。",
+     "m": "勝負",
+     "o": 6.0,
+     "ev": -0.2294,
+     "ps": 0.1284
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.57
+    },
+    "summary": "哈特斯菲近5場4勝1負兼聯賽次席，主場對有O'Neill缺陣嘅奧連特應該秤先，但主勝賠率隱含約68%，我估64%，略低於莊家，因主隊亦有Collins傷缺。客勝同和局未見明顯值博。大球我估57%，低過盤口隱含約63%，唔會高估兩隊入球。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.66,
+     0.21,
+     0.13
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.3
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "和局估 21%，略低於 4.6 嘅保本門檻 21.7%，即使去到交易所 4.8，未計佣金亦只係貼近保本。客勝估 13%，即使按所列最高價 6.6，仍低於 15.2% 嘅保本門檻。",
+     "m": "勝負",
+     "o": 4.6,
+     "ev": -0.0851,
+     "ps": 0.1989
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "summary": "按題附近兩星期資料，哈特斯菲各項賽事近 5 場 4 勝 1 負、聯賽排第二，主場有優勢；Collins 傷缺，Mumba 停賽期滿復出，奧連特就缺少中場 Ollie O’Neill。兩隊盃賽輪換後預計換回聯賽主力，現有名單仍屬預計首發，未能確認有邊位主力落選。主勝估 66%，較部分莊家 1.44 嘅保本門檻 69.4% 低 3.4 個百分點，因為主隊近 5 場包含盃賽，而奧連特同期戰績欠資料；客勝估 13%，較 6.0 嘅保本門檻 16.7% 低 3.7 個百分點，主隊主場近勢同奧連特中場缺陣令我下調客勝。大 2.5 估 56%，較 1.588 嘅保本門檻 63.0% 低約 7 個百分點，因為主隊勝績本身不足以推斷入球量，兩隊近期射正、埋門效率同今季對賽亦欠可核實數據。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.64,
+     0.21,
+     0.15
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "主隊排名、近況同主場優勢明確，客隊又缺中場；單一Collins傷缺不足以支持6.0客勝有值博，而且客隊近況未能核實。",
+     "m": "勝負",
+     "o": 6.0,
+     "ev": -0.2294,
+     "ps": 0.1284
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    },
+    "summary": "哈特斯菲聯賽暫列次席，各項近五場四勝一負，主場作賽，Mumba停賽期滿復出，但Collins傷缺。奧連特中場Ollie O'Neill傷缺，近五場具體成績未能查證；兩隊無換帥，預計盃賽輪換後遣回聯賽主力。獨立估計主勝64%、和21%、客勝15%，同莊家去水後約64–65%／20–21%／15%相差不足三個百分點，未見足夠理由追短熱或搏客勝。大2.5缺乏射門與射正數據，按過往教訓只估約58%，低過1.59所需的約63%，兩邊大小同讓球都未高過保本線。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.68,
+     0.2,
+     0.12
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "奧連特作客兼缺中場，近況不明；我估客勝約12%，明顯低於賠率保本所需16.7%。",
+     "m": "勝負",
+     "o": 6.0,
+     "ev": -0.2294,
+     "ps": 0.1284
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    },
+    "summary": "哈特斯菲主場狀態極佳（近5場4勝1負）兼聯賽次席，Mumba停賽復歸；奧連特缺中場O'Neill且近況資料欠奉。賠率開主勝1.465反映市場極度看好主隊，我估主勝約68%與賠率隱含機會率（68.3%）幾乎一致。大小球方面，考慮檢討教訓提及要留意埋門效率，加上客隊作客可能保守，我估大2.5約58%，低於賠率保本所需63%。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.66,
+     0.21,
+     0.13
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "哈特斯菲近期勝績同奧連特中場傷缺令客勝估算只得 13%，低過 6.0 所需嘅 16.7%；和局估 21%，亦略低過 4.6 所需嘅 21.7%。",
+     "m": "勝負",
+     "o": 6.0,
+     "ev": -0.2294,
+     "ps": 0.1284
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    },
+    "summary": "按所附摘要，哈特斯菲排聯賽次席、各項賽事近五場四勝一負，兼有主場之利；Mumba 停賽期滿，但 Collins 傷缺，奧連特亦缺中場 O’Neill。兩隊預計盃賽輪換後用返聯賽主力，但未有正式首發；奧連特近況亦未明，主勝粗估 66%，未到 1.465 嘅保本線 68.3%。主隊勝仗多唔等於入球多：欠兩隊近期射正同埋門效率數據，大 2.5 保守估 58%，比 1.588 嘅保本線低約 5 個百分點，但小盤亦未到保本線。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.66,
+     0.21,
+     0.13
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "哈特斯菲近況極佳且主場作戰，奧連特缺乏爆冷數據支持。",
+     "m": "勝負",
+     "o": 6.0,
+     "ev": -0.2294,
+     "ps": 0.1284
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "summary": "哈特斯菲聯賽高居次席，近 5 戰 4 勝狀態大勇，且有主力 Mumba 停賽復出。奧連特有中場 Ollie O'Neill 缺陣，作客面對強敵預計處於被動。莊家開出主讓 1.25 至 1.5 球，反映主隊優勢明顯；考慮到過往教訓，在缺乏客隊具體攻守數據下，對大球選項保持審慎。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-12 11:32 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英甲　主隊 Huddersfield 對 客隊 Leyton Orient，開賽 UTC 2026-12-12T15:00:00Z\n本地模型預期入球：主 1.87　客 1.08\n- 勝負 主勝 ：賠率 1.465，莊家隱含 64.0%，融合模型 67.3%\n- 勝負 和 ：賠率 4.6，莊家隱含 20.4%，融合模型 19.9%\n- 勝負 客勝 ：賠率 6.0，莊家隱含 15.6%，融合模型 12.8%\n- 大小 大 2.5：賠率 1.588，莊家隱含 59.2%，融合模型 64.6%\n- 大小 小 2.5：賠率 2.3，莊家隱含 40.8%，融合模型 35.4%\n- 讓球 主 -1.5：賠率 2.2，莊家隱含 42.2%，融合模型 41.6%\n- 讓球 客 1.5：賠率 1.606，莊家隱含 57.8%，融合模型 58.4%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.4651162790697674, 4.6, 6.0]；sp [-1.5, 2.2, 1.606060606060606]；tot [2.5, 1.5882352941176472, 2.3]\n莊家 Bet365：ml [1.45, 4.33, 6.5]；tot [2.5, 1.53, 2.4]；sp [-1.25, 2.0, 1.85]\n莊家 Bet&Win：ml [1.47, 4.6, 5.75]\n莊家 BetVictor：ml [1.44, 4.4, 6.0]\n莊家 Betfred：ml [1.44, 4.5, 6.0]\n莊家 Paddy Power：ml [1.44, 4.75, 6.0]\n莊家 Sky Bet：ml [1.44, 4.5, 5.75]\n莊家 Betfair 交易所：ml [1.52, 4.8, 6.6]；tot [2.5, 1.53, 2.54]；sp [-1.25, 2.06, 1.86]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：EFL confirms manager challenge system, potential VAR alternative, trial in cup\nESPN 新聞標題：Goalkeeper stretchered off with suspected fractured cheekbone in EFL\nESPN 新聞標題：Sources: VAR alternative? Manager challenges set for EFL Trophy trial\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n【傷停】哈特斯菲有 Collins 傷缺，Mumba 停賽期滿復出；奧連特中場 Ollie O'Neill 因傷缺陣。\n【預計首發】\n・哈特斯菲：Young；Balker、Low、Roughan；Bronkhorst、Ledson、Humphreys、Mumba；Sanches Fernandes、Fletcher、Taylor。\n・奧連特：Baxter；Stevens、Gilchrist、Edmonds-Green、Boniface；El Mizouni、Gilbert；Connolly、Wellens、Dobra；Scarlett。\n【換帥/輪換】無換帥；兩隊盃賽輪換後預計遣回聯賽主力。\n【近況及其他】哈特斯菲各項賽事近 5 場 4 勝 1 負，聯賽居次席；奧連特近 5 場具體成績搵唔到。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英甲　主隊 Huddersfield 對 客隊 Leyton Orient，開賽 UTC 2026-12-12T15:00:00Z\n本地模型預期入球：主 1.87　客 1.08\n- 勝負 主勝 ：賠率 1.465，莊家隱含 64.0%，融合模型 67.3%\n- 勝負 和 ：賠率 4.6，莊家隱含 20.4%，融合模型 19.9%\n- 勝負 客勝 ：賠率 6.0，莊家隱含 15.6%，融合模型 12.8%\n- 大小 大 2.5：賠率 1.588，莊家隱含 59.2%，融合模型 64.6%\n- 大小 小 2.5：賠率 2.3，莊家隱含 40.8%，融合模型 35.4%\n- 讓球 主 -1.5：賠率 2.2，莊家隱含 42.2%，融合模型 41.6%\n- 讓球 客 1.5：賠率 1.606，莊家隱含 57.8%，融合模型 58.4%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.4651162790697674, 4.6, 6.0]；sp [-1.5, 2.2, 1.606060606060606]；tot [2.5, 1.5882352941176472, 2.3]\n莊家 Bet365：ml [1.45, 4.33, 6.5]；tot [2.5, 1.53, 2.4]；sp [-1.25, 2.0, 1.85]\n莊家 Bet&Win：ml [1.47, 4.6, 5.75]\n莊家 BetVictor：ml [1.44, 4.4, 6.0]\n莊家 Betfred：ml [1.44, 4.5, 6.0]\n莊家 Paddy Power：ml [1.44, 4.75, 6.0]\n莊家 Sky Bet：ml [1.44, 4.5, 5.75]\n莊家 Betfair 交易所：ml [1.52, 4.8, 6.6]；tot [2.5, 1.53, 2.54]；sp [-1.25, 2.06, 1.86]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：EFL confirms manager challenge system, potential VAR alternative, trial in cup\nESPN 新聞標題：Goalkeeper stretchered off with suspected fractured cheekbone in EFL\nESPN 新聞標題：Sources: VAR alternative? Manager challenges set for EFL Trophy trial\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n【傷停】哈特斯菲有 Collins 傷缺，Mumba 停賽期滿復出；奧連特中場 Ollie O'Neill 因傷缺陣。\n【預計首發】\n・哈特斯菲：Young；Balker、Low、Roughan；Bronkhorst、Ledson、Humphreys、Mumba；Sanches Fernandes、Fletcher、Taylor。\n・奧連特：Baxter；Stevens、Gilchrist、Edmonds-Green、Boniface；El Mizouni、Gilbert；Connolly、Wellens、Dobra；Scarlett。\n【換帥/輪換】無換帥；兩隊盃賽輪換後預計遣回聯賽主力。\n【近況及其他】哈特斯菲各項賽事近 5 場 4 勝 1 負，聯賽居次席；奧連特近 5 場具體成績搵唔到。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。"
  }
 }
