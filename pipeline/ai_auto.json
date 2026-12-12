@@ -20837,41 +20837,37 @@
   "arr": 2
  },
  "football|2026-12-12T19:45:00Z|Como|Bologna": {
-  "summary": "科莫前線有摩斯堅恩等主力傷缺，球隊近3場各項賽事皆零入球，進攻陷入低潮；但其聯賽主場防守極佳且豪取4連勝兼零封。客隊博洛尼亞近7場聯賽不敗狀態穩定，盤口開出科莫讓半球至半一，考慮到主隊進攻缺員，主勝熱度存在一定折損風險。",
-  "risk": "科莫前線主力摩斯堅恩傷缺導致攻力驟降，若博洛尼亞先作穩守，賽事隨時陷入膠著開出和局或小波。",
+  "summary": "科木雖然聯賽排第5且佔據主場優勢，但球隊跨項近3場未有入球，加上前鋒莫斯堅恩傷缺，進攻端存在隱憂；博洛尼亞近況多場不敗，防守相對穩固。然而莊家依然開出科木讓半球低水及主勝1.57，盤口對主隊支持度偏高，與科木近期啞火狀態存在反差。",
+  "risk": "科木進攻啞火問題若延續，面對擅守的博洛尼亞隨時久攻不下失分。",
   "src": [
    {
-    "t": "oddschecker.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4f_VMfi-qJjlgKAHHCjcHh_xIuQgO4dT2KbXeYq_w-TcdwW8sDCkKFLw8muEf6tSeQTPmyFjfQ1A93hT0vzavpgegXSv_k9Q6lnW-EMaUBZIVZSfwB4wXxUYJ9TJdfTHXvM2wCt1T_2uEDhvmH009-tnf8PN8U-kP0yjxpV8cZZHD7iZvdP_NH4Ii8xgkEKGGV8qLBfXrh8ihviKHKB12pZxKGepHxJZCM6r8IkR8"
+    "t": "goal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEztQtFAAKZ9nF_RKXFUlHvgKSzaXuy4q8H-tMnSn7m-ufvMjdp69KXELCcp2QbdbX81fp0_7xFzKCGnEHyANEMbYj-D_9VmhtK9jnSL5zqHbyYmRSHYPffWmp7RUziUB2CtkVzbBAQegwc93l82qKtAiFl0SWmrxz5DTsRng=="
    },
    {
-    "t": "sportskeeda.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEassBvqkrdGhoXOR29aitUswnVbz5WGs--zJNad3nNbpiPl45g0qN7QADQgJKVogxylG0G4LtvRpsCnv8hyJbn5XJpgA02IcAcNcjMH7kgKRJeS_-_J1Zhq5lWxVUXts_-kY4w9MZ1skFGUZqXPR9x-_76Reu2vXcipuwIqY83PqusSangnSATr5GYbHu8mRRL8WMN7A=="
-   },
-   {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTmtdOqFL0YQ1ARUulHBE_vFZLyhTAO6I6DfjQ9QzjPXLSi_IfEaSR8CfKYbPG7ilFn6MCkEQvVGRyfNCLaRcYo1LJk1S0Qsm29GjpRU2dgAhdALiHjvZYkn2q1LPolb7MZ9Vgb1VAsU9P1FKdUTpDHpvwqQRdqiRRiG_gV2KU"
+    "t": "soccerway.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF97VnqRXi_FlPbVviphCRIivVOcSsztDA8sIlGkpMpoPfQg0zCSkyp6tEuZdvF08qLsiMImTjScvY8bLpauZJBXG3iE2NTiT4zRyzqaDQQsBluEA32ieu-GCfmkW3X-0u9JO7DAuvoJlXZGDqaQ4vdTb7rksiCo9Pn7gbTVY7-DU6tL7BNqJxcTKDQso3kQOkN"
    },
    {
     "t": "oddschecker.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTgrZwyjCTlbkc9VUwTbCFk5ziH2VTpOCBivDrYmE-HlNw5zAoLu89K206bnuilgnejhR8m9I5-fJ0hTHVfPhqFlKsWQ08s_5m0ghWeWpMFKMlvVFULl385KWoqzWZSxDkHMyDA11W1NDwxfYh-qQdGsomH7-2bJAeqc3rKLBHVrJD23JHQCYOw45ApU8dgOKtR4bss1QpV_qDEBxUlcBXlr53lsYSUhjDOqARRGndGVg2vCXmzxR5UT8="
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2pwr5F-wzw2I_vDl8_ixCCkR0sXCJ4SvzTzH_2faYB76vXG3GBlMhxowcVD3hveWzbXgN9fAwWzKKRCMD6UYkuOdd-JZcjDWG8qKSR6JSFiDB6UfvAf252tVHP6_vorOZwxudx3ml4XuR3PPVAs3TgHJEFZuFcXzVfMrwN2ZFrrr52SYpT95Dbm4gtUxZSkRkwZPWzydAsAM6gp87aU_EUxFrW293YyIX12Y8_rr3KFnznhN2P6_1RA=="
    }
   ],
   "p3": [
    0.58,
-   0.26,
-   0.16
+   0.25,
+   0.17
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-13 02:36 HKT",
+  "asof": "2026-12-13 02:51 HKT",
   "lu": false,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "雖然博洛尼亞聯賽7場不敗，但科莫主場聯賽4連勝且防線固若金湯，博洛尼亞客勝機率偏低（約16%），爆冷贏波難度偏高。",
+   "why": "博洛尼亞客勝賠率達5.5，雖然近況多場不敗，但作客面對前列的科木贏波能力不足，且模型預期博洛尼亞入球僅0.79球，獨贏爆冷難度極高。",
    "m": "勝負",
    "o": 5.5,
    "ev": -0.18,
@@ -20879,21 +20875,21 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.52
+   "over": 0.53
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 00:20 HKT",
+   "asof": "2026-12-13 02:36 HKT",
    "lean": [],
    "p3": [
-    0.575,
-    0.255,
-    0.17
+    0.58,
+    0.26,
+    0.16
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.51
+    "over": 0.52
    }
   },
   "first": {
@@ -21122,44 +21118,41 @@
   "arena_asof": "2026-12-13 00:20 HKT"
  },
  "football|2026-12-12T19:45:00Z|Angers|Strasbourg": {
-  "summary": "Angers 聯賽苦吞 5 連敗且合共狂失 15 球，防線全面崩潰；Strasbourg 雖有 Essugo 等多名傷兵缺陣且近況反覆，但面對防守潰爛的弱旅仍具備明顯攻力優勢。盤口由莊家到市場均看好客隊，預期入球達 2.98 球反映賽事傾向多入球。",
-  "risk": "Strasbourg 陣中傷兵達 6 至 7 人，若客場進攻受阻而 Angers 採取極端防守鐵桶陣，或限制總入球。",
+  "summary": "昂熱聯賽慘遭 5 連敗深陷降班區，陣容改打 4-2-3-1 力求穩守；斯特拉斯堡近 9 場輸 7 場且作客 5 戰 4 負，新帥馬圖斯第 4 場領軍但傷兵仍多。雖然斯特拉斯堡牌面稍高，但兩隊近況俱差，客勝近兩倍賠率優勢並不明顯。",
+  "risk": "兩隊近期防線漏洞甚多，若過早失球可能導致比賽演變成對攻混戰，令防守崩盤。",
   "src": [
    {
     "t": "oddschecker.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESms-77PpPB0UAvu8wCXxigMaJnFkBzZI2D_UiTtbalvkUQlvCdJCAH5srR72Cb_Uuy3otUipBy1kJ4KvUk5PvpRfV31aUgUPCT1BD4mnhHm15OWub-j1Her6MbGaQK0FmCf02DduKI9eqjkQ0HsUOif_8ir60p4bBnhPY0YB2AV5VgfrXQvHsyb-0bthuAXNtSCuJQGU3NEqHo61dnUyWOX-BqidbagAOPv2QTbcMi0kJWvI="
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbxUHntMbKQJrwa7MI-pB-aAoA4KT17HnfhaaU8EeLTtpfHitdWZUZ37PbHa8rCAovDeS_adHHo_lIlR-holvy5RqjASw7gv4J5cnkIjx5qc7vvYRwXfcalovTijUCminw3D3u9biRpsQPfwcoyzUjRn54tVV4djZIzbRBcvOByypiQcHx65hCY2azanj3E1rZcWq2pc0raLPXjuASoUHGcNDO-RcWS-wMwIW44YxZihoZcgw="
    },
    {
-    "t": "mylineups.app",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOPCg51ZIYK2PU7zGokXl9T8GkEKMwnQcP5gJyH7LiHBWTkbsiLDpyu7apOiSDPAc6c3jdeaZG46dDRbNtwelipdCfrh_l442qF2aqwLXVfpwqhQ5zVycDJw871KUPLOOvhVaqXYR0Pn3JGDrPhAB7nLJ6GSCTMGzULis1"
+    "t": "topmercato.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG2zwCwrc1T2R6tj3qDg7YbGVPrIGjmfHXDnDIlLw_9D-spgmVNALHFyD2-NVFAir6fvrO6rbiddewJ-TuwiVgIsNdQ41WYfjWrG4c5OIq70AVEtbEzKDmopaCzeMlcjxj3lEzUOGNqDMWmG12zWka3HE-eJodKN4-8WmQOHbFRMUn"
    },
    {
-    "t": "sofascore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS7IWLQv4Mlv7Fyu34uZ5AQf1Af-3yvRA58f1ekVBRDwQhlfG-5lX1tcm7bk-gqu2dPrxpZoZbtf5nZOuZnIl01ok_LfMHcbDazP2j6Y9_KeVOEMvZAvsoSkE7L8kFLq0bz3F0ipCS5PH2XuxYf8TKDKLduCeglx83"
+    "t": "matchendirect.fr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4sxypNcJx-aJ59w4idqHtD7LPdNSGqyEJrxyCVHu28uPRZHWPdR4T2hwkilpzClSHa4vD-xMxwNrrjvHcfWGHAfepQ6iGz1XigYR5AXdHvcG3Adf35lVxhP-gS-_ukgEOZYap2XILfhOfraJ5EcycT8-fv2VhPdVR0RvLmrIAaa3eVeBtygfCDHl334Ic"
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzwT44k8MFKV_mR5QAYKU8wFfGgtcoEtBr6pJy6FdeK_MgtWkw4SMvvH3EBaPE0qrzpdYQbuGxMHWzHfktzUPamqAOCGSOsyxnL3FpB51epbwFbYXZ_UiMVNYnsc7OjYwEkCz0jksSb492Wntwl7kpGw9la9u2xTpzcGFwCV2C14piglS3MfcPnANxLehFYJ4J5m0RXuZ0JrKHodGRuzpPAJ1O5K9bOtQ_dGyN10noHGnJ"
    }
   ],
   "p3": [
-   0.23,
-   0.26,
-   0.51
+   0.24,
+   0.27,
+   0.49
   ],
   "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "大",
-    "conf": "低至中",
-    "o": 1.833
-   }
-  ],
+  "lean": [],
   "auto": true,
-  "asof": "2026-12-13 02:36 HKT",
-  "lu": false,
+  "asof": "2026-12-13 02:52 HKT",
+  "lu": true,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "主勝",
    "view": "不值博",
-   "why": "Angers 近 5 戰全敗兼場均失達 3 球，防守完全失守，即便客隊傷兵較多，亦未見足夠防守支撐點爆冷。",
+   "why": "昂熱聯賽 5 連敗狀態極端低迷，縱使斯特拉斯堡客戰同樣疲弱，昂熱進攻轉化率不足難以支持爆冷跑出。",
    "m": "勝負",
    "o": 3.85,
    "ev": -0.087,
@@ -21167,12 +21160,19 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.56
+   "over": 0.53
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 01:22 HKT",
-   "lean": [],
+   "asof": "2026-12-13 02:36 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "低至中",
+     "o": 1.833
+    }
+   ],
    "p3": [
     0.23,
     0.26,
@@ -21349,41 +21349,41 @@
   "arena_asof": "2026-12-13 01:22 HKT"
  },
  "football|2026-12-12T19:45:00Z|Brest|Troyes": {
-  "summary": "特魯瓦目前面臨嚴重傷兵潮，包括菲臘普諾、利柏特及勒杜阿龍等7人傷缺，整體戰力大受打擊且近5場吞下3敗。主隊比斯特近5場取得4勝狀態出色，雖有後防主力沙當尼缺陣，但進攻核心陣容完整。盤口開出比斯特讓半球低水，大致反映了雙方實力與傷情差距，惟各盤口未見明顯水位溢價優勢。",
-  "risk": "比斯特防線隊長沙當尼傷缺，若防線磨合不足或遭特魯瓦突擊偷襲失球，有爆冷失分風險。",
+  "summary": "比斯特近5場取得4勝狀態出色，雖然防線受傷兵影響需由杜沙特客串中堅，且首發進攻線進行部分輪換，但主力射手阿佐基依然掛帥。特魯瓦近5場吞下4敗且有多名主力傷缺，客場攻防實力偏弱。盤口主勝維持在1.75至1.80區間，反映主隊實力優勢穩定。",
+  "risk": "比斯特中場杜沙特客串中堅，上輪失達4球，防線磨合問題或帶來防守隱患。",
   "src": [
    {
-    "t": "toffeeweb.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-dchI2hWYc2oTIFV1B4ZG89HwXZAv9qauqtd3WVv6OPIpfo5gVTCvs1IzPFGt6yCGbS-jDVYb_nvOexSSHEdxQAWwKc9xe29ZPORtacgyO75EsJMtb3kghQyRpp-aMw7HJVd6lV-cH5O6BmJRQV9K-E7ZC2TwdWKVFPU-raI4F_AHCDxpQA=="
+    "t": "oddschecker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbVIye3eFMa3S4kSE5K4pCSqsVpkNmIc6agj6sHcUHvzhNu-qEYwilCgnK9Eoc5EyB1QoDDk1HGi9Dxhr6rlb8x_jk1mc_hU-bpO--25g_fDefV8GVRjc8uRRiJK6di07UjDy9WcgAFLlotjBmyY4GD5Dp5pRETOp4Iw23JPK3avcQ6PmeRztiwdQIQ-wpg1m2G0F6zrtNF5E9BZDk2Ah7Qqzw8Ol6GIdZHIE90UAx"
    },
    {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT-kD2H1S0i1J-gq-rg-9s4F1kJ2aS4TfMnKfzZSaXMd07W-SW8m71LI0iY95GNFOhGBMzJncFEOLF97NVPOnyOVdk6MDP2XtriXmG_GWyetvn-Cv55ckXLpazUgDXtarNCbB1hzyESrFqdCpHEkz0P8fmuK1N4mpXHBmo1CsaOOEF6PgyOtYH_tifEeejaGGAUBcGt3-tkKKS6x9cCKOnsrY="
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJzD_E_3RGCZy4doUtz8TrtcX5yS_e0kzM1Qyy2_rm5WfHevphkUFhJEavH2wDbW36aM_zIullwghld6IZzSqkd6zPMOcp8vHgxAzWhButJPIXo8CiS0f47kIOUoJ_SXhe-v3_Sx6Yw1jDJR1MclD1M7bra8yXiZtjCfVkVI0LH-tModA_-MD6Ua2jhCLo4JS_LBlNCj9P5dyL_V98z55Xyv5kyShrx1awqA=="
    },
    {
-    "t": "squawka.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDEZPAHlxElXJV5rNrYG73zF08fVQZntba_WlRdr-fUzg8ytt8I3GblRmoLwYn6MbYrzfX8goRcEWSLd53AecOCnXKSw4aicNU41N_nG6vJhkSxhMLoypfHTRZch9m3Pia_JCZyNV8UqtatzQlTgeSD0XE-8HrFAdryb4gE4f504oaobdmVT88vfi2BvyH"
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9Y9vg1rhXx16zh5wEaVjpUFFf53-zBE7hDrhZK41cPTpaNI_h8jgFWZNwxHDgnSY2zMUmQs62pTxvwGmykiIX6PsXO_Mc2hV1HdqS88aAMfjNYcQr0ZspTmwWdu9F9p0KToQZcNZGM0msQrxLK6WwMMl5LCJk68eJ-M_JUIGyniRlhA8MEp-jC3qsMqwwVj8k-sxNhYp4ym0="
    },
    {
     "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA7kk0gHHLPrSc-w2DM0J5-yiUqPh8WgMrxzmMVkQz_0WoXt6j8AXbzOsOlY_DtCtnRjIHaMGcmkeDj4yiKpL-ePR4DHAmd-UHxXWxWe3VhKELGV_bqwmiTVErBcavEyN27E-ryMM3JiiR0FnE0yZQVs6Iorhf1WGo0cShoj_b1ZlWV8Ktrt9BG5stntSF0Eulox2Zusoop_vOqvpp"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJOvniU51oZt2U1Xj0b6F2o2aT5nA-QLFV8dcTgkro9Njej6H0M0y3lg8Gm6aggy8n4-g3i7H5W1CVf4SUKq7xqhc27oxoj4UE8Jfe454Eq_g-QPPM5SjdXmY-S7Xv00Dl3UPZrhG1vSvICtJjXkZidatcVbLgTxVIjDNSIS-TG9qq1mQKoMBnpFgta6ffnt5NYDNhBMTzyC5EBYgC"
    }
   ],
   "p3": [
-   0.535,
-   0.255,
-   0.21
+   0.53,
+   0.25,
+   0.22
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-13 02:37 HKT",
-  "lu": false,
+  "asof": "2026-12-13 02:53 HKT",
+  "lu": true,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "特魯瓦傷兵名單多達7至8人，攻守兩端陣容殘缺，近況偏弱且作客難以製造實質攻門威脅。",
+   "why": "特魯瓦近5場輸足4場且前線陣容不整，進攻轉化效率低，難以威脅比斯特主場。",
    "m": "勝負",
    "o": 4.3,
    "ev": -0.0793,
@@ -21391,21 +21391,21 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.54
+   "over": 0.53
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 00:24 HKT",
+   "asof": "2026-12-13 02:37 HKT",
    "lean": [],
    "p3": [
-    0.54,
-    0.26,
-    0.2
+    0.535,
+    0.255,
+    0.21
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.53
+    "over": 0.54
    }
   },
   "first": {
@@ -21613,53 +21613,60 @@
   "arena_asof": "2026-12-13 00:24 HKT"
  },
  "football|2026-12-12T19:45:00Z|Beveren|Cercle Brugge": {
-  "summary": "比華倫近期主場表現回勇，曾擊敗根特及於盃賽勇挫布魯日；布魯日舒高近5場雖取4勝，但剛仗吞下瓦雷根3蛋走勢受挫。雙方均缺乏具體傷停名單，主流歐賠普遍將主勝壓低至2.25-2.40水平，較DraftKings的2.60顯得對主隊更有保留。",
-  "risk": "雙方具體傷兵名單及正選完全未明，且比華倫飄忽防線或會受制於舒高前鋒的突擊反撲。",
+  "summary": "比華倫近期狀態回穩，主場優勢配合慈善活動激勵，對比色格拉布魯日上輪連勝斷纜，模型數據顯示主隊獲勝機率被市場低估。",
+  "risk": "兩隊均預計採用 4-2-3-1 陣式，若中場過分爭奪可能導致進攻轉化率低，大小球走勢存在不確定性。",
   "src": [
    {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN9Fa0JUVpM4eAU9KYDFcCWdimpAU43cyWbHiEl9-E-WUqU9L0kaAt7Mqygba8-uwyWT6UOhW-scGgX2ByMq2dtdyXiGligpIcP9CDYvhnaa0dpDM1nS5_VK69m-TDUDq2w-ZtglyAss6mCyxaaQwhuxEl3ZdoNz47affTw7I6fp4xZQHTalMr7f19wHmQx06CKDVYbgADvcU-xb0chRlAhunmiX8ubtLX"
+   },
+   {
     "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA26o0GTJIZoRAvHA7dLdyvhwUV1nSv3xPX_20I7mtf9WbR-KL_4foaitxXtl-H-yZxWyH8x6piF6c7CRhRY8I7e7e6XxbZPWHdbbA6iD7DsnG_IBlP9emxiAe-sYMlJWxpevuxaJfyfpeXyYyHCoj6kO4UVZ6Bg=="
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG816Vm4smdRp7tfb03qB67JsauI8XOHTssbpzL3wDIIqTM3nevp0TeWSIXguM2fwG1n88MfaDoGELy_qPBL90LDDGLb-VyJEiJdUdKY61S0c8jozGCUn95ptLSY1_6KD7aV3Ll4kdcvCVnrmftJVrFLcTbC7Pf"
    },
    {
-    "t": "betimate.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYDSHKw6T6ZIkrVPZymvQ6T2qjSphcwYpDof90z6PKmIQwnBi4OLXQQ1fW0Hty7fH6qUHJSa4eyv1Sk5ddoxLFyZquy3j4fYTB1fHfM0jGMLu7cXutGfApPAoI9cNfAymNKAxgMkfyVDB1-isXqITprLziNWv9dgSUQMlO6GkOEFE9fNkOkM-I8GUhbZxovxPyvp4S6_1v6XW85MCneFQ6w1L92xY="
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDSUfTNICrxn3_00FdbO-_ShE5ha-AaJzkIG61eYmvK08uVwepQbukuKvKlz_EFsyOxofIkOJmdGZ-iM8Ec2uWfouOe_FQPwPgxEbFaGVUlvtypl-6EpCmfN2_cNKF8U6xuox42D2cFxIXxGNta0272PCMlMAaJ7eD"
    },
    {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt43n8pR752idsuQTZGk-AEHP5FcTMWhf8kjWIo_FuHBlu1dwLmZt25gjc6TPQoDSem61FKxJu0zl-par5x1SzhfvF0_jNJ0xhY8pInLy-v9vVO6rUaeLvOWenn8nzUku6EAk5Thv01VJ9SfhsBfn1CzDmUf2SSIWn7q1ZzkFugHIWvUDhKkEduFrNKPOrcurStcWrFMOH2J6-iPBLM8E6tho9FSBAroOaF9bfZMtmDwYTnjmrklYlYg=="
-   },
-   {
-    "t": "dongqiudi.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2SC0YnP8VsJyV5RCUKDP7PxLjqhnTRa8QOpAZiCPApQZyebIXAwIupfn3PK_Tn32W8sw3i-j2EQwzjc4HVmgURYxpI6UC2Jve4VwdhnQg5HjcOJGoQqKlwxrprQ=="
+    "t": "betmines.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXk2f5oH94EE_ldQ7vNhF73i3Yyl-1GU7pqU4Gio3cP_3aNlsw3sLm_qgZFXWdA8XdsImKqbHQTxqJImE5ahviJL7_5OCbPGOipb2ttH_u0b3b5pQnB8O9TIEJXTz_zsLLzc7PXx0l2M-hNzJVf5C3VS61NtQHg544cPWmQzpC"
    }
   ],
   "p3": [
-   0.39,
+   0.4,
    0.28,
-   0.33
+   0.32
   ],
   "ml": null,
-  "lean": [],
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低",
+    "o": 2.6
+   }
+  ],
   "auto": true,
-  "asof": "2026-12-13 02:37 HKT",
+  "asof": "2026-12-13 02:53 HKT",
   "lu": false,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "布魯日舒高上仗淨吞3蛋顯露防守不穩，且主流盤口普遍對作客取勝持審慎態度，勝率支撐不足。",
+   "s": "主勝",
+   "view": "值博",
+   "why": "賠率與模型存在分歧，主隊近期狀態提升，而客隊剛經歷敗仗，防線亦有傷兵隱憂。",
    "m": "勝負",
    "o": 2.6,
-   "ev": -0.1772,
-   "ps": 0.3165
+   "ev": 0.0492,
+   "ps": 0.4035
   },
   "ou": {
    "line": 2.5,
    "over": 0.56
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 00:28 HKT",
+   "asof": "2026-12-13 02:37 HKT",
    "lean": [],
    "p3": [
     0.39,
@@ -21669,7 +21676,7 @@
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.55
+    "over": 0.56
    }
   },
   "first": {
@@ -21870,24 +21877,24 @@
   "arena_asof": "2026-12-13 00:28 HKT"
  },
  "football|2026-12-12T19:45:00Z|Waregem|Standard": {
-  "summary": "標準列治近期狀態不俗，錄得4場不敗且上輪以3:1擊敗強敵布魯日，客戰攻力有保證；華雷根近5戰僅得1勝且進攻把握力平平。客隊雖有Fossey等後防傷缺，但整體火力與預期入球（1.56）均佔優，客勝開出2.75賠率下具備合理支持度。",
-  "risk": "標準列治後防有主力Fossey等人傷缺，作客防線或現漏洞導致失球。",
+  "summary": "標準列治近期狀態火熱錄得3連勝，上輪更以3:1擊敗強敵布魯日，且近4次對戰華雷根保持不敗。華雷根近5戰僅得1勝且進攻火力平平，模型預期入球亦由客隊佔優。多數歐洲主流莊家已將客勝壓低至2.45至2.55，DraftKings開出2.85客勝賠率存在明顯分歧與補償價值。",
+  "risk": "華雷根主場具備一定防守韌性，且標準列治作客穩定度向來略有起伏。",
   "src": [
    {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEldfJMPfA3i-S6G3a5sFSu502hJSMDuiaW3zF_KOYr2ro4C-VC8Ci7zqcwYQyVKgepa9HF8UU4Q2MTNl1fSDab6a6tXrFgjWZLABeBCrRSDuJexehKaFNMZOjEmMVjzh8S"
+   },
+   {
+    "t": "soccerway.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0XW2hp2u-uSi-rU_8WSCEaOPGO4QUWSSEYG1wtS9cvuoHzNtgwcVh4ohAQzaJzSxlkOZJK_pcA8lT6rE6rIisa6MWEbUOJWi6-pqYVeUkEE9uajNExJUws4fpAe-F6e9Y6DgXJP_y1fhC-BgASVkWrBT50s2R374="
+   },
+   {
     "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfKHRScNIs2tWGOyZHTbEpfpDwxu6qaHHPhyBDxCWVa_daiy3NPQcbLB2CtAtrvHry6794Cr5F-g46-rnsv9oXMoom-nUZAiii-lU-Z_mX9qByPocrKvOpUSOEDAybIGOOlOs35Ay46GVY6QJ0RFg8JaCxJAkQthKbFXbtUuumolgUnAhgsyKUi8X9ofM0JwcfDPsnu5Apf7M9UIDaRwdqrwFRdyJ-ve4-"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfm_HOlqqPMO3xLM53zODG6vkXOAjNeZbnOIu7JLxZnbBXxnCiAz9kpwrOdGC5GqPZBXWdW-bK19JymTHj7TuENDGK-ZZgOyvumPFMxW4tJpgrax1rNPAvlzRX995MdqVwME7507uCMJ6CpQ07vtiuIINhd-Y52dCDKtHTX8RQYkVlygU4iUUDT7rHS7yLxEnj0ISPSTXjpme-N2EJWjeLHdugVGzl8uto"
    },
    {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9ZmDGz1APid1GHoyZU-3eCrKqZv5BFeQ8_OjpfXusMYIXLbb6-SWARqvEzQ5bhAfygkD1aVRPOF1D-OPenJxoJBgClwrKoviC5bP0hNxS8G-6_WE1JWhvP020b6fWMReF2b0ghD7gipFN9n_m3Yyd62GeV8fa1gCx6Sl8fbA="
-   },
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_DYDnZvoeBNq-AQTwTqN6NeIBFbuEPC102w0zmgvCcKB93RQxyKF5zZiytrVSdTsyjAREy3RMKlT-vbLUU88r5RljHvQMLLVuRclJ9BhOSQZ4nimjqc_NPtw3buNhPrRICaRt2gaNo4A6mLWIC--B3unRpC8siWU5PhSTBEn2sF4="
-   },
-   {
-    "t": "besoccer.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2nyQDhpzda0947z7uzPBp8Ty7XyEyucegIlFZlXqlIWgfTnh5SvELJYOvb8ZHsldIDfG7FSZxAfXmpgWMyWDZLmfjX7aIjbqkl4l5G59MWqcKOX-d6Y58tJ_5HQDKNH6L4w=="
+    "t": "betmines.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDC999PFnKRquFzqWjhydp9Ytj6WhmPLYraloWdG5DcwnQTebHp6WD_awMwXk1Yqqr9Z9Lqs5mhCwtc8b21bTPu7IfC-4kyNXNKg55gq1n71EFTtuBeZHzobwiQ82v2fkmydsynXNcctN0w-xNr3s26PuOChYqtepjNQJ_lhTKpIYbEjU="
    }
   ],
   "p3": [
@@ -21898,42 +21905,49 @@
   "ml": null,
   "lean": [
    {
-    "m": "大小",
-    "s": "大",
+    "m": "勝負",
+    "s": "客勝",
     "conf": "低",
-    "o": 1.87
+    "o": 2.85
    }
   ],
   "auto": true,
-  "asof": "2026-12-13 02:38 HKT",
+  "asof": "2026-12-13 02:54 HKT",
   "lu": false,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "值博",
-   "why": "標準列治近4戰保持不敗且上仗擊倒布魯日展現出色攻力，對比近況疲弱的華雷根，客勝賠率高達2.75相當值博。",
+   "why": "客隊剛斬布魯日錄得3連勝兼近4次交鋒不敗，各大主流莊家客勝均低至2.45-2.55，DraftKings開出2.85明顯被低估。",
    "m": "勝負",
-   "o": 2.75,
-   "ev": -0.0428,
+   "o": 2.85,
+   "ev": -0.008,
    "ps": 0.3481
   },
   "ou": {
    "line": 2.5,
    "over": 0.55
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 00:42 HKT",
-   "lean": [],
+   "asof": "2026-12-13 02:38 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "低",
+     "o": 1.87
+    }
+   ],
    "p3": [
-    0.36,
-    0.29,
-    0.35
+    0.35,
+    0.28,
+    0.37
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.52
+    "over": 0.55
    }
   },
   "first": {
