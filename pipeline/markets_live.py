@@ -241,7 +241,8 @@ recN=[]
 for f in nfx:
     fv=nb.feat(f['home'],f['away'],pd.Timestamp(f['date']),NBS);tv=ts.feat(f['home'],f['away'],NBS)
     mh_,m3h,dh=nba_avail.upcoming(AVS,f['home'],injraw.get(f['home'],[]));ma_,m3a,da=nba_avail.upcoming(AVS,f['away'],injraw.get(f['away'],[]))
-    g=np.array([fv+tv+[mh_-ma_,m3h-m3a]]);g0=np.array([fv+tv+[0.,0.]])
+    efv=EFS.feat(f['home'],f['away'],nba_eff.season_of(pd.Timestamp(f['date'])))
+    g=np.array([fv+tv+[mh_-ma_,m3h-m3a]+efv]);g0=np.array([fv+tv+[0.,0.]+efv])
     adj=float((fA.predict(g)[0]+fB.predict(g)[0])/2-(fA.predict(g0)[0]+fB.predict(g0)[0])/2)
     mM=float((fA.predict(g)[0]+fB.predict(g)[0])/2);mT=float((fC.predict(g)[0]+fD.predict(g)[0])/2);mR=float(fA.predict(g)[0])
     x=NO.get((f['home'],f['away'],f['date']));o=x['odds'] if x else None;f['utc']=(x and x['date'][:16]+':00Z') or etutc(f['date'],f['time'])

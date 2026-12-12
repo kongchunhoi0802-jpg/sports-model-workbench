@@ -267,6 +267,9 @@ import nba_avail
 AVS,AVX,AVhit=nba_avail.build(NP,etd,NMAP)
 print('NBA 缺陣數據配對',int(AVhit.sum()),'/',len(NP))
 G=np.hstack([G,AVX])  # 加入缺陣球員價值（主減客）及前三主力缺陣數
+import nba_eff
+EFS,EFX,EFhit=nba_eff.build(NP,etd,NMAP);print('NBA 效率節奏配對',int(EFhit.sum()),'/',len(NP))
+G=np.hstack([G,EFX])  # 加入進攻／防守效率同節奏（預期分差、預期總分、預期回合數、雙方淨效率）
 OD={}
 for l in open('nba_odds.jsonl'):
     j=json.loads(l)
