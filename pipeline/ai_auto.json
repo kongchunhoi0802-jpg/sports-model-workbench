@@ -11766,52 +11766,6 @@
    "over": 0.61
   }
  },
- "football|2026-12-12T15:00:00Z|Milton Keynes Dons|Cambridge": {
-  "summary": "MK Dons 雖然各項賽事保持 11 場不敗，但前鋒 Sam Nombe 及 Kane Wilson 缺陣令攻力受限，聯賽更錄得 3 連和。劍橋聯近況不俗取得各項賽事 3 連勝，整體士氣處於高位，主隊讓半球稍見吃力。",
-  "risk": "MK Dons 近期聯賽頻頻握手言和，主勝盤口打出難度增加，提防客隊保不敗甚至偷襲成和。",
-  "src": [
-   {
-    "t": "fa-cupfinals.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0T7GH8hFSf7ZZQ-ix89LSaiAgn6vajMJFi9rrcjEsp2YudReZrbkE7885X5JsMDasHAt02kv9cwf67X_iTnl2rAsyKnYj19XJW7tWu2YLtdBw_dWPDCOke81aYK0j4CdbTKszhmkeOnByyUa5uFjrI-17ApaBsZYsvnK_ox_yDDG_jByI1GVP8Y5JIeu6EuKlkdJALFeuIIGn2g=="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCTCiFrIgf-kXYibifQteX40tyhMe_1ZplhPeIV5I9AQT940SGBcLfov1PtfvMvgBmBxpGyBguTQT_f3Cd-wvbJL58SN6LrZWQgUlAJWh1k9BSqiYG5jMBmnPdpFX-d__kQAkzV6qh7jQOR50Xpj0Rx22h_LdpelyoLx7wNz-9SiQOjylts15RCCF6rcgp1ZzLGJ-ZFs5wu69mT3LWivfsPba7sgbryCfX"
-   },
-   {
-    "t": "livesoccertv.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxKbtNoqDBqxIr28axQc3rWE_6y61k4wMMTDBVIk6hfaGuEFweru_Am-8o8-HYotyeMA1zm0pLyGIMxUJ7ZNLTYh_9YPUW8GzY11CYRb3Y-lBqAqXXh9nrbqUokpHrqShRlGgZY7Zojvoy5j3FNGD7pHjdDDHNJQFkBrkBRIrT55PkpLw="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZUl9bnvltAVTXrT7xAV-VB8KFAMZromkMseVu8E8DjEPCZkg3VGZQn-3sFFiATDVLjw6Tx4nsfl6ZseXM5DTQ2v8akEO7kLdNWQREVzMCkVbOMhOEu2iM8vAzTzObFyKoaN4G0kRZhz_eGnJ8F2IZgvpvqQ2EdeaXu62ym7hMl0MpeoeocKYt_5CxMzlwkqcp2LZQm5l5Pmvos2pRWXW6rwmxCwoJ5_o="
-   }
-  ],
-  "p3": [
-   0.47,
-   0.27,
-   0.26
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-12 11:06 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "劍橋聯 3 連勝近況出色，但 MK Dons 各項賽事已 11 場不敗且主場平局偏多，客勝獨贏值博率被和局分薄。",
-   "m": "勝負",
-   "o": 3.65,
-   "ev": -0.0852,
-   "ps": 0.2506
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.51
-  }
- },
  "football|2026-12-12T15:00:00Z|Oxford|Blackpool": {
   "summary": "牛津聯近況極佳，聯賽錄得 14 場不敗高居第 3，射手 Mark Harris 周中盃賽輪休後預計回歸首發，僅得 Dembele 因傷缺陣。黑池聯賽已 7 場不勝深陷降班區，雖迎來新帥 Travis Binnion 首場聯賽領軍且有中場 Clarkson 受傷，整體戰力與士氣仍處下風。盤口與融合模型均強烈支持主勝，但各項數值已反映雙方差距，未見超額價值。",
   "risk": "黑池由新帥首次帶隊踢英甲，戰術變化與求生鬥志或為比賽帶來不確定性，且牛津聯大勝讓步較深存在小勝走盤風險。",
@@ -12292,52 +12246,6 @@
   "ou": {
    "line": 2.5,
    "over": 0.65
-  }
- },
- "football|2026-12-12T15:30:00Z|Iraklis|Aris": {
-  "summary": "伊拿克里斯上仗作客0:2不敵OFI克里特，艾里斯則在聯賽錄得兩連敗（上仗作客0:2負彭拿典奈高斯），兩隊近期攻力皆偏疲弱。賽前雙方均缺乏具體傷停及首發消息，艾里斯雖然整體實力及融合模型（46.5%）稍佔優勢，但作客近況亦不穩。",
-  "risk": "兩隊均欠缺最新傷兵及首發陣容資訊，且艾里斯近期兩連敗令作客表現存在較大變數。",
-  "src": [
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkLzVtFt0dL08-OrrMYsSd9sm0y8ADjVChwDty50o4da0quKzyBUm1Q6MDPJS02x9-R89tRBQAtfmW67MQ1ofOekNZYTqDn5vGyr52rWZGg_HmBp2IeqnKwWdXHoi0EyKJGLkOELFoh_zL0aV5IdVvNTzGR6XeObIpLJ-74g_9U_ZAzyWLFbDon4Qw5DDYEKwftaR5g11Q2LCNHFG3"
-   },
-   {
-    "t": "dongqiudi.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcw-aRiki92eET_f6M_Df6jV-CRWhDf2T4yPw-FSPxiGUpnGy7wlduwOColIY25OzO05mxU-_bvxC6hABaab8gnL2TP2_icGE9fnHg4GLasWK4HeShs3FHpIod1PWR5nGt"
-   },
-   {
-    "t": "ysscores.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5YUzgpwBxAciQQyOVs8qlcqSOvUvc6K2LTNe5dbINPLfuy--D5w-iv2yRI5EaFox4vZ25jtpQJbdeWwy2QkShportlH3m3xyOGABjFTocY9eNPBTqo9HHD5rxFmNUUf7mheaVtlIIrCbZcRC9G5_c7dvulTezm2M2a556DWmp79dWk1sBr-xdRw=="
-   },
-   {
-    "t": "sofascore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnpC9aloL3qW-s4GgbIfj4RXWOrT1DaC4liLZGzusa6nYtxmJuOIbvDL3YRxM_GGOO7I6eM9Q5O-0yQYVnMg9RdNWZAyJ6ZiDOV5eDs1lRfsXh4Pu5uxR1zVHnA2O4UEcgme0dIZWgXANrjJKsUwo5w81hgwL6QBJQgOWr1_BSl8e_uRo="
-   }
-  ],
-  "p3": [
-   0.25,
-   0.3,
-   0.45
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-12 15:04 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "伊拿克里斯上仗顆粒無收且缺乏進一步陣容利好資訊，面對實力稍高的艾里斯難有足夠爆冷勝率支持。",
-   "m": "勝負",
-   "o": 3.4,
-   "ev": -0.1587,
-   "ps": 0.2474
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.41
   }
  },
  "football|2026-12-12T15:00:00Z|Portsmouth|Birmingham": {
@@ -15589,7 +15497,6 @@
    }
   },
   "arena_asof": "2026-12-12 10:38 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德甲　主隊 Dortmund 對 客隊 Augsburg，開賽 UTC 2026-12-12T14:30:00Z\n本地模型預期入球：主 1.84　客 1.02\n- 勝負 主勝 ：賠率 1.513，莊家隱含 61.3%，融合模型 63.6%\n- 勝負 和 ：賠率 4.6，莊家隱含 20.2%，融合模型 20.0%\n- 勝負 客勝 ：賠率 5.0，莊家隱含 18.6%，融合模型 16.4%\n- 大小 大 2.5：賠率 1.4，莊家隱含 68.2%，融合模型 71.9%\n- 大小 小 2.5：賠率 3.0，莊家隱含 31.8%，融合模型 28.1%\n- 讓球 主 -1.5：賠率 2.25，莊家隱含 41.4%，融合模型 40.6%\n- 讓球 客 1.5：賠率 1.588，莊家隱含 58.6%，融合模型 59.4%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.5128205128205128, 4.6, 5.0]；sp [-1.5, 2.25, 1.5882352941176472]；tot [3.5, 1.8695652173913042, 1.9090909090909092]\n莊家 Bet365：ml [1.53, 4.75, 5.25]；tot [2.5, 1.4, 3.0]；sp [-1.0, 1.85, 2.0]\n莊家 Bet&Win：ml [1.52, 4.75, 5.25]\n莊家 BetVictor：ml [1.5, 4.33, 4.8]\n莊家 Betfred：ml [1.53, 5.0, 5.0]\n莊家 Paddy Power：ml [1.53, 4.75, 5.0]\n莊家 Sky Bet：ml [1.53, 4.6, 5.0]\n莊家 Betfair 交易所：ml [1.59, 5.0, 5.6]；tot [2.5, 1.42, 3.25]；sp [-1.0, 1.92, 2.04]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense\nESPN 新聞標題：Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?\nESPN 新聞標題：Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n* **傷兵與停賽**：多蒙特門將高比爾（Gregor Kobel）膝傷年內缺陣，安頓（Waldemar Anton）、施雲遜等傷缺；奧格斯堡僅中堅麥森馬（Chrislain Matsima）成疑。雙方停賽：搵唔到。\n* **預計首發與輪換**：換教練：搵唔到。多蒙特預計排 3-5-2，由米亞（Alexander Meyer）頂替把關，前線或輪換法比奧施華（Fabio Silva）正選；奧格斯堡預計排 3-4-2-1。\n* **近況**：多蒙特周中歐聯 2:1 絕殺國米，暫列德甲榜首；奧格斯堡各項賽事 4 連勝（聯賽 3 連勝兼盃賽晉級八強）。近 5 場完整賽果：搵唔到。\n* **其他新聞**：此仗為多蒙特 2026 年最後一場主場比賽。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
   "arr": 1
  },
  "football|2026-12-12T14:00:00Z|Juve Stabia|Padova": {
@@ -16147,7 +16054,6 @@
    }
   },
   "arena_asof": "2026-12-12 10:34 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德甲　主隊 Stuttgart 對 客隊 Union Berlin，開賽 UTC 2026-12-12T14:30:00Z\n本地模型預期入球：主 2.42　客 0.94\n- 勝負 主勝 ：賠率 1.392，莊家隱含 66.2%，融合模型 70.3%\n- 勝負 和 ：賠率 5.0，莊家隱含 18.4%，融合模型 17.2%\n- 勝負 客勝 ：賠率 6.0，莊家隱含 15.4%，融合模型 12.5%\n- 大小 大 2.5：賠率 1.36，莊家隱含 70.2%，融合模型 71.4%\n- 大小 小 2.5：賠率 3.2，莊家隱含 29.8%，融合模型 28.6%\n- 讓球 主 -1.5：賠率 2.0，莊家隱含 46.2%，融合模型 44.8%\n- 讓球 客 1.5：賠率 1.714，莊家隱含 53.8%，融合模型 55.2%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.392156862745098, 5.0, 6.0]；sp [-1.5, 2.0, 1.7142857142857144]；tot [3.5, 1.9523809523809523, 1.8333333333333335]\n莊家 Bet365：ml [1.4, 5.25, 7.0]；tot [2.5, 1.36, 3.2]；sp [-1.25, 1.78, 2.03]\n莊家 Bet&Win：ml [1.39, 5.5, 6.5]\n莊家 BetVictor：ml [1.36, 4.8, 6.5]\n莊家 Betfred：ml [1.4, 5.0, 7.0]\n莊家 Paddy Power：ml [1.36, 5.0, 6.5]\n莊家 Sky Bet：ml [1.36, 5.0, 6.5]\n莊家 Betfair 交易所：ml [1.45, 5.5, 7.6]；tot [2.5, 1.41, 3.3]；sp [-1.25, 1.87, 2.08]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense\nESPN 新聞標題：Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?\nESPN 新聞標題：Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：史特加有亨迪克斯、查波特、斯帕爾特等傷缺，米圖斯達特傷癒復出；柏林聯有基迪拉、烏杜卡希、索基傷缺，尤拉諾維奇病缺。停賽：搵唔到。\n**預計首發**：\n- 史特加 (3-4-2-1)：塞門；耶爾奇、查基茲、米圖斯達特；利維寧、普美爾、斯蒂勒、富希希；漢努斯、翁達夫；佩伊奇諾維奇。\n- 柏林聯 (3-5-2)：隆諾；雲丹保殊、古亞菲特、羅夫；哈巴拿、艾比舒亞、沙化、高恩；鄭優營；布克、伊歷。\n\n**換教練或輪換**：柏林聯換帥處新體系初期；具體輪換：搵唔到。\n**近5場成績及狀態**：史特加 1 勝 1 和 3 負（各項賽事 2 連敗）；柏林聯 5 連敗，深陷降班區。\n**其他重要新聞**：搵唔到。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
   "arr": 1
  },
  "football|2026-12-12T15:00:00Z|Sheffield United|Burnley": {
@@ -16709,8 +16615,574 @@
    }
   },
   "arena_asof": "2026-12-12 10:31 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德甲　主隊 FC Koln 對 客隊 RB Leipzig，開賽 UTC 2026-12-12T14:30:00Z\n本地模型預期入球：主 1.31　客 1.93\n- 勝負 主勝 ：賠率 3.55，莊家隱含 26.2%，融合模型 25.3%\n- 勝負 和 ：賠率 4.0，莊家隱含 23.2%，融合模型 23.2%\n- 勝負 客勝 ：賠率 1.833，莊家隱含 50.6%，融合模型 51.4%\n- 大小 大 2.5：賠率 1.4，莊家隱含 68.2%，融合模型 70.8%\n- 大小 小 2.5：賠率 3.0，莊家隱含 31.8%，融合模型 29.2%\n- 讓球 主 0.5：賠率 1.909，莊家隱含 48.1%，融合模型 47.0%\n- 讓球 客 -0.5：賠率 1.769，莊家隱含 51.9%，融合模型 53.0%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [3.55, 4.0, 1.8333333333333335]；sp [0.5, 1.9090909090909092, 1.7692307692307692]；tot [3.5, 1.9523809523809523, 1.8333333333333335]\n莊家 Bet365：ml [3.75, 4.1, 1.85]；tot [2.5, 1.4, 3.0]；sp [0.5, 1.98, 1.88]\n莊家 Bet&Win：ml [3.6, 4.1, 1.87]\n莊家 BetVictor：ml [3.4, 4.0, 1.8]\n莊家 Betfred：ml [3.6, 4.0, 1.9]\n莊家 Paddy Power：ml [3.6, 4.0, 1.85]\n莊家 Sky Bet：ml [3.6, 4.0, 1.83]\n莊家 Betfair 交易所：ml [3.9, 4.3, 1.94]；tot [2.5, 1.42, 3.25]；sp [0.5, 2.05, 1.94]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense\nESPN 新聞標題：Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?\nESPN 新聞標題：Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**FC 科隆 vs RB 萊比錫賽前消息：**\n\n* **傷兵及停賽**：科隆有史美特（Joel Schmied）、達寧加等多名傷兵，無停賽；萊比錫有盧基巴、艾斯迪夫受傷，古達（Gruda）及仙格尼停賽。\n* **預計首發**：科隆（4-4-2）舒華比、比達等；萊比錫（4-2-3-1）簡古古、紐沙等。\n* **換帥／輪換**：科隆由華格納領軍；萊比錫由迪米捷利斯執教，防線因傷輪換阿杜爾干尼（Abdoul Koné）首次正選。\n* **近 5 場狀態**：科隆聯賽近 5 場僅 1 勝且剛吞兩連敗；萊比錫聯賽 5 場不敗剛告終，但各項賽事作客 6 場不敗。\n* **其他重要新聞**：搵唔到。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
   "arr": 2
+ },
+ "football|2026-12-12T15:00:00Z|Kortrijk|Lommel SK": {
+  "summary": "哥積克目前聯賽敬陪末席排第 18 位，近 6 場主場吞下 5 敗，走勢極度疲弱；隆梅爾位列第 8 表現相對穩定。值得留意數據出現矛盾：本地模型預期入球客隊 1.42 高於主隊 0.96，但盤口及融合勝率卻給予主隊讓步半球，存在分歧。",
+  "risk": "本地預期入球與融合模型勝率出現矛盾分歧，且隆梅爾防線有傷兵，作客不穩定性高。",
+  "src": [
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLz-4-3Bnq7pQSNzyz_22pXBpcspt1REFKIP6csnr_R52Rg9zL_va1m2Bove-GYNhAH6WbZc4FTc6DlfyKf5oAJjERYrYuapTpDbCa3HLjjuqF48XKgi0i96E0JjqJtRfvW2r4LE-YfYrmminV"
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKXtjJ3t-Ch3zYQHi6pEwmrmu4oK3Ttcoq0i3yFlov4O6smBLYPUda6ia_7Q8KdznOliCUyYBLvAk-3Ny3HUrDJC8H-v79pld0rqVVhOfUeMJwevrqDEsRYfl3W-APkyJ-yUCkc57EyegVD1pOYbqvpI_ejCjEy9nGJe6YnPPu2XPSxOYpPesW0VFEW1NYgi7HDtG6vMG3ewJxM1wS8YM="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTxYIJodUbd7PZ4bW-djg0BJMI4x3Ho3OGOJVFYMcTJ_E_94qcO7YSGVKJjawFGwfot609K-0Mc_UhpMPI94kPMSLRobVzR57BDMnV21MnoyeHEwwCkXJHTJ5PL6jzjrPKRDldet_bP7AokyC1Y8kxGU5-BK6i_d2ahT0t68KiiybLsw=="
+   },
+   {
+    "t": "aiscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEllv1-d2rwNFg4JT-ObfJ3ykrF5tF9Vyjks5fWg_HIHh582-R-cN4L0FcyxiKyEz617vWQQC2bN2IHHUNXFEO2AJxfvH-zaL6kWfPRNpE3xTXxEMVBHyHVbeGQjOKOhWeDY0QBCqaWmuleglUdBFyQ1lJKrqzHkcYW8Q=="
+   }
+  ],
+  "p3": [
+   0.42,
+   0.27,
+   0.31
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 08:19 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "主隊近 6 場主場輸 5 場狀態跌入谷底，隆梅爾預期入球 1.42 明顯佔優，客勝達 3.05 倍賠率具不俗冷門防守與博取價值。",
+   "m": "勝負",
+   "o": 3.05,
+   "ev": -0.1366,
+   "ps": 0.2831
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.59
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.41,
+     0.3,
+     0.29
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低至中",
+      "o": 3.75
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "哥積克主場近 6 場輸 5 場，隆梅爾排名較高；和局賠率 3.75 高於我估算嘅 30% 機會，具邊際。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.0187,
+     "ps": 0.2617
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.57
+    },
+    "summary": "哥積克有 Basile Vroninks 傷缺，隆梅爾有 Sam De Grand、Jhon Banguera 傷缺，但雙方預計首發未見其他主力缺陣；哥積克聯賽排 18、近 6 場主場輸 5 場，狀態明顯低迷，隆梅爾排第 8 且近 5 場 2 勝 1 和 2 負。盤口仍以哥積克主勝 2.15 為熱門，但我估算主勝約 41%，低於賠率保本約 46.5%，和局約 30% 高於 3.75 賠率保本約 26.7%，因此偏看和局。大小球方面，市場大 2.5 賠率 1.588 反映約 63% 大分機會，但考慮雙方埋門效率及過往檢討，我只估大分約 57%，未見大分或小分有足夠邊際。整體以和局作低至中信心 lean，避免因主隊名氣而追低賠主勝。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.34,
+     0.27,
+     0.39
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 3.05
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 1.667
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "估計客勝機率高於賠率 3.05 所需的約 32.8%；哥積克近期主場戰績特別差，但欠缺射門及已確認首發資料，故信心有限。",
+     "m": "勝負",
+     "o": 3.05,
+     "ev": -0.1366,
+     "ps": 0.2831
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.57
+    },
+    "summary": "哥積克近 5 場 1 勝 2 和 2 負，且近 6 場主場輸 5 場、排名第 18；隆梅爾近 5 場 2 勝 1 和 2 負、排名第 8，提供嘅消息未見已確認首發，亦未有更多主力或射門數據可核實。哥積克有 Basile Vroninks 傷缺，隆梅爾有 Sam De Grand、Jhon Banguera 傷缺；未有資料顯示換帥或輪換。估計客勝機率 39%，較市場去水後約 31% 高逾 3 個百分點，主要基於主隊近期主場低迷及兩隊近況、排名差距；射門創造力資料不足，大小球不作推介。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.38,
+     0.29,
+     0.33
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "排名同主場近況支持冷門，但部分莊家客勝已短到2.88，去水後同估計差唔多，又欠射門同對賽，未夠確認值博。",
+     "m": "勝負",
+     "o": 3.05,
+     "ev": -0.1366,
+     "ps": 0.2831
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.54
+    },
+    "summary": "哥積克排第18、近6個主場輸5場，近況明顯弱過排第8的隆梅爾，但各莊仍以主勝約2.10–2.15做熱門，同排名同主場成績有落差。傷兵Vroninks、De Grand、Banguera都唔喺預計首發，未見額外主力缺陣或換帥；首發亦冇其他可核對嘅主力名單。我因此把主勝放到約38%，低過交易所去水後約44%超過3個百分點，和局約29%、客勝約33%，主要係主場低迷同排名差距，而唔係抄賠率。入球方面冇射門或創造力數據，大2.5只估約54%，低過盤口約59%，唔再追大球。",
+    "ind": 1
+   },
+   "GLM": {
+    "p3": [
+     0.36,
+     0.27,
+     0.37
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中",
+      "o": 3.05
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.25
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "隆梅爾排第8、近況較佳兼傷兵影響有限，而哥積克包尾且近6個主場輸5場，主勝2.15明顯高估主隊，客勝3.05隱含約33%低過我估嘅37%。",
+     "m": "勝負",
+     "o": 3.05,
+     "ev": -0.1366,
+     "ps": 0.2831
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "哥積克聯賽排第18位包尾，近6個主場輸咗5場，狀態低迷，但市場仍然開出主勝2.15（保本約46.5%），同我獨立估計嘅主勝約36%相差遠超3個百分點，主因係佢哋主場戰績太差，撐唔起熱門身價。隆梅爾排第8、近5場2勝1和2負，傷兵只有De Grand同Banguera，預計正選大致完整，我估客勝約37%，高過3.05所需嘅32.8%，有值博空間。大小方面，市場將大2.5壓到約1.59（隱含約63%），但參考過往教訓，包尾球隊攻力同創造力偏低時唔好對大波過分樂觀，我估大2.5只有約52%，細波反而稍為值博。要指出資料同盤口有明顯矛盾：排名同近況都指向客隊，盤口卻傾向主隊，可能反映市場掌握咗模型睇唔到嘅數據，所以信心只屬低至中。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.38,
+     0.28,
+     0.34
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "隆梅爾排名及狀態較佳，但我估嘅 34% 機率只比賠率保本線 32.8% 高 1 個百分點，加上我過往「低」信心實盤回報 -19%，邊際太窄唔值博",
+     "m": "勝負",
+     "o": 3.05,
+     "ev": -0.1366,
+     "ps": 0.2831
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "summary": "哥積克主場近況極差（6 場主場輸 5 場），排第 18 位陷入護級區，隆梅爾排第 8 位狀態較穩。市場似乎高估主場優勢，哥積克實力及狀態均遜於客軍。過往檢討提醒唔好對進攻力弱嘅對賽過分樂觀開大波，兩隊創造力有限，大波要保守睇。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.32,
+     0.29,
+     0.39
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 3.05
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.25
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "隆梅爾聯賽排名及近期戰績優於哥積克，而哥積克近6場主場輸5場；客勝估計39%，高於3.05賠率所需的32.8%，但資料沒有已確認首發及射門數據，信心有限。",
+     "m": "勝負",
+     "o": 3.05,
+     "ev": -0.1366,
+     "ps": 0.2831
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.54
+    },
+    "summary": "哥積克近6場主場輸5場、聯賽排第18，雖然預計首發未見更多已知主力缺陣，但整體主場及近期狀態明顯較差；隆梅爾排第8，近5場表現稍佳。兩隊傷兵資料只列哥積克Vroninks及隆梅爾De Grand、Banguera，未有換教練或輪換消息，亦未有可核實射門創造力數據，因此對大球保持保守。我的客勝估計39%較賠率保本32.8%高約6.2個百分點，主勝估計32%則較保本46.5%低約14.5個百分點；小2.5估計46%只屬輕微值博。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.36,
+     0.28,
+     0.36
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中",
+      "o": 3.05
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 2.25
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "哥積克聯賽包尾兼主場近6戰5負，讓球或主勝賠率明顯過熱，隆梅爾排第8近況較佳，客勝具備值博率。",
+     "m": "勝負",
+     "o": 3.05,
+     "ev": -0.1366,
+     "ps": 0.2831
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "哥積克目前聯賽排第18位，近6場主場輸掉5場，狀態極度低迷；隆梅爾排第8位，表現相對穩定。本分析將主勝機率大幅下調至36%（低於賠率隱含的46%），因莊家明顯高估了主隊的反彈能力。同時將大分機率下調至52%，因弱隊對碰時實際埋門效率通常偏低，呼應過往避免盲目追大的教訓。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-12 08:19 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：比甲　主隊 Kortrijk 對 客隊 Lommel SK，開賽 UTC 2026-12-12T15:00:00Z\n本地模型預期入球：主 0.96　客 1.42\n- 勝負 主勝 ：賠率 2.15，莊家隱含 43.9%，融合模型 45.5%\n- 勝負 和 ：賠率 3.75，莊家隱含 25.2%，融合模型 26.2%\n- 勝負 客勝 ：賠率 3.05，莊家隱含 30.9%，融合模型 28.3%\n- 大小 大 2.5：賠率 1.588，莊家隱含 58.6%，融合模型 61.9%\n- 大小 小 2.5：賠率 2.25，莊家隱含 41.4%，融合模型 38.1%\n- 讓球 主 -0.5：賠率 2.05，莊家隱含 44.8%，融合模型 45.3%\n- 讓球 客 0.5：賠率 1.667，莊家隱含 55.2%，融合模型 54.7%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [2.15, 3.75, 3.05]；sp [-0.5, 2.05, 1.6666666666666665]；tot [2.5, 1.5882352941176472, 2.25]\n莊家 Bet365：ml [2.15, 3.5, 3.1]；tot [2.5, 1.62, 2.25]；sp [-0.25, 1.85, 1.95]\n莊家 Bet&Win：ml [2.15, 3.7, 3.1]\n莊家 BetVictor：ml [2.1, 3.6, 3.0]\n莊家 Betfred：ml [2.1, 3.5, 3.0]\n莊家 Paddy Power：ml [2.1, 3.5, 2.88]\n莊家 Sky Bet：ml [2.1, 3.4, 2.88]\n莊家 Betfair 交易所：ml [2.18, 3.85, 3.2]；tot [2.5, 1.64, 2.4]；sp [-0.25, 1.91, 1.99]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Transfer rumors, news: Arsenal eye move for Brugge's Tresoldi\nESPN 新聞標題：Transfer rumors, news: Man United eye move for Brugge defender Seys\nESPN 新聞標題：Bafana's Relebohile Mofokeng is bossing Belgium, and proving Hugo Broos very wrong\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**【Kortrijk vs Lommel SK 賽前最新消息】**\n\n* **傷兵及停賽**：哥積克有 Basile Vroninks（傷）；隆梅爾有 Sam De Grand、Jhon Banguera（傷）。\n* **預計首發**：\n  * **哥積克 (3-4-3)**：Alliet；Drouhin、Murray-Campbell、Ndjeungoue；Fofana、Dejaegere、Roche、Anderson；Masui、Koyalipou、Ambrose\n  * **隆梅爾 (4-2-3-1)**：Pieklak；Tolinsson、Eyoma、Wouters、Adewoye；Pelupessy、Schoofs；Nypan、van Duiven、Appuah；Konadu\n* **換教練或輪換**：搵唔到\n* **最近 5 場成績及狀態**：\n  * **哥積克**：1 勝 2 和 2 負（聯賽排第 18 位，近 6 場主場輸 5 場，狀態低迷）\n  * **隆梅爾**：2 勝 1 和 2 負（聯賽排第 8 位）\n* **其他重要新聞**：搵唔到\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。"
+ },
+ "football|2026-12-12T16:15:00Z|Paris SG|Paris FC": {
+  "summary": "巴黎聖日耳門近期在法甲豪取十連勝狀態穩定，但前場受卡華拉捷利亞及杜爾重傷缺陣影響，火力略受牽制；作客的巴黎FC近5場取得3勝防線表現尚可，僅有謝古爾等少數傷兵。盤口開出PSG讓1.5球偏深，面對同市打吡客隊預計全力防守，PSG要淨勝兩球以上具一定阻力。",
+  "risk": "PSG傷兵集中於鋒線主力，若埋門效率欠佳可能出現久攻不下僅小勝甚至被悶和的情況。",
+  "src": [
+   {
+    "t": "tribuna.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0l05r9yEwCqqoGKtIag2k7WeAt0BUWaFTWO8m9EIMKttfAd67icSAtAXlbCWQjE3fXGou57k6pPmmbkfUkQBkIXfyXRWSK394BY5kgUgBa6bLPusrRTgOM3eTJl9Kjl8ZaVIT3Jy6yh_sfraHE6KVkk85Mxul_m0i3FKf_a32SeQq"
+   },
+   {
+    "t": "rotowire.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWmV-3A8csiVfwciIUC62Bn0ejJN4Ak9V5Z-3tqEmcyPBdaHIjL9KzhSJxrJGdjgPk51xjgUYpkRXvi6BkxNtCFQO6jOb4ucZW3Q1qrXcqIC8TLO9Ne_Pr5FQWzR_P08ONDkP5UO2mQndNKWPUrMmcmep7GUhC67kFCRwHoxRKwOTtEO9Gh2MTdxfOBd5Z4Fw="
+   },
+   {
+    "t": "beinsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8BI6o_62ZuxT9Q9GdCouhMAPR5maL1o3f1uRqPGFM7Z0a3RbW6repASApmfnyn2tSj7Hy8U6gX7gm2LQDjm3UTtdhmOTAi4IcW9LVv8OAC7OWa2A4njOuAOPBMCRA_m98o0S-fyNLmLytTvpgrwAytFStvxbvyFI_WEjUQHJaMAl-SHKGrvvSgDbKhhsFf_eIO3tviDl9lvz1yQqNeeFV38rHEmXJR2OwtJj4UNUzmXk0KXw="
+   },
+   {
+    "t": "tips.gg",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjGuge84nxR44emymPLEn44zaY6LvoWu2eG-Jz6yEl2CCRjK5qUyO1SBpiOYm7ptPrdeQDT8-Qlkbr9W4eFiTpvmj8Jw7XLl8iLRRg5_egXfaMoy1BTjCe8D7U-WJboCo67Jtpc_Xop8A97eVHS3fnx6-6AnUMg5w="
+   }
+  ],
+  "p3": [
+   0.68,
+   0.19,
+   0.13
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 04:12 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "巴黎FC雖然近期近況平穩，但整體實力與法甲十連勝的PSG存在明顯階級差距，作客爆冷勝出機率甚低。",
+   "m": "勝負",
+   "o": 6.5,
+   "ev": -0.1647,
+   "ps": 0.1285
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.66
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.73,
+     0.17,
+     0.1
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.435
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "PSG主場連勝且預計首發仍強，巴黎FC作客爆冷條件不足；6.5倍賠率未補償實力差距。",
+     "m": "勝負",
+     "o": 6.5,
+     "ev": -0.1647,
+     "ps": 0.1285
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.64
+    },
+    "summary": "PSG 有卡華拉捷利亞、杜爾長休及馬尤盧停賽，法比安雷斯復操可候命；但預計首發仍有夏基美、馬昆奴斯、韋天拿、迪比利等主力，傷停未動搖主場骨架。巴黎 FC 有謝古爾傷缺、辛基疑傷，近5場3勝1和1負，但作客對同城班霸實力差距仍大。PSG 近5場4勝1和，ESPN 亦指其法甲連勝走勢強，主場氣勢與陣容深度支持主勝。市場主勝賠率約1.42-1.47，我估主勝約73%，較賠率保本線高，故 lean 主勝；大分雖合理但未見明顯高於2.5大分保本線，讓球則偏向不追。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.67,
+     0.18,
+     0.15
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "巴黎 FC 近五場只輸一場，但勝和負未能反映佢哋作客嘅埋門效率，客勝暫估 15%，低過 6.5 所需嘅 15.4%。和局同小 2.5 嘅估算分別係 18% 同 35%，亦低過各自約 19.0% 同 36.4% 嘅保本門檻。",
+     "m": "勝負",
+     "o": 6.5,
+     "ev": -0.1647,
+     "ps": 0.1285
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.65
+    },
+    "summary": "按你提供嘅近五場戰績，PSG 4 勝 1 和，巴黎 FC 3 勝 1 和 1 負，加上 PSG 主場，我暫估主勝 67%、和 18%、客勝 15%。傷停消息指 PSG 有卡華拉捷利亞同杜爾長休、馬尤盧停賽，巴黎 FC 有謝古爾傷缺、辛基上陣成疑，但名單只屬預計首發，未能核實邊位主力落選。近況只有勝和負，欠缺射正同入球轉化率，加上 PSG 據報有進攻球員缺陣，我暫估大 2.5 為 65%，比 1.44 嘅保本門檻低約 4.4 個百分點。巴黎 FC 近五場只輸一場，PSG 嘅攻力亦欠射正數據支持，我估主隊贏兩球或以上嘅機會係 45%，低過主 -1.5 嘅保本門檻約 3.8 個百分點，客 +1.5 嘅 55% 亦低過保本門檻約 5.0 個百分點。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.72,
+     0.17,
+     0.11
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.435
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低",
+      "o": 1.44
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "PSG主場連勝且預計主力上陣，巴黎FC後防有傷，客勝實際機會低於賠率隱含約一成五。",
+     "m": "勝負",
+     "o": 6.5,
+     "ev": -0.1647,
+     "ps": 0.1285
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.7
+    },
+    "summary": "PSG法甲十連勝、近五場四勝一和，預計首發有夏基美、馬昆奴斯、韋天拿、迪比利、費倫托利斯等，卡華拉捷利亞與杜爾長休及馬尤盧停賽對即戰力影響有限，法比安雷斯可後備。巴黎FC近五場三勝一和一負，但謝古爾傷缺、辛基傷疑，客場後防不整。王子公園連續滿座加強主場優勢。我估主勝72%、和17%、客勝11%，主勝高過市場除水後約三至五個百分點，主因連勝同客隊中堅缺陣；大2.5約70%與盤口接近。未有射正數據，不宜把埋門效率估得太高。",
+    "ind": 1
+   },
+   "GLM": {
+    "p3": [
+     0.7,
+     0.18,
+     0.12
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "巴黎FC近況雖好，但要作客十連勝嘅PSG，兼有謝古爾傷缺、辛基傷疑削弱防線，我估客勝約12%遠低於15.4%保本線。",
+     "m": "勝負",
+     "o": 6.5,
+     "ev": -0.1647,
+     "ps": 0.1285
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.66
+    },
+    "summary": "PSG雖有卡華拉捷利亞、杜爾長期傷缺兼馬尤盧停賽，但預計首發仍有迪比利、韋天拿、夏基美、馬昆奴斯等主力骨幹，配合法甲十連勝同主場連續200場爆滿嘅氣勢，我估主勝約70%，同賠率隱含嘅保本線（約69.7%）基本相符，直接買主勝冇乜著數。巴黎FC近5場3勝1和1負狀態唔差，但後防謝古爾傷缺、辛基傷疑，兼且作客王子公園，我估客勝僅約12%，明顯低於6.5賠率所需嘅15.4%，冷門唔值博。大2.5我估約66%，略低於1.44賠率需要嘅69.4%，因為打吡戰客隊多數縮後泊大巴；反而主讓-1.5（2.05）我估約51%，略高於保本嘅48.8%，可小注一試。按上次檢討教訓，PSG近10連勝反映埋門效率高企、近況攻力有保證，支持佢贏兩球或以上嘅機會，但仍屬低信心邊緣值。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.77,
+     0.14,
+     0.09
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "中",
+      "o": 1.435
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "中",
+      "o": 1.44
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低至中",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "巴黎 FC 面對 10 連勝的 PSG 主場作賽，實力差距太大，9% 勝算遠低於 15.4% 保本線",
+     "m": "勝負",
+     "o": 6.5,
+     "ev": -0.1647,
+     "ps": 0.1285
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.72
+    },
+    "summary": "PSG 法甲 10 連勝狀態火熱，主場氣氛爆滿，面對實力差距明顯的巴黎 FC。雖然客隊近況尚可（3 勝 1 和 1 負），但 PSG 傷兵不影響主力，預計首發完整。主勝賠率 1.435 略為低估 PSG 的勝算，大分和讓球盤口合理反映實力差距。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.72,
+     0.17,
+     0.11
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.435
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低",
+      "o": 1.44
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "巴黎FC近期有一定競爭力，但後防傷患疑問、PSG主場及連續10場法甲勝仗令客勝估計僅約11%，低於賠率所需約15.4%。",
+     "m": "勝負",
+     "o": 6.5,
+     "ev": -0.1647,
+     "ps": 0.1285
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.7
+    },
+    "summary": "PSG 近況明顯較佳，近5場4勝1和，另有連續10場法甲勝仗；巴黎FC近5場3勝1和1負，而客隊後防有謝古爾傷缺、辛基傷疑。PSG 預計陣容缺少卡華拉捷利亞及停賽的馬尤盧，法比安雷斯可候命；首發仍屬預計，未能確認正式名單，亦沒有射正或實際埋門效率數據可作進一步修正。獨立估計客勝11%，較6.5賠率的約15.4%保本率低約4.4個百分點，主因PSG整體近況及主場優勢；小2.5估30%，較2.75賠率的約36.4%保本率低約6.4個百分點，近期兩隊戰績及PSG連勝走勢令入球偏向較多。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.73,
+     0.18,
+     0.09
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "中至高",
+      "o": 1.435
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "中",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "PSG 法甲 10 連勝且主場氣勢強勁，Paris FC 作為同城對手實力差距太大，難以爆冷。",
+     "m": "勝負",
+     "o": 6.5,
+     "ev": -0.1647,
+     "ps": 0.1285
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.62
+    },
+    "summary": "PSG 近況極佳，法甲已取得 10 連勝，雖然卡華拉捷利亞及杜爾等鋒線球員因傷缺陣，但頂替的費倫托利斯及米卡葛斯仍具備足夠火力。Paris FC 近況不俗，但作客連續 200 場爆滿的王子公園球場，實力與主隊差距明顯。預計 PSG 能掌控比賽並淨勝兩球或以上，主勝機率約 73%，略高於賠率隱含的 69%。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-12 04:12 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：法甲　主隊 Paris SG 對 客隊 Paris FC，開賽 UTC 2026-12-12T16:15:00Z\n本地模型預期入球：主 1.69　客 0.8\n- 勝負 主勝 ：賠率 1.435，莊家隱含 66.9%，融合模型 68.5%\n- 勝負 和 ：賠率 5.25，莊家隱含 18.3%，融合模型 18.6%\n- 勝負 客勝 ：賠率 6.5，莊家隱含 14.8%，融合模型 12.8%\n- 大小 大 2.5：賠率 1.44，莊家隱含 65.6%，融合模型 68.6%\n- 大小 小 2.5：賠率 2.75，莊家隱含 34.4%，融合模型 31.4%\n- 讓球 主 -1.5：賠率 2.05，莊家隱含 44.8%，融合模型 44.6%\n- 讓球 客 1.5：賠率 1.667，莊家隱含 55.2%，融合模型 55.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.434782608695652, 5.25, 6.5]；sp [-1.5, 2.05, 1.6666666666666665]；tot [3.5, 2.2, 1.6666666666666665]\n莊家 Bet365：ml [1.42, 4.75, 7.0]；tot [2.5, 1.44, 2.75]；sp [-1.25, 1.88, 1.98]\n莊家 Bet&Win：ml [1.47, 4.8, 6.0]\n莊家 BetVictor：ml [1.4, 4.6, 6.5]\n莊家 Betfred：ml [1.4, 4.6, 6.0]\n莊家 Paddy Power：ml [1.4, 5.0, 6.0]\n莊家 Sky Bet：ml [1.4, 5.0, 6.0]\n莊家 Betfair 交易所：ml [1.46, 5.5, 7.2]；tot [2.5, 1.51, 2.82]；sp [-1.25, 1.93, 2.0]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?\nESPN 新聞標題：Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win\nESPN 新聞標題：Luis Enrique reveals he has 'already finished' GTA VI\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n* **傷兵及停賽**：PSG 有卡華拉捷利亞、杜爾重傷長休，馬尤盧停賽（法比安雷斯已復操可候命）；巴黎 FC 後衛謝古爾傷缺、辛基傷疑。\n* **預計首發**：\n  * **PSG**（4-3-3）：沙科諾夫；夏基美、馬昆奴斯、柏曹、文迪斯；艾美利、韋天拿、尼維斯；迪比利、費倫托利斯、米卡葛斯。\n  * **巴黎 FC**（4-2-3-1）：查普；卡馬拉、哥普拿、奧達維奧、查奧爾；盧比斯、利斯美路；基巴爾、帕基斯、哥利奧素；辛拿約高。\n* **換教練／輪換**：無換帥（安歷基 vs 羅仙尼亞）；輪換「搵唔到」。\n* **近 5 場成績**：PSG 4 勝 1 和；巴黎 FC 3 勝 1 和 1 負。\n* **其他要聞**：王子公園球場連續 200 場爆滿，名宿泰亞高施華獲邀出席觀戰。\n\n只輸出 JSON。"
  },
  "football|2026-12-12T15:00:00Z|Blackburn|Derby": {
   "summary": "布力般目前由看守領隊帶隊，加上 Carter 與 Wharton 等防線主力缺陣，後防存有隱憂。打比郡周中雖以 3-0 大勝布里斯托城且有舊帥 Eustace 倒戈，但聯賽作客已連續 8 場不勝。盤口與融合模型各項概率高度契合，雙方各有短板下未見具備邊緣優勢的選項。",
@@ -17235,6 +17707,52 @@
   "arena_asof": "2026-12-12 08:16 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英冠　主隊 West Ham 對 客隊 Bristol City，開賽 UTC 2026-12-12T15:00:00Z\n本地模型預期入球：主 2.19　客 0.91\n- 勝負 主勝 ：賠率 1.455，莊家隱含 65.5%，融合模型 68.2%\n- 勝負 和 ：賠率 4.8，莊家隱含 19.9%，融合模型 19.4%\n- 勝負 客勝 ：賠率 6.5，莊家隱含 14.7%，融合模型 12.4%\n- 大小 大 2.5：賠率 1.606，莊家隱含 58.9%，融合模型 62.4%\n- 大小 小 2.5：賠率 2.3，莊家隱含 41.1%，融合模型 37.6%\n- 讓球 主 -1.5：賠率 2.15，莊家隱含 43.0%，融合模型 41.6%\n- 讓球 客 1.5：賠率 1.625，莊家隱含 57.0%，融合模型 58.4%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.4545454545454546, 4.8, 6.5]；sp [-1.5, 2.15, 1.625]；tot [2.5, 1.606060606060606, 2.3]\n莊家 Bet365：ml [1.44, 4.5, 7.0]；tot [2.5, 1.57, 2.38]；sp [-1.25, 1.98, 1.88]\n莊家 Bet&Win：ml [1.43, 4.8, 6.75]\n莊家 BetVictor：ml [1.4, 4.5, 6.5]\n莊家 Betfred：ml [1.4, 4.5, 6.0]\n莊家 Paddy Power：ml [1.4, 4.75, 6.5]\n莊家 Sky Bet：ml [1.4, 4.75, 6.5]\n莊家 Betfair 交易所：ml [1.49, 4.9, 7.2]；tot [2.5, 1.61, 2.54]；sp [-1.25, 2.01, 1.92]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Wrexham boss 'almost lost for words' with referee as unbeaten run ends\nESPN 新聞標題：Wrexham's 7-game unbeaten run ended by loss at in-form Bolton\nESPN 新聞標題：EFL confirms manager challenge system, potential VAR alternative, trial in cup\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：韋斯咸的艾臣·艾華利斯（腿筋受傷）、保雲、獲加·彼得斯傷缺，停賽「搵唔到」；布里斯托城有麥拿利（Luke McNally）及彭寧（Cameron Pring）傷缺，停賽「搵唔到」。  \n**已公佈或預計首發**：已公佈首發「搵唔到」；預計韋斯咸將由麥加沙（Magassa）頂替艾華利斯先發。  \n**換教練/輪換**：布里斯托城週四解僱主帥史古巴拉（Michael Skubala），由 U21 教練 Louis Carey 暫代領軍。  \n**近5場成績同狀態**：完整近 5 場明細「搵唔到」。韋斯咸週中 0-2 負米杜士堡排第 13 位；客隊近 7 場 6 負排第 20 位。  \n**其他重要新聞**：客隊分配之 2,000 張門票已全數售罄。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。"
  },
+ "football|2026-12-12T15:00:00Z|Milton Keynes Dons|Cambridge": {
+  "summary": "MK Dons 雖然各項賽事保持 11 場不敗，但前鋒 Sam Nombe 及 Kane Wilson 缺陣令攻力受限，聯賽更錄得 3 連和。劍橋聯近況不俗取得各項賽事 3 連勝，整體士氣處於高位，主隊讓半球稍見吃力。",
+  "risk": "MK Dons 近期聯賽頻頻握手言和，主勝盤口打出難度增加，提防客隊保不敗甚至偷襲成和。",
+  "src": [
+   {
+    "t": "fa-cupfinals.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0T7GH8hFSf7ZZQ-ix89LSaiAgn6vajMJFi9rrcjEsp2YudReZrbkE7885X5JsMDasHAt02kv9cwf67X_iTnl2rAsyKnYj19XJW7tWu2YLtdBw_dWPDCOke81aYK0j4CdbTKszhmkeOnByyUa5uFjrI-17ApaBsZYsvnK_ox_yDDG_jByI1GVP8Y5JIeu6EuKlkdJALFeuIIGn2g=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCTCiFrIgf-kXYibifQteX40tyhMe_1ZplhPeIV5I9AQT940SGBcLfov1PtfvMvgBmBxpGyBguTQT_f3Cd-wvbJL58SN6LrZWQgUlAJWh1k9BSqiYG5jMBmnPdpFX-d__kQAkzV6qh7jQOR50Xpj0Rx22h_LdpelyoLx7wNz-9SiQOjylts15RCCF6rcgp1ZzLGJ-ZFs5wu69mT3LWivfsPba7sgbryCfX"
+   },
+   {
+    "t": "livesoccertv.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxKbtNoqDBqxIr28axQc3rWE_6y61k4wMMTDBVIk6hfaGuEFweru_Am-8o8-HYotyeMA1zm0pLyGIMxUJ7ZNLTYh_9YPUW8GzY11CYRb3Y-lBqAqXXh9nrbqUokpHrqShRlGgZY7Zojvoy5j3FNGD7pHjdDDHNJQFkBrkBRIrT55PkpLw="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZUl9bnvltAVTXrT7xAV-VB8KFAMZromkMseVu8E8DjEPCZkg3VGZQn-3sFFiATDVLjw6Tx4nsfl6ZseXM5DTQ2v8akEO7kLdNWQREVzMCkVbOMhOEu2iM8vAzTzObFyKoaN4G0kRZhz_eGnJ8F2IZgvpvqQ2EdeaXu62ym7hMl0MpeoeocKYt_5CxMzlwkqcp2LZQm5l5Pmvos2pRWXW6rwmxCwoJ5_o="
+   }
+  ],
+  "p3": [
+   0.47,
+   0.27,
+   0.26
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:06 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "劍橋聯 3 連勝近況出色，但 MK Dons 各項賽事已 11 場不敗且主場平局偏多，客勝獨贏值博率被和局分薄。",
+   "m": "勝負",
+   "o": 3.65,
+   "ev": -0.0852,
+   "ps": 0.2506
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  }
+ },
  "football|2026-12-12T15:00:00Z|Notts County|Plymouth": {
   "summary": "諾士郡近9場各項賽事僅得1負，剛於足總盃攻入4球晉級，主場近況穩定。客隊普利茅夫各項賽事已連續5場不勝，剛在足總盃苦戰加時出局導致體能消耗甚大，後防亦有比利古素路等主力缺陣。雖然普利茅夫聯賽排名較高，但受制於疲勞與防線傷患，盤口傾向接近五五波，邊緣優勢並不明顯。",
   "risk": "諾士郡聯賽排名僅列第19位，防守表現偶有失準，面對實力底質較佳的對手未必能穩勝。",
@@ -17280,283 +17798,6 @@
    "line": 2.5,
    "over": 0.52
   }
- },
- "football|2026-12-12T15:00:00Z|Kortrijk|Lommel SK": {
-  "summary": "哥積克目前聯賽敬陪末席排第 18 位，近 6 場主場吞下 5 敗，走勢極度疲弱；隆梅爾位列第 8 表現相對穩定。值得留意數據出現矛盾：本地模型預期入球客隊 1.42 高於主隊 0.96，但盤口及融合勝率卻給予主隊讓步半球，存在分歧。",
-  "risk": "本地預期入球與融合模型勝率出現矛盾分歧，且隆梅爾防線有傷兵，作客不穩定性高。",
-  "src": [
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLz-4-3Bnq7pQSNzyz_22pXBpcspt1REFKIP6csnr_R52Rg9zL_va1m2Bove-GYNhAH6WbZc4FTc6DlfyKf5oAJjERYrYuapTpDbCa3HLjjuqF48XKgi0i96E0JjqJtRfvW2r4LE-YfYrmminV"
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKXtjJ3t-Ch3zYQHi6pEwmrmu4oK3Ttcoq0i3yFlov4O6smBLYPUda6ia_7Q8KdznOliCUyYBLvAk-3Ny3HUrDJC8H-v79pld0rqVVhOfUeMJwevrqDEsRYfl3W-APkyJ-yUCkc57EyegVD1pOYbqvpI_ejCjEy9nGJe6YnPPu2XPSxOYpPesW0VFEW1NYgi7HDtG6vMG3ewJxM1wS8YM="
-   },
-   {
-    "t": "forebet.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTxYIJodUbd7PZ4bW-djg0BJMI4x3Ho3OGOJVFYMcTJ_E_94qcO7YSGVKJjawFGwfot609K-0Mc_UhpMPI94kPMSLRobVzR57BDMnV21MnoyeHEwwCkXJHTJ5PL6jzjrPKRDldet_bP7AokyC1Y8kxGU5-BK6i_d2ahT0t68KiiybLsw=="
-   },
-   {
-    "t": "aiscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEllv1-d2rwNFg4JT-ObfJ3ykrF5tF9Vyjks5fWg_HIHh582-R-cN4L0FcyxiKyEz617vWQQC2bN2IHHUNXFEO2AJxfvH-zaL6kWfPRNpE3xTXxEMVBHyHVbeGQjOKOhWeDY0QBCqaWmuleglUdBFyQ1lJKrqzHkcYW8Q=="
-   }
-  ],
-  "p3": [
-   0.42,
-   0.27,
-   0.31
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-12 08:19 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "值博",
-   "why": "主隊近 6 場主場輸 5 場狀態跌入谷底，隆梅爾預期入球 1.42 明顯佔優，客勝達 3.05 倍賠率具不俗冷門防守與博取價值。",
-   "m": "勝負",
-   "o": 3.05,
-   "ev": -0.1366,
-   "ps": 0.2831
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.59
-  },
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.41,
-     0.3,
-     0.29
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低至中",
-      "o": 3.75
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "值博",
-     "why": "哥積克主場近 6 場輸 5 場，隆梅爾排名較高；和局賠率 3.75 高於我估算嘅 30% 機會，具邊際。",
-     "m": "勝負",
-     "o": 3.75,
-     "ev": -0.0187,
-     "ps": 0.2617
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.57
-    },
-    "summary": "哥積克有 Basile Vroninks 傷缺，隆梅爾有 Sam De Grand、Jhon Banguera 傷缺，但雙方預計首發未見其他主力缺陣；哥積克聯賽排 18、近 6 場主場輸 5 場，狀態明顯低迷，隆梅爾排第 8 且近 5 場 2 勝 1 和 2 負。盤口仍以哥積克主勝 2.15 為熱門，但我估算主勝約 41%，低於賠率保本約 46.5%，和局約 30% 高於 3.75 賠率保本約 26.7%，因此偏看和局。大小球方面，市場大 2.5 賠率 1.588 反映約 63% 大分機會，但考慮雙方埋門效率及過往檢討，我只估大分約 57%，未見大分或小分有足夠邊際。整體以和局作低至中信心 lean，避免因主隊名氣而追低賠主勝。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.34,
-     0.27,
-     0.39
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低",
-      "o": 3.05
-     },
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "低",
-      "o": 1.667
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "值博",
-     "why": "估計客勝機率高於賠率 3.05 所需的約 32.8%；哥積克近期主場戰績特別差，但欠缺射門及已確認首發資料，故信心有限。",
-     "m": "勝負",
-     "o": 3.05,
-     "ev": -0.1366,
-     "ps": 0.2831
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.57
-    },
-    "summary": "哥積克近 5 場 1 勝 2 和 2 負，且近 6 場主場輸 5 場、排名第 18；隆梅爾近 5 場 2 勝 1 和 2 負、排名第 8，提供嘅消息未見已確認首發，亦未有更多主力或射門數據可核實。哥積克有 Basile Vroninks 傷缺，隆梅爾有 Sam De Grand、Jhon Banguera 傷缺；未有資料顯示換帥或輪換。估計客勝機率 39%，較市場去水後約 31% 高逾 3 個百分點，主要基於主隊近期主場低迷及兩隊近況、排名差距；射門創造力資料不足，大小球不作推介。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.38,
-     0.29,
-     0.33
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "排名同主場近況支持冷門，但部分莊家客勝已短到2.88，去水後同估計差唔多，又欠射門同對賽，未夠確認值博。",
-     "m": "勝負",
-     "o": 3.05,
-     "ev": -0.1366,
-     "ps": 0.2831
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.54
-    },
-    "summary": "哥積克排第18、近6個主場輸5場，近況明顯弱過排第8的隆梅爾，但各莊仍以主勝約2.10–2.15做熱門，同排名同主場成績有落差。傷兵Vroninks、De Grand、Banguera都唔喺預計首發，未見額外主力缺陣或換帥；首發亦冇其他可核對嘅主力名單。我因此把主勝放到約38%，低過交易所去水後約44%超過3個百分點，和局約29%、客勝約33%，主要係主場低迷同排名差距，而唔係抄賠率。入球方面冇射門或創造力數據，大2.5只估約54%，低過盤口約59%，唔再追大球。",
-    "ind": 1
-   },
-   "GLM": {
-    "p3": [
-     0.36,
-     0.27,
-     0.37
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低至中",
-      "o": 3.05
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.25
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "值博",
-     "why": "隆梅爾排第8、近況較佳兼傷兵影響有限，而哥積克包尾且近6個主場輸5場，主勝2.15明顯高估主隊，客勝3.05隱含約33%低過我估嘅37%。",
-     "m": "勝負",
-     "o": 3.05,
-     "ev": -0.1366,
-     "ps": 0.2831
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.52
-    },
-    "summary": "哥積克聯賽排第18位包尾，近6個主場輸咗5場，狀態低迷，但市場仍然開出主勝2.15（保本約46.5%），同我獨立估計嘅主勝約36%相差遠超3個百分點，主因係佢哋主場戰績太差，撐唔起熱門身價。隆梅爾排第8、近5場2勝1和2負，傷兵只有De Grand同Banguera，預計正選大致完整，我估客勝約37%，高過3.05所需嘅32.8%，有值博空間。大小方面，市場將大2.5壓到約1.59（隱含約63%），但參考過往教訓，包尾球隊攻力同創造力偏低時唔好對大波過分樂觀，我估大2.5只有約52%，細波反而稍為值博。要指出資料同盤口有明顯矛盾：排名同近況都指向客隊，盤口卻傾向主隊，可能反映市場掌握咗模型睇唔到嘅數據，所以信心只屬低至中。",
-    "ind": 1
-   },
-   "Claude Sonnet": {
-    "p3": [
-     0.38,
-     0.28,
-     0.34
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "隆梅爾排名及狀態較佳，但我估嘅 34% 機率只比賠率保本線 32.8% 高 1 個百分點，加上我過往「低」信心實盤回報 -19%，邊際太窄唔值博",
-     "m": "勝負",
-     "o": 3.05,
-     "ev": -0.1366,
-     "ps": 0.2831
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.55
-    },
-    "summary": "哥積克主場近況極差（6 場主場輸 5 場），排第 18 位陷入護級區，隆梅爾排第 8 位狀態較穩。市場似乎高估主場優勢，哥積克實力及狀態均遜於客軍。過往檢討提醒唔好對進攻力弱嘅對賽過分樂觀開大波，兩隊創造力有限，大波要保守睇。",
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.32,
-     0.29,
-     0.39
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低",
-      "o": 3.05
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.25
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "值博",
-     "why": "隆梅爾聯賽排名及近期戰績優於哥積克，而哥積克近6場主場輸5場；客勝估計39%，高於3.05賠率所需的32.8%，但資料沒有已確認首發及射門數據，信心有限。",
-     "m": "勝負",
-     "o": 3.05,
-     "ev": -0.1366,
-     "ps": 0.2831
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.54
-    },
-    "summary": "哥積克近6場主場輸5場、聯賽排第18，雖然預計首發未見更多已知主力缺陣，但整體主場及近期狀態明顯較差；隆梅爾排第8，近5場表現稍佳。兩隊傷兵資料只列哥積克Vroninks及隆梅爾De Grand、Banguera，未有換教練或輪換消息，亦未有可核實射門創造力數據，因此對大球保持保守。我的客勝估計39%較賠率保本32.8%高約6.2個百分點，主勝估計32%則較保本46.5%低約14.5個百分點；小2.5估計46%只屬輕微值博。",
-    "ind": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.36,
-     0.28,
-     0.36
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低至中",
-      "o": 3.05
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低至中",
-      "o": 2.25
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "值博",
-     "why": "哥積克聯賽包尾兼主場近6戰5負，讓球或主勝賠率明顯過熱，隆梅爾排第8近況較佳，客勝具備值博率。",
-     "m": "勝負",
-     "o": 3.05,
-     "ev": -0.1366,
-     "ps": 0.2831
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.52
-    },
-    "summary": "哥積克目前聯賽排第18位，近6場主場輸掉5場，狀態極度低迷；隆梅爾排第8位，表現相對穩定。本分析將主勝機率大幅下調至36%（低於賠率隱含的46%），因莊家明顯高估了主隊的反彈能力。同時將大分機率下調至52%，因弱隊對碰時實際埋門效率通常偏低，呼應過往避免盲目追大的教訓。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-12 08:19 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：比甲　主隊 Kortrijk 對 客隊 Lommel SK，開賽 UTC 2026-12-12T15:00:00Z\n本地模型預期入球：主 0.96　客 1.42\n- 勝負 主勝 ：賠率 2.15，莊家隱含 43.9%，融合模型 45.5%\n- 勝負 和 ：賠率 3.75，莊家隱含 25.2%，融合模型 26.2%\n- 勝負 客勝 ：賠率 3.05，莊家隱含 30.9%，融合模型 28.3%\n- 大小 大 2.5：賠率 1.588，莊家隱含 58.6%，融合模型 61.9%\n- 大小 小 2.5：賠率 2.25，莊家隱含 41.4%，融合模型 38.1%\n- 讓球 主 -0.5：賠率 2.05，莊家隱含 44.8%，融合模型 45.3%\n- 讓球 客 0.5：賠率 1.667，莊家隱含 55.2%，融合模型 54.7%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [2.15, 3.75, 3.05]；sp [-0.5, 2.05, 1.6666666666666665]；tot [2.5, 1.5882352941176472, 2.25]\n莊家 Bet365：ml [2.15, 3.5, 3.1]；tot [2.5, 1.62, 2.25]；sp [-0.25, 1.85, 1.95]\n莊家 Bet&Win：ml [2.15, 3.7, 3.1]\n莊家 BetVictor：ml [2.1, 3.6, 3.0]\n莊家 Betfred：ml [2.1, 3.5, 3.0]\n莊家 Paddy Power：ml [2.1, 3.5, 2.88]\n莊家 Sky Bet：ml [2.1, 3.4, 2.88]\n莊家 Betfair 交易所：ml [2.18, 3.85, 3.2]；tot [2.5, 1.64, 2.4]；sp [-0.25, 1.91, 1.99]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Transfer rumors, news: Arsenal eye move for Brugge's Tresoldi\nESPN 新聞標題：Transfer rumors, news: Man United eye move for Brugge defender Seys\nESPN 新聞標題：Bafana's Relebohile Mofokeng is bossing Belgium, and proving Hugo Broos very wrong\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**【Kortrijk vs Lommel SK 賽前最新消息】**\n\n* **傷兵及停賽**：哥積克有 Basile Vroninks（傷）；隆梅爾有 Sam De Grand、Jhon Banguera（傷）。\n* **預計首發**：\n  * **哥積克 (3-4-3)**：Alliet；Drouhin、Murray-Campbell、Ndjeungoue；Fofana、Dejaegere、Roche、Anderson；Masui、Koyalipou、Ambrose\n  * **隆梅爾 (4-2-3-1)**：Pieklak；Tolinsson、Eyoma、Wouters、Adewoye；Pelupessy、Schoofs；Nypan、van Duiven、Appuah；Konadu\n* **換教練或輪換**：搵唔到\n* **最近 5 場成績及狀態**：\n  * **哥積克**：1 勝 2 和 2 負（聯賽排第 18 位，近 6 場主場輸 5 場，狀態低迷）\n  * **隆梅爾**：2 勝 1 和 2 負（聯賽排第 8 位）\n* **其他重要新聞**：搵唔到\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。"
  },
  "football|2026-12-12T15:00:00Z|Kalamata|Panetolikos": {
   "summary": "卡拉馬塔與彭尼杜列高斯雙方均有多名主力傷病，客隊更面臨後衛斯達積治停賽。彭尼杜列高斯聯賽作客吞下5連敗表現極差，卡拉馬塔上輪主場3:1贏波止跌，但其進攻端亦有多人缺陣。現時主讓半球盤口與融合模型預期高度吻合，雙方並無顯著讓步價值偏離。",
@@ -17604,295 +17845,51 @@
    "over": 0.475
   }
  },
- "football|2026-12-12T16:15:00Z|Paris SG|Paris FC": {
-  "summary": "巴黎聖日耳門近期在法甲豪取十連勝狀態穩定，但前場受卡華拉捷利亞及杜爾重傷缺陣影響，火力略受牽制；作客的巴黎FC近5場取得3勝防線表現尚可，僅有謝古爾等少數傷兵。盤口開出PSG讓1.5球偏深，面對同市打吡客隊預計全力防守，PSG要淨勝兩球以上具一定阻力。",
-  "risk": "PSG傷兵集中於鋒線主力，若埋門效率欠佳可能出現久攻不下僅小勝甚至被悶和的情況。",
+ "football|2026-12-12T15:30:00Z|Iraklis|Aris": {
+  "summary": "伊拿克里斯上仗作客0:2不敵OFI克里特，艾里斯則在聯賽錄得兩連敗（上仗作客0:2負彭拿典奈高斯），兩隊近期攻力皆偏疲弱。賽前雙方均缺乏具體傷停及首發消息，艾里斯雖然整體實力及融合模型（46.5%）稍佔優勢，但作客近況亦不穩。",
+  "risk": "兩隊均欠缺最新傷兵及首發陣容資訊，且艾里斯近期兩連敗令作客表現存在較大變數。",
   "src": [
    {
-    "t": "tribuna.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0l05r9yEwCqqoGKtIag2k7WeAt0BUWaFTWO8m9EIMKttfAd67icSAtAXlbCWQjE3fXGou57k6pPmmbkfUkQBkIXfyXRWSK394BY5kgUgBa6bLPusrRTgOM3eTJl9Kjl8ZaVIT3Jy6yh_sfraHE6KVkk85Mxul_m0i3FKf_a32SeQq"
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkLzVtFt0dL08-OrrMYsSd9sm0y8ADjVChwDty50o4da0quKzyBUm1Q6MDPJS02x9-R89tRBQAtfmW67MQ1ofOekNZYTqDn5vGyr52rWZGg_HmBp2IeqnKwWdXHoi0EyKJGLkOELFoh_zL0aV5IdVvNTzGR6XeObIpLJ-74g_9U_ZAzyWLFbDon4Qw5DDYEKwftaR5g11Q2LCNHFG3"
    },
    {
-    "t": "rotowire.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWmV-3A8csiVfwciIUC62Bn0ejJN4Ak9V5Z-3tqEmcyPBdaHIjL9KzhSJxrJGdjgPk51xjgUYpkRXvi6BkxNtCFQO6jOb4ucZW3Q1qrXcqIC8TLO9Ne_Pr5FQWzR_P08ONDkP5UO2mQndNKWPUrMmcmep7GUhC67kFCRwHoxRKwOTtEO9Gh2MTdxfOBd5Z4Fw="
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcw-aRiki92eET_f6M_Df6jV-CRWhDf2T4yPw-FSPxiGUpnGy7wlduwOColIY25OzO05mxU-_bvxC6hABaab8gnL2TP2_icGE9fnHg4GLasWK4HeShs3FHpIod1PWR5nGt"
    },
    {
-    "t": "beinsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8BI6o_62ZuxT9Q9GdCouhMAPR5maL1o3f1uRqPGFM7Z0a3RbW6repASApmfnyn2tSj7Hy8U6gX7gm2LQDjm3UTtdhmOTAi4IcW9LVv8OAC7OWa2A4njOuAOPBMCRA_m98o0S-fyNLmLytTvpgrwAytFStvxbvyFI_WEjUQHJaMAl-SHKGrvvSgDbKhhsFf_eIO3tviDl9lvz1yQqNeeFV38rHEmXJR2OwtJj4UNUzmXk0KXw="
+    "t": "ysscores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5YUzgpwBxAciQQyOVs8qlcqSOvUvc6K2LTNe5dbINPLfuy--D5w-iv2yRI5EaFox4vZ25jtpQJbdeWwy2QkShportlH3m3xyOGABjFTocY9eNPBTqo9HHD5rxFmNUUf7mheaVtlIIrCbZcRC9G5_c7dvulTezm2M2a556DWmp79dWk1sBr-xdRw=="
    },
    {
-    "t": "tips.gg",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjGuge84nxR44emymPLEn44zaY6LvoWu2eG-Jz6yEl2CCRjK5qUyO1SBpiOYm7ptPrdeQDT8-Qlkbr9W4eFiTpvmj8Jw7XLl8iLRRg5_egXfaMoy1BTjCe8D7U-WJboCo67Jtpc_Xop8A97eVHS3fnx6-6AnUMg5w="
+    "t": "sofascore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnpC9aloL3qW-s4GgbIfj4RXWOrT1DaC4liLZGzusa6nYtxmJuOIbvDL3YRxM_GGOO7I6eM9Q5O-0yQYVnMg9RdNWZAyJ6ZiDOV5eDs1lRfsXh4Pu5uxR1zVHnA2O4UEcgme0dIZWgXANrjJKsUwo5w81hgwL6QBJQgOWr1_BSl8e_uRo="
    }
   ],
   "p3": [
-   0.68,
-   0.19,
-   0.13
+   0.25,
+   0.3,
+   0.45
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-12 04:12 HKT",
+  "asof": "2026-12-12 15:04 HKT",
   "lu": false,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
-   "s": "客勝",
+   "s": "主勝",
    "view": "不值博",
-   "why": "巴黎FC雖然近期近況平穩，但整體實力與法甲十連勝的PSG存在明顯階級差距，作客爆冷勝出機率甚低。",
+   "why": "伊拿克里斯上仗顆粒無收且缺乏進一步陣容利好資訊，面對實力稍高的艾里斯難有足夠爆冷勝率支持。",
    "m": "勝負",
-   "o": 6.5,
-   "ev": -0.1647,
-   "ps": 0.1285
+   "o": 3.4,
+   "ev": -0.1587,
+   "ps": 0.2474
   },
   "ou": {
    "line": 2.5,
-   "over": 0.66
-  },
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.73,
-     0.17,
-     0.1
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 1.435
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "PSG主場連勝且預計首發仍強，巴黎FC作客爆冷條件不足；6.5倍賠率未補償實力差距。",
-     "m": "勝負",
-     "o": 6.5,
-     "ev": -0.1647,
-     "ps": 0.1285
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.64
-    },
-    "summary": "PSG 有卡華拉捷利亞、杜爾長休及馬尤盧停賽，法比安雷斯復操可候命；但預計首發仍有夏基美、馬昆奴斯、韋天拿、迪比利等主力，傷停未動搖主場骨架。巴黎 FC 有謝古爾傷缺、辛基疑傷，近5場3勝1和1負，但作客對同城班霸實力差距仍大。PSG 近5場4勝1和，ESPN 亦指其法甲連勝走勢強，主場氣勢與陣容深度支持主勝。市場主勝賠率約1.42-1.47，我估主勝約73%，較賠率保本線高，故 lean 主勝；大分雖合理但未見明顯高於2.5大分保本線，讓球則偏向不追。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.67,
-     0.18,
-     0.15
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "巴黎 FC 近五場只輸一場，但勝和負未能反映佢哋作客嘅埋門效率，客勝暫估 15%，低過 6.5 所需嘅 15.4%。和局同小 2.5 嘅估算分別係 18% 同 35%，亦低過各自約 19.0% 同 36.4% 嘅保本門檻。",
-     "m": "勝負",
-     "o": 6.5,
-     "ev": -0.1647,
-     "ps": 0.1285
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.65
-    },
-    "summary": "按你提供嘅近五場戰績，PSG 4 勝 1 和，巴黎 FC 3 勝 1 和 1 負，加上 PSG 主場，我暫估主勝 67%、和 18%、客勝 15%。傷停消息指 PSG 有卡華拉捷利亞同杜爾長休、馬尤盧停賽，巴黎 FC 有謝古爾傷缺、辛基上陣成疑，但名單只屬預計首發，未能核實邊位主力落選。近況只有勝和負，欠缺射正同入球轉化率，加上 PSG 據報有進攻球員缺陣，我暫估大 2.5 為 65%，比 1.44 嘅保本門檻低約 4.4 個百分點。巴黎 FC 近五場只輸一場，PSG 嘅攻力亦欠射正數據支持，我估主隊贏兩球或以上嘅機會係 45%，低過主 -1.5 嘅保本門檻約 3.8 個百分點，客 +1.5 嘅 55% 亦低過保本門檻約 5.0 個百分點。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.72,
-     0.17,
-     0.11
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 1.435
-     },
-     {
-      "m": "大小",
-      "s": "大",
-      "conf": "低",
-      "o": 1.44
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "PSG主場連勝且預計主力上陣，巴黎FC後防有傷，客勝實際機會低於賠率隱含約一成五。",
-     "m": "勝負",
-     "o": 6.5,
-     "ev": -0.1647,
-     "ps": 0.1285
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.7
-    },
-    "summary": "PSG法甲十連勝、近五場四勝一和，預計首發有夏基美、馬昆奴斯、韋天拿、迪比利、費倫托利斯等，卡華拉捷利亞與杜爾長休及馬尤盧停賽對即戰力影響有限，法比安雷斯可後備。巴黎FC近五場三勝一和一負，但謝古爾傷缺、辛基傷疑，客場後防不整。王子公園連續滿座加強主場優勢。我估主勝72%、和17%、客勝11%，主勝高過市場除水後約三至五個百分點，主因連勝同客隊中堅缺陣；大2.5約70%與盤口接近。未有射正數據，不宜把埋門效率估得太高。",
-    "ind": 1
-   },
-   "GLM": {
-    "p3": [
-     0.7,
-     0.18,
-     0.12
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "巴黎FC近況雖好，但要作客十連勝嘅PSG，兼有謝古爾傷缺、辛基傷疑削弱防線，我估客勝約12%遠低於15.4%保本線。",
-     "m": "勝負",
-     "o": 6.5,
-     "ev": -0.1647,
-     "ps": 0.1285
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.66
-    },
-    "summary": "PSG雖有卡華拉捷利亞、杜爾長期傷缺兼馬尤盧停賽，但預計首發仍有迪比利、韋天拿、夏基美、馬昆奴斯等主力骨幹，配合法甲十連勝同主場連續200場爆滿嘅氣勢，我估主勝約70%，同賠率隱含嘅保本線（約69.7%）基本相符，直接買主勝冇乜著數。巴黎FC近5場3勝1和1負狀態唔差，但後防謝古爾傷缺、辛基傷疑，兼且作客王子公園，我估客勝僅約12%，明顯低於6.5賠率所需嘅15.4%，冷門唔值博。大2.5我估約66%，略低於1.44賠率需要嘅69.4%，因為打吡戰客隊多數縮後泊大巴；反而主讓-1.5（2.05）我估約51%，略高於保本嘅48.8%，可小注一試。按上次檢討教訓，PSG近10連勝反映埋門效率高企、近況攻力有保證，支持佢贏兩球或以上嘅機會，但仍屬低信心邊緣值。",
-    "ind": 1
-   },
-   "Claude Sonnet": {
-    "p3": [
-     0.77,
-     0.14,
-     0.09
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "中",
-      "o": 1.435
-     },
-     {
-      "m": "大小",
-      "s": "大",
-      "conf": "中",
-      "o": 1.44
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低至中",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "巴黎 FC 面對 10 連勝的 PSG 主場作賽，實力差距太大，9% 勝算遠低於 15.4% 保本線",
-     "m": "勝負",
-     "o": 6.5,
-     "ev": -0.1647,
-     "ps": 0.1285
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.72
-    },
-    "summary": "PSG 法甲 10 連勝狀態火熱，主場氣氛爆滿，面對實力差距明顯的巴黎 FC。雖然客隊近況尚可（3 勝 1 和 1 負），但 PSG 傷兵不影響主力，預計首發完整。主勝賠率 1.435 略為低估 PSG 的勝算，大分和讓球盤口合理反映實力差距。",
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.72,
-     0.17,
-     0.11
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 1.435
-     },
-     {
-      "m": "大小",
-      "s": "大",
-      "conf": "低",
-      "o": 1.44
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "巴黎FC近期有一定競爭力，但後防傷患疑問、PSG主場及連續10場法甲勝仗令客勝估計僅約11%，低於賠率所需約15.4%。",
-     "m": "勝負",
-     "o": 6.5,
-     "ev": -0.1647,
-     "ps": 0.1285
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.7
-    },
-    "summary": "PSG 近況明顯較佳，近5場4勝1和，另有連續10場法甲勝仗；巴黎FC近5場3勝1和1負，而客隊後防有謝古爾傷缺、辛基傷疑。PSG 預計陣容缺少卡華拉捷利亞及停賽的馬尤盧，法比安雷斯可候命；首發仍屬預計，未能確認正式名單，亦沒有射正或實際埋門效率數據可作進一步修正。獨立估計客勝11%，較6.5賠率的約15.4%保本率低約4.4個百分點，主因PSG整體近況及主場優勢；小2.5估30%，較2.75賠率的約36.4%保本率低約6.4個百分點，近期兩隊戰績及PSG連勝走勢令入球偏向較多。",
-    "ind": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.73,
-     0.18,
-     0.09
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "中至高",
-      "o": 1.435
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "中",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "PSG 法甲 10 連勝且主場氣勢強勁，Paris FC 作為同城對手實力差距太大，難以爆冷。",
-     "m": "勝負",
-     "o": 6.5,
-     "ev": -0.1647,
-     "ps": 0.1285
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.62
-    },
-    "summary": "PSG 近況極佳，法甲已取得 10 連勝，雖然卡華拉捷利亞及杜爾等鋒線球員因傷缺陣，但頂替的費倫托利斯及米卡葛斯仍具備足夠火力。Paris FC 近況不俗，但作客連續 200 場爆滿的王子公園球場，實力與主隊差距明顯。預計 PSG 能掌控比賽並淨勝兩球或以上，主勝機率約 73%，略高於賠率隱含的 69%。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-12 04:12 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：法甲　主隊 Paris SG 對 客隊 Paris FC，開賽 UTC 2026-12-12T16:15:00Z\n本地模型預期入球：主 1.69　客 0.8\n- 勝負 主勝 ：賠率 1.435，莊家隱含 66.9%，融合模型 68.5%\n- 勝負 和 ：賠率 5.25，莊家隱含 18.3%，融合模型 18.6%\n- 勝負 客勝 ：賠率 6.5，莊家隱含 14.8%，融合模型 12.8%\n- 大小 大 2.5：賠率 1.44，莊家隱含 65.6%，融合模型 68.6%\n- 大小 小 2.5：賠率 2.75，莊家隱含 34.4%，融合模型 31.4%\n- 讓球 主 -1.5：賠率 2.05，莊家隱含 44.8%，融合模型 44.6%\n- 讓球 客 1.5：賠率 1.667，莊家隱含 55.2%，融合模型 55.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.434782608695652, 5.25, 6.5]；sp [-1.5, 2.05, 1.6666666666666665]；tot [3.5, 2.2, 1.6666666666666665]\n莊家 Bet365：ml [1.42, 4.75, 7.0]；tot [2.5, 1.44, 2.75]；sp [-1.25, 1.88, 1.98]\n莊家 Bet&Win：ml [1.47, 4.8, 6.0]\n莊家 BetVictor：ml [1.4, 4.6, 6.5]\n莊家 Betfred：ml [1.4, 4.6, 6.0]\n莊家 Paddy Power：ml [1.4, 5.0, 6.0]\n莊家 Sky Bet：ml [1.4, 5.0, 6.0]\n莊家 Betfair 交易所：ml [1.46, 5.5, 7.2]；tot [2.5, 1.51, 2.82]；sp [-1.25, 1.93, 2.0]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?\nESPN 新聞標題：Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win\nESPN 新聞標題：Luis Enrique reveals he has 'already finished' GTA VI\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n* **傷兵及停賽**：PSG 有卡華拉捷利亞、杜爾重傷長休，馬尤盧停賽（法比安雷斯已復操可候命）；巴黎 FC 後衛謝古爾傷缺、辛基傷疑。\n* **預計首發**：\n  * **PSG**（4-3-3）：沙科諾夫；夏基美、馬昆奴斯、柏曹、文迪斯；艾美利、韋天拿、尼維斯；迪比利、費倫托利斯、米卡葛斯。\n  * **巴黎 FC**（4-2-3-1）：查普；卡馬拉、哥普拿、奧達維奧、查奧爾；盧比斯、利斯美路；基巴爾、帕基斯、哥利奧素；辛拿約高。\n* **換教練／輪換**：無換帥（安歷基 vs 羅仙尼亞）；輪換「搵唔到」。\n* **近 5 場成績**：PSG 4 勝 1 和；巴黎 FC 3 勝 1 和 1 負。\n* **其他要聞**：王子公園球場連續 200 場爆滿，名宿泰亞高施華獲邀出席觀戰。\n\n只輸出 JSON。"
+   "over": 0.41
+  }
  },
  "football|2026-12-12T17:30:00Z|Malaga|Barcelona": {
   "summary": "榜尾馬拉加聯賽遭逢5連敗兼剛以1:6大敗，教練被解僱由B隊教頭暫代，狀態及士氣極度低迷。巴塞隆拿雖有Lamine Yamal及Pedri傷缺並預計作出陣容輪換，但球隊豪取9連勝狀態火熱，實力遠在主隊之上。客勝優勢極為穩固，惟讓球盤口深達2.5球，在輪換前提下穿盤存在一定變數。",
