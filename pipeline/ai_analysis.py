@@ -300,7 +300,7 @@ try:
             except Exception: continue
             if _k in _ok and len(REQ)<10: REQ.add(_k)
 except Exception as e: print('AI 要求讀取失敗',repr(e)[:80])
-PKS|=REQ;print('你要求分析',len(REQ))
+PKS|=REQ;PKS={k for k in PKS if not k.startswith('nba|') or k in REQ};print('你要求分析',len(REQ))  # NBA 唔自動分析，只做你撳掣要求嘅
 if prov and prov[0]=='RELAY_ANY':
     H=float(os.environ.get('AI_HOURS',12));MAX0=MAX;MAX=min(MAX,max(0,DCAP-dn));  # 臨場重做（精選）唔受每日上限限制
     print('AI relay: 今日已分析',dn,'上限',DCAP)
@@ -371,7 +371,7 @@ if prov:
         if True:
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
             pk_=k in PKS
-            if k in cache or (sp=='football' and not pk_) or not (0<hrs<=(NBA_WIN if sp=='nba' else 24 if pk_ else H)) or not any(r.get('o') for r in m['mkts']) or n>=(globals().get('MAX0',MAX) if k+'|old' in cache else MAX) or _late(): continue
+            if k in cache or not pk_ or not (0<hrs<=(24 if k in REQ else NBA_WIN if sp=='nba' else 24 if pk_ else H)) or not any(r.get('o') for r in m['mkts']) or n>=(globals().get('MAX0',MAX) if k+'|old' in cache else MAX) or _late(): continue
             if sp=='football' and not pk_ and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             oldA=None
             try:

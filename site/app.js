@@ -1077,7 +1077,7 @@ function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Ob
 function aiShort(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析</div>';const k=v.y+v.n;
   if(!k)return '<div class="pk-ai mut">AI：冇獨立意見</div>';const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut';const g=aiChg(m);return `<div class="pk-ai"><b class="${c}">AI：${v.y} 同意、${v.n} 唔同意</b>${v.c?`<span class="small mut">（${v.c} 個冇講呢個盤）</span>`:''}${g&&!g.same?` <span class="amber small">${m.ai.stage==='bed'?'瞓前':'臨場'}改口</span>`:''}</div>`;}
 function pkWhy1(x){const t=pkWhy(x),i=t.indexOf('。');return i>0?t.slice(0,i+1):t;}
-function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（只分析今日精選同冷門：足球開波前 24 小時內、NBA 開波前約 1 小時）</div>';
+function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（足球精選同冷門會自動分析；NBA 要你喺賽程撳「要 AI 分析呢場」）</div>';
   const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}
