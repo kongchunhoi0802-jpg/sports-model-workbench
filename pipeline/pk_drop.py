@@ -30,6 +30,7 @@ for sp in ('football', 'nba'):
         for r in m.get('mkts') or []:
             if not r.get('o') or r.get('pb') not in PR or r.get('ev') is None or (r.get('ps') or 0) < .5: continue
             if sp == 'nba' and r.get('m') == '讓球': continue
+            if ((D.get('track') or {}).get('verdict') or {}).get(f"{sp}|{r.get('m')}", {}).get('st') == 'off': continue  # 夠 100 注、回報同 CLV 都負數嘅盤口已停推
             o, ev = best(r); c.append((ev, o, r))
         if c:
             ev, o, r = max(c, key=lambda x: x[0]); L.append((ev, k, o, r))

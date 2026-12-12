@@ -321,9 +321,38 @@ for k,x in T['matches'].items():
             if r.get('lo'): EL.append(round(ao/r['lo']-1,4));LC.append(round(r['lo']/c-1,4))
             CR.append([k,r['m'],r['s'],r['line'],ao,r.get('lo'),c,v,'/'.join(tag)])
 CR.sort(key=lambda z:T['matches'][z[0]]['utc'],reverse=True)
+# 每個盤口嘅結論：用精選條件（分析時勝率 50%+、EV 正數）嘅選項，計命中、回報、CLV，同模型 vs 莊家嘅對數損失。
+# 夠 100 注先判斷；回報同 CLV 都係負數就停止喺精選推介呢個盤口。
+VD={}
+for k,x in T['matches'].items():
+    if not x.get('res'): continue
+    for r in x['mkts']:
+        g=VD.setdefault(f"{x['sp']}|{r['m']}",{'P':[],'C':[],'L':[]})
+        if r.get('pnl') not in (None,0) and r.get('ps') and r.get('pm') and 0<r['pm']<1 and 0<r['ps']<1:
+            w=r['pnl']>0;g['L'].append((-math.log(r['ps'] if w else 1-r['ps']),-math.log(r['pm'] if w else 1-r['pm'])))
+# 注數、命中、回報、CLV 用「每日精選回顧」同一批：真正入過精選嘅選項，用入榜賠率；CLV = 入榜賠率對收市去水勝率
+for d_,Lz in pkday.items():
+    for z in Lz:
+        x=T['matches'].get(z[0])
+        if not x or z[7] is None: continue
+        g=VD.setdefault(f"{x['sp']}|{z[1]}",{'P':[],'C':[],'L':[]});g['P'].append(z[7])
+        C_=[r for r in x['mkts'] if r['m']==z[1] and r['s']==z[2] and r.get('o')]
+        if C_:
+            r=min(C_,key=lambda r:abs((r.get('line') or 0)-(z[3] or 0)))
+            if abs((r.get('line') or 0)-(z[3] or 0))<1e-9 and r.get('pm'): g['C'].append(z[4]*r['pm']-1)  # 入榜賠率 × 收市去水勝率 − 1
+verdict={}
+for key,g in VD.items():
+    P,C,L=g['P'],g['C'],g['L'];n=len(P)
+    v={'n':n,'need':100,'hit':round(sum(p>0 for p in P)/n,4) if n else None,'roi':round(sum(P)/n,4) if n else None,
+       'clv':round(sum(C)/len(C),4) if C else None,'ll':round(sum(a for a,_ in L)/len(L),4) if L else None,'llm':round(sum(b for _,b in L)/len(L),4) if L else None,'nl':len(L)}
+    if n<100: v['st']='wait'
+    elif (v['roi'] or 0)<0 and (v['clv'] if v['clv'] is not None else -1)<0: v['st']='off'
+    elif (v['roi'] or 0)>0 and (v['clv'] or 0)>0: v['st']='good'
+    else: v['st']='mixed'
+    verdict[key]=v
 clv_out={'g':{g:clvst(L) for g,L in CG.items()},'early_late':clvst(EL),'late_close':clvst(LC),'recent':CR[:30],
          'since':min((r['at'] for x in T['matches'].values() for r in x['mkts'] if r.get('at')),default=None)}
-D['track']={'el':el_out,'clv':clv_out,'arena':arena_out,'dogl':dogl,'pkai':pkai,'pkday':pkday,'health_wk':health_wk,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
+D['track']={'el':el_out,'clv':clv_out,'arena':arena_out,'dogl':dogl,'pkai':pkai,'pkday':pkday,'verdict':verdict,'health_wk':health_wk,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
             'picks':picks,'parlays':[dict(p,k=pk) for pk,p in T['parlays'].items()]}
 open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
 st=sum(1 for x in T['matches'].values() if x['res']);print('track matches',len(T['matches']),'settled',st,'picks',len(picks),'parlays',len(T['parlays']))

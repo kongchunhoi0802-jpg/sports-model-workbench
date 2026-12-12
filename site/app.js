@@ -659,6 +659,10 @@ function renderReviewHl(){
   s+=box(4,'平均收市賠率比較（CLV）',tb(['期間','注數','平均','跑贏收市比率'],[cv(W),cv(A)])+'<p class="small mut">正數代表落注時攞到好過開波前最後嘅價。長期係正數先算有真本事；長期負數就唔好加注碼。</p>',A.clv&&A.clv.n>=100?A.clv.avg>0:null);
   const pk=X=>X.pk&&X.pk.n?`<tr><td>${X===W?'近 7 日':'全部'}</td><td class="mono">${X.pk.n}</td><td class="mono">${pctS(X.pk.hit)}</td><td class="mono ${X.pk.pnl>0?'pos':'neg'}">${unit(X.pk.pnl)}</td><td class="mono">${sgn(X.pk.roi)}</td><td class="mono neg">−${X.pk.dd.toFixed(2)}</td></tr>`:'';
   s+=box(5,'精選實盤回報同最大回撤',tb(['期間','注數','命中','盈虧（單位）','回報率','最大回撤'],[pk(W),pk(A)])+'<p class="small mut">每注 1 單位，用入榜時賠率。最大回撤 = 由最高位跌落最低位嘅單位數，用嚟估要預留幾多本金頂得住連輸。</p>',A.pk&&A.pk.n>=100?A.pk.roi>0:null);
+  const VD=(DATA.track||{}).verdict||{},VN={'football|勝負':'足球勝負','football|大小':'足球大小','football|讓球':'足球讓球','nba|勝負':'NBA 勝負','nba|大小':'NBA 大小','nba|讓球':'NBA 讓分'};
+  const VS={wait:['mut','樣本未夠'],good:['pos','有用，繼續'],mixed:['amber','未分勝負'],off:['neg','已停推']};
+  const vr=Object.keys(VN).filter(k=>VD[k]).map(k=>{const v=VD[k],t=VS[v.st]||VS.wait;return `<tr><td>${VN[k]}${k==='nba|讓球'?'<br><span class="small mut">（本身唔入精選）</span>':''}</td><td class="n">${v.n} / ${v.need}</td><td class="n">${v.hit!=null?pctS(v.hit):'—'}</td><td class="n">${v.roi!=null?sgn(v.roi):'—'}</td><td class="n">${v.clv!=null?sgn(v.clv):'—'}</td><td class="n">${v.ll!=null?`<span class="${v.ll<v.llm?'pos':'neg'}">${v.ll.toFixed(3)}</span> / ${v.llm.toFixed(3)}`:'—'}</td><td><b class="${t[0]}">${t[1]}</b></td></tr>`;}).join('');
+  s=`<div class="chart-box"><h3>每個盤口結論</h3><p class="small mut">只計符合精選條件嘅選項（分析時勝率 50% 以上、期望值正數）。夠 100 注就自動判斷：回報同 CLV 都係負數，呢個盤口會自動停止入精選；兩樣都係正數就係「有用」。對數損失：左邊模型、右邊莊家，越低越準，綠色即係模型準過莊家。</p><div class="table-wrap"><table class="mini"><thead><tr><th>盤口</th><th class="n">注數</th><th class="n">命中</th><th class="n">回報</th><th class="n">CLV</th><th class="n">對數損失</th><th>結論</th></tr></thead><tbody>${vr||'<tr><td colspan="7" class="mut">下次更新後會出現</td></tr>'}</tbody></table></div></div>`+s;
   $('#rv-list').innerHTML=s;
 }
 function renderReviewPk(){
@@ -914,7 +918,8 @@ function pkBest(m,r){if(r.ob&&r.evb!=null&&r.evb>r.ev)return Object.assign({},r,
 function lrnRule(sp,m,r){const C=((DATA.track||{}).learn||{}).cats||{};const a=C[sp+'|'+r.m],b=sp==='football'?C['football|'+r.m+'|'+(m.lg||'')]:null;
   const R=[a,b].filter(x=>x&&x.rule!=='wait'&&x.rule!=='ok').map(x=>x.rule);return R.includes('block')?'block':R.includes('raise')?'raise':'';}
 function lrnRuleL(sp,m,r){const R=(((DATA.track||{}).learner||{}).rules||[]).filter(x=>x.on&&x.sp===sp&&x.m===r.m&&(!x.s||x.s===r.s)&&(!x.lg||x.lg===m.lg)&&r.ps>=(x.ps_min??0)&&r.ps<=(x.ps_max??1)&&r.o>=(x.odds_min??1)&&r.o<=(x.odds_max??99)).map(x=>x.action);return R.includes('block')?'block':R.includes('raise')?'raise':'';}
-function lrnOK(sp,m,r){const a=lrnRule(sp,m,r),b=lrnRuleL(sp,m,r),k=(a==='block'||b==='block')?'block':(a||b);return k==='block'?false:k==='raise'?r.ev>=0.03:true;}
+function vdOff(sp,r){const V=((DATA.track||{}).verdict||{})[sp+'|'+r.m];return !!(V&&V.st==='off');}
+function lrnOK(sp,m,r){if(vdOff(sp,r))return false;const a=lrnRule(sp,m,r),b=lrnRuleL(sp,m,r),k=(a==='block'||b==='block')?'block':(a||b);return k==='block'?false:k==='raise'?r.ev>=0.03:true;}
 function aiwAdj(sp,m,r){const W=((DATA.track||{}).learner||{}).aiw;if(!W||!W.on||!W.w||r.m!=='勝負'||!m.ai)return r;const nba=sp==='nba',ks=nba?['主勝','客勝']:['主勝','和','客勝'],j=ks.indexOf(r.s);if(j<0)return r;
   const P=[m.ai].concat(Object.values(m.ai.arena||{})).map(v=>v&&v[nba?'ml':'p3']).filter(p=>p&&p.length===ks.length);if(!P.length)return r;const ap=P.reduce((t,p)=>t+p[j],0)/P.length,ps=(1-W.w)*r.ps+W.w*ap;return Object.assign({},r,{ps,ev:ps*r.o-1});}
 function clvHTML(){const C=(DATA.track||{}).clv;if(!C)return '';const G=C.g||{};const sg=v=>(v>=0?'+':'')+(v*100).toFixed(1)+'%';
