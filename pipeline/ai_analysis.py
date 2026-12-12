@@ -423,7 +423,7 @@ auto_p=[]
 if len(uniq)>=2: auto_p.append({'name':'AI 精選 2 串','note':'由 AI 分析中信心「中」或以上、AI 勝率最高的兩項自動組成。仍是負期望值居多，只作參考。','legs':uniq[:2]})
 if len(uniq)>=3: auto_p.append({'name':'AI 精選 3 串','note':'同上，取三項。關數越多，莊家水錢相乘越多。','legs':uniq[:3]})
 if len(du)>=2: auto_p.append({'name':'AI 冷門 2 串','note':'由 AI 認為被低估、賠率 2.5 或以上的兩個冷門組成。命中率很低（兩關都中約一成或以下），波動極大，只作參考。','legs':du[:2]})
-M['ai_parlays']=auto_p
+M['ai_parlays']=[]  # 串關已刪除
 M['ai_asof']=max([v['asof'] for v in cache.values()],default='')
 M['ai_enabled']=bool(prov)
 # 失靈提示：連續失敗次數跨次更新累計（health.json），有一次成功就歸零

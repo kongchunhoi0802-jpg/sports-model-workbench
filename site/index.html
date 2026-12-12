@@ -15,8 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261212g">
-<button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
+<link rel="stylesheet" href="style.css?v=20261212h">
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -54,7 +53,6 @@
     <div class="toolbar"><div class="seg" id="ai-seg"><button data-f="all" class="on">全部</button><button data-f="agree">AI 同模型一致</button><button data-f="dog">AI 話冷門值博</button></div></div>
     <div id="ai-rec"></div>
     <div id="ai-list"></div>
-    <div id="rec-parl"></div>
   </section>
 
   <!-- 賽程預測 -->
@@ -183,9 +181,9 @@
     <div class="chart-box"><h3>冷門細注追蹤</h3><div id="bd-dog"></div></div>
     <div class="chart-box"><h3>AI 擂台</h3><div id="bd-arena"></div></div>
     <div class="chart-box"><h3>實盤追蹤排行</h3><p class="hint small" id="bd-tr-hint"></p><div id="bd-tr"></div></div>
-    <div class="chart-box" hidden><h3>串關追蹤</h3><div id="bd-pl"></div></div>
+    <div id="bd-pl" hidden></div>
     <div class="chart-box"><h3>回測排行（各模型，滾動回測）</h3><p class="hint small">排名按對數損失（越低越準）；NBA 讓分和總分按平均誤差。注數和回報率是期望值 3% 或以上才下注的模擬，每注 1 單位，收盤賠率。</p><div id="bd-bt"></div></div>
-    <div class="chart-box"><h3>我的投注表現</h3><p class="hint small">只計已結算的投注；串關按整張注單計算。</p><div id="bd-me"></div></div>
+    <div class="chart-box"><h3>我的投注表現</h3><p class="hint small">只計已結算的投注。</p><div id="bd-me"></div></div>
   </section>
 
   <!-- 篩選測試 -->
@@ -204,7 +202,7 @@
       <label>期望值 ≥<select id="lab-ev"><option value="-9">不限</option><option value="0">0%</option><option value="0.03">3%</option><option value="0.05">5%</option><option value="0.1">10%</option></select></label>
       <label>勝率比莊家高 ≥<input type="number" id="lab-edge" min="-50" max="50" step="0.5" value="-50"><span class="u">個百分點</span></label>
     </div>
-    <div class="presets"><span class="small mut">快速套用：</span><button data-p="hi">高勝率（≥ 65%）</button><button data-p="val">模型值博（EV ≥ 3%）</button><button data-p="fav">一律買莊家熱門</button><button data-p="leg">串關常用低賠（1.25–1.6）</button><button data-p="dog">冷門（賠率 ≥ 3）</button><button data-p="reset">重設</button></div>
+    <div class="presets"><span class="small mut">快速套用：</span><button data-p="hi">高勝率（≥ 65%）</button><button data-p="val">模型值博（EV ≥ 3%）</button><button data-p="fav">一律買莊家熱門</button><button data-p="leg">低賠（1.25–1.6）</button><button data-p="dog">冷門（賠率 ≥ 3）</button><button data-p="reset">重設</button></div>
     <div id="lab-out"><div class="empty small">載入歷史數據中…</div></div>
   </section>
 
@@ -230,7 +228,7 @@
   <!-- 投注記錄 -->
   <section id="tab-log" class="panel">
     <div class="acct" id="acct"></div>
-    <div class="toolbar" id="log-filter"><label>日期<select id="lg-date"><option value="all">全部</option><option value="today">今日</option><option value="yday">昨日</option><option value="d7">近 7 日</option><option value="d30">近 30 日</option></select></label><label>賽前勝率<select id="lg-band"><option value="all">全部</option><option value="lt50">低於 50%</option><option value="ge50">50% 或以上</option><option value="b5060">50–60%</option><option value="b6070">60–70%</option><option value="ge70">70% 或以上</option><option value="ge80">80% 或以上</option><option value="none">未有勝率</option></select></label><label>類型<select id="lg-kind"><option value="all">全部</option><option value="single">單場</option><option value="parlay">串關</option></select></label><label>結果<select id="lg-res"><option value="all">全部</option><option>贏</option><option>輸</option><option>走盤</option><option>待定</option></select></label></div>
+    <div class="toolbar" id="log-filter"><label>日期<select id="lg-date"><option value="all">全部</option><option value="today">今日</option><option value="yday">昨日</option><option value="d7">近 7 日</option><option value="d30">近 30 日</option></select></label><label>賽前勝率<select id="lg-band"><option value="all">全部</option><option value="lt50">低於 50%</option><option value="ge50">50% 或以上</option><option value="b5060">50–60%</option><option value="b6070">60–70%</option><option value="ge70">70% 或以上</option><option value="ge80">80% 或以上</option><option value="none">未有勝率</option></select></label><label>結果<select id="lg-res"><option value="all">全部</option><option>贏</option><option>輸</option><option>走盤</option><option>待定</option></select></label></div>
     <div class="cards" id="log-cards"></div>
     <div id="log-review"></div>
     <div class="chart-box" id="log-daily-box"><h3>每日記錄</h3><div id="log-daily"></div></div>
@@ -249,26 +247,6 @@
       </label>
       <button type="submit" class="primary">新增</button>
     </form>
-    <div class="parlay" id="parlay">
-      <h3>串關</h3>
-      <div id="pl-legs"></div>
-      <form id="leg-form" class="leg-form">
-        <select id="l-sport" aria-label="項目"><option value="足球">足球</option><option value="NBA">NBA</option></select>
-        <input type="text" id="l-match" placeholder="賽事" required>
-        <input type="text" id="l-pick" placeholder="選項" required>
-        <input type="number" id="l-odds" min="1.01" step="any" placeholder="賠率" required>
-        <button type="submit">加入一關</button>
-      </form>
-      <div class="pl-foot">
-        <label>日期<input type="date" id="pl-date"></label>
-        <label>玩法<select id="pl-type"></select></label>
-        <label>每注注碼 (HK$)<input type="number" id="pl-stake" min="0" step="any"></label>
-        <div class="pl-k">注數 / 總投注<b id="pl-cnt">-</b></div>
-        <div class="pl-k">全部串埋賠率<b id="pl-odds">-</b></div>
-        <div class="pl-k">全中回報<b id="pl-ret">-</b></div>
-        <button type="button" class="primary" id="pl-create" disabled>建立串關（最少 2 關）</button>
-      </div>
-    </div>
     <div class="log-actions">
       <button id="exp-csv">匯出 CSV</button>
       <label class="filebtn">匯入 CSV<input type="file" id="imp-csv" accept=".csv"></label>
@@ -338,10 +316,10 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261212g"></script>
-<script src="app.js?v=20261212g"></script>
-<script src="live.js?v=20261212g"></script>
-<script src="sel.js?v=20261212g"></script>
+<script src="names.js?v=20261212h"></script>
+<script src="app.js?v=20261212h"></script>
+<script src="live.js?v=20261212h"></script>
+<script src="sel.js?v=20261212h"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>

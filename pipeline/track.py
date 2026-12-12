@@ -78,6 +78,7 @@ for sp in('football','nba'):
         if rs: r=max(rs,key=lambda r:r['ev']);dp.append((r['ev'],m['home'],m['away'],r['m'],r['s']))
 dp.sort(reverse=True)
 if len(dp)>=2: cands.append(('模型','冷門 2 串',[legrow(*x[1:]) for x in dp[:2]]))
+cands=[];T['parlays']={}  # 串關已刪除
 for src,name,legs in cands:
     if not legs or not all(legs): continue
     first=min(l['utc'] for l in legs);pk=f"{first[:10]}|{src}|{name}"
