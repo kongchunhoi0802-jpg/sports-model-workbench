@@ -17003,52 +17003,6 @@
    "over": 0.53
   }
  },
- "football|2026-12-12T15:00:00Z|Cardiff|Southampton": {
-  "summary": "卡迪夫城後防線遭受嚴重傷兵潮打擊，包括菲斯、奧梳、張伯斯及柏利尼格等多名守將缺陣，被迫大幅變陣防線脆弱。修咸頓雖有中場費連唐斯傷缺，但整體實力與進攻配置依然佔優。盤口開出客讓半球偏向客勝，但考慮到雙方近況均錄得和局，市場定價已大致反映雙方戰力差距。",
-  "risk": "卡迪夫城殘陣出擊或採取極度收縮防守戰術，令進攻節奏拖慢並增加悶和風險。",
-  "src": [
-   {
-    "t": "sportin.wales",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqz-uDU4dd_LiaQLNElSOP5NDaJdeC1CIEEUa4eWXiADBNhg0QuhXTY1y4Q6SqeLpuJGnghIYVOxJS22w5xvubdNvAHiiEGKhphhv5bcZOBhbtRM1Z4SxCKp3C65J9MK3vIlwsBDjhbSHRucvLovPr6tZ6pz6otOc="
-   },
-   {
-    "t": "dave.sport",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3nthKSkG19G8NbKxEgGmtEsD47H66HWEUzou70rOl1R-brdSQl7cjbPTfxvDMLkFifiLMOPq508JoVEztLP7CgV8clfUtKi3aglGeVaBOnNdkpxRgQOMOjsCO2HGtS3PymKLKZKLBQ4f0oSnIOfspl_D27BN6amyFFroZOA=="
-   },
-   {
-    "t": "dave.sport",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3nthKSkG19G8NbKxEgGmtEsD47H66HWEUzou70rOl1R-brdSQl7cjbPTfxvDMLkFifiLMOPq508JoVEztLP7CgV8clfUtKi3aglGeVaBOnNdkpxRgQOMOjsCO2HGtS3PymKLKZKLBQ4f0oSnIOfspl_D27BN6amyFFroZOA=="
-   },
-   {
-    "t": "betimate.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3AQHI-V2Bqur9CZuyAVh6cBQWzZsD737JWfgoEAV7hYfJT3wD-q7QKqfFCBUhghp6ynfhznEq4tWWqdlBV-IncbLX96o2fgYoyCFLAIGovdjiF0gdBGv-dncHPD8K__i90LE-kahPAUvf7i8i6VWysNNFAx75CgnankcxDRUOo8EqweXH4MeDzZpa5TprtTcCZes8Qe4L_TaCib4DC7E="
-   }
-  ],
-  "p3": [
-   0.32,
-   0.24,
-   0.44
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-12 11:03 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "卡迪夫城防線主力傷兵滿營，面對火力充裕的修咸頓難以保持清白之身，冷門主勝值博率低。",
-   "m": "勝負",
-   "o": 2.85,
-   "ev": -0.0396,
-   "ps": 0.337
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.7
-  }
- },
  "football|2026-12-12T15:00:00Z|Wolves|Millwall": {
   "summary": "狼隊雖有魯爾占美尼斯等多名傷兵缺陣，但近11場保持不敗穩居榜首，整體戰力依然佔優。米禾爾近兩場不敗稍見起色，但作客實力與榜首存在明顯差距。考量到狼隊進攻主力缺陣且近期勝仗多為小勝，本場主隊全取三分機會大但未必能輕鬆大勝。",
   "risk": "狼隊前場傷兵較多或影響進攻轉化率，若久攻不下提防米禾爾死守逼和。",
@@ -19999,6 +19953,52 @@
   "ou": {
    "line": 2.5,
    "over": 0.57
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Cardiff|Southampton": {
+  "summary": "卡迪夫城後防線遭受嚴重傷兵潮打擊，包括菲斯、奧梳、張伯斯及柏利尼格等多名守將缺陣，被迫大幅變陣防線脆弱。修咸頓雖有中場費連唐斯傷缺，但整體實力與進攻配置依然佔優。盤口開出客讓半球偏向客勝，但考慮到雙方近況均錄得和局，市場定價已大致反映雙方戰力差距。",
+  "risk": "卡迪夫城殘陣出擊或採取極度收縮防守戰術，令進攻節奏拖慢並增加悶和風險。",
+  "src": [
+   {
+    "t": "sportin.wales",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqz-uDU4dd_LiaQLNElSOP5NDaJdeC1CIEEUa4eWXiADBNhg0QuhXTY1y4Q6SqeLpuJGnghIYVOxJS22w5xvubdNvAHiiEGKhphhv5bcZOBhbtRM1Z4SxCKp3C65J9MK3vIlwsBDjhbSHRucvLovPr6tZ6pz6otOc="
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3nthKSkG19G8NbKxEgGmtEsD47H66HWEUzou70rOl1R-brdSQl7cjbPTfxvDMLkFifiLMOPq508JoVEztLP7CgV8clfUtKi3aglGeVaBOnNdkpxRgQOMOjsCO2HGtS3PymKLKZKLBQ4f0oSnIOfspl_D27BN6amyFFroZOA=="
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3nthKSkG19G8NbKxEgGmtEsD47H66HWEUzou70rOl1R-brdSQl7cjbPTfxvDMLkFifiLMOPq508JoVEztLP7CgV8clfUtKi3aglGeVaBOnNdkpxRgQOMOjsCO2HGtS3PymKLKZKLBQ4f0oSnIOfspl_D27BN6amyFFroZOA=="
+   },
+   {
+    "t": "betimate.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3AQHI-V2Bqur9CZuyAVh6cBQWzZsD737JWfgoEAV7hYfJT3wD-q7QKqfFCBUhghp6ynfhznEq4tWWqdlBV-IncbLX96o2fgYoyCFLAIGovdjiF0gdBGv-dncHPD8K__i90LE-kahPAUvf7i8i6VWysNNFAx75CgnankcxDRUOo8EqweXH4MeDzZpa5TprtTcCZes8Qe4L_TaCib4DC7E="
+   }
+  ],
+  "p3": [
+   0.32,
+   0.24,
+   0.44
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:03 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "卡迪夫城防線主力傷兵滿營，面對火力充裕的修咸頓難以保持清白之身，冷門主勝值博率低。",
+   "m": "勝負",
+   "o": 2.85,
+   "ev": -0.0396,
+   "ps": 0.337
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.7
   }
  },
  "football|2026-12-12T15:00:00Z|Sheffield United|Burnley": {
