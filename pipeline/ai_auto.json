@@ -17462,5 +17462,51 @@
    "line": 2.5,
    "over": 0.475
   }
+ },
+ "football|2026-12-12T15:15:00Z|Villarreal|Vallecano": {
+  "summary": "維拉利爾近況火熱豪取各項賽事 5 連勝，進攻端火力穩定，雖有祖安·科夫及阿高馬治缺陣但影響可控。華歷簡奴近 5 場吞下 3 敗，剛作客 0:5 慘敗予畢爾包，客戰防守漏洞顯著。盤口主勝與大球全面受壓，與雙方近況及攻守走勢相符。",
+  "risk": "維拉利爾防線有傷兵缺陣，若未能及早打破僵局，提防華歷簡奴轉為極端防守拖入和局。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe-pS5QAuk5KQoKBSDNBz98y5VtIbwpnDEQ3es_60oQ3V_o6Nc3JMSwLutPA_NbDwBDXyXkcdWqBCvktVBOUL-jfcr93iBQVzJ2nQ5WF88YddFMjLu6xTIIBo_Natnof41V5jTvYva9RdPxVu5YeAJwNwMgxIn-s1kYQFeeXb9NJPFGOD3brXJhMzXwDX9FEtqJhO57vM="
+   },
+   {
+    "t": "365scores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8MTJnQz2m6TA56OKsdGLE8OyGVTuf0ReFmQX73Ba944b0UPoUu7IdJL-NGaCH1HgAE1Mebwp1V_zEjxqj-KCEIzvoUfizl5ls1iqvqJLQhbCPoJItecdnx6EJReK1MORRaX0gJotW8cs4anLTKagJ2it43iD3FjhCc_PN1maeFABgLnt3auLSm-CZW-v2gg=="
+   },
+   {
+    "t": "tsn.ca",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlewQ9vf6rMZ3GfDZ6odq59_EUJ7xu4XRofW0n_9DtTE6-A3u-6eKgJ4I4pmdXuDriCGdQZtpi9BFBH_0qCwSSE9px6Icm0i5A6t82omv4BdC4vzbLdo29_ure4tdG5lutYAcJVGa0imM56DtIhkjw5MlD-k7YkwHkvdlD-ob2L93R-dCUpeZI"
+   },
+   {
+    "t": "goal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXo8NlWBCpAGbLV7RtVmKes7ZUJ2jx7KmvtWYmD-cq4UHCAnHhPOzJyWxYIFKC__zRpETNAxtguDD0lCVMLRs3gHkcPyi8JwD0fZ4D-q67jYV8VhpIjStHMhVus4mfFOYY8YjGrgCSmrUapY798uNhXKBHYESDyKA5hqjOLQnIiw8kTkSAP5PFkRy4kDpSmmcQ_kyrwF2sK83yPNlmtZ22jxhUCFXzMX7y"
+   }
+  ],
+  "p3": [
+   0.59,
+   0.23,
+   0.18
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:17 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "華歷簡奴客場防線剛吞 5 蛋，士氣低迷，面對各項賽事 5 連勝的維拉利爾欠缺足夠爆冷本錢。",
+   "m": "勝負",
+   "o": 5.0,
+   "ev": -0.0895,
+   "ps": 0.1821
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.62
+  }
  }
 }
