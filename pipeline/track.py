@@ -298,6 +298,8 @@ def _hw(days):
     out['pk']={'n':len(seq),'pnl':round(cum,2),'roi':round(cum/len(seq),4) if seq else None,'dd':round(dd,2),'hit':round(sum(v>0 for v in seq)/len(seq),4) if seq else None}
     return out
 health_wk={'d7':_hw(7),'all':_hw(0)}
+# AI 同意分組：同「每日精選回顧」一樣，只計真正入過今日精選嘅選項（第一次入榜嗰陣嘅賠率同 AI 意見）
+pkai={g:st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for L in pkday.values() for z in L if z[8]==g]) for g in('yes','no','none')}
 pkai['decision']='insufficient' if min(pkai['yes']['n'],pkai['no']['n'])<100 else ('ai_helps' if pkai['yes']['roi']-pkai['no']['roi']>=.05 else 'ai_no_help')
 # ---------- CLV（收盤價比較）----------
 def clvst(L):

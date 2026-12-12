@@ -463,3 +463,6 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .lv-dg{padding:6px 0;border-top:1px solid var(--line,#334);cursor:pointer}
 .lv-dt{margin-top:6px}.lv-dt summary{cursor:pointer;color:var(--accent,#d4a72c)}.lv-dt table{width:100%;border-collapse:collapse;margin-top:4px}.lv-dt th,.lv-dt td{padding:3px 4px;text-align:left;border-bottom:1px solid var(--line,#334)}
 .lv-no{margin-top:6px;padding:6px 8px;border-radius:8px;background:rgba(220,80,80,.08)}.lv-no div{margin-top:3px}
+
+/* 串關已停用 */
+#pl-fab,#parlay,#rec-parl,.addleg,.addrec,.pa-add,.pk-add,.pk-parl{display:none!important}

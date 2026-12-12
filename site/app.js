@@ -490,7 +490,7 @@ function parlayCard(title,note,legs,tag){
   return `<div class="pcard" id="${id}"><div class="pch"><b>${esc(title)}</b>${tag?`<span class="tg a">${esc(tag)}</span>`:''}</div><p class="small mut">${esc(note)}</p>`+
    legs.map(l=>`<div class="leg"><span class="lm">${hkDay(hk(l.m.utc))} ${esc(zh(l.m.home))} vs ${esc(zh(l.m.away))}</span><span>${esc(recLabel(l.m,l.r))}</span><span class="mono">@${l.r.o.toFixed(2)}</span><span class="mono amber">${fmtP(l.r.ps)}</span></div>`).join('')+
    `<div class="psum"><span>合併賠率 <b class="mono">${O.toFixed(2)}</b></span><span>模型合併勝率 <b class="mono amber">${fmtP(P)}</b></span><span>期望值 <b class="mono ${EV>0?'pos':'neg'}">${EV>0?'+':''}${(EV*100).toFixed(1)}%</b></span><button type="button" class="addpar">全部加入串關</button></div></div>`;}
-function renderParlays(){
+function renderParlays(){const _e=$('#rec-parl');if(_e)_e.innerHTML='';return;/* 串關已停用 */
   const el=$('#rec-parl');if(!el||!DATA.markets)return;
   const items=allRecItems().filter(m=>hk(m.utc).getTime()<Date.now()+72*3600e3),byKey={};items.forEach(m=>byKey[m.home+'|'+m.away]=m);
   const cards=[];
@@ -1082,7 +1082,7 @@ function reviewHTML(list){if(!list||!list.length)return '';
       <table class="mini rv-st"><thead><tr><th></th><th>${esc(zh(v.home))} : ${esc(zh(v.away))}</th></tr></thead><tbody>${st.filter(([,k])=>v.st.h[k]!=null).map(([n,k])=>`<tr><td>${n}</td><td class="mono">${S(v,k)}</td></tr>`).join('')}</tbody></table>${gl}${ai}</details>`;}).join('');
   return `<details class="pk-safe fold rv-box" open><summary><h3>賽後檢討（你買過嘅）　${list.length} 場</h3></summary><p class="small mut">只檢討你記錄咗、已經完場嘅注（包括串關每一關），用 ESPN 技術統計睇點解贏／輸。保留最近 7 日。</p>${top}${rows}</details>`;}
 async function renderMyRev(){const el=$('#log-review');if(!el)return;await loadRevs();el.innerHTML=reviewHTML(myReviews())+learnHTML()+clvHTML()+elHTML()+learnerHTML();}
-function pkParl(L){const G=L.filter(x=>x.main.ev>0&&x.main.ps>=0.5).map(x=>({m:x.m,r:x.main}));const C=[];
+function pkParl(L){return '';/* 串關已停用 */const G=L.filter(x=>x.main.ev>0&&x.main.ps>=0.5).map(x=>({m:x.m,r:x.main}));const C=[];
   if(G.length>=2)C.push(['精選 2 串 1','今日精選頭兩注（期望值正數、勝率 50% 以上）。',G.slice(0,2)]);
   if(G.length>=3)C.push(['精選 3 串 1','今日精選頭三注。',G.slice(0,3)]);
   const N=G.filter(x=>x.m.sport==='nba'),F=G.filter(x=>x.m.sport!=='nba');
