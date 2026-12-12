@@ -187,7 +187,7 @@ for k,x in T['matches'].items():
                 if z.get('o'): t['dc']+=o/z['o']-1;t['dcn']+=1
 arena_out=[{'name':nm,'n':t['n'],'ll':round(t['ll']/t['n'],4),'llm':round(t['llm']/t['n'],4),'lls':round(t['lls']/t['n'],4),'hit':round(t['hit']/t['n'],4),
     'ln':t['ln'],'lroi':round(t['lp']/t['ln'],4) if t['ln'] else None,'lhit':round(t['lw']/t['ln'],4) if t['ln'] else None,'dn':t['dn'],'droi':round(t['dp']/t['dn'],4) if t['dn'] else None,'dclv':round(t['dc']/t['dcn'],4) if t['dcn'] else None} for nm,t in AR.items() if t['n']]
-OLD={'Qwen','Qwen Max','Claude','DeepSeek'}  # 已停用嘅 AI
+OLD={'Qwen','Qwen Max','Claude','DeepSeek','GLM'}  # 已停用嘅 AI
 arena_out=[r for r in arena_out if r['name'] not in OLD]
 arena_out.sort(key=lambda r:r['ll'])
 # 早分析 vs 重做（瞓前／臨場）：只計有重做過嘅已完場場次

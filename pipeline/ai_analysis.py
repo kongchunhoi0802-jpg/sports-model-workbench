@@ -160,7 +160,7 @@ def _hist():
 HIST=_hist()
 # ---------- AI 擂台：同一份資料（系統數據＋Gemini 搜到嘅新聞），交俾其他 AI 各自分析，賽後比較邊個準 ----------
 # 有詞元流墟 key：擂台全部用佢（國內模型按 token 計，平）；否則用 zly168（Grok／Claude 按次計）
-A_KEY,A_BASE,A_DEF=(('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com','deepseek-v4-pro,gpt-6.2-sol,grok-4.7,glm-5.4,claude-sonnet-5-5,p4:gpt-6.2-astra,p4:gemini-3.1-pro-preview') if os.environ.get('RELAY2_API_KEY')
+A_KEY,A_BASE,A_DEF=(('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com','deepseek-v4-pro,gpt-6.2-sol,grok-4.7,claude-sonnet-5-5,p4:gpt-6.2-astra,p4:gemini-3.1-pro-preview') if os.environ.get('RELAY2_API_KEY')
     else ('RELAY_API_KEY',os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn','grok-4.7,claude-opus-5-5[次],deepseek-v4-pro'))
 ARENA=[x for x in (os.environ.get('ARENA_MODELS') or A_DEF).split(',') if x and (not x.startswith('zly:') or os.environ.get('RELAY_API_KEY')) and (not x.startswith('p4:') or os.environ.get('RELAY4_API_KEY'))]
 ARENA_NAME={'p4:gpt-6.2-astra':'GPT Astra','p4:gemini-3.1-pro-preview':'Gemini Pro','claude-sonnet-5-5':'Claude Sonnet','claude-opus-5-5':'Claude','gpt-6.2-sol':'GPT','zly:grok-4.7':'Grok','grok-4.7':'Grok','claude-opus-5-5[次]':'Claude','deepseek-v4-pro':'DeepSeek Pro','qwen4-max':'Qwen','qwen3.8-max':'Qwen Max','glm-5.4':'GLM','deepseek-v4-flash':'DeepSeek','qwen3.8-flash':'Qwen','glm-5.3-flash':'GLM'}
@@ -300,7 +300,7 @@ if prov and prov[0]=='RELAY_ANY':
                 if v and v.get('auto') and 0<hrs<=NBA_WIN and _age(v)>2 and not v.get('nbaone'):
                     cache[k+'|old']=v;cache.pop(k);REDO_A.add(k)
                 continue
-            if v and v.get('auto') and not v.get('lu') and v.get('lp',0)<2 and 0<hrs<=1.3 and any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts']):
+            if v and v.get('auto') and k in PKS and not v.get('lu') and v.get('lp',0)<2 and 0<hrs<=1.3 and any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts']):
                 cache[k+'|old']=v;cache.pop(k)
                 if sp=='nba' and k in PKS: REDO_A.add(k)  # NBA 多數香港朝早開波，你醒咗睇得到，臨場連擂台重做
     # 瞓前分析：每晚香港時間 22:00 起（最遲 01:59），今晚通宵至明早 11 點前開波嘅今日精選，連擂台重新分析一次（每場一次）
@@ -325,7 +325,7 @@ if prov and prov[0]=='RELAY_ANY':
         for sp in('football','nba'):
             for m in M[sp]:
                 k=key(sp,m);v=cache.get(k);hrs=(ts(m)-now).total_seconds()/3600
-                if v and not v.get('arena') and not v.get('ap') and not v.get('arr') and 0<hrs<=(NBA_WIN if sp=='nba' else 24 if k in PKS else H) and (k in PKS or _aq(m)): cand.append((k in PKS,_bev(m),k,v))
+                if v and not v.get('arena') and not v.get('ap') and not v.get('arr') and 0<hrs<=(NBA_WIN if sp=='nba' else 24 if k in PKS else H) and k in PKS: cand.append((k in PKS,_bev(m),k,v))
         cand.sort(reverse=True);room=max(0,ACAP-an)
         for pk_,_,k,v in cand:
             if not pk_:
@@ -358,7 +358,7 @@ if prov:
         if True:
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
             pk_=k in PKS
-            if k in cache or not (0<hrs<=(NBA_WIN if sp=='nba' else 24 if pk_ else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX or _late(): continue
+            if k in cache or (sp=='football' and not pk_) or not (0<hrs<=(NBA_WIN if sp=='nba' else 24 if pk_ else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX or _late(): continue
             if sp=='football' and not pk_ and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             oldA=None
             try:

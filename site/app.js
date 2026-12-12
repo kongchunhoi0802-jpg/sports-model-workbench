@@ -753,7 +753,7 @@ function renderDogT(L){const el=$('#bd-dog');if(!el)return;const D=L.filter(x=>x
   ${dogRowHTML('只計 AI 話值博',A,'AI 自己揀嘅冷門（唔理模型）')}
   </tbody></table></div><p class="small"><b>AI 有冇用：</b>${dec}</p><p class="small mut">收市賠率比較 = 落注賠率 ÷ 開波前最後賠率 − 1，正數代表你攞到好過收市嘅價。</p>`;}
 function renderArena(){const el=$('#bd-arena');if(!el)return;const R=(DATA.track||{}).arena||[];
-  const intro=`<p class="hint small">Gemini 先上網搜尋最新消息，之後將同一份資料（模型數據、賠率、新聞、首發）交俾 DeepSeek Pro、GPT、Grok、GLM、Claude Sonnet、GPT Astra 同 Gemini Pro 各自分析，完場後比較邊個估得準。只係揀有機會落注嘅場次（每日最多 8 場），費用每場約 ¥0.03–0.05（另加 Grok 按次收費）。</p>`;
+  const intro=`<p class="hint small">Gemini 先上網搜尋最新消息，之後將同一份資料（模型數據、賠率、新聞、首發）交俾 DeepSeek Pro、GPT、Grok、Claude Sonnet、GPT Astra 同 Gemini Pro 各自分析，完場後比較邊個估得準。只分析今日精選同冷門場次（每日最多 8 場），費用每場約 ¥0.03–0.05（另加 Grok 按次收費）。</p>`;
   if(!R.length){el.innerHTML=intro+'<div class="empty small">未有已完場嘅擂台場次，賽果出咗之後會自動出現。</div>';return;}
   el.innerHTML=intro+`<div class="table-wrap"><table class="mini"><thead><tr><th>#</th><th>AI</th><th>場數</th><th>對數損失</th><th>對比莊家</th><th>首選命中</th><th>傾向回報</th><th>冷門值博</th></tr></thead><tbody>${R.map((r,i)=>{const d=r.ll-r.llm;
     return `<tr><td>${i+1}</td><td><b>${esc(r.name)}</b></td><td class="mono">${r.n}</td><td class="mono">${r.ll.toFixed(4)}</td><td class="mono ${d<0?'pos':'neg'}">${d<0?'準過':'差過'} ${Math.abs(d).toFixed(4)}</td><td class="mono">${pctS(r.hit)}</td><td class="mono ${r.lroi>0?'pos':r.lroi<0?'neg':''}">${r.ln?sgn(r.lroi)+`<br><small class="mut">${r.ln} 注</small>`:'—'}</td><td class="mono ${r.droi>0?'pos':r.droi<0?'neg':''}">${r.dn?sgn(r.droi)+`<br><small class="mut">${r.dn} 注${r.dclv!=null?'，收市 '+sgn(r.dclv):''}</small>`:'—'}</td></tr>`;}).join('')}</tbody></table></div>
@@ -1057,7 +1057,7 @@ function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Ob
 function aiShort(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析</div>';const k=v.y+v.n;
   if(!k)return '<div class="pk-ai mut">AI：冇獨立意見</div>';const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut';const g=aiChg(m);return `<div class="pk-ai"><b class="${c}">AI：${v.y} 同意、${v.n} 唔同意</b>${v.c?`<span class="small mut">（${v.c} 個冇講呢個盤）</span>`:''}${g&&!g.same?` <span class="amber small">${m.ai.stage==='bed'?'瞓前':'臨場'}改口</span>`:''}</div>`;}
 function pkWhy1(x){const t=pkWhy(x),i=t.indexOf('。');return i>0?t.slice(0,i+1):t;}
-function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（足球開波前 12 小時、NBA 開波前約 1 小時先會分析）</div>';
+function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（只分析今日精選同冷門：足球開波前 24 小時內、NBA 開波前約 1 小時）</div>';
   const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}
@@ -1172,7 +1172,7 @@ async function init(){
   let live=false;
   try{const r=await fetch(LIVE+'?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json();live=true;}
   catch(e){try{const r=await fetch('data.json');DATA=await r.json();}catch(e2){$('main').innerHTML='<div class="empty">數據載入失敗。</div>';return;}}
-  {const OLD=new Set(['Qwen','Qwen Max','Claude','DeepSeek']);if(DATA.track&&DATA.track.arena)DATA.track.arena=DATA.track.arena.filter(a=>!OLD.has(a.name));
+  {const OLD=new Set(['Qwen','Qwen Max','Claude','DeepSeek','GLM']);if(DATA.track&&DATA.track.arena)DATA.track.arena=DATA.track.arena.filter(a=>!OLD.has(a.name));
    for(const sp of ['football','nba'])for(const m of ((DATA.markets||{})[sp]||[]))if(m.ai&&m.ai.arena)for(const n of Object.keys(m.ai.arena))if(OLD.has(n))delete m.ai.arena[n];}
   const stamp=()=>{const e=$('#stamp');if(!e)return;if(!DATA.generated_at){e.textContent='數據快照 '+DATA.generated;return;}const t=hk(DATA.generated_at),mi=Math.max(0,Math.round((Date.now()-t)/60000));
     const ago=mi<1?'啱啱':mi<60?mi+' 分鐘前':Math.floor(mi/60)+' 小時 '+(mi%60)+' 分鐘前';e.className='stamp'+(mi>45?' old':'');
