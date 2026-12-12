@@ -290,7 +290,8 @@ for sp in('football','nba'):
         if c and key(sp,m) not in PKS: DG.append((max(c),key(sp,m)))
 PKS|={k for _,k in sorted(DG,reverse=True)[:int(os.environ.get('AI_DOGS',999))]};print('今日精選必分析（連冷門）',len(PKS))
 if prov and prov[0]=='RELAY_ANY':
-    H=float(os.environ.get('AI_HOURS',12));MAX=min(MAX,max(0,DCAP-dn));print('AI relay: 今日已分析',dn,'上限',DCAP)
+    H=float(os.environ.get('AI_HOURS',12));MAX0=MAX;MAX=min(MAX,max(0,DCAP-dn));  # 臨場重做（精選）唔受每日上限限制
+    print('AI relay: 今日已分析',dn,'上限',DCAP)
     an=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('arena_asof') or '').startswith(DAY));ACAP=int(os.environ.get('ARENA_DAILY',20));print('AI 擂台今日',an,'上限',ACAP)
     # 開波前 1.3 小時內再分析（首發通常開波前 1 小時公佈；未有首發最多再試一次），只限仲有機會落注嘅場次
     for sp in('football','nba'):
@@ -358,7 +359,7 @@ if prov:
         if True:
             k=key(sp,m);hrs=(ts(m)-now).total_seconds()/3600
             pk_=k in PKS
-            if k in cache or (sp=='football' and not pk_) or not (0<hrs<=(NBA_WIN if sp=='nba' else 24 if pk_ else H)) or not any(r.get('o') for r in m['mkts']) or n>=MAX or _late(): continue
+            if k in cache or (sp=='football' and not pk_) or not (0<hrs<=(NBA_WIN if sp=='nba' else 24 if pk_ else H)) or not any(r.get('o') for r in m['mkts']) or n>=(globals().get('MAX0',MAX) if k+'|old' in cache else MAX) or _late(): continue
             if sp=='football' and not pk_ and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             oldA=None
             try:
