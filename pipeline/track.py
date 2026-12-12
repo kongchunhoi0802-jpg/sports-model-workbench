@@ -173,11 +173,11 @@ for k,x in T['matches'].items():
     for nm,v in ents:
         p=v.get('ml' if nba else 'p3')
         if not p or len(p)!=len(keys): continue
-        t=AR.setdefault(nm,{'n':0,'ll':0.,'llm':0.,'lls':0.,'hit':0,'ln':0,'lp':0.,'dn':0,'dp':0.,'dc':0.,'dcn':0})
+        t=AR.setdefault(nm,{'n':0,'ll':0.,'llm':0.,'lls':0.,'hit':0,'ln':0,'lw':0,'lp':0.,'dn':0,'dp':0.,'dc':0.,'dcn':0})
         t['n']+=1;t['ll']+=_ll(p,i);t['llm']+=_ll(pm,i);t['lls']+=_ll(ps,i);t['hit']+=int(max(range(len(p)),key=lambda j:p[j])==i)
         for l in v.get('lean') or []:
             z=next((z for z in x['mkts'] if z['m']==l['m'] and z['s']==l['s']),None)
-            if z and z.get('pnl') is not None: t['ln']+=1;t['lp']+=z['pnl']
+            if z and z.get('pnl') is not None: t['ln']+=1;t['lp']+=z['pnl'];t['lw']+=z['pnl']>0
         d=v.get('dog') or {}
         if d.get('view')=='值博':
             z=w.get(d.get('s') if d.get('s') in w else ('和' if '和' in str(d.get('s')) else '客勝' if '客' in str(d.get('s')) else '主勝'))
@@ -186,7 +186,7 @@ for k,x in T['matches'].items():
                 t['dn']+=1;t['dp']+=settle('勝負',z['s'],None,o,hs,as_)
                 if z.get('o'): t['dc']+=o/z['o']-1;t['dcn']+=1
 arena_out=[{'name':nm,'n':t['n'],'ll':round(t['ll']/t['n'],4),'llm':round(t['llm']/t['n'],4),'lls':round(t['lls']/t['n'],4),'hit':round(t['hit']/t['n'],4),
-    'ln':t['ln'],'lroi':round(t['lp']/t['ln'],4) if t['ln'] else None,'dn':t['dn'],'droi':round(t['dp']/t['dn'],4) if t['dn'] else None,'dclv':round(t['dc']/t['dcn'],4) if t['dcn'] else None} for nm,t in AR.items() if t['n']]
+    'ln':t['ln'],'lroi':round(t['lp']/t['ln'],4) if t['ln'] else None,'lhit':round(t['lw']/t['ln'],4) if t['ln'] else None,'dn':t['dn'],'droi':round(t['dp']/t['dn'],4) if t['dn'] else None,'dclv':round(t['dc']/t['dcn'],4) if t['dcn'] else None} for nm,t in AR.items() if t['n']]
 OLD={'Qwen','Qwen Max','Claude','DeepSeek'}  # 已停用嘅 AI
 arena_out=[r for r in arena_out if r['name'] not in OLD]
 arena_out.sort(key=lambda r:r['ll'])
