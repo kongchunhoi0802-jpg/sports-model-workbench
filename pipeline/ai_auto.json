@@ -18362,49 +18362,246 @@
   }
  },
  "football|2026-12-12T17:30:00Z|Malaga|Barcelona": {
-  "summary": "榜首巴塞隆拿各項賽事處於9連勝極佳狀態，即使耶馬及柏迪等核心因傷缺陣，整體攻力依然遠勝包尾且聯賽5連敗的馬拉加。馬拉加剛剛易帥由暫代領隊執教，加上多名傷兵在陣，後防難以阻擋巴塞猛烈進攻。",
-  "risk": "巴塞作客面對全守型弱旅若早段未能破門，加上缺少前場主力突破點，可能出現贏波輸盤的風險。",
+  "summary": "榜尾馬拉加聯賽遭逢5連敗兼剛以1:6大敗，教練被解僱由B隊教頭暫代，狀態及士氣極度低迷。巴塞隆拿雖有Lamine Yamal及Pedri傷缺並預計作出陣容輪換，但球隊豪取9連勝狀態火熱，實力遠在主隊之上。客勝優勢極為穩固，惟讓球盤口深達2.5球，在輪換前提下穿盤存在一定變數。",
+  "risk": "巴塞隆拿因傷病及輪換收起部分進攻主力，作客領先後或放慢節奏控制大局，影響大勝淨勝球數。",
   "src": [
    {
-    "t": "beinsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJqfdSwCWpar3wgfj76RIYdt7E1UXi-PfjNB6FXtt-rFZ1x4VSRZ4g5l0FgXB09c0F-JmsO7IWzdYa01xkecT86MSGqQOgZhA1VHZhcz1I3eHkFgxcoyysL7l4gUheFZlctk9vT3H1sNCKX-ZcJG77o5E7PJBfxTZCPfx9mGZJucSzEQ=="
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEy3TLlmGIm21mtFLhLARwxqSoZHi3XaWGqYMjHQoZgytt_zkKsvPpAju89l897PHpl-qcvoxe4m2i8kKUUff5-SEeJg64ih7nLAA8fSB6vzkvZhdDL-F80GJwR65mE61DqJIlm2_GTYfn4yGVV0wrre8fH2ki1i2SSdnHmWWOFXW1SaYRpMwZPVdqOJz-vyVTkn8="
    },
    {
-    "t": "thestatszone.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ6VlqBqkc1TmlqRQAF-dQROQdGON2rP5sKtQ5kL7RRwPjGgo4NJvTyjQs71tdwEIrRRgSddm5pv1RVO5jH5jNaAnwUe5iw_uPD433FKH0QLznIrkVZiUrntxqdbYWO0INA_CVoN1X3AgsSS05c92A9Jbnrf_GkwMB9lKVRl2OAV84Xdbz29eVvmA="
+    "t": "flashscoreusa.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFAAFhOAJ8-sdf7wFyeCAFC9RnWnpldg9cDpECrB2ULQYkQU6REdrNRrWePnzuGpRhSz9hyay2OIm-OoeIz2IwxJYkhfN3z5kmzkgJxsIpkZO90CXMUYiKgf-ZQwuB-VRL9Mij8GO5ZbMYWRNF2CK6YT33t2UlH-2fZy6ILdhvi3bC1g=="
+   },
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgvGSygQB8ZOgZ5xTf15prurCVkFYcfYyRkK77JM4p6Yrg1zlhflgwrrQaMXdFtNfV9GvYnhCxZAyNTtqOfgRLXakTqHEJDNrEcvVyMz7FQr819FA2hx-crFNwB_5LF3Z1UlpMVqka6oMAVapBXvttJ2jticEPNALqKZMnjf5KlQ=="
    },
    {
     "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV4_3J0I1yREmC3M-fZw50GkB739h6fCoR9CwIuP8MA5lI3ik2lmIuodMRVggwZMSrIqsC0iVPS0z_jB-eFkfx20BZ2RpHtVUBh5gmZHXvq2bu0TM0mL1cNLlICmtkQ4N7oRxFT734jZSMuwUWV6Hf7cnpmWQGphTi5MTHCew4WmXSpRJWbes9rwly1Ig8-B1kK05Wgp-qxOHP1vIwbkgyVwxG17QexW-_-u_zD479Jj-sXv24H84dBnRUGA5cXViVN3_qk3iwecO9jKgPy83D--H58nVHCHzTnuVk-w=="
-   },
-   {
-    "t": "goal.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJo5okhJ9oH3uOTRqpxdIS4GlM0Dpt79IAKCzkpxSL4bsM70On6fqwOtFZHDHp7xqniN_jsQYW58YQSvdcbrliQMppQX3j1_pX8dKFAGES6uRkfATHIzHzbU18VaySkD6uC1CgMLUwnY-sGsxmr8a6cx1t8bAlwP8TuFyWM3KVsO_nI-D0xQgaW6_XX7rmdvVND3x8scDOUpDk9CaJa_mngh5jvalVHySwC7zN1cqiugqK"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM2qHXMSZW-2awZswGyFrvSA-rvjgy9wSwQmdHK3Nkzw4Ei9p3PLzsfRbwCcT0yTJmK06v2hzRrw7rQEG_hMhzTRcO-GaelLGEC4--bGwi1rx5hm0XQWgyGySNNIdlDueVBlMdgHh0qler87KnXtCjlLAVORLJlW1mnJNLwpXD7TCdiHQTyDYKawF2gHcqXs7wIv7DJpO8_uccGQr9S5JCo0XQ2AaaKC_BOfDcu_SFPoaocvqEoEaEgt0Cg1hzQpEZGbJ9KaMefMReSEk7_YqBOA=="
    }
   ],
   "p3": [
-   0.055,
-   0.085,
-   0.86
+   0.05,
+   0.08,
+   0.87
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-12 13:34 HKT",
+  "asof": "2026-12-12 13:49 HKT",
   "lu": false,
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "主勝",
    "view": "不值博",
-   "why": "馬拉加今季聯賽未嘗一勝且剛遭逢大敗換帥，面對9連勝的巴塞實力懸殊，難以爆冷。",
+   "why": "馬拉加近5場全敗且防線崩潰，剛剛易帥動盪未定，面對9連勝的巴塞級數差距過巨，欠缺爆冷爆發點。",
    "m": "勝負",
-   "o": 16.0,
-   "ev": -0.1858,
+   "o": 13.0,
+   "ev": -0.3384,
    "ps": 0.0509
   },
   "ou": {
    "line": 2.5,
    "over": 0.775
-  }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-12 13:34 HKT",
+   "lean": [],
+   "p3": [
+    0.055,
+    0.085,
+    0.86
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.775
+   }
+  },
+  "first": {
+   "asof": "2026-12-12 13:34 HKT",
+   "lean": [],
+   "p3": [
+    0.055,
+    0.085,
+    0.86
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.775
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.05,
+     0.1,
+     0.85
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 4.33
+     }
+    ],
+    "dog": {
+     "s": "小",
+     "view": "值博",
+     "why": "巴塞缺Yamal、Pedri且預計輪換，馬拉加新帥或先求穩；2.5小賠率4.33，較我估約三成機會率有值博率。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.7
+    },
+    "summary": "首發未公佈，馬拉加有 Carlos Dotor 腿筋傷缺，巴塞缺 Lamine Yamal 及 Pedri，且預計輪換；馬拉加聯賽5連敗、剛1:6負西維爾並換上B隊教練暫代，巴塞則9連勝。勝負盤客勝約1.08-1.15，我估巴塞勝率約85%，與市場相若，未見主勝/和/客勝有明顯值博。大小2.5大分賠率僅1.22，市場對大分非常樂觀；但巴塞缺創造力且輪換、馬拉加新帥或先求穩，我估小分約30%，高於4.33的保本約23%。因此低信心lean小分，風險是巴塞即使輪換仍可能大勝，馬拉加防線剛失6球。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.06,
+     0.09,
+     0.85
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "小",
+     "view": "不確定",
+     "why": "小 2.5 暫估 22%，低過主報價 4.33 嘅保本率 23.1%。Betfair 交易所 5.1 嘅未扣佣保本率約 19.6%，但完整首發同近期射正未能核實，現有資料不足以確認呢個差距。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.78
+    },
+    "summary": "按你提供嘅消息暫估，馬拉加聯賽五連敗兼換帥，Carlos Dotor 據報缺陣，即使有主場之利，巴塞仍然係明顯熱門。巴塞據報九連勝，但 Lamine Yamal 同 Pedri 傷缺，加上可能輪換，我估客勝 85%，較主報價 1.154 嘅保本率 86.7% 略低，亦較 Bet365 等較短客勝報價嘅保本率低超過 3 個百分點。馬拉加上輪失六球只反映一場賽果，現有資料欠缺兩隊近期射正同入球轉化數據，計及巴塞進攻人腳變動，我估大 2.5 為 78%，較主報價保本率 82.0% 低約 4 個百分點。傷停同近況消息欠缺可核對日期及連結，亦未有完整首發可比較，停賽情況未明，所以按主報價冇投注傾向。",
+    "ind": 1
+   },
+   "GLM": {
+    "p3": [
+     0.055,
+     0.105,
+     0.84
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 4.33
+     }
+    ],
+    "dog": {
+     "s": "小 2.5",
+     "view": "值博",
+     "why": "巴塞缺Yamal、Pedri兩名創造核心兼預計輪換，我估小2.5約27%，高過保本所需23%；馬拉加換帥後或先求穩守壓低節奏。但馬拉加上輪失6球防線已崩，值博幅度好薄，只宜細注。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.73
+    },
+    "summary": "馬拉加5連敗、上輪1:6慘負西維爾兼剛解僱Funes由Francis Bravo暫代，另有Carlos Dotor傷缺，狀態同軍心皆差；巴塞9連勝兼力爭52場聯賽不敗紀錄，但Lamine Yamal同Pedri兩大創造核心齊缺陣，而且預計輪換，官方首發亦未搵到，攻力要打折扣。我估客勝約84%，低於賠率隱含約87%（各莊由1.08至1.154、交易所僅1.13，市場明顯比我進取），差異主因係巴塞缺兩名組織核心加輪換。大小我估大2.5僅約73%，明顯低於市場隱含約82%：按過往教訓，射門創造力下降時唔好對大波過分樂觀，而且馬拉加新帥上場多數先泊大巴穩守。因此全場只有小2.5（4.33，保本只需約23%）屬邊緣值博，信心低。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.06,
+     0.11,
+     0.83
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "馬拉加雖然有被輪換球隊對手嘅些微機會，但 5 連敗、1:6 慘敗、換帥加傷兵，13 倍以上賠率只反映約 7% 機會，我估約 6%，冇被低估。",
+     "m": "勝負",
+     "o": 13.0,
+     "ev": -0.3384,
+     "ps": 0.0509
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.78
+    },
+    "summary": "馬拉加聯賽 5 連敗、上輪 1:6 負西維爾，又換上 B 隊教練 Francis Bravo 暫代，加上 Carlos Dotor 傷缺，防守與士氣都差。巴塞近 5 場全勝，高踞榜首，但 Yamal 及 Pedri 缺陣，預計大幅輪換，而首發同停賽名單搵唔到，所以主力缺陣對上陣陣容嘅影響未能確認。我估巴塞勝率約 83%，同賠率去水後約 82.6% 相若，但低過保本所需 86.7%，所以勝負冇價值。大 2.5 我估約 78%，低過保本 82%，加上巴塞輪換、兩名創作核心缺陣，進攻創造力有下降風險，唔宜對大波過分樂觀。讓球方面，DraftKings 同 Bet365 嘅 2.5 盤賠率排列互相矛盾，我估巴塞贏 3 球或以上約 42%，兩邊都冇明顯優勢。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.06,
+     0.1,
+     0.84
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 4.33
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "馬拉加五連敗且近仗大敗，暫代教練與攻守狀態均有不確定性；估計主勝機率低於13.0賠率的保本門檻。",
+     "m": "勝負",
+     "o": 13.0,
+     "ev": -0.3384,
+     "ps": 0.0509
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.75
+    },
+    "summary": "按提供資料，馬拉加五連敗且剛以1:6告負，換帥後由暫代教練領軍；巴塞九連勝，但 Pedri、Lamine Yamal 缺陣，且預計輪換，首發未有資料可核實。我的客勝估計為84%，略低於賠率1.154所需約86.7%；大2.5估75%，比1.22賠率所需約82%低約7個百分點，考慮輪換及創造力不確定性，不追大。現有資料未能確認賽事、傷停或近況的外部來源，以下只按題目所列資訊估算。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.05,
+     0.1,
+     0.85
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 4.33
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低至中",
+      "o": 1.741
+     }
+    ],
+    "dog": {
+     "s": "小",
+     "view": "值博",
+     "why": "巴塞有進攻核心傷缺且預計輪換，馬拉加易帥後料屯重兵防守避免再大敗，2.5細賠率達4.33具值博空間。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.73
+    },
+    "summary": "馬拉加聯賽5連敗兼剛慘敗易帥，士氣低落；巴塞隆拿雖高踞榜首且9連勝，但有耶馬及柏迪傷缺，加上預計輪換，攻力或受影響。考慮到過往教訓需留意實際埋門效率，巴塞輪換及傷兵削弱攻力，令入球細機率高於賠率預期。馬拉加新帥上任或先求穩守，入球細及主隊受讓有一定值博率。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-12 13:49 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西甲　主隊 Malaga 對 客隊 Barcelona，開賽 UTC 2026-12-12T17:30:00Z\n本地模型預期入球：主 0.79　客 4.36\n- 勝負 主勝 ：賠率 13.0，莊家隱含 7.3%，融合模型 5.1%\n- 勝負 和 ：賠率 9.5，莊家隱含 10.0%，融合模型 7.2%\n- 勝負 客勝 ：賠率 1.154，莊家隱含 82.6%，融合模型 87.7%\n- 大小 大 2.5：賠率 1.22，莊家隱含 78.0%，融合模型 77.3%\n- 大小 小 2.5：賠率 4.33，莊家隱含 22.0%，融合模型 22.7%\n- 讓球 主 2.5：賠率 1.741，莊家隱含 52.9%，融合模型 53.9%\n- 讓球 客 -2.5：賠率 1.952，莊家隱含 47.1%，融合模型 46.1%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [13.0, 9.5, 1.1538461538461537]；sp [2.5, 1.7407407407407407, 1.9523809523809523]；tot [4.5, 2.3, 1.625]\n莊家 Bet365：ml [17.0, 10.0, 1.11]；tot [2.5, 1.22, 4.33]；sp [2.5, 2.03, 1.83]\n莊家 Bet&Win：ml [15.0, 10.5, 1.13]\n莊家 BetVictor：ml [18.0, 9.0, 1.08]\n莊家 Betfred：ml [17.0, 10.0, 1.11]\n莊家 Paddy Power：ml [17.0, 12.0, 1.08]\n莊家 Sky Bet：ml [15.0, 11.0, 1.09]\n莊家 Betfair 交易所：ml [21.0, 13.5, 1.13]；tot [2.5, 1.23, 5.1]；sp [2.5, 2.08, 1.89]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Elche vs. Sevilla - Game Highlights\nESPN 新聞標題：Transfer rumors, news: Arsenal eye Real Betis winger Abde Ezzalzouli\nESPN 新聞標題：Hansi Flick suggests Barcelona leaning towards no January signings\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：馬拉加有 Carlos Dotor 腿筋受傷缺陣；巴塞有 Lamine Yamal 及 Pedri 傷缺。停賽：搵唔到。\n**首發名單**：已公佈或完整預計首發：搵唔到。\n**換帥及輪換**：馬拉加慘敗後解僱領隊 Funes，由 B 隊教練 Francis Bravo 暫代帥印；巴塞預計將作輪換。\n**近5場成績與狀態**：馬拉加聯賽 5 連敗（上輪 1:6 負西維爾）排榜尾；巴塞近期 9 連勝（近 5 場全勝，剛挫曼城及切爾達）高踞榜首。\n**其他新聞**：巴塞此役力爭打破連續 52 場聯賽非勝即和的歷史紀錄。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西甲　主隊 Malaga 對 客隊 Barcelona，開賽 UTC 2026-12-12T17:30:00Z\n本地模型預期入球：主 0.79　客 4.36\n- 勝負 主勝 ：賠率 13.0，莊家隱含 7.3%，融合模型 5.1%\n- 勝負 和 ：賠率 9.5，莊家隱含 10.0%，融合模型 7.2%\n- 勝負 客勝 ：賠率 1.154，莊家隱含 82.6%，融合模型 87.7%\n- 大小 大 2.5：賠率 1.22，莊家隱含 78.0%，融合模型 77.3%\n- 大小 小 2.5：賠率 4.33，莊家隱含 22.0%，融合模型 22.7%\n- 讓球 主 2.5：賠率 1.741，莊家隱含 52.9%，融合模型 53.9%\n- 讓球 客 -2.5：賠率 1.952，莊家隱含 47.1%，融合模型 46.1%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [13.0, 9.5, 1.1538461538461537]；sp [2.5, 1.7407407407407407, 1.9523809523809523]；tot [4.5, 2.3, 1.625]\n莊家 Bet365：ml [17.0, 10.0, 1.11]；tot [2.5, 1.22, 4.33]；sp [2.5, 2.03, 1.83]\n莊家 Bet&Win：ml [15.0, 10.5, 1.13]\n莊家 BetVictor：ml [18.0, 9.0, 1.08]\n莊家 Betfred：ml [17.0, 10.0, 1.11]\n莊家 Paddy Power：ml [17.0, 12.0, 1.08]\n莊家 Sky Bet：ml [15.0, 11.0, 1.09]\n莊家 Betfair 交易所：ml [21.0, 13.5, 1.13]；tot [2.5, 1.23, 5.1]；sp [2.5, 2.08, 1.89]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Elche vs. Sevilla - Game Highlights\nESPN 新聞標題：Transfer rumors, news: Arsenal eye Real Betis winger Abde Ezzalzouli\nESPN 新聞標題：Hansi Flick suggests Barcelona leaning towards no January signings\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：馬拉加有 Carlos Dotor 腿筋受傷缺陣；巴塞有 Lamine Yamal 及 Pedri 傷缺。停賽：搵唔到。\n**首發名單**：已公佈或完整預計首發：搵唔到。\n**換帥及輪換**：馬拉加慘敗後解僱領隊 Funes，由 B 隊教練 Francis Bravo 暫代帥印；巴塞預計將作輪換。\n**近5場成績與狀態**：馬拉加聯賽 5 連敗（上輪 1:6 負西維爾）排榜尾；巴塞近期 9 連勝（近 5 場全勝，剛挫曼城及切爾達）高踞榜首。\n**其他新聞**：巴塞此役力爭打破連續 52 場聯賽非勝即和的歷史紀錄。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。"
  }
 }
