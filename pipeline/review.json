@@ -11777,7 +11777,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-12T19:45:00Z|Waregem|Standard": {
   "sp": "football",
@@ -11920,7 +11920,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-12T20:00:00Z|Zwolle|Excelsior": {
   "sp": "football",
@@ -12043,7 +12043,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T20:00:00Z|Las Palmas|Celta B": {
   "sp": "football",
@@ -12111,6 +12111,6 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  }
 }
