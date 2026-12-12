@@ -18314,5 +18314,97 @@
    "line": 2.5,
    "over": 0.49
   }
+ },
+ "football|2026-12-12T17:30:00Z|Man City|Chelsea": {
+  "summary": "曼城近5場英超僅得1勝且周中歐聯告負，狀態略見起伏，但陣容相對齊整僅高華錫成疑；車路士聯賽迎來兩連勝（包括3:0大勝利物浦），惟防線及前場仍受列斯占士、祖奧柏度等多名主力傷缺困擾。盤口開出曼城主讓半球低水，主勝隱含率接近六成，考慮到曼城近況低迷但車路士傷缺嚴重，盤口定價合理。",
+  "risk": "曼城若持續近期低迷的進攻效率，車路士反擊及彭馬的個人能力有機會逼和甚至偷襲得手。",
+  "src": [
+   {
+    "t": "football.london",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEOeMF69LuAHG2722gkcImEn1agi4ZU0wx_pWirweR0of8tsezVr3uCO7wZWDsKXMLV7SnmiJ1mHUQ8RjdE3lMvW3EYbA6wnWglBAfZ19AuYtuln9xyroRXNBGbJ8pLJJj0lY0dJ29YmT4MktdhZDXDylKJ4PsPt4ejdLZeFyiT-OFSYb4nWY="
+   },
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ1e_ivO818xyh6bIXVvYe6ikt08aVBRHOTfct3aNNjoP3tMws_GBV7DvoKN74Z1LH1YsQsZXzicH0FACjb7Ha0LQ8IWUP6I4osFes1pucjoxdWKqfCxpRHGFmEncfWsN_V9ZqOlb6g-4PN98CqwoZBJlq5-J5L5hhq5v9PJxUPtHBepR9dw=="
+   },
+   {
+    "t": "goal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF85E9ymbtIggCkgDmhaw3T22HeRDRVBKwWj6fq04V7eUypmNTHB1NYYKRAjO9Nw-rX-XbCfV7d1GpLsmahmOf6xEPUH6JhHslBHtIVJUb9RQSDAbElfdPwdBgiEZqyrOd3DB6U9Q7sGDOc0Wmzlu8QUAVveAKbx-B1Z-TQTk9OA9nX15eV4s6H6Mrc7zSBMIsC8mL51A1Bku0cpcmDYxMmtoYb"
+   },
+   {
+    "t": "statz.ai",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFARkA1gmrMxnPb7MMGysXLWju5o81rqKD6Xsqf6URfmYPY5ml_PK_2o-L1UOuPeg3YY5vlMTncuwtHSx3d-H0061pDTbil-rD6c-I2iVWe05n0DcS1EtSlQowITO87rAqJkmAkeRc7b7MHxg=="
+   }
+  ],
+  "p3": [
+   0.58,
+   0.22,
+   0.2
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 13:33 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "車路士雖處兩連勝，但受制於列斯占士等主力傷患，加上作客面對主場火力強大的曼城，4.8倍客勝賠率未見明顯值博溢價。",
+   "m": "勝負",
+   "o": 4.8,
+   "ev": -0.1422,
+   "ps": 0.1787
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.65
+  }
+ },
+ "football|2026-12-12T17:30:00Z|Malaga|Barcelona": {
+  "summary": "榜首巴塞隆拿各項賽事處於9連勝極佳狀態，即使耶馬及柏迪等核心因傷缺陣，整體攻力依然遠勝包尾且聯賽5連敗的馬拉加。馬拉加剛剛易帥由暫代領隊執教，加上多名傷兵在陣，後防難以阻擋巴塞猛烈進攻。",
+  "risk": "巴塞作客面對全守型弱旅若早段未能破門，加上缺少前場主力突破點，可能出現贏波輸盤的風險。",
+  "src": [
+   {
+    "t": "beinsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJqfdSwCWpar3wgfj76RIYdt7E1UXi-PfjNB6FXtt-rFZ1x4VSRZ4g5l0FgXB09c0F-JmsO7IWzdYa01xkecT86MSGqQOgZhA1VHZhcz1I3eHkFgxcoyysL7l4gUheFZlctk9vT3H1sNCKX-ZcJG77o5E7PJBfxTZCPfx9mGZJucSzEQ=="
+   },
+   {
+    "t": "thestatszone.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ6VlqBqkc1TmlqRQAF-dQROQdGON2rP5sKtQ5kL7RRwPjGgo4NJvTyjQs71tdwEIrRRgSddm5pv1RVO5jH5jNaAnwUe5iw_uPD433FKH0QLznIrkVZiUrntxqdbYWO0INA_CVoN1X3AgsSS05c92A9Jbnrf_GkwMB9lKVRl2OAV84Xdbz29eVvmA="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV4_3J0I1yREmC3M-fZw50GkB739h6fCoR9CwIuP8MA5lI3ik2lmIuodMRVggwZMSrIqsC0iVPS0z_jB-eFkfx20BZ2RpHtVUBh5gmZHXvq2bu0TM0mL1cNLlICmtkQ4N7oRxFT734jZSMuwUWV6Hf7cnpmWQGphTi5MTHCew4WmXSpRJWbes9rwly1Ig8-B1kK05Wgp-qxOHP1vIwbkgyVwxG17QexW-_-u_zD479Jj-sXv24H84dBnRUGA5cXViVN3_qk3iwecO9jKgPy83D--H58nVHCHzTnuVk-w=="
+   },
+   {
+    "t": "goal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJo5okhJ9oH3uOTRqpxdIS4GlM0Dpt79IAKCzkpxSL4bsM70On6fqwOtFZHDHp7xqniN_jsQYW58YQSvdcbrliQMppQX3j1_pX8dKFAGES6uRkfATHIzHzbU18VaySkD6uC1CgMLUwnY-sGsxmr8a6cx1t8bAlwP8TuFyWM3KVsO_nI-D0xQgaW6_XX7rmdvVND3x8scDOUpDk9CaJa_mngh5jvalVHySwC7zN1cqiugqK"
+   }
+  ],
+  "p3": [
+   0.055,
+   0.085,
+   0.86
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 13:34 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "馬拉加今季聯賽未嘗一勝且剛遭逢大敗換帥，面對9連勝的巴塞實力懸殊，難以爆冷。",
+   "m": "勝負",
+   "o": 16.0,
+   "ev": -0.1858,
+   "ps": 0.0509
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.775
+  }
  }
 }
