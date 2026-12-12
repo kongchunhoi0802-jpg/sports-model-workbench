@@ -11001,7 +11001,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-12T17:45:00Z|Heerenveen|Go Ahead Eagles": {
   "sp": "football",
@@ -11129,5 +11129,133 @@
   ],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-12T18:00:00Z|Maritimo|Rio Ave": {
+  "sp": "football",
+  "utc": "2026-12-12T18:00:00Z",
+  "lg": "葡超",
+  "home": "Maritimo",
+  "away": "Rio Ave",
+  "res": [
+   1,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.1,
+    "ps": 0.4425,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.3,
+    "ps": 0.2953,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3。打和本身就難估。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.5,
+    "ps": 0.2622,
+    "pnl": 2.5,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.05,
+    "ps": 0.4611,
+    "pnl": 1.05,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 3 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.741,
+    "ps": 0.5389,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 3 球，入波效率異常地高。模型估呢注有 54% 會中，即係本身都有 46% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.05,
+    "ps": 0.433,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.69,
+    "ps": 0.567,
+    "pnl": 0.69,
+    "rec": 1,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "16",
+    "shotsOnTarget": "4",
+    "wonCorners": "10",
+    "possessionPct": "49.3",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "7",
+    "shotsOnTarget": "3",
+    "wonCorners": "2",
+    "possessionPct": "50.7",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "19'",
+    "Goal",
+    "Goal! Marítimo 0, Rio Ave 1. Tamble Monteiro (Rio Ave) left footed shot from the left side of the box to the b"
+   ],
+   [
+    "51'",
+    "Goal",
+    "Goal! Marítimo 1, Rio Ave 1. Samuel Bamba (Marítimo) right footed shot from the centre of the box to the botto"
+   ],
+   [
+    "90'+1'",
+    "Goal",
+    "Goal! Marítimo 1, Rio Ave 2. Jalen Blesa (Rio Ave) left footed shot from very close range to the bottom left c"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
  }
 }
