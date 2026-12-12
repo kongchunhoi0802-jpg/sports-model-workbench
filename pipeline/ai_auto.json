@@ -18627,5 +18627,276 @@
   "arena_asof": "2026-12-12 13:49 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西甲　主隊 Malaga 對 客隊 Barcelona，開賽 UTC 2026-12-12T17:30:00Z\n本地模型預期入球：主 0.79　客 4.36\n- 勝負 主勝 ：賠率 13.0，莊家隱含 7.3%，融合模型 5.1%\n- 勝負 和 ：賠率 9.5，莊家隱含 10.0%，融合模型 7.2%\n- 勝負 客勝 ：賠率 1.154，莊家隱含 82.6%，融合模型 87.7%\n- 大小 大 2.5：賠率 1.22，莊家隱含 78.0%，融合模型 77.3%\n- 大小 小 2.5：賠率 4.33，莊家隱含 22.0%，融合模型 22.7%\n- 讓球 主 2.5：賠率 1.741，莊家隱含 52.9%，融合模型 53.9%\n- 讓球 客 -2.5：賠率 1.952，莊家隱含 47.1%，融合模型 46.1%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [13.0, 9.5, 1.1538461538461537]；sp [2.5, 1.7407407407407407, 1.9523809523809523]；tot [4.5, 2.3, 1.625]\n莊家 Bet365：ml [17.0, 10.0, 1.11]；tot [2.5, 1.22, 4.33]；sp [2.5, 2.03, 1.83]\n莊家 Bet&Win：ml [15.0, 10.5, 1.13]\n莊家 BetVictor：ml [18.0, 9.0, 1.08]\n莊家 Betfred：ml [17.0, 10.0, 1.11]\n莊家 Paddy Power：ml [17.0, 12.0, 1.08]\n莊家 Sky Bet：ml [15.0, 11.0, 1.09]\n莊家 Betfair 交易所：ml [21.0, 13.5, 1.13]；tot [2.5, 1.23, 5.1]；sp [2.5, 2.08, 1.89]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Elche vs. Sevilla - Game Highlights\nESPN 新聞標題：Transfer rumors, news: Arsenal eye Real Betis winger Abde Ezzalzouli\nESPN 新聞標題：Hansi Flick suggests Barcelona leaning towards no January signings\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**：馬拉加有 Carlos Dotor 腿筋受傷缺陣；巴塞有 Lamine Yamal 及 Pedri 傷缺。停賽：搵唔到。\n**首發名單**：已公佈或完整預計首發：搵唔到。\n**換帥及輪換**：馬拉加慘敗後解僱領隊 Funes，由 B 隊教練 Francis Bravo 暫代帥印；巴塞預計將作輪換。\n**近5場成績與狀態**：馬拉加聯賽 5 連敗（上輪 1:6 負西維爾）排榜尾；巴塞近期 9 連勝（近 5 場全勝，剛挫曼城及切爾達）高踞榜首。\n**其他新聞**：巴塞此役力爭打破連續 52 場聯賽非勝即和的歷史紀錄。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
   "arr": 1
+ },
+ "football|2026-12-12T13:00:00Z|Pau FC|St Etienne": {
+  "summary": "保羅近況低迷錄得各項賽事3連敗，反觀聖伊天位列榜首且近5次交手取得4勝，往績全面壓制。聖伊天雖有Boakye及João Ferreira傷缺，但門將Larsonneur有望復出，客勝賠率約1.71已充分反映實力差距，惟缺乏足夠水位優勢。",
+  "risk": "聖伊天上輪進攻受阻僅能0-0悶和，前場傷兵或影響埋門把握力，提防客戰遭主隊悶和。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLrtTCg04xoM4HxaYBLGIPwvCyxbb7EirmBzsxywt6cVXk2l_KPDKMDb0E_2lIXIi_cdYyTLYZH3LSH5W8XWM2rS_fZr_HVPtdrw4-VaR-vWCwUum9OmIcAIW0FC6XcZZ0Ic_voj5Wp0nn89clpQhv5j9ZACKOHJ-PMcQdqNWFxaKG_KT8mplM"
+   },
+   {
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGixLTkB0xwK29Sd1HaDgZAEbYo2QyoS2Iv1FHkj9QAy4DP_Nqo9kxfzdyClQshpxjO1FLLHzMEsqlJe7o66UpxE7NUHdAUMOwViLwLcfRYoBb7ihCutYidUyJRhleI80fPtRk9B23SwhiANnaThLUbkQrzDlbeVV8lWLIlJrWsZcGDehLFphyHfCDKW89K4fQkeFi2FkNgw4uUYug="
+   },
+   {
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPZjqm6uAr5mLEqCItX0qeeYS7XwROW0CmY0qZ1SDDUzhZm52eB9x7UynoFHwlihDhEiqv8NZRiK8MVpdIDOkbxee70NDyDXo1NMIoqv7NTrhLb284JVGab-pKatJoDOmTnTqIOMlD8yZ9eeLa_I7iRidGZsezHfVRtXPu1G2HY3zef-6pLfnS9nOpIlObeI6o5cGyQlrNGve0P_M="
+   },
+   {
+    "t": "footystats.org",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGkQ3Fhuj-gWXi9sy_hE5wCe3dC5lYcZZKyKD4ROd-7b3sNe7WwAY82p1BW3NU-aDcEeLYEunvSxKewX7OYZuKQIM18UnyRTob3MoULiUls8g9hV6WnrV0Ds8ehkyYtHKJWtn67oF_RNL7pX_gKvU19pKMXAhgcPI="
+   }
+  ],
+  "p3": [
+   0.2,
+   0.26,
+   0.54
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 14:34 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "保羅近期攻防失衡錄得3連敗，面對往績克星兼榜首球隊聖伊天，爆冷勝率未見被低估。",
+   "m": "勝負",
+   "o": 4.8,
+   "ev": 0.0067,
+   "ps": 0.2097
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.48
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.17,
+     0.26,
+     0.57
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "保羅近5次對賽輸4次，兼近況三連敗，主勝賠率雖高但實際值博率低。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": 0.0067,
+     "ps": 0.2097
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "聖伊天雖有 Boakye 與 João Ferreira 傷缺，但近況與榜首實力仍明顯佔優；保羅各項賽事三連敗，近5次交手輸4次，主勝估值低於賠率保本。大小盤方面，兩隊近期攻力唔算突出，聖伊天上仗0-0，大波概率偏向下風，但未到值得重鎚小盤。整體盤口客勝合理偏熱，冷門主勝不值博。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.19,
+     0.25,
+     0.56
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "保羅三連敗，近況與往績均不利；估主勝 19%，低於 4.8 賠率所需的約 20.8%。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": 0.0067,
+     "ps": 0.2097
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "保羅近 5 場 2 勝 3 負並三連敗；聖伊天近 5 場 3 勝 1 和 1 負，且近 5 次交手贏 4 次，整體支持客隊。聖伊天有 Boakye、João Ferreira 傷缺，Larsonneur 或復出；保羅有 Eymard 傷缺，首發未公布，無法比較主力缺陣。按近況與往績估客勝 56%，低於 DraftKings 約 58.3% 的保本率；估小 2.5 為 54%，亦未達其約 56.5% 保本率，兩邊都不列 lean。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.19,
+     0.26,
+     0.55
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "保羅三連敗，聖伊天榜首且近五次交手贏四次，已知傷停不足以扭轉實力差。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": 0.0067,
+     "ps": 0.2097
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "聖伊天高踞榜首，近五場三勝一和一負，上仗0-0和南錫；保羅各項賽事三連敗，近五場兩勝三負。聖伊天缺Boakye、João Ferreira，門將Larsonneur復操或復出，保羅缺Eymard；停賽同正式首發都搵唔到，只預計保羅續由J. Sebas、Benali掛帥，雙方教練仍係Debès同Cathro。近五次交手聖伊天贏四次，客勝仍係方向，但我估約55%，低過1.71隱含約58%超過三個百分點，因作客、兩人傷缺同上仗未破門，短價唔吸引。缺乏射門數據兼上仗0-0，唔追大2.5；主勝4.8未見被低估。",
+    "ind": 1
+   },
+   "GLM": {
+    "p3": [
+     0.2,
+     0.26,
+     0.54
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "保羅三連敗兼近5次交手輸4次，聖伊天雖有Boakye及João Ferreira傷缺，但榜首狀態同往績都明顯佔優，主勝未見被低估。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": 0.0067,
+     "ps": 0.2097
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    },
+    "summary": "保羅近5場2勝3負兼各項賽事3連敗，狀態低迷；聖伊天高踞榜首，近5場3勝1和1負，近5次交手更贏4次，但客軍有Boakye及João Ferreira傷缺，上仗亦只0-0和南錫。我自行估計主勝20%、和局26%、客勝54%，同市場隱含機率相若，冇超過3個百分點嘅分歧，勝負盤冇明顯價值。大小方面，聖伊天剛悶和0-0、保羅攻力成疑，兼記取「射門創造力偏低唔好對大波過分樂觀」嘅教訓，我估大2.5約45%、細2.5約55%，兩邊都未達保本所需，加上過往信心「低」嘅實盤回報偏負，建議今場唔落注，開賽前再核實正式首發。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.22,
+     0.27,
+     0.51
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "保羅雖然主場作戰，但各項賽事 3 連敗，近期交手又輸多勝少。我估主勝約 22%，只比賠率 4.8 保本所需嘅 20.8% 高約 1 個百分點，優勢太細。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": 0.0067,
+     "ps": 0.2097
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "聖伊天有 Boakye 及 João Ferreira 傷缺，Larsonneur 狀態未明；保羅有 Eymard 傷缺，並各項賽事 3 連敗。聖伊天高踞榜首、近 5 場 3 勝 1 和 1 負，近 5 次交手贏 4 次，所以我仍視客隊為較大機會。首發、停賽及輪換資料全部搵唔到，我無法核對主力有冇缺陣。我估客勝 51%，低於 DraftKings 賠率換算嘅約 58%（差約 7 個百分點，扣除水位後仍低約 3 至 4 個百分點）。原因是客隊兩名傷兵及門將情況未明，上仗又只和 0-0，攻力未見突出，加上法乙主場和局及冷門較多。大小波方面，各莊對 2.5 球分歧（DraftKings 偏小，Bet365 及 Betfair 接近平衡），我估大波 46%，雙方射門創造力證據不足，不宜對大波樂觀。所有選項都只有約 1 至 2 個百分點嘅微弱優勢，不足以入 lean。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.18,
+     0.25,
+     0.57
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "估計和局機會率 25%，低於 3.8 賠率所需的約 26.3%；現有資料亦不足以支持冷門方被明顯低估。",
+     "m": "勝負",
+     "o": 3.8,
+     "ev": -0.031,
+     "ps": 0.255
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "聖伊天近五場 3 勝 1 和 1 負、榜首及近五次對賽贏四次，整體形勢較佳；保羅近五場 2 勝 3 負並正值三連敗。聖伊天 Boakye、João Ferreira 傷缺，保羅 Eymard 傷缺；Larsonneur 復操但是否復出未明，亦無已公布首發可核對。資料未提供射門或射正數，故不把近期賽果直接推成大波；我的估計與所列賠率保本率差距均未超過 3 個百分點。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.18,
+     0.25,
+     0.57
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 1.769
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "保羅近期遭遇三連敗狀態低迷，面對榜首的聖伊天難有爆冷本錢。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": 0.0067,
+     "ps": 0.2097
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.44
+    },
+    "summary": "聖伊天目前高踞榜首且往績佔優，相反保羅各項賽事遭遇三連敗，狀態低迷。聖伊天上仗與南錫互交白卷，考慮到過往教訓需留意球隊實際埋門效率，加上保羅攻力疲弱，預計今場入球不多。細盤真實機率（約56%）高於交易所賠率反映的50%，具備一定值博率。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-12 14:34 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：法乙　主隊 Pau FC 對 客隊 St Etienne，開賽 UTC 2026-12-12T13:00:00Z\n本地模型預期入球：主 1.13　客 1.79\n- 勝負 主勝 ：賠率 4.8，莊家隱含 19.8%，融合模型 21.0%\n- 勝負 和 ：賠率 3.8，莊家隱含 24.9%，融合模型 25.5%\n- 勝負 客勝 ：賠率 1.714，莊家隱含 55.3%，融合模型 53.5%\n- 大小 大 2.5：賠率 2.0，莊家隱含 46.9%，融合模型 50.9%\n- 大小 小 2.5：賠率 1.769，莊家隱含 53.1%，融合模型 49.1%\n- 讓球 主 0.5：賠率 2.1，莊家隱含 43.9%，融合模型 42.2%\n- 讓球 客 -0.5：賠率 1.645，莊家隱含 56.1%，融合模型 57.8%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [4.8, 3.8, 1.7142857142857144]；sp [0.5, 2.1, 1.6451612903225805]；tot [2.5, 2.0, 1.7692307692307692]\n莊家 Bet365：ml [4.1, 3.25, 1.75]；tot [2.5, 1.85, 1.95]；sp [0.75, 1.8, 2.0]\n莊家 Bet&Win：ml [4.2, 3.6, 1.8]\n莊家 BetVictor：ml [4.2, 3.6, 1.73]\n莊家 Betfred：ml [4.0, 3.5, 1.73]\n莊家 Paddy Power：ml [4.0, 3.6, 1.75]\n莊家 Sky Bet：ml [3.9, 3.5, 1.73]\n莊家 Betfair 交易所：ml [4.6, 3.75, 1.79]；tot [2.5, 1.86, 2.0]；sp [0.75, 1.84, 2.04]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：French footballer Kenzo Kies drowns in the Rhone River as France swelters in heatwave\nESPN 新聞標題：Why Keito Nakamura could be Japan's ace in the pack in more ways than one\nESPN 新聞標題：PSG-Paris FC among world soccer's closest stadium rivalries\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**Pau FC vs 聖伊天 賽前消息**：\n\n* **傷兵與停賽**：聖伊天有 Boakye 及 João Ferreira 傷缺，門將 Larsonneur 復操或復出；保羅有 Eymard 傷缺。停賽：**搵唔到**。\n* **首發名單**：已公佈首發「**搵唔到**」；保羅預計續由 J. Sebas、Benali 掛帥，聖伊天完整預計首發：**搵唔到**。\n* **換帥與輪換**：雙方無換帥（保羅由 Thierry Debès 執教，聖伊天為 Ian Cathro）；輪換：**搵唔到**。\n* **近5場成績及狀態**：保羅 2 勝 3 負（各項賽事 3 連敗，狀態低迷）；聖伊天 3 勝 1 和 1 負（高踞榜首，上仗 0-0 和南錫，狀態平穩）。\n* **其他新聞**：聖伊天近 5 次交手贏咗 4 次，往績佔優。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。"
+ },
+ "football|2026-12-12T18:30:00Z|Sampdoria|Vicenza": {
+  "summary": "森多利亞雖有恩薜尼及艾斯普薛圖因傷缺陣，但近況回勇且主場戰績穩健。維琴察深陷降班區且剛以1:4慘負，加上換帥及體育總監離職引發管理層動盪，作客難以看好。盤口開出森多利亞讓半球低水，與基本面相符。",
+  "risk": "森多利亞缺少恩薜尼令進攻創造力打折扣，若久攻不下易被換帥後加強防守的維琴察逼和。",
+  "src": [
+   {
+    "t": "primocanale.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYUvF3ZDeN9cRrLvVYcEgwcgdaIRhoHAe2MzMNCUSNSSX9gM6R77IepT8qnYKWzpa0FznON_ppDzOEED76vm05r80u1okNHy3ZN2hE1S9RNUCzbVUx0U4xnR1wPaw2WHTifSAqM79E8saKh9Iv6t-DUj_YHJCV0B1_T1yEf-ZWj_wAALIRMQloqeIbO20dpyQ4bgd9Bj7nflYf1Fm--iSew8NKaGhEbHUVXP9bdlI="
+   },
+   {
+    "t": "ilsecoloxix.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyPWNvTfUarz7JQVfhN0mnpiirLCbjilKMr3lEyb-RozbYHbltBkJTgaBljv1F4-EIBGUFZRBR9F_UKpDzHyfYG5pQ-g2gI7L1dy-jOlTLbkjrTE8XzWxBHEnpThbF9K5HnLu_dP1ge3u-Y3TwdcjosBqS7XzwE3068QLmCYtACPsygQ8v-Q=="
+   },
+   {
+    "t": "bet365.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPflGnUdtszYhQ5PVU_gjBuOo7si2YSeyKOiYacOLnYYvxuQIXvXFIm81ibItfw64dmOktalvBQd4gWbGTPS0_O0tCzAmwy56LcRTLgOONpoJR6xreeAFXFYKWcykOP50nSP-V9NKoxMjJAI9iO9OR0Rsw84s3QBj3wjCIdIMDgpb4CSZ1epxtiq31a-2OpiNEHy9uvzHWI_AlTurINforD6p0tYDUylMH3nO5WzbpTag5fBx-SU3PwdXRid5ROg=="
+   },
+   {
+    "t": "ilsecoloxix.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDgPrdnDLCOKWQ1wFPduG1fRFRVfPYqpiFEEykf84_9YIHhbx2MDXQbmnZK_FBNw9Cz3aXf76uZyJm6LVzZbSfHqqvqxNhG_H3GTJoewS7KKcKmFP5_C8iwXINtKusVDNPM2jE6vH2cqVxGn6zIyOyR98ZdAVtDVMFGDhm4Coo3Ez7u6YDrKEzQ2UTSSHltj9X7vlOqs9y"
+   }
+  ],
+  "p3": [
+   0.525,
+   0.28,
+   0.195
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 14:36 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "維琴察排名第19且剛慘敗，球隊剛易帥兼逢管理層離職動盪，作客缺乏爆冷說服力。",
+   "m": "勝負",
+   "o": 4.6,
+   "ev": -0.0681,
+   "ps": 0.2026
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.445
+  }
  }
 }
