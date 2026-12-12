@@ -16401,12 +16401,54 @@
     },
     "summary": "科隆多名傷兵兼聯賽兩連敗，主勝機會（約20%）明顯低於3.55賠率所需，今仗不宜博冷主勝。萊比錫雖有盧基巴、艾斯迪夫傷缺，古達與仙格尼停賽，但作客六場不敗及陣容較深，客勝約54%仍大致反映盤口。大2.5賠率1.4過熱，因科隆近況攻力疲弱，我估大波約62%，低於保本約71%。小2.5只屬微值博，信心低。",
     "ind": 1
+   },
+   "GLM": {
+    "p3": [
+     0.28,
+     0.27,
+     0.45
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 3.0
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低至中",
+      "o": 1.909
+     },
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.0
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "萊比錫兩名創造型球員停賽兼防線輪換新兵，作客難言穩勝；科隆雖近況差但主場仍有韌性，我估和局約27%，高於4.0保本所需嘅25%。",
+     "m": "勝負",
+     "o": 4.0,
+     "ev": -0.0704,
+     "ps": 0.2324
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    },
+    "summary": "萊比錫雖然各項賽事作客六場不敗，但Gruda同仙格尼停賽令中前場創造力大減，盧基巴受傷加Abdoul Koné首次正選，防線要即砌，所以我估客勝約45%，明顯低於莊家隱含嘅約51%（超過3個百分點）。科隆近5場聯賽只贏1場兼啱啱兩連敗，仲有Schmied、Dallinga等傷兵，主勝值博有限，但和局我估約27%，略高於4.0所需嘅25%。跟過往賽後教訓，兩隊火力都有缺口時唔好盲目追大：Bet365大2.5只開1.4（隱含約71%）明顯進取，我估大球只有約58%，反而細2.5有值。留意盤口矛盾：Bet365開2.5球線但DraftKings開3.5球線，市場預期入球偏多，我對此有保留。",
+    "ind": 1
    }
   },
   "arena_asof": "2026-12-12 10:31 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德甲　主隊 FC Koln 對 客隊 RB Leipzig，開賽 UTC 2026-12-12T14:30:00Z\n本地模型預期入球：主 1.31　客 1.93\n- 勝負 主勝 ：賠率 3.55，莊家隱含 26.2%，融合模型 25.3%\n- 勝負 和 ：賠率 4.0，莊家隱含 23.2%，融合模型 23.2%\n- 勝負 客勝 ：賠率 1.833，莊家隱含 50.6%，融合模型 51.4%\n- 大小 大 2.5：賠率 1.4，莊家隱含 68.2%，融合模型 70.8%\n- 大小 小 2.5：賠率 3.0，莊家隱含 31.8%，融合模型 29.2%\n- 讓球 主 0.5：賠率 1.909，莊家隱含 48.1%，融合模型 47.0%\n- 讓球 客 -0.5：賠率 1.769，莊家隱含 51.9%，融合模型 53.0%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [3.55, 4.0, 1.8333333333333335]；sp [0.5, 1.9090909090909092, 1.7692307692307692]；tot [3.5, 1.9523809523809523, 1.8333333333333335]\n莊家 Bet365：ml [3.75, 4.1, 1.85]；tot [2.5, 1.4, 3.0]；sp [0.5, 1.98, 1.88]\n莊家 Bet&Win：ml [3.6, 4.1, 1.87]\n莊家 BetVictor：ml [3.4, 4.0, 1.8]\n莊家 Betfred：ml [3.6, 4.0, 1.9]\n莊家 Paddy Power：ml [3.6, 4.0, 1.85]\n莊家 Sky Bet：ml [3.6, 4.0, 1.83]\n莊家 Betfair 交易所：ml [3.9, 4.3, 1.94]；tot [2.5, 1.42, 3.25]；sp [0.5, 2.05, 1.94]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense\nESPN 新聞標題：Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?\nESPN 新聞標題：Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**FC 科隆 vs RB 萊比錫賽前消息：**\n\n* **傷兵及停賽**：科隆有史美特（Joel Schmied）、達寧加等多名傷兵，無停賽；萊比錫有盧基巴、艾斯迪夫受傷，古達（Gruda）及仙格尼停賽。\n* **預計首發**：科隆（4-4-2）舒華比、比達等；萊比錫（4-2-3-1）簡古古、紐沙等。\n* **換帥／輪換**：科隆由華格納領軍；萊比錫由迪米捷利斯執教，防線因傷輪換阿杜爾干尼（Abdoul Koné）首次正選。\n* **近 5 場狀態**：科隆聯賽近 5 場僅 1 勝且剛吞兩連敗；萊比錫聯賽 5 場不敗剛告終，但各項賽事作客 6 場不敗。\n* **其他重要新聞**：搵唔到。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德甲　主隊 FC Koln 對 客隊 RB Leipzig，開賽 UTC 2026-12-12T14:30:00Z\n本地模型預期入球：主 1.31　客 1.93\n- 勝負 主勝 ：賠率 3.55，莊家隱含 26.2%，融合模型 25.3%\n- 勝負 和 ：賠率 4.0，莊家隱含 23.2%，融合模型 23.2%\n- 勝負 客勝 ：賠率 1.833，莊家隱含 50.6%，融合模型 51.4%\n- 大小 大 2.5：賠率 1.4，莊家隱含 68.2%，融合模型 70.8%\n- 大小 小 2.5：賠率 3.0，莊家隱含 31.8%，融合模型 29.2%\n- 讓球 主 0.5：賠率 1.909，莊家隱含 48.1%，融合模型 47.0%\n- 讓球 客 -0.5：賠率 1.769，莊家隱含 51.9%，融合模型 53.0%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [3.55, 4.0, 1.8333333333333335]；sp [0.5, 1.9090909090909092, 1.7692307692307692]；tot [3.5, 1.9523809523809523, 1.8333333333333335]\n莊家 Bet365：ml [3.75, 4.1, 1.85]；tot [2.5, 1.4, 3.0]；sp [0.5, 1.98, 1.88]\n莊家 Bet&Win：ml [3.6, 4.1, 1.87]\n莊家 BetVictor：ml [3.4, 4.0, 1.8]\n莊家 Betfred：ml [3.6, 4.0, 1.9]\n莊家 Paddy Power：ml [3.6, 4.0, 1.85]\n莊家 Sky Bet：ml [3.6, 4.0, 1.83]\n莊家 Betfair 交易所：ml [3.9, 4.3, 1.94]；tot [2.5, 1.42, 3.25]；sp [0.5, 2.05, 1.94]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense\nESPN 新聞標題：Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?\nESPN 新聞標題：Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**FC 科隆 vs RB 萊比錫賽前消息：**\n\n* **傷兵及停賽**：科隆有史美特（Joel Schmied）、達寧加等多名傷兵，無停賽；萊比錫有盧基巴、艾斯迪夫受傷，古達（Gruda）及仙格尼停賽。\n* **預計首發**：科隆（4-4-2）舒華比、比達等；萊比錫（4-2-3-1）簡古古、紐沙等。\n* **換帥／輪換**：科隆由華格納領軍；萊比錫由迪米捷利斯執教，防線因傷輪換阿杜爾干尼（Abdoul Koné）首次正選。\n* **近 5 場狀態**：科隆聯賽近 5 場僅 1 勝且剛吞兩連敗；萊比錫聯賽 5 場不敗剛告終，但各項賽事作客 6 場不敗。\n* **其他重要新聞**：搵唔到。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
-  "arr": 1
+  "arr": 2
  },
  "football|2026-12-12T14:30:00Z|Stuttgart|Union Berlin": {
   "summary": "史特加雖逢各項賽事兩連敗，且有查波特等多名守將缺陣，但幸有米圖斯達特傷癒復出穩定防線；客隊柏林聯近況更為慘淡錄得五連敗深陷降班區，加上基迪拉等主力缺陣兼處換帥磨合期。兩隊防線皆有隱憂但柏林聯作客戰力疲弱，史特加主場取勝仍佔明顯優勢。",
@@ -16918,5 +16960,507 @@
   "arena_asof": "2026-12-12 10:38 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德甲　主隊 Dortmund 對 客隊 Augsburg，開賽 UTC 2026-12-12T14:30:00Z\n本地模型預期入球：主 1.84　客 1.02\n- 勝負 主勝 ：賠率 1.513，莊家隱含 61.3%，融合模型 63.6%\n- 勝負 和 ：賠率 4.6，莊家隱含 20.2%，融合模型 20.0%\n- 勝負 客勝 ：賠率 5.0，莊家隱含 18.6%，融合模型 16.4%\n- 大小 大 2.5：賠率 1.4，莊家隱含 68.2%，融合模型 71.9%\n- 大小 小 2.5：賠率 3.0，莊家隱含 31.8%，融合模型 28.1%\n- 讓球 主 -1.5：賠率 2.25，莊家隱含 41.4%，融合模型 40.6%\n- 讓球 客 1.5：賠率 1.588，莊家隱含 58.6%，融合模型 59.4%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.5128205128205128, 4.6, 5.0]；sp [-1.5, 2.25, 1.5882352941176472]；tot [3.5, 1.8695652173913042, 1.9090909090909092]\n莊家 Bet365：ml [1.53, 4.75, 5.25]；tot [2.5, 1.4, 3.0]；sp [-1.0, 1.85, 2.0]\n莊家 Bet&Win：ml [1.52, 4.75, 5.25]\n莊家 BetVictor：ml [1.5, 4.33, 4.8]\n莊家 Betfred：ml [1.53, 5.0, 5.0]\n莊家 Paddy Power：ml [1.53, 4.75, 5.0]\n莊家 Sky Bet：ml [1.53, 4.6, 5.0]\n莊家 Betfair 交易所：ml [1.59, 5.0, 5.6]；tot [2.5, 1.42, 3.25]；sp [-1.0, 1.92, 2.04]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense\nESPN 新聞標題：Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?\nESPN 新聞標題：Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n* **傷兵與停賽**：多蒙特門將高比爾（Gregor Kobel）膝傷年內缺陣，安頓（Waldemar Anton）、施雲遜等傷缺；奧格斯堡僅中堅麥森馬（Chrislain Matsima）成疑。雙方停賽：搵唔到。\n* **預計首發與輪換**：換教練：搵唔到。多蒙特預計排 3-5-2，由米亞（Alexander Meyer）頂替把關，前線或輪換法比奧施華（Fabio Silva）正選；奧格斯堡預計排 3-4-2-1。\n* **近況**：多蒙特周中歐聯 2:1 絕殺國米，暫列德甲榜首；奧格斯堡各項賽事 4 連勝（聯賽 3 連勝兼盃賽晉級八強）。近 5 場完整賽果：搵唔到。\n* **其他新聞**：此仗為多蒙特 2026 年最後一場主場比賽。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。",
   "arr": 1
+ },
+ "football|2026-12-12T15:00:00Z|Liverpool|Leeds": {
+  "summary": "利物浦近期吞下兩連敗狀態下滑，今仗更有麥卡利士打及巴高拿停賽，加雲貝治傷缺且雲迪克上陣成疑，中後場實力大打折扣。列斯聯近5場聯賽豪取4勝走勢強勁，僅落後主隊兩分。莊家開出利物浦讓半球偏熱，主隊面臨重大考驗。",
+  "risk": "利物浦主場威力猶在，且列斯聯作客強敵時防線穩定性仍有待考驗。",
+  "src": [
+   {
+    "t": "liverpoolfc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQLG3H8N8bJd12uycNC-fRvWLLhWxuuTS490jN_yhaPBzPsV4Stwf4jXi5R-IYUCZ-VGBD6yQ7vGPAlBDupr1VFJ1-RrK_R4m9qc_kYbJ9Vr4sqKzHNoPiuR_3fNzeGPQHBDXL9Q1hdhfgldRr9-0ScU0VZPUK5j8_EnWWqMa2cMI6oIsrAXBe1306sTij2A=="
+   },
+   {
+    "t": "xscores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRUMyfQwNiGonebyeXvZ9N5oECqU4GBrCYwTEWYYGDvfvMYZBwIrKyXOIyKui1VVkfJMd0Fwd60GVsUyKIphR0rYN1tK8Yoym6OZpo1kZoDYnlJZvP486oZRK6VHPRxOE_M9UI24axbtrEzxCGbj0yGxx8FA82mssOJm-uF_Vbre3FOWTYeBs="
+   },
+   {
+    "t": "thisisanfield.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH29jA5rKV4xMcpmmu5jToZiskh3KCHWc_Hzik_XucrS887IvWwfe-7PujRvDW3qnB49kqe0hlGI0JIIcT9QfT26Dq_P6HtMIKk5iJ81ozOvq1yFWiuoVLRMhO8uLzuZMxwAya42dnM4yEVtemZknQXztsL4wSPGi0iHfjwDjYLrCNC08cHOqvb2XNxDsWaE6xg3Uw="
+   },
+   {
+    "t": "liverpoolfc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBRxqA-aL_KiBMoysImBP-DXzaDOQOalKa4v_l7jJ5oq9iMkXvd5ep5ITpTkSQAokvfu9hsV8FG9dBj4yXW8u_uTkLVCUnm-jJv4_0phSMEaPx6mAvO1n7hEsvSE6mWwGT_THkp0QAip67tfshzLt4AFh7pGEQn4BV_Ghc55XvMb9iT0PyweW1ZkjDhO4cO9B-BXP0GpA12r4JbTk="
+   }
+  ],
+  "p3": [
+   0.47,
+   0.28,
+   0.25
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:02 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "利物浦多名中後場主力停賽及受傷兼處連敗，列斯聯近5戰4勝近況甚佳，作客賠率逾4倍具博取價值。"
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Cardiff|Southampton": {
+  "summary": "卡迪夫城後防線遭受嚴重傷兵潮打擊，包括菲斯、奧梳、張伯斯及柏利尼格等多名守將缺陣，被迫大幅變陣防線脆弱。修咸頓雖有中場費連唐斯傷缺，但整體實力與進攻配置依然佔優。盤口開出客讓半球偏向客勝，但考慮到雙方近況均錄得和局，市場定價已大致反映雙方戰力差距。",
+  "risk": "卡迪夫城殘陣出擊或採取極度收縮防守戰術，令進攻節奏拖慢並增加悶和風險。",
+  "src": [
+   {
+    "t": "sportin.wales",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqz-uDU4dd_LiaQLNElSOP5NDaJdeC1CIEEUa4eWXiADBNhg0QuhXTY1y4Q6SqeLpuJGnghIYVOxJS22w5xvubdNvAHiiEGKhphhv5bcZOBhbtRM1Z4SxCKp3C65J9MK3vIlwsBDjhbSHRucvLovPr6tZ6pz6otOc="
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3nthKSkG19G8NbKxEgGmtEsD47H66HWEUzou70rOl1R-brdSQl7cjbPTfxvDMLkFifiLMOPq508JoVEztLP7CgV8clfUtKi3aglGeVaBOnNdkpxRgQOMOjsCO2HGtS3PymKLKZKLBQ4f0oSnIOfspl_D27BN6amyFFroZOA=="
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3nthKSkG19G8NbKxEgGmtEsD47H66HWEUzou70rOl1R-brdSQl7cjbPTfxvDMLkFifiLMOPq508JoVEztLP7CgV8clfUtKi3aglGeVaBOnNdkpxRgQOMOjsCO2HGtS3PymKLKZKLBQ4f0oSnIOfspl_D27BN6amyFFroZOA=="
+   },
+   {
+    "t": "betimate.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3AQHI-V2Bqur9CZuyAVh6cBQWzZsD737JWfgoEAV7hYfJT3wD-q7QKqfFCBUhghp6ynfhznEq4tWWqdlBV-IncbLX96o2fgYoyCFLAIGovdjiF0gdBGv-dncHPD8K__i90LE-kahPAUvf7i8i6VWysNNFAx75CgnankcxDRUOo8EqweXH4MeDzZpa5TprtTcCZes8Qe4L_TaCib4DC7E="
+   }
+  ],
+  "p3": [
+   0.32,
+   0.24,
+   0.44
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:03 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "卡迪夫城防線主力傷兵滿營，面對火力充裕的修咸頓難以保持清白之身，冷門主勝值博率低。",
+   "m": "勝負",
+   "o": 2.85,
+   "ev": -0.0396,
+   "ps": 0.337
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.7
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Sheffield United|Burnley": {
+  "summary": "錫菲聯近況連和（聯賽 4 連和），防線雖有杜靴迪等傷員缺陣，但整體實力依然高於聯賽 20 場僅 2 勝、深陷降班區的般尼。般尼亦有卡爾獲加等多名主力傷缺，客場反撲能力存疑。盤口主勝開在 1.87 左右，反映主隊優勢但未算一面倒，雙方近期把握力平平下宜審慎看待。",
+  "risk": "錫菲聯近 5 場聯賽錄得 4 場和局，攻力與埋門效率反覆，有再度失分言和的風險。",
+  "src": [
+   {
+    "t": "btfstats.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9M1FZ1YQYxIYX0hsAnMIuHQv5GupfgFJZdklWlSGt0w5bC8aaPJoOOiELiXc3zAn6mjrrnQjkDW-7iAHbmxVcxl1rqBtLE5wboxa2VNymHDDZSRtzl4Zrj2ekbs9caXA81smIgKZpzHTXctX3GH9R5rcP0C4w3HLRtHiQUPH4n2cx6hO7"
+   },
+   {
+    "t": "footballpredictions.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGpzJiknFKnHorbXb8DKQyGgQTOfzO8xpw0LEiF05J4IFCoZ70e3siPcu298-t8HmVREF5tX07GKV4pjmTBlyDJW_WusWg-3-C7I15k6c5ZIfCljG4kTy1QnZi3XCYVFFkyo2-XodB59kh8_r2OGGV8TCzecUjXet3KeB6Us1FPWaDOg2BeFF6SZPxVel8l3BH3uvgmHhD08ZDLFZ7qzeo0T5S-Zomdf1ped8amxEfLtFx7NU="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGZzuiYeqsWIQibWlbUXX4xzw3IFrCbHdLubbN0xz7pGR-XNakV1yNn-SFbsHMTXuilqjAUMchdansqdVt8L5lPizTB5Mrjvdh0AUHzi3tPOL3vWCv6jsb1shRXMWL8FI9cXNvhvadGKbDe4mMgYlrnQWZtOUjHe6D248E21m6zMYZ2m40DCDnLk-Ng8QYgMo1LYJdkg4jfmGfhCr8Evh6_tgDEzUrEHgq"
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm0fuAyudB8FTXi6BsHZSCtzciZoNCH3rtQI6gQ2aSW3ah9Q62woCViKF6CNP0_EiaqIFcdQoFhEVG6WXZE1AONA9AfFlSTlIszogi3h7vKANy9OHYYtwQueHdSPsn78XwOzNyeWomTKeAUTnBdN0j0xqM_FBqxYGjCv_1bWBbYAQb78XID3NwtleypE7DgoHVfRT9pgkVcurjx9gyTGsH5XbITlNpsM2TeTEQ_hj3WzZFciyl_wZW"
+   }
+  ],
+  "p3": [
+   0.5,
+   0.27,
+   0.23
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:03 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "般尼聯賽 20 場僅得 2 勝且多名主力傷缺，雖然錫菲聯近期頻繁打和，但客隊進攻乏力難以在客場全取三分。",
+   "m": "勝負",
+   "o": 4.0,
+   "ev": -0.1214,
+   "ps": 0.2197
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Wolves|Millwall": {
+  "summary": "狼隊雖有魯爾占美尼斯等多名傷兵缺陣，但近11場保持不敗穩居榜首，整體戰力依然佔優。米禾爾近兩場不敗稍見起色，但作客實力與榜首存在明顯差距。考量到狼隊進攻主力缺陣且近期勝仗多為小勝，本場主隊全取三分機會大但未必能輕鬆大勝。",
+  "risk": "狼隊前場傷兵較多或影響進攻轉化率，若久攻不下提防米禾爾死守逼和。",
+  "src": [
+   {
+    "t": "wolves.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhkJpKQF2bIaBPaAtuRfTs-SBDd_wRPjIfwaSgrIVhmlBJE7kOXW6d3G7Gd3DNx1xhJeWvrEa2a_t8hCefu-nz9BYKhKsrQxdpDJRVSwPJKhuFRgHH-ciOJVlDqaP3yi-2j2QwW4pUHHA6nW7n930lLi36hZsSsxonoDx1XdEiXAt_Mf1r"
+   },
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8z4GTKHoGCPseshhv0R8R-9N-U7yPdLrJJQRf0ht5o_CmwAqOUblCxyW1s895ARgnAWj3l5Rlip5gTNXKRgyeBsNAqEXZStbnurb9D-PK5DI9mtFJ3yn-462nloCHQsc8oIdD6eRCGn0xQ6A2Aw-dvXvOUWHkpfcMh08J0OY="
+   },
+   {
+    "t": "xscores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFy5rXfvcC_p9v0McVuKkzCX2xAYHAyhhcVj3ddPVIwX3IDkDXcCqPiQqsVkHmcK1pUB6V7eCf7wjUmWGK0LXWo4C_pLyxdPFfghxdHjplvw8DhUdX0cf4laNuz3oAJ833rIudo3mdRhU51rDNxl03_1yQgc61r1gHRKd6RQfxiptKBaXxZ1Pme2GdtkzoQ"
+   },
+   {
+    "t": "sportskeeda.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMi5sqq0OC8f5EaCE5l6e7gDIBgZD8RignKcPcIOUjdyEPYBJwC60diOHWiJwSeaLt3B3rK3o_1-6CWqeByawwQ9naPPLvqLxaWwVha9kvyVLaWesOqwgTIM8S_QoX7Ge_8zYkCxdXH4V6--OaR-Xk3XoJSVRDbxOo_IWvly1IuouD3X10SCEkJSKtWDJo9wFj971xVP47RA=="
+   }
+  ],
+  "p3": [
+   0.64,
+   0.22,
+   0.14
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:04 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "米禾爾雖然走出連敗低潮，但整體客場火力不足，面對11場不敗的領頭羊狼隊難以爆冷全取三分。",
+   "m": "勝負",
+   "o": 6.5,
+   "ev": -0.1478,
+   "ps": 0.1311
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Huddersfield|Leyton Orient": {
+  "summary": "哈特斯菲雖然高居英甲次席兼各項賽事 3 連勝，但目前陣中多達 7 名球員傷缺（包括 Collins、Whatmough 及 Kane 等），陣容完整度大受打擊。客隊奧連特近況同樣火熱，聯賽豪取 4 連勝且僅有中場 O'Neill 一名傷兵。在哈隊陣容嚴重殘缺下，莊家開出主讓 1.25 至 1.5 球深盤明顯偏高。",
+  "risk": "哈特斯菲主場戰力強大且排名第 2，即便殘陣亦具備憑主場氣勢壓制對手並提早鎖定勝局的能力。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyAvK5aX9-p_G2_B8pf02DymLKxwAWCSP1n_IpZQd1W2hRo-8pOczT0-9S6zsenm0jZenGNhAlGKJzgWVKFIddzh5BIJi5r7BYcQ5_egp6jo8ZNH17YpqNHxwyUmZDEG2klQwazsleZ5qPKBHeWpMAYj9T1AF4B899CHdGKD491-MNksqipr2pOS66G2AXS0MCqVqb30hQ1AaFNJKUaVc_RYs1MPYKHIrWpJ0dHOplNm1DLdDHvNAxq1S4Z3w="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyAvK5aX9-p_G2_B8pf02DymLKxwAWCSP1n_IpZQd1W2hRo-8pOczT0-9S6zsenm0jZenGNhAlGKJzgWVKFIddzh5BIJi5r7BYcQ5_egp6jo8ZNH17YpqNHxwyUmZDEG2klQwazsleZ5qPKBHeWpMAYj9T1AF4B899CHdGKD491-MNksqipr2pOS66G2AXS0MCqVqb30hQ1AaFNJKUaVc_RYs1MPYKHIrWpJ0dHOplNm1DLdDHvNAxq1S4Z3w="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyAvK5aX9-p_G2_B8pf02DymLKxwAWCSP1n_IpZQd1W2hRo-8pOczT0-9S6zsenm0jZenGNhAlGKJzgWVKFIddzh5BIJi5r7BYcQ5_egp6jo8ZNH17YpqNHxwyUmZDEG2klQwazsleZ5qPKBHeWpMAYj9T1AF4B899CHdGKD491-MNksqipr2pOS66G2AXS0MCqVqb30hQ1AaFNJKUaVc_RYs1MPYKHIrWpJ0dHOplNm1DLdDHvNAxq1S4Z3w="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyAvK5aX9-p_G2_B8pf02DymLKxwAWCSP1n_IpZQd1W2hRo-8pOczT0-9S6zsenm0jZenGNhAlGKJzgWVKFIddzh5BIJi5r7BYcQ5_egp6jo8ZNH17YpqNHxwyUmZDEG2klQwazsleZ5qPKBHeWpMAYj9T1AF4B899CHdGKD491-MNksqipr2pOS66G2AXS0MCqVqb30hQ1AaFNJKUaVc_RYs1MPYKHIrWpJ0dHOplNm1DLdDHvNAxq1S4Z3w="
+   }
+  ],
+  "p3": [
+   0.63,
+   0.22,
+   0.15
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:04 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "奧連特聯賽 4 連勝狀態極佳，加上主隊傷兵滿營，受讓 +1.5 甚有保障，但獨贏客勝賠率 6.0 始終受制於主隊主場強勢，爆冷全取三分難度偏高。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.2294,
+   "ps": 0.1284
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.62
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Luton|Wigan": {
+  "summary": "盧頓近期火力強勁並錄得各項賽事 4 勝 1 和升至第 4 位，但前場莫里斯等主力傷缺兼有高亞停賽；韋根近 6 場聯賽不敗且翼衛美利殊近況大勇。盤口主讓深盤且大分偏熱，但雙方傷停及防守考量令大勝或大比分存在變數。",
+  "risk": "盧頓前場傷兵較多且中場高亞停賽，若進攻遇阻恐被韋根密集防守悶和。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2It6R87DEweiIuBakxUWc7L3FvZBeNEd1ofE0wFQ7Llg-Z1oHD_nUmYdSCfwEyvLPoye9teseOnox077u5jMyb1hKU3QX3SbR2IFZbIDc-3stcbheLkUsF49PFXaqlOPupTSfpN73RM7n2wddphqe6fC_4NXqeL8LYEQk8-i0iG2t5DGUfDG4A3u7RPksIQ9ZrZtV-zWnBaZDA_gAbTrXjVfBvQYyLpZYsZ6gS09wE8gntOVva1WaVFnF5rSYmfU="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGcq4FssHFNO4uWgIU-qONnHu_1Pd1TsEwprIL5IJxXLnli_PC5YK05wsjAn5CkLTFuJb86dl0Mzb_gPN9LSrcqO8ajalYI_XOulcdru7WrCR34ZgJy2tZl7CSEGg1vrhc6BI-hR2fixHlYI4mAump_iXPirsWXx8HsQ5lqYVBA0cbOIYLK-ke1H58rQ6diFA="
+   },
+   {
+    "t": "theguardian.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMuskAPrVjY7i7BmX6rgM9Gr9R_jsBLxTLFAvGwqA6uli5-QJg9-Des7Bm7Oj6zo1Kx3QT5ZjEKGtNqQ-KqUMvZUCvg7I5LFB0zYHtRU5F8YuDPdMosHv5oRT6EEKfMHM5u8tMN8f3O9EJ_N7bNia54YcSSW7-oUHi3H2lUqhkTW8JgO25Rw=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg0JyLJAbSr5GHfkYcVYQ_uM8ZSOX955AsMvRYWGlxfkCl_4iHzFnWBuJhnooRIg3L824txioG3qxqyCvv_n6vxSWT7-EfMfhd5SbryPGVS1reCH9OWEQg89WF_Rk5LWbB6K1Ujj_xJl8909LhSJJwHqHwxxemm81xWvCZCkRORyy2Ax4kZVIkinkhv-IGSRfsr3-NMuKm5C0wMhOlP1NKKYDTtzFMM3tcZGDX5tENEO9fyL1vh2QPVZGLXeGvGoWR"
+   }
+  ],
+  "p3": [
+   0.65,
+   0.21,
+   0.14
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:05 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "韋根近 6 場不敗主要依賴守勢逼和對手，整體實力與作客攻力仍不及盧頓，難以爆冷全取三分。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.169,
+   "ps": 0.1385
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.61
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Milton Keynes Dons|Cambridge": {
+  "summary": "MK Dons 雖然各項賽事保持 11 場不敗，但前鋒 Sam Nombe 及 Kane Wilson 缺陣令攻力受限，聯賽更錄得 3 連和。劍橋聯近況不俗取得各項賽事 3 連勝，整體士氣處於高位，主隊讓半球稍見吃力。",
+  "risk": "MK Dons 近期聯賽頻頻握手言和，主勝盤口打出難度增加，提防客隊保不敗甚至偷襲成和。",
+  "src": [
+   {
+    "t": "fa-cupfinals.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0T7GH8hFSf7ZZQ-ix89LSaiAgn6vajMJFi9rrcjEsp2YudReZrbkE7885X5JsMDasHAt02kv9cwf67X_iTnl2rAsyKnYj19XJW7tWu2YLtdBw_dWPDCOke81aYK0j4CdbTKszhmkeOnByyUa5uFjrI-17ApaBsZYsvnK_ox_yDDG_jByI1GVP8Y5JIeu6EuKlkdJALFeuIIGn2g=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCTCiFrIgf-kXYibifQteX40tyhMe_1ZplhPeIV5I9AQT940SGBcLfov1PtfvMvgBmBxpGyBguTQT_f3Cd-wvbJL58SN6LrZWQgUlAJWh1k9BSqiYG5jMBmnPdpFX-d__kQAkzV6qh7jQOR50Xpj0Rx22h_LdpelyoLx7wNz-9SiQOjylts15RCCF6rcgp1ZzLGJ-ZFs5wu69mT3LWivfsPba7sgbryCfX"
+   },
+   {
+    "t": "livesoccertv.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxKbtNoqDBqxIr28axQc3rWE_6y61k4wMMTDBVIk6hfaGuEFweru_Am-8o8-HYotyeMA1zm0pLyGIMxUJ7ZNLTYh_9YPUW8GzY11CYRb3Y-lBqAqXXh9nrbqUokpHrqShRlGgZY7Zojvoy5j3FNGD7pHjdDDHNJQFkBrkBRIrT55PkpLw="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZUl9bnvltAVTXrT7xAV-VB8KFAMZromkMseVu8E8DjEPCZkg3VGZQn-3sFFiATDVLjw6Tx4nsfl6ZseXM5DTQ2v8akEO7kLdNWQREVzMCkVbOMhOEu2iM8vAzTzObFyKoaN4G0kRZhz_eGnJ8F2IZgvpvqQ2EdeaXu62ym7hMl0MpeoeocKYt_5CxMzlwkqcp2LZQm5l5Pmvos2pRWXW6rwmxCwoJ5_o="
+   }
+  ],
+  "p3": [
+   0.47,
+   0.27,
+   0.26
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:06 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "劍橋聯 3 連勝近況出色，但 MK Dons 各項賽事已 11 場不敗且主場平局偏多，客勝獨贏值博率被和局分薄。",
+   "m": "勝負",
+   "o": 3.65,
+   "ev": -0.0852,
+   "ps": 0.2506
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Notts County|Plymouth": {
+  "summary": "諾士郡近9場各項賽事僅得1負，剛於足總盃攻入4球晉級，主場近況穩定。客隊普利茅夫各項賽事已連續5場不勝，剛在足總盃苦戰加時出局導致體能消耗甚大，後防亦有比利古素路等主力缺陣。雖然普利茅夫聯賽排名較高，但受制於疲勞與防線傷患，盤口傾向接近五五波，邊緣優勢並不明顯。",
+  "risk": "諾士郡聯賽排名僅列第19位，防守表現偶有失準，面對實力底質較佳的對手未必能穩勝。",
+  "src": [
+   {
+    "t": "statz.ai",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmgx6sco_kDnvUoqrVeBv-PID8IVRLbWyRZPnPSCbDoSMgEDALjjysAyCIWZ10xjhZ3OHJSnY6KmKETTEBhEZgYY0vVZ5PBE4N1EqR2JhgkNDlXDCzae7v6V1uFlzBvnTn21khnOVT278iyeQ="
+   },
+   {
+    "t": "reddit.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHl4ZVx3J_YAuVbNzCH1nIitllYBcDkcnKCAvsIZe1j0EwqNNkr-ViND5kS8N1PU83pk6ShZFr3RdsogY2lcrcYJ6wvlKqbEQLOLq5mCcMMolg5TuJaEiyWzQKte6OX2EWSyW-cT113UYLqe2LM2vy5Y06W0nBRVuFVUsBuYh1HlHkxef94qpIA3tbV1-f2Q=="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5fny0D9VssqKaiXJ3D1_DfwjCVFTVfLZcWB4--FlydbebKqosudsOvkil32diupH5uGz3zsBMsWpUBX0nZOqKJfbcROhF4Zo0C8RhWG23tWWvA8Gafup45jxUfq-pwz5-o4PhFjKogpMH4m972d0VKqcLJIcvhwpq81QNxTkxjZBsALSFs3c7GskxdQyj5zady9FErVk="
+   },
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaGUepvmek9E4hUJO44kXDAbtmJbZ983o1JKL01FoST0yLdWY4lWirxmIUQ6-euPwpRhsllBYaRP4yY5cFnVpYeE_-6zYhxO2v4btkUbsyNs9vExKhsatbCuxKl5XkHpIV9xBTv3qQHcwj4SCSHoOAfr_Hs7vfQB1716sy0XcoDL2g5q-fN9eX"
+   }
+  ],
+  "p3": [
+   0.395,
+   0.27,
+   0.335
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:06 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "普利茅夫近5場不勝兼週中經歷加時激戰體力透支，後防傷兵問題未解，作客受讓勝率並無足夠博彩價值。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.0395,
+   "ps": 0.3493
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Oxford|Blackpool": {
+  "summary": "牛津聯近況極佳，聯賽錄得 14 場不敗高居第 3，射手 Mark Harris 周中盃賽輪休後預計回歸首發，僅得 Dembele 因傷缺陣。黑池聯賽已 7 場不勝深陷降班區，雖迎來新帥 Travis Binnion 首場聯賽領軍且有中場 Clarkson 受傷，整體戰力與士氣仍處下風。盤口與融合模型均強烈支持主勝，但各項數值已反映雙方差距，未見超額價值。",
+  "risk": "黑池由新帥首次帶隊踢英甲，戰術變化與求生鬥志或為比賽帶來不確定性，且牛津聯大勝讓步較深存在小勝走盤風險。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTt5l0j66ZCKRgBREtZB94CT_YIbSTrQIFoFc9Rs_UcnZ_SjJ4tPy7WGAHyseieQY1yIW166eJl6M9rvonvZ3lm5NRQli0Qi4EkrxiBqLT0CrLUk58tbHNrfC53dv1eJxd9BSI4AV_B-CplNd9_XmyWYl5nzfn7J-oJXYLLsRVP3CuzCP0Hc6L7U6E4HWftmLPtezbjZjdKlWCcQQirjjqHR-gIbKBiviQmuyKo-UVTrg="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv1shzomm20dhwDgUHnMeciFi8e-1pdt8L0uNaDX8Yt0bY6xTENNbsX5r3tiZGUcOAsFIwYLcx85iUejQkXCMLq9fLLBsZbx4klwUSfb2p4w2KRdJD9g43Fw07KxX6rp2G2INpvJIGuHjnbXKsTKmsEOzJPgIHKoy9kBmBYsd__36zZ8VtFiv-culDfFPzsr_p0Uur-uxDPKMqkAgZXnaUSqZIeZmKuchhkigoUBEsiH4="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgFJJ5FtxeISZ2YiCQsCG2D3TcJgF6sDEGQM2mLQDMgRhcjN5bLHVd27K9-syfCV0ZE4CGS0xYNxQaNmBy6ZNDEWvLIFj8yafOmgAUimx7ONCH2HMeuTHBgxkkcjwA0CYSQEu8qpGnLZ1Bjxkcq_r5yyYiqssI5eqY9A4i5m0Lr1PzDVINcG-GABXs9uiWuGwPJeHPXkIXTlNWTEIZEW9iilQevCT2A64c5MzzgtBFQ5s="
+   },
+   {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUgXA_V9-_fVJtX8tc6EtkwweoQ_OWD_FZHo21lyxUjBj4BYMirgJ2pV_j25iEHSzoqSjMN23OPE4_dztVgTIBnfKVAje5dbumb27EmpZYTGJMu5udvc624q-UCqY="
+   }
+  ],
+  "p3": [
+   0.61,
+   0.22,
+   0.17
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:07 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "黑池雖有新帥上任效應，但聯賽作客面對 14 場不敗的牛津聯攻守失衡，賠率 5.25 仍未反映足夠爆冷勝率。",
+   "m": "勝負",
+   "o": 5.25,
+   "ev": -0.117,
+   "ps": 0.1682
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Peterboro|Barnsley": {
+  "summary": "這是一場榜尾護級六分戰，彼德堡雖受讓步支持，但主場已連續 7 場不勝，且有兩名球員缺陣；班士利狀態更為低迷，聯賽已連續 13 場不勝。雙方攻力與近期把握力均存疑，盤口大球偏熱但兩隊進攻創造力有限，難言穩開。",
+  "risk": "兩隊同處降班區且近況均極差，護級壓力下臨場若出現嚴重防守失誤，戰局容易走向混亂。",
+  "src": [
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXt-Q_fWI34oUtYCf9sHumk6g371IrJC2pfYF_vlfjZCsA3nMPLWIWVRfl_kOWbTTB5qP7yy8_Y1r7YoU-Jc4qa7kF0NLixa9-PhO-pIEKiv-7yco0yhqwirs99pnaxjo448NIWp2J6d_keqYgRHpc9HwByYLRTOMlLhtS1ITGoerBfafSJdj1"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3jNreZXlx_NkRszvMMPbVlbaRLdS-6K9dROzmB50hzsKHESZe936nICHZ2Mm17ZZejiWegZyYUgW8t95dsmZt3QZDpL7yNOmsGELTjGVObQ1-WEa_aHulocB-UtwLh-24XFmrLSI9w9k2ZoCa7HxqH-FcGiczKIEwlngBRmHHn5QjCpZjaMZWUH86fzJojTf0mjNC_qC3-hWe"
+   },
+   {
+    "t": "squawka.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExbn9y6Fn_Yc3tUvRuqxG1PabjZSVIQlraOnjtLjBo5pUg-chgDYudIjyKvv7vH2umEr3Oy_9zbG3vzsMhuC2XE1xtSta9yzxxAvi4LV5rbozqd_05eIEa5Upyzkfyv7ZMiGmLIC-weJUWYz4jlz99Xh4J7ExkRy9kUuf3d9jshYiksMs0cGGg4MYT3miEmeGmRFjbtw=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjoNreRxOqiRE1xXW3fWgFuTrIG4hYjUY_aLUBM8fr8aghMvOq1XKujtkZLKu0ZY8rFHcqG_VsV0SAW_9UnNm2k3peBqPjFuIvwVsemlFbau4nyzqm30V8iXzzdzl_gtYViV40HWwVGaQLSr-wTkx3QR-OURUFgHHnm0ZaHgSWMn5_trXvxoL-L-qvUE9Ke8gE6bMq6zdWIkXIGMjjC4890gux5QOYVD9hNKQ7w9xKTQFynLiBbeVzyHg="
+   }
+  ],
+  "p3": [
+   0.465,
+   0.255,
+   0.28
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:07 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "班士利聯賽已連續 13 場不勝，近 5 場錄得 1 和 4 負，狀態跌至谷底，作客勝出欠缺說服力。",
+   "m": "勝負",
+   "o": 3.25,
+   "ev": -0.0693,
+   "ps": 0.2864
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.65
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Kalamata|Panetolikos": {
+  "summary": "卡拉馬塔與彭尼杜列高斯雙方均有多名主力傷病，客隊更面臨後衛斯達積治停賽。彭尼杜列高斯聯賽作客吞下5連敗表現極差，卡拉馬塔上輪主場3:1贏波止跌，但其進攻端亦有多人缺陣。現時主讓半球盤口與融合模型預期高度吻合，雙方並無顯著讓步價值偏離。",
+  "risk": "卡拉馬塔陣容同樣傷兵眾多，若埋門把握力不足恐被客隊死守成和。",
+  "src": [
+   {
+    "t": "aiscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4hujo5vJ9hWGLxn_F4QtMRlmy7lLoRsP1TqTHzLxcZFkH2FPZ69BN6RTirXknYF8uD0vi2qrksFN3YHmgJqFawursbbq4Jr0sKk4U29P00XX-OlXLQvMFex4s98LXdRBzkq5KoHcaRwo0F3pnVHSKyhr4kIN41LM36sblGMQB_Et2RuYaJ5GZDD0="
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETh6alK8iVjw1uwD8ZBSkWU3eGP6oxVW03KYZfjx-2MRsmGh7woumoz9JEQ5DjaEF3ZrW7UNS1Nxv_veIS7_enKir0B395syi1GNmZQxYs_jdy7us6vOjVMiDAA3_xlEf3ZhkVSgCxcqz7cKczpOA9LXOYtA=="
+   },
+   {
+    "t": "footballpredictions.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCM9kNotVjuCGHIQv9FPv8povYQAzSilayuy6l7GpoUHySNj_6hSnaejItpe2fZOiaZKXAM61p9il6wydJjV7uvSPkYEuR73n5EdLMjGCzc02hAaZuPOLEyYZdjrW29qQqOIVmF_24Ic0yRxNmDAxW6_byaQ35bvtslP6JsMMC61Hd68Uc"
+   },
+   {
+    "t": "soccer.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgZAppoeD2JZZIheQOPYLvlbKk44FlD-PyWCPzILPKCZMupKjhBwaZY2tQisF1ZKg2Wbbc1NJ-EV_A1ahJR7gG_eV2Q8ppuVFykMZ49IVYSs7m-KL-ikLJ9K_n-XgMZWweWdINIU3l6UpuYlAqykwlwgesYR-kKTcPj1p5cMCi2qEB2tQ="
+   }
+  ],
+  "p3": [
+   0.49,
+   0.29,
+   0.22
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:08 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "彭尼杜列高斯聯賽作客處於5連敗頹勢，後防又有主力停賽，4.2倍賠率未足以彌補其作客極度低迷的取勝風險。",
+   "m": "勝負",
+   "o": 4.2,
+   "ev": -0.0619,
+   "ps": 0.2234
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.475
+  }
  }
 }
