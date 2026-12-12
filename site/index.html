@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261212c">
+<link rel="stylesheet" href="style.css?v=20261212d">
 <button type="button" id="pl-fab" hidden>串關 <b id="pl-fab-n">0</b> 關 ›</button>
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
@@ -149,7 +149,7 @@
         <button data-sport="football" class="on">足球</button>
         <button data-sport="nba">NBA</button>
       </div>
-      <label>檢視<select id="rv-view"><option value="pk" selected>每日精選回顧</option><option value="ml">勝負回顧（各模型）</option><option value="mk">多盤口回顧（融合模型）</option><option value="tr">實盤追蹤（賽前凍結）</option></select></label>
+      <label>檢視<select id="rv-view"><option value="pk" selected>每日精選回顧</option><option value="hl">每週健康報告</option><option value="ml">勝負回顧（各模型）</option><option value="mk">多盤口回顧（融合模型）</option><option value="tr">實盤追蹤（賽前凍結）</option></select></label>
       <label id="rv-model-wrap">模型
         <select id="model-sel2"></select>
       </label>
@@ -338,10 +338,10 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261212c"></script>
-<script src="app.js?v=20261212c"></script>
-<script src="live.js?v=20261212c"></script>
-<script src="sel.js?v=20261212c"></script>
+<script src="names.js?v=20261212d"></script>
+<script src="app.js?v=20261212d"></script>
+<script src="live.js?v=20261212d"></script>
+<script src="sel.js?v=20261212d"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>

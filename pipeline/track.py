@@ -268,6 +268,36 @@ for k,h in PH.items():
     d=(dt.datetime.fromisoformat(h['utc'].replace('Z','+00:00'))+dt.timedelta(hours=2)).strftime('%Y-%m-%d')
     PD.setdefault(d,[]).append([k,h['m'],h['s'],h.get('line'),h['o'],h['ps'],h['ev'],pl,g,y,t])
 pkday={d:sorted(L,key=lambda z:-z[6]) for d,L in sorted(PD.items())[-30:]}
+# 每週健康報告：近 7 日 vs 全部
+def _hw(days):
+    lim=now-dt.timedelta(days=days) if days else None
+    X=[x for x in T['matches'].values() if x.get('res') and (lim is None or ts(x['utc'])>=lim)]
+    out={'n_match':len(X)}
+    for sp in ('football','nba'):
+        S=['主勝','和','客勝'] if sp=='football' else ['主勝','客勝'];A=[];M=[];Y=[]
+        for x in X:
+            if x['sp']!=sp: continue
+            w={r['s']:r for r in x['mkts'] if r['m']=='勝負'}
+            if not all(s in w and w[s].get('ps') is not None and w[s].get('pm') is not None for s in S): continue
+            hs,as_=x['res'];i=(0 if hs>as_ else 1) if sp=='nba' else (0 if hs>as_ else 1 if hs==as_ else 2)
+            p=[w[s]['ps'] for s in S];q=[w[s]['pm'] for s in S];sp_=sum(p) or 1;sq=sum(q) or 1
+            A.append([v/sp_ for v in p]);M.append([v/sq for v in q]);Y.append(i)
+        if Y:
+            f=lambda P:(round(-sum(math.log(max(1e-6,P[j][Y[j]])) for j in range(len(Y)))/len(Y),4),round(sum(sum((P[j][k]-(k==Y[j]))**2 for k in range(len(S))) for j in range(len(Y)))/len(Y),4))
+            (a1,a2),(m1,m2)=f(A),f(M);out[sp]={'n':len(Y),'ll':a1,'br':a2,'llm':m1,'brm':m2}
+    B=[]
+    for x in X:
+        for r in x['mkts']:
+            if r['m'] in('勝負','大小') and r.get('ps') and r['ps']>=.5 and r.get('pnl') not in (None,0): B.append((r['ps'],r['pnl']>0))
+    out['cal']=[{'bin':f'{int(lo*100)}–{min(100,int(hi*100))}%','n':len(z),'stated':round(sum(p for p,_ in z)/len(z),4),'actual':round(sum(w for _,w in z)/len(z),4)} for lo,hi in((.5,.55),(.55,.6),(.6,.7),(.7,1.01)) for z in [[b for b in B if lo<=b[0]<hi]] if z]
+    C=[p[9] for p in picks if len(p)>9 and p[9] is not None and p[1] in('模型首選','模型值博','冷門細注','AI 傾向') and (lim is None or ts(T['matches'][p[0]]['utc'])>=lim)]
+    out['clv']={'n':len(C),'avg':round(sum(C)/len(C),4),'beat':round(sum(c>0 for c in C)/len(C),4)} if C else {'n':0}
+    seq=[z[7] for d,L in sorted(pkday.items()) if lim is None or d>=(lim+dt.timedelta(hours=8)).strftime('%Y-%m-%d') for z in L if z[7] is not None]
+    cum=pk_=dd=0.
+    for v in seq: cum+=v;pk_=max(pk_,cum);dd=max(dd,pk_-cum)
+    out['pk']={'n':len(seq),'pnl':round(cum,2),'roi':round(cum/len(seq),4) if seq else None,'dd':round(dd,2),'hit':round(sum(v>0 for v in seq)/len(seq),4) if seq else None}
+    return out
+health_wk={'d7':_hw(7),'all':_hw(0)}
 pkai['decision']='insufficient' if min(pkai['yes']['n'],pkai['no']['n'])<100 else ('ai_helps' if pkai['yes']['roi']-pkai['no']['roi']>=.05 else 'ai_no_help')
 # ---------- CLV（收盤價比較）----------
 def clvst(L):
@@ -291,7 +321,7 @@ for k,x in T['matches'].items():
 CR.sort(key=lambda z:T['matches'][z[0]]['utc'],reverse=True)
 clv_out={'g':{g:clvst(L) for g,L in CG.items()},'early_late':clvst(EL),'late_close':clvst(LC),'recent':CR[:30],
          'since':min((r['at'] for x in T['matches'].values() for r in x['mkts'] if r.get('at')),default=None)}
-D['track']={'el':el_out,'clv':clv_out,'arena':arena_out,'dogl':dogl,'pkai':pkai,'pkday':pkday,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
+D['track']={'el':el_out,'clv':clv_out,'arena':arena_out,'dogl':dogl,'pkai':pkai,'pkday':pkday,'health_wk':health_wk,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
             'picks':picks,'parlays':[dict(p,k=pk) for pk,p in T['parlays'].items()]}
 open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
 st=sum(1 for x in T['matches'].values() if x['res']);print('track matches',len(T['matches']),'settled',st,'picks',len(picks),'parlays',len(T['parlays']))

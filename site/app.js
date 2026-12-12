@@ -189,6 +189,7 @@ function renderReview(){
   $('#sport-seg2').style.display='';document.querySelectorAll('#tab-review .toolbar label').forEach(l=>{if(l.querySelector('#rv-res,#rv-band'))l.style.display='';});
   const v=RV.view;$('#rv-model-wrap').style.display=v==='ml'?'':'none';$('#rv-mkt-wrap').style.display=v==='ml'?'none':'';$('#rv-lg-wrap').style.display=S.sport==='football'?'':'none';$('#rv-chart-box').style.display=v==='ml'?'':'none';$('#rv-date-wrap').style.display=$('#rv-src-wrap').style.display=v==='tr'?'':'none';if(v!=='tr')$('#rv-daily').innerHTML='';
   if(v==='pk')return renderReviewPk();
+  if(v==='hl')return renderReviewHl();
   $('#rv-hint').textContent=v==='ml'?'本季賽果。每場預測都是用該場之前的數據滾動計算，不含賽後資訊。':v==='mk'?'本季每場在勝負、讓球、大小三個盤口中，融合模型勝率最高的一邊，用收盤賠率計算。這是滾動回測（只用賽前數據），不是當時實際發出的建議。':'實盤追蹤：每次自動更新時保存開賽前最後一次的預測，開賽後不再改動，完場後自動結算。這才是真正「事前」的記錄。';
   if(v==='mk')return renderReviewMk();
   if(v==='tr')return renderReviewTr();
@@ -634,6 +635,32 @@ function trackList(spF){
   return L;
 }
 function trLabel(x){return recLabel({sport:x.mt.sp,home:x.mt.home,away:x.mt.away},{m:x.m,s:x.s,line:x.line});}
+function renderReviewHl(){
+  ['#rv-model-wrap','#rv-mkt-wrap','#rv-lg-wrap','#rv-chart-box'].forEach(s=>{const e=$(s);if(e)e.style.display='none';});
+  document.querySelectorAll('#tab-review .toolbar label').forEach(l=>{if(l.querySelector('#rv-res,#rv-band'))l.style.display='none';});$('#sport-seg2').style.display='none';
+  $('#rv-hint').textContent='每次更新自動計。固定睇五個數：數據有冇問題、概率準唔準、講 60% 係咪真係贏 60%、攞唔攞到好過收市嘅價、精選實盤賺定蝕。';
+  const H=(DATA.track||{}).health_wk;$('#rv-cards').innerHTML='';$('#rv-daily').innerHTML='';
+  if(!H){$('#rv-list').innerHTML='<div class="empty">下次自動更新後會出現。</div>';return;}
+  const W=H.d7,A=H.all,hm=DATA.markets.health||{},age=DATA.generated_at?Math.round((Date.now()-hk(DATA.generated_at))/60000):null;
+  const iss=[];if(hm.n24!=null&&hm.o24!=null&&hm.n24>hm.o24)iss.push(`${hm.n24-hm.o24} 場 24 小時內開波但未有賠率`);if((hm.miss||[]).length)iss.push(`${hm.miss.length} 場就開波但未有 AI 分析`);if(hm.ai_streak)iss.push(`主分析連續 ${hm.ai_streak} 次失敗`);if(hm.ar_streak)iss.push(`擂台連續 ${hm.ar_streak} 次失敗`);if(age!=null&&age>45)iss.push(`數據 ${age} 分鐘冇更新`);
+  const box=(n,t,body,ok)=>`<div class="chart-box"><h3>${n}. ${t}　<span class="${ok==null?'mut':ok?'pos':'neg'}">${ok==null?'樣本未夠':ok?'正常':'要留意'}</span></h3>${body}</div>`;
+  const tb=(h,rows)=>`<div class="table-wrap"><table class="mini"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+  const f4=x=>x==null?'—':x.toFixed(3);
+  let s=box(1,'數據異常',iss.length?`<p class="small">${iss.map(esc).join('；')}</p>`:'<p class="small">冇異常：24 小時內嘅場次都有賠率，AI 分析正常，數據準時更新。</p>',!iss.length);
+  const pr=sp=>{const nm=sp==='football'?'足球勝負':'NBA 勝負';return [W,A].map((X,i)=>{const z=X[sp];return z?`<tr><td>${nm}（${i?'全部':'近 7 日'}）</td><td class="mono">${z.n}</td><td class="mono ${z.br<z.brm?'pos':'neg'}">${f4(z.br)}</td><td class="mono">${f4(z.brm)}</td><td class="mono ${z.ll<z.llm?'pos':'neg'}">${f4(z.ll)}</td><td class="mono">${f4(z.llm)}</td></tr>`:'';}).join('');};
+  const nA=((A.football||{}).n||0)+((A.nba||{}).n||0);
+  s+=box(2,'概率準唔準（越低越好）',tb(['盤口','場數','模型 Brier','莊家 Brier','模型對數損失','莊家對數損失'],[pr('football'),pr('nba')])+'<p class="small mut">綠色代表模型準過莊家收市賠率。少過 200 場主要係運氣。</p>',nA<200?null:((A.football||{}).ll<(A.football||{}).llm));
+  const cr=(X,lab)=>(X.cal||[]).map(b=>{const d=b.actual-b.stated;return `<tr><td>${lab} ${b.bin}</td><td class="mono">${b.n}</td><td class="mono">${pctS(b.stated)}</td><td class="mono">${pctS(b.actual)}</td><td class="mono ${Math.abs(d)<.05?'pos':'neg'}">${d>0?'+':''}${(d*100).toFixed(1)}</td></tr>`;}).join('');
+  const CB=((DATA.markets||{}).calib||{}).rep||{};
+  const bt=Object.entries(CB).map(([k,r])=>{const [sp,m]=k.split('|');return `<tr><td>${sp==='nba'?'NBA':'足球'}${m}</td><td class="mono">${r.n_test}</td><td class="mono">${f4(r.ll_raw)}</td><td class="mono">${f4(r.ll_cal)}</td><td class="${r.on?'pos':'mut'}">${r.on?'已套用':'唔使改'}</td></tr>`;}).join('');
+  const calN=(A.cal||[]).reduce((t,b)=>t+b.n,0);
+  s+=box(3,'校準：講 60% 係咪真係贏 60%',tb(['實盤勝率區間','注數','模型講','實際','差（百分點）'],[cr(A,'')])+`<p class="small mut">實盤只計勝負同大小、模型勝率 50% 以上嘅選項（走盤唔計）。要每格 100 注以上先有意思。</p><h3 style="margin-top:10px">回測校準（最近一季做測試）</h3>`+tb(['盤口','測試場數','原本對數損失','校準後','結果'],[bt])+'<p class="small mut">用過往季度學校準，再用最近一季測試；只有測試時真係準咗先會套用。足球本身已經校得準，所以唔使改；NBA 勝負有輕微改善，已套用。</p>',calN<400?null:(A.cal||[]).every(b=>Math.abs(b.actual-b.stated)<.05));
+  const cv=X=>X.clv&&X.clv.n?`<tr><td>${X===W?'近 7 日':'全部'}</td><td class="mono">${X.clv.n}</td><td class="mono ${X.clv.avg>0?'pos':'neg'}">${sgn(X.clv.avg)}</td><td class="mono">${pctS(X.clv.beat)}</td></tr>`:'';
+  s+=box(4,'平均收市賠率比較（CLV）',tb(['期間','注數','平均','跑贏收市比率'],[cv(W),cv(A)])+'<p class="small mut">正數代表落注時攞到好過開波前最後嘅價。長期係正數先算有真本事；長期負數就唔好加注碼。</p>',A.clv&&A.clv.n>=100?A.clv.avg>0:null);
+  const pk=X=>X.pk&&X.pk.n?`<tr><td>${X===W?'近 7 日':'全部'}</td><td class="mono">${X.pk.n}</td><td class="mono">${pctS(X.pk.hit)}</td><td class="mono ${X.pk.pnl>0?'pos':'neg'}">${unit(X.pk.pnl)}</td><td class="mono">${sgn(X.pk.roi)}</td><td class="mono neg">−${X.pk.dd.toFixed(2)}</td></tr>`:'';
+  s+=box(5,'精選實盤回報同最大回撤',tb(['期間','注數','命中','盈虧（單位）','回報率','最大回撤'],[pk(W),pk(A)])+'<p class="small mut">每注 1 單位，用入榜時賠率。最大回撤 = 由最高位跌落最低位嘅單位數，用嚟估要預留幾多本金頂得住連輸。</p>',A.pk&&A.pk.n>=100?A.pk.roi>0:null);
+  $('#rv-list').innerHTML=s;
+}
 function renderReviewPk(){
   ['#rv-model-wrap','#rv-mkt-wrap','#rv-lg-wrap','#rv-chart-box'].forEach(s=>{const e=$(s);if(e)e.style.display='none';});
   document.querySelectorAll('#tab-review .toolbar label').forEach(l=>{if(l.querySelector('#rv-res,#rv-band'))l.style.display='none';});$('#sport-seg2').style.display='none';
