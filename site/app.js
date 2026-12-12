@@ -1021,7 +1021,13 @@ function pkPoints(x){const {m,main:r}=x,nba=m.sport==='nba',P=[];
 function pkScoreTxt(m){if(m.sport==='nba'){const h=(m.pred.total+m.pred.margin)/2,a=m.pred.total-h;return `約 ${Math.round(h)}-${Math.round(a)}`;}if(m.sc&&m.sc.top)return m.sc.top.map(z=>z[0]+'-'+z[1]).join(' / ')+`（3 球或以上 ${Math.round(m.sc.o3*100)}%）`;if(!m.xg)return '—';const o=pkOU(m,{s:'大',line:2.5});return pkScores(m.xg).map(z=>z[0]).join(' / ')+`（3 球或以上 ${Math.round(o*100)}%）`;}
 const pkCC=c=>c==='中高'?'c-hi':c==='中等'?'c-mid':'c-lo';
 function pkTime(m){const d=hk(m.utc);return `${hkDay(d)} ${hkTime(d)}`;}
-const AIS={f:'all'};
+const AIS={f:'lean'};
+// 合埋 Gemini 同擂台所有 AI 嘅傾向，搵最多 AI 揀嘅一項
+function aiCons(m){const a=m.ai;if(!a)return null;const E=[a,...Object.values(a.arena||{})];const C={};
+  E.forEach(v=>{const seen=new Set();(v.lean||[]).forEach(l=>{const k=l.m+'|'+l.s;if(seen.has(k))return;seen.add(k);(C[k]=C[k]||{m:l.m,s:l.s,n:0}).n++;});});
+  const T=Object.values(C).sort((x,y)=>y.n-x.n);if(!T.length)return {n:0,t:E.length};return Object.assign({t:E.length},T[0]);}
+function aiConsTxt(m){const c=aiCons(m);if(!c||!c.n)return '';const r=aiRow(m,c)||{m:c.m,s:c.s,line:m.ai.ou&&m.ai.ou.line};return `${c.m} ${recLabel(m,r)}（${c.n}/${c.t} 個 AI）`;}
+const aiHasLean=m=>{const c=aiCons(m);return c&&c.t>1?c.n>=Math.ceil(c.t/2):(m.ai.lean||[]).length>0;};
 function aiAgree(m,v){const a=m.ai;if(!a||!v.x||v.k!=='go')return false;const r=v.x.main;const sd=x=>x.includes('主')?'h':x.includes('客')?'a':x;const hv=x=>x==='勝負'||x==='讓球';return (a.lean||[]).some(l=>(l.m===r.m&&l.s===r.s)||(hv(l.m)&&hv(r.m)&&sd(l.s)===sd(r.s)&&sd(l.s).length===1));}
 function aiLeanTxt(m){const a=m.ai;if(!a||!(a.lean||[]).length)return '冇明確傾向';
   return a.lean.map(l=>{const r=aiRow(m,l);return `${l.m} ${recLabel(m,r||{m:l.m,s:l.s,line:a.ou&&a.ou.line})}（信心${l.conf}）`;}).join('、');}
@@ -1031,14 +1037,16 @@ function renderAI(){const el=$('#ai-list');if(!el||!DATA||!DATA.markets)return;r
   const now=Date.now();let L=[];
   ['football','nba'].forEach(sp=>(DATA.markets[sp]||[]).forEach(m=>{if(!m.ai)return;if(+hk(m.utc)<now-2*3600e3)return;m.sport=sp;L.push({m,v:fxVerdict(m,sp)});}));
   L.sort((a,b)=>hk(a.m.utc)-hk(b.m.utc));
+  if(AIS.f==='lean')L=L.filter(x=>aiHasLean(x.m)).sort((x,y)=>(aiCons(y.m).n/aiCons(y.m).t)-(aiCons(x.m).n/aiCons(x.m).t));
   if(AIS.f==='agree')L=L.filter(x=>aiAgree(x.m,x.v));
   if(AIS.f==='dog')L=L.filter(x=>x.m.ai.dog&&x.m.ai.dog.view==='值博');
-  if(!L.length){el.innerHTML=`<div class="empty">${AIS.f==='all'?'暫時未有 AI 分析（未來 12 小時入面有賠率嘅場次會自動分析）。':'暫時冇符合嘅場次。'}</div>`;return;}
+  if(!L.length){el.innerHTML=`<div class="empty">${AIS.f==='lean'?'暫時冇一半或以上 AI 有同一個傾向嘅場次，可以撳「全部」睇晒。':AIS.f==='all'?'暫時未有 AI 分析（今日精選同冷門會喺開波前 24 小時內自動分析）。':'暫時冇符合嘅場次。'}</div>`;return;}
   el.innerHTML=L.map(({m,v})=>{const a=m.ai,ag=aiAgree(m,v),d=a.dog;
     const badge=ag?'<span class="tg ok">AI 同模型都建議</span>':v.k==='go'?'<span class="tg mut">只係模型建議</span>':(a.lean||[]).length?'<span class="tg mut">只係 AI 有傾向</span>':'';
     return `<article class="aic-card">
       <header><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b><span class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</span></header>
-      <div class="aic-row"><small>AI 睇</small><b>${esc(aiLeanTxt(m))}</b></div>
+      <div class="aic-row"><small>AI 共識</small><b>${esc(aiConsTxt(m)||'冇 AI 有傾向')}</b></div>
+      <div class="aic-row"><small>Gemini</small><span>${esc(aiLeanTxt(m))}</span></div>
       <div class="aic-row"><small>模型</small><b class="fvk ${v.k}">${esc(v.t)}</b></div>
       ${d?`<div class="aic-row"><small>冷門</small><span>${esc(d.s)}：<b class="${d.view==='值博'?'pos':d.view==='不值博'?'neg':'mut'}">${esc(d.view)}</b></span></div>`:''}
       <div>${badge}</div>
