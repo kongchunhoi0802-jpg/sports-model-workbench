@@ -12043,7 +12043,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-12T20:00:00Z|Las Palmas|Celta B": {
   "sp": "football",
@@ -12111,6 +12111,139 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
+ },
+ "football|2026-12-12T20:30:00Z|Gil Vicente|Sp Lisbon": {
+  "sp": "football",
+  "utc": "2026-12-12T20:30:00Z",
+  "lg": "葡超",
+  "home": "Gil Vicente",
+  "away": "Sp Lisbon",
+  "res": [
+   0,
+   4
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 4.5,
+    "ps": 0.1771,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 2 比 11，對手表現好啲，模型高估咗呢邊。模型估呢注有 18% 會中，即係本身都有 82% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.8,
+    "ps": 0.2227,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 11。打和本身就難估。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.741,
+    "ps": 0.6003,
+    "pnl": 0.7410000000000001,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 2，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.5519,
+    "pnl": 0.87,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 13 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.4481,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 13 次，比賽好開放，模型低估咗入球。模型估呢注有 45% 會中，即係本身都有 55% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 2.05,
+    "ps": 0.427,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 2 比 11，對手表現好啲，模型高估咗呢邊。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.69,
+    "ps": 0.573,
+    "pnl": 0.69,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 2，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "8",
+    "shotsOnTarget": "2",
+    "wonCorners": "1",
+    "possessionPct": "33.8",
+    "saves": "7",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "11",
+    "wonCorners": "6",
+    "possessionPct": "66.2",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "49'",
+    "Goal - Free-kick",
+    "Goal! Gil Vicente 0, Sporting Lisbon 1. Rodrigo Zalazar (Sporting Lisbon) from a free kick with a right footed"
+   ],
+   [
+    "68'",
+    "Goal",
+    "Goal! Gil Vicente 0, Sporting Lisbon 2. Gonçalo Inácio (Sporting Lisbon) left footed shot from very close rang"
+   ],
+   [
+    "73'",
+    "Goal",
+    "Goal! Gil Vicente 0, Sporting Lisbon 3. Rodrigo Zalazar (Sporting Lisbon) right footed shot from the centre of"
+   ],
+   [
+    "77'",
+    "Goal",
+    "Goal! Gil Vicente 0, Sporting Lisbon 4. Rodrigo Zalazar (Sporting Lisbon) left footed shot from the centre of "
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
  }
 }
