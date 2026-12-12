@@ -6395,7 +6395,7 @@
     "totalShots": "13",
     "shotsOnTarget": "7",
     "wonCorners": "6",
-    "possessionPct": "57.7",
+    "possessionPct": "57.8",
     "saves": "2",
     "redCards": "0"
    },
@@ -6403,7 +6403,7 @@
     "totalShots": "10",
     "shotsOnTarget": "5",
     "wonCorners": "5",
-    "possessionPct": "42.3",
+    "possessionPct": "42.2",
     "saves": "4",
     "redCards": "0"
    }
@@ -6442,7 +6442,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T13:00:00Z|Pau FC|St Etienne": {
   "sp": "football",
@@ -6585,7 +6585,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T13:00:00Z|Red Star|Grenoble": {
   "sp": "football",
@@ -6640,7 +6640,7 @@
     "pnl": -1.0,
     "rec": 0,
     "tag": "運氣",
-    "why": "兩隊合共射門 36 次、射正 8 次，兩個門將救咗 6 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。另外有紅牌（88'），打亂咗比賽。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
+    "why": "兩隊合共射門 36 次、射正 8 次，兩個門將救咗 7 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。另外有紅牌（88'），打亂咗比賽。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
    },
    {
     "m": "大小",
@@ -6681,15 +6681,15 @@
     "totalShots": "28",
     "shotsOnTarget": "7",
     "wonCorners": "8",
-    "possessionPct": "63.2",
-    "saves": "0",
+    "possessionPct": "63.3",
+    "saves": "1",
     "redCards": "1"
    },
    "a": {
     "totalShots": "8",
     "shotsOnTarget": "1",
     "wonCorners": "2",
-    "possessionPct": "36.8",
+    "possessionPct": "36.7",
     "saves": "6",
     "redCards": "1"
    }
@@ -6713,7 +6713,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T13:00:00Z|Alanyaspor|Samsunspor": {
   "sp": "football",
