@@ -187,6 +187,8 @@ for k,x in T['matches'].items():
                 if z.get('o'): t['dc']+=o/z['o']-1;t['dcn']+=1
 arena_out=[{'name':nm,'n':t['n'],'ll':round(t['ll']/t['n'],4),'llm':round(t['llm']/t['n'],4),'lls':round(t['lls']/t['n'],4),'hit':round(t['hit']/t['n'],4),
     'ln':t['ln'],'lroi':round(t['lp']/t['ln'],4) if t['ln'] else None,'dn':t['dn'],'droi':round(t['dp']/t['dn'],4) if t['dn'] else None,'dclv':round(t['dc']/t['dcn'],4) if t['dcn'] else None} for nm,t in AR.items() if t['n']]
+OLD={'Qwen','Qwen Max','Claude','DeepSeek'}  # 已停用嘅 AI
+arena_out=[r for r in arena_out if r['name'] not in OLD]
 arena_out.sort(key=lambda r:r['ll'])
 # 早分析 vs 重做（瞓前／臨場）：只計有重做過嘅已完場場次
 EL={}
@@ -237,7 +239,7 @@ def aip(sp,v,r):
     if r['m']=='大小' and ou.get('line')==r['line'] and ou.get('over') is not None: return ou['over'] if r['s']=='大' else 1-ou['over']
     return None
 def votes(x,r):
-    a=x.get('ai') or {};E=([a] if a else [])+list((a.get('arena') or {}).values());y=n=0
+    a=x.get('ai') or {};E=([a] if a else [])+[v for nm,v in (a.get('arena') or {}).items() if nm not in OLD];y=n=0
     hv=lambda m:m in('勝負','讓球')
     for v in E:
         L=v.get('lean') or [];p=aip(x['sp'],v,r)
@@ -253,6 +255,19 @@ for k,x in T['matches'].items():
             y,n,t=votes(x,r);g='none' if not t else 'yes' if y>n else 'no'
             PA[g].append([k,g,r['m'],r['s'],r['line'],r['o'],r['ps'],r.get('pnl'),None,None])
 pkai={g:st(L) for g,L in PA.items()}
+# 每日精選回顧：pk_hist.json（pk_drop.py 記低每場入過今日精選頭 6 名、期望值正數時嘅選項同賠率），按晚（香港時間，06:00 前算前一晚）分組
+PH=json.load(open('pk_hist.json',encoding='utf-8')) if os.path.exists('pk_hist.json') else {}
+PD={}
+for k,h in PH.items():
+    x=T['matches'].get(k)
+    C=[z for z in x['mkts'] if z['m']==h['m'] and z['s']==h['s']] if x else []
+    r=min(C,key=lambda z:abs((z.get('line') or 0)-(h.get('line') or 0))) if C else None
+    pl=round(settle(h['m'],h['s'],h.get('line'),h['o'],*x['res']),4) if x and x.get('res') else None;g='none';y=t=0
+    if r:
+        y,n,t=votes(x,dict(r,o=h['o'],ps=h['ps']));g='none' if not t else 'yes' if y>n else 'no'
+    d=(dt.datetime.fromisoformat(h['utc'].replace('Z','+00:00'))+dt.timedelta(hours=2)).strftime('%Y-%m-%d')
+    PD.setdefault(d,[]).append([k,h['m'],h['s'],h.get('line'),h['o'],h['ps'],h['ev'],pl,g,y,t])
+pkday={d:sorted(L,key=lambda z:-z[6]) for d,L in sorted(PD.items())[-30:]}
 pkai['decision']='insufficient' if min(pkai['yes']['n'],pkai['no']['n'])<100 else ('ai_helps' if pkai['yes']['roi']-pkai['no']['roi']>=.05 else 'ai_no_help')
 # ---------- CLV（收盤價比較）----------
 def clvst(L):
@@ -276,7 +291,7 @@ for k,x in T['matches'].items():
 CR.sort(key=lambda z:T['matches'][z[0]]['utc'],reverse=True)
 clv_out={'g':{g:clvst(L) for g,L in CG.items()},'early_late':clvst(EL),'late_close':clvst(LC),'recent':CR[:30],
          'since':min((r['at'] for x in T['matches'].values() for r in x['mkts'] if r.get('at')),default=None)}
-D['track']={'el':el_out,'clv':clv_out,'arena':arena_out,'dogl':dogl,'pkai':pkai,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
+D['track']={'el':el_out,'clv':clv_out,'arena':arena_out,'dogl':dogl,'pkai':pkai,'pkday':pkday,'since':T['since'],'matches':{k:{kk:x[kk] for kk in('sp','utc','lg','home','away','res','snap')} for k,x in T['matches'].items()},
             'picks':picks,'parlays':[dict(p,k=pk) for pk,p in T['parlays'].items()]}
 open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
 st=sum(1 for x in T['matches'].values() if x['res']);print('track matches',len(T['matches']),'settled',st,'picks',len(picks),'parlays',len(T['parlays']))

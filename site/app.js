@@ -186,7 +186,9 @@ function reviewRows(){
 let RV_N=60;
 function renderReview(){
   if(DATA&&DATA.markets)fillLg();
+  $('#sport-seg2').style.display='';document.querySelectorAll('#tab-review .toolbar label').forEach(l=>{if(l.querySelector('#rv-res,#rv-band'))l.style.display='';});
   const v=RV.view;$('#rv-model-wrap').style.display=v==='ml'?'':'none';$('#rv-mkt-wrap').style.display=v==='ml'?'none':'';$('#rv-lg-wrap').style.display=S.sport==='football'?'':'none';$('#rv-chart-box').style.display=v==='ml'?'':'none';$('#rv-date-wrap').style.display=$('#rv-src-wrap').style.display=v==='tr'?'':'none';if(v!=='tr')$('#rv-daily').innerHTML='';
+  if(v==='pk')return renderReviewPk();
   $('#rv-hint').textContent=v==='ml'?'本季賽果。每場預測都是用該場之前的數據滾動計算，不含賽後資訊。':v==='mk'?'本季每場在勝負、讓球、大小三個盤口中，融合模型勝率最高的一邊，用收盤賠率計算。這是滾動回測（只用賽前數據），不是當時實際發出的建議。':'實盤追蹤：每次自動更新時保存開賽前最後一次的預測，開賽後不再改動，完場後自動結算。這才是真正「事前」的記錄。';
   if(v==='mk')return renderReviewMk();
   if(v==='tr')return renderReviewTr();
@@ -599,7 +601,7 @@ const pctS=x=>x==null?'—':(x*100).toFixed(1)+'%';
 const sgn=(x,d=1)=>x==null?'—':(x>0?'+':'')+(x*100).toFixed(d)+'%';
 const unit=x=>x==null?'—':(x>0?'+':'')+x.toFixed(2);
 /* --- review: multi-market (this season, backtest) --- */
-const RV={view:'ml',lg:'全部',mkt:'全部',res:'all',band:'all',date:'all',src:'all'};let RVN2=40;
+const RV={view:'pk',lg:'全部',mkt:'全部',res:'all',band:'all',date:'all',src:'all'};let RVN2=40;
 async function renderReviewMk(){
   const sp=S.sport;$('#rv-list').innerHTML='<div class="empty small">載入中…</div>';
   const B=await loadBTR(),X=B[sp];if(!X){$('#rv-list').innerHTML='<div class="empty">沒有數據。</div>';return;}
@@ -632,6 +634,23 @@ function trackList(spF){
   return L;
 }
 function trLabel(x){return recLabel({sport:x.mt.sp,home:x.mt.home,away:x.mt.away},{m:x.m,s:x.s,line:x.line});}
+function renderReviewPk(){
+  ['#rv-model-wrap','#rv-mkt-wrap','#rv-lg-wrap','#rv-chart-box'].forEach(s=>{const e=$(s);if(e)e.style.display='none';});
+  document.querySelectorAll('#tab-review .toolbar label').forEach(l=>{if(l.querySelector('#rv-res,#rv-band'))l.style.display='none';});$('#sport-seg2').style.display='none';
+  $('#rv-hint').textContent='每晚曾經入過「今日精選」頭 6 名（勝率 50%+、期望值正數）嘅場次，用第一次入榜嗰陣嘅賠率計，每注 1 單位。「AI 同意」即係主分析加擂台多數 AI 認為呢個選項值博。';
+  const P=(DATA.track||{}).pkday||{},ds=Object.keys(P).sort().reverse();
+  if(!ds.length){$('#rv-cards').innerHTML='';$('#rv-list').innerHTML='<div class="empty">未有紀錄。</div>';return;}
+  const ag=L=>{const g=L.filter(z=>z[7]!=null),w=g.filter(z=>z[7]>0).length,pr=g.reduce((t,z)=>t+z[7],0);return {n:g.length,w,hit:g.length?w/g.length:null,pr,roi:g.length?pr/g.length:null};};
+  const all=ds.flatMap(d=>P[d]),G={yes:'AI 同意',no:'AI 唔同意',none:'未有 AI'};
+  const card=(k,a)=>`<div class="card"><div class="k">${k}</div><div class="v">${a.n?a.w+' / '+a.n:'—'}</div><div class="s">命中率 ${a.n?pctS(a.hit):'—'} ・ 回報 ${a.n?`<span class="${a.roi>0?'pos':'neg'}">${sgn(a.roi)}</span>`:'—'}</div></div>`;
+  $('#rv-cards').innerHTML=card('全部精選',ag(all))+card('AI 同意',ag(all.filter(z=>z[8]==='yes')))+card('AI 唔同意',ag(all.filter(z=>z[8]==='no')));
+  const hf=a=>a.n?`${a.w}/${a.n}`:'—';
+  $('#rv-daily').innerHTML='';
+  $('#rv-list').innerHTML=`<p class="hint small">樣本仲好少（只係幾日），而家睇唔出 AI 同意定唔同意邊個好；起碼要累積 100 注以上先有參考價值。撳日期可以睇返每一場。</p>`+ds.map(d=>{const L=P[d],a=ag(L),y=ag(L.filter(z=>z[8]==='yes')),n=ag(L.filter(z=>z[8]==='no'));
+    const rows=L.map(z=>{const [sp,u,h,w]=z[0].split('|'),pl=z[7],lab=z[1]==='勝負'?(z[2]==='和'?'和':(z[2]==='主勝'?zh(h):zh(w))+' 勝'):z[1]==='大小'?z[2]+' '+z[3]:z[2]+' '+(z[3]>0?'+':'')+z[3];
+      return `<div class="ps-row"><div><b>${esc(zh(h))} vs ${esc(zh(w))}</b><span>${hkTime(hk(u))}　${sp==='nba'?'NBA':'足球'}　${G[z[8]]}${z[10]?`（${z[9]}/${z[10]}）`:''}</span></div><div class="ps-bet"><b>${esc(lab)} @${(+z[4]).toFixed(2)}</b><span>勝率 ${fmtP(z[5])} ・ ${pl==null?'<span class="mut">待定</span>':pl>0?`<span class="pos">中 ${unit(pl)}</span>`:pl<0?`<span class="neg">輸 ${unit(pl)}</span>`:'走盤'}</span></div></div>`;}).join('');
+    return `<details class="chart-box"><summary><b>${hkDay(new Date(d+'T04:00:00Z'))}</b>　${L.length} 場　命中 ${hf(a)}${a.n?`（${pctS(a.hit)}）　<span class="${a.pr>0?'pos':a.pr<0?'neg':''}">${unit(a.pr)}</span>`:''}<br><small class="mut">AI 同意 ${hf(y)}　AI 唔同意 ${hf(n)}</small></summary>${rows}</details>`;}).join('');
+}
 function renderReviewTr(){
   const T=DATA.track;
   if(!T){$('#rv-cards').innerHTML='';$('#rv-list').innerHTML='<div class="empty">追蹤數據未載入（需要讀取 GitHub 上的最新數據）。</div>';return;}
@@ -1121,6 +1140,8 @@ async function init(){
   let live=false;
   try{const r=await fetch(LIVE+'?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json();live=true;}
   catch(e){try{const r=await fetch('data.json');DATA=await r.json();}catch(e2){$('main').innerHTML='<div class="empty">數據載入失敗。</div>';return;}}
+  {const OLD=new Set(['Qwen','Qwen Max','Claude','DeepSeek']);if(DATA.track&&DATA.track.arena)DATA.track.arena=DATA.track.arena.filter(a=>!OLD.has(a.name));
+   for(const sp of ['football','nba'])for(const m of ((DATA.markets||{})[sp]||[]))if(m.ai&&m.ai.arena)for(const n of Object.keys(m.ai.arena))if(OLD.has(n))delete m.ai.arena[n];}
   const stamp=()=>{const e=$('#stamp');if(!e)return;if(!DATA.generated_at){e.textContent='數據快照 '+DATA.generated;return;}const t=hk(DATA.generated_at),mi=Math.max(0,Math.round((Date.now()-t)/60000));
     const ago=mi<1?'啱啱':mi<60?mi+' 分鐘前':Math.floor(mi/60)+' 小時 '+(mi%60)+' 分鐘前';e.className='stamp'+(mi>45?' old':'');
     e.textContent=`上次更新：${hkDate(t).slice(5).replace('-','月')}日 ${hkTime(t)}（${ago}）${live?'　每 15 分鐘自動更新':''}${mi>45?'　更新遲咗，可能 GitHub 排隊緊':''}`;};

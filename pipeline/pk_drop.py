@@ -49,6 +49,14 @@ for k, s in S.items():
     elif 'out' not in s:
         s['out'] = now.strftime('%Y-%m-%dT%H:%MZ')
 
+# 永久記錄（每日精選回顧用）：第一次入榜嗰陣嘅選項同賠率，保留 35 日
+HF = 'pk_hist.json'
+H = json.load(open(HF, encoding='utf-8')) if os.path.exists(HF) else {}
+for k, (ev, o, r) in top.items():
+    if ev > 0 and k not in H:
+        H[k] = {'sp': MM[k][0], 'utc': MM[k][1]['utc'], 'm': r['m'], 's': r['s'], 'line': r.get('line'), 'o': o, 'ev': round(ev, 4), 'ps': r.get('ps'), 't': now.strftime('%Y-%m-%dT%H:%MZ')}
+H = {k: v for k, v in H.items() if ts(v) > now - dt.timedelta(days=35)}
+json.dump(H, open(HF, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 out = []
 for k, s in list(S.items()):
     if k not in MM or ts(MM[k][1]) < now - dt.timedelta(hours=12):
