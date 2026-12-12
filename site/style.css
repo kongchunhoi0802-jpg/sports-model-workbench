@@ -466,3 +466,5 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 
 /* 串關已停用 */
 #pl-fab,#parlay,#rec-parl,.addleg,.addrec,.pa-add,.pk-add,.pk-parl{display:none!important}
+
+.fx-ai{margin:6px 0 10px}

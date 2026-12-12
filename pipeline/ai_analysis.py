@@ -289,6 +289,18 @@ for sp in('football','nba'):
         c=[r['ev'] for r in m['mkts'] if r.get('m')=='勝負' and (r.get('o') or 0)>=2.5 and r.get('ev') is not None and r['ev']>0 and r.get('pb') in('Blend','Blend-Plus','Auto')]
         if c and key(sp,m) not in PKS: DG.append((max(c),key(sp,m)))
 PKS|={k for _,k in sorted(DG,reverse=True)[:int(os.environ.get('AI_DOGS',999))]};print('今日精選必分析（連冷門）',len(PKS))
+# 你喺賽程撳「要 AI 分析」嘅場次（經 ntfy 傳過嚟，最多每日 10 場），當精選咁做（首次＋臨場＋擂台）
+REQ=set()
+try:
+    _tp=os.environ.get('AI_REQ_TOPIC')
+    if _tp:
+        _ok={key(sp,m) for sp in('football','nba') for m in M[sp] if 0<(ts(m)-now).total_seconds()/3600<=24}
+        for _ln in requests.get(f'https://ntfy.sh/{_tp}/json?poll=1&since=24h',timeout=15).text.splitlines():
+            try: _k=json.loads(json.loads(_ln).get('message') or '{}').get('k')
+            except Exception: continue
+            if _k in _ok and len(REQ)<10: REQ.add(_k)
+except Exception as e: print('AI 要求讀取失敗',repr(e)[:80])
+PKS|=REQ;print('你要求分析',len(REQ))
 if prov and prov[0]=='RELAY_ANY':
     H=float(os.environ.get('AI_HOURS',12));MAX0=MAX;MAX=min(MAX,max(0,DCAP-dn));  # 臨場重做（精選）唔受每日上限限制
     print('AI relay: 今日已分析',dn,'上限',DCAP)
@@ -424,7 +436,7 @@ auto_p=[]
 if len(uniq)>=2: auto_p.append({'name':'AI 精選 2 串','note':'由 AI 分析中信心「中」或以上、AI 勝率最高的兩項自動組成。仍是負期望值居多，只作參考。','legs':uniq[:2]})
 if len(uniq)>=3: auto_p.append({'name':'AI 精選 3 串','note':'同上，取三項。關數越多，莊家水錢相乘越多。','legs':uniq[:3]})
 if len(du)>=2: auto_p.append({'name':'AI 冷門 2 串','note':'由 AI 認為被低估、賠率 2.5 或以上的兩個冷門組成。命中率很低（兩關都中約一成或以下），波動極大，只作參考。','legs':du[:2]})
-M['ai_parlays']=[]  # 串關已刪除
+M['ai_parlays']=[];M['ai_req']=sorted(REQ)  # 串關已刪除
 M['ai_asof']=max([v['asof'] for v in cache.values()],default='')
 M['ai_enabled']=bool(prov)
 # 失靈提示：連續失敗次數跨次更新累計（health.json），有一次成功就歸零

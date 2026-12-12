@@ -91,6 +91,15 @@ function fxVerdict(m,sp){
   if(nr)return {k:'near',t:`接近打和：${recLabel(m,nr)}`,s:`賠率 ${nr.o.toFixed(2)}，期望值 ${(nr.ev*100).toFixed(1)}%，賠率再升少少先抵，唔落都得`,ev:nr.ev,x:mk(nr,{stake:0})};
   const b=safe[0]||c.sort((a,b)=>b.ps-a.ps)[0];
   return {k:'no',t:'唔建議落：賠率唔抵',s:`最大機會係 ${recLabel(m,b)}（勝率 ${fmtP(b.ps)}），但賠率 ${b.o.toFixed(2)} 太低，要 ${(1.02/b.ps).toFixed(2)} 或以上先值得`,ev:b.ev,x:mk(b,{stake:0})};}
+const AIREQ=new Set();
+// 賽程：有 AI 分析就顯示；冇就畀你自己撳掣要求（開波前 24 小時內、有賠率先得）
+function fxAI(sp,f,id){const m=(DATA.markets&&DATA.markets[sp]||[]).find(x=>x.utc===f.utc&&x.home===f.home&&x.away===f.away);
+  if(m&&m.ai){m.sport=sp;const c=aiConsTxt(m);return `<div class="fx-ai"><p class="small"><b>AI 共識：</b>${esc(c||'冇 AI 有傾向')}</p><details class="fold"><summary>睇 AI 分析</summary>${aiBlock(m)}</details></div>`;}
+  const q=AIREQ.has(id)||((DATA.markets&&DATA.markets.ai_req)||[]).includes(id);
+  if(q)return '<p class="small mut fx-ai">已要求 AI 分析，大約 15–30 分鐘後重新整理就見到。</p>';
+  const h=(+hk(f.utc)-Date.now())/3600e3;
+  if(!m||!(m.mkts||[]).some(r=>r.o)||h<=0||h>24)return '';
+  return `<p class="fx-ai"><button type="button" class="more ai-req" data-k="${esc(id)}">要 AI 分析呢場</button> <span class="small mut">（每日最多 10 場）</span></p>`;}
 function renderFixtures(){
   const sp=S.sport;let list=DATA[sp].fixtures.filter(f=>sp==='nba'||S.lg==='全部'||f.lg===S.lg);
   $('#fx-hint').innerHTML='<span class="fv-key go">綠＝建議落</span><span class="fv-key dog">黃＝冷門細注</span><span class="fv-key no">灰＝唔好落</span>撳一場睇原因。時間係香港時間。';
@@ -118,10 +127,13 @@ function renderFixtures(){
         <div class="chev">›</div>
         <div class="fv ${v.k}"><b>${esc(v.t)}</b><span>${esc(v.s)}</span></div>
       </div>
-      <div class="m-body">${v.x?`<p class="fv-why">${esc(pkWhy(v.x))}</p><button type="button" class="more fv-open">睇完整分析／記錄</button>`:''}
+      <div class="m-body">${fxAI(sp,f,id)}${v.x?`<p class="fv-why">${esc(pkWhy(v.x))}</p><button type="button" class="more fv-open">睇完整分析／記錄</button>`:''}
         <details class="fold"><summary>各模型勝率＋用自己見到嘅賠率計</summary>${bodyHTML(f,sp)}</details></div></div>`;
   });
   $('#fx-list').innerHTML=(sp==='football'?`<div class="legend"><span><i style="background:var(--home)"></i>主勝</span><span><i style="background:var(--draw)"></i>和</span><span><i style="background:var(--away)"></i>客勝</span></div>`:`<div class="legend"><span><i style="background:var(--home)"></i>主隊勝</span><span><i style="background:var(--away)"></i>客隊勝</span></div>`)+html;
+  $$('#fx-list .ai-req').forEach(b=>b.addEventListener('click',async e=>{e.stopPropagation();b.disabled=true;b.textContent='傳送中…';
+    let r={};try{r=await api('/api/ai_req',{method:'POST',body:JSON.stringify({k:b.dataset.k})});}catch(err){r={ok:false,msg:'傳送失敗，遲啲再試'};}
+    if(r.ok){AIREQ.add(b.dataset.k);b.parentNode.outerHTML='<p class="small mut fx-ai">已要求 AI 分析，大約 15–30 分鐘後重新整理就見到。</p>';}else{b.disabled=false;b.textContent='要 AI 分析呢場';alert(r.msg||'失敗');}}));
   $$('#fx-list .match').forEach(el=>{
     const items2=items;const it=items2[+el.dataset.i];
     const head=el.querySelector('.m-head');
