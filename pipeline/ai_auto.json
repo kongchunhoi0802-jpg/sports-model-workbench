@@ -12203,310 +12203,6 @@
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：葡超　主隊 Gil Vicente 對 客隊 Sp Lisbon，開賽 UTC 2026-12-12T20:30:00Z\n本地模型預期入球：主 1.14　客 1.35\n- 勝負 主勝 ：賠率 4.6，莊家隱含 20.6%，融合模型 17.7%\n- 勝負 和 ：賠率 3.95，莊家隱含 24.0%，融合模型 22.3%\n- 勝負 客勝 ：賠率 1.714，莊家隱含 55.4%，融合模型 60.0%\n- 大小 大 2.5：賠率 1.833，莊家隱含 51.0%，融合模型 55.2%\n- 大小 小 2.5：賠率 1.909，莊家隱含 49.0%，融合模型 44.8%\n- 讓球 主 0.5：賠率 2.1，莊家隱含 43.9%，融合模型 41.2%\n- 讓球 客 -0.5：賠率 1.645，莊家隱含 56.1%，融合模型 58.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [4.6, 3.95, 1.7142857142857144]；sp [0.5, 2.1, 1.6451612903225805]；tot [2.5, 1.8333333333333335, 1.9090909090909092]\n莊家 Bet365：ml [4.75, 3.7, 1.66]；tot [2.5, 1.8, 2.0]；sp [0.75, 1.95, 1.9]\n莊家 Bet&Win：ml [4.6, 3.9, 1.68]\n莊家 BetVictor：ml [4.75, 3.75, 1.62]\n莊家 Betfred：ml [4.5, 3.75, 1.67]\n莊家 Paddy Power：ml [4.75, 4.0, 1.62]\n莊家 Sky Bet：ml [4.5, 3.9, 1.62]\n莊家 Betfair 交易所：ml [5.3, 4.3, 1.68]；tot [2.5, 1.78, 2.14]；sp [0.75, 2.09, 1.86]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Ogden: Time catches up with everyone, even Cristiano Ronaldo\nESPN 新聞標題：Source: Sporting agree buyout with Lyon for Fonseca to replace Borges\nESPN 新聞標題：Weekend predictions: Madrid derby heats up LaLiga, Brighton to stun Arsenal?\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷停**：基維辛迪 Elimbi 傷缺，主帥 Pinto 停賽；士砵亭 Quaresma 停賽，N. Santos 及 Ioannidis 傷缺。  \n**預計首發**（正式未公佈）：  \n- 基維辛迪 (4-2-3-1)：Lucão；Esgaio、Buatu、Espigares、Moreira；Prioste、Lausen；Murilo、García、Martins；França  \n- 士砵亭 (4-3-3)：Pereira；Fresneda、Inácio、Ba、Araújo；Andersen、Altimira、Simões；Guilherme、Suárez、Gonçalves  \n**教練/輪換**：基維辛迪由助教暫代領軍；士砵亭剛踢完歐聯需輪換後防。  \n**近 5 場**：基維辛迪 2 勝 1 和 2 負；士砵亭 3 勝 2 和保持不敗。  \n**其他**：Suárez 接任士砵亭隊長引發 Inácio 離隊傳聞。\n\n只輸出 JSON。",
   "arr": 1
  },
- "football|2026-12-12T14:00:00Z|Juve Stabia|Padova": {
-  "summary": "史達比亞迎來前鋒Sibilli停賽復出，但防線有Pietrangeli等多名傷兵且Bellich成疑；帕多瓦近5場不勝兼作客2連敗，走勢低迷。兩隊於榜下游僅差1分，莊家開出主讓半球低水，主勝賠率略微偏熱，需提防史達比亞防線不穩導致失分。",
-  "risk": "史達比亞上輪防線崩潰失3球，且多名防守球員缺陣，若防守未能改善隨時被逼和。",
-  "src": [
-   {
-    "t": "bet365.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyBXT8Q71RZmo1DjF6mjMVNCxV3HcgNzDHqmIYQEYFWevnl9BnguZXpxLCe4Zt6cxyC7bXJc77kXKwc2LYAdUW9yDSFVs9vURMU7nTx5MziWd3o_0F9j4iC-y9iEaTP4Pb25UfhC1qdbXzY5rHeRCaJQJP-Yfv3fMaWjnsCLguffdfTrorelQoeg7vNHg8BnztKqujnycmI3KRsC5TNn-x2PLFbHC5lT2j4P8HebetMxEXGe0UAtai3ipeqGVN1G8="
-   },
-   {
-    "t": "calciomercato.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbawG8HSqIbiDviDYAcmiu6teI3--Fy-BGEV8EgWAts169-AgqRyC07oPj4ieNGaV3Czc24-N_9p1ltfRAv5cBUd21GD0PqvIIZbl9fl9r201wZDgqlwwoE-7JvcFDp7NrriVvd8IAQ_f2vR7lPZ3nCLi-xqa9CBpS4H0Q3Z4bV9ItflewX2dDh2LIL5QF-3G2hTpuBFMzz87T3GqDbwo10hh5qOTUeAsLkhs="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFON80regQnJTD5cars93YglV2LhqBCZMT3WdeX1JLT1KhJNskb_LrpZyguM1JdtPOL6iyQFPXAXviEmtnuhhtlNdR5OqGS1a1qxOSz-Wyxnj-7vKu0irJwSW4lx_R6HlSncoNzv_lY4BOxp0F4b-Oyw9qWx__lkonZTp_XcfpNCdYkiVP7fyzjF2x9fYQ0H34YikfYvR4F_S7hm2814KgLLMrXfUKLUJOj"
-   },
-   {
-    "t": "tufutbolero.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3DqoKycbvRhMaOPB00AnwnmarLSAbyWUSFtrzJoDgju8bHumHLXLY2cvGDWFknusHJACUmbejUmm7NcoFD5BauLiIxsm1ehu-_ogYOmc9wN_JAlVtjUKZMbz6M4MOPGGjL0S46ZhGknN6HgZlS6foouAWvqqJf9DpJF8bAug9qATxvp8KS3AiU4wN7e27G69ZeKcZOnWcbA=="
-   }
-  ],
-  "p3": [
-   0.47,
-   0.29,
-   0.24
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-12 04:58 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "帕多瓦近5場不勝兼錄得作客2連敗，進攻及客戰疲弱，即便史達比亞防線不整亦難以支撐客勝冷門。",
-   "m": "勝負",
-   "o": 4.1,
-   "ev": 0.0257,
-   "ps": 0.2502
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.49
-  },
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.48,
-     0.3,
-     0.22
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低至中",
-      "o": 3.55
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "值博",
-     "why": "史達比亞四人傷缺、Bellich 成疑，帕多瓦雖近5不勝但兩隊僅差1分，和局賠率3.55高於我估約30%的保本需求。",
-     "m": "勝負",
-     "o": 3.55,
-     "ev": 0.008,
-     "ps": 0.2839
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.49
-    },
-    "summary": "史達比亞有 Douglas、Pietrangeli、Sandrucci、Patanè 缺陣，Bellich 成疑，Sibilli 停賽復出；帕多瓦未見新增傷停，預計首發變動不大。帕多瓦近5場不勝兼作客2連敗，史達比亞上輪3:3和阿斯科利，兩隊榜下游僅差1分。市場主勝賠率約1.87，我估主勝約48%、和局約30%、客勝約22%；主隊傷缺削弱主場優勢，和局高於3.55的保本約28.2%，所以取和局。大小球我估大分約49%，與盤口接近，不取讓球或大小。",
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.46,
-     0.29,
-     0.25
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 3.55
-     },
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "低",
-      "o": 1.909
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "估計客勝 25%，略高於 4.1 賠率的保本率約 24.4%，但帕多瓦近 5 場不勝及作客兩連敗，令單博客勝風險偏高；客 +0.5 的支持度較高。",
-     "m": "勝負",
-     "o": 4.1,
-     "ev": 0.0257,
-     "ps": 0.2502
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.46
-    },
-    "summary": "史達比亞有 Douglas、Pietrangeli、Sandrucci、Patanè 傷缺，Bellich 成疑；Sibilli 停賽復出。帕多瓦近 5 場不勝、作客兩連敗，但史達比亞完整近況及兩隊射正、埋門效率資料欠缺，故不宜只憑上輪 3:3 推高入球預期；所給資料亦只有預計首發，未能核實正式名單或比較主力缺席情況。我的主勝估計 46% 比盤口去水後約 50% 低約 4 個百分點，主要考慮史達比亞傷缺及近況、射門資料不足；客隊不敗估計 75%，高於客 +0.5 約 52% 的保本率，但此判斷受資料不完整限制。",
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.46,
-     0.3,
-     0.24
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 3.55
-     },
-     {
-      "m": "大小",
-      "s": "大",
-      "conf": "低",
-      "o": 1.952
-     },
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "低",
-      "o": 1.909
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "帕多瓦近五場不勝兼作客兩連敗，上仗大敗，即使主隊有多名傷缺，客勝4.1仍未見被明顯低估。",
-     "m": "勝負",
-     "o": 4.1,
-     "ev": 0.0257,
-     "ps": 0.2502
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.54
-    },
-    "summary": "史達比亞缺陣Douglas、Pietrangeli、Sandrucci同Patanè，後衛Bellich成疑，雖然前鋒Sibilli停賽復出並入預計3-5-2首發，中場仍有輪換競爭。帕多瓦近五場不勝兼作客兩連敗，上仗1:3負貝內文托，兩隊榜尾只差一分。主隊上輪3:3和阿斯科利，但完整五場賽果查不到，射正同埋門效率無從核對。主勝1.87保本線約53.5%，我因主隊傷兵同近況證據不足，獨立估主勝只有46%、和局30%，差距超過三個百分點。",
-    "ind": 1
-   },
-   "Claude Sonnet": {
-    "p3": [
-     0.54,
-     0.28,
-     0.18
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 1.87
-     },
-     {
-      "m": "大小",
-      "s": "大",
-      "conf": "中",
-      "o": 1.952
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "帕多瓦客場 2 連敗且近 5 場不勝，狀態差劣，市場已合理定價甚至略高估",
-     "m": "勝負",
-     "o": 4.1,
-     "ev": 0.0257,
-     "ps": 0.2502
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.56
-    },
-    "summary": "史達比亞主場迎戰狀態低迷的帕多瓦。主隊前鋒 Sibilli 停賽復出是利好，而客隊近 5 場不勝且客場 2 連敗（上場 1:3 負貝內文托），客場戰力明顯不足。兩隊都用 3-5-2 且近期都有失球問題（史達比亞上輪 3:3），傾向有進球。市場略微高估客勝機會，主勝和大球較合理。",
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.48,
-     0.28,
-     0.24
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 1.8
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "帕多瓦近況及作客表現偏弱，但史達比亞亦有傷兵，現有資料不足以判斷客勝被低估；估計機率未高於賠率保本率。",
-     "m": "勝負",
-     "o": 4.1,
-     "ev": 0.0257,
-     "ps": 0.2502
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.43
-    },
-    "summary": "提供資料指向史達比亞有四名傷兵、Bellich 成疑，但 Sibilli 停賽復出；帕多瓦未找到傷停資料，預計首發亦未確認為正式名單。帕多瓦近五場不勝、作客兩連敗，史達比亞上仗 3:3，但缺少完整近況及射正數據，故主勝只略佔優勢，未足以支持熱門盤。我的主勝估計約 48%，較主勝賠率保本率低約 5.5 個百分點；小 2.5 則僅略高於保本率，信心有限。",
-    "ind": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.45,
-     0.3,
-     0.25
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "大",
-      "conf": "中",
-      "o": 1.952
-     },
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "中",
-      "o": 1.909
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "值博",
-     "why": "兩隊積分僅差 1 分，主隊傷兵較多且防守漏水，客隊即使近況不佳仍有爆冷搶分空間。",
-     "m": "勝負",
-     "o": 4.1,
-     "ev": 0.0257,
-     "ps": 0.2502
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.55
-    },
-    "summary": "史達比亞雖有前鋒 Sibilli 停賽復出，但陣中多達 4 名傷兵且後衛 Bellich 上陣成疑，上輪失 3 球反映防線不穩。帕多瓦近況雖差，但兩隊於榜下游僅差 1 分，實力接近。考慮到雙方近期賽果皆出現多個入球（3:3 及 1:3），大球機率被莊家低估，同時客隊受讓具備一定價值。",
-    "ind": 1
-   },
-   "GLM": {
-    "p3": [
-     0.45,
-     0.28,
-     0.27
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低",
-      "o": 4.1
-     },
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "低",
-      "o": 1.909
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "值博",
-     "why": "主隊四人傷缺加 Bellich 成疑、兩隊同屬下游僅差 1 分，而 4.1 較其他莊家 3.4–3.8 為高；但帕多瓦 5 場不勝兼作客 2 連敗，值博幅度有限。",
-     "m": "勝負",
-     "o": 4.1,
-     "ev": 0.0257,
-     "ps": 0.2502
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.5
-    },
-    "summary": "史達比亞有 Douglas、Pietrangeli、Sandrucci、Patanè 四人傷缺，後衛 Bellich 亦成疑，雖有前鋒 Sibilli 停賽復出預計正選，但主隊 -0.5 唔算穩陣。兩隊同處榜下游僅差 1 分，帕多瓦近 5 場不勝兼作客 2 連敗狀態差，惟客勝 4.1 明顯高過其他莊家嘅 3.4–3.8，我估客勝約 27%，略高過 1/4.1 嘅保本線（24.4%），同時低過市場對主勝嘅隱含機率（約 50–53%），因為主隊傷兵多兼兩隊實力接近，所以將客勝同客 +0.5 列入低信心 lean。上輪兩隊分別踢成 3:3 同 1:3，防線都殘舊，但意乙整體入球唔高，大小 2.5 我估五五波、冇明顯值博。要留意帕多瓦傷兵資料完全欠奉，史達比亞完整 5 場賽果亦搵唔到，更加冇射正數據修正攻力判斷，整體信心偏低。",
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-12 04:58 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意乙　主隊 Juve Stabia 對 客隊 Padova，開賽 UTC 2026-12-12T14:00:00Z\n本地模型預期入球：主 1.63　客 0.97\n- 勝負 主勝 ：賠率 1.87，莊家隱含 50.4%，融合模型 46.6%\n- 勝負 和 ：賠率 3.55，莊家隱含 26.6%，融合模型 28.4%\n- 勝負 客勝 ：賠率 4.1，莊家隱含 23.0%，融合模型 25.0%\n- 大小 大 2.5：賠率 1.952，莊家隱含 48.0%，融合模型 49.1%\n- 大小 小 2.5：賠率 1.8，莊家隱含 52.0%，融合模型 50.8%\n- 讓球 主 -0.5：賠率 1.8，莊家隱含 51.5%，融合模型 50.5%\n- 讓球 客 0.5：賠率 1.909，莊家隱含 48.5%，融合模型 49.5%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.8695652173913042, 3.55, 4.1]；sp [-0.5, 1.8, 1.9090909090909092]；tot [2.5, 1.9523809523809523, 1.8]\n莊家 Bet365：ml [1.9, 3.4, 3.8]；tot [2.5, 1.95, 1.85]；sp [-0.5, 1.98, 1.83]\n莊家 Bet&Win：ml [1.98, 3.4, 3.6]\n莊家 BetVictor：ml [1.93, 3.4, 3.6]\n莊家 Betfred：ml [1.95, 3.4, 3.5]\n莊家 Paddy Power：ml [1.95, 3.3, 3.6]\n莊家 Sky Bet：ml [1.91, 3.2, 3.4]\n莊家 Betfair 交易所：ml [2.0, 3.45, 3.95]；tot [2.5, 2.0, 1.86]；sp [-0.5, 2.0, 1.9]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：USMNT's Gianluca Busio helps Venezia return to Serie A\nESPN 新聞標題：Ashley Cole 'discouraged' by coaching opportunities in England\nESPN 新聞標題：Ashley Cole wins first match in management as Cesena defeat Catanzaro\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵與停賽**：\n* 史達比亞：Douglas、Pietrangeli、Sandrucci、Patanè 傷缺；後衛 Bellich 成疑；前鋒 Sibilli 停賽復出。\n* 帕多瓦：搵唔到。\n\n**預計首發（均為 3-5-2）**：\n* 史達比亞：Vukovic；Maggioni, Baldi, Bettella；Piscopo, Artioli, Pierobon, Maistro, Scuderi；Sibilli, Di Nardo\n* 帕多瓦：Sorrentino；Carissoni, Silletti, Pastina；Capelli, Fusi, Pompetti, Zuelli, Cocchi；Di Mariano, Moro\n\n**換教練／輪換**：無換帥（主帥分別為 Castori 及 Longo）；史達比亞中場正選面臨輪換競爭。\n\n**近 5 場成績同狀態**：帕多瓦近 5 場不勝兼作客 2 連敗（上仗 1:3 負貝內文托）；史達比亞上輪 3:3 和阿斯科利；完整 5 場賽果搵唔到。\n\n**其他重要新聞**：兩隊於榜下游僅差 1 分。\n\n只輸出 JSON。",
-  "arr": 3
- },
  "football|2026-12-12T17:45:00Z|Heerenveen|Go Ahead Eagles": {
   "summary": "海倫芬聯賽豪取7連勝且狀態大勇，陣中僅後衛 Maas Willemsen 病缺，戰力極為完整；前進之鷹則有 Saathof 及 Meulensteen 等多名後防傷員缺陣，近4場作客共失12球防守漏洞嚴重。盤口開出主讓半球低水，與海倫芬主場強勢及攻守數據高度吻合。",
   "risk": "海倫芬連勝走勢可能引來市場過度追捧，若前進之鷹收縮防線嚴密死守，主隊或受制於破密集難度。",
@@ -19947,6 +19643,310 @@
   },
   "arena_asof": "2026-12-12 14:34 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：法乙　主隊 Pau FC 對 客隊 St Etienne，開賽 UTC 2026-12-12T13:00:00Z\n本地模型預期入球：主 1.13　客 1.79\n- 勝負 主勝 ：賠率 4.8，莊家隱含 19.8%，融合模型 21.0%\n- 勝負 和 ：賠率 3.8，莊家隱含 24.9%，融合模型 25.5%\n- 勝負 客勝 ：賠率 1.714，莊家隱含 55.3%，融合模型 53.5%\n- 大小 大 2.5：賠率 2.0，莊家隱含 46.9%，融合模型 50.9%\n- 大小 小 2.5：賠率 1.769，莊家隱含 53.1%，融合模型 49.1%\n- 讓球 主 0.5：賠率 2.1，莊家隱含 43.9%，融合模型 42.2%\n- 讓球 客 -0.5：賠率 1.645，莊家隱含 56.1%，融合模型 57.8%\n本系統過往實盤（模型推介）：大小 實盤 10 注、回報 +13.0%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [4.8, 3.8, 1.7142857142857144]；sp [0.5, 2.1, 1.6451612903225805]；tot [2.5, 2.0, 1.7692307692307692]\n莊家 Bet365：ml [4.1, 3.25, 1.75]；tot [2.5, 1.85, 1.95]；sp [0.75, 1.8, 2.0]\n莊家 Bet&Win：ml [4.2, 3.6, 1.8]\n莊家 BetVictor：ml [4.2, 3.6, 1.73]\n莊家 Betfred：ml [4.0, 3.5, 1.73]\n莊家 Paddy Power：ml [4.0, 3.6, 1.75]\n莊家 Sky Bet：ml [3.9, 3.5, 1.73]\n莊家 Betfair 交易所：ml [4.6, 3.75, 1.79]；tot [2.5, 1.86, 2.0]；sp [0.75, 1.84, 2.04]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：French footballer Kenzo Kies drowns in the Rhone River as France swelters in heatwave\nESPN 新聞標題：Why Keito Nakamura could be Japan's ace in the pack in more ways than one\nESPN 新聞標題：PSG-Paris FC among world soccer's closest stadium rivalries\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**Pau FC vs 聖伊天 賽前消息**：\n\n* **傷兵與停賽**：聖伊天有 Boakye 及 João Ferreira 傷缺，門將 Larsonneur 復操或復出；保羅有 Eymard 傷缺。停賽：**搵唔到**。\n* **首發名單**：已公佈首發「**搵唔到**」；保羅預計續由 J. Sebas、Benali 掛帥，聖伊天完整預計首發：**搵唔到**。\n* **換帥與輪換**：雙方無換帥（保羅由 Thierry Debès 執教，聖伊天為 Ian Cathro）；輪換：**搵唔到**。\n* **近5場成績及狀態**：保羅 2 勝 3 負（各項賽事 3 連敗，狀態低迷）；聖伊天 3 勝 1 和 1 負（高踞榜首，上仗 0-0 和南錫，狀態平穩）。\n* **其他新聞**：聖伊天近 5 次交手贏咗 4 次，往績佔優。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 11 注，平均回報 -19%。"
+ },
+ "football|2026-12-12T14:00:00Z|Juve Stabia|Padova": {
+  "summary": "史達比亞迎來前鋒Sibilli停賽復出，但防線有Pietrangeli等多名傷兵且Bellich成疑；帕多瓦近5場不勝兼作客2連敗，走勢低迷。兩隊於榜下游僅差1分，莊家開出主讓半球低水，主勝賠率略微偏熱，需提防史達比亞防線不穩導致失分。",
+  "risk": "史達比亞上輪防線崩潰失3球，且多名防守球員缺陣，若防守未能改善隨時被逼和。",
+  "src": [
+   {
+    "t": "bet365.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyBXT8Q71RZmo1DjF6mjMVNCxV3HcgNzDHqmIYQEYFWevnl9BnguZXpxLCe4Zt6cxyC7bXJc77kXKwc2LYAdUW9yDSFVs9vURMU7nTx5MziWd3o_0F9j4iC-y9iEaTP4Pb25UfhC1qdbXzY5rHeRCaJQJP-Yfv3fMaWjnsCLguffdfTrorelQoeg7vNHg8BnztKqujnycmI3KRsC5TNn-x2PLFbHC5lT2j4P8HebetMxEXGe0UAtai3ipeqGVN1G8="
+   },
+   {
+    "t": "calciomercato.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbawG8HSqIbiDviDYAcmiu6teI3--Fy-BGEV8EgWAts169-AgqRyC07oPj4ieNGaV3Czc24-N_9p1ltfRAv5cBUd21GD0PqvIIZbl9fl9r201wZDgqlwwoE-7JvcFDp7NrriVvd8IAQ_f2vR7lPZ3nCLi-xqa9CBpS4H0Q3Z4bV9ItflewX2dDh2LIL5QF-3G2hTpuBFMzz87T3GqDbwo10hh5qOTUeAsLkhs="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFON80regQnJTD5cars93YglV2LhqBCZMT3WdeX1JLT1KhJNskb_LrpZyguM1JdtPOL6iyQFPXAXviEmtnuhhtlNdR5OqGS1a1qxOSz-Wyxnj-7vKu0irJwSW4lx_R6HlSncoNzv_lY4BOxp0F4b-Oyw9qWx__lkonZTp_XcfpNCdYkiVP7fyzjF2x9fYQ0H34YikfYvR4F_S7hm2814KgLLMrXfUKLUJOj"
+   },
+   {
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3DqoKycbvRhMaOPB00AnwnmarLSAbyWUSFtrzJoDgju8bHumHLXLY2cvGDWFknusHJACUmbejUmm7NcoFD5BauLiIxsm1ehu-_ogYOmc9wN_JAlVtjUKZMbz6M4MOPGGjL0S46ZhGknN6HgZlS6foouAWvqqJf9DpJF8bAug9qATxvp8KS3AiU4wN7e27G69ZeKcZOnWcbA=="
+   }
+  ],
+  "p3": [
+   0.47,
+   0.29,
+   0.24
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 04:58 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "帕多瓦近5場不勝兼錄得作客2連敗，進攻及客戰疲弱，即便史達比亞防線不整亦難以支撐客勝冷門。",
+   "m": "勝負",
+   "o": 4.1,
+   "ev": 0.0257,
+   "ps": 0.2502
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.49
+  },
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.48,
+     0.3,
+     0.22
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低至中",
+      "o": 3.55
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "史達比亞四人傷缺、Bellich 成疑，帕多瓦雖近5不勝但兩隊僅差1分，和局賠率3.55高於我估約30%的保本需求。",
+     "m": "勝負",
+     "o": 3.55,
+     "ev": 0.008,
+     "ps": 0.2839
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "史達比亞有 Douglas、Pietrangeli、Sandrucci、Patanè 缺陣，Bellich 成疑，Sibilli 停賽復出；帕多瓦未見新增傷停，預計首發變動不大。帕多瓦近5場不勝兼作客2連敗，史達比亞上輪3:3和阿斯科利，兩隊榜下游僅差1分。市場主勝賠率約1.87，我估主勝約48%、和局約30%、客勝約22%；主隊傷缺削弱主場優勢，和局高於3.55的保本約28.2%，所以取和局。大小球我估大分約49%，與盤口接近，不取讓球或大小。",
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.46,
+     0.29,
+     0.25
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.55
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 1.909
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "估計客勝 25%，略高於 4.1 賠率的保本率約 24.4%，但帕多瓦近 5 場不勝及作客兩連敗，令單博客勝風險偏高；客 +0.5 的支持度較高。",
+     "m": "勝負",
+     "o": 4.1,
+     "ev": 0.0257,
+     "ps": 0.2502
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "史達比亞有 Douglas、Pietrangeli、Sandrucci、Patanè 傷缺，Bellich 成疑；Sibilli 停賽復出。帕多瓦近 5 場不勝、作客兩連敗，但史達比亞完整近況及兩隊射正、埋門效率資料欠缺，故不宜只憑上輪 3:3 推高入球預期；所給資料亦只有預計首發，未能核實正式名單或比較主力缺席情況。我的主勝估計 46% 比盤口去水後約 50% 低約 4 個百分點，主要考慮史達比亞傷缺及近況、射門資料不足；客隊不敗估計 75%，高於客 +0.5 約 52% 的保本率，但此判斷受資料不完整限制。",
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.46,
+     0.3,
+     0.24
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.55
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低",
+      "o": 1.952
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 1.909
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "帕多瓦近五場不勝兼作客兩連敗，上仗大敗，即使主隊有多名傷缺，客勝4.1仍未見被明顯低估。",
+     "m": "勝負",
+     "o": 4.1,
+     "ev": 0.0257,
+     "ps": 0.2502
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.54
+    },
+    "summary": "史達比亞缺陣Douglas、Pietrangeli、Sandrucci同Patanè，後衛Bellich成疑，雖然前鋒Sibilli停賽復出並入預計3-5-2首發，中場仍有輪換競爭。帕多瓦近五場不勝兼作客兩連敗，上仗1:3負貝內文托，兩隊榜尾只差一分。主隊上輪3:3和阿斯科利，但完整五場賽果查不到，射正同埋門效率無從核對。主勝1.87保本線約53.5%，我因主隊傷兵同近況證據不足，獨立估主勝只有46%、和局30%，差距超過三個百分點。",
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.54,
+     0.28,
+     0.18
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.87
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "中",
+      "o": 1.952
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "帕多瓦客場 2 連敗且近 5 場不勝，狀態差劣，市場已合理定價甚至略高估",
+     "m": "勝負",
+     "o": 4.1,
+     "ev": 0.0257,
+     "ps": 0.2502
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "summary": "史達比亞主場迎戰狀態低迷的帕多瓦。主隊前鋒 Sibilli 停賽復出是利好，而客隊近 5 場不勝且客場 2 連敗（上場 1:3 負貝內文托），客場戰力明顯不足。兩隊都用 3-5-2 且近期都有失球問題（史達比亞上輪 3:3），傾向有進球。市場略微高估客勝機會，主勝和大球較合理。",
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.48,
+     0.28,
+     0.24
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 1.8
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "帕多瓦近況及作客表現偏弱，但史達比亞亦有傷兵，現有資料不足以判斷客勝被低估；估計機率未高於賠率保本率。",
+     "m": "勝負",
+     "o": 4.1,
+     "ev": 0.0257,
+     "ps": 0.2502
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.43
+    },
+    "summary": "提供資料指向史達比亞有四名傷兵、Bellich 成疑，但 Sibilli 停賽復出；帕多瓦未找到傷停資料，預計首發亦未確認為正式名單。帕多瓦近五場不勝、作客兩連敗，史達比亞上仗 3:3，但缺少完整近況及射正數據，故主勝只略佔優勢，未足以支持熱門盤。我的主勝估計約 48%，較主勝賠率保本率低約 5.5 個百分點；小 2.5 則僅略高於保本率，信心有限。",
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.45,
+     0.3,
+     0.25
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "中",
+      "o": 1.952
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "中",
+      "o": 1.909
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "兩隊積分僅差 1 分，主隊傷兵較多且防守漏水，客隊即使近況不佳仍有爆冷搶分空間。",
+     "m": "勝負",
+     "o": 4.1,
+     "ev": 0.0257,
+     "ps": 0.2502
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "summary": "史達比亞雖有前鋒 Sibilli 停賽復出，但陣中多達 4 名傷兵且後衛 Bellich 上陣成疑，上輪失 3 球反映防線不穩。帕多瓦近況雖差，但兩隊於榜下游僅差 1 分，實力接近。考慮到雙方近期賽果皆出現多個入球（3:3 及 1:3），大球機率被莊家低估，同時客隊受讓具備一定價值。",
+    "ind": 1
+   },
+   "GLM": {
+    "p3": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 4.1
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 1.909
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "主隊四人傷缺加 Bellich 成疑、兩隊同屬下游僅差 1 分，而 4.1 較其他莊家 3.4–3.8 為高；但帕多瓦 5 場不勝兼作客 2 連敗，值博幅度有限。",
+     "m": "勝負",
+     "o": 4.1,
+     "ev": 0.0257,
+     "ps": 0.2502
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    },
+    "summary": "史達比亞有 Douglas、Pietrangeli、Sandrucci、Patanè 四人傷缺，後衛 Bellich 亦成疑，雖有前鋒 Sibilli 停賽復出預計正選，但主隊 -0.5 唔算穩陣。兩隊同處榜下游僅差 1 分，帕多瓦近 5 場不勝兼作客 2 連敗狀態差，惟客勝 4.1 明顯高過其他莊家嘅 3.4–3.8，我估客勝約 27%，略高過 1/4.1 嘅保本線（24.4%），同時低過市場對主勝嘅隱含機率（約 50–53%），因為主隊傷兵多兼兩隊實力接近，所以將客勝同客 +0.5 列入低信心 lean。上輪兩隊分別踢成 3:3 同 1:3，防線都殘舊，但意乙整體入球唔高，大小 2.5 我估五五波、冇明顯值博。要留意帕多瓦傷兵資料完全欠奉，史達比亞完整 5 場賽果亦搵唔到，更加冇射正數據修正攻力判斷，整體信心偏低。",
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-12 04:58 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-12（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意乙　主隊 Juve Stabia 對 客隊 Padova，開賽 UTC 2026-12-12T14:00:00Z\n本地模型預期入球：主 1.63　客 0.97\n- 勝負 主勝 ：賠率 1.87，莊家隱含 50.4%，融合模型 46.6%\n- 勝負 和 ：賠率 3.55，莊家隱含 26.6%，融合模型 28.4%\n- 勝負 客勝 ：賠率 4.1，莊家隱含 23.0%，融合模型 25.0%\n- 大小 大 2.5：賠率 1.952，莊家隱含 48.0%，融合模型 49.1%\n- 大小 小 2.5：賠率 1.8，莊家隱含 52.0%，融合模型 50.8%\n- 讓球 主 -0.5：賠率 1.8，莊家隱含 51.5%，融合模型 50.5%\n- 讓球 客 0.5：賠率 1.909，莊家隱含 48.5%，融合模型 49.5%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [1.8695652173913042, 3.55, 4.1]；sp [-0.5, 1.8, 1.9090909090909092]；tot [2.5, 1.9523809523809523, 1.8]\n莊家 Bet365：ml [1.9, 3.4, 3.8]；tot [2.5, 1.95, 1.85]；sp [-0.5, 1.98, 1.83]\n莊家 Bet&Win：ml [1.98, 3.4, 3.6]\n莊家 BetVictor：ml [1.93, 3.4, 3.6]\n莊家 Betfred：ml [1.95, 3.4, 3.5]\n莊家 Paddy Power：ml [1.95, 3.3, 3.6]\n莊家 Sky Bet：ml [1.91, 3.2, 3.4]\n莊家 Betfair 交易所：ml [2.0, 3.45, 3.95]；tot [2.5, 2.0, 1.86]；sp [-0.5, 2.0, 1.9]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：USMNT's Gianluca Busio helps Venezia return to Serie A\nESPN 新聞標題：Ashley Cole 'discouraged' by coaching opportunities in England\nESPN 新聞標題：Ashley Cole wins first match in management as Cesena defeat Catanzaro\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵與停賽**：\n* 史達比亞：Douglas、Pietrangeli、Sandrucci、Patanè 傷缺；後衛 Bellich 成疑；前鋒 Sibilli 停賽復出。\n* 帕多瓦：搵唔到。\n\n**預計首發（均為 3-5-2）**：\n* 史達比亞：Vukovic；Maggioni, Baldi, Bettella；Piscopo, Artioli, Pierobon, Maistro, Scuderi；Sibilli, Di Nardo\n* 帕多瓦：Sorrentino；Carissoni, Silletti, Pastina；Capelli, Fusi, Pompetti, Zuelli, Cocchi；Di Mariano, Moro\n\n**換教練／輪換**：無換帥（主帥分別為 Castori 及 Longo）；史達比亞中場正選面臨輪換競爭。\n\n**近 5 場成績同狀態**：帕多瓦近 5 場不勝兼作客 2 連敗（上仗 1:3 負貝內文托）；史達比亞上輪 3:3 和阿斯科利；完整 5 場賽果搵唔到。\n\n**其他重要新聞**：兩隊於榜下游僅差 1 分。\n\n只輸出 JSON。",
+  "arr": 3
  },
  "football|2026-12-12T15:00:00Z|Kalamata|Panetolikos": {
   "summary": "卡拉馬塔與彭尼杜列高斯雙方均有多名主力傷病，客隊更面臨後衛斯達積治停賽。彭尼杜列高斯聯賽作客吞下5連敗表現極差，卡拉馬塔上輪主場3:1贏波止跌，但其進攻端亦有多人缺陣。現時主讓半球盤口與融合模型預期高度吻合，雙方並無顯著讓步價值偏離。",
