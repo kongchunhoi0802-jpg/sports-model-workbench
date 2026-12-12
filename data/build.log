@@ -137,7 +137,7 @@ Blend 4035 {'mae': 14.2435, 'acc': 0.5026} [(0, 1115, 0.509, -0.023), (0.03, 268
 final sd 13.38294497531104 18.50393869979476 13.394671765013976 17.90237065599022
 bt_rows 230408 24210 cur matches 2381 355
 espn football events 351 mapped 349 fixtures 288 with odds 179
-espn nba events 98 with odds 9
+espn nba events 97 with odds 8
 injury teams 28
 football-data books for 157 matches
 odds api events 150
