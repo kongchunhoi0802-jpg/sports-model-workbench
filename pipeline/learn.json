@@ -1,8 +1,88 @@
 {
- "asof": "2026-12-12T13:07Z",
+ "asof": "2026-12-12T13:24Z",
  "min_n": 50,
  "block_n": 100,
  "cats": {
+  "football|大小": {
+   "n": 14,
+   "hit": 0.643,
+   "roi": 0.1947,
+   "se": 0.2405,
+   "miss": 0.4,
+   "rule": "wait"
+  },
+  "football|大小|德甲": {
+   "n": 1,
+   "hit": 1.0,
+   "roi": 0.69,
+   "se": 0.0,
+   "miss": 0,
+   "rule": "wait"
+  },
+  "football|勝負": {
+   "n": 7,
+   "hit": 0.143,
+   "roi": -0.7731,
+   "se": 0.21,
+   "miss": 0.0,
+   "rule": "wait"
+  },
+  "football|勝負|法甲": {
+   "n": 1,
+   "hit": 0.0,
+   "roi": -1.0,
+   "se": 0.0,
+   "miss": 0.0,
+   "rule": "wait"
+  },
+  "football|大小|法甲": {
+   "n": 1,
+   "hit": 0.0,
+   "roi": -1.0,
+   "se": 0.0,
+   "miss": 0.0,
+   "rule": "wait"
+  },
+  "football|讓球": {
+   "n": 3,
+   "hit": 0.333,
+   "roi": -0.3767,
+   "se": 0.5089,
+   "miss": 0.0,
+   "rule": "wait"
+  },
+  "football|讓球|法甲": {
+   "n": 1,
+   "hit": 0.0,
+   "roi": -1.0,
+   "se": 0.0,
+   "miss": 0.0,
+   "rule": "wait"
+  },
+  "football|勝負|西甲": {
+   "n": 1,
+   "hit": 0.0,
+   "roi": -1.0,
+   "se": 0.0,
+   "miss": 0.0,
+   "rule": "wait"
+  },
+  "football|大小|西甲": {
+   "n": 1,
+   "hit": 1.0,
+   "roi": 0.87,
+   "se": 0.0,
+   "miss": 0,
+   "rule": "wait"
+  },
+  "football|讓球|西甲": {
+   "n": 1,
+   "hit": 0.0,
+   "roi": -1.0,
+   "se": 0.0,
+   "miss": 0.0,
+   "rule": "wait"
+  },
   "nba|勝負": {
    "n": 10,
    "hit": 0.7,
@@ -27,27 +107,11 @@
    "miss": 0.0,
    "rule": "wait"
   },
-  "football|大小": {
-   "n": 11,
-   "hit": 0.636,
-   "roi": 0.1969,
-   "se": 0.2758,
-   "miss": 0.5,
-   "rule": "wait"
-  },
   "football|大小|英冠": {
    "n": 3,
    "hit": 0.667,
    "roi": 0.3133,
    "se": 0.5522,
-   "miss": 0.0,
-   "rule": "wait"
-  },
-  "football|勝負": {
-   "n": 5,
-   "hit": 0.2,
-   "roi": -0.6824,
-   "se": 0.2841,
    "miss": 0.0,
    "rule": "wait"
   },
@@ -105,14 +169,6 @@
    "roi": 0.226,
    "se": 0.5016,
    "miss": 1.0,
-   "rule": "wait"
-  },
-  "football|讓球": {
-   "n": 1,
-   "hit": 1.0,
-   "roi": 0.87,
-   "se": 0.0,
-   "miss": 0,
    "rule": "wait"
   },
   "football|讓球|西乙": {

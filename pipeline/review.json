@@ -4702,5 +4702,522 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-12"
+ },
+ "football|2026-12-11T19:30:00Z|Hamburg|Schalke 04": {
+  "sp": "football",
+  "utc": "2026-12-11T19:30:00Z",
+  "lg": "德甲",
+  "home": "Hamburg",
+  "away": "Schalke 04",
+  "res": [
+   1,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.15,
+    "ps": 0.4022,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 7 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.4,
+    "ps": 0.2786,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 3。打和本身就難估。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.1,
+    "ps": 0.3193,
+    "pnl": 2.1,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 7，對手其實唔差。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.69,
+    "ps": 0.5809,
+    "pnl": 0.69,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 10 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.15,
+    "ps": 0.4191,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 10 次，入咗 4 球，屬於正常波動。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.1,
+    "ps": 0.4225,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 7 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.667,
+    "ps": 0.5775,
+    "pnl": 0.667,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 7，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "15",
+    "shotsOnTarget": "7",
+    "wonCorners": "7",
+    "possessionPct": "64.8",
+    "saves": "0",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "8",
+    "shotsOnTarget": "3",
+    "wonCorners": "1",
+    "possessionPct": "35.2",
+    "saves": "6",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "10'",
+    "Goal",
+    "Goal! Hamburger SV 0, Schalke 04 1. Kenan Karaman (Schalke 04) right footed shot from the centre of the box to"
+   ],
+   [
+    "11'",
+    "Goal",
+    "Goal! Hamburger SV 0, Schalke 04 2. Moussa Sylla (Schalke 04) right footed shot from very close range to the b"
+   ],
+   [
+    "45'+4'",
+    "Goal",
+    "Goal! Hamburger SV 0, Schalke 04 3. Hwang Hee-Chan (Schalke 04) right footed shot from the centre of the box t"
+   ],
+   [
+    "83'",
+    "Goal - Header",
+    "Goal! Hamburger SV 1, Schalke 04 3. Sebastiaan Bornauw (Hamburger SV) header from very close range to the cent"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "兩隊合共射正10次，入咗4球，同賽前模型估計一致，大2.5贏得穩陣。",
+   "lesson": "呢場唔使改",
+   "mdl": "deepseek-v4-flash"
+  },
+  "ai_day": "2026-12-12"
+ },
+ "football|2026-12-11T19:45:00Z|Udinese|Frosinone": {
+  "sp": "football",
+  "utc": "2026-12-11T19:45:00Z",
+  "lg": "意甲",
+  "home": "Udinese",
+  "away": "Frosinone",
+  "res": [
+   2,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.75,
+    "ps": 0.3172,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 5 比 11，對手表現好啲，模型高估咗呢邊。模型估呢注有 32% 會中，即係本身都有 68% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.45,
+    "ps": 0.2613,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 11。打和本身就難估。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.35,
+    "ps": 0.4215,
+    "pnl": 1.35,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 5，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.588,
+    "ps": 0.6052,
+    "pnl": 0.588,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 16 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.35,
+    "ps": 0.3948,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 16 次，比賽好開放，模型低估咗入球。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.556,
+    "ps": 0.5971,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 5 比 11，對手表現好啲，模型高估咗呢邊。模型估呢注有 60% 會中，即係本身都有 40% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.25,
+    "ps": 0.4029,
+    "pnl": 1.25,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 5，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "19",
+    "shotsOnTarget": "5",
+    "wonCorners": "6",
+    "possessionPct": "53.2",
+    "saves": "8",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "19",
+    "shotsOnTarget": "11",
+    "wonCorners": "6",
+    "possessionPct": "46.8",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "3'",
+    "Goal",
+    "Goal! Udinese 0, Frosinone 1. Farès Ghedjemis (Frosinone) right footed shot from the centre of the box to the "
+   ],
+   [
+    "10'",
+    "Goal",
+    "Goal! Udinese 0, Frosinone 2. Romano Schmid (Frosinone) right footed shot from the right side of the box to th"
+   ],
+   [
+    "32'",
+    "Goal",
+    "Goal! Udinese 1, Frosinone 2. James Abankwah (Udinese) right footed shot from the centre of the box to the hig"
+   ],
+   [
+    "75'",
+    "Goal",
+    "Goal! Udinese 2, Frosinone 2. Nicolò Zaniolo (Udinese) right footed shot from the right side of the box to the"
+   ],
+   [
+    "90'+3'",
+    "Goal - Header",
+    "Goal! Udinese 2, Frosinone 3. Ilario Monterisi (Frosinone) header from the centre of the box to the top left c"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-11T19:45:00Z|Auxerre|Toulouse": {
+  "sp": "football",
+  "utc": "2026-12-11T19:45:00Z",
+  "lg": "法甲",
+  "home": "Auxerre",
+  "away": "Toulouse",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 4.1,
+    "ps": 0.2157,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.6,
+    "ps": 0.2541,
+    "pnl": 2.6,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.909,
+    "ps": 0.5301,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 5 比 3，雙方表現接近，細節決定勝負。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.833,
+    "ps": 0.5555,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 8 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 56% 會中，即係本身都有 44% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.4445,
+    "pnl": 0.952,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 8 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.87,
+    "ps": 0.4742,
+    "pnl": 0.87,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 5，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.833,
+    "ps": 0.5258,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 5 比 3，雙方表現接近，細節決定勝負。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "10",
+    "shotsOnTarget": "3",
+    "wonCorners": "4",
+    "possessionPct": "45.5",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "16",
+    "shotsOnTarget": "5",
+    "wonCorners": "8",
+    "possessionPct": "54.5",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "49'",
+    "Goal",
+    "Goal! Auxerre 0, Toulouse 1. Ismaïl Diallo (Toulouse) right footed shot from the right side of the six yard bo"
+   ],
+   [
+    "79'",
+    "Own Goal",
+    "Own Goal by Christ Tapé, Toulouse. Auxerre 1, Toulouse 1."
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "圖盧茲全場形勢佔優，射門 16 比 10 兼先開紀錄，客勝同讓球方向合理，可惜 79 分鐘自己人擺烏龍送禮被逼和，輸波純屬欠運。而兩隊合共得 8 次射正，攻門把握力一般導致入球偏少，大波亦因此開唔出。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-12"
+ },
+ "football|2026-12-11T20:00:00Z|Elche|Sevilla": {
+  "sp": "football",
+  "utc": "2026-12-11T20:00:00Z",
+  "lg": "西甲",
+  "home": "Elche",
+  "away": "Sevilla",
+  "res": [
+   0,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.95,
+    "ps": 0.2213,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 3，雙方表現接近，細節決定勝負。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.5,
+    "ps": 0.274,
+    "pnl": 2.5,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 3 比 2，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.952,
+    "ps": 0.5047,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 3 比 2，雙方表現接近，細節決定勝負。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.492,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共只射正 5 次，比賽比預期悶，模型高估咗入球。模型估呢注有 49% 會中，即係本身都有 51% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.508,
+    "pnl": 0.87,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 5 次，入咗 0 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.833,
+    "ps": 0.4871,
+    "pnl": 0.833,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 2 比 3，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.87,
+    "ps": 0.5129,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 3 比 2，雙方表現接近，細節決定勝負。模型估呢注有 51% 會中，即係本身都有 49% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "14",
+    "shotsOnTarget": "2",
+    "wonCorners": "6",
+    "possessionPct": "61.1",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "9",
+    "shotsOnTarget": "3",
+    "wonCorners": "1",
+    "possessionPct": "38.9",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [],
+  "v": 2,
+  "ai": {
+   "why": "Sevilla全場控球率唔夠四成而且射正得3次，進攻威脅有限攻唔入，導致客勝同讓球客-0.5告負。不過兩隊加埋射正得嗰5次，攻力疲弱下成功守住小2.5，賽果反映出雙方實力接近而且戰局膠着。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-12"
  }
 }
