@@ -17279,52 +17279,6 @@
    "over": 0.65
   }
  },
- "football|2026-12-12T15:00:00Z|Kalamata|Panetolikos": {
-  "summary": "卡拉馬塔與彭尼杜列高斯雙方均有多名主力傷病，客隊更面臨後衛斯達積治停賽。彭尼杜列高斯聯賽作客吞下5連敗表現極差，卡拉馬塔上輪主場3:1贏波止跌，但其進攻端亦有多人缺陣。現時主讓半球盤口與融合模型預期高度吻合，雙方並無顯著讓步價值偏離。",
-  "risk": "卡拉馬塔陣容同樣傷兵眾多，若埋門把握力不足恐被客隊死守成和。",
-  "src": [
-   {
-    "t": "aiscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4hujo5vJ9hWGLxn_F4QtMRlmy7lLoRsP1TqTHzLxcZFkH2FPZ69BN6RTirXknYF8uD0vi2qrksFN3YHmgJqFawursbbq4Jr0sKk4U29P00XX-OlXLQvMFex4s98LXdRBzkq5KoHcaRwo0F3pnVHSKyhr4kIN41LM36sblGMQB_Et2RuYaJ5GZDD0="
-   },
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETh6alK8iVjw1uwD8ZBSkWU3eGP6oxVW03KYZfjx-2MRsmGh7woumoz9JEQ5DjaEF3ZrW7UNS1Nxv_veIS7_enKir0B395syi1GNmZQxYs_jdy7us6vOjVMiDAA3_xlEf3ZhkVSgCxcqz7cKczpOA9LXOYtA=="
-   },
-   {
-    "t": "footballpredictions.net",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCM9kNotVjuCGHIQv9FPv8povYQAzSilayuy6l7GpoUHySNj_6hSnaejItpe2fZOiaZKXAM61p9il6wydJjV7uvSPkYEuR73n5EdLMjGCzc02hAaZuPOLEyYZdjrW29qQqOIVmF_24Ic0yRxNmDAxW6_byaQ35bvtslP6JsMMC61Hd68Uc"
-   },
-   {
-    "t": "soccer.nl",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgZAppoeD2JZZIheQOPYLvlbKk44FlD-PyWCPzILPKCZMupKjhBwaZY2tQisF1ZKg2Wbbc1NJ-EV_A1ahJR7gG_eV2Q8ppuVFykMZ49IVYSs7m-KL-ikLJ9K_n-XgMZWweWdINIU3l6UpuYlAqykwlwgesYR-kKTcPj1p5cMCi2qEB2tQ="
-   }
-  ],
-  "p3": [
-   0.49,
-   0.29,
-   0.22
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-12 11:08 HKT",
-  "lu": false,
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "彭尼杜列高斯聯賽作客處於5連敗頹勢，後防又有主力停賽，4.2倍賠率未足以彌補其作客極度低迷的取勝風險。",
-   "m": "勝負",
-   "o": 4.2,
-   "ev": -0.0619,
-   "ps": 0.2234
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.475
-  }
- },
  "football|2026-12-12T15:00:00Z|Huddersfield|Leyton Orient": {
   "summary": "哈特斯菲近 5 場斬獲 4 勝高踞英甲次席，主力 Mumba 停賽期滿復出加強邊路戰力，雖有 Collins 傷缺但陣容相對完整。奧連特缺少中場主力 Ollie O'Neill，作客面對強勢主隊難有優勢。盤口普遍深開至主讓 1.25 至 1.5 球，反映實力差距但大炒難度偏高。",
   "risk": "哈特斯菲讓球盤口偏深，若前線把握力欠佳，容易出現僅小勝一球而輸盤的情況。",
@@ -19999,6 +19953,52 @@
   "ou": {
    "line": 2.5,
    "over": 0.7
+  }
+ },
+ "football|2026-12-12T15:00:00Z|Kalamata|Panetolikos": {
+  "summary": "卡拉馬塔與彭尼杜列高斯雙方均有多名主力傷病，客隊更面臨後衛斯達積治停賽。彭尼杜列高斯聯賽作客吞下5連敗表現極差，卡拉馬塔上輪主場3:1贏波止跌，但其進攻端亦有多人缺陣。現時主讓半球盤口與融合模型預期高度吻合，雙方並無顯著讓步價值偏離。",
+  "risk": "卡拉馬塔陣容同樣傷兵眾多，若埋門把握力不足恐被客隊死守成和。",
+  "src": [
+   {
+    "t": "aiscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4hujo5vJ9hWGLxn_F4QtMRlmy7lLoRsP1TqTHzLxcZFkH2FPZ69BN6RTirXknYF8uD0vi2qrksFN3YHmgJqFawursbbq4Jr0sKk4U29P00XX-OlXLQvMFex4s98LXdRBzkq5KoHcaRwo0F3pnVHSKyhr4kIN41LM36sblGMQB_Et2RuYaJ5GZDD0="
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETh6alK8iVjw1uwD8ZBSkWU3eGP6oxVW03KYZfjx-2MRsmGh7woumoz9JEQ5DjaEF3ZrW7UNS1Nxv_veIS7_enKir0B395syi1GNmZQxYs_jdy7us6vOjVMiDAA3_xlEf3ZhkVSgCxcqz7cKczpOA9LXOYtA=="
+   },
+   {
+    "t": "footballpredictions.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCM9kNotVjuCGHIQv9FPv8povYQAzSilayuy6l7GpoUHySNj_6hSnaejItpe2fZOiaZKXAM61p9il6wydJjV7uvSPkYEuR73n5EdLMjGCzc02hAaZuPOLEyYZdjrW29qQqOIVmF_24Ic0yRxNmDAxW6_byaQ35bvtslP6JsMMC61Hd68Uc"
+   },
+   {
+    "t": "soccer.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgZAppoeD2JZZIheQOPYLvlbKk44FlD-PyWCPzILPKCZMupKjhBwaZY2tQisF1ZKg2Wbbc1NJ-EV_A1ahJR7gG_eV2Q8ppuVFykMZ49IVYSs7m-KL-ikLJ9K_n-XgMZWweWdINIU3l6UpuYlAqykwlwgesYR-kKTcPj1p5cMCi2qEB2tQ="
+   }
+  ],
+  "p3": [
+   0.49,
+   0.29,
+   0.22
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 11:08 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "彭尼杜列高斯聯賽作客處於5連敗頹勢，後防又有主力停賽，4.2倍賠率未足以彌補其作客極度低迷的取勝風險。",
+   "m": "勝負",
+   "o": 4.2,
+   "ev": -0.0619,
+   "ps": 0.2234
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.475
   }
  },
  "football|2026-12-12T15:00:00Z|Sheffield United|Burnley": {
