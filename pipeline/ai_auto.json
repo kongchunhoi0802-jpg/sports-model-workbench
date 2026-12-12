@@ -18898,5 +18898,51 @@
    "line": 2.5,
    "over": 0.445
   }
+ },
+ "football|2026-12-12T15:30:00Z|Iraklis|Aris": {
+  "summary": "伊拿克里斯上仗作客0:2不敵OFI克里特，艾里斯則在聯賽錄得兩連敗（上仗作客0:2負彭拿典奈高斯），兩隊近期攻力皆偏疲弱。賽前雙方均缺乏具體傷停及首發消息，艾里斯雖然整體實力及融合模型（46.5%）稍佔優勢，但作客近況亦不穩。",
+  "risk": "兩隊均欠缺最新傷兵及首發陣容資訊，且艾里斯近期兩連敗令作客表現存在較大變數。",
+  "src": [
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkLzVtFt0dL08-OrrMYsSd9sm0y8ADjVChwDty50o4da0quKzyBUm1Q6MDPJS02x9-R89tRBQAtfmW67MQ1ofOekNZYTqDn5vGyr52rWZGg_HmBp2IeqnKwWdXHoi0EyKJGLkOELFoh_zL0aV5IdVvNTzGR6XeObIpLJ-74g_9U_ZAzyWLFbDon4Qw5DDYEKwftaR5g11Q2LCNHFG3"
+   },
+   {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcw-aRiki92eET_f6M_Df6jV-CRWhDf2T4yPw-FSPxiGUpnGy7wlduwOColIY25OzO05mxU-_bvxC6hABaab8gnL2TP2_icGE9fnHg4GLasWK4HeShs3FHpIod1PWR5nGt"
+   },
+   {
+    "t": "ysscores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5YUzgpwBxAciQQyOVs8qlcqSOvUvc6K2LTNe5dbINPLfuy--D5w-iv2yRI5EaFox4vZ25jtpQJbdeWwy2QkShportlH3m3xyOGABjFTocY9eNPBTqo9HHD5rxFmNUUf7mheaVtlIIrCbZcRC9G5_c7dvulTezm2M2a556DWmp79dWk1sBr-xdRw=="
+   },
+   {
+    "t": "sofascore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnpC9aloL3qW-s4GgbIfj4RXWOrT1DaC4liLZGzusa6nYtxmJuOIbvDL3YRxM_GGOO7I6eM9Q5O-0yQYVnMg9RdNWZAyJ6ZiDOV5eDs1lRfsXh4Pu5uxR1zVHnA2O4UEcgme0dIZWgXANrjJKsUwo5w81hgwL6QBJQgOWr1_BSl8e_uRo="
+   }
+  ],
+  "p3": [
+   0.25,
+   0.3,
+   0.45
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-12 15:04 HKT",
+  "lu": false,
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "伊拿克里斯上仗顆粒無收且缺乏進一步陣容利好資訊，面對實力稍高的艾里斯難有足夠爆冷勝率支持。",
+   "m": "勝負",
+   "o": 3.4,
+   "ev": -0.1587,
+   "ps": 0.2474
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.41
+  }
  }
 }
