@@ -741,9 +741,9 @@ function pkDogHTML(){const L=pkDogs(),st=Math.max(10,Math.floor(PK.bank*0.005/10
   const now=Date.now(),end=now+PK.win*3600e3;const aiOnly=[];['football','nba'].forEach(sp=>(DATA.markets[sp]||[]).forEach(m=>{const t=+hk(m.utc);if(!(t>now&&t<=end)||!m.ai||!m.ai.dog||m.ai.dog.view!=='值博'||!m.ai.dog.o||m.ai.dog.o<2.5)return;const r=m.mkts.find(z=>z.m==='勝負'&&z.s===m.ai.dog.s);if(r&&!isDog(r))aiOnly.push({m,r});}));
   const a=agg(trackList('all').filter(x=>x.src==='冷門細注')),c=clvS(trackList('all').filter(x=>x.src==='冷門細注'));
   const sum=`<p class="small mut">冷門細注至今：已結算 ${a.n} 注，命中率 ${pctS(a.hit)}，回報率 ${sgn(a.roi)}${c.n?`，收市賠率比較 ${sgn(c.avg)}（${(c.beat*100).toFixed(0)}% 跑贏）`:''}。詳細喺「排行榜」。</p>`;
-  const rows=L.map(({m,r})=>{const v=aiDogView(m,r);const ar=m.ai&&m.ai.arena?Object.values(m.ai.arena).filter(z=>z.dog&&z.dog.view==='值博'&&aiDogView({ai:{dog:z.dog}},r)==='值博').length:null;
-    const skip=helps&&v&&v!=='值博';
-    return `<div class="ps-row"><div><b>${esc(zh(m.home))} vs ${esc(zh(m.away))}</b><span>${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</span></div><div class="ps-bet"><b>${esc(pkLab(m,r))} @${r.o.toFixed(2)}${r.bk?'（'+esc(r.bk)+'）':''}</b><span>勝率 ${fmtP(r.ps)}　EV <i class="pos">+${(r.ev*100).toFixed(1)}%</i>　AI：<i class="${v==='值博'?'pos':v==='不值博'?'neg':'mut'}">${v||(m.ai?'冇評論呢邊':'未分析')}</i>${ar!=null?`　擂台 ${ar}/${Object.keys(m.ai.arena).length} 話值博`:''}</span><span class="${skip?'neg':'pos'}">${skip?'AI 唔睇好，而數據顯示 AI 有用，今次唔建議':'只宜細注'}</span></div>
+  const rows=L.map(({m,r})=>{const vv=aiVotes(m,r);
+    const skip=helps&&vv&&vv.n>vv.y;
+    return `<div class="ps-row"><div><b>${esc(zh(m.home))} vs ${esc(zh(m.away))}</b><span>${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</span></div><div class="ps-bet"><b>${esc(pkLab(m,r))} @${r.o.toFixed(2)}${r.bk?'（'+esc(r.bk)+'）':''}</b><span>勝率 ${fmtP(r.ps)}　EV <i class="pos">+${(r.ev*100).toFixed(1)}%</i>　</span>${aiShort(m,r)}<span class="${skip?'neg':'pos'}">${skip?'AI 唔睇好，而數據顯示 AI 有用，今次唔建議':'只宜細注'}</span></div>
     <div class="ra pk-acts">${pkFullBtn(m,r)}</div>${skip?'':pkActs(m,r,st)}</div>`;}).join('');
   const ao=aiOnly.length?`<p class="small mut">只有 AI 話值博（模型唔同意，唔建議落，只係記錄）：${aiOnly.map(({m,r})=>esc(zh(m.home))+' vs '+esc(zh(m.away))+' '+esc(pkLab(m,r))+' @'+r.o.toFixed(2)).join('；')}</p>`:'';
   return `<div class="pk-safe"><h3>冷門細注（賠率 2.5 或以上）</h3>${rows||`<p class="small mut">未來 ${PK.win} 小時冇期望值正數嘅冷門。</p>`}${ao}${sum}<p class="small mut">冷門大約 4 場中 1 場，好容易連輸 10 場，每注只落只宜細注，唔好追。</p></div>`;}
