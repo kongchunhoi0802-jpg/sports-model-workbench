@@ -11777,7 +11777,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T19:45:00Z|Waregem|Standard": {
   "sp": "football",
@@ -11916,6 +11916,197 @@
     "79'",
     "Goal",
     "Anosike Ementa (Zulte-Waregem) Goal at 79'"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 2
+ },
+ "football|2026-12-12T20:00:00Z|Zwolle|Excelsior": {
+  "sp": "football",
+  "utc": "2026-12-12T20:00:00Z",
+  "lg": "荷甲",
+  "home": "Zwolle",
+  "away": "Excelsior",
+  "res": [
+   0,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.4,
+    "ps": 0.4053,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 4 比 12，對手表現好啲，模型高估咗呢邊。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.4,
+    "ps": 0.2595,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 12。打和本身就難估。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.9,
+    "ps": 0.3352,
+    "pnl": 1.9,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 12 比 4，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.741,
+    "ps": 0.5691,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "運氣",
+    "why": "兩隊合共射門 39 次、射正 16 次，兩個門將救咗 12 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 57% 會中，即係本身都有 43% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.0,
+    "ps": 0.4309,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 16 次，但入咗 2 球。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.25,
+    "ps": 0.3942,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 4 比 12，對手表現好啲，模型高估咗呢邊。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.571,
+    "ps": 0.6058,
+    "pnl": 0.571,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 12 比 4，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "20",
+    "shotsOnTarget": "4",
+    "wonCorners": "2",
+    "possessionPct": "57.9",
+    "saves": "8",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "19",
+    "shotsOnTarget": "12",
+    "wonCorners": "7",
+    "possessionPct": "42.1",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "2'",
+    "Goal",
+    "Goal! PEC Zwolle 0, Excelsior 1. Aymen Sliti (Excelsior) left footed shot from the right side of the box to th"
+   ],
+   [
+    "22'",
+    "Goal",
+    "Goal! PEC Zwolle 0, Excelsior 2. Mario Domínguez (Excelsior) right footed shot from the centre of the box to t"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
+ },
+ "football|2026-12-12T20:00:00Z|Las Palmas|Celta B": {
+  "sp": "football",
+  "utc": "2026-12-12T20:00:00Z",
+  "lg": "西乙",
+  "home": "Las Palmas",
+  "away": "Celta B",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.62,
+    "ps": 0.5969,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "運氣",
+    "why": "兩隊合共射門 34 次、射正 8 次，兩個門將救咗 6 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 60% 會中，即係本身都有 40% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.25,
+    "ps": 0.4031,
+    "pnl": 1.25,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 8 次，入咗 2 球，同模型估計一致。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "17",
+    "shotsOnTarget": "4",
+    "wonCorners": "6",
+    "possessionPct": "50.1",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "17",
+    "shotsOnTarget": "4",
+    "wonCorners": "6",
+    "possessionPct": "49.9",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "86'",
+    "Goal",
+    "Ángel Arcos (RC Celta Fortuna) Goal at 86'"
+   ],
+   [
+    "90'",
+    "Goal",
+    "Jefté (Las Palmas) Goal at 90'"
    ]
   ],
   "v": 2,
