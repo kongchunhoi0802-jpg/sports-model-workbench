@@ -44,6 +44,7 @@ function state(ev,lm){const c=ev.competitions[0],s=c.status,tp=s.type;const T={}
   st.mh=tp.completed?0:mu(lm[0],tp.state==='pre'?0:t,red.h,red.a,gh-ga,P);st.ma=tp.completed?0:mu(lm[1],tp.state==='pre'?0:t,red.a,red.h,ga-gh,P);return st;}
 let FB2=null;
 async function refresh(){let X=M();
+  if(!window.APPBETS&&window.APPLOADBETS){try{await window.APPLOADBETS();}catch(e){}}
   if(!X){try{if(!FB2){const r=await fetch('data.json?fb='+Math.floor(Date.now()/600000),{cache:'no-store'});const j=await r.json();FB2=j.fb_live||null;}}catch(e){}
     if(FB2&&window.APPDATA){window.APPDATA.fb_live=FB2;X=FB2;}}
   if(!X){F.err='走地數據未載入，稍後再試。';render();return;}

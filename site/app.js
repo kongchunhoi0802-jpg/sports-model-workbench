@@ -280,6 +280,7 @@ async function wireSync(){const el=$('#acct');if(!el||!apiOk)return;let me={};tr
   $('#acct-in').onclick=()=>go('/api/login');
   $('#acct-p').onkeydown=e=>{if(e.key==='Enter')go('/api/login');};}
 async function loadBets(){try{BETS=await api('/api/bets');window.APPBETS=BETS;apiOk=true;}catch(e){apiOk=false;}}
+window.APPLOADBETS=loadBets;
 const effOdds=b=>b.kind==='parlay'?b.legsArr.filter(l=>l.status!=='走盤').reduce((a,l)=>a*l.odds,1):b.odds;
 const legMult=l=>({'贏':l.odds,'贏半':(1+l.odds)/2,'走盤':1,'輸半':0.5,'輸':0})[l.status];
 const pnl=b=>{if(b.kind==='parlay'&&b.legsArr&&b.legsArr.length&&b.status!=='待定'&&b.legsArr.every(l=>legMult(l)!=null))return b.stake*(b.legsArr.reduce((a,l)=>a*legMult(l),1)-1);
