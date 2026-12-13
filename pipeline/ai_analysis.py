@@ -330,7 +330,7 @@ PKS|=REQ;PKS={k for k in PKS if not k.startswith('nba|') or k in REQ};print('你
 if prov and prov[0]=='RELAY_ANY':
     H=float(os.environ.get('AI_HOURS',12));MAX0=MAX;MAX=min(MAX,max(0,DCAP-dn));  # 臨場重做（精選）唔受每日上限限制
     print('AI relay: 今日已分析',dn,'上限',DCAP)
-    an=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('arena_asof') or '').startswith(DAY));ACAP=int(os.environ.get('ARENA_DAILY',20));print('AI 擂台今日',an,'上限',ACAP)
+    an=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('arena_asof') or '').startswith(DAY));ACAP=int(os.environ.get('ARENA_DAILY',12));print('AI 擂台今日',an,'上限',ACAP)
     # 開波前 1.3 小時內再分析（首發通常開波前 1 小時公佈；未有首發最多再試一次），只限仲有機會落注嘅場次
     for sp in('football','nba'):
         for m in M[sp]:
@@ -355,7 +355,7 @@ if prov and prov[0]=='RELAY_ANY':
                 try: age=(now-dt.datetime.strptime(v.get('asof','')[:16],'%Y-%m-%d %H:%M').replace(tzinfo=dt.timezone(dt.timedelta(hours=8)))).total_seconds()/3600
                 except Exception: age=99
                 if age<2.5: v['bed']=1;continue  # 啱啱先分析過，唔使重做
-                cache[k+'|old']=v;cache.pop(k);BED.add(k);REDO_A.add(k);print('瞓前分析',k)
+                cache[k+'|old']=v;cache.pop(k);BED.add(k);print('瞓前分析（只主 AI，擂台保留）',k)  # 擂台冇自己上網，題目差唔多，重做結果幾乎一樣，慳錢
     # 補做擂台：早前分析咗但未有擂台、而家值得落（主推或冷門 EV>0）嘅場次，按 EV 高至低補，受每日擂台上限限制
     def _aq(m): return any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])
     def _bev(m): return max([max(r.get('ev') or -1,r.get('evb') or -1) for r in m['mkts'] if r.get('o')] or [-1])
@@ -367,7 +367,7 @@ if prov and prov[0]=='RELAY_ANY':
                 if v and not v.get('arena') and not v.get('ap') and not v.get('arr') and 0<hrs<=(NBA_WIN if sp=='nba' else 24 if k in PKS else H) and k in PKS: cand.append((k in PKS,_bev(m),k,v))
         cand.sort(reverse=True);room=max(0,ACAP-an)
         for pk_,_,k,v in cand:
-            if not pk_:
+            if k not in REQ:  # 精選都計入每日擂台上限（之前精選唔計，星期六日會爆到 40 幾場）
                 if room<=0: continue
                 room-=1
             cache[k+'|old']=v;cache.pop(k);print('擂台補做',k)
@@ -412,7 +412,7 @@ if prov:
                     if k in BED or o_.get('bed'): cache[k]['bed']=1
                     if o_.get('arena') and k not in REDO_A: cache[k]['arena']=o_['arena'];cache[k]['arena_asof']=o_.get('arena_asof')
                     oldA=(o_.get('arena'),o_.get('arena_asof')) if k in REDO_A else None
-                if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and (pk_ or an<ACAP) and (pk_ or any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])):
+                if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and (an<ACAP or k in REQ) and (pk_ or any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])):
                     A=arena(sp,m,raw['_p'])
                     if A: cache[k]['arena']=A;cache[k]['arena_asof']=cache[k]['asof'];an+=1;print('arena ok',k,list(A))
                     if A: cache[k]['ap0']=raw['_p']  # 保留題目：日後加新 AI 可以用同一份資料補做
