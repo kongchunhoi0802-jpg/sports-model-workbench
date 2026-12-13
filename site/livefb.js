@@ -5,7 +5,10 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pc=x=>x>0.995?'>99%':x<0.005?'<1%':(x*100).toFixed(0)+'%';
 const Z=n=>(typeof zh==='function'?zh(n):n);
-const F={ev:{},sel:null,timer:null,last:0,err:''};
+const F={ev:{},sel:null,timer:null,last:0,err:'',mine:true};
+const nz=x=>String(x||'').toLowerCase().replace(/[^a-z0-9\u4e00-\u9fff]/g,'');
+function same(a,n){const A=nz(a);return !!A&&(A===nz(n)||A===nz(Z(n))||(A.length>=4&&(nz(n).includes(A)||A.includes(nz(n)))));}
+function myBets(m){return (window.APPBETS||[]).filter(b=>b.sport==='足球'&&b.status==='待定'&&b.match).filter(b=>{const [h,a]=String(b.match).split(/\s+vs\.?\s+/i);return a&&same(h,m.home)&&same(a,m.away);});}
 const BUF=1.05;  // 模型有誤差：要高過公平價 5% 先建議
 const B=[0,15,30,45,60,75,90];
 function M(){const D=window.APPDATA;return (D&&D.fb_live)||null;}
@@ -22,6 +25,17 @@ function probs(st){const {a,b}=grid(st.mh,st.ma);let H=0,D=0,A=0;const tot={};
 function ouFair(tot,line,over){const parts=Math.round(line*4)%2?[line-.25,line+.25]:[line];let win=0,lose=0;
   parts.forEach(h=>{for(const [g,p] of Object.entries(tot)){const d=over?(+g-h):(h-+g);if(d>1e-9)win+=p/parts.length;else if(d<-1e-9)lose+=p/parts.length;}});
   return win>0?{o:1+lose/win,w:win,l:lose}:null;}
+// 你嘅注：即時贏／輸機會（支援主客和、大細、讓球，四分一盤拆半）
+function betNow(st,pk,m){const {a,b}=grid(st.mh,st.ma);const t=String(pk||'').replace(/^勝負\s*/,'').trim();let f=null;
+  const side=n=>same(n,m.home)?'h':same(n,m.away)?'a':null;
+  let r;
+  if(/^(主勝|和|客勝)$/.test(t))f=(h,x)=>t==='和'?(h===x?1:-1):(t==='主勝'?(h>x?1:-1):(x>h?1:-1));
+  else if((r=t.match(/^(.+?)\s*勝$/))&&side(r[1])){const sd=side(r[1]);f=(h,x)=>sd==='h'?(h>x?1:-1):(x>h?1:-1);}
+  else if(r=t.match(/^(大|細|小)\s*([0-9.]+)$/)){const L=+r[2],ov=r[1]==='大';f=(h,x,hl)=>{const d=ov?(h+x-hl):(hl-h-x);return d>1e-9?1:d<-1e-9?-1:0;};f.line=L;}
+  else if((r=t.match(/^讓球\s+(.+?)\s*([+-][0-9.]+)$/))&&side(r[1])){const sd=side(r[1]),L=+r[2];f=(h,x,hl)=>{const d=(sd==='h'?h-x:x-h)+hl;return d>1e-9?1:d<-1e-9?-1:0;};f.line=L;}
+  if(!f)return null;const L=f.line==null?0:f.line;const parts=f.line!=null&&Math.round(Math.abs(L)*4)%2?[L-.25,L+.25]:[L];let w=0,l=0;
+  for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++){const p=a[i]*b[j];parts.forEach(hl=>{const o=f(st.gh+i,st.ga+j,hl);if(o>0)w+=p/parts.length;else if(o<0)l+=p/parts.length;});}
+  return {w,l};}
 function state(ev,lm){const c=ev.competitions[0],s=c.status,tp=s.type;const T={};c.competitors.forEach(x=>T[x.homeAway]=x);
   let t=(s.clock||0)/60;if(tp.name==='STATUS_HALFTIME')t=45;if(s.period===1)t=Math.min(t,45);
   const red={h:0,a:0};(c.details||[]).forEach(d=>{if(d.redCard){const sd=d.team&&d.team.id===T.home.team.id?'h':'a';red[sd]++;}});
@@ -36,11 +50,12 @@ async function refresh(){let X=M();
   const sl=[...new Set(X.m.map(m=>m.sl))];F.err='';
   await Promise.all(sl.map(async s=>{try{const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${s}/scoreboard`,{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();(j.events||[]).forEach(e=>{F.ev[e.id]=e;});}catch(e){F.err='部分聯賽比分攞唔到，稍後自動再試。';}}));
   F.last=Date.now();render();}
-function rows(){const X=M();if(!X)return [];return X.m.map(m=>{const ev=F.ev[m.id];if(!ev)return null;const st=state(ev,m.lam);return {m,ev,st};}).filter(x=>x&&!x.st.done)
+function rows(){const X=M();if(!X)return [];return X.m.map(m=>{const ev=F.ev[m.id];if(!ev)return null;const st=state(ev,m.lam);return {m,ev,st,mb:myBets(m)};}).filter(x=>x&&!x.st.done&&(!F.mine||x.mb.length))
   .sort((a,b)=>(a.st.state==='in'?0:1)-(b.st.state==='in'?0:1)||a.m.utc.localeCompare(b.m.utc));}
 function render(){const box=$('#fb-list');if(!box)return;const R=rows();
   $('#fb-err').textContent=F.err;$('#fb-stamp').textContent=F.last?'最後更新 '+new Date(F.last).toLocaleTimeString('zh-HK',{timeZone:'Asia/Hong_Kong',hour:'2-digit',minute:'2-digit',hour12:false})+'（有比賽進行中每 30 秒更新）':'';
-  if(!R.length){box.innerHTML='<p class="hint">未來 30 小時冇模型有預測嘅足球比賽，或者全部已完場。</p>';$('#fb-detail').innerHTML='';return;}
+  const tg=$('#fb-mine');if(tg)tg.textContent=F.mine?'睇全部比賽':'只睇我有落注';
+  if(!R.length){box.innerHTML=F.mine?'<p class="hint">你而家冇未結算嘅注喺未來 30 小時嘅足球比賽。撳上面「睇全部比賽」可以睇晒所有場次。</p>':'<p class="hint">未來 30 小時冇模型有預測嘅足球比賽，或者全部已完場。</p>';$('#fb-detail').innerHTML='';return;}
   if(!F.sel||!R.some(x=>x.m.id===F.sel))F.sel=(R.find(x=>x.st.state==='in')||R[0]).m.id;
   box.innerHTML=R.map(({m,st})=>{const p=probs(st);const t=new Date(m.utc).toLocaleTimeString('zh-HK',{timeZone:'Asia/Hong_Kong',hour:'2-digit',minute:'2-digit',hour12:false});
     const live=st.state==='in';const rc=s=>st.red[s]?` <span class="lv-tag">紅牌 ${st.red[s]}</span>`:'';
@@ -57,6 +72,7 @@ function detail(x){const el=$('#fb-detail');if(!el)return;if(!x){el.innerHTML=''
   const nx=st.mh+st.ma,pn=1-Math.exp(-nx),nh=nx?pn*st.mh/nx:0,na=nx?pn*st.ma/nx:0;
   el.innerHTML=`<div class="lv-head"><div class="lv-score"><div><span>${esc(H)}</span><b>${live?st.gh:'-'}</b></div><div class="lv-mid">${live?(st.ht?'半場':esc(st.clock)):'未開波'}</div><div><b>${live?st.ga:'-'}</b><span>${esc(A)}</span></div></div></div>
   ${st.red.h||st.red.a?`<p class="small amber">紅牌：${esc(H)} ${st.red.h} 張、${esc(A)} ${st.red.a} 張（已計入：少人嗰隊入球率大約減半，對手大約多五成）</p>`:''}
+  ${(x.mb||[]).length?`<div class="lv-how"><b>你嘅注</b>${x.mb.map(b=>{const r=betNow(st,b.pick,m);const ret=b.odds&&b.stake?`（${esc(b.odds)} × $${esc(b.stake)}）`:'';return `<div>${esc(b.pick)}${ret}：${r?`而家贏面 <b class="${r.w>=.5?'pos':'neg'}">${pc(r.w)}</b>${r.w+r.l<.995?`、走盤 ${pc(1-r.w-r.l)}`:''}`:'計唔到'}</div>`;}).join('')}</div>`:''}
   <p class="small mut">餘下時間預期入球：${esc(H)} ${st.mh.toFixed(2)}、${esc(A)} ${st.ma.toFixed(2)}（賽前模型：${m.lam[0].toFixed(2)} 對 ${m.lam[1].toFixed(2)}）</p>
   <p class="small">「要幾高先落」＝公平賠率再加 5% 緩衝（模型有誤差）。喺最右「馬會賠率」欄輸入馬會走地賠率，就會計期望值。</p>
   <h4>主客和（全場結果）</h4><div class="table-wrap"><table class="lv-q"><thead><tr><th></th><th>勝率</th><th>公平價</th><th>要幾高先落</th><th>馬會賠率</th></tr></thead><tbody>
@@ -87,6 +103,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const t=document.querySelector('#tabs button[data-tab="live"]');if(t)t.addEventListener('click',()=>{if(!$('#lv-fb').hidden)setTimeout(open,300);});
   const hr=+new Date().toLocaleString('en-US',{timeZone:'Asia/Hong_Kong',hour:'numeric',hour12:false});show(hr>=8&&hr<15?'nba':'fb',true);
   const r=$('#fb-refresh');if(r)r.addEventListener('click',refresh);
+  const mn=$('#fb-mine');if(mn)mn.addEventListener('click',()=>{F.mine=!F.mine;F.sel=null;render();});
 });
-window.__FBLIVE__={F,probs,ouFair,mu,W};
+window.__FBLIVE__={F,probs,ouFair,mu,W,betNow,myBets};
 })();
