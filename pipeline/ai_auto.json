@@ -37748,5 +37748,74 @@
   ],
   "conflict": "",
   "veto": []
+ },
+ "football|2026-12-14T17:00:00Z|Gaziantep|Besiktas": {
+  "summary": "加斯安泰普近期聯賽苦吞5連敗且連續10場不勝，深陷降班區且防線嚴重不穩；比錫達斯雖然剛於歐霸盃受挫且有主力前鋒停賽，但聯賽狀態平穩，實力明顯高於主隊。市場與模型數據高度吻合，客隊勝率獲盤口堅定支持。",
+  "risk": "比錫達斯剛踢完周中歐霸盃有體能損耗，加上主力前鋒停賽，作客輪換下可能影響進攻節奏與贏波幅度。",
+  "src": [
+   {
+    "t": "ajansspor.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2mRHsNsvEdPCjS3sy9eL4yUuYT2ZMvj8DANSEeJU9eLgOoSGjK1ruXhW6uHocHoL7I_I1K4_9J8RSaHpO7vJaeTOip04TJwwnyVmDpUncTJx9zSo0cpkcmNDixQ82ZbvWlwJ5bEpzyJiRJh9-7DCPAwtmQydJ1Pn0NFBYug37LzF-JWiM2JdVMKbTXnY_0fYmOrc9w6vJnitkmtOA8VHKxP6V8c8yLJWG50Q="
+   },
+   {
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCFsDRdnB_E60RG8VB-CWCAckHBctwKG868B0MMzfqwOJ7MythW6Qwr3rtEl0u1R5ai7S5J6y-rGWkIfCY1or4qEq0weWeSWvsbz1wi7V-U6DffitDd0zkaRNWeeQ8fpmoTKcQa0M6NW2oar8lczfsCaF7yYwApg-nKkCt4dIpD317lBpnUXxlrfJC4c-iVv_UfcH5DqoprpZdUwUV"
+   },
+   {
+    "t": "gzt.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC0lcYaq7ofy6q3w2y9jnjfjoK8rXV72GFU2nFFVPCODdvUpWY0iAd6kGhJXThrakH1tM59LQ1L2ukgNaToF1HgZQnG3DZXlhldghVdlHRH7J-umSKWaRdDrLKy1FWzKQWoy7I9FG9Lw8e5i7FdA2woBqnnwQfxb6WwCKOJGuknWz_Jxv5_uq3PgQdt71VT6RZkunRBEM5"
+   },
+   {
+    "t": "beinsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK0MuYH93nIn_MeECFtlk0MnWWSq-Tr4BRP7mo0zeh0DNiSmaqD2X9Zb45cZ9CJsA0Wotx4hgB5QpjzL4xI6G7nvxfBNYvptfDudYVBxCkceTiuILLcZzmEUUSigP83eaM8F8q6mDFygBa3uqa4EiCiKUbY09tfT6ov7FzMIMdkpPyZ1hT6W_pPn6KmteyyuQJVUzi29NrQd_TNeAfQ7UD3eE-All0A6hxU8ZO4VuVgfbedGlMQJkQtLsaH0Hl"
+   }
+  ],
+  "p3": [
+   0.165,
+   0.205,
+   0.63
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-14 07:04 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "加斯安泰普已連續10場不勝且遭遇5連敗，攻守兩端皆毫無起色，面對聯賽前四實力的比錫達斯缺乏爆冷本錢。",
+   "m": "勝負",
+   "o": 5.5,
+   "ev": -0.1147,
+   "ps": 0.161
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.63
+  },
+  "flags": [
+   {
+    "fact": "比錫達斯主力前鋒 Trossard 累積黃牌停賽，Agbadou 傷缺",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Ajansspor",
+    "date": "2026-12-13",
+    "ok": true
+   },
+   {
+    "fact": "比錫達斯剛於周中歐霸盃大敗，賽程頻密面臨人選輪換與體能考驗",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "beIN SPORTS",
+    "date": "2026-12-13",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": []
  }
 }
