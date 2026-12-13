@@ -295,6 +295,10 @@ function parsePick(pick,home,away){const p=String(pick||'').trim();let mk=(/^(�
   if(mk&&mk!=='勝負')return null;
   if(/和/.test(rest))return {m:'勝負',s:'和'};if(/^主(隊)?勝/.test(rest))return {m:'勝負',s:'主勝'};if(/^客(隊)?勝/.test(rest))return {m:'勝負',s:'客勝'};
   const sd=side();return sd?{m:'勝負',s:sd==='H'?'主勝':'客勝'}:null;}
+function modelProb(match,pick){if(!DATA||!DATA.markets)return null;const [h,a]=String(match||'').split(' vs ').map(x=>(x||'').trim());if(!h||!a)return null;
+  for(const sp of ['football','nba'])for(const m of DATA.markets[sp]||[]){if(m.home!==h||m.away!==a)continue;const r=parsePick(pick,m.home,m.away);if(!r)return null;
+    const z=m.mkts.find(x=>x.m===r.m&&x.s===r.s&&(r.line==null||x.line==null||Math.abs(+x.line-r.line)<1e-6));return z&&z.ps!=null?+z.ps.toFixed(4):null;}
+  return null;}
 function settleJS(m,s,line,hs,as_){if(m==='勝負'){const w={'主勝':hs>as_,'客勝':as_>hs,'和':hs===as_}[s];return w?'贏':'輸';}
   const base=m==='讓球'?(s==='主'?hs-as_:as_-hs):(s==='大'?hs+as_:-(hs+as_));const ln=m==='讓球'?+line:(s==='大'?-line:+line);
   const q=Math.round(ln*4)%2!==0,parts=q?[ln-.25,ln+.25]:[ln];let w=0,l=0;parts.forEach(h=>{const d=base+h;if(d>1e-9)w++;else if(d<-1e-9)l++;});
@@ -1286,6 +1290,7 @@ async function init(){
   $('#bet-form').addEventListener('submit',async e=>{
     e.preventDefault();
     const row={date:$('#b-date').value,sport:$('#b-sport').value,match:$('#b-match').value.trim(),pick:$('#b-pick').value.trim(),stake:parseFloat($('#b-stake').value),odds:parseFloat($('#b-odds').value),status:$('#b-status').value,prob:parseFloat($('#b-prob').value)>0?parseFloat($('#b-prob').value)/100:null};
+    {const mp=modelProb(row.match,row.pick);if(mp!=null)row.prob=mp;}  // 自己打字都會對返模型勝率（大小、和、讓球各自唔同）
     try{await api('/api/bets',{method:'POST',body:JSON.stringify(row)});$('#b-match').value='';$('#b-pick').value='';$('#b-stake').value='';$('#b-odds').value='';$('#b-prob').value='';}catch(err){apiOk=false;}
     renderLog();
   });
