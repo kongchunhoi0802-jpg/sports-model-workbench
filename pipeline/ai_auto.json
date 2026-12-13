@@ -31609,8 +31609,7 @@
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-14 00:32 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-14（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：荷甲　主隊 Ajax 對 客隊 Cambuur，開賽 UTC 2026-12-13T19:00:00Z\n本地模型預期入球：主 3.01　客 0.92\n- 勝負 主勝 ：賠率 1.286，莊家隱含 73.6%，融合模型 71.5%\n- 勝負 和 ：賠率 6.5，莊家隱含 14.6%，融合模型 16.1%\n- 勝負 客勝 ：賠率 8.0，莊家隱含 11.8%，融合模型 12.3%\n- 大小 大 2.5：賠率 1.29，莊家隱含 73.6%，融合模型 77.2%\n- 大小 小 2.5：賠率 3.6，莊家隱含 26.4%，融合模型 22.8%\n- 讓球 主 -1.5：賠率 1.667，莊家隱含 55.2%，融合模型 54.2%\n- 讓球 客 1.5：賠率 2.05，莊家隱含 44.8%，融合模型 45.8%\n本系統過往實盤（模型推介）：大小 實盤 62 注、回報 +1.1%；勝負 實盤 35 注、回報 -8.8%；讓球 實盤 23 注、回報 -24.3%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n莊家 DraftKings：ml [1.2857142857142856, 6.5, 8.0]；sp [-1.5, 1.6666666666666665, 2.05]；tot [3.5, 1.6666666666666665, 2.15]\n莊家 Bet365：ml [1.38, 5.25, 7.0]；tot [2.5, 1.29, 3.6]；sp [-1.5, 1.9, 1.9]\n莊家 Bet&Win：ml [1.38, 5.75, 6.5]\n莊家 BetVictor：ml [1.33, 5.75, 7.0]\n莊家 Betfred：ml [1.3, 5.5, 7.0]\n莊家 Paddy Power：ml [1.29, 5.5, 6.5]\n莊家 Sky Bet：ml [1.29, 5.25, 6.25]\n莊家 Betfair 交易所：ml [1.37, 6.0, 7.4]；tot [2.5, 1.27, 3.6]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：USMNT's Ricardo Pepi scores hat trick in PSV's 4-1 win\nESPN 新聞標題：Ricardo Pepi scores on incredible bicycle kick in 3-goal game for PSV\nESPN 新聞標題：PSV make improved bid for Kevin De Bruyne, Napoli star open to move - sources\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n* **傷兵與停賽**：[2026-12-13｜Sportsgambler] 阿積士有達史特根、杜貝治、莫基奧、雲達爾傷缺，加亞爾累積黃牌停賽；甘堡爾有阿莫法（膝傷韌帶）及芬克傷缺。\n* **預計首發**：[2026-12-13｜Flashscore] 阿積士預計（4-3-3）：柏斯；羅沙、保文、贊斯、巴斯；卡臣、比素馬、白蘭特；保連達、阿洛高達尼、哥歷治；甘堡爾預計以真臣把關，配搭巴奧夫、杜爾、艾阿古奧爾等。\n* **換教練或輪換**：[2026-12-12｜TuFutbolero] 雙方未有更換主教練。阿積士主帥米高（Míchel）預計大輪換，比素馬頂替岩拉伯特，羅沙重返正選。\n* **最近 5 場成績同狀態**：[2026-12-13｜FlashFootball] 阿積士聯賽近5場為3勝2和（勝和勝和勝），上輪4-0大勝烏德勒支；甘堡爾近5場2勝1和2負（負和勝負勝），上輪1-2不敵海倫芬。\n* **其他重要新聞**：[2026-12-11｜Sports Mole] 阿積士聯賽雖維持11場不敗，但周中歐協聯爆冷0-2不敵聖圖爾登。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」16 次，中 5 次（31%），每注平均回報 -15%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 31 場嘅勝負機會率比市場差（平均 log loss 差 +0.004，負數代表好過市場）。你否決過 1 注精選，其中 0 注其實贏咗，如果照買 -1.0 注（負數代表你嘅否決幫到手）。"
+  "arena_asof": "2026-12-14 00:32 HKT"
  },
  "football|2026-12-13T17:30:00Z|Cordoba|Castellon": {
   "summary": "榜首卡斯迪隆近 8 場不敗且連續 5 場聯賽零封對手，週中雖戰補賽但成功輪換，防線滴水不漏；哥度華同樣狀態火熱，近 8 場不敗兼主場 5 連勝。雙方攻守實力接近且均處強勢期，市場開出偏向高入球與客隊微優，但哥度華坐擁強勁主場受讓更顯膠著。",
@@ -35589,42 +35588,42 @@
   "arena_asof": "2026-12-14 01:47 HKT"
  },
  "football|2026-12-13T20:00:00Z|Real Madrid|Osasuna": {
-  "summary": "皇馬雖有洛迪高及祖亞曼尼傷缺，但麥巴比與雲尼斯奧斯預計正選領銜攻堅；奧沙辛拿換帥後防守改善並錄得各項賽事5場不敗，預計排3-5-2陣式死守。主隊讓2.5球盤口極深，面對客隊防守體系重整，大勝有阻力且大分水位過熱。",
-  "risk": "皇馬若憑個人質素早段打破僵局，奧沙辛拿被迫壓上恐導致防線崩潰而出現大比分屠殺。",
+  "summary": "皇馬雖有洛迪高與祖亞文尼缺陣，但麥巴比、雲尼斯奧斯及比寧咸等核心鋒線悉數正選列陣，進攻火力依然強大。奧沙辛拿近期各項賽事5場不敗，但作客班拿貝且有梅爾高美斯等球員缺陣，防線將承受極大壓力。盤口深讓2.5球，雙方攻守實力存在顯著差距。",
+  "risk": "皇馬讓球盤口深達2.5球，若領先兩球後放慢節奏或輪換可能導致贏波輸盤。",
   "src": [
    {
     "t": "bolavip.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcnBFkiMeJeJU8X_5htPiUIo0oCnlnCQorHKGDLcAmBPugW5auiQs8wcFgEGSPHu5EQO0QvXvDN27DcVfl10DTDjhhg_Q5BhTZa86owEEyBcrLLSQobN6M8qT1yVxkuBdbOGEX2ElxlgpDqpHO-HdLTusyxC7KkoEWIPaOQIEbqLXz-QJt5twxy4H5lh9vcJDZJYmDHnml_2qX556G"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGds95zoGb2PRFMI_JeG0O8TpD1DSXBA8nvNjZYmqabPUXaMjh2DK-KqxtR-ouE2pdvdadjC1Eu4vHwHqG0nJB4at6ijcT7YUnr89pH1FS7K9cLfLrqGgmSMf8dpj3r6kOzaubMMmu6ptn6uPVrMBV1Daxy_UGNdUEPVPW_X27UFvATLR_xqw2uYGBPaG0OP1RXS9FpBRcHqBpwy17c"
    },
    {
-    "t": "goal.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwEcUiNh7RyFEionXIwBIVs3-Dp7A4qfpcR1pztBPTo-hl0Y5EyzenSLJxuJhKEJFOIurN6sgp2DEoejfxnu-wdWejNmLN4cXe6rcGH2c9ObJNIVPMvs19yrBJ2ruLSwoL4eJDlXdYC-rrEXAhItHhYUIFVqo9j3RGp2PSS10dqxFDUd1aQPQzb8lSk1Ph-Ywnml9UXJO9zF0dusaf2uFj2l3f"
+    "t": "realmadrid.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfcxY4pwBvlErzs65-xPgdB2u3bvxHn-YlqT7MsKreagqpfrPPwO9gnol2mR9nibE5JlWZDG76K0aA2Aln7nUFfRUWax2MiY_algxy6b4MDgYHOedQ_Yw_cMPr0DACwtaGw4CXr3uePvI5_7j_OgUSqw1iBnMghK_3GKh-JBjZNKoAYq5hgi1qKOaPIk2DCT0RI_9L7OwwQUwHhNH1sepQjzYBSUqMrqTMVYoHChnEnA=="
+   },
+   {
+    "t": "soyfutbol.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgQYGKOkYKIHYZfJK6vZifYnMWNX5r2BU5LoFGUGUl5Wz22WVuYpqNoh86I5Yt7n8esrCnRVegK__M_1sJEF1s9d80QRm4J3KF1iv1W18E-PMAGn9OQe30y8A74qTM0I0UUqx0sd_nkEkD_wCx_07gMg3v97O0sESKuBAVTFQNBoR_GhU_asetLOvDKApjCue2-AMphih1ZI2DSY_fKJmbZ32y0C_omtw="
    },
    {
     "t": "sofascore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ_Rh5pN_0TNWZZD7qAY-mgizxZlhMfQJbHkqU1NlFldgNGIzMzZOs8hr-mTMDPf8dzfbv0QR-VIEIxSJu3WDxZ63kyP9sMU2x0-6PNo4K5lQanWUEWaIYGuIqwmphDMehh094STsEx2lm7xH4mgeTsNq_L_29xyrhjg=="
-   },
-   {
-    "t": "sofascore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8Na0jqlzxY3fMyfSBuM7pFolXqwjNEfOgJh2gsmgxhDXQ0mlXeAFT_egErlIJ74lRKoH_8b8aEs7IuGNf7YotbFN0tRn5mtu_sgiz-yrFY0aJHnIXNNokqNu4YaanDsh7YPSIATYilHM2RWLA2uBcJsNjfTJDbg0DWXtx4Vf1PdA45kvt8auyuyw1cC84sYIs5WQ2T9cG"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKBu92d8tlxrQdo0wlQmZq-LMivB8fOu8xYGgHP05_0Rjz85eJd8Ir836PUFDRJngrqJAO634Uc_fVOLp0m1zWvX78uc-TffGT1Tc1dk6ZpUeYGBTwLM9L6GfpdQ_pHJub128ZKGCQfFGrO5xa8GAa4FnnA5E8daPh7w=="
    }
   ],
   "p3": [
-   0.865,
+   0.86,
    0.09,
-   0.045
+   0.05
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-14 02:47 HKT",
+  "asof": "2026-12-14 03:01 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "奧沙辛拿近況雖見5場不敗，但攻力平平且作客班拿貝實力差距過大，要全取3分爆冷機率極低。",
+   "why": "皇馬主場正選陣容極為完整且攻擊火力頂級，奧沙辛拿即使近期不敗亦難以在客場爆冷全取三分。",
    "m": "勝負",
    "o": 19.0,
    "ev": -0.2713,
@@ -35632,39 +35631,33 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.745
+   "over": 0.74
   },
   "flags": [
    {
-    "fact": "奧沙辛拿換教練後防守見改善並錄得5場不敗，此戰作客預計採用3-5-2防守陣式密集防守。",
-    "side": "客",
+    "fact": "皇馬公佈正選名單，麥巴比、雲尼斯奧斯、比寧咸及貝拿度施華全數正選，唯祖亞文尼與洛迪高因傷缺陣",
+    "side": "主",
     "impact": "小",
-    "rng": "主 -0.1 至 -0.3 球",
-    "src": "Goal.com US",
+    "rng": "主 -0.1 至 +0.1 球",
+    "src": "Real Madrid 官方網站",
     "date": "2026-12-13",
     "ok": true
    },
    {
-    "fact": "皇馬前鋒洛迪高與防中祖亞曼尼缺陣，但周中國王盃對手較弱，摩連奴預計派麥巴比與雲尼斯奧斯全力正選出擊。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 +0.1 球",
+    "fact": "奧沙辛拿缺少梅爾高美斯（Moi Gómez）及巴頓尼斯（Abel Bretones）等球員",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
     "src": "Bolavip",
     "date": "2026-12-13",
     "ok": true
    }
   ],
   "conflict": "",
-  "veto": [
-   {
-    "m": "大小",
-    "s": "大",
-    "why": "奧沙辛拿新帥上任後防守明顯改善，改排3-5-2鐵桶陣令皇馬攻堅難度增加，加上皇馬缺少洛迪高，市場對2.5大未如模型般樂觀。"
-   }
-  ],
-  "lp": 1,
+  "veto": [],
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 23:13 HKT",
+   "asof": "2026-12-14 02:47 HKT",
    "lean": [],
    "p3": [
     0.865,
@@ -35674,7 +35667,7 @@
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.75
+    "over": 0.745
    }
   },
   "first": {
@@ -35861,42 +35854,49 @@
   "arena_asof": "2026-12-13 05:22 HKT"
  },
  "football|2026-12-13T20:00:00Z|Valladolid|Tenerife": {
-  "summary": "兩隊目前均無主力傷停問題，預計均可以完整陣容出戰。特內里費近況不俗錄得聯賽 5 場不敗，華拉度列則剛在西乙賽事不敵基羅納。盤口與模型差距極小，主讓半球水位合理，缺乏明顯偏離之博弈空間。",
-  "risk": "特內里費近期防線表現穩健且 5 場不敗，若華拉度列受制於僵局可能開出和局。",
+  "summary": "特內里費受嚴重傷停困擾，首席射手 Enric Gallego 及後衛 David Rodríguez 停賽，另有多名主力後防傷缺，進攻威脅大幅削弱；華拉度列陣容相對完整且急欲在主場洗脫近況連敗頹勢，惟其近況低迷亦需謹慎防範悶局，小球格局呼之欲出。",
+  "risk": "華拉度列近期聯賽3連敗且主帥面臨下台壓力，若久攻不下可能後防失誤被偷襲。",
   "src": [
    {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKoUvEs9KRTndF5yUTn8GdSn6OEeZ_OkcLq17GxAdpePEkJLVsaQFP2As9a7au7tGZ6_aUutJzcBakKX4suB5xIi_yRiiEYx8YmmQaEoshrtPCz87qY_l9n5cP8p_tEZiYDTfSl7kFv2TxhHtTkUuVxsH37sYP"
+    "t": "elespanol.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbu-OcnR70UeNBrQ_cKmo2p9Rg-ElaxBRY0gwiTyc5nh6-4XGvEtSo7T4WwCWuLt5mXj649Np02MroHl1o4_-HdBNyVgyW22EOIzppb1ZyOPq8nwTgJdDLIrnvOHR_QtrbfOtOs22AVMPfuRkDtvicqb_dyIq0uXrQPxr9Kipe-TOZj30G"
    },
    {
-    "t": "ninetyminutesplus.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-GMWncniS6xMab0XgZokg9nAAMNZffVRfXns6EoxOHPTEXAVyzBBJlwmKH5x-vJZIGIqqkAI-h-SE7OUhyr22y9z7_V-sb_bh32_qN-kJ0GkPOKLyCV9iOiS4AnitSpkUNFOQUw9dLBGRbmjsF0nyW7GBmdi4y6Xonki1LJEMbRiCJrcEfZwX"
+    "t": "eldia.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp3hpPA94cf16MxxvQ5j2lKTOTbqo-XFHKbd6-k8tMpt7fYAwiMDJ-WzFf16xBuQdjXTRFFiS9zqD3NHWZa6uBFfZXy4WlBpVn2MoF9NnpsIWHdL6AmUcGh07bLup-nLEj_pgHO0NCjMOUBDfjyG7If2jCU3YKWeROrIC1uWG40y9cyCXdagwFxRXq_5XSnBypJ9rZDf0sNix9a6n94A=="
    },
    {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFbhnKcl0aokxaBLlaZcIQ3WewMsJ5vefDNdMpdPHIJ1rvmtl3ZZVnGjS_CvIrLjP5cA3KUZAiKyjxgtPAd-Efy3DZNGyPxH9hFI6bnHhBwUqEcCElLPF5BOWg36Csw6D1dOBdPb-SRKPii0Nc8atEZUC00Ky9IVb8Y1zDZZXkZ7P1mZiyT8nRvxRbjOQAdARfINQjp4F66HDRYgaUeGy26IVCkIH62Yp83gGGOk3Zvt-EgFeICVkWdcke6ro="
+    "t": "infobae.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvdszzRGP1IexMZOHhyqckDyyEp72UEbVx7U_2p7gwL_kK-f7FrD_GwaTnLAw7fVNxaXwp31TKshi8TMknz_6j6La1iM43CmQI37N4Sa7DdCTvY5Db6SE8QPuoiEI0_3lrNBve9XDGUozrQVLwQaYg6d0ZJOCshGlPn7vaIY6DDBdPuJpBbaOUUjJ-uCfHuINFgBCQVsSKjZ5e1E4="
    },
    {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7mVd96tsGxMHV_zjUb06yKJOaP21n7wfaURiRqMsazM_6T_45K6Rtdh4je8m5LKdX9eA80_59zr8fWmlq17Y26WnBDB2JGvP7iapDvxK1MQ3REjCwZzAfwVHPtYYtzmqg14RKtPNEgLnYuv-41czmuXyM85S1xCuKG62VjVVj5CvSiaRL2y3HwhzqLHMy-l428cKfocnHSMikzDHI_PA5EgkvBPZeddui"
+    "t": "realvalladolid.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP6feyageSHySoRXvP8fjqcNW2AA1852LsMERS8p8J7M8Ak9dLbhJcTe-6Fq5yvXUT40kTVmmdC3T_N2hvnDNb-3MNnPdRe2zeCxMwWKA5eIV15l3Uzv22XnxT7WrNYMr4yUFxJz1h11hdaBwvCDKavxa-T_y-YYS2prYHc727QrG-s-20-VPQ4mc4faRebp0="
    }
   ],
   "p3": [
-   0.51,
+   0.525,
    0.28,
-   0.21
+   0.195
   ],
   "ml": null,
-  "lean": [],
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低至中",
+    "o": 1.714
+   }
+  ],
   "auto": true,
-  "asof": "2026-12-14 02:48 HKT",
-  "lu": false,
+  "asof": "2026-12-14 03:01 HKT",
+  "lu": true,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "特內里費雖近 5 場不敗，但作客勝率有限，且賠率 4.6 與模型預期 20.8% 基本相符，並無足夠超額勝率支持。",
+   "why": "特內里費首席射手 Enric Gallego 停賽加上後防多名主力傷缺，客場攻力大打折扣，難以威脅主隊。",
    "m": "勝負",
    "o": 4.6,
    "ev": -0.0436,
@@ -35904,11 +35904,51 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.46
+   "over": 0.435
   },
-  "flags": [],
+  "flags": [
+   {
+    "fact": "特內里費首席射手 Enric Gallego 停賽，後衛 David Rodríguez 停賽，José León 及 Marc Mateu 傷缺",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.15 至 -0.25 球",
+    "src": "Diario de Avisos",
+    "date": "2026-12-13",
+    "ok": true
+   }
+  ],
   "conflict": "",
   "veto": [],
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-14 02:48 HKT",
+   "lean": [],
+   "p3": [
+    0.51,
+    0.28,
+    0.21
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.46
+   }
+  },
+  "first": {
+   "asof": "2026-12-14 02:48 HKT",
+   "lean": [],
+   "p3": [
+    0.51,
+    0.28,
+    0.21
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.46
+   }
+  },
+  "stage": "late",
   "arena": {
    "DeepSeek Pro": {
     "p3": [
@@ -36245,7 +36285,344 @@
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-14 02:48 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-14（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西乙　主隊 Valladolid 對 客隊 Tenerife，開賽 UTC 2026-12-13T20:00:00Z\n本地模型預期入球：主 1.35　客 1.08\n- 勝負 主勝 ：賠率 1.8，莊家隱含 52.5%，融合模型 51.4%\n- 勝負 和 ：賠率 3.5，莊家隱含 27.0%，融合模型 27.8%\n- 勝負 客勝 ：賠率 4.6，莊家隱含 20.5%，融合模型 20.8%\n- 大小 大 2.5：賠率 2.05，莊家隱含 45.5%，融合模型 46.3%\n- 大小 小 2.5：賠率 1.714，莊家隱含 54.5%，融合模型 53.7%\n- 讓球 主 -0.5：賠率 1.741，莊家隱含 52.9%，融合模型 53.0%\n- 讓球 客 0.5：賠率 1.952，莊家隱含 47.1%，融合模型 47.0%\n本系統過往實盤（模型推介）：大小 實盤 64 注、回報 +0.2%；勝負 實盤 38 注、回報 -9.1%；讓球 實盤 23 注、回報 -24.3%\n過往賽後檢討教訓（請參考，避免重犯）：下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。\n莊家 DraftKings：ml [1.8, 3.5, 4.6]；sp [-0.5, 1.7407407407407407, 1.9523809523809523]；tot [2.5, 2.05, 1.7142857142857144]\n莊家 Bet365：ml [1.81, 3.3, 4.5]；tot [2.5, 2.05, 1.75]；sp [-0.5, 1.85, 1.95]\n莊家 Bet&Win：ml [1.85, 3.3, 3.9]\n莊家 BetVictor：ml [1.8, 3.4, 4.1]\n莊家 Betfred：ml [1.8, 3.4, 4.0]\n莊家 Paddy Power：ml [1.75, 3.4, 4.0]\n莊家 Sky Bet：ml [1.75, 3.3, 3.9]\n莊家 Betfair 交易所：ml [1.85, 3.5, 4.5]；tot [2.5, 1.93, 1.81]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Gerard Piqué criticised for questioning ban length after Spanish player's death\nESPN 新聞標題：Tenerife pay tribute to Jesús de Miguel in first match since his death\nESPN 新聞標題：Goalkeeper banned 12 games for collision that led to Spanish player's death\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n• **傷兵同停賽**：[2026-12-10｜Sportsgambler] 兩隊目前均無報告球員受傷或停賽。\n• **預計首發**：[2026-12-13｜NinetyMinutesPlus] \n  - 華拉度列：Aceves、Alejo、Rubio、David Torres、Garriel、Juric、Dani Pérez、Víctor Fernández、Ponceau、Arnu、Tay Abed。\n  - 特內里費：Dani Martín、César Álvarez、Jorge Moreno、David Rodríguez、Jureskin、Gerard Valentín、Juanjo Sánchez、Víctor Moreno、Nacho Gil、Krdzalic、Christian Gomis。\n• **換教練或輪換**：[2026-12-11｜FootballPredictions] 無換教練（華拉度列主帥為 Escribá，特內里費為 Cervera）；特內里費中場 Fabricio 上仗後備入波正爭取正選輪換。\n• **最近 5 場成績同狀態**：[2026-12-11｜FootballPredictions] 特內里費聯賽近 5 場不敗（上仗 2:0 勝格蘭納達）；華拉度列上仗 0:2 負於基羅納。兩隊近 5 場完整成績：搵唔到。\n• **其他重要新聞**：[2026-12-04｜Flashscore] 特內里費於西班牙盃將對陣安道爾。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」16 次，中 5 次（31%），每注平均回報 -15%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 36 場嘅勝負機會率比市場差（平均 log loss 差 +0.005，負數代表好過市場）。你否決過 1 注精選，其中 0 注其實贏咗，如果照買 -1.0 注（負數代表你嘅否決幫到手）。"
+  "arena_asof": "2026-12-14 02:48 HKT"
+ },
+ "football|2026-12-13T20:30:00Z|Porto|Estrela": {
+  "summary": "波圖剛於歐聯作客力戰擊敗利物浦，士氣高昂但短短數日內連續作戰體能備受考驗，防線亦有史摩寧傷缺。客隊艾斯杜尼雖上仗終止7場不勝，但整體戰力與榜首波圖存在明顯差距。盤口開出波圖讓兩球至兩球半深盤，考慮到主隊剛踢完高強度歐聯，穿盤阻力不小，目前盤口與模型吻合，無明顯偏差漏洞。",
+  "risk": "波圖若受周中歐聯客戰利物浦之體能消耗影響，進攻轉化率可能下降，讓深盤時容易贏波輸盤。",
+  "src": [
+   {
+    "t": "bolavip.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMdkyregyVSPINP72mYgDg6tgrXFZJ8FsbLBy1mhQxeY6nMHSLF2XLg44ttE2hkOWpzxx4FH3EAzRfnHWAWNF1KPWSjqjXAvL8PLcH7B7xwTmLYzhEwR8yOKMBWLLKFqBSs5Sn7Bb9rQ9zw_DzMBxWRl-YVqHDz4UePE_AID7HyR9IfjgFC2QBH0sUTn1uPk05EW_ikPeGK0jpZlkDwRzd1j2xwZF0"
+   },
+   {
+    "t": "soccerway.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP8LnJ6sRCVZHNwea8GjRp1u2ThyCS30ZKStFO3TfqI6kOWy4Q7dazu_lEqgRce7qLmbjHjfDDsvzJzsBy4eXiya_tb2GFv7Y3IDg-B6cIPJr4AwXNpW5wozEe3dlSTlQDAiOEr9DU8jc72DjRkdZ7jU11BZDd6Y3KSmaJVGXUFyfFGvE="
+   },
+   {
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_RVi5UMhVmHJ3-ZzrX0TFyWEMF-8TfxnloxuZzXlhlBEBNrQGJk2XGHuntIeHREkXF0Y5WqvyF8FAe3-y05JyrKegUkxCvjUZkKNU_i38MsECpmkPh-SkFcYrNRY562B6HDZL656iMG1EVpIZksaurYxBA0iv8NGBFXbmSPTd-qh69ia_GcCA_zVl"
+   },
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHup0hFCVPHyZXdGjjRLUIUoQ3AYc35hAhqS33NBOJoOsnaBmHaL9aJPzwbl2XhB-xoDndR7wuav2aUpB8Hzog5F79GDsiE7IdZKu6-94w0MXSlaW3FuiJwuxQfAbJ5Ifz76-ghvx5KPpVk2m6uksrh63XDBIXXx_Sq3Vt0lvvQubz1OlfHihO3pUaeqEBi"
+   }
+  ],
+  "p3": [
+   0.845,
+   0.105,
+   0.05
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-14 03:02 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "艾斯杜尼整體進攻把握力偏弱且作客往績欠佳，即使波圖有體能消耗，雙方實力鴻溝依然巨大，客勝賠率雖高但缺乏爆冷說服力。",
+   "m": "勝負",
+   "o": 17.0,
+   "ev": -0.2557,
+   "ps": 0.0438
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.625
+  },
+  "flags": [
+   {
+    "fact": "波圖於2026年12月10日歐聯作客2:1力克利物浦，相隔僅數日即作客聯賽，主力體能或有耗損",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Flashscore",
+    "date": "2026-12-10",
+    "ok": true
+   },
+   {
+    "fact": "波圖後防 Chris Smalling 及中場 Vasco Sousa 因傷缺陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Bolavip",
+    "date": "2026-12-13",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.86,
+     0.1,
+     0.04
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "小 2.5",
+     "view": "不值博",
+     "why": "估計小 2.5 機率係 37%，低過指定賠率 2.50 嘅 40% 保本門檻。和局同客勝嘅估算亦分別低過 9.00 同 17.00 嘅保本門檻。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.63
+    },
+    "summary": "按所附賽前資料，Bolavip 報道波圖有 Vasco Sousa 同 Chris Smalling 傷缺，艾斯杜尼未有傷停通報，但兩隊只有預計首發，未能核實有冇主力輪休。波圖聯賽 13 場不敗，近 5 場 4 勝 1 和，主場仍然明顯佔優，但艾斯杜尼上輪以 1 比 0 終止 7 場不勝，單靠兩隊戰績未足以支持波圖淨勝三球。波圖近期有歐聯作客，而所附資料欠缺射正同機會質素數據，我將大 2.5 估為 63%，比 1.50 賠率嘅保本門檻低 3.7 個百分點。主勝、和局同客勝嘅估算亦全部低過各自嘅保本門檻。",
+    "flags": [
+     {
+      "fact": "Bolavip 於 12 月 13 日報道 Vasco Sousa 因傷缺陣。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.15 至 0 球",
+      "src": "Bolavip",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "Bolavip 於 12 月 13 日報道 Chris Smalling 因傷缺陣，所附資料未交代佢原定上陣角色。",
+      "side": "主",
+      "impact": "小",
+      "rng": "客 0 至 +0.20 球",
+      "src": "Bolavip",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "Flashscore 於 12 月 10 日報道，波圖日前喺歐聯作客以 2 比 1 擊敗利物浦，今場前有額外作客賽程。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.20 至 0 球",
+      "src": "Flashscore",
+      "date": "2026-12-10",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.76,
+     0.15,
+     0.09
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 17.0
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "Estrela 止不勝但 Porto 傷兵可能令主隊創造力不足，客勝機會被低估",
+     "m": "勝負",
+     "o": 17.0,
+     "ev": -0.2557,
+     "ps": 0.0438
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.53
+    },
+    "summary": "波圖傷缺 Smalling 及 Sousa，後防及中場控制受影響，雖 13 戰不敗但攻勢轉化需留意。Estrela 止不勝，客場對強隊機會有限。盤口主勝低賠率反映主隊優勢，傷兵或令主隊創造力下降。Estrela 近期狀態改善但整體仍弱。",
+    "flags": [
+     {
+      "fact": "Vasco Sousa、Chris Smalling 因傷缺陣",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.5 球",
+      "src": "Bolavip",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "Estrela 最近 1:0 擊敗基維辛迪終止不勝",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 +0.1 至 +0.3 球",
+      "src": "Soccerway",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "Porto 歐聯反勝利物浦",
+      "side": "主",
+      "impact": "大",
+      "rng": "主 +0.5 至 +1 球",
+      "src": "Flashscore",
+      "date": "2026-12-10",
+      "ok": true
+     },
+     {
+      "fact": "首發名單公佈",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "影響首發陣容",
+      "src": "Bolavip",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.85,
+     0.1,
+     0.05
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "艾斯杜尼剛終止 7 場不勝，質素同狀態差距大，就算波圖有歐戰疲勞都難以爆冷",
+     "m": "勝負",
+     "o": 17.0,
+     "ev": -0.2557,
+     "ps": 0.0438
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.65
+    },
+    "summary": "波圖聯賽 13 場不敗排榜首，艾斯杜尼剛終止 7 場不勝。波圖傷兵只有 Vasco Sousa 同 Chris Smalling，預計首發強勢。關鍵係波圖 12 月 10 日剛喺歐聯作客擊敗利物浦，3 日後踢聯賽可能未完全回復，上輪聯賽亦只係 2:2 和波。賠率反映波圖大勝預期，但考慮體能同輪換風險，大勝把握未必如盤口般高。",
+    "flags": [
+     {
+      "fact": "波圖於 2026-12-10 喺歐聯作客以 2:1 擊敗利物浦，距離本場只有 3 日，可能存在體能消耗同輪換需要",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.5 球",
+      "src": "Flashscore",
+      "date": "2026-12-10",
+      "ok": true
+     },
+     {
+      "fact": "波圖上輪聯賽只係 2:2 和聖達卡拉，並非強勢大勝表現",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 -0.2 球",
+      "src": "Soccerway",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.84,
+     0.11,
+     0.05
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "小2.5",
+     "view": "不確定",
+     "why": "以指定賠率2.5計要有40%機會先保本，我估38%。同周歐戰令波圖小勝值得考慮，但未有正式首發證實前線減員。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.62
+    },
+    "summary": "波圖聯賽13戰不敗、近5場4勝1和，主場仍佔優；Bolavip報道Vasco Sousa同Chris Smalling因傷缺陣，但所列只係預計首發，未能確認有冇大輪換。波圖同周踢過歐聯作客，Estrela亦啱啱以1:0止跌，因此主勝估84%，低過1.133賠率嘅保本線88.3%，但仍未足以支持和局或客勝。大2.5估62%，低過1.5賠率嘅保本線66.7%：歐戰後波圖即使領先亦未必需要搶攻，而現有資料冇近期射正或攻門質量佐證第三球。",
+    "flags": [
+     {
+      "fact": "Flashscore於12月10日報道波圖作客利物浦以2:1反勝，今場前同周有歐聯客場任務；未有確認輪換。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.2 至 0.0 球",
+      "src": "Flashscore",
+      "date": "2026-12-10",
+      "ok": true
+     },
+     {
+      "fact": "Bolavip於12月13日列Vasco Sousa同Chris Smalling為波圖傷缺球員；未有資料確認兩人原定正選。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 0.0 球；客 0.0 至 +0.1 球",
+      "src": "Bolavip",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.85,
+     0.11,
+     0.04
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "中",
+      "o": 1.571
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "波圖剛經歷高強度歐聯作客賽事，體能消耗大，面對剛重回勝軌的艾斯杜尼未必能大勝3球。",
+     "m": "勝負",
+     "o": 17.0,
+     "ev": -0.2557,
+     "ps": 0.0438
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.62
+    },
+    "summary": "波圖目前聯賽13戰不敗高踞榜首，實力遠超艾斯杜尼。然而，波圖剛於3日前在歐聯作客激戰利物浦並反勝，體能消耗極大，本場可能出現疲態或輪換。艾斯杜尼剛終止7場不勝，士氣回升，受讓深盤具備一定抗衡能力。",
+    "flags": [
+     {
+      "fact": "波圖日前喺歐聯作客以 2:1 反勝利物浦，距離本場比賽僅3天，體能消耗大。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.4 球",
+      "src": "Flashscore",
+      "date": "2026-12-10",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-14 03:02 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-14（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：葡超　主隊 Porto 對 客隊 Estrela，開賽 UTC 2026-12-13T20:30:00Z\n本地模型預期入球：主 2.99　客 0.7\n- 勝負 主勝 ：賠率 1.133，莊家隱含 83.9%，融合模型 85.4%\n- 勝負 和 ：賠率 9.0，莊家隱含 10.6%，融合模型 10.2%\n- 勝負 客勝 ：賠率 17.0，莊家隱含 5.6%，融合模型 4.4%\n- 大小 大 2.5：賠率 1.5，莊家隱含 62.5%，融合模型 63.3%\n- 大小 小 2.5：賠率 2.5，莊家隱含 37.5%，融合模型 36.7%\n- 讓球 主 -2.5：賠率 2.25，莊家隱含 41.1%，融合模型 39.3%\n- 讓球 客 2.5：賠率 1.571，莊家隱含 58.9%，融合模型 60.7%\n本系統過往實盤（模型推介）：大小 實盤 64 注、回報 +0.2%；勝負 實盤 38 注、回報 -9.1%；讓球 實盤 23 注、回報 -24.3%\n過往賽後檢討教訓（請參考，避免重犯）：下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。\n莊家 DraftKings：ml [1.1333333333333333, 9.0, 17.0]；sp [-2.5, 2.25, 1.5714285714285714]；tot [3.5, 2.3, 1.5714285714285714]\n莊家 Bet365：ml [1.14, 6.5, 17.0]；tot [2.5, 1.5, 2.5]；sp [-2.0, 1.85, 2.0]\n莊家 Bet&Win：ml [1.14, 8.25, 17.0]\n莊家 BetVictor：ml [1.13, 7.0, 15.0]\n莊家 Betfred：ml [1.14, 7.0, 13.0]\n莊家 Paddy Power：ml [1.1, 9.5, 16.0]\n莊家 Sky Bet：ml [1.11, 8.5, 13.0]\n莊家 Betfair 交易所：ml [1.15, 11.0, 20.0]；tot [2.5, 1.5, 2.74]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Ogden: Time catches up with everyone, even Cristiano Ronaldo\nESPN 新聞標題：Source: Sporting agree buyout with Lyon for Fonseca to replace Borges\nESPN 新聞標題：Weekend predictions: Madrid derby heats up LaLiga, Brighton to stun Arsenal?\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵同停賽**\n* [2026-12-13｜Bolavip] 波圖：Vasco Sousa、Chris Smalling 因傷缺陣；艾斯杜尼：未有球員傷停。\n\n**預計首發**\n* [2026-12-13｜Bolavip] 波圖（4-1-2-3）：Diogo Costa；Martim Fernandes、Jakub Kiwior、Jan Bednarek、Zaidu Sanusi；Victor Mow Froholdt、Pablo Rosario、Gabriel Veiga；William Gomes、Samu Omorodion、Pepê。\n* [2026-12-13｜Bolavip] 艾斯杜尼（4-2-3-1）：Léo Linck；Luan Patrick、Stefan Leković、Bernardo Schappo、Lucas Mincarelli；Kevin Höög Jansson、Lovro Zvonarek；Joan Jordán、Alisson Souza、Leandro Antonetti；Ianis Stoica。\n\n**換教練或輪換**\n* 搵唔到\n\n**最近 5 場成績同狀態**\n* [2026-12-13｜Soccerway] 波圖聯賽 13 戰不敗排榜首，近 5 場聯賽獲 4 勝 1 和（上場 2:2 和聖達卡拉）。\n* [2026-12-13｜FC Porto vs Estrela Amadora Preview] 艾斯杜尼上輪聯賽以 1:0 擊敗基維辛迪，終止 7 場不勝。\n\n**其他重要新聞**\n* [2026-12-10｜Flashscore] 波圖日前喺歐聯作客以 2:1 反勝利物浦。\n* [2026-12-08｜Flashscore] 波圖宣佈與丹麥國腳中場 Victor Froholdt 續約。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」16 次，中 5 次（31%），每注平均回報 -15%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 36 場嘅勝負機會率比市場差（平均 log loss 差 +0.005，負數代表好過市場）。你否決過 1 注精選，其中 0 注其實贏咗，如果照買 -1.0 注（負數代表你嘅否決幫到手）。",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-14（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：葡超　主隊 Porto 對 客隊 Estrela，開賽 UTC 2026-12-13T20:30:00Z\n本地模型預期入球：主 2.99　客 0.7\n- 勝負 主勝 ：賠率 1.133，莊家隱含 83.9%，融合模型 85.4%\n- 勝負 和 ：賠率 9.0，莊家隱含 10.6%，融合模型 10.2%\n- 勝負 客勝 ：賠率 17.0，莊家隱含 5.6%，融合模型 4.4%\n- 大小 大 2.5：賠率 1.5，莊家隱含 62.5%，融合模型 63.3%\n- 大小 小 2.5：賠率 2.5，莊家隱含 37.5%，融合模型 36.7%\n- 讓球 主 -2.5：賠率 2.25，莊家隱含 41.1%，融合模型 39.3%\n- 讓球 客 2.5：賠率 1.571，莊家隱含 58.9%，融合模型 60.7%\n本系統過往實盤（模型推介）：大小 實盤 64 注、回報 +0.2%；勝負 實盤 38 注、回報 -9.1%；讓球 實盤 23 注、回報 -24.3%\n過往賽後檢討教訓（請參考，避免重犯）：下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。\n莊家 DraftKings：ml [1.1333333333333333, 9.0, 17.0]；sp [-2.5, 2.25, 1.5714285714285714]；tot [3.5, 2.3, 1.5714285714285714]\n莊家 Bet365：ml [1.14, 6.5, 17.0]；tot [2.5, 1.5, 2.5]；sp [-2.0, 1.85, 2.0]\n莊家 Bet&Win：ml [1.14, 8.25, 17.0]\n莊家 BetVictor：ml [1.13, 7.0, 15.0]\n莊家 Betfred：ml [1.14, 7.0, 13.0]\n莊家 Paddy Power：ml [1.1, 9.5, 16.0]\n莊家 Sky Bet：ml [1.11, 8.5, 13.0]\n莊家 Betfair 交易所：ml [1.15, 11.0, 20.0]；tot [2.5, 1.5, 2.74]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Ogden: Time catches up with everyone, even Cristiano Ronaldo\nESPN 新聞標題：Source: Sporting agree buyout with Lyon for Fonseca to replace Borges\nESPN 新聞標題：Weekend predictions: Madrid derby heats up LaLiga, Brighton to stun Arsenal?\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵同停賽**\n* [2026-12-13｜Bolavip] 波圖：Vasco Sousa、Chris Smalling 因傷缺陣；艾斯杜尼：未有球員傷停。\n\n**預計首發**\n* [2026-12-13｜Bolavip] 波圖（4-1-2-3）：Diogo Costa；Martim Fernandes、Jakub Kiwior、Jan Bednarek、Zaidu Sanusi；Victor Mow Froholdt、Pablo Rosario、Gabriel Veiga；William Gomes、Samu Omorodion、Pepê。\n* [2026-12-13｜Bolavip] 艾斯杜尼（4-2-3-1）：Léo Linck；Luan Patrick、Stefan Leković、Bernardo Schappo、Lucas Mincarelli；Kevin Höög Jansson、Lovro Zvonarek；Joan Jordán、Alisson Souza、Leandro Antonetti；Ianis Stoica。\n\n**換教練或輪換**\n* 搵唔到\n\n**最近 5 場成績同狀態**\n* [2026-12-13｜Soccerway] 波圖聯賽 13 戰不敗排榜首，近 5 場聯賽獲 4 勝 1 和（上場 2:2 和聖達卡拉）。\n* [2026-12-13｜FC Porto vs Estrela Amadora Preview] 艾斯杜尼上輪聯賽以 1:0 擊敗基維辛迪，終止 7 場不勝。\n\n**其他重要新聞**\n* [2026-12-10｜Flashscore] 波圖日前喺歐聯作客以 2:1 反勝利物浦。\n* [2026-12-08｜Flashscore] 波圖宣佈與丹麥國腳中場 Victor Froholdt 續約。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」16 次，中 5 次（31%），每注平均回報 -15%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 36 場嘅勝負機會率比市場差（平均 log loss 差 +0.005，負數代表好過市場）。你否決過 1 注精選，其中 0 注其實贏咗，如果照買 -1.0 注（負數代表你嘅否決幫到手）。"
  }
 }
