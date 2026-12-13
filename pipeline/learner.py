@@ -53,6 +53,16 @@ def key(p): return '|'.join(str(p.get(k) or '') for k in ('sp', 'm', 's', 'lg', 
 
 # ---------- AI 比重（勝負盤：模型 vs 模型＋AI 平均，按實盤 log loss 揀比重） ----------
 AI_RESET = '2026-12-13'
+def _aw():
+    """每個 AI 嘅權重：夠 40 場先按成績調；差過市場（log loss 高過市場）愈多，權重愈低，高過市場 0.05 就係 0"""
+    try: R = json.load(open('ai_status.json', encoding='utf-8')).get('rows') or []
+    except Exception: R = []
+    W = {}
+    for r in R:
+        if r.get('st') == 'off': W[r['name']] = 0.; continue
+        if (r.get('n') or 0) >= 40 and r.get('g') is not None: W[r['name']] = max(0., min(1., 1 - r['g'] / .05))
+    return W
+AW = _aw()
 def ai_weight():
     rows = []
     for k, x in T['matches'].items():
@@ -63,8 +73,12 @@ def ai_weight():
         w = {z['s']: z for z in x['mkts'] if z['m'] == '勝負'}
         if not all(s in w for s in keys): continue
         ps = [w[s]['ps'] or 0 for s in keys]; t = sum(ps) or 1; ps = [v / t for v in ps]
-        P = [v.get('ml' if nba else 'p3') for v in [a] + list((a.get('arena') or {}).values())]
-        P = [p for p in P if p and len(p) == len(keys)]
+        P = []; seen = set()
+        for nm, v in [('Gemini', a)] + list((a.get('arena') or {}).items()):
+            p = v.get('ml' if nba else 'p3')
+            if v.get('nd') or not p or len(p) != len(keys) or json.dumps(p) in seen: continue  # 概率完全一樣嘅只計一次；資料不足唔計
+            seen.add(json.dumps(p)); wt = AW.get(nm, 1.); P += [(p, wt)] if wt > 0 else []
+        if P: tw = sum(w for _, w in P); P = [[sum(p[j] * w for p, w in P) / tw for j in range(len(keys))]]
         if not P: continue
         ap = [sum(p[j] for p in P) / len(P) for j in range(len(keys))]
         i = (0 if r[0] > r[1] else 1) if nba else (0 if r[0] > r[1] else 1 if r[0] == r[1] else 2)

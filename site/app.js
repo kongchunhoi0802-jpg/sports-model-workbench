@@ -983,10 +983,12 @@ function pkBuild(){
     const avoid=c.filter(r=>r!==main&&r!==alt).sort((a,b)=>a.ev-b.ev)[0];
     out.push({m,main,alt,avoid,conf:pkConf(main)});});});
   out.sort((a,b)=>b.main.ev-a.main.ev);const L=PK.n?out.slice(0,PK.n):out;
+  // AI 否決咗嘅注：唔分配注碼、唔入「今日建議落注」（紙上照記錄，用嚟測試否決準唔準）
+  L.forEach(x=>{const X=aiVeto(x.m,x.main);x.veto=!!(X&&X.on);});
   // 資金分配
   const W={'中高':1.3,'中等':1,'偏低':0,'低':0};
-  if(PK.mode==='kelly'){L.forEach(x=>{x.stake=Math.floor(PK.bank*Math.min(0.08,pkKelly(x.main)/4)/10)*10;});}
-  else{const tw=L.reduce((a,x)=>a+W[x.conf],0);L.forEach(x=>{x.stake=tw?Math.floor(PK.bank*Math.min(0.25,W[x.conf]/tw)/10)*10:0;});}
+  if(PK.mode==='kelly'){L.forEach(x=>{x.stake=x.veto?0:Math.floor(PK.bank*Math.min(0.08,pkKelly(x.main)/4)/10)*10;});}
+  else{const tw=L.reduce((a,x)=>a+(x.veto?0:W[x.conf]),0);L.forEach(x=>{x.stake=tw&&!x.veto?Math.floor(PK.bank*Math.min(0.25,W[x.conf]/tw)/10)*10:0;});}
   return L;}
 function pkLab(m,r){return recLabel(m,r);}
 function pkSafe(){if(!DATA||!DATA.markets)return [];const now=Date.now(),end=now+PK.win*3600e3,out=[];
@@ -1036,7 +1038,7 @@ const pkCC=c=>c==='中高'?'c-hi':c==='中等'?'c-mid':'c-lo';
 function pkTime(m){const d=hk(m.utc);return `${hkDay(d)} ${hkTime(d)}`;}
 const AIS={f:'lean'};
 // 合埋 Gemini 同擂台所有 AI 嘅傾向，搵最多 AI 揀嘅一項
-function aiCons(m){const a=m.ai;if(!a)return null;const E=[a,...Object.values(a.arena||{})];const C={};
+function aiCons(m){const a=m.ai;if(!a)return null;const E=aiDedup([['Gemini',a],...Object.entries(a.arena||{})]).E.map(x=>x[1]);const C={};
   E.forEach(v=>{const seen=new Set();(v.lean||[]).forEach(l=>{const k=l.m+'|'+l.s;if(seen.has(k))return;seen.add(k);(C[k]=C[k]||{m:l.m,s:l.s,n:0}).n++;});});
   const T=Object.values(C).sort((x,y)=>y.n-x.n);if(!T.length)return {n:0,t:E.length};return Object.assign({t:E.length},T[0]);}
 function aiConsTxt(m){const c=aiCons(m);if(!c||!c.n)return '';const r=aiRow(m,c)||{m:c.m,s:c.s,line:m.ai.ou&&m.ai.ou.line};return `${c.m} ${recLabel(m,r)}（${c.n}/${c.t} 個 AI）`;}
@@ -1193,7 +1195,7 @@ function renderSum(){const el=$('#sum-body');if(!el||!DATA)return;const T=DATA.t
   const ar=A.rows||[],aoff=ar.filter(x=>x.st==='off'),awarn=ar.filter(x=>x.warn&&x.st!=='off'),an=Math.max(0,...ar.filter(x=>!x.core).map(x=>x.n||0));
   const I=[
    {q:'照「只揀呢幾注」落注，長遠賺唔賺？',a:sn?`${sn} 注，中 ${sw} 注，${sp>=0?'賺':'蝕'} ${Math.abs(sp).toFixed(1)} 注本金`:'未有',n:sn,need:100,done:sn>=100,res:sn>=100?(sp>0?'賺：繼續照呢套揀':'蝕：要改揀法'):'',todo:'照住落，每注同金額',where:'今日精選最頂'},
-   {q:'AI 否決（叫你唔好買）準唔準？',a:`被否決 ${r(P.veto)}；冇否決 ${r(P.pass)}`,n:(P.veto||{}).n||0,need:30,done:((P.veto||{}).n||0)>=30,res:((P.veto||{}).n||0)>=30?(((P.veto||{}).roi??0)<((P.pass||{}).roi??0)-.05?'準：AI 否決嘅注真係差啲，聽佢':'唔準：唔使理 AI 否決'):'',todo:'AI 否決咗就唔好買（系統已經自動剔走）',where:'精選卡「AI 檢查」'},
+   {q:'AI 否決（叫你唔好買）準唔準？',a:`被否決 ${r(P.veto)}；冇否決 ${r(P.pass)}`,n:(P.veto||{}).n||0,need:50,done:((P.veto||{}).n||0)>=50,res:((P.veto||{}).n||0)>=50?(((P.veto||{}).roi??0)<((P.pass||{}).roi??0)-.05?'準：AI 否決嘅注真係差啲，聽佢':'唔準：唔使理 AI 否決'):'',todo:'AI 否決咗就唔好買（系統已經自動剔走）',where:'精選卡「AI 檢查」'},
    {q:'邊個 AI 有用？',a:aoff.length?`已停用：${aoff.map(x=>x.name).join('、')}`:awarn.length?`表現差（觀察中）：${awarn.map(x=>x.name).join('、')}`:'全部使用中',n:an,need:(A.rule||{}).N_MIN||40,done:aoff.length>0,res:aoff.length?`已自動停用 ${aoff.length} 個`:'',todo:'唔使做嘢，系統自動停用差嘅 AI',where:'更多 › AI 分析 › AI 成績表'},
    {q:'主力冇上嘅資料值唔值得俾錢買？',a:`缺主力 ${r(U.mine)}；冇乜缺 ${r(U.ok)}`,n:(U.mine||{}).n||0,need:30,done:U.decision&&U.decision!=='wait',res:U.decision==='useful'?'值得：考慮俾 US$19／月':U.decision==='not_useful'?'唔值得：唔使俾錢':'',todo:'唔使做嘢，等結論',where:'今日精選最底「首發測試」'},
    {q:'模型邊類盤口真係有優勢？',a:vd.length?vd.map(([k,v])=>`${k.replace('football|','足球 ').replace('nba|','NBA ')}：${v.st}`).join('；'):vb?`最多注係 ${vb[0].replace('football|','足球 ').replace('nba|','NBA ')}：${r(vb[1])}`:'未有',n:vb?vb[1].n:0,need:100,done:vd.length>0,res:vd.length?'有結果，睇模型數據':'',todo:'唔使做嘢',where:'更多 › 模型數據'},
@@ -1209,11 +1211,12 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];_PKD=[
   const short=shortHTML(L);
   const verdict=buy.length?`<div class="pk-verdict go"><h2>今日建議落注 ${buy.length} 注</h2>${buy.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${x.m.sport==='nba'?'NBA':esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>賠率 ${x.main.o.toFixed(2)} 或以上${x.main.bk?'（'+esc(x.main.bk)+'）':''}</span></div></div>`).join('')}<p>其餘場次期望值唔係正數，或者優勢太細，唔建議落。開賽前賠率如果跌咗，期望值可能變負，就唔好落。</p></div>`
     :`<div class="pk-verdict no"><h2>今日冇值得落嘅注，建議唔落</h2><p>未來 ${PK.win} 小時入面，勝率 50% 或以上嘅選項，賠率全部都唔夠高（期望值唔係正數）。可以將「時間」改做 48 或 72 小時再睇。</p></div>`;
-  el.innerHTML=short+verdict+`<p class="small mut">排名方法：只計模型勝率 50% 以上、期望值正數嘅選項，按期望值由高到低排。AI 票數只作參考，唔影響排名。賠率用各莊家之中最高嗰間（有寫莊家名），所以可能同詳情頁嘅主賠率唔同。以下賠率係 ${DATA.generated_at?hkTime(hk(DATA.generated_at)):'—'} 嘅快照（香港時間）。</p><div class="pk-grid">${L.map((x,i)=>{const {m,main:r,alt,avoid}=x;return `<article class="pk" data-i="${i}" tabindex="0" role="button">
+  const vt=L.filter(x=>x.veto),vth=vt.length?`<p class="small neg">另有 ${vt.length} 注被 AI 否決，已經唔分配注碼：${vt.map(x=>esc(zh(x.m.home))+' '+esc(pkLab(x.m,x.main))).join('、')}。系統照樣紙上記錄結果，用嚟測試否決準唔準。</p>`:'';
+  el.innerHTML=short+verdict+vth+`<p class="small mut">排名方法：只計模型勝率 50% 以上、期望值正數嘅選項，按期望值由高到低排。AI 票數只作參考，唔影響排名。賠率用各莊家之中最高嗰間（有寫莊家名），所以可能同詳情頁嘅主賠率唔同。以下賠率係 ${DATA.generated_at?hkTime(hk(DATA.generated_at)):'—'} 嘅快照（香港時間）。</p><div class="pk-grid">${L.map((x,i)=>{const {m,main:r,alt,avoid}=x;return `<article class="pk" data-i="${i}" tabindex="0" role="button">
     <header><span class="pk-n">#${i+1}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>
     <div class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</div>
     <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span>${isDog(r)?'<span class="tg d">冷門值博</span>':''}</div>
-    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率 / 勝率</small><b class="mono">${r.o.toFixed(2)}</b><small class="amber">${fmtP(r.ps)}</small></div></div>${fairHTML(m,r)}${luHTML(m,r)}
+    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.veto?'neg':x.stake?'pos':'mut'}">${x.veto?'AI 否決，唔好買':x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率 / 勝率</small><b class="mono">${r.o.toFixed(2)}</b><small class="amber">${fmtP(r.ps)}</small></div></div>${fairHTML(m,r)}${luHTML(m,r)}
     <p class="pk-why">${esc(pkWhy1(x))}</p>
     ${aiShort(m,r)}
     <div class="pk-more">撳入睇詳情、AI 意見同記錄 ›</div>
@@ -1226,7 +1229,7 @@ function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
   box.innerHTML=`<div class="pkm"><button type="button" class="pkm-x" aria-label="關閉">×</button>
    ${i==null?'':`<div class="pk-n">第 ${i+1} 場</div>`}<h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
    <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span></div>
-   <div class="pk-main big"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b></div></div>
+   <div class="pk-main big"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.veto?'neg':x.stake?'pos':'mut'}">${x.veto?'AI 否決，唔好買':x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b></div></div>
    <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>${moveHTML(r,1)}${aiVoteHTML(m,r)}${m.ai?aiBlock(m):''}
    <div class="pkm-box"><h4>重點數據</h4><ul>${pkPoints(x).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
    ${alt?`<div class="pkm-box"><h4 class="b">次選　${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</h4><p class="small mut">融合勝率 ${fmtP(alt.ps)}，期望值 ${(alt.ev>0?'+':'')+(alt.ev*100).toFixed(1)}%。</p></div>`:''}
