@@ -16878,7 +16878,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-13T13:30:00Z|Willem II|Den Haag": {
   "sp": "football",
@@ -16990,5 +16990,506 @@
   "ev": [],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-13T14:00:00Z|Lincoln|Norwich": {
+  "sp": "football",
+  "utc": "2026-12-13T14:00:00Z",
+  "lg": "英冠",
+  "home": "Lincoln",
+  "away": "Norwich",
+  "res": [
+   2,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.2,
+    "ps": 0.2726,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.5,
+    "ps": 0.2581,
+    "pnl": 2.5,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.25,
+    "ps": 0.4693,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 3，雙方表現接近，細節決定勝負。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.909,
+    "ps": 0.5314,
+    "pnl": 0.909,
+    "rec": 1,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 8 次，但入咗 4 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.4686,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 8 次，入咗 4 球，屬於正常波動。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.645,
+    "ps": 0.5727,
+    "pnl": 0.645,
+    "rec": 1,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 5，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.15,
+    "ps": 0.4273,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 3，雙方表現接近，細節決定勝負。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "11",
+    "shotsOnTarget": "3",
+    "wonCorners": "3",
+    "possessionPct": "37.3",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "13",
+    "shotsOnTarget": "5",
+    "wonCorners": "2",
+    "possessionPct": "62.7",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "5'",
+    "Goal - Header",
+    "Goal! Lincoln City 0, Norwich City 1. Mathias Kvistgaarden (Norwich City) header from very close range to the "
+   ],
+   [
+    "10'",
+    "Goal",
+    "Goal! Lincoln City 1, Norwich City 1. Freddie Draper (Lincoln City) right footed shot from outside the box to "
+   ],
+   [
+    "37'",
+    "Goal",
+    "Goal! Lincoln City 2, Norwich City 1. Reeco Hackett (Lincoln City) left footed shot from very close range to t"
+   ],
+   [
+    "64'",
+    "Goal",
+    "Goal! Lincoln City 2, Norwich City 2. Anthony Musaba (Norwich City) left footed shot from the centre of the bo"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
+ },
+ "football|2026-12-13T14:00:00Z|Cremonese|Carrarese": {
+  "sp": "football",
+  "utc": "2026-12-13T14:00:00Z",
+  "lg": "意乙",
+  "home": "Cremonese",
+  "away": "Carrarese",
+  "res": [
+   1,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.25,
+    "ps": 0.4345,
+    "pnl": 1.25,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.15,
+    "ps": 0.3121,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4。打和本身就難估。模型估呢注有 31% 會中，即係本身都有 69% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.45,
+    "ps": 0.2534,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.4807,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 7 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.5193,
+    "pnl": 0.769,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 1 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.15,
+    "ps": 0.4144,
+    "pnl": 1.15,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.625,
+    "ps": 0.5856,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。模型估呢注有 59% 會中，即係本身都有 41% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "9",
+    "shotsOnTarget": "3",
+    "wonCorners": "2",
+    "possessionPct": "43.8",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "16",
+    "shotsOnTarget": "4",
+    "wonCorners": "2",
+    "possessionPct": "56.2",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "24'",
+    "Goal",
+    "Federico Bonazzoli (Cremonese) Goal at 24'"
+   ],
+   [
+    "63'",
+    "Penalty - Scored",
+    "Fabio Abiuso (Carrarese) Penalty - Scored at 63'"
+   ],
+   [
+    "65'",
+    "Goal",
+    "Gabriele Parlanti (Carrarese) Goal at 65'"
+   ],
+   [
+    "90'",
+    "Penalty - Scored",
+    "Federico Bonazzoli (Cremonese) Penalty - Scored at 90'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-13T14:00:00Z|Sudtirol|Verona": {
+  "sp": "football",
+  "utc": "2026-12-13T14:00:00Z",
+  "lg": "意乙",
+  "home": "Sudtirol",
+  "away": "Verona",
+  "res": [
+   1,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.8,
+    "ps": 0.2206,
+    "pnl": 2.8,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 4，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.3,
+    "ps": 0.2754,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 4。打和本身就難估。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.05,
+    "ps": 0.504,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 4 比 5，雙方表現接近，細節決定勝負。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.4928,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共射門 33 次、射正 9 次，兩個門將救咗 8 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 49% 會中，即係本身都有 51% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.5072,
+    "pnl": 0.769,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 9 次，但入咗 1 球。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.741,
+    "ps": 0.5164,
+    "pnl": 0.741,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 4，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.0,
+    "ps": 0.4836,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 5，雙方表現接近，細節決定勝負。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "16",
+    "shotsOnTarget": "5",
+    "wonCorners": "3",
+    "possessionPct": "50.3",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "17",
+    "shotsOnTarget": "4",
+    "wonCorners": "5",
+    "possessionPct": "49.7",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "9'",
+    "Goal",
+    "Lorenzo Anghelè (Sudtirol) Goal at 9'"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
+ },
+ "football|2026-12-13T14:00:00Z|Virtus Entella|Arezzo": {
+  "sp": "football",
+  "utc": "2026-12-13T14:00:00Z",
+  "lg": "意乙",
+  "home": "Virtus Entella",
+  "away": "Arezzo",
+  "res": [
+   1,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.87,
+    "ps": 0.4934,
+    "pnl": 0.8700000000000001,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 8，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.3,
+    "ps": 0.2925,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 8。打和本身就難估。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 4.7,
+    "ps": 0.2141,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 8 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 21% 會中，即係本身都有 79% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.3,
+    "ps": 0.4325,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共射門 29 次、射正 11 次，兩個門將救咗 10 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.588,
+    "ps": 0.5675,
+    "pnl": 0.588,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 11 次，但入咗 1 球。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.8,
+    "ps": 0.5133,
+    "pnl": 0.8,
+    "rec": 1,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 8，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.909,
+    "ps": 0.4867,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 8 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 49% 會中，即係本身都有 51% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "12",
+    "shotsOnTarget": "3",
+    "wonCorners": "4",
+    "possessionPct": "49.1",
+    "saves": "7",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "17",
+    "shotsOnTarget": "8",
+    "wonCorners": "5",
+    "possessionPct": "50.9",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "80'",
+    "Goal",
+    "Mattia Sala (Arezzo) Goal at 80'"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
  }
 }
