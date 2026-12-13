@@ -27010,24 +27010,24 @@
   "arena_asof": "2026-12-13 03:50 HKT"
  },
  "football|2026-12-13T12:30:00Z|Anderlecht|Charleroi": {
-  "summary": "安德列治週中剛踢完歐霸盃並遭遇慘敗，前鋒本泰耶卜手術缺陣且有輪換壓力；沙勒羅瓦近4場不敗狀態平穩，但翼鋒貝尼爾上陣成疑。雖然歐洲主流莊家普遍壓低主勝至1.73-1.80，但考慮到主隊雙線作戰疲勞，各項盤口值博率未算突出。",
-  "risk": "安德列治週中歐霸盃慘敗後士氣受挫並需輪換，若正選陣容大幅調整可能導致主場攻防失序。",
+  "summary": "安德列治雖然主場出擊，但週中經歷歐霸盃主場 1:4 大敗予賀芬咸，體能消耗及士氣受挫；客隊查內爾目前比甲排第 3 位，各項賽事 4 場不敗且近兩次交手全勝。主流莊家主勝多壓在 1.73 至 1.81，唯 DraftKings 開出 2.0 高水，反映市場對安德列治雙線作戰的體能存有疑慮。",
+  "risk": "安德列治週中歐戰大敗後若進行部分輪換，板凳深度可能難以壓制狀態穩定的查內爾反擊。",
   "src": [
    {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHaby1CX9YLGdKNEjBhJarNjAO-D2lWUfni-L42qbWzB-0v0Fw52S_yaBwkr1xxg6R2nhF9-GXASJ0EDrZaiv2GPYMJX7bgMKEK0d0RUCCnGPQr4NNE-e7BosBDBHlqh7oSSy7Jr2kg6cVRzmolKOjWTp-cKQjnG6uksOonjF6paxTVhE4R1enV3WR1Kckry8jp86lb0BCpBGxLbb7Pbdrl-clgct7BbweYZLzluqh-XgJ6XaJ7zCL"
-   },
-   {
     "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHyMRoFcMnJo1_cvTVIJ8nOJfzGMSG6ym8jj20orX7wqgPWfJj6wWRfnSEpaiQa65ohl4XMFtMzy-ItO30CZZ5oM9vUY3jK1dXpl8Omppx5LczH8tCrZFDkKrrEVBCkjvCnog3IeuPZs1HPekxBrjGUMNpz4ES9MBfpUK_0fTcOE4ZwguSC0c="
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ3WlfM4yYvbLDjzkPu5ZC1GweD_uWS0MYdFdp5hXXh8cpLAP2dYPiaJsiK0Zfmr0XHbbS0T-3FswMYrwyqaaS_n1VihShivnfVnx4fJhWnqpKbtVUvUDUz_6SJyHCKOzc75yecLabs4QxQU_AqhVpNiLj9ceaqhiUdPV3X3KIqqUnTUt4eIs="
    },
    {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVfoC7ITq1zT8VWqz6Qz-1ulSXt0hmO2jbMvmLop8dBpI8syzQVx7THbQ-GPpZwPQbW26gaITuGO9i0ywVJ18c6uxNvl0GGavFRns56n8otpu0lrgi84WzTDP4dj1rs9uZvkM_1iDaV_NNWtuwEtJ9zrKyBu0PqPXJU60k6XYeYi6MuiFxY3-HxoSnUKg6O9Bf8pFd94ptb0Kjgz840td5WFF_100Pum6lxg=="
+    "t": "xscores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDxDy7x_WMytqnDcPk2gNWy4PB5gBEf5OBM8Y_BlwHPCyUNEn-XwfUXT-J9W87xA3KUmyGGBzRPvmoY0V2HhHzVJ6VEKCUfoYNeG339sL2ELkdHKvz-avm7Cl0QY5aKcMdendddAug1ZMQ174ozyEX1ko_Asl3eJyCUnlzjgC44PphGsMnc3LZJMdbJY8qgFm-ljusgg=="
    },
    {
-    "t": "aitipster.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3SR3ihDAZnQv855hJkLGNR9pBgdWwoJWcJDbLV2Ojpolj__PYwEFzKRswOGA0PbuY1aScY7np2AM2vtJ9AUxe2eFReoAIoqzdoL7JtdLPudJLuN1GuIXM0h1xfN1y2XTFhxwpfrTAiYHS-pQ5mL8dIfPLE1xkbnbd3-SOrhpssBHviUQ8O1eeZ9COwwqhfVJJhxTp9HM6USrK4M56jMxxWHOQYsNHQvkfL_U107DT"
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSY_7jFhCc94m8Fbrc346Ii7-VdccO71lJYm8sJhYeO-vBH1gEyoOJKCEWs4vIAkF6KU0pm9bPCnspwdrw6VQ9eFKBe9f3IQeNsv18P0xO5SSuqNVWNr528Z4lRVvwSp788jnAaXV37kuMXU5wtu8zCI94LtKehiYDNeKZf7EA0JonypB4Om44TGRIRnZ_ZBP3wiqGixbMwH2Lntnw7XRyGCsnqDg="
+   },
+   {
+    "t": "sportskeeda.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgNay8oKJkEqbVfg-OvZbmmmkWBOMds1KrlIgh16IQX4aufsNGHJQfYIp9Bwi3l30ndPk6MRI0SdLdMnfcXKaxsHLB_Afrx40Xn38-iCjpKurvB4IZbOnKh9oyqHWfwhPFMZCYAoO3FJ-8e2y-qO96PqoS3DpzCkqOfMQmilibj1y-BpLR_L3gP1ouy-9iD6-qbYmeNVzrR8RoiNkS"
    }
   ],
   "p3": [
@@ -27038,13 +27038,14 @@
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-13 19:15 HKT",
+  "asof": "2026-12-13 19:30 HKT",
   "lu": false,
+  "pv": "cd1b16",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
-   "view": "不值博",
-   "why": "沙勒羅瓦雖然近4場不敗，但進攻主力貝尼爾足傷成疑，加上客場攻堅能力有限，面對整體實力較高的安德列治難有足夠取勝把握。",
+   "view": "不確定",
+   "why": "查內爾近兩次對戰皆勝且聯賽排名較高，但上輪聯賽僅能 0:0 悶和弱旅，客場取勝把握度未見十足突顯。",
    "m": "勝負",
    "o": 3.65,
    "ev": -0.2291,
@@ -27052,36 +27053,31 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.53
+   "over": 0.54
   },
   "flags": [
    {
-    "fact": "安德列治剛於週中歐霸盃慘敗，賽程緊密且預計會進行正選輪換，體能處於劣勢。",
+    "fact": "安德列治剛於週中歐霸盃主場 1:4 慘負賀芬咸，經歷雙線作戰且休息時間不足三日",
     "side": "主",
     "impact": "中",
-    "src": "Google 搜尋賽前最新消息"
-   },
-   {
-    "fact": "安德列治前鋒本泰耶卜（Toufik Bentayeb）剛完成手術缺陣，卡馬拉及盧卡斯希伊亦告傷缺。",
-    "side": "主",
-    "impact": "小",
-    "src": "Google 搜尋賽前最新消息"
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "賽前最新消息"
    }
   ],
   "veto": [],
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 04:38 HKT",
+   "asof": "2026-12-13 19:15 HKT",
    "lean": [],
    "p3": [
-    0.49,
+    0.51,
     0.26,
-    0.25
+    0.23
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.58
+    "over": 0.53
    }
   },
   "first": {
@@ -27275,41 +27271,42 @@
   "arena_asof": "2026-12-13 04:38 HKT"
  },
  "football|2026-12-13T12:30:00Z|Greuther Furth|Wolfsburg": {
-  "summary": "禾夫斯堡位列聯賽第 5，但正經歷嚴重傷兵潮，特別是鋒線主力鹽貝健人及 Robert Glatzel 同時傷缺導致缺乏正前鋒，上輪更以 0:3 慘敗馬德堡。主隊菲爾特身處降班邊緣且近況低迷，亦有 Siebatcheu 等主力缺陣。雖然禾夫斯堡整體實力較高，但受前線攻力受損影響，客勝賠率未見壓低，市場態度偏向審慎。",
-  "risk": "禾夫斯堡正前鋒全數缺陣兼大幅輪換，攻門轉化率與入球能力存在極大不確定性。",
+  "summary": "菲爾特近4場不勝深陷第16位，防守漏洞明顯且有Marco John等4名球員缺陣；禾夫斯堡排第5，但上輪主場0:3大敗且Svanberg、Glatzel等多名前後場主力因傷倦勤。主流莊家普遍將客勝壓低至1.80-1.90水準，反映禾夫斯堡實力優勢仍獲市場認同。",
+  "risk": "禾夫斯堡傷兵名單較長且剛慘吞3蛋，作客進攻穩定性存在隱憂。",
   "src": [
    {
-    "t": "tipico.de",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjQsLHCtgAi8u7MheZrIQaYZrYTFVPwNM6WBWG6Pn8cFz-dD_wWQQICwMcuovY3-cL8CxLJLQvWwIYh1-pzDu8GJWVdvVFllSpFWLorvWE0BmlUO0jYihRLfs1ZpdAhygVkha5fyCdjzNxgGkInI5DdNbXCPY17BpY0JG1rdHBZAm2tDsWJy9T79nJ59h9c3hpUBZ2jgBQT14I7urFa80WSq3XNEuJVw=="
+    "t": "footballpredictions.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt5rS3_o-fxLgi53bR5MXLblRI8hM1Vxt4aA_58raM4JSyxCTVt_yuph-Z8ukqV5tsASUSvIYOvL_8UmOmV7NZCJFnxgQ9cQqwa6-Xn2oPZsc2x2LWFXz4aX8fFzd4Pen74pM6M4FZzoOv1tYBTyAykS2jJNQP_ysTbq-8p13rf7it2-ZtuCFPeaKTDEM11bJg7O7Yn8uopQMBSjgPb-uFE6MfJbC3H7nmVOo0qqTJGZqusPg="
    },
    {
-    "t": "wettbasis.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDpU34kfCYvmYMdDGB0MXQzb2o6kOWLjqFYpLKYeTOjcYC36_dvfYfx1hUEe2wjsJ_MV1_nDgyjrz9nYAO_7fdW38y1BCYKeYmzNL9FRm9U1ai064W_LQwMYYVQMH_IGNWBrjrmFucxuwPPI6-cpauOoGXmYglnkwDGfy-ryz0toxj5BYYq9fndFOHxaim3VUvvp48skAP"
+    "t": "numbersgame.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2tuvxURbvvwmac1upvPZxoH3bB8vblFnma3FwhKruyFC5ywYy1CEbQdRKJlU_kmgDRQEtafUFehnKl_crNA5xyyMaCXmLc3IvqMl1XY8R_2QMeSk4YuCOVUefElOLLgzVwTcYb4L6oEdSegl_vhY="
    },
    {
-    "t": "tipico.de",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJvX6SWzt0YiXvjY77g3OcaO1-WxUW6Sev5Wbq1bQI9mi6Xw41VkRLBuxCttW7Pu5gy88iX1ZmR4lCwsaEqHwXhBDiRejdcDzP4kfsFNYyYUoKiPRL3VdcqdvhhtOxRERdcBid0PYc71HyKHLsSqcIgBfLEo_XFiXqFTEMqHEMHw_s6zSXM56j-AfqhefKKhJ7LgZOFZB-hWeQ9wIC4sTaszBiPY4i"
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYCLvWiQ_tvmhCzfWhz2EyFbdsafR4XDtgJUeu_hIbY1TJzaNYrGuDVADE_A7Q-HBE7_GdS16DHRYYFzHrg2XLWW1M6CgdLXSd2yWdlNEqNoAjM4PqZE4Kviwf04kp_vIsKa9b6IH4tiyt-AcKRiUicdEbhvgWcoj_2ss-mPAXQvWR2QpTNAVtykyZqfP3vRQW_ZUOGFdMeXUPfke_XuCDl4Ng9R14Nik="
    },
    {
-    "t": "bild.de",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd_ps_CDeRvhFX0lCHMlbl0FGTGQ2Yk1MdS3VBra083ygvZOAPA9BLGws-gBZ_dpBtFAay06RahWRrE_s3OiJ3QIj4gYnGyHHiU0qQCZa56MT7fUL7pw8v16IvF9nN7ar3qSrU_oRQy1BwTS7C3QTy1elHVOjPLetvI6Io50KWZyPJfi2WaSel70BcQbHliQ=="
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKGlLNp2uRDwYWceLUil2EDVFzP9p71NHyVppNqBgHWYXrVAGNCmzBWvaxqRhq5LjxkgHThvTUV1YdjzD-Q8stQgpNhWR5OKY0hNd4fb9oEEOSHwtN332D3NPWip1n4YqO5aNkP6rnAp4-n4Ith2UIn1OO4EieiTRXydOMHObO81TrBTsnrE58PutwXy1yq93cPaZe5jNr02BTEduB290Ucc7T"
    }
   ],
   "p3": [
-   0.29,
+   0.27,
    0.24,
-   0.47
+   0.49
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-13 19:16 HKT",
+  "asof": "2026-12-13 19:30 HKT",
   "lu": false,
+  "pv": "cd1b16",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "主勝",
-   "view": "不確定",
-   "why": "禾夫斯堡雖受前鋒荒困擾，但菲爾特自身近 5 場僅得 1 勝且同樣有前鋒 Siebatcheu 傷缺，攻守質量偏低，冷門勝出把握不足。",
+   "view": "不值博",
+   "why": "菲爾特近況低迷且防守轉化失球率高，即便禾夫斯堡上輪慘敗，主隊亦難有足夠攻門質量全取3分。",
    "m": "勝負",
    "o": 3.15,
    "ev": -0.2159,
@@ -27317,42 +27314,38 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.63
+   "over": 0.64
   },
   "flags": [
    {
-    "fact": "禾夫斯堡兩名前鋒鹽貝健人及 Robert Glatzel 連同中後場多名主力（Rogério、Vranckx、Svanberg 等）受傷缺陣，球隊欠缺正前鋒並被迫大幅輪換",
+    "fact": "禾夫斯堡多名前後場球員缺陣（Rogério、Svanberg、Glatzel、塩貝健人、Benedict因傷缺陣）",
     "side": "客",
-    "impact": "大",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
     "src": "Google 搜尋最新消息"
    },
    {
-    "fact": "菲爾特主力前鋒 Jordan Siebatcheu 因肌肉撕裂缺陣",
+    "fact": "菲爾特防線及中場多員缺陣（Sacha Bansé、Maxim Dal、Jordan、Marco John因傷缺陣）",
     "side": "主",
-    "impact": "中",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
     "src": "Google 搜尋最新消息"
    }
   ],
-  "veto": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "why": "禾夫斯堡正遭遇嚴重前鋒荒，鹽貝健人與 Glatzel 齊缺陣且上仗吞馬德堡三蛋，模型未充分反映客隊進攻轉化能力受重大打擊之事實，故市場對客勝抱持保留態度。"
-   }
-  ],
-  "lp": 1,
+  "veto": [],
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 16:12 HKT",
+   "asof": "2026-12-13 19:16 HKT",
    "lean": [],
    "p3": [
-    0.27,
-    0.25,
-    0.48
+    0.29,
+    0.24,
+    0.47
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.64
+    "over": 0.63
    }
   },
   "first": {
@@ -27694,41 +27687,42 @@
   "arena_asof": "2026-12-13 16:12 HKT"
  },
  "football|2026-12-13T12:30:00Z|Osnabruck|St Pauli": {
-  "summary": "奧斯納貝克近 5 場錄得 1 和 4 負深陷降班區，後防 Robin Fabinski 停賽令本已脆弱的防線雪上加霜。聖保利雖有 Eric Smith 及 Pereira Lage 傷缺且作客兩連敗，但整體實力與陣容深度仍高於主隊，中場 Fujita 停賽復出亦穩定戰力。盤口開出客讓半球，客勝賠率處於 2.0 左右，雙方近況及火力皆欠缺說服力。",
-  "risk": "聖保利作客兩連敗且中前場缺少 Pereira Lage 及 Eric Smith，若客戰進攻持續低迷或面臨失分風險。",
+  "summary": "奧斯納貝克近5場不勝排第17位深陷低迷，本輪更有法賓斯基停賽及華拿傷缺；聖保利雖有艾歷史密夫等數名傷兵但近況勝海登咸稍見回穩。盤口客讓半球且大球水位偏高，市場對雙方進攻轉化能力存疑，各項數值與市場相若無明顯價值偏差。",
+  "risk": "舒爾茨熟悉聖保利戰術體系，主隊若深度防守打反擊可能逼和對手。",
   "src": [
    {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn0h1LpNWgmkbbmKqe1gxwRcSV8W6vaMKzYaVtZjm8aFMtyCTga2LEnFLKR8ahah_InJUwWN7aiYu4OKEmbEx_QHgBZkp7EJiFMF6ZqTuucz0zkjAVSQ8SwloksM8CKNJT_s3pOdZwmnTQA2nngZU4mXSz7o3l4eQzvv1BZlNmQfKA6WClF3ccPsKJQe7V9MwozSnWj7Oinv5QtXp17JXVEBOM"
+    "t": "bulinews.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYzQ3IVHx5WEhM-NYWuP3KwlxACzpWdEl3gz6AZKDHuMFigeBEPU1gyCklURPCFcvuJTUbZSHSNBa53uYXWoiqJ8mY1p3E6E6y3JGKz0FPshL2DQeMH3FcOCi29hpC39fVvXa5Xlx2Q1KA4kRaLkoT-nY="
    },
    {
     "t": "bulinews.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtI8hgoPp3lHR1X8kFOvKtc4EZ9tDUL7uevmTQWPWNFI9Qci4yinpoGnP_NqUjb1cuFwshjvWL899O5qhAAFeU6r93YDzvulklY8kVjHXkiUIArNWnxT4FEGb04wa1T9ovLL4QCnXa3bl1ot5_XyflCkOE"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAVFToFEGr5vj2SFkcWqGzLg6pnhdD2xDcfqKaH3nt2PonCsRKfuRLti0n2cAl6KZxfNOWryGndsjJ-shhPlhYk1mg1X8k9PgnzNvSp02RVSl3_WF2E6SEZopCxV5-0M5oukm53YoHaVrhUSVowG3Jxcme"
    },
    {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbkAYaYAm03SnYRkf3G1CY3iCI-T_dcSx7gV7Cd8na76fO1SCjSp9di0Cz_6Jjeemmu5RcgGJUE61nlhXEaboWT9h92j_uKvC9r8NuHFLOfx_YqoJProC8eYys_4zPpInyTwSVrHUW7Lc5-eb7R8MMmUPC0GrrvhBIex8rV1MlLML33WWi-d33J-V3f4aTHqcL42__tomFKOp3KgubwovmonhGN83B4N-7OCYGazOZ"
+    "t": "bundesliga.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqd7TMwd3sd4rAoEuQhRFdCqUmBlbeMBbazgIKjSB-CavslGZgKot9Z3WfXxw_o2du11OTFVOAhuwJF4NHGXty5qB6M7CWjS44HC70PgMusCCcfEcIova8Ax5yd54C0iildLJysudwq2jZ58O55wCZ4hICTDhM6YnAYVl9DmZku6pTXuGSQaLp6iL0whPTLrmYBaUrUjcry7c-N-S2AQ=="
    },
    {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTs6vKxowh_yTHoRhrBVOuoLN1d4uIhvWrDCkHPDUzdRu1zh9bdgowpMQViub11en_fIUjb8CcrtyBgHLEqwQf11lCjHdVwdUDiLDk-rEiVwN0gY7hTWS-Rq3fVyjdvqLLzI_I-GErTyN1NAHr5Cm928LRYlp4617IyoWk0FA2zx2S4sD8z_sX5os8qHlV5zuKqUotKwhyQN6shYTH-1E_51Yl"
+    "t": "bulinews.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc97M7WTq9Ak0wf01Z7gjghv9-TydTTOhat-M3Nmpsctyu6VhJz2jU-lIqGJxU9BcoMxVl9o_jySPYlUhut9-jhnHED63W10xMEVF0snZM7ZcuoCVqMZauo0s5ciGgXxo2DbBkD1v3SOgWplBd2_ct4Vo="
    }
   ],
   "p3": [
    0.26,
-   0.27,
-   0.47
+   0.265,
+   0.475
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-13 19:16 HKT",
+  "asof": "2026-12-13 19:32 HKT",
   "lu": false,
+  "pv": "cd1b16",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "主勝",
    "view": "不值博",
-   "why": "奧斯納貝克近 5 場 1 和 4 負且有主力後衛 Fabinski 停賽，進攻轉換率偏低，倒戈因素不足以彌補基本戰力差距。",
+   "why": "奧斯納貝克近5場不勝且有法賓斯基停賽，攻守數據疲弱，舒爾茨倒戈舊主難以彌補陣容戰力差距。",
    "m": "勝負",
    "o": 3.65,
    "ev": -0.0497,
@@ -27740,38 +27734,40 @@
   },
   "flags": [
    {
-    "fact": "聖保利主力 Eric Smith、Mathias Pereira Lage 及 Gísli Thórdarson 因傷缺陣",
-    "side": "客",
-    "impact": "中",
-    "src": "Google 搜尋最新消息"
+    "fact": "奧斯納貝克法賓斯基累積黃牌停賽、華拿膝傷缺陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "賽前最新傷兵名單"
    },
    {
-    "fact": "奧斯納貝克 Robin Fabinski 停賽",
-    "side": "主",
-    "impact": "中",
-    "src": "Google 搜尋最新消息"
+    "fact": "聖保利艾歷史密夫、托達臣、拿治因傷缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "賽前最新傷兵名單"
    }
   ],
   "veto": [
    {
     "m": "大小",
     "s": "大",
-    "why": "聖保利進攻端有 Pereira Lage 傷缺，且奧斯納貝克近 5 場僅 1 和 4 負攻力疲弱，雙方預期入球總和僅 2.21 球，市場壓低大分機率合理，模型 56.2% 明顯過度樂觀。"
+    "why": "雙方前中後場均有常規主力傷停（法賓斯基停賽、華拿膝傷；聖保利托達臣等傷缺），進攻創造力與轉化受損，解釋市場為何比模型對大2.5更審慎。"
    }
   ],
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 08:09 HKT",
+   "asof": "2026-12-13 19:16 HKT",
    "lean": [],
    "p3": [
     0.26,
-    0.275,
-    0.465
+    0.27,
+    0.47
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.52
+    "over": 0.51
    }
   },
   "first": {
