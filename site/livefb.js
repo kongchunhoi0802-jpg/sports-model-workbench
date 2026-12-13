@@ -26,7 +26,7 @@ function ouFair(tot,line,over){const parts=Math.round(line*4)%2?[line-.25,line+.
   parts.forEach(h=>{for(const [g,p] of Object.entries(tot)){const d=over?(+g-h):(h-+g);if(d>1e-9)win+=p/parts.length;else if(d<-1e-9)lose+=p/parts.length;}});
   return win>0?{o:1+lose/win,w:win,l:lose}:null;}
 // 你嘅注：即時贏／輸機會（支援主客和、大細、讓球，四分一盤拆半）
-function betNow(st,pk,m){const {a,b}=grid(st.mh,st.ma);const t=String(pk||'').replace(/^勝負\s*/,'').trim();let f=null;
+function betNow(st,pk,m){const {a,b}=grid(st.mh,st.ma);const t=String(pk||'').trim().replace(/([+-]?)\s*(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/g,(_,sg,a,b)=>{const v=(+a+ +b)/2;return (sg==='-'?'-':sg)+v;}).replace(/^勝負\s*/,'').replace(/^大小\s*/,'').trim();let f=null;
   const side=n=>same(n,m.home)?'h':same(n,m.away)?'a':null;
   let r;
   if(/^(主勝|和|客勝)$/.test(t))f=(h,x)=>t==='和'?(h===x?1:-1):(t==='主勝'?(h>x?1:-1):(x>h?1:-1));

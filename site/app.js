@@ -288,7 +288,7 @@ const pnl=b=>{if(b.kind==='parlay'&&b.legsArr&&b.legsArr.length&&b.status!=='待
 const parlayStatus=legs=>{if(legs.some(l=>l.status==='輸'))return '輸';if(legs.some(l=>l.status==='待定'))return '待定';const x=legs.reduce((a,l)=>a*legMult(l),1);return Math.abs(x-1)<1e-9?'走盤':x>1?'贏':'輸半';};
 const WINS=new Set(['贏','贏半']),DONE=new Set(['贏','贏半','輸','輸半','走盤']);
 /* --- 自動結算：用網站已有嘅賽果 --- */
-function parsePick(pick,home,away){const p=String(pick||'').trim();let mk=(/^(勝負|讓球|大小)/.exec(p)||[])[1]||null;const rest=mk?p.slice(2).trim():p;
+function parsePick(pick,home,away){const p=String(pick||'').trim().replace(/([+-]?)\s*(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/g,(_,sg,a,b)=>{const v=(+a+ +b)/2;return (sg==='-'?'-':sg)+v;}).replace(/細/g,'小');let mk=(/^(勝負|讓球|大小)/.exec(p)||[])[1]||null;const rest=mk?p.slice(2).trim():p;
   const num=rest.match(/([+-]?\d+(?:\.\d+)?)\s*$/);const iH=home?rest.indexOf(home):-1,iA=away?rest.indexOf(away):-1;
   const side=()=>iH>=0&&iA<0?'H':iA>=0&&iH<0?'A':iH>=0&&iA>=0?(home.length>=away.length?'H':'A'):null;
   const ou=rest.match(/^(大|小)\s*(\d+(?:\.\d+)?)/);if((mk==='大小'||!mk)&&ou)return {m:'大小',s:ou[1],line:+ou[2]};
