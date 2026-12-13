@@ -5,6 +5,7 @@ V_MIN = 10      # 否決最少要幾多次先評
 BAD_LL = .03    # 平均 log loss 比市場差 0.03 或以上 = 明顯差過市場
 OFF_DAYS = 14   # 停用 14 日之後自動試用返
 GRACE = '2026-12-27'  # 否決功能 12/13 先開始，觀察兩星期先會自動停用
+RESET = '2026-12-13'  # 新版分析（搵錯員＋否決）由呢日開始，之前嘅成績唔計
 CORE = 'Gemini' # 負責上網搵消息嘅主 AI，唔會自動停用
 def _ll(p, i): return -math.log(max(1e-6, p[i]))
 def _hit(v, m, s): return bool(v.get('flags')) and any(z.get('m') == m and z.get('s') == s for z in (v.get('veto') or []))
@@ -13,7 +14,8 @@ def run(T, pkday, OLD, now, path='ai_status.json'):
     today = (now + dt.timedelta(hours=8)).strftime('%Y-%m-%d')
     ents = lambda a: ([(CORE, a)] if a else []) + [(n, v) for n, v in (a.get('arena') or {}).items() if n not in OLD]
     names = sorted({n for x in T['matches'].values() for n, _ in ents(x.get('ai') or {})})
-    st = {n: S['ai'].get(n) or {'st': 'on', 'since': '', 'off': ''} for n in names}
+    st = {n: S['ai'].get(n) or {'st': 'on', 'since': RESET, 'off': ''} for n in names}
+    for n in st: st[n]['since'] = max(st[n].get('since') or '', RESET)
     R = {n: {'n': 0, 'll': 0., 'llm': 0., 'vn': 0, 'vw': 0, 'vp': 0., 'fn': 0, 'pn': 0} for n in names}
     # 1) 概率分：勝負機會率 vs 市場（只計 since 之後嘅場次）
     for k, x in T['matches'].items():
@@ -61,6 +63,6 @@ def run(T, pkday, OLD, now, path='ai_status.json'):
         out.append({'name': n, 'st': s['st'], 'core': n == CORE, 'n': t['n'], 'g': None if g is None else round(g, 4), 'vn': t['vn'], 'vw': t['vw'], 'vp': round(t['vp'], 2),
                     'warn': warn, 'pn': t['pn'], 'fn': t['fn'], 'since': s['since'], 'off': s['off'], 'txt': txt})
     S['ai'] = st; S['log'] = S['log'][:50]; S['day'] = today; S['rows'] = out
-    S['rule'] = {'N_MIN': N_MIN, 'V_MIN': V_MIN, 'BAD_LL': BAD_LL, 'OFF_DAYS': OFF_DAYS, 'GRACE': GRACE}
+    S['rule'] = {'N_MIN': N_MIN, 'V_MIN': V_MIN, 'BAD_LL': BAD_LL, 'OFF_DAYS': OFF_DAYS, 'GRACE': GRACE, 'RESET': RESET}
     json.dump(S, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return {'rows': out, 'log': S['log'][:20], 'rule': S['rule'], 'day': today}
