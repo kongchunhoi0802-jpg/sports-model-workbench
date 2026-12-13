@@ -30008,5 +30008,322 @@
    }
   },
   "arena_asof": "2026-12-13 12:42 HKT"
+ },
+ "football|2026-12-13T14:00:00Z|Virtus Entella|Arezzo": {
+  "summary": "Virtus Entella 近期戰績低迷（近 6 戰 4 敗）並傳出賽前易帥消息，球隊內部仍處磨合期；Arezzo 同樣走勢平平兼有中前場傷兵。盤口開出主讓半球低水，入球大細深開小球（1.59），反映市場對兩隊攻力偏低及意乙謹慎球風的預期，各盤口與模型差距極小，無明顯值博差距。",
+  "risk": "Virtus Entella 賽前突然傳出易帥消息，官方名單與新聞有所出入，球隊臨場戰術執行力存在較大變數。",
+  "src": [
+   {
+    "t": "calciominuto.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrkkQWLqz2cekF1IqMIS4k5_ZE712vh7rpSEbGzUOLWFsb5pYNJMMrclqzW4fogKFIt9NGdXXH_hOS0dScM1pTPnn3c7hJBIMhrz7F-9yQ8qA-mohSfNZQ9q2zJoHs3JbRDfnBUw=="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo-egzA7jMKS-1wBhuxF1OHMD3n_7OBcDJ3hMuxakmPJ6TYzXrtHKcLo2YbrnBj8Ix_LJPVnsH9BhrwjB3kuchrSuz-rZFLquKlU3HpdmWbFXkYDNijjKoznPBi_nVKevwYebXJq0nx33UKNW6u6WK0_BOL2tPgHQA5qYdreNX6Ave-wFxZFJCYS5l-VsE21XXE70p6BW6rN4="
+   },
+   {
+    "t": "sky.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO1prD8GBWl9ZFk8pKEeNvXOvjGHcSBRXQu2T2e2kur9hxO_hx5m7m-iLhVh79paNpIf4mbC1wR5E7KM-WR1ghJSZhvHHLccM-ER62ZSvQaoBbArShnOFwZ7OEP2TKtv7ej4sA-KqLZ2voi7PnJwUVbVKYV8FpKlWJk1pEke4lL42NQm88RgJsIFp4LHCdfPhJl9zXTNI="
+   },
+   {
+    "t": "sky.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJpQ23bZl6jlsB45Kv9eYbxnQVY7rNaK2_kHl2ZjCB0-hInKq4Q5CuLhb0PgMUUOnDxMvT2s_WB_4NTQnUDWvc4plP9IoLKLqK0LBiN1Aiy3MCEPxwYONG0Wt95zNOu631tvQ-AWl-mKiGK7mIUuT3b1faxoh62wzxQiMQ6IdhbS47O2emiKsJbDXikexdyJVNPlJFSuU="
+   }
+  ],
+  "p3": [
+   0.495,
+   0.295,
+   0.21
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-13 21:46 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Arezzo 雖受讓較深，但客場進攻把握力一般且有 Chierico 及 Ferrari 等球員缺陣，創造力有限，難以博取作客全取三分。",
+   "m": "勝負",
+   "o": 4.7,
+   "ev": 0.0065,
+   "ps": 0.2141
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.42
+  },
+  "flags": [
+   {
+    "fact": "Entella 賽前宣佈解雇主教練 Chiappella 並由 Marcolini 接手，但官方名單混亂，臨場調配存疑",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Tuttolostadio.it",
+    "date": "2026-12-12",
+    "ok": true
+   },
+   {
+    "fact": "Arezzo 傷兵名單有 Chierico、Ferrari，Iaccarino 上陣成疑，影響中前場輪換深度",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "WhoScored.com",
+    "date": "2026-12-11",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.49,
+     0.28,
+     0.23
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 1.87
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "Arezzo 近 6 場輸 3 場，亦有傷兵及一名上陣成疑；現有資料沒有顯示市場低估客隊，估計客勝率低於 4.7 賠率所需的 21.3% 僅有輕微幅度，故不視為明確值博。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": 0.0065,
+     "ps": 0.2141
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.38
+    },
+    "summary": "已公布首發與傷停摘要大致一致：Entella 的 Bariti、Colombi 及 Arezzo 的 Chierico、Ferrari 缺陣，Iaccarino 上陣成疑；無人停賽。Entella 近 6 場輸 4 場，Arezzo 輸 3 場，兩隊走勢均弱；Entella 臨場換帥增加不確定性，首發名單仍標示 Chiappella，與換帥消息有衝突。估計主勝 49%、和局 28%、客勝 23%，相對市場去水後主勝約 49%、和局約 28%、客勝約 23%，差距不足 3 個百分點；小 2.5 的估計機率 62%，略高於賠率保本所需約 63%？因此不列入 lean。",
+    "flags": [
+     {
+      "fact": "Entella 賽前宣佈解僱主教練 Chiappella，由 Marcolini 接手，但現場官方名單仍標示 Chiappella。",
+      "side": "主",
+      "impact": "大",
+      "rng": "主隊預期入球 -0.1 至 +0.2 球；不確定性增加",
+      "src": "Tuttolostadio.it",
+      "date": "2026-12-12",
+      "ok": true
+     },
+     {
+      "fact": "已公布首發與傷兵名單對照：Entella 的 Bariti、Colombi 及 Arezzo 的 Chierico、Ferrari 被列傷缺；Iaccarino 上陣成疑。已公布首發未見上述球員。",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "各隊預期入球約 -0.1 至 -0.3 球；個別影響視其原定角色而定",
+      "src": "WhoScored.com",
+      "date": "2026-12-11",
+      "ok": true
+     },
+     {
+      "fact": "雙方皆無人停賽。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "無已知停賽造成的預期入球變化",
+      "src": "Calcio Minuto",
+      "date": "2026-12-12",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.44,
+     0.29,
+     0.27
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 4.7
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 1.909
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "Entella 為降班區球隊，近況差且賽前換帥，市場仍把主勝壓在 1.87 左右，Arezzo 4.7 的賠率相對寬鬆；但缺乏射門與射正數據，只宜小注看待。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": 0.0065,
+     "ps": 0.2141
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.4
+    },
+    "summary": "Entella 排第 18（14 分），近 6 場輸 4 場，賽前剛換帥，Arezzo 排第 15（18 分），兩隊積分只差 4 分，實力差距不大。市場給主隊約 51% 勝率（去水後），我認為偏高，估算約 44%，差距超過 3 個百分點，原因是 Entella 主場優勢被高估，而且換帥後陣容與戰術都有不確定性。首發方面，Entella 的傷兵 Bariti、Colombi 都不在名單，Arezzo 的 Iaccarino 也未上陣，但我無法確認這些人是否主力，所以只作輕微調整。Arezzo 客勝賠率 4.7 隱含約 21%，我估約 27%，略有價值。大小球我估大球約 40%，低於 2.3 賠率所需的 43.5%，小球約 60%，低於 1.588 所需的 63%，兩邊都沒有優勢。",
+    "flags": [
+     {
+      "fact": "Entella 賽前宣佈解雇主教練 Chiappella，由 Marcolini 接手；但現場官方名單仍標示 Chiappella，兩者互相矛盾（conflict）",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 +0.2 球（方向不確定）",
+      "src": "Tuttolostadio.it",
+      "date": "2026-12-12",
+      "ok": true
+     },
+     {
+      "fact": "Entella 傷兵有 Bariti、Colombi，兩人均不在已公佈首發；Arezzo 傷兵有 Chierico、Ferrari，Iaccarino 上陣成疑且不在首發；各人的主力程度未能確認",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "主 -0.1 至 0 球；客 -0.1 至 0 球",
+      "src": "WhoScored.com",
+      "date": "2026-12-11",
+      "ok": true
+     },
+     {
+      "fact": "雙方皆無人停賽；ESPN 與 Sky Sport 所載首發人選一致，未見大輪換",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "0 至 ±0.1 球",
+      "src": "Calcio Minuto／Sky Sport",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.5,
+     0.29,
+     0.21
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "Arezzo 近況略好，但未有射正或機會質量數據支持客勝被低估；粗估 21%，未過 4.70 嘅 21.3% 保本線。和局估 29%，亦未過 3.30 嘅 30.3% 保本線。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": 0.0065,
+     "ps": 0.2141
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.41
+    },
+    "summary": "按你提供嘅資料，Sky Sport 同 ESPN 嘅正選人選一致；Bariti、Colombi、Chierico、Ferrari 同上陣成疑嘅 Iaccarino 都冇列入正選，但冇常規主力名單可比對，未能確認有主力缺陣或大輪換。Entella 近六場輸四場，Arezzo 輸三場兼多四分，令我只畀 Entella 輕微主場優勢：主勝估 50%，比 1.87 同主讓半球 1.80 嘅保本率分別低約 3.5 同 5.6 個百分點。欠缺近期射正同機會質量數據，兩隊近況唔足以推斷入球多寡；大 2.5 粗估 41%，大細兩邊都未過所列賠率嘅保本線。",
+    "flags": [
+     {
+      "fact": "WhoScored.com 於 12 月 11 日列 Entella 嘅 Bariti 同 Colombi 為傷兵；兩人均不在 12 月 13 日正選。所附資料未能確認佢哋係常規主力，亦未能確認 ESPN 傷兵表有冇收錄。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球 -0.2 至 0 球（情境估算，非實測）",
+      "src": "WhoScored.com；Sky Sport",
+      "date": "2026-12-11",
+      "ok": true
+     },
+     {
+      "fact": "WhoScored.com 於 12 月 11 日列 Arezzo 嘅 Chierico 同 Ferrari 為傷兵、Iaccarino 上陣成疑；三人均不在 12 月 13 日正選，但未有後備名單確認 Iaccarino 完全缺陣。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客隊預期入球 -0.2 至 0 球（情境估算，非實測）",
+      "src": "WhoScored.com；Sky Sport",
+      "date": "2026-12-11",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "['Tuttolostadio.it 於 2026-12-12 報道 Entella 解僱 Chiappella、由 Marcolini 接手，但所附現場官方名單仍列 Chiappella；未能確認今場實際由邊個領軍。']",
+    "nd": null,
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.45,
+     0.32,
+     0.23
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "中",
+      "o": 1.909
+     },
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中",
+      "o": 4.7
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "Entella 狀態低迷且排名落後，換帥效應未必能立即轉化為勝仗，客隊 Arezzo 積分領先，客勝 4.7 賠率偏高，具備冷門值博率。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": 0.0065,
+     "ps": 0.2141
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.35
+    },
+    "summary": "Virtus Entella 雖然排名較低（第18位）且近況低迷（近6場輸4場），但剛宣佈由 Marcolini 接手執教，市場可能過度反映了「換帥效應」而將主勝賠率壓低至 1.87。Arezzo 排名較高（第15位），陣容相對完整，受讓 0.5 球具備一定投資價值。預期雙方攻力有限，會是一場低入球數的比賽。",
+    "flags": [
+     {
+      "fact": "Entella 賽前宣佈解雇主教練 Chiappella，由 Marcolini 接手。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.3 球",
+      "src": "Tuttolostadio.it",
+      "date": "2026-12-12",
+      "ok": true
+     },
+     {
+      "fact": "Entella 傷兵有 Bariti、Colombi；Arezzo 傷兵有 Chierico、Ferrari。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "雙方 -0.1 至 -0.2 球",
+      "src": "WhoScored.com",
+      "date": "2026-12-11",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-13 21:46 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意乙　主隊 Virtus Entella 對 客隊 Arezzo，開賽 UTC 2026-12-13T14:00:00Z\n本地模型預期入球：主 1.24　客 0.92\n- 勝負 主勝 ：賠率 1.87，莊家隱含 50.9%，融合模型 49.3%\n- 勝負 和 ：賠率 3.3，莊家隱含 28.8%，融合模型 29.2%\n- 勝負 客勝 ：賠率 4.7，莊家隱含 20.2%，融合模型 21.4%\n- 大小 大 2.5：賠率 2.3，莊家隱含 40.8%，融合模型 43.2%\n- 大小 小 2.5：賠率 1.588，莊家隱含 59.2%，融合模型 56.8%\n- 讓球 主 -0.5：賠率 1.8，莊家隱含 51.5%，融合模型 51.3%\n- 讓球 客 0.5：賠率 1.909，莊家隱含 48.5%，融合模型 48.7%\n本系統過往實盤（模型推介）：大小 實盤 59 注、回報 +0.1%；勝負 實盤 32 注、回報 -13.2%；讓球 實盤 16 注、回報 -35.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n莊家 DraftKings：ml [1.8695652173913042, 3.3, 4.7]；sp [-0.5, 1.8, 1.9090909090909092]；tot [2.5, 2.3, 1.5882352941176472]\n莊家 Bet365：ml [1.86, 3.25, 4.2]；tot [2.5, 2.2, 1.65]；sp [-0.5, 1.95, 1.85]\n莊家 Bet&Win：ml [1.93, 3.2, 4.1]\n莊家 BetVictor：ml [1.93, 3.2, 3.8]\n莊家 Betfred：ml [1.9, 3.1, 4.0]\n莊家 Paddy Power：ml [1.9, 3.2, 4.0]\n莊家 Sky Bet：ml [1.85, 3.1, 3.8]\n莊家 Betfair 交易所：ml [1.96, 3.2, 4.2]；tot [2.5, 2.28, 1.64]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 已公佈首發 Virtus Entella（3-5-2）：Federico Del Frate、Andrea Tiritiello、Ivan Marconi、Luca Parodi、Tommaso Annoni、Andrea Franzoni、Niccolò Squizzato、Stefano Di Mario、Francesco Mezzoni、Bernat Guiu、Giacomo Corona\nESPN 已公佈首發 Arezzo（4-3-3）：Andrea Seculin、Julián Illanes、Matteo Gilli、Andrea Cagnano、Mauro Coppolaro、Mattia Viviani、Artur Ionita、Mattia Sala、Leonardo Mancuso、Camillo Tavernelli、Alberto Cerri\nESPN 新聞標題：USMNT's Gianluca Busio helps Venezia return to Serie A\nESPN 新聞標題：Ashley Cole 'discouraged' by coaching opportunities in England\nESPN 新聞標題：Ashley Cole wins first match in management as Cesena defeat Catanzaro\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵同停賽**\n* [2026-12-12｜Calcio Minuto] 雙方皆無人停賽。\n* [2026-12-11｜WhoScored.com] Entella 傷兵有 Bariti、Colombi；Arezzo 傷兵有 Chierico、Ferrari，Iaccarino 上陣成疑。\n\n**已公佈首發陣容**\n* [2026-12-13｜Sky Sport]\n  * **Virtus Entella (3-5-2)**：Del Frate；Parodi、Tiritiello、Marconi；Mezzoni、Franzoni、Squizzato、Annoni、Di Mario；Corona、Guiu。\n  * **Arezzo (4-3-3)**：Seculin；Coppolaro、Gilli、Illanes、Cagnano；Sala、Viviani、Ionita；Cerri、Mancuso、Tavernelli。\n\n**換教練或輪換**\n* [2026-12-12｜Tuttolostadio.it] Entella 賽前宣佈解雇主教練 Chiappella 並由 Marcolini 接手（但現場官方名單仍標示 Chiappella）。輪換消息：搵唔到。\n\n**最近 5 場成績同狀態**\n* [2026-12-12｜Forebet] 最近 5 場具體賽果搵唔到。走勢上 Entella 近 6 場輸 4 場（排 18 位積 14 分），Arezzo 近 6 場輸 3 場（排 15 位積 18 分）。\n\n**其他重要新聞**\n* [2026-12-12｜Lega B] 意乙第 17 輪本場大戰由國際裁判 Colombo 執法。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 21 場嘅勝負機會率比市場差（平均 log loss 差 +0.016，負數代表好過市場）。",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意乙　主隊 Virtus Entella 對 客隊 Arezzo，開賽 UTC 2026-12-13T14:00:00Z\n本地模型預期入球：主 1.24　客 0.92\n- 勝負 主勝 ：賠率 1.87，莊家隱含 50.9%，融合模型 49.3%\n- 勝負 和 ：賠率 3.3，莊家隱含 28.8%，融合模型 29.2%\n- 勝負 客勝 ：賠率 4.7，莊家隱含 20.2%，融合模型 21.4%\n- 大小 大 2.5：賠率 2.3，莊家隱含 40.8%，融合模型 43.2%\n- 大小 小 2.5：賠率 1.588，莊家隱含 59.2%，融合模型 56.8%\n- 讓球 主 -0.5：賠率 1.8，莊家隱含 51.5%，融合模型 51.3%\n- 讓球 客 0.5：賠率 1.909，莊家隱含 48.5%，融合模型 48.7%\n本系統過往實盤（模型推介）：大小 實盤 59 注、回報 +0.1%；勝負 實盤 32 注、回報 -13.2%；讓球 實盤 16 注、回報 -35.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n莊家 DraftKings：ml [1.8695652173913042, 3.3, 4.7]；sp [-0.5, 1.8, 1.9090909090909092]；tot [2.5, 2.3, 1.5882352941176472]\n莊家 Bet365：ml [1.86, 3.25, 4.2]；tot [2.5, 2.2, 1.65]；sp [-0.5, 1.95, 1.85]\n莊家 Bet&Win：ml [1.93, 3.2, 4.1]\n莊家 BetVictor：ml [1.93, 3.2, 3.8]\n莊家 Betfred：ml [1.9, 3.1, 4.0]\n莊家 Paddy Power：ml [1.9, 3.2, 4.0]\n莊家 Sky Bet：ml [1.85, 3.1, 3.8]\n莊家 Betfair 交易所：ml [1.96, 3.2, 4.2]；tot [2.5, 2.28, 1.64]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 已公佈首發 Virtus Entella（3-5-2）：Federico Del Frate、Andrea Tiritiello、Ivan Marconi、Luca Parodi、Tommaso Annoni、Andrea Franzoni、Niccolò Squizzato、Stefano Di Mario、Francesco Mezzoni、Bernat Guiu、Giacomo Corona\nESPN 已公佈首發 Arezzo（4-3-3）：Andrea Seculin、Julián Illanes、Matteo Gilli、Andrea Cagnano、Mauro Coppolaro、Mattia Viviani、Artur Ionita、Mattia Sala、Leonardo Mancuso、Camillo Tavernelli、Alberto Cerri\nESPN 新聞標題：USMNT's Gianluca Busio helps Venezia return to Serie A\nESPN 新聞標題：Ashley Cole 'discouraged' by coaching opportunities in England\nESPN 新聞標題：Ashley Cole wins first match in management as Cesena defeat Catanzaro\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵同停賽**\n* [2026-12-12｜Calcio Minuto] 雙方皆無人停賽。\n* [2026-12-11｜WhoScored.com] Entella 傷兵有 Bariti、Colombi；Arezzo 傷兵有 Chierico、Ferrari，Iaccarino 上陣成疑。\n\n**已公佈首發陣容**\n* [2026-12-13｜Sky Sport]\n  * **Virtus Entella (3-5-2)**：Del Frate；Parodi、Tiritiello、Marconi；Mezzoni、Franzoni、Squizzato、Annoni、Di Mario；Corona、Guiu。\n  * **Arezzo (4-3-3)**：Seculin；Coppolaro、Gilli、Illanes、Cagnano；Sala、Viviani、Ionita；Cerri、Mancuso、Tavernelli。\n\n**換教練或輪換**\n* [2026-12-12｜Tuttolostadio.it] Entella 賽前宣佈解雇主教練 Chiappella 並由 Marcolini 接手（但現場官方名單仍標示 Chiappella）。輪換消息：搵唔到。\n\n**最近 5 場成績同狀態**\n* [2026-12-12｜Forebet] 最近 5 場具體賽果搵唔到。走勢上 Entella 近 6 場輸 4 場（排 18 位積 14 分），Arezzo 近 6 場輸 3 場（排 15 位積 18 分）。\n\n**其他重要新聞**\n* [2026-12-12｜Lega B] 意乙第 17 輪本場大戰由國際裁判 Colombo 執法。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 21 場嘅勝負機會率比市場差（平均 log loss 差 +0.016，負數代表好過市場）。"
  }
 }
