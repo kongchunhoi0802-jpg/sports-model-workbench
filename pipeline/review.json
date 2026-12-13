@@ -15995,7 +15995,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-13T12:30:00Z|Bochum|Heidenheim": {
   "sp": "football",
@@ -16255,7 +16255,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-13T12:30:00Z|Anderlecht|Charleroi": {
   "sp": "football",
@@ -16383,6 +16383,210 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
+ },
+ "football|2026-12-13T13:00:00Z|Rizespor|Buyuksehyr": {
+  "sp": "football",
+  "utc": "2026-12-13T13:00:00Z",
+  "lg": "土超",
+  "home": "Rizespor",
+  "away": "Buyuksehyr",
+  "res": [
+   2,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.1,
+    "ps": 0.4334,
+    "pnl": 1.1,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 0，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.9,
+    "ps": 0.2583,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 0。打和本身就難估。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.0,
+    "ps": 0.3083,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 0 比 5，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 31% 會中，即係本身都有 69% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.44,
+    "ps": 0.6675,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共只射正 5 次，比賽比預期悶，模型高估咗入球。模型估呢注有 67% 會中，即係本身都有 33% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.7,
+    "ps": 0.3325,
+    "pnl": 1.7,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 5 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.05,
+    "ps": 0.4454,
+    "pnl": 1.05,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 0，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.69,
+    "ps": 0.5546,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 0 比 5，對手表現好啲，模型高估咗呢邊。模型估呢注有 55% 會中，即係本身都有 45% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "17",
+    "shotsOnTarget": "5",
+    "wonCorners": "7",
+    "possessionPct": "43.3",
+    "saves": "0",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "6",
+    "shotsOnTarget": "0",
+    "wonCorners": "7",
+    "possessionPct": "56.7",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "30'",
+    "Goal",
+    "Tayyib Talha Sanuc (Caykur Rizespor) Goal at 30'"
+   ],
+   [
+    "60'",
+    "Goal",
+    "Gennaro Borrelli (Caykur Rizespor) Goal at 60'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-13T13:00:00Z|Goztep|Konyaspor": {
+  "sp": "football",
+  "utc": "2026-12-13T13:00:00Z",
+  "lg": "土超",
+  "home": "Goztep",
+  "away": "Konyaspor",
+  "res": [
+   2,
+   0
+  ],
+  "picks": [
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.95,
+    "ps": 0.5074,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共只射正 6 次，比賽比預期悶，模型高估咗入球。另外有紅牌（67'），打亂咗比賽。模型估呢注有 51% 會中，即係本身都有 49% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.85,
+    "ps": 0.4926,
+    "pnl": 0.85,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 6 次，入咗 2 球，同模型估計一致。另外有紅牌（67'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "16",
+    "shotsOnTarget": "4",
+    "wonCorners": "3",
+    "possessionPct": "47.2",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "9",
+    "shotsOnTarget": "2",
+    "wonCorners": "1",
+    "possessionPct": "52.8",
+    "saves": "1",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "24'",
+    "Goal",
+    "Juan (Goztepe) Goal at 24'"
+   ],
+   [
+    "46'",
+    "Goal",
+    "Marko Jevtovic (Konyaspor) Goal at 46'"
+   ],
+   [
+    "61'",
+    "Goal",
+    "André Henrique (Goztepe) Goal at 61'"
+   ],
+   [
+    "67'",
+    "Red Card",
+    "Arif Bosluk (Konyaspor) Red Card at 67'"
+   ],
+   [
+    "77'",
+    "Goal",
+    "Juan (Goztepe) Goal at 77'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
