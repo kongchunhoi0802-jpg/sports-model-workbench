@@ -472,3 +472,5 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 
 .as-card summary{cursor:pointer;padding:2px 0}.as-row{border-top:1px solid var(--border);padding:6px 0}.as-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.as-st{font-size:12px;padding:1px 8px;border-radius:10px;background:#e6f4ea;color:#1e6b34}.as-off{background:#fde8e8;color:#a12020}.as-trial{background:#fff4d6;color:#7a5600}.as-log{padding-left:18px;margin:4px 0}
 .pk-short{border-width:2px}.pk-short h2{font-size:17px}
+
+.sum-row{margin:8px 0}.sum-row p{margin:4px 0}.sum-done{border-color:var(--pos,#2e7d32)}.sum-bar{height:6px;background:var(--border);border-radius:3px;margin:6px 0;overflow:hidden}.sum-bar i{display:block;height:100%;background:var(--accent,#3b82f6)}

@@ -35,7 +35,7 @@ function barHTML(p,sport){
   const cls=sport==='nba'?['h','a']:['h','d','a'];
   return '<div class="bar">'+p.map((x,i)=>`<div class="${cls[i]}${x===mx?' pick':''}" style="width:${x*100}%">${x>=0.12?Math.round(x*100):''}</div>`).join('')+'</div>';
 }
-const TAB2=new Set(['rec','board','review','backtest','lab','about','ai','live']);const DT=new Set(['board','review','backtest','lab']);
+const TAB2=new Set(['sum','rec','board','review','backtest','lab','about','ai','live']);const DT=new Set(['board','review','backtest','lab']);
 function setTab(t){
   const t2=$('#tabs2'),mb=$('#tabs button[data-tab="more"]');
   if(t==='more'){const o=t2.hidden;t2.hidden=!o;mb.setAttribute('aria-expanded',o);return;}
@@ -45,6 +45,7 @@ function setTab(t){
   $$('.panel').forEach(p=>p.classList.toggle('on',p.id==='tab-'+t));
   $$('.dnav button').forEach(b=>b.classList.toggle('on',b.dataset.dt===t));$$('#tabs2 button').forEach(b=>b.classList.toggle('on',b.dataset.tab===t||(b.dataset.tab==='backtest'&&DT.has(t))));
   if(t==='review')renderReview();
+  if(t==='sum')renderSum();
   if(t==='backtest')renderBacktest();
   if(t==='log')renderLog();
   if(t==='rec')renderRec();
@@ -1180,7 +1181,24 @@ function shortHTML(L){const S=L.filter(x=>shortOK(x.m,x.main)).sort((a,b)=>b.mai
   const n=R.length,w=R.filter(z=>z[7]>0).length,p=R.reduce((a,z)=>a+z[7],0);
   const rec=n?`呢套揀法至今（過往精選照計）：${n} 注，中 ${w} 注，${p>=0?'賺':'蝕'} ${Math.abs(p).toFixed(1)} 注本金（回報 ${sgn(p/n)}）。樣本仲細，要 100 注先有說服力。`:'呢套揀法未有結果。';
   return `<div class="pk-verdict go pk-short"><h2>唔知點揀？今日只揀呢 ${S.length||''} 注</h2>${S.length?S.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>勝率 ${Math.round(x.main.ps*100)}%　賠率 ${x.main.o.toFixed(2)}${x.main.fo?`（馬會要 ${x.main.fo.toFixed(2)} 或以上）`:''}</span></div></div>`).join(''):'<p>今日冇一注夠晒條件，唔落都得。</p>'}
-  <p class="small">條件：只揀足球；模型勝率 55% 或以上；賠率 2.5 以下（唔買冷門）；AI 冇否決；馬會賠率唔低過公平價。按勝率排，最多 ${SH.n} 注，每注同一個金額。下面其他精選、跌出榜、冷門都可以唔理。</p><p class="small mut">${rec}</p></div>`;}
+  <p class="small">條件：只揀足球；模型勝率 55% 或以上；賠率 2.5 以下（唔買冷門）；AI 冇否決；馬會賠率唔低過公平價。按勝率排，最多 ${SH.n} 注，每注同一個金額。下面其他精選、跌出榜、冷門都可以唔理。所有測試嘅結論集中喺「更多 › 結論總覽」。</p><p class="small mut">${rec}</p></div>`;}
+// 結論總覽：所有測試集中一頁
+function renderSum(){const el=$('#sum-body');if(!el||!DATA)return;const T=DATA.track||{},P=T.pkai||{},U=T.lineup||{},A=T.aiscore||{},V=T.verdict||{},W=(T.learner||{}).aiw||{};
+  const r=(x)=>x&&x.n?`${x.n} 注，中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:'未有';
+  const SR=Object.values(T.pkday||{}).flat().filter(z=>z[0].startsWith('football')&&z[7]!=null&&z[5]>=SH.ps&&z[4]<=SH.omax&&!(z.length>11&&z[11])),sn=SR.length,sp=SR.reduce((a,z)=>a+z[7],0),sw=SR.filter(z=>z[7]>0).length;
+  const vb=Object.entries(V).filter(([,v])=>v.n).sort((a,b)=>b[1].n-a[1].n)[0];const vd=Object.entries(V).filter(([,v])=>v.st&&v.st!=='wait');
+  const ar=A.rows||[],aoff=ar.filter(x=>x.st==='off'),awarn=ar.filter(x=>x.warn&&x.st!=='off'),an=Math.max(0,...ar.filter(x=>!x.core).map(x=>x.n||0));
+  const I=[
+   {q:'照「只揀呢幾注」落注，長遠賺唔賺？',a:sn?`${sn} 注，中 ${sw} 注，${sp>=0?'賺':'蝕'} ${Math.abs(sp).toFixed(1)} 注本金`:'未有',n:sn,need:100,done:sn>=100,res:sn>=100?(sp>0?'賺：繼續照呢套揀':'蝕：要改揀法'):'',todo:'照住落，每注同金額',where:'今日精選最頂'},
+   {q:'AI 否決（叫你唔好買）準唔準？',a:`被否決 ${r(P.veto)}；冇否決 ${r(P.pass)}`,n:(P.veto||{}).n||0,need:30,done:((P.veto||{}).n||0)>=30,res:((P.veto||{}).n||0)>=30?(((P.veto||{}).roi??0)<((P.pass||{}).roi??0)-.05?'準：AI 否決嘅注真係差啲，聽佢':'唔準：唔使理 AI 否決'):'',todo:'AI 否決咗就唔好買（系統已經自動剔走）',where:'精選卡「AI 檢查」'},
+   {q:'邊個 AI 有用？',a:aoff.length?`已停用：${aoff.map(x=>x.name).join('、')}`:awarn.length?`表現差（觀察中）：${awarn.map(x=>x.name).join('、')}`:'全部使用中',n:an,need:(A.rule||{}).N_MIN||40,done:aoff.length>0,res:aoff.length?`已自動停用 ${aoff.length} 個`:'',todo:'唔使做嘢，系統自動停用差嘅 AI',where:'更多 › AI 分析 › AI 成績表'},
+   {q:'主力冇上嘅資料值唔值得俾錢買？',a:`缺主力 ${r(U.mine)}；冇乜缺 ${r(U.ok)}`,n:(U.mine||{}).n||0,need:30,done:U.decision&&U.decision!=='wait',res:U.decision==='useful'?'值得：考慮俾 US$19／月':U.decision==='not_useful'?'唔值得：唔使俾錢':'',todo:'唔使做嘢，等結論',where:'今日精選最底「首發測試」'},
+   {q:'模型邊類盤口真係有優勢？',a:vd.length?vd.map(([k,v])=>`${k.replace('football|','足球 ').replace('nba|','NBA ')}：${v.st}`).join('；'):vb?`最多注係 ${vb[0].replace('football|','足球 ').replace('nba|','NBA ')}：${r(vb[1])}`:'未有',n:vb?vb[1].n:0,need:100,done:vd.length>0,res:vd.length?'有結果，睇模型數據':'',todo:'唔使做嘢',where:'更多 › 模型數據'},
+   {q:'AI 同意嘅精選係咪好啲？',a:`AI 同意 ${r(P.yes)}；唔同意 ${r(P.no)}`,n:Math.min((P.yes||{}).n||0,(P.no||{}).n||0),need:100,done:P.decision&&P.decision!=='insufficient',res:P.decision==='ai_helps'?'係：可以優先揀 AI 同意嘅':P.decision==='ai_no_help'?'唔係：唔使理 AI 同唔同意':'',todo:'唔好理 AI 同唔同意（呢個係舊方法）',where:'今日精選最底'},
+   {q:'模型應唔應該參考 AI 估嘅勝率？',a:W.n?`試過 ${W.n} 場，最佳權重 ${W.w_best??0}（0 即係唔用）`:'未有',n:W.n||0,need:W.need||150,done:!!W.on,res:W.on?'用緊':'',todo:'唔使做嘢，系統自動決定',where:'模型數據 › 模型學習進度'}];
+  const nd=I.filter(x=>x.done).length;
+  el.innerHTML=`<div class="pk-verdict ${nd?'go':'no'}"><h2>${I.length} 個測試，${nd} 個有結論</h2><p>${nd?'有結論嘅測試已經標綠色，跟住「你要做咩」做就得。':'全部都未夠數，暫時唔好理任何結論。'}未有結論之前，你只需要做一樣嘢：照「今日精選」最頂「只揀呢幾注」落，每注同一個金額。</p></div>`+I.map(x=>`<div class="card sum-row${x.done?' sum-done':''}"><b>${x.q}</b>
+   <div class="sum-bar"><i style="width:${Math.min(100,Math.round(x.n/x.need*100))}%"></i></div><p class="small mut">${x.done?'<b class="pos">有結論：'+esc(x.res)+'</b>':`未夠數：${x.n} / ${x.need}`}</p><p class="small">而家：${esc(x.a)}</p><p class="small">你要做咩：${esc(x.todo)}</p><p class="small mut">詳細：${esc(x.where)}</p></div>`).join('');}
 function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];_PKD=[];const L=pkBuild();window._PK=L;
   if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、而且期望值正數的選項。可以把時間範圍調長。</div>`+pkFold(pkDogHTML())+pkDropHTML();$$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkFullBind();return;}
   const tot=L.reduce((a,x)=>a+x.stake,0),pos=L.filter(x=>x.main.ev>0).length;
