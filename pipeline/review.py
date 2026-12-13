@@ -74,6 +74,7 @@ def fb_view(r, st, res):
         if win: tag, why = ('中得穩陣', f'射正 {ms:.0f} 比 {os_:.0f}，表現佔優。') if ms >= os_ else ('中得有啲運氣', f'射正 {ms:.0f} 比 {os_:.0f}，對手其實唔差。')
         elif r['s'] == '和': tag, why = '正常波動', f'射正 {num(h.get("shotsOnTarget")) or 0:.0f} 比 {num(a.get("shotsOnTarget")) or 0:.0f}。打和本身就難估。'
         elif ms >= os_ + 3: tag, why = '運氣', f'射正 {ms:.0f} 比 {os_:.0f}，表現明顯佔優但冇贏到，屬於運氣唔好。'
+        elif os_ >= ms + 3 and (r.get('ps') or 0) < .42: tag, why = '正常波動', f'射正 {ms:.0f} 比 {os_:.0f}，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。'
         elif os_ >= ms + 3: tag, why = '模型估錯', f'射正 {ms:.0f} 比 {os_:.0f}，對手表現好啲，模型高估咗呢邊。'
         else: tag, why = '正常波動', f'射正 {ms:.0f} 比 {os_:.0f}，雙方表現接近，細節決定勝負。'
     if red: why += f'另外有紅牌（{red[0][0]}），打亂咗比賽。'
