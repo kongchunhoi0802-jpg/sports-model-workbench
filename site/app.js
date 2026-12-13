@@ -1165,14 +1165,24 @@ function pkFullBind(){$$('#pk-body .pa-full').forEach(b=>b.addEventListener('cli
 function pkFold(h){if(!h)return '';const n=(h.match(/class="ps-row"/g)||[]).length;
   h=h.replace('<div class="pk-safe"><h3>','<details class="pk-safe fold"><summary><h3>').replace('</h3>',`${n?'　'+n+' 場':'　冇'}</h3></summary>`);
   const k=h.lastIndexOf('</div>');return h.slice(0,k)+'</details>'+h.slice(k+6);}
+// 「今日只揀呢幾注」：足球、模型勝率 55% 或以上、期望值正數、賠率 2.5 以下、AI 冇否決、唔低過公平價；最多 3 注
+const SH={ps:.55,omax:2.5,n:3};
+function shortOK(m,r){if(m.sport!=='football'||!r||!r.o||(r.ps||0)<SH.ps||(r.ev||0)<=0||r.o>SH.omax)return false;const X=aiVeto(m,r);if(X&&X.on)return false;if(r.fo&&r.o<r.fo)return false;return true;}
+function shortHTML(L){const S=L.filter(x=>shortOK(x.m,x.main)).sort((a,b)=>b.main.ps-a.main.ps).slice(0,SH.n);
+  const R=Object.values((DATA.track||{}).pkday||{}).flat().filter(z=>z[0].startsWith('football')&&z[7]!=null&&z[5]>=SH.ps&&z[4]<=SH.omax&&!(z.length>11&&z[11]));
+  const n=R.length,w=R.filter(z=>z[7]>0).length,p=R.reduce((a,z)=>a+z[7],0);
+  const rec=n?`呢套揀法至今（過往精選照計）：${n} 注，中 ${w} 注，${p>=0?'賺':'蝕'} ${Math.abs(p).toFixed(1)} 注本金（回報 ${sgn(p/n)}）。樣本仲細，要 100 注先有說服力。`:'呢套揀法未有結果。';
+  return `<div class="pk-verdict go pk-short"><h2>唔知點揀？今日只揀呢 ${S.length||''} 注</h2>${S.length?S.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>勝率 ${Math.round(x.main.ps*100)}%　賠率 ${x.main.o.toFixed(2)}${x.main.fo?`（馬會要 ${x.main.fo.toFixed(2)} 或以上）`:''}</span></div></div>`).join(''):'<p>今日冇一注夠晒條件，唔落都得。</p>'}
+  <p class="small">條件：只揀足球；模型勝率 55% 或以上；賠率 2.5 以下（唔買冷門）；AI 冇否決；馬會賠率唔低過公平價。按勝率排，最多 ${SH.n} 注，每注同一個金額。下面其他精選、跌出榜、冷門都可以唔理。</p><p class="small mut">${rec}</p></div>`;}
 function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];_PKD=[];const L=pkBuild();window._PK=L;
   if(!L.length){el.innerHTML=`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、而且期望值正數的選項。可以把時間範圍調長。</div>`+pkFold(pkDogHTML())+pkDropHTML();$$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkFullBind();return;}
   const tot=L.reduce((a,x)=>a+x.stake,0),pos=L.filter(x=>x.main.ev>0).length;
   const rank=L.map((x,i)=>`<span>#${i+1} ${x.main.m==='大小'?esc(zh(x.m.home))+' ':''}${esc(pkLab(x.m,x.main))}</span>`).join('<i>›</i>');
   const buy=L.filter(x=>x.stake>0);
+  const short=shortHTML(L);
   const verdict=buy.length?`<div class="pk-verdict go"><h2>今日建議落注 ${buy.length} 注</h2>${buy.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${x.m.sport==='nba'?'NBA':esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>賠率 ${x.main.o.toFixed(2)} 或以上${x.main.bk?'（'+esc(x.main.bk)+'）':''}</span></div></div>`).join('')}<p>其餘場次期望值唔係正數，或者優勢太細，唔建議落。開賽前賠率如果跌咗，期望值可能變負，就唔好落。</p></div>`
     :`<div class="pk-verdict no"><h2>今日冇值得落嘅注，建議唔落</h2><p>未來 ${PK.win} 小時入面，勝率 50% 或以上嘅選項，賠率全部都唔夠高（期望值唔係正數）。可以將「時間」改做 48 或 72 小時再睇。</p></div>`;
-  el.innerHTML=verdict+`<p class="small mut">排名方法：只計模型勝率 50% 以上、期望值正數嘅選項，按期望值由高到低排。AI 票數只作參考，唔影響排名。賠率用各莊家之中最高嗰間（有寫莊家名），所以可能同詳情頁嘅主賠率唔同。</p><div class="pk-grid">${L.map((x,i)=>{const {m,main:r,alt,avoid}=x;return `<article class="pk" data-i="${i}" tabindex="0" role="button">
+  el.innerHTML=short+verdict+`<p class="small mut">排名方法：只計模型勝率 50% 以上、期望值正數嘅選項，按期望值由高到低排。AI 票數只作參考，唔影響排名。賠率用各莊家之中最高嗰間（有寫莊家名），所以可能同詳情頁嘅主賠率唔同。</p><div class="pk-grid">${L.map((x,i)=>{const {m,main:r,alt,avoid}=x;return `<article class="pk" data-i="${i}" tabindex="0" role="button">
     <header><span class="pk-n">#${i+1}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>
     <div class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</div>
     <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span>${isDog(r)?'<span class="tg d">冷門值博</span>':''}</div>
