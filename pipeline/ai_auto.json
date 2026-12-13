@@ -24524,7 +24524,6 @@
    }
   },
   "arena_asof": "2026-12-13 16:44 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：土超　主隊 Rizespor 對 客隊 Buyuksehyr，開賽 UTC 2026-12-13T13:00:00Z\n本地模型預期入球：主 1.65　客 1.7\n- 勝負 主勝 ：賠率 2.1，莊家隱含 44.7%，融合模型 43.3%\n- 勝負 和 ：賠率 3.9，莊家隱含 24.1%，融合模型 25.8%\n- 勝負 客勝 ：賠率 3.0，莊家隱含 31.3%，融合模型 30.8%\n- 大小 大 2.5：賠率 1.44，莊家隱含 65.2%，融合模型 66.8%\n- 大小 小 2.5：賠率 2.7，莊家隱含 34.8%，融合模型 33.2%\n- 讓球 主 -0.5：賠率 2.05，莊家隱含 45.2%，融合模型 44.5%\n- 讓球 客 0.5：賠率 1.69，莊家隱含 54.8%，融合模型 55.5%\n本系統過往實盤（模型推介）：大小 實盤 58 注、回報 -1.6%；勝負 實盤 31 注、回報 -14.1%；讓球 實盤 16 注、回報 -35.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n莊家 DraftKings：ml [2.1, 3.9, 3.0]；sp [-0.5, 2.05, 1.6896551724137931]；tot [3.5, 2.0, 1.7407407407407407]\n莊家 Bet365：ml [2.1, 3.7, 2.87]；tot [2.5, 1.44, 2.7]；sp [-0.25, 1.9, 1.9]\n莊家 Bet&Win：ml [2.2, 3.8, 2.8]\n莊家 BetVictor：ml [2.1, 3.75, 2.88]\n莊家 Betfred：ml [2.1, 3.6, 2.88]\n莊家 Paddy Power：ml [2.1, 3.7, 2.88]\n莊家 Sky Bet：ml [2.1, 3.5, 2.8]\n莊家 Betfair 交易所：ml [2.16, 4.2, 3.0]；tot [2.5, 1.46, 2.84]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"src\":\"來源名稱\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Transfer rumors, news: Virgil van Dijk to stay at Liverpool?\nESPN 新聞標題：Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December\nESPN 新聞標題：Transfer rumors, news: Manchester United's Matthijs de Ligt on Besiktas' radar\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**【利澤斯堡 vs 巴沙克舒希】賽前最新消息**\n\n* **傷兵及停賽**：利澤斯堡 Mocsi、Gorgen 傷勢成疑；巴沙克舒希 Bayram（十字韌帶傷）、Fayzullaev 傷缺。\n* **首發陣容**：官方已公佈首發「搵唔到」；外媒預計利澤斯堡採 4-1-4-1（Sowe 單箭頭），巴沙克舒希採 4-2-3-1（Selke 掛帥）。\n* **換教練或輪換**：搵唔到。\n* **近 5 場成績及狀態**：利澤斯堡 3 勝 1 和 1 負（上輪 2:3 負加拉塔沙雷）；巴沙克舒希 4 勝 1 和不敗（上輪 2:2 和費倫巴治）。\n* **其他重要新聞**：巴沙克舒希 24 分排第 7，利澤斯堡 20 分排第 9。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 18 注，平均回報 -1%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 20 場嘅勝負機會率比市場差（平均 log loss 差 +0.018，負數代表好過市場）。",
   "arr": 1
  },
  "football|2026-12-13T14:00:00Z|Cremonese|Carrarese": {
@@ -28426,42 +28425,42 @@
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德甲　主隊 Hoffenheim 對 客隊 Bayern Munich，開賽 UTC 2026-12-13T16:30:00Z\n本地模型預期入球：主 1.09　客 2.66\n- 勝負 主勝 ：賠率 3.25，莊家隱含 28.6%，融合模型 24.3%\n- 勝負 和 ：賠率 4.1，莊家隱含 22.7%，融合模型 21.6%\n- 勝負 客勝 ：賠率 1.909，莊家隱含 48.7%，融合模型 54.2%\n- 大小 大 2.5：賠率 1.3，莊家隱含 72.9%，融合模型 74.6%\n- 大小 小 2.5：賠率 3.5，莊家隱含 27.1%，融合模型 25.4%\n- 讓球 主 0.5：賠率 1.833，莊家隱含 50.5%，融合模型 51.5%\n- 讓球 客 -0.5：賠率 1.87，莊家隱含 49.5%，融合模型 48.5%\n本系統過往實盤（模型推介）：大小 實盤 58 注、回報 -1.6%；勝負 實盤 31 注、回報 -14.1%；讓球 實盤 16 注、回報 -35.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n【模型比市場睇好得多嘅選項（最需要你查證點解市場唔同意）】勝負 客勝 ：模型 54.2% vs 市場 48.7%\n莊家 DraftKings：ml [3.25, 4.1, 1.9090909090909092]；sp [0.5, 1.8333333333333335, 1.8695652173913042]；tot [3.5, 1.6666666666666665, 2.2]\n莊家 Bet365：ml [4.0, 4.1, 1.75]；tot [2.5, 1.3, 3.5]；sp [0.75, 1.88, 1.98]\n莊家 Bet&Win：ml [4.0, 4.4, 1.73]\n莊家 BetVictor：ml [3.6, 4.2, 1.7]\n莊家 Betfred：ml [4.0, 4.2, 1.8]\n莊家 Paddy Power：ml [3.75, 4.2, 1.75]\n莊家 Sky Bet：ml [3.75, 4.2, 1.8]\n莊家 Betfair 交易所：ml [4.1, 4.4, 1.87]；tot [2.5, 1.35, 3.7]；sp [0.75, 1.9, 2.05]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Harry Kane: I hit Lionel Messi and Cristiano Ronaldo's level thanks to José Mourinho\nESPN 新聞標題：Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense\nESPN 新聞標題：Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**\n* [發布日期 2026-12-12｜Flashscore News] 拜仁中場甘美治（Joshua Kimmich）3 場停賽上訴無效維持原判，今仗缺陣。\n* [發布日期 2026-12-11｜FOX Sports] 拜仁翼鋒奧利斯（Michael Olise）腳傷缺席週四訓練，上陣成疑；副選門將烏碧治（Jonas Urbig）頭部傷癒可候命。賀芬咸中場迪卡特（Nathan De Cat）膝傷長期休戰。\n\n**已公佈或預計首發**\n* [發布日期 2026-12-12｜fcbayern.com] 正選陣容於開賽前約一小時公佈；預計首發：搵唔到。\n\n**換教練或輪換**\n* [發布日期 2026-12-12｜fcbayern.com] 拜仁由高柏尼（Vincent Kompany）執教，賀芬咸由伊斯拿（Christian Ilzer）執教，未有換教練；輪換詳情：搵唔到。\n\n**最近 5 場成績同狀態**\n* [發布日期 2026-12-12｜fcbayern.com] 拜仁聯賽 12 輪不敗（7勝5和暫列次席），但週中歐聯剛在主場 3-5 不敵布拉格斯拉維亞。\n* [發布日期 2026-12-12｜Soccerway] 賀芬咸近 5 場聯賽僅得 1 勝 1 和 3 負（走勢：和-負-負-勝-負），暫列第 15 位。\n\n**其他重要新聞**\n* [發布日期 2026-12-12｜fcbayern.com] 拜仁目前保持德甲跨季作客 32 場不敗，若今仗保住不敗將追平隊史 33 場客場不敗紀錄。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 18 注，平均回報 -1%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 20 場嘅勝負機會率比市場差（平均 log loss 差 +0.018，負數代表好過市場）。"
  },
  "football|2026-12-13T14:00:00Z|Arsenal|Bournemouth": {
-  "summary": "阿仙奴近6場各項賽事不勝兼週中歐聯激戰皇馬，進攻核心布卡約·沙卡續因大腿傷缺陣，火力大受打擊；般尼茅夫近況同樣兩連敗走勢偏弱。市場對阿仙奴主勝較模型審慎，盤口開出半球低水至半一，主隊疲態及傷兵令其勝率受壓。",
-  "risk": "阿仙奴在沙卡缺陣下進攻轉化率顯著下跌，若久攻不下提防再度失分開出和局。",
+  "summary": "阿仙奴近期陷入6場不勝低潮且歐聯大敗，但今仗沙列巴復出穩固防線，陣容實力依然凌駕般尼茅夫；客隊作客雖有3連勝但整體實力有限且有傷兵，主勝依然合乎基本面。",
+  "risk": "阿仙奴連續多場未能保持清白之身，且射手沙卡缺陣影響邊路撕破能力。",
   "src": [
    {
-    "t": "reddit.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEta_Mi126P1fL0I5_40RTyywirULjbAybKcdgyrbn_jXo6lmza6sJ8lKZgW2PteXh5hDxCc2hlG8CTq3PfUPhdEYXb4mgFRdY5FIk5hr_eCyVZQl7_VXLxo6CwkF4BmPqSbLq6U-VC5AKTXQMGEk4U49zr6WoyMqPMdI3YUAxv6EXl8FT4pd9hCj6F40xjmCH_vYST"
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9DVJGkVV1-S9a6gD2itL5ct143Yvmhv1pECNRtplSloERFKJo_Cb75D7zCXKXr5IUqRMS09myjclLSClRRfn_hjc8boB_5vd4p0tEXDDgZGZzWIraCfDFHqsDSrWXoXHCcOIiHfqhp52McoIDpCwUTCpIrOSli78WM5NKGKfOilmhEBzuq5kvxN5VmHRAanH4Svjp5Q0_UC0YaTvLplz1_9q0sBKxZWRXmwyaKw5OocI="
    },
    {
-    "t": "bolavip.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXQh4WMemvPdMwJG3lSjy08AZlVRydUdAh90vasscpLdPRe9oZ-Mi4U6Aw4K2EW9dn86wPdFKTbM1nqAxaaQqx8sRROLJqbijha4W-TrGxMpJbRzeJeEnc9rVEWcVlySYPbyrTEdaNABRURHuAW_inrQZO5qd-oJv_nQ4satZcYdCBYK1wp2A2KjP0yfitFUn6JweFrGd-wE6ufc1Xm3mdXmVmvKwqUcdPj6GQTg=="
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsOSWCmASm053jP9c0DwyMsNyAekHQYN2e_rIVOEuaeBYpNGCZKmxmqjnz1H7rhO2vvTDECT01HXYdOoFqj5lK_1Z3VtPAgJ3kSoKNI022ZXazTBID5RMRlAC4qWqyw0a5Plmh5wQo126vqua_BdEl6WhpqM8mY0H7P6ZU1toB88KEQHWERJifZe6fB8JF0bibrLjUZOl7reFq0OOS4TW6w17JwHeuzh0m6qSRwnDc595cZ_pjovdxFdxUUpgjpQ=="
    },
    {
-    "t": "bolavip.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXQh4WMemvPdMwJG3lSjy08AZlVRydUdAh90vasscpLdPRe9oZ-Mi4U6Aw4K2EW9dn86wPdFKTbM1nqAxaaQqx8sRROLJqbijha4W-TrGxMpJbRzeJeEnc9rVEWcVlySYPbyrTEdaNABRURHuAW_inrQZO5qd-oJv_nQ4satZcYdCBYK1wp2A2KjP0yfitFUn6JweFrGd-wE6ufc1Xm3mdXmVmvKwqUcdPj6GQTg=="
+    "t": "theguardian.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaBdzKC2ct9EDP2j5mSJPg8ZGY-WjttOmqxAqyiZTZYWweHbk2AP1nTVp0J1yW3wwKEn6KWSuKjWbhxAs8Kwi_V8PopEu9JEQR7wAZJ12JsULqT34vk751vlWqAhGo-7p69OCvDff9js7IeloamWY0tSYdPBQ9AnLh2303seGb8M-v2pYMqjDd99C_Atre5KLP1MhdSA=="
    },
    {
-    "t": "goonersguide.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5v5XCZUcO9hypRGaE90NDfwdjD05VlRZG3k3EXUNnmdPu4YLBvvanMSGsO_B4Pe1GSGjLAUYmCx6GmU-J45XOHkba6P6NXUoDPB9I-iB31gPrFCK2JoEXbfu11A8KMdyFMBYlrWE-4SQ40baqNFKxCqaNxOjATEH8QcGC-9_C1ng="
+    "t": "arsenal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtguuqCKLPkFm6AyiHH76sKGtBF7s4gohbRJcOb6CwSMwtzf7mfhcjSli-sli0nPhq11IidG1FLJUfPBacuhPcl92laEjzhZ8O-GqDFWwIQsseojWoUSHfhpleouI1lOri1oQXoycxn9VMWfSmKlaTZxO7Kl3QyN4LDzsCug=="
    }
   ],
   "p3": [
-   0.585,
-   0.245,
-   0.17
+   0.6,
+   0.24,
+   0.16
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-13 20:45 HKT",
-  "lu": false,
+  "asof": "2026-12-13 21:02 HKT",
+  "lu": true,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "般尼茅夫自身亦處兩連敗低谷且防線有傷兵，作客酋長球場難以單憑阿仙奴疲態爆冷取勝。",
+   "why": "阿仙奴雖近況不穩但主場迎戰實力次一級的般尼茅夫，戰意極強急需反彈，冷門客勝賠率5.25並無足夠水位空間。",
    "m": "勝負",
    "o": 5.25,
    "ev": -0.2163,
@@ -28469,49 +28468,43 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.53
+   "over": 0.55
   },
   "flags": [
    {
-    "fact": "布卡約·沙卡因大腿傷確定缺陣，阿仙奴邊路進攻威脅大幅削弱",
+    "fact": "布卡約沙卡（Bukayo Saka）及蘇比文迪（Martín Zubimendi）因傷缺陣，阿仙奴邊路突破及中場調度受損",
     "side": "主",
     "impact": "中",
-    "rng": "主 -0.15 至 -0.3 球",
-    "src": "Reddit",
-    "date": "2026-12-11",
+    "rng": "主 -0.15 至 -0.30 球",
+    "src": "WhoScored.com",
+    "date": "2026-12-13",
     "ok": true
    },
    {
-    "fact": "阿仙奴週中歐聯激戰皇馬（2:4落敗），各項賽事近6場不勝，球隊消耗大且狀態處於低潮",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "Last Word On Sports",
+    "fact": "般尼茅夫阿拿奧祖、桑盧辛捷士及托夫傷缺，防線人手受限",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "WhoScored.com",
     "date": "2026-12-13",
     "ok": true
    }
   ],
   "conflict": "",
-  "veto": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "why": "模型未充分反映主力沙卡缺陣的進攻折損，以及週中激戰皇馬後球隊近6場不勝的疲憊狀態，市場壓低主勝機率合理，故否決模型高達62%的主勝優勢。"
-   }
-  ],
-  "lp": 1,
+  "veto": [],
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 04:08 HKT",
+   "asof": "2026-12-13 20:45 HKT",
    "lean": [],
    "p3": [
-    0.61,
-    0.24,
-    0.15
+    0.585,
+    0.245,
+    0.17
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.52
+    "over": 0.53
    }
   },
   "first": {
@@ -28685,86 +28678,92 @@
   "arena_asof": "2026-12-13 04:08 HKT"
  },
  "football|2026-12-13T14:00:00Z|Brighton|Everton": {
-  "summary": "白禮頓近期聯賽進攻啞火連續4場食白果，翼鋒三笘薰仍在康復中成疑；愛華頓同樣聯賽4場不勝且受人手短缺困擾。市場對大波支持度明顯低於模型，反映雙方近期鋒力嚴重受阻。",
-  "risk": "白禮頓近期聯賽入球荒持續，若進攻核心持續缺陣，極易再度陷入低比分悶局。",
+  "summary": "白禮頓英超已連續 4 場不勝兼一球不入，今仗續有進攻核心三笘薰及前鋒伊雲費格遜傷缺，鋒線創造力大打折扣。愛華頓近況亦陷低迷連續 4 場不勝，但近 5 次作客白禮頓錄 3 勝 2 和佔心理優勢。盤口開出主讓半球低水，對近況啞火的主隊稍顯托大。",
+  "risk": "白禮頓若憑藉高控球率在主場及早打破入球荒，愛華頓反撲乏力下容易全失三分。",
   "src": [
    {
-    "t": "goonersguide.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIFJsbjUtpw8VtlklrGsMu6fU0n98CLewCk_lKZcudh5uMTwOvCVNB2YhXKEhOOQTXHfgZE4SfEGliJWspq7EGmbae1sDW8OdfBHiAeYSIa9qKNS-SJAi-6-It6gS3TR7_60pCQlBa3PmRg2ugbtkDpzCRNJFCmXUPt8Os2Eo="
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0RH4Aieq1-J7BPeOnFzxG0X4xu3fRiS1P8ijTDrZwuLi2NNuRSSOfstDtNaA2dNnnI_4Vsxoob4lKIApZ4XpCRVsJKj7Uxc3Za5Kgdu2lrUstGQg5aG8FMeZskPJgky7CfBHWDm0WAMCCe39GwgxYvWqmxLup1dQ9_rgGOgL-ltCZWmVizNXTOoYDgJAVNi9AL2JGtW4bW6Z1nUwkExXQOSMTKsphhtB1ekTCGqHjIGa52Uf3jQkvSUMGb0B30uNWmCMhNZVjM4k8QAbVfUY="
    },
    {
-    "t": "anewpla.net",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5QEM7VrTHsAuTXSTFUMm9OxaWb_-XJ9PGOThpXiBjep_fXyT9kgPlZmtgDrkXciRWOluy6JJUxzfExlkNAIj-sLclAOC8MOnvBVphYuu3QTlB8aUs3lAH9w=="
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWlUvi7XQX-SOz9a2Ig3mLNGHqfrW2zNgUZBOswN4vPdaW6P9-yekEjhhnkAOBAICfPU4qlGWwQXy2s8aGzVqpV-FhWmKPdueE1mKeb1KARlu_uFL1yylIWvFDFs5LCsIYLT2yVtdm_pywj1thGw5xBGmRX9AnHgCucBii2sOFms_xoZeXo2AhRGBfykO2y4IFfhZkQcKFfkkPyFwVTQXHrkwbe6qi7Hc6dVsmyg=="
    },
    {
-    "t": "radiotimes.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUP-5N2j13IqnzFxcBZ7s8dAjfhP4HsLwnOruIAQnTjx_5cVetlzGwsFwMQ--sBmuzOd8T7dEicrEnhs4N8CIzg88eHDjdGFEsrw3B3DLMV-eGph7Eq4XKT-ZsPJ2TL9L809j8eFVPhO8UGTjLfVHcoGjNmhzB7Wro2aBvHJd4x4-5Wbq-nOsdRkdAEbHMRAr8OL8="
+    "t": "ninetyminutesplus.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYuQ1ca6zry8BxKX8paVS6clGoW3Ly_sKy5RLwOCuv9ZCPj7q5T9_7hrhqu4ss6TdIgo2ewRl_QG_uK1AGCnEuKyBzKnjeWWuAj59zoPyEycJ0WCXVvwcZHNUOaSdNv-cfBD0ZklXErR4PF3PWETtjgyAwFqTl4DdIxH_WiSajZ63Wda-OcuCFFw=="
    },
    {
-    "t": "sofascore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhQCY1fnfL3WHYYL2G12PXPea3OmMHiVhjame6OdniHGhiM-PCXGyja77KOnkx50dXVbDfDfGsDz7oMmIa6a29gyFNtVzdAyKlHpPGn1MuvDwktWak6iHq2Mc1aA1rLaGYNlNMe0W9Z075dS6BXT050RI3JD5-GGUnmNwfDo8fuS719Q=="
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIhKqAGqk0NY7IwXCM-nolWkOEff3NuWf3FcqWkv_owyD_qh0EWGMbQv0tRHg5W7g1n42cuh6H0qg7dtYMJ92V9ByFgHDqC7WSy9V4r2FvJ-EjFjiLGJSu__2jJjMmSobt50ToANk3MgkYJnEfWfc9d9yGxhf_ynZDADNXoivKWt21Jw=="
    }
   ],
   "p3": [
-   0.54,
-   0.25,
+   0.52,
+   0.27,
    0.21
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-13 20:46 HKT",
-  "lu": false,
+  "asof": "2026-12-13 21:02 HKT",
+  "lu": true,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
-   "view": "不值博",
-   "why": "愛華頓近期聯賽4場不勝且陣容短缺，作客面對防守尚算穩健的白禮頓難有全取三分優勢。",
+   "view": "不確定",
+   "why": "愛華頓近 5 場作客白禮頓不敗，但自身近 4 場聯賽亦告不勝，攻力平平下客勝勝率未見明顯價值。",
    "m": "勝負",
-   "o": 4.5,
-   "ev": -0.1263,
+   "o": 4.7,
+   "ev": -0.0875,
    "ps": 0.1941
   },
   "ou": {
    "line": 2.5,
-   "over": 0.52
+   "over": 0.51
   },
   "flags": [
    {
-    "fact": "白禮頓翼鋒三笘薰仍在康復中未知能否復出，球隊進攻端突破與創造力受削",
+    "fact": "白禮頓主力翼鋒三笘薰及前鋒伊雲費格遜因傷缺陣，球隊已連續 4 場英超未取得任何入球。",
     "side": "主",
     "impact": "中",
     "rng": "主 -0.2 至 -0.4 球",
-    "src": "GoonersGuide.com",
-    "date": "2026-12-13",
+    "src": "Sports Mole",
+    "date": "2026-12-12",
     "ok": true
    },
    {
-    "fact": "白禮頓隊長後衛路易斯·鄧克上陣成疑",
-    "side": "主",
+    "fact": "愛華頓近 5 次作客白禮頓取得 3 勝 2 和未嘗敗績，且白禮頓領隊靴仙拿在 12 月英超從未贏波（9 和 5 負）。",
+    "side": "兩隊",
     "impact": "小",
     "rng": "主 -0.1 至 -0.2 球",
-    "src": "GoonersGuide.com",
+    "src": "Flashscore",
     "date": "2026-12-13",
     "ok": true
    }
   ],
   "conflict": "",
-  "veto": [],
-  "lp": 1,
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "模型大分機率達 58.7%，但白禮頓主力進攻核心三笘薰傷缺且球隊聯賽已連續 4 場零入球，進攻轉化率極低，市場對大分抱持審慎態度。"
+   }
+  ],
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 00:54 HKT",
+   "asof": "2026-12-13 20:46 HKT",
    "lean": [],
    "p3": [
-    0.51,
-    0.27,
-    0.22
+    0.54,
+    0.25,
+    0.21
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.535
+    "over": 0.52
    }
   },
   "first": {
@@ -29013,5 +29012,539 @@
    }
   },
   "arena_asof": "2026-12-13 00:54 HKT"
+ },
+ "football|2026-12-13T14:00:00Z|Lincoln|Norwich": {
+  "summary": "諾域治聯賽雖保持9場不敗，但近5場錄得1勝4和（近4場連和），且主教練Clement因病休假由副手暫代，陣中亦有5名球員傷缺及2名成疑。林肯城由新帥Sheehan執教，剛仗主場2:0擊敗史篤城且連兩場主場零封，但整體勝率偏低。主流莊家普遍壓低客勝至2.00以下，考量客隊傷情及頻頻打和走勢，大熱客勝值博空間有限。",
+  "risk": "諾域治聯賽已累積9場不敗，整體實力與陣容深度仍高於林肯城，若客隊早段取得入球可能迅速掌控戰局。",
+  "src": [
+   {
+    "t": "footballwhispers.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnxpGHkkrqk4bXauiMoI9OKv8MNAYKWfHKATRnoGRTQJihL_BJCY00Cz1e8003o3J39B7LkUEJbiiLhkXUQQX2OpQqWBsiOkSu1g0989X4yplqSHBOJ5UtKhvFou-EO-vlXgt1Gwy0x8nHuUwidcsT2WLoaTE4PBfJhFi3FtcCrBz1a9TDjKbySRE="
+   },
+   {
+    "t": "oddschecker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEulAE-txPAc7gL6fckINllqEHxELwy0IRCbo3eVZ_m7hoTzf0f7iwIefvtC8ixodxgkiu026DC-HNwMhwXoD307CJ_u4JmehtR0aGlIB5aa3xiBmRjmD7apE0lNM7J0IzPMkgLWj0r2krTqlhspGZnSIbD9JsjN4bIMTCmzletqiAnxb168BcSmAKRw4NoJ12qgJBL7BhcTZrVbWPVlG9v4GIHCHnbKTVWITmS7QQXC-pl7lrsLWFbBCZCThfm1n2T"
+   },
+   {
+    "t": "beinsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtXeZKu2ZNkIcpJ7UwWjTudfER5OX3rwQt2R6-qBazrg_-5jO7wajJukjiDQzYdlhY4ozggBCKRMnKDmryoLIUXy50QrUJ-TaWoilftZbIlp3JTKI4rmuJ9kNNxy0I5-LaJe0JH1IVM1kn5Cn_85oC1mmWT0idp6h2ck0ebmu2WGYyDv0qsatpVPCBBrDtt1zpRhw="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoYnEIDdAcywE2KvK3qosXrxZ_Hek2jxo9QEFd3d4MPqnTs9E_VTq7xChOdHBN5VGTk4-bqxsbJKop0Bq8vGWCXndP6scXiQ7h0JtfPf6YtG0XiYM5RQ0bzmpfsE0bpDRSYhlyF7B2nUALZELmpQpv_VsodBACVtboSLjEzNJGtwzjwDi5_yNIqJEm5mrafltiRHlOTy9HdCJrI7UslDo="
+   }
+  ],
+  "p3": [
+   0.285,
+   0.28,
+   0.435
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-13 21:03 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "林肯城剛仗雖主場零封取勝，但近5場僅1勝實力依然處於下風，即便諾域治受傷兵及換代領軍困擾，主勝轉化率仍缺乏足夠支持。",
+   "m": "勝負",
+   "o": 3.25,
+   "ev": -0.1141,
+   "ps": 0.2726
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.49
+  },
+  "flags": [
+   {
+    "fact": "諾域治主教練Philippe Clement因健康問題休假由副手Ryan Garry暫代，且Traore、Ahmed、Forsyth、Diallo、Schwartau等5名球員確定傷缺，Mattsson與McConville上陣成疑",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "Football Whispers",
+    "date": "2026-12-13",
+    "ok": true
+   },
+   {
+    "fact": "林肯城剛以2:0擊敗史篤城，連續兩場主場保持不失球，主場防線表現顯著改善",
+    "side": "主",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Football Whispers",
+    "date": "2026-12-13",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.29,
+     0.32,
+     0.39
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.5
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 1.87
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "諾域治連續 4 場聯賽打和，林肯城主場防守近期穩健，和局有冷門價值。",
+     "m": "勝負",
+     "o": 3.5,
+     "ev": -0.0968,
+     "ps": 0.2581
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    },
+    "summary": "諾域治雖被市場睇好，但主帥 Philippe Clement 因健康問題休假、由副手 Ryan Garry 暫代，加上多名傷兵，客勝 2.2 賠率隱含約 45.5% 可能被高估。林肯城剛以 2:0 擊敗史篤城，兼連續兩場主場不失，防線有助主場受讓與和局。我估客勝下調至約 39%，和局約 32%高於市場隱含。總入球方面，諾域治近期多和、林肯城主場防守穩，略看淡大 2.5。",
+    "flags": [
+     {
+      "fact": "諾域治主教練 Philippe Clement 因健康問題休假，由副手 Ryan Garry 暫代領軍。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "諾域治 Mohamed Traore、Ali Ahmed、Gabriel Forsyth、Papa Diallo、Oscar Schwartau 因傷缺陣；Pelle Mattsson 與 Ruairi McConville 上陣成疑。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.4 球",
+      "src": "Football Whispers",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "林肯城由新主帥 Alan Sheehan 執教，新帥效應可能影響主場表現。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 +0.2 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "林肯城剛仗以 2:0 擊敗史篤城，並連續兩場主場保持不失球。",
+      "side": "主",
+      "impact": "小",
+      "rng": "客 -0.1 至 -0.2 球",
+      "src": "Football Whispers",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.31,
+     0.3,
+     0.39
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 3.25
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 1.667
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 1.87
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "3.25要求約30.8%勝率，我估31%；諾域治多名傷兵兼暫由副手領軍，而林肯近兩個主場零封，令主勝有輕微正值，但優勢非常薄。",
+     "m": "勝負",
+     "o": 3.25,
+     "ev": -0.1141,
+     "ps": 0.2726
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.44
+    },
+    "summary": "諾域治雖然聯賽9場不敗，但近5場有4場和波，而且同日資料顯示至少5名球員因傷缺陣、另有2人上陣成疑，主帥 Philippe Clement 亦因健康問題休假，令我對客勝估值低於賠率所反映水平超過3個百分點。林肯城近5場同樣只得1勝，但剛以2:0擊敗史篤城，而且連續兩個主場零封，配合諾域治近期和波偏多，我較傾向主隊受讓及小2.5。由於完全搵唔到正式或預計首發，無法確認傷兵以外有冇額外大輪換，因此信心只屬低至中。",
+    "flags": [
+     {
+      "fact": "諾域治 Mohamed Traore、Ali Ahmed、Gabriel Forsyth、Papa Diallo及Oscar Schwartau因傷缺陣，Pelle Mattsson與Ruairi McConville上陣成疑。",
+      "side": "客",
+      "impact": "大",
+      "rng": "客 -0.15 至 -0.45 球",
+      "src": "Football Whispers",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "諾域治主教練 Philippe Clement 因健康問題休假，由副手 Ryan Garry 暫代領軍。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.05 至 -0.20 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "林肯城由新主帥 Alan Sheehan 執教。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.10 至 +0.15 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.27,
+     0.33,
+     0.4
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低至中",
+      "o": 3.5
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "林肯城近五場只得一勝，主勝未高過3.25保本線；諾域治雖有傷缺同代帥，但缺陣是否主力不明，不足以確認冷門被低估。",
+     "m": "勝負",
+     "o": 3.25,
+     "ev": -0.1141,
+     "ps": 0.2726
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "諾域治近九場聯賽不敗，但近五場只得一勝四和、連續四場打和，作客面對剛以二比零擊敗史篤城、連續兩場主場零封的林肯城。客隊五人傷缺、兩人成疑，主帥Philippe Clement因健康問題休假、由Ryan Garry暫代，呢啲會壓低客勝、抬高和局。我估主勝約27%、和約33%、客勝約40%：和局較盤口隱含高出約七個百分點，客勝則低約六個百分點，主勝未高過保本線。射門數據不足，只因近期入球不多而略偏細2.5，未夠成明確值博。",
+    "flags": [
+     {
+      "fact": "諾域治主教練Philippe Clement因健康問題休假，由副手Ryan Garry暫代領軍作客",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "諾域治Mohamed Traore、Ali Ahmed、Gabriel Forsyth、Papa Diallo、Oscar Schwartau傷缺；Pelle Mattsson與Ruairi McConville上陣成疑",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.4 球",
+      "src": "Football Whispers",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "林肯城由新主帥Alan Sheehan執教",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.0 至 +0.2 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.35,
+     0.3,
+     0.35
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 3.25
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 1.87
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "林肯城新帥上場兼主場近況穩健，諾域治傷兵滿營加埋主帥缺陣，3.25 賠率低估主隊機會",
+     "m": "勝負",
+     "o": 3.25,
+     "ev": -0.1141,
+     "ps": 0.2726
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    },
+    "summary": "諾域治雖然 9 場不敗，但今仗面對嚴重傷兵危機（5 人確定缺陣、2 人成疑）兼主帥因健康問題休假，由副手暫代；林肯城換上新帥 Alan Sheehan、主場剛連續兩場零失球。市場開客勝 2.2 反映諾域治人手短缺，模型若只睇往績會高估客軍。",
+    "flags": [
+     {
+      "fact": "諾域治主帥 Philippe Clement 因健康問題休假，由副手 Ryan Garry 暫代領軍",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.15 至 -0.3 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "諾域治有 5 名球員確定因傷缺陣（Mohamed Traore、Ali Ahmed、Gabriel Forsyth、Papa Diallo、Oscar Schwartau），另有 Pelle Mattsson 與 Ruairi McConville 上陣成疑",
+      "side": "客",
+      "impact": "大",
+      "rng": "客 -0.3 至 -0.5 球",
+      "src": "Football Whispers",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "林肯城由新主帥 Alan Sheehan 執教",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.25 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "林肯城剛以 2:0 擊敗史篤城，連續兩場主場保持不失球",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.05 至 +0.15 球",
+      "src": "Football Whispers",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "why": "諾域治 5+ 人傷缺加主帥休假，模型若只按往績會高估客軍實力"
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "why": "同上，傷兵危機同主帥缺陣令諾域治讓球能力大減"
+     }
+    ],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.27,
+     0.3,
+     0.43
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 1.87
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "林肯主場近期防守表現較佳，而諾域治雖然九場不敗但近五場有四場和局；估計和局機率約30%，略高於3.5賠率所需的28.6%。",
+     "m": "勝負",
+     "o": 3.5,
+     "ev": -0.0968,
+     "ps": 0.2581
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "諾域治有五名傷兵，另有兩人上陣成疑，且主帥 Philippe Clement 因健康問題休假，由 Ryan Garry 暫代，削弱客隊穩定性；不過球隊聯賽九場不敗，近五場一勝四和，林肯近五場僅一勝但剛主場二比零取勝並連續兩場主場不失球。我的勝負估計為主勝27%、和局30%、客勝43%，客勝較市場隱含機率低約2.5個百分點，主勝則低約3.8個百分點。大小球估計大於2.5球46%，較市場約低6個百分點，傷兵、臨時領隊及兩隊近期防守表現令我偏向小球。",
+    "flags": [
+     {
+      "fact": "諾域治 Mohamed Traore、Ali Ahmed、Gabriel Forsyth、Papa Diallo 及 Oscar Schwartau 因傷缺陣，Pelle Mattsson 與 Ruairi McConville 上陣成疑。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.5 球",
+      "src": "Football Whispers",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "諾域治主教練 Philippe Clement 因健康問題休假，由副手 Ryan Garry 暫代領軍。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "林肯城由新主帥 Alan Sheehan 執教。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 +0.2 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "諾域治近五場聯賽一勝四和，連續四場和局；林肯城近五場聯賽僅一勝。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "總入球 -0.1 至 -0.4 球",
+      "src": "beIN SPORTS",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "林肯城剛以二比零擊敗史篤城，並連續兩場主場保持不失球。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.3 球；總入球 -0.1 至 -0.3 球",
+      "src": "Football Whispers",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.32,
+     0.31,
+     0.37
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "中",
+      "o": 1.667
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "中",
+      "o": 1.87
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "林肯城有換帥效應兼主場防守回穩，面對缺少主帥及多名傷兵的諾域治，主勝賠率具備一定值博率。",
+     "m": "勝負",
+     "o": 3.25,
+     "ev": -0.1141,
+     "ps": 0.2726
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    },
+    "summary": "諾域治雖然保持9場不敗，但近期遭遇4連和，加上主帥因健康問題休假及多名球員傷缺，實力大打折扣。林肯城換帥後剛在主場贏波兼連續兩場保持清白之身，士氣有所提升。預計主隊有力在主場搶分，甚至爆冷贏波，入球數偏向較少。",
+    "flags": [
+     {
+      "fact": "諾域治主教練 Philippe Clement 因健康問題休假，由副手 Ryan Garry 暫代領軍。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "林肯城由新主帥 Alan Sheehan 執教。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.3 球",
+      "src": "Oddschecker",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "諾域治有 Mohamed Traore 等5名球員因傷缺陣，另有2人上陣成疑。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.4 球",
+      "src": "Football Whispers",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-13 21:03 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英冠　主隊 Lincoln 對 客隊 Norwich，開賽 UTC 2026-12-13T14:00:00Z\n本地模型預期入球：主 1.2　客 1.96\n- 勝負 主勝 ：賠率 3.25，莊家隱含 29.4%，融合模型 27.3%\n- 勝負 和 ：賠率 3.5，莊家隱含 27.3%，融合模型 25.8%\n- 勝負 客勝 ：賠率 2.2，莊家隱含 43.4%，融合模型 46.9%\n- 大小 大 2.5：賠率 1.909，莊家隱含 49.5%，融合模型 53.1%\n- 大小 小 2.5：賠率 1.87，莊家隱含 50.5%，融合模型 46.9%\n- 讓球 主 0.5：賠率 1.667，莊家隱含 55.8%，融合模型 56.2%\n- 讓球 客 -0.5：賠率 2.1，莊家隱含 44.2%，融合模型 43.8%\n本系統過往實盤（模型推介）：大小 實盤 59 注、回報 +0.1%；勝負 實盤 31 注、回報 -14.1%；讓球 實盤 16 注、回報 -35.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n莊家 DraftKings：ml [3.25, 3.5, 2.2]；sp [0.5, 1.6666666666666665, 2.1]；tot [2.5, 1.9090909090909092, 1.8695652173913042]\n莊家 Bet365：ml [3.4, 3.7, 2.0]；tot [2.5, 1.8, 2.0]；sp [0.5, 1.83, 2.03]\n莊家 Bet&Win：ml [3.4, 3.6, 2.05]\n莊家 BetVictor：ml [3.4, 3.5, 1.95]\n莊家 Betfred：ml [3.2, 3.6, 1.95]\n莊家 Paddy Power：ml [3.4, 3.6, 2.0]\n莊家 Sky Bet：ml [3.3, 3.6, 2.0]\n莊家 Betfair 交易所：ml [3.6, 3.95, 2.08]；tot [2.5, 1.81, 2.14]；sp [0.5, 1.89, 2.09]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Scott Parker: 'Humongous pressure' lifted after West Ham win over Bristol City\nESPN 新聞標題：Wrexham boss 'almost lost for words' with referee as unbeaten run ends\nESPN 新聞標題：Wrexham's 7-game unbeaten run ended by loss at in-form Bolton\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**\n* [2026-12-13｜Football Whispers] 諾域治：Mohamed Traore、Ali Ahmed、Gabriel Forsyth、Papa Diallo 及 Oscar Schwartau 因傷缺陣；Pelle Mattsson 與 Ruairi McConville 上陣成疑。\n* 林肯城：搵唔到。\n\n**已公佈或預計首發**\n* 搵唔到。\n\n**換教練或輪換**\n* [2026-12-13｜Oddschecker] 諾域治主教練 Philippe Clement 因健康問題休假，由副手 Ryan Garry 暫代領軍；林肯城則由新主帥 Alan Sheehan 執教。\n\n**最近 5 場成績同狀態**\n* [2026-12-13｜beIN SPORTS] 諾域治近 5 場聯賽取得 1 勝 4 和（近期連續 4 場打和）；林肯城近 5 場聯賽僅得 1 勝。\n\n**其他重要新聞**\n* [2026-12-13｜Football Whispers] 諾域治聯賽已累積 9 場不敗；林肯城剛仗以 2:0 擊敗史篤城，連續兩場主場保持不失球。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 21 場嘅勝負機會率比市場差（平均 log loss 差 +0.016，負數代表好過市場）。"
  }
 }
