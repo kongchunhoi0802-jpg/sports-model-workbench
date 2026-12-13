@@ -140,10 +140,29 @@ def sel_price(row,m,s,line,nba):
         hl=line if s=='主' else -line
         if abs(row['sp'][0]-hl)<1e-9: return row['sp'][1 if s=='主' else 2]
     return None
+def fair_odds(row,x,nba):
+    """用 Pinnacle（或交易所／平均價）扣水後嘅勝率計「公平賠率」：馬會要高過呢個先抵買"""
+    m,s,line=x['m'],x['s'],x.get('line')
+    try:
+        if m=='勝負' and row.get('ml'):
+            P=devig(*row['ml']);i={'主勝':0,'和':1,'客勝':2}[s]
+            if nba: i={0:0,2:1}.get(i)
+            p=None if i is None or i>=len(P) else P[i]
+        elif m=='大小' and row.get('tot') and line is not None and abs(row['tot'][0]-line)<1e-9:
+            p=devig(row['tot'][1],row['tot'][2])[0 if s=='大' else 1]
+        elif m=='讓球' and row.get('sp') and line is not None and abs(row['sp'][0]-(line if s=='主' else -line))<1e-9:
+            p=devig(row['sp'][1],row['sp'][2])[0 if s=='主' else 1]
+        else: p=None
+        return round(1/p,3) if p else None
+    except Exception: return None
 def attach_books(rec,rows,nba=False):
     rows=[r for r in rows if r];rec['books']=rows
     fair_src=next((b for b in ('Pinnacle','Betfair 交易所','平均價') if any(r['b']==b for r in rows)),None);rec['fair_src']=fair_src
+    FR=next((r for r in rows if r['b']==fair_src),None)
     for x in rec['mkts']:
+        if FR:
+            fo=fair_odds(FR,x,nba)
+            if fo: x['fo']=fo
         best=None
         for row in rows:
             if row['b'] in AGG: continue

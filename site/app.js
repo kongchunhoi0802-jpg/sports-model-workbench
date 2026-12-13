@@ -1075,6 +1075,10 @@ function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Ob
     else if(L.some(l=>l.m===r.m||(hv(l.m)&&hv(r.m))))k='n';else k='c';
     if(k==='y')y++;else if(k==='n')n++;else c++;W.push([nm,k,p]);});return {y,n,c,t:E.length,W};}
 // AI 新角色：搵模型漏咗嘅事實，只可以否決，唔可以加注
+// 馬會要高過「公平價」先抵買（Pinnacle／交易所扣水後嘅勝率）
+function fairSrc(m){return m.fair_src==='平均價'?'多莊家平均價':(m.fair_src||'');}
+function fairHTML(m,r){if(!r.fo)return '<div class="pk-fair small mut">馬會價：冇 Pinnacle 賠率，對唔到</div>';
+  return `<div class="pk-fair small">馬會賠率要 <b class="amber mono">${r.fo.toFixed(2)}</b> 或以上先抵買<span class="mut">（${esc(fairSrc(m))} 公平價；低過就係買貴咗）</span></div>`;}
 function aiVeto(m,r){const a=m.ai;if(!a||!('flags' in a))return null;const E=[['Gemini',a],...Object.entries(a.arena||{}).filter(([n])=>!['Qwen','Qwen Max','Claude','DeepSeek','GLM'].includes(n))];
   const hit=v=>(v.flags||[]).length&&(v.veto||[]).some(z=>z.m===r.m&&z.s===r.s);const H=E.filter(([,v])=>hit(v));
   const on=hit(a)||2*H.length>=E.length;const w=H.length?(H[0][1].veto||[]).find(z=>z.m===r.m&&z.s===r.s):null;
@@ -1159,7 +1163,7 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];_PKD=[
     <header><span class="pk-n">#${i+1}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>
     <div class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</div>
     <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span>${isDog(r)?'<span class="tg d">冷門值博</span>':''}</div>
-    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率 / 勝率</small><b class="mono">${r.o.toFixed(2)}</b><small class="amber">${fmtP(r.ps)}</small></div></div>
+    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率 / 勝率</small><b class="mono">${r.o.toFixed(2)}</b><small class="amber">${fmtP(r.ps)}</small></div></div>${fairHTML(m,r)}
     <p class="pk-why">${esc(pkWhy1(x))}</p>
     ${aiShort(m,r)}
     <div class="pk-more">撳入睇詳情、AI 意見同記錄 ›</div>
