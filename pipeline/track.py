@@ -36,7 +36,7 @@ for sp in('football','nba'):
                 r['av']=int(r.get('ev') is not None and r['ev']>=.03 and (r.get('ag') or 0)>=-(-(r.get('n') or 0)//2))
             if r.get('lo') is None and late: r['lo']=r['o']
         T['matches'][k0]={'eid':m.get('eid') or old.get('eid'),'sp':sp,'utc':m['utc'],'lg':m.get('lg','NBA'),'home':m['home'],'away':m['away'],'snap':now.strftime('%Y-%m-%dT%H:%MZ'),
-            'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena','asof','stage','flags','veto','pv')} if m.get('ai') else None),'res':None}
+            'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena','asof','stage','flags','veto','pv','conflict','nd')} if m.get('ai') else None),'res':None}
         # 最早一次 AI 意見（之後重做都唔覆蓋），用嚟比較早分析同瞓前／臨場分析邊個準
         if old.get('ai0'): T['matches'][k0]['ai0']=old['ai0']
         elif m.get('ai'):
@@ -249,10 +249,21 @@ def votes(x,r):
         elif any((l.get('m')==r['m'] and l.get('s')==r['s']) or (hv(l.get('m')) and hv(r['m']) and _sd(l.get('s',''))==_sd(r['s']) and len(_sd(r['s']))==1) for l in L): y+=1
         elif any(l.get('m')==r['m'] or (hv(l.get('m')) and hv(r['m'])) for l in L): n+=1
     return y,n,len(E)
+def dedup(E):
+    """概率完全一樣嘅 AI 當一票（第一個保留）；資料不足（nd）嘅唔計"""
+    seen=set();out=[]
+    for v in E:
+        if v.get('nd'): continue
+        p=v.get('p3') or v.get('ml');k=json.dumps(p) if p else None
+        if k and k in seen: continue
+        if k: seen.add(k)
+        out.append(v)
+    return out
 def vetoed(x,m,s):
     """AI 否決：Gemini（有上網）否決，或者一半或以上 AI 否決，而且要有具體事實（flags）"""
     a=x.get('ai') or {};E=([a] if a else [])+[v for nm,v in (a.get('arena') or {}).items() if nm not in OLD]
-    hit=lambda v:bool(v.get('flags')) and any(z.get('m')==m and z.get('s')==s for z in (v.get('veto') or []))
+    E=dedup(E)
+    hit=lambda v:any(f.get('ok',True) for f in (v.get('flags') or [])) and any(z.get('m')==m and z.get('s')==s for z in (v.get('veto') or []))
     return int(bool(E) and (hit(a) or 2*sum(hit(v) for v in E)>=len(E)))
 PA={'yes':[],'no':[],'none':[]}
 for k,x in T['matches'].items():
