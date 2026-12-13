@@ -10,6 +10,7 @@ python calib.py || echo 'calib skipped'
 python ai_analysis.py
 python track.py
 python review.py || echo 'review skipped'
+python lineup_log.py || echo 'lineup log skipped'
 python learn.py || echo 'learn skipped'
 python learner.py || echo 'learner skipped'
 python ../tools/usage_log.py || echo 'usage log skipped'

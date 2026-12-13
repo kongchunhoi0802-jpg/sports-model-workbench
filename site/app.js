@@ -1088,6 +1088,13 @@ function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Ob
 // AI 新角色：搵模型漏咗嘅事實，只可以否決，唔可以加注
 // 馬會要高過「公平價」先抵買（Pinnacle／交易所扣水後嘅勝率）
 function fairSrc(m){return m.fair_src==='平均價'?'多莊家平均價':(m.fair_src||'');}
+function luHTML(m,r){const Lg=((DATA.track||{}).lineup||{}).log||{},x=Lg[`football|${m.utc}|${m.home}|${m.away}`];if(m.sport!=='football'||!x)return '';
+  const side=['主勝','主'].includes(r.s)?'h':['客勝','客'].includes(r.s)?'a':null,f=(t,v)=>`${esc(zh(t))} 冇上 ${v.miss.length} 個主力${v.miss.length?'：'+v.miss.slice(0,5).map(esc).join('、'):''}`;
+  const bad=side&&x[side].miss.length>=2;return `<div class="pk-fair small ${bad?'neg':'mut'}">首發已公佈：${f(m.home,x.h)}；${f(m.away,x.a)}${bad?'。你買嗰邊缺咗 2 個或以上主力，要小心':''}</div>`;}
+function luSum(){const U=(DATA.track||{}).lineup;if(!U||!U.n_log)return '';const f=(l,x)=>x&&x.n?`${l}：${x.n} 注，中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:`${l}：未有`;
+  return `<details class="pk-safe fold"><summary><h3>首發測試（決定值唔值得俾錢買傷兵資料）</h3></summary><p class="small mut">用 ESPN 免費數據：開波前約 1 小時首發公佈後，同每隊最近 ${U.rule.NLAST} 場比較，最近 ${U.rule.NLAST} 場正選 ${U.rule.NCORE} 場或以上但今場冇上，就算「主力冇上」。已記錄 ${U.n_log} 場。</p>
+  <p class="small">精選入面：${f('買嗰邊缺 2 個或以上主力',U.mine)}；${f('買嗰邊冇乜缺',U.ok)}；${f('對手缺 2 個或以上主力',U.opp)}。</p>
+  <p class="small">${U.decision==='useful'?'<b class="pos">結論：主力缺陣資料有用</b>，缺主力嗰組明顯差啲，值得考慮俾錢買早一日知嘅傷兵資料（API-Football 每月 US$19）。':U.decision==='not_useful'?'<b>結論：主力缺陣資料幫唔到手</b>，兩組成績差唔多，唔使俾錢。':`「缺主力」嗰組要夠 30 注先有結論（而家 ${U.mine.n||0} 注）。`}</p></details>`;}
 function fairHTML(m,r){if(!r.fo)return '<div class="pk-fair small mut">馬會價：冇 Pinnacle 賠率，對唔到</div>';
   return `<div class="pk-fair small">馬會賠率要 <b class="amber mono">${r.fo.toFixed(2)}</b> 或以上先抵買<span class="mut">（${esc(fairSrc(m))} 公平價；低過就係買貴咗）</span></div>`;}
 function aiVeto(m,r){const a=m.ai;if(!a||!('flags' in a))return null;const E=[['Gemini',a],...Object.entries(a.arena||{}).filter(([n])=>!['Qwen','Qwen Max','Claude','DeepSeek','GLM'].includes(n))];
@@ -1186,13 +1193,13 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];_PKD=[
     <header><span class="pk-n">#${i+1}</span><b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>
     <div class="pk-meta">${pkTime(m)}　${m.sport==='nba'?'NBA':esc(m.lg)}</div>
     <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span>${isDog(r)?'<span class="tg d">冷門值博</span>':''}</div>
-    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率 / 勝率</small><b class="mono">${r.o.toFixed(2)}</b><small class="amber">${fmtP(r.ps)}</small></div></div>${fairHTML(m,r)}
+    <div class="pk-main"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.stake?'pos':'mut'}">${x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率 / 勝率</small><b class="mono">${r.o.toFixed(2)}</b><small class="amber">${fmtP(r.ps)}</small></div></div>${fairHTML(m,r)}${luHTML(m,r)}
     <p class="pk-why">${esc(pkWhy1(x))}</p>
     ${aiShort(m,r)}
     <div class="pk-more">撳入睇詳情、AI 意見同記錄 ›</div>
   </article>`;}).join('')}</div>${pkAiSum()}
   
-  <h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkDropHTML()}`;
+  <h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkDropHTML()}${luSum()}`;
   $$('#pk-body .pk').forEach(c=>{const f=()=>pkDetail(L[+c.dataset.i],+c.dataset.i);c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))f();});});
   $$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkFullBind();}
 function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
