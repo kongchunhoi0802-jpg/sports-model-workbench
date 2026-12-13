@@ -19104,8 +19104,7 @@
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-13 00:51 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：荷甲　主隊 Willem II 對 客隊 Den Haag，開賽 UTC 2026-12-13T13:30:00Z\n本地模型預期入球：主 1.58　客 1.46\n- 勝負 主勝 ：賠率 2.65，莊家隱含 35.8%，融合模型 32.7%\n- 勝負 和 ：賠率 3.6，莊家隱含 26.3%，融合模型 26.4%\n- 勝負 客勝 ：賠率 2.5，莊家隱含 37.9%，融合模型 40.9%\n- 大小 大 2.5：賠率 1.645，莊家隱含 56.6%，融合模型 58.2%\n- 大小 小 2.5：賠率 2.15，莊家隱含 43.4%，融合模型 41.8%\n- 讓球 主 0.5：賠率 1.513，莊家隱含 61.3%，融合模型 61.1%\n- 讓球 客 -0.5：賠率 2.4，莊家隱含 38.7%，融合模型 38.9%\n本系統過往實盤（模型推介）：大小 實盤 22 注、回報 +22.7%；勝負 實盤 13 注、回報 -38.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。 / 下次要留意兩隊實際埋門效率同近況攻力，唔好淨係睇模型畀嘅概率，要配合射正次數去修正。\n莊家 DraftKings：ml [2.65, 3.6, 2.5]；sp [0.5, 1.5128205128205128, 2.4]；tot [2.5, 1.6451612903225805, 2.15]\n莊家 Bet365：ml [2.75, 3.5, 2.5]；tot [2.5, 1.67, 2.15]；sp [0.0, 2.0, 1.8]\n莊家 Bet&Win：ml [2.75, 3.6, 2.37]\n莊家 BetVictor：ml [2.7, 3.6, 2.38]\n莊家 Betfred：ml [2.75, 3.4, 2.3]\n莊家 Paddy Power：ml [2.7, 3.4, 2.3]\n莊家 Sky Bet：ml [2.6, 3.3, 2.25]\n莊家 Betfair 交易所：ml [2.8, 3.65, 2.58]；tot [2.5, 1.6, 2.24]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據；資料互相矛盾時要指出。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：PSV make improved bid for Kevin De Bruyne, Napoli star open to move - sources\nESPN 新聞標題：Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December\nESPN 新聞標題：Soccer's best 2026-27 kits: The most stylish jerseys you probably missed\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n- **傷兵及停賽**：威廉二世有胡馬（膝傷）、拉赫卡（腹股溝）、雲阿斯特（肩傷）缺陣，史譚傷勢未及復出；海牙有賴希爾（腹股溝）傷缺，穆達上仗傷出成疑，雙方無確認停賽。\n- **預計首發**：威廉二世（4-1-4-1）由軒恩單箭頭、韋希拿坐鎮中場；海牙（4-2-3-1）由艾杜亞度突前，洛迪亞與雲美咸支援。\n- **教練與輪換**：威廉二世新帥史特普上任後漸見起色；海牙維持由史泰恩執教。\n- **近5場狀態**：威廉二世1勝3和1負（上仗1-0贏飛燕諾奪聯賽首勝，3場不敗）；海牙1勝1和3負（聯賽兩連敗）。\n- **其他新聞**：榜尾護級戰（第18位主場迎戰第17位）。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你信心「低」嘅傾向 14 注，平均回報 -12%。"
+  "arena_asof": "2026-12-13 00:51 HKT"
  },
  "football|2026-12-13T16:15:00Z|Rennes|Monaco": {
   "summary": "雷恩雖迎來兩連勝，但正處於看守領隊坦保列最後一仗執教的過渡期，且主力門將森巴傷缺與施舒巴停賽對防守影響顯著。摩納哥近5場3勝2和保持不敗，狀態更為穩定。盤口與模型差距極微，雷恩讓球缺乏明確值博空間。",
@@ -29216,73 +29215,80 @@
   "arena_asof": "2026-12-13 21:03 HKT"
  },
  "football|2026-12-13T14:00:00Z|Sudtirol|Verona": {
-  "summary": "維羅納實力略佔優勢但客場表現飄忽，前場有 Tomás Suslov 等傷缺對組織力有少許影響；蘇迪路防守端亦有 Fabian Tait 及 Marco Varnier 等缺陣，兩隊近況皆呈現起伏，客讓半球盤口屬合理偏硬。",
-  "risk": "維羅納前場關鍵主力 Suslov 缺陣，若 Amin Sarr 亦未能正選，進攻轉化率可能低於預期。",
+  "summary": "蘇迪路本場擺出 5-4-1 密集防守陣式，主場踢法預計偏向保守；維羅納近五場僅取一勝且防線持續失球，作客讓半球存在隱憂。盤口顯示各主流莊家客勝賠率在 1.90 至 2.10 之間分歧偏大，大小球則持續偏向 2.5 球細波。",
+  "risk": "蘇迪路 5-4-1 鐵桶陣或令比賽陷入膠著，維羅納若未能早段破門容易失分和局收場。",
   "src": [
    {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4PTJnB3iRSKggw1lHhTYQIKoVadRXI0WGjUbXa1nBVERxhtjurtM-GgVQ9VdycKHHH66gTUCWvU9jP9d5mdsEhk9ea_JLedJwis_3cnaWQlY5tyHRmZzk9akr9WMiokGTk5cZHvVXm0pHRx1-Ze5T232PPgMdHZS53IIn2eZd4KYJrXWkuKudWZOQfEwC5g=="
+    "t": "sky.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKRzKbqcEf9gVazUKGQnjVuurLCEyxAd19CQxf23ZsXlGnnD6rgy7x2qnk0e0wv-APdjekPJTI0dNL-KnILniTcTFMgQ1LLuRQuj5TuvHiUuE7iUS7jpI2dCR8JfrGk5TalbhE0XR3LZn1c_0v1JZiLgIiuL9z-pb38-bo9gqwDmg_st9WRO_gOg1JvrEg4dG252tav-9j"
    },
    {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9fTslVpbrKdHR9CB_RqcPrfUFt4UWlWjqd7N_MWKtUqBjJE6MeMh9qFaylwWgpDBdPYn-nsNz1QUYIYvk1SSiIqTmt0nJMwXhfERzL0dqijss9pDLiUVUPAMBBDWxc1bXgk66USSFASdoIwUHY2WxGaUeiR0LmWsS9QLnR5LhKNow0wxQutdJnyE8Dwo1To1QZ9JEYT9UNvx1yfED-57vEtM9PROvUA=="
-   },
-   {
-    "t": "bottadiculo.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnOm1tgoHevGmcOq5tW_vUCEmDFAZm2ykjljkVQJE1yqCw7lPBZ6IskaR1l9_ZEH9cQk21xhn99tIRZt0snL-TZrTjo_PxaM6Y3EjNrsWBTu45NfcHusxgcxXUMPgzVUrMsI-wYEg_sfDmTrGDrXowQXPguutQYEcbn60EC3oUWBpBbrCqs_A6umDKHMu_KJs8XpmvdA7PwZMj9ID2"
+    "t": "virgilio.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmLdSLLuKKDqNdVbCCKUEGNlKajqLizsfOwdtxGlmL1BIew2IcN0Ykh749-od5nIc-TYfWTBZW6m20kin6GwsNJP-IkWfBInp3Umn2zjf7MXsgadawWwnStkj2KDZ5wamAhkdAWNnnJ-7OMWjjdwidfpj7-nNlVnna-DmPlMW0u4ojbwXnO9_8mJVrOg=="
    },
    {
     "t": "foxsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfd21kApOdqs9t32Mn43ZMdCwAkOLSNtikfPUC3Jwjdkh_E06Ue3uV8G32JILek6c-1VYsfqk35ivoaJTWKkKZLq2pF4lKU2ln_21O87Hj1AEPD12_OdUf9dLhS8Rrd15YsrqnyCpzmwCcbfctCyjvgnFqG55Cb31MeSg4bb7OMLUQIiPKgANmy3PrPwlVlmMhoKUDIhdJITZZMDKV"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTYZiKzVv7_BzCb6c5bakR45tCJcmN0K5AZXX51qe6H7rMfOcz_eXmubL7GK-s5_qbLTSXgF0j5CUEWcwaEVqPHa0F_pwe_wCPHD2hYeTOh0LXoY8Dph3RJhpxng2Bq5f9eck13dMAMTWzOFo5-gq0q75W78ClOHODBZzG_R5P18i4gP1mg_Z1hOFBXrhHYzr8cC4q6W7OKXKTTyFv"
    }
   ],
   "p3": [
-   0.23,
-   0.29,
+   0.24,
+   0.28,
    0.48
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-13 21:17 HKT",
-  "lu": false,
+  "asof": "2026-12-13 21:31 HKT",
+  "lu": true,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
-   "s": "和",
-   "view": "不確定",
-   "why": "蘇迪路主場防守具韌性，但後防受傷病困擾，面對火力平平的維羅納雖有守和可能，但整體賠率值博率不足以提供足夠安全邊際。",
+   "s": "主勝",
+   "view": "不值博",
+   "why": "蘇迪路排陣過於被動且近期進攻火力偏弱，即便受讓亦難有足夠威脅反擊取勝。",
    "m": "勝負",
-   "o": 3.25,
-   "ev": -0.1048,
-   "ps": 0.2754
+   "o": 3.65,
+   "ev": -0.195,
+   "ps": 0.2206
   },
   "ou": {
    "line": 2.5,
-   "over": 0.48
+   "over": 0.49
   },
-  "flags": [
-   {
-    "fact": "維羅納主力中場 Tomás Suslov、Mattia Compagnon 因傷缺陣，Amin Sarr 輕傷出戰成疑",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.15 至 -0.25 球",
-    "src": "WhoScored.com",
-    "date": "2026-12-11",
-    "ok": true
-   },
-   {
-    "fact": "蘇迪路防線 Marco Varnier、Hamza El Kaouakibi 及 Fabian Tait 傷缺",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "SportsGambler",
-    "date": "2026-12-11",
-    "ok": true
-   }
-  ],
+  "flags": [],
   "conflict": "",
   "veto": [],
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-13 21:17 HKT",
+   "lean": [],
+   "p3": [
+    0.23,
+    0.29,
+    0.48
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.48
+   }
+  },
+  "first": {
+   "asof": "2026-12-13 21:17 HKT",
+   "lean": [],
+   "p3": [
+    0.23,
+    0.29,
+    0.48
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.48
+   }
+  },
+  "stage": "late",
   "arena": {
    "DeepSeek Pro": {
     "p3": [
@@ -29614,47 +29620,45 @@
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-13 21:17 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意乙　主隊 Sudtirol 對 客隊 Verona，開賽 UTC 2026-12-13T14:00:00Z\n本地模型預期入球：主 1.24　客 1.14\n- 勝負 主勝 ：賠率 3.8，莊家隱含 24.9%，融合模型 22.1%\n- 勝負 和 ：賠率 3.25，莊家隱含 29.1%，融合模型 27.5%\n- 勝負 客勝 ：賠率 2.05，莊家隱含 46.1%，融合模型 50.4%\n- 大小 大 2.5：賠率 1.952，莊家隱含 47.5%，融合模型 49.3%\n- 大小 小 2.5：賠率 1.769，莊家隱含 52.5%，融合模型 50.7%\n- 讓球 主 0.5：賠率 1.741，莊家隱含 52.9%，融合模型 50.9%\n- 讓球 客 -0.5：賠率 1.952，莊家隱含 47.1%，融合模型 49.1%\n本系統過往實盤（模型推介）：大小 實盤 59 注、回報 +0.1%；勝負 實盤 31 注、回報 -14.1%；讓球 實盤 16 注、回報 -35.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n【模型比市場睇好得多嘅選項（最需要你查證點解市場唔同意）】勝負 客勝 ：模型 50.4% vs 市場 46.1%\n莊家 DraftKings：ml [3.8, 3.25, 2.05]；sp [0.5, 1.7407407407407407, 1.9523809523809523]；tot [2.5, 1.9523809523809523, 1.7692307692307692]\n莊家 Bet365：ml [3.9, 3.4, 1.9]；tot [2.5, 2.0, 1.8]；sp [0.5, 1.83, 1.98]\n莊家 Bet&Win：ml [3.7, 3.4, 1.98]\n莊家 BetVictor：ml [3.6, 3.3, 1.95]\n莊家 Betfred：ml [3.6, 3.3, 1.95]\n莊家 Paddy Power：ml [3.75, 3.3, 1.91]\n莊家 Sky Bet：ml [3.6, 3.2, 1.91]\n莊家 Betfair 交易所：ml [3.95, 3.4, 2.0]；tot [2.5, 2.0, 1.85]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：USMNT's Gianluca Busio helps Venezia return to Serie A\nESPN 新聞標題：Ashley Cole 'discouraged' by coaching opportunities in England\nESPN 新聞標題：Ashley Cole wins first match in management as Cesena defeat Catanzaro\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽：**\n* [2026-12-11｜WhoScored.com] 蘇迪路有 Hamza El Kaouakibi、Fabian Tait 缺陣；[2026-12-11｜SportsGambler] Marco Varnier 傷缺。維羅納有 Seid Korac、Tomás Suslov、Mattia Compagnon 缺陣，Amin Sarr 輕傷出戰成疑。\n* [2026-12-11｜Bottadiculo] 雙方均無球員停賽。\n\n**預計首發：**\n* [2026-12-11｜WhoScored.com] \n  * 蘇迪路 (3-4-2-1)：Plizzari；Stivanello、Giorgini、Veroli；Davì、Tronchin、Rispoli、Molina；Vasic、Lopes；Mixtur。\n  * 維羅納 (4-4-2)：Perilli；Zappa、Slotsager、Edmundsson、Frese；Sezonienko、Iannoni、Serdar、Livramento；Mulattieri、Mosquera。\n\n**換教練或輪換：**\n* 換教練：搵唔到。\n* [2026-12-11｜Bottadiculo] 蘇迪路鋒將 Vasco Lopes 預計重返正選；維羅納預計由 Mulattieri 與 Mosquera 組成雙前鋒。\n\n**最近 5 場成績同狀態：**\n* [2026-12-12｜FOX Sports] \n  * 蘇迪路（2勝1和2負）：2-0 勝恩波利、1-1 和阿韋利諾、0-2 負曼圖亞、1-4 負巴勒莫、1-0 勝克雷莫納。\n  * 維羅納（1勝2和2負）：1-0 勝阿韋利諾、2-2 和巴勒莫、2-2 和恩波利、1-2 負維圖斯恩特拉、0-2 負切塞納。\n\n**其他重要新聞：**\n* [2026-12-10｜Calcio Hellas] 本場主裁判確認由 Edoardo Manedo Mazzoni 擔任。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 21 場嘅勝負機會率比市場差（平均 log loss 差 +0.016，負數代表好過市場）。",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意乙　主隊 Sudtirol 對 客隊 Verona，開賽 UTC 2026-12-13T14:00:00Z\n本地模型預期入球：主 1.24　客 1.14\n- 勝負 主勝 ：賠率 3.8，莊家隱含 24.9%，融合模型 22.1%\n- 勝負 和 ：賠率 3.25，莊家隱含 29.1%，融合模型 27.5%\n- 勝負 客勝 ：賠率 2.05，莊家隱含 46.1%，融合模型 50.4%\n- 大小 大 2.5：賠率 1.952，莊家隱含 47.5%，融合模型 49.3%\n- 大小 小 2.5：賠率 1.769，莊家隱含 52.5%，融合模型 50.7%\n- 讓球 主 0.5：賠率 1.741，莊家隱含 52.9%，融合模型 50.9%\n- 讓球 客 -0.5：賠率 1.952，莊家隱含 47.1%，融合模型 49.1%\n本系統過往實盤（模型推介）：大小 實盤 59 注、回報 +0.1%；勝負 實盤 31 注、回報 -14.1%；讓球 實盤 16 注、回報 -35.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n【模型比市場睇好得多嘅選項（最需要你查證點解市場唔同意）】勝負 客勝 ：模型 50.4% vs 市場 46.1%\n莊家 DraftKings：ml [3.8, 3.25, 2.05]；sp [0.5, 1.7407407407407407, 1.9523809523809523]；tot [2.5, 1.9523809523809523, 1.7692307692307692]\n莊家 Bet365：ml [3.9, 3.4, 1.9]；tot [2.5, 2.0, 1.8]；sp [0.5, 1.83, 1.98]\n莊家 Bet&Win：ml [3.7, 3.4, 1.98]\n莊家 BetVictor：ml [3.6, 3.3, 1.95]\n莊家 Betfred：ml [3.6, 3.3, 1.95]\n莊家 Paddy Power：ml [3.75, 3.3, 1.91]\n莊家 Sky Bet：ml [3.6, 3.2, 1.91]\n莊家 Betfair 交易所：ml [3.95, 3.4, 2.0]；tot [2.5, 2.0, 1.85]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：USMNT's Gianluca Busio helps Venezia return to Serie A\nESPN 新聞標題：Ashley Cole 'discouraged' by coaching opportunities in England\nESPN 新聞標題：Ashley Cole wins first match in management as Cesena defeat Catanzaro\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽：**\n* [2026-12-11｜WhoScored.com] 蘇迪路有 Hamza El Kaouakibi、Fabian Tait 缺陣；[2026-12-11｜SportsGambler] Marco Varnier 傷缺。維羅納有 Seid Korac、Tomás Suslov、Mattia Compagnon 缺陣，Amin Sarr 輕傷出戰成疑。\n* [2026-12-11｜Bottadiculo] 雙方均無球員停賽。\n\n**預計首發：**\n* [2026-12-11｜WhoScored.com] \n  * 蘇迪路 (3-4-2-1)：Plizzari；Stivanello、Giorgini、Veroli；Davì、Tronchin、Rispoli、Molina；Vasic、Lopes；Mixtur。\n  * 維羅納 (4-4-2)：Perilli；Zappa、Slotsager、Edmundsson、Frese；Sezonienko、Iannoni、Serdar、Livramento；Mulattieri、Mosquera。\n\n**換教練或輪換：**\n* 換教練：搵唔到。\n* [2026-12-11｜Bottadiculo] 蘇迪路鋒將 Vasco Lopes 預計重返正選；維羅納預計由 Mulattieri 與 Mosquera 組成雙前鋒。\n\n**最近 5 場成績同狀態：**\n* [2026-12-12｜FOX Sports] \n  * 蘇迪路（2勝1和2負）：2-0 勝恩波利、1-1 和阿韋利諾、0-2 負曼圖亞、1-4 負巴勒莫、1-0 勝克雷莫納。\n  * 維羅納（1勝2和2負）：1-0 勝阿韋利諾、2-2 和巴勒莫、2-2 和恩波利、1-2 負維圖斯恩特拉、0-2 負切塞納。\n\n**其他重要新聞：**\n* [2026-12-10｜Calcio Hellas] 本場主裁判確認由 Edoardo Manedo Mazzoni 擔任。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 21 場嘅勝負機會率比市場差（平均 log loss 差 +0.016，負數代表好過市場）。"
+  "arena_asof": "2026-12-13 21:17 HKT"
  },
  "football|2026-12-13T14:30:00Z|Mainz|Freiburg": {
-  "summary": "費雷堡近 5 場聯賽錄得 3 勝 2 和保持不敗，目前高居聯賽第 4 位；美恩斯近況則稍顯起伏，近 5 場 2 勝 3 負且有主力 Kohr 缺陣。盤口上美恩斯僅讓平半/平手，雙方實力接近，費雷堡作客仍具抗衡力。",
-  "risk": "兩隊今季均錄得多個頭槌入球，死球威脅大，防守稍有疏忽易轉化為入球。",
+  "summary": "美恩斯近期聯賽奪兩連勝包括擊敗萊比錫，但防守中場高亞傷缺且近6場主場輸4場，對賽近10次更未嘗一勝。費雷堡各項賽事作客4連勝，惟周中剛戰畢歐協聯體能稍受考驗，盤口各家分歧較大，走勢膠着。",
+  "risk": "費雷堡剛出戰歐協聯作客體能或有折損，而美恩斯主場表現持續飄忽，雙方不確定性均高。",
   "src": [
    {
-    "t": "bundesliga.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtq_ufXQ13NRt0y8tw5qy8_zMq_t_hlruD_SRfdJcCsD8wUilduzhUrEqlzAyr-MXsiqeOUQrwQVia5WDZ2-n545YTzNPfB_1UEtnCGzBbmqRGd88eYrNP3uqSgw33HiYflVHtr9l9mee4hXboZDs2CHV-UR2KevKBF4aG8y8-TuEZhevlsafIgZcPKwySaaCmQXGZ4dMv-BWRUJo="
+    "t": "footballwhispers.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHHkQn9YxgmRYq4UMW4Jq0VLtDeeiwABME1C-dpwuhCQjnoiO4Fip_zqNc5P3WcCZ_7ZWxTPw68WhTjleaMkIWqUGaiGgE9NJH8VTwinBhn0Whw3HsW73JsP_YfgdXwhI0Zl05H01--cQpPzXiVje4IUa4jruGiRetTpEQvZP0KniqEQLNJBPYn1nE"
    },
    {
-    "t": "thescore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh_92zky6XBrmEUVqd0-RJXv8FGhbK0fXBFUnDP-x0t_6JRXUM6mfz0bk33zSQeI_LT9Ub_X8TcoSGX50rVsaTVcB63iguZXu5omUZ5u6Z4f-S-ccLbkJldiQXGl4xJDcG"
+    "t": "footballwhispers.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYTzZJE5BvUT7gRUIs0gPEkEPcR_hc3C9NWdP_9u1JB_H0PjbRlaVuL0beBKdcUJ_q7CLeKudauifide9366oft0Hp6RpFizAFRlNM9qpXYqdLsUBlunboItvhJhuWy5Jk6AfzjqNJt1YqGzp9MRk2DqBP20Is_7f9f4ocxPx6uSKoB9RGx5U6s0b0"
    },
    {
-    "t": "bundesliga.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD79b9UQ2zSOcEmjwOF0t5Kq-2PoyEvrr49TYNyi9n-RqZAlOxCKm1K9B_TnnU6iM36mK2DbFjhT8w2_8obDKepy-Pzi5wvGRrCWn_dnNwoX-Bf2zTEP4xP5q4vTzOhLQf6qTFn5NZYqK2qUb2B-QhYi6tGd34pYWYi3DA5wHqKvqilvBjb9h8c79twDgZWF_TiRTIgffAKECEjSBxIFqZNWH2gQ=="
+    "t": "oddschecker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwy2yrPo-ds7DR4J6fwj2KYC7jkteOEiaXbF5TxZIt62-PwnTUJscK-8hdQRO5CxA2wO23ps8rY4gZh5MLX_3IdUBWZ1kIhVUy246mIVJFBZSAK6VqiJTOo8tGByrEaHD_m_rykIy4b_o-z1JdTNEGWmnQg5P_hNhqvDK6QMJPFzWj0TOm-k8UaSxywOOPrUGjscGRYKg7rbZIdwyKaldBxjTDhvzMVDksA4UFgcP6QYQ5FKY="
    },
    {
-    "t": "bundesliga.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqnhkbd7XXzdBM8BVWg_EEFCMkfTsQ-DPPQaTYBxusJCP4y8z7ntBnP5sSVCXf36Ykyub5F2UkUB5B2VquJgZte_3v-oeAPbbbrEv5lpBGbPaT7fcO4yB5EBp3h3kZbrTQWI39PDkDul7EiNB0-EAps40nhz3PbjFewFvWlxtE3RPR4AHg5OSmaJ1gOSQV7jqR8J5bPpM3tzTKW2Uabv310qhhiZOHlC30ECgv7b8ieXDHIMBz-uOx"
+    "t": "footballwhispers.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYTzZJE5BvUT7gRUIs0gPEkEPcR_hc3C9NWdP_9u1JB_H0PjbRlaVuL0beBKdcUJ_q7CLeKudauifide9366oft0Hp6RpFizAFRlNM9qpXYqdLsUBlunboItvhJhuWy5Jk6AfzjqNJt1YqGzp9MRk2DqBP20Is_7f9f4ocxPx6uSKoB9RGx5U6s0b0"
    }
   ],
   "p3": [
-   0.385,
-   0.285,
+   0.38,
+   0.29,
    0.33
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-13 21:20 HKT",
+  "asof": "2026-12-13 21:31 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不確定",
-   "why": "費雷堡近況 5 場不敗且排名前列，客勝 2.7 具一定吸引力，但作客美恩斯防守硬朗，客勝缺乏決定性優勢。",
+   "why": "費雷堡作客4連勝且往績佔優，但周中歐戰雙線作戰消耗體能，客勝賠率2.7未見明顯超值溢價。",
    "m": "勝負",
    "o": 2.7,
    "ev": -0.1322,
@@ -29666,30 +29670,30 @@
   },
   "flags": [
    {
-    "fact": "美恩斯中後場主力 Kohr 因腳踝受傷缺陣",
+    "fact": "美恩斯中場高亞（Dominik Kohr）因傷缺陣",
     "side": "主",
     "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "Bundesliga.com",
-    "date": "2026-12-12",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "Football Whispers",
+    "date": "2026-12-13",
     "ok": true
    }
   ],
   "conflict": "",
   "veto": [],
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-13 12:42 HKT",
+   "asof": "2026-12-13 21:20 HKT",
    "lean": [],
    "p3": [
-    0.39,
-    0.28,
+    0.385,
+    0.285,
     0.33
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.53
+    "over": 0.52
    }
   },
   "first": {
