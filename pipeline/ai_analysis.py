@@ -75,10 +75,10 @@ def prompt(sp,m):
 2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。
 3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。
 4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。
-5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。
+5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。
 6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。
 7. 只輸出一個 JSON 物件，不要其他文字：
-{{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"dog":{{"s":"冷門選項，例如 客勝","view":"值博|不值博|不確定","why":"一兩句理由"}},"risk":"一句主要風險","flags":[{{"fact":"具體事實（邊個、點解、幾時公佈）","side":"主|客|兩隊","impact":"小|中|大","src":"來源名稱"}}],"veto":[{{"m":"勝負|讓球|大小","s":"選項","why":"用邊條事實解釋市場點解唔同意模型"}}],"src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
+{{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"dog":{{"s":"冷門選項，例如 客勝","view":"值博|不值博|不確定","why":"一兩句理由"}},"risk":"一句主要風險","flags":[{{"fact":"具體事實（邊個、點解、幾時公佈）","side":"主|客|兩隊","impact":"小|中|大","range":"影響範圍，例如 主 -0.1 至 -0.3 球","src":"來源名稱"}}],"veto":[{{"m":"勝負|讓球|大小","s":"選項","why":"用邊條事實解釋市場點解唔同意模型"}}],"src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
 USED={}
 def _gem(rl,mdl,text,search):
     body={'contents':[{'role':'user','parts':[{'text':text}]}],'generationConfig':{'temperature':0.2}}
@@ -199,6 +199,9 @@ def indep(p):
     if AITX.get('Gemini'): p=p.replace('\n'+AITX['Gemini'],'')
     p=p.replace('如果沒有明確優勢，lean 用空陣列。','lean 只放你估嘅機會率高過賠率保本所需（1/賠率）嘅選項；如果冇，用空陣列。')
     return p
+import hashlib,inspect
+PV=hashlib.sha1((inspect.getsource(brief)+inspect.getsource(prompt)+inspect.getsource(indep)).encode()).hexdigest()[:6]  # 提示詞版本號：改提示詞就自動變
+print('提示詞版本',PV)
 def arena(sp,m,p,only=None):
     out={};p=indep(p);L=list(only or ARENA);HL['at']+=len(L)
     def one(mdl):
@@ -206,7 +209,7 @@ def arena(sp,m,p,only=None):
         except Exception as e: return mdl,None,e
     with ThreadPoolExecutor(max_workers=len(L) or 1) as ex: R=list(ex.map(one,L))  # 四個 AI 同時做，唔使一個等一個
     for mdl,c,e in R:
-        if c is not None: out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary','flags','veto')},ind=1)
+        if c is not None: out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary','flags','veto','pv')},ind=1)
         else: print('arena fail',mdl,repr(e)[:120]);HL['af']+=1;HL['am']=f'{ARENA_NAME.get(mdl,mdl)}：{repr(e)[:80]}'
     return out
 def call(sp,m):
@@ -251,7 +254,7 @@ def clean(sp,m,v):
         except Exception: return None
     out={'summary':str(v.get('summary',''))[:600],'risk':str(v.get('risk',''))[:200],'src':v.get('src',[]),
          'p3':norm(v.get('p3'),3) if sp!='nba' else None,'ml':norm(v.get('ml'),2) if sp=='nba' else None,'lean':[],'auto':True,
-         'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'lu':v.get('_lu',False),'by':v.get('_by') or ((os.environ.get('AI_MODEL') or prov[2])+('（無上網，只用系統數據）' if prov[0] in NOSEARCH else ''))}
+         'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'lu':v.get('_lu',False),'pv':PV,'by':v.get('_by') or ((os.environ.get('AI_MODEL') or prov[2])+('（無上網，只用系統數據）' if prov[0] in NOSEARCH else ''))}
     dg=v.get('dog') if isinstance(v.get('dog'),dict) else {}
     if dg.get('view') in('值博','不值博','不確定'):
         out['dog']={'s':str(dg.get('s',''))[:12],'view':dg['view'],'why':str(dg.get('why',''))[:200]}
@@ -262,7 +265,7 @@ def clean(sp,m,v):
     try: out['ou']={'line':float(ou['line']),'over':round(min(.95,max(.05,float(ou['over']))),3)}
     except Exception: out['ou']=None
     ok={(r['m'],r['s']) for r in m['mkts'] if r.get('o')}
-    out['flags']=[{'fact':str(f.get('fact',''))[:160],'side':str(f.get('side',''))[:4],'impact':f.get('impact') if f.get('impact') in('小','中','大') else '小','src':str(f.get('src',''))[:40]} for f in (v.get('flags') or []) if isinstance(f,dict) and f.get('fact')][:5]
+    out['flags']=[{'fact':str(f.get('fact',''))[:160],'side':str(f.get('side',''))[:4],'impact':f.get('impact') if f.get('impact') in('小','中','大') else '小','rng':str(f.get('range') or '')[:40],'src':str(f.get('src',''))[:40]} for f in (v.get('flags') or []) if isinstance(f,dict) and f.get('fact')][:5]
     out['veto']=[{'m':x['m'],'s':x['s'],'why':str(x.get('why',''))[:200]} for x in (v.get('veto') or []) if isinstance(x,dict) and (x.get('m'),x.get('s')) in ok and out['flags']][:3]
     for l in v.get('lean') or []:
         if isinstance(l,dict) and (l.get('m'),l.get('s')) in ok: out['lean'].append({'m':l['m'],'s':l['s'],'conf':l.get('conf','低')})

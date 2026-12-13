@@ -36,7 +36,7 @@ for sp in('football','nba'):
                 r['av']=int(r.get('ev') is not None and r['ev']>=.03 and (r.get('ag') or 0)>=-(-(r.get('n') or 0)//2))
             if r.get('lo') is None and late: r['lo']=r['o']
         T['matches'][k0]={'eid':m.get('eid') or old.get('eid'),'sp':sp,'utc':m['utc'],'lg':m.get('lg','NBA'),'home':m['home'],'away':m['away'],'snap':now.strftime('%Y-%m-%dT%H:%MZ'),
-            'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena','asof','stage','flags','veto')} if m.get('ai') else None),'res':None}
+            'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena','asof','stage','flags','veto','pv')} if m.get('ai') else None),'res':None}
         # 最早一次 AI 意見（之後重做都唔覆蓋），用嚟比較早分析同瞓前／臨場分析邊個準
         if old.get('ai0'): T['matches'][k0]['ai0']=old['ai0']
         elif m.get('ai'):

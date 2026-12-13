@@ -16,7 +16,9 @@ def run(T, pkday, OLD, now, path='ai_status.json'):
     names = sorted({n for x in T['matches'].values() for n, _ in ents(x.get('ai') or {})})
     st = {n: S['ai'].get(n) or {'st': 'on', 'since': RESET, 'off': ''} for n in names}
     for n in st: st[n]['since'] = max(st[n].get('since') or '', RESET)
-    R = {n: {'n': 0, 'll': 0., 'llm': 0., 'vn': 0, 'vw': 0, 'vp': 0., 'fn': 0, 'pn': 0} for n in names}
+    R = {n: {'n': 0, 'll': 0., 'llm': 0., 'vn': 0, 'vw': 0, 'vp': 0., 'fn': 0, 'pn': 0, 'cal': {}} for n in names}
+    VER = {}  # 提示詞版本：每個版本嘅場數同否決成績
+    BINS = [(0, .2), (.2, .35), (.35, .5), (.5, .65), (.65, .8), (.8, 1.01)]
     # 1) 概率分：勝負機會率 vs 市場（只計 since 之後嘅場次）
     for k, x in T['matches'].items():
         r = x.get('res'); a = x.get('ai') or {}
@@ -30,6 +32,9 @@ def run(T, pkday, OLD, now, path='ai_status.json'):
             p = v.get('ml' if nba else 'p3')
             if not p or len(p) != len(K) or d < st[n]['since']: continue
             sp_ = sum(p) or 1; p = [q / sp_ for q in p]; t = R[n]; t['n'] += 1; t['ll'] += _ll(p, i); t['llm'] += _ll(pm, i)
+            for j, q in enumerate(p):  # 校準表：AI 講 X% 嘅結果，實際發生幾多次
+                b = next(bi for bi, (lo, hi) in enumerate(BINS) if lo <= q < hi); c = t['cal'].setdefault(b, [0, 0., 0]); c[0] += 1; c[1] += q; c[2] += int(j == i)
+            vv = VER.setdefault(v.get('pv') or '舊版', {'d': d, 'n': 0, 'vn': 0, 'vw': 0, 'vp': 0.}); vv['n'] += 1; vv['d'] = min(vv['d'], d)
     # 2) 否決分：今日精選入面，每個 AI 自己否決過嘅注，結果點
     for d, L in pkday.items():
         for z in L:
@@ -38,7 +43,9 @@ def run(T, pkday, OLD, now, path='ai_status.json'):
             for n, v in ents(x.get('ai') or {}):
                 if d < st[n]['since']: continue
                 R[n]['pn'] += 1; R[n]['fn'] += bool(v.get('flags'))
-                if _hit(v, z[1], z[2]): t = R[n]; t['vn'] += 1; t['vw'] += z[7] > 0; t['vp'] += z[7]
+                if _hit(v, z[1], z[2]):
+                    t = R[n]; t['vn'] += 1; t['vw'] += z[7] > 0; t['vp'] += z[7]
+                    vv = VER.setdefault(v.get('pv') or '舊版', {'d': d, 'n': 0, 'vn': 0, 'vw': 0, 'vp': 0.}); vv['vn'] += 1; vv['vw'] += z[7] > 0; vv['vp'] += z[7]
     out = []
     for n in names:
         t = R[n]; s = st[n]; g = (t['ll'] - t['llm']) / t['n'] if t['n'] else None
@@ -61,8 +68,17 @@ def run(T, pkday, OLD, now, path='ai_status.json'):
         elif t['pn'] >= 10: txt += f"你睇過 {t['pn']} 注精選都冇否決過。"
         if txt: txt = '你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：' + txt
         out.append({'name': n, 'st': s['st'], 'core': n == CORE, 'n': t['n'], 'g': None if g is None else round(g, 4), 'vn': t['vn'], 'vw': t['vw'], 'vp': round(t['vp'], 2),
-                    'warn': warn, 'pn': t['pn'], 'fn': t['fn'], 'since': s['since'], 'off': s['off'], 'txt': txt})
+                    'warn': warn, 'pn': t['pn'], 'cal': [{'bin': f'{int(lo*100)}–{min(100,int(hi*100))}%', 'n': c[0], 'say': round(c[1] / c[0], 3), 'act': round(c[2] / c[0], 3)} for b, (lo, hi) in enumerate(BINS) for c in [t['cal'].get(b)] if c], 'fn': t['fn'], 'since': s['since'], 'off': s['off'], 'txt': txt})
     S['ai'] = st; S['log'] = S['log'][:50]; S['day'] = today; S['rows'] = out
     S['rule'] = {'N_MIN': N_MIN, 'V_MIN': V_MIN, 'BAD_LL': BAD_LL, 'OFF_DAYS': OFF_DAYS, 'GRACE': GRACE, 'RESET': RESET}
     json.dump(S, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    return {'rows': out, 'log': S['log'][:20], 'rule': S['rule'], 'day': today}
+    # 否決錯嘅分類（學習員每日分類，見 learner.json ai_err）
+    try: AE = json.load(open('learner.json', encoding='utf-8')).get('ai_err') or {}
+    except Exception: AE = {}
+    err = {}
+    for k, e in AE.items():
+        if e.get('day', '') < RESET: continue
+        g = err.setdefault(e.get('cat') or '其他', {'n': 0, 'loss': 0., 'ex': []}); g['n'] += 1; g['loss'] += abs(e.get('pnl') or 0)
+        if len(g['ex']) < 3: g['ex'].append(e.get('why', ''))
+    ver = sorted([{'pv': k, **v, 'vp': round(v['vp'], 2)} for k, v in VER.items()], key=lambda r: r['d'], reverse=True)
+    return {'rows': out, 'log': S['log'][:20], 'rule': S['rule'], 'day': today, 'ver': ver, 'err': sorted([{'cat': k, **v, 'loss': round(v['loss'], 2)} for k, v in err.items()], key=lambda r: -r['loss'])}

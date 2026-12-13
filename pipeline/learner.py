@@ -149,6 +149,7 @@ sp: football 或 nba；m: 勝負 / 讓球 / 大小；s（可選）: 主勝 / 和
 {{"judge":[{{"k":"上面方括號入面嘅編號（數字）","m":"盤口","s":"選項","verdict":"運氣|模型估錯|正常波動|中得穩陣|中得幸運","why":"一句理由"}}],
 "notes":[{{"id":"n1","text":"一條規律或觀察（保留舊嘅、更新、或者刪走冇證據嘅）","ev":"支持嘅例子","n":支持嘅唔同場次數目（整數，要老實數，包括舊筆記累積落嚟嘅）,"sp":"football 或 nba 或 null","m":"勝負/讓球/大小 或 null","s":"選項 或 null","lg":"聯賽 或 null","dir":"neg（呢類推介要小心）或 pos（呢類推介做得好）或 null"}}],
 "proposals":[{{"sp":"football","m":"大小","s":"大","lg":null,"ps_min":null,"ps_max":null,"odds_min":null,"odds_max":null,"action":"raise","why":"點解"}}],
+"ai_err":[{"k":"編號（只限 AI 否決咗但結果贏咗嘅注，或者 AI 發現嘅事實其實錯／過時嘅注）","cat":"傷停資料舊或錯|過度自信（影響講大咗）|跟熱門或跟市場|陣容公佈後冇重算|聯賽或球隊搞錯|其他","why":"一句"}],
 "ai_tips":["畀 AI 分析員嘅提示（根據上面 AI 否決／發現啱定錯，例如：足球傷兵消息未證實就唔好否決），最多 3 條，冇證據就空陣列"],
 "diary":"3-5 句：今日學到乜、邊啲係運氣、邊啲係模型問題、下一步觀察乜"}}
 proposals 最多 3 條，冇把握就用空陣列。notes 最多 12 條。"""
@@ -171,6 +172,13 @@ if KEY and (S.get('day') != DAY or os.environ.get('LEARNER_FORCE')) and R and (T
             rec_ = {**{k: p.get(k) for k in ('sp', 'm', 's', 'lg', 'ps_min', 'ps_max', 'odds_min', 'odds_max', 'action')}, 'why': str(p.get('why', ''))[:200], 'day': DAY, 'ok': ok, 'res': res, 'bt': bt, 'live': lv}
             S['props'].append(rec_)
             if ok and key(p) not in seen: S['rules'].append({**rec_, 'on': True}); seen.add(key(p))
+        AE = S.setdefault('ai_err', {})
+        for e in v.get('ai_err') or []:
+            z = IDX.get(str(e.get('k', '')).strip('[] '))
+            if not z: continue
+            pk = next((p for p in (R.get(z[0]) or {}).get('picks', []) if p['m'] == z[1] and p['s'] == z[2]), {})
+            AE['|'.join(z)] = {'cat': str(e.get('cat', '其他'))[:20], 'why': str(e.get('why', ''))[:120], 'day': DAY, 'pnl': pk.get('pnl')}
+        S['ai_err'] = dict(list(AE.items())[-200:])
         S['ai_tips'] = {'day': DAY, 'tips': [str(t)[:120] for t in (v.get('ai_tips') or []) if t][:3]}
         S['diary'] = ([{'day': DAY, 'txt': str(v.get('diary', ''))[:600], 'mdl': v.get('_mdl')}] + [d for d in S['diary'] if d['day'] != DAY])[:30]
 # ---------- 核對筆記：場數夠唔夠、六季回測支唔支持 ----------
