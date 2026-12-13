@@ -20010,5 +20010,142 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-14"
+ },
+ "football|2026-12-13T20:30:00Z|Porto|Estrela": {
+  "sp": "football",
+  "utc": "2026-12-13T20:30:00Z",
+  "lg": "葡超",
+  "home": "Porto",
+  "away": "Estrela",
+  "res": [
+   3,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.133,
+    "ps": 0.8539,
+    "pnl": 0.133,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 8.5,
+    "ps": 0.1023,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 3。打和本身就難估。模型估呢注有 10% 會中，即係本身都有 90% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 17.0,
+    "ps": 0.0438,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 4% 會中，即係本身都有 96% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.5,
+    "ps": 0.633,
+    "pnl": 0.5,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 10 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.5,
+    "ps": 0.367,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 10 次，入咗 5 球，屬於正常波動。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -2.5,
+    "o": 2.3,
+    "ps": 0.3817,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 7 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 2.5,
+    "o": 1.541,
+    "ps": 0.6183,
+    "pnl": 0.541,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 7，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "20",
+    "shotsOnTarget": "7",
+    "wonCorners": "7",
+    "possessionPct": "65.1",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "9",
+    "shotsOnTarget": "3",
+    "wonCorners": "2",
+    "possessionPct": "34.9",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "30'",
+    "Goal",
+    "Goal! FC Porto 0, Estrela 1. Kevin Höög Jansson (Estrela) left footed shot from the centre of the box to the b"
+   ],
+   [
+    "39'",
+    "Goal - Header",
+    "Goal! FC Porto 1, Estrela 1. Victor Froholdt (FC Porto) header from the centre of the box to the bottom right "
+   ],
+   [
+    "48'",
+    "Goal",
+    "Goal! FC Porto 2, Estrela 1. Victor Froholdt (FC Porto) right footed shot from very close range to the bottom "
+   ],
+   [
+    "67'",
+    "Goal",
+    "Goal! FC Porto 2, Estrela 2. Ianis Stoica (Estrela) right footed shot from the left side of the box to the bot"
+   ],
+   [
+    "85'",
+    "Goal",
+    "Goal! FC Porto 3, Estrela 2. Samu Aghehowa (FC Porto) left footed shot from the centre of the box to the centr"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
