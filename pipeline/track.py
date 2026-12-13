@@ -306,7 +306,7 @@ def _hw(days):
 health_wk={'d7':_hw(7),'all':_hw(0)}
 # AI 同意分組：同「每日精選回顧」一樣，只計真正入過今日精選嘅選項（第一次入榜嗰陣嘅賠率同 AI 意見）
 pkai={g:st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for L in pkday.values() for z in L if z[8]==g]) for g in('yes','no','none')}
-pkai['veto']=st([[z[0],'v',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for L in pkday.values() for z in L if len(z)>11 and z[11]]);pkai['pass']=st([[z[0],'p',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for L in pkday.values() for z in L if not(len(z)>11 and z[11])])
+pkai['veto']=st([[z[0],'v',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if len(z)>11 and z[11]]);pkai['pass']=st([[z[0],'p',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if not(len(z)>11 and z[11])])  # 新版 AI（搵錯員）由 12/13 開始
 import aiscore
 try: aiscore_out=aiscore.run(T,pkday,OLD,now)
 except Exception as e: print('aiscore fail',repr(e)[:200]);aiscore_out=None
