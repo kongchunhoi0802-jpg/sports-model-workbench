@@ -90,10 +90,34 @@ norm=lambda t:''.join(c for c in unicodedata.normalize('NFD',str(t)) if unicoded
 from season import FBL,fxfile
 fx={z:json.load(open(fxfile(c))) for c,z,*_ in FBL if os.path.exists(fxfile(c))}
 nb=pd.concat([pd.read_csv(f) for f in glob.glob(f'nba/{NBS}.csv')+glob.glob(f'nba/{NBS-1}.csv')],ignore_index=True) if glob.glob(f'nba/{NBS}.csv') else pd.DataFrame()
+import requests as _rq
+_FBC=json.load(open('fb_live.json',encoding='utf-8')) if os.path.exists('fb_live.json') else {}
+_SLUG={z:e for c,z,e,*_ in FBL};_SB={}
+def _sb(slug,d):
+    k=slug+d
+    if k not in _SB:
+        try:_SB[k]=_rq.get(f'https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={d}&limit=200',timeout=20,headers={'User-Agent':'Mozilla/5.0'}).json().get('events',[])
+        except Exception:_SB[k]=[]
+    return _SB[k]
+def espn_res(x):
+    """官方賽果檔（fixturedownload）有時遲一兩日先更新：用 ESPN 完場比分補上（只計已完場）"""
+    slug=_SLUG.get(x['lg'])
+    if not slug: return None
+    k=f"football|{x['utc']}|{x['home']}|{x['away']}";eid=(_FBC.get('eid') or {}).get(k)
+    t=pd.Timestamp(x['utc'])
+    for d in {t.strftime('%Y%m%d'),(t-pd.Timedelta(days=1)).strftime('%Y%m%d')}:
+        for e in _sb(slug,d):
+            c=e['competitions'][0];T={q['homeAway']:q for q in c['competitors']}
+            ok=(eid and e['id']==eid[1]) or (difflib.SequenceMatcher(None,norm(T['home']['team']['displayName']),norm(x['home'])).ratio()>=.6 and difflib.SequenceMatcher(None,norm(T['away']['team']['displayName']),norm(x['away'])).ratio()>=.6 and abs((pd.Timestamp(e['date'])-t).total_seconds())<3*3600)
+            if not ok: continue
+            st=e['status']['type']
+            if not st.get('completed') or st.get('name') not in ('STATUS_FULL_TIME','STATUS_FINAL'): return None  # 加時／十二碼嘅盃賽唔用（盤口只計 90 分鐘）
+            return [int(T['home']['score']),int(T['away']['score'])]
+    return None
 def result(x):
     if x['sp']=='football':
         L=[e for e in fx.get(x['lg'],[]) if e['DateUtc'][:16].replace(' ','T')==x['utc'][:16] and e.get('HomeTeamScore') is not None]
-        if not L: return None
+        if not L: return espn_res(x)
         e=max(L,key=lambda e:difflib.SequenceMatcher(None,norm(e['HomeTeam']),norm(x['home'])).ratio()+difflib.SequenceMatcher(None,norm(e['AwayTeam']),norm(x['away'])).ratio())
         return [int(e['HomeTeamScore']),int(e['AwayTeamScore'])]
     if nb.empty: return None
