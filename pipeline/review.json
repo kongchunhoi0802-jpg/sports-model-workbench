@@ -15734,6 +15734,144 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
+ },
+ "football|2026-12-13T11:15:00Z|PSV Eindhoven|Telstar": {
+  "sp": "football",
+  "utc": "2026-12-13T11:15:00Z",
+  "lg": "荷甲",
+  "home": "PSV Eindhoven",
+  "away": "Telstar",
+  "res": [
+   4,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.154,
+    "ps": 0.8817,
+    "pnl": 0.15399999999999991,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 12 比 2，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 9.0,
+    "ps": 0.0766,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 12 比 2。打和本身就難估。模型估呢注有 8% 會中，即係本身都有 92% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 13.0,
+    "ps": 0.0417,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 12，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 4% 會中，即係本身都有 96% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.2,
+    "ps": 0.808,
+    "pnl": 0.2,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 14 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 4.33,
+    "ps": 0.192,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 14 次，比賽好開放，模型低估咗入球。模型估呢注有 19% 會中，即係本身都有 81% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -2.5,
+    "o": 2.0,
+    "ps": 0.4381,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 12 比 2，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 2.5,
+    "o": 1.714,
+    "ps": 0.5619,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 2 比 12，對手表現好啲，模型高估咗呢邊。模型估呢注有 56% 會中，即係本身都有 44% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "22",
+    "shotsOnTarget": "12",
+    "wonCorners": "7",
+    "possessionPct": "74.2",
+    "saves": "0",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "5",
+    "shotsOnTarget": "2",
+    "wonCorners": "2",
+    "possessionPct": "25.8",
+    "saves": "8",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "26'",
+    "Goal",
+    "Goal! PSV Eindhoven 1, Telstar 0. Guus Til (PSV Eindhoven) right footed shot from the right side of the six ya"
+   ],
+   [
+    "29'",
+    "Goal",
+    "Goal! PSV Eindhoven 2, Telstar 0. Ricardo Pepi (PSV Eindhoven) right footed shot from the centre of the box to"
+   ],
+   [
+    "82'",
+    "Goal",
+    "Goal! PSV Eindhoven 3, Telstar 0. Ricardo Pepi (PSV Eindhoven) right footed shot from the centre of the box to"
+   ],
+   [
+    "90'",
+    "Goal",
+    "Goal! PSV Eindhoven 3, Telstar 1. Rui Mendes (Telstar) right footed shot from the centre of the box to the top"
+   ],
+   [
+    "90'+3'",
+    "Penalty - Scored",
+    "Goal! PSV Eindhoven 4, Telstar 1. Ricardo Pepi (PSV Eindhoven) converts the penalty with a right footed shot t"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
  }
 }
