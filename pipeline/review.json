@@ -17894,5 +17894,365 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-14"
+ },
+ "football|2026-12-13T15:30:00Z|Casa Pia|Nacional": {
+  "sp": "football",
+  "utc": "2026-12-13T15:30:00Z",
+  "lg": "葡超",
+  "home": "Casa Pia",
+  "away": "Nacional",
+  "res": [
+   0,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.15,
+    "ps": 0.418,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 2，雙方表現接近，細節決定勝負。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.2,
+    "ps": 0.3014,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 2。打和本身就難估。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.6,
+    "ps": 0.2805,
+    "pnl": 2.6,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 2 比 2，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.15,
+    "ps": 0.4371,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共只射正 4 次，比賽比預期悶，模型高估咗入球。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.645,
+    "ps": 0.5629,
+    "pnl": 0.645,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 4 次，入咗 1 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.05,
+    "ps": 0.442,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 2，雙方表現接近，細節決定勝負。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.69,
+    "ps": 0.558,
+    "pnl": 0.69,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 2 比 2，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "11",
+    "shotsOnTarget": "2",
+    "wonCorners": "6",
+    "possessionPct": "58.9",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "6",
+    "shotsOnTarget": "2",
+    "wonCorners": "5",
+    "possessionPct": "41.1",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "45'",
+    "Goal",
+    "Goal! Casa Pia 0, CD Nacional 1. Markus Jensen (CD Nacional) right footed shot from the right side of the box "
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-13T15:30:00Z|Moreirense|Famalicao": {
+  "sp": "football",
+  "utc": "2026-12-13T15:30:00Z",
+  "lg": "葡超",
+  "home": "Moreirense",
+  "away": "Famalicao",
+  "res": [
+   2,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.9,
+    "ps": 0.2734,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 3，雙方表現接近，細節決定勝負。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.0,
+    "ps": 0.3015,
+    "pnl": 2.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 3 比 2，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.65,
+    "ps": 0.4251,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 2，雙方表現接近，細節決定勝負。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.3,
+    "ps": 0.4094,
+    "pnl": 1.3,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 5 次，但入咗 4 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.588,
+    "ps": 0.5906,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 5 次，但入咗 4 球，入波效率異常地高。模型估呢注有 59% 會中，即係本身都有 41% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.476,
+    "ps": 0.6357,
+    "pnl": 0.476,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 2 比 3，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.5,
+    "ps": 0.3643,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 2，雙方表現接近，細節決定勝負。模型估呢注有 36% 會中，即係本身都有 64% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "6",
+    "shotsOnTarget": "2",
+    "wonCorners": "5",
+    "possessionPct": "45.2",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "9",
+    "shotsOnTarget": "3",
+    "wonCorners": "6",
+    "possessionPct": "54.8",
+    "saves": "0",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "9'",
+    "Goal",
+    "Goal! Moreirense 1, Famalicão 0. Chipyoka Songa (Moreirense) left footed shot from the centre of the box to th"
+   ],
+   [
+    "11'",
+    "Goal - Header",
+    "Goal! Moreirense 1, Famalicão 1. Georgios Koutsias (Famalicão) header from very close range to the centre of t"
+   ],
+   [
+    "45'+2'",
+    "Goal",
+    "Goal! Moreirense 2, Famalicão 1. Leonardo Vonic (Moreirense) right footed shot from the right side of the six "
+   ],
+   [
+    "59'",
+    "Goal - Header",
+    "Goal! Moreirense 2, Famalicão 2. Víctor Rofino (Famalicão) header from the centre of the box to the bottom rig"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-13T15:15:00Z|Granada|Girona": {
+  "sp": "football",
+  "utc": "2026-12-13T15:15:00Z",
+  "lg": "西乙",
+  "home": "Granada",
+  "away": "Girona",
+  "res": [
+   0,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.05,
+    "ps": 0.3291,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 3，雙方表現接近，細節決定勝負。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.2,
+    "ps": 0.2902,
+    "pnl": 2.2,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 3 比 2，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.4,
+    "ps": 0.3806,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 2，雙方表現接近，細節決定勝負。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.05,
+    "ps": 0.4656,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共只射正 5 次，比賽比預期悶，模型高估咗入球。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.741,
+    "ps": 0.5344,
+    "pnl": 0.741,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 5 次，入咗 0 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.571,
+    "ps": 0.5867,
+    "pnl": 0.571,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 2 比 3，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.25,
+    "ps": 0.4133,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 2，雙方表現接近，細節決定勝負。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "15",
+    "shotsOnTarget": "2",
+    "wonCorners": "6",
+    "possessionPct": "45.2",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "7",
+    "shotsOnTarget": "3",
+    "wonCorners": "3",
+    "possessionPct": "54.8",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [],
+  "v": 2,
+  "ai": null
  }
 }
