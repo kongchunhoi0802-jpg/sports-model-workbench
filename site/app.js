@@ -1266,6 +1266,7 @@ async function init(){
   let live=false;
   try{const r=await fetch(LIVE+'?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json();live=true;}
   catch(e){try{const r=await fetch('data.json');DATA=await r.json();}catch(e2){$('main').innerHTML='<div class="empty">數據載入失敗。</div>';return;}}
+  window.APPDATA=DATA;
   {const OLD=new Set(['Qwen','Qwen Max','Claude','DeepSeek','GLM']);if(DATA.track&&DATA.track.arena)DATA.track.arena=DATA.track.arena.filter(a=>!OLD.has(a.name));
    for(const sp of ['football','nba'])for(const m of ((DATA.markets||{})[sp]||[]))if(m.ai&&m.ai.arena)for(const n of Object.keys(m.ai.arena))if(OLD.has(n))delete m.ai.arena[n];}
   const stamp=()=>{const e=$('#stamp');if(!e)return;if(!DATA.generated_at){e.textContent='數據快照 '+DATA.generated;return;}const t=hk(DATA.generated_at),mi=Math.max(0,Math.round((Date.now()-t)/60000));

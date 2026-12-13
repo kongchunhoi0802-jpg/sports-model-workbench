@@ -3,12 +3,12 @@
 'use strict';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const pc=x=>(x*100).toFixed(0)+'%';
+const pc=x=>x>0.995?'>99%':x<0.005?'<1%':(x*100).toFixed(0)+'%';
 const Z=n=>(typeof zh==='function'?zh(n):n);
 const F={ev:{},sel:null,timer:null,last:0,err:''};
 const BUF=1.05;  // 模型有誤差：要高過公平價 5% 先建議
 const B=[0,15,30,45,60,75,90];
-function M(){return (typeof DATA!=='undefined'&&DATA&&DATA.fb_live)||null;}
+function M(){const D=window.APPDATA;return (D&&D.fb_live)||null;}
 function W(t,w){let o=0;for(let i=0;i<6;i++){const a=B[i],b=B[i+1];o+=w[i]*Math.min(1,Math.max(0,(b-Math.max(t,a))/(b-a)));}
   o+=t<90?w[6]:w[6]*Math.max(.1,(97-t)/7);return o;}
 function mu(lam,t,own,opp,d,P){const k=P.k;const st=d<=-2?k[0]:d===-1?k[1]:d===1?k[2]:d>=2?k[3]:0;return lam*W(t,P.w)*Math.exp(k[4]*own+k[5]*opp+st+k[6]);}
@@ -45,8 +45,8 @@ function render(){const box=$('#fb-list');if(!box)return;const R=rows();
       <div class="lv-row"><span>${esc(Z(m.away))}${rc('a')}</span><b>${live?st.ga:''}</b><em>${pc(p.A)}</em></div></button>`;}).join('');
   $$('#fb-list .lv-g').forEach(b=>b.addEventListener('click',()=>{F.sel=b.dataset.id;render();}));
   detail(R.find(x=>x.m.id===F.sel));}
-function rowHTML(lab,p,fair,pick,m){const need=fair*BUF;return `<tr><td>${lab}</td><td>${pc(p)}</td><td class="mono">${fair.toFixed(2)}</td><td class="mono amber"><b>${need.toFixed(2)}</b></td>
-  <td><input type="number" step="0.01" min="1.01" inputmode="decimal" class="fb-o" data-f="${fair}" data-pk="${esc(pick||'')}" placeholder="馬會賠率"><span class="fb-evo small"></span></td></tr>`;}
+function rowHTML(lab,p,fair,pick,m){const need=fair*BUF;if(p<0.01||p>0.99)return `<tr class="mut"><td>${lab}</td><td>${p<0.01?'&lt;1%':'&gt;99%'}</td><td colspan="3" class="small">差唔多已成定局，唔建議落</td></tr>`;return `<tr><td>${lab}</td><td>${pc(p)}</td><td class="mono">${fair.toFixed(2)}</td><td class="mono amber"><b>${need.toFixed(2)}</b></td>
+  <td><input type="number" step="0.01" min="1.01" inputmode="decimal" class="fb-o" data-f="${fair}" data-pk="${esc(pick||'')}" placeholder="賠率"><span class="fb-evo small"></span></td></tr>`;}
 function detail(x){const el=$('#fb-detail');if(!el)return;if(!x){el.innerHTML='';return;}const {m,st}=x;const p=probs(st);const live=st.state==='in';
   const H=Z(m.home),A=Z(m.away),g=st.gh+st.ga;
   const ou=[];for(let L=g+.5;L<=g+3.5;L+=1){const o=ouFair(p.tot,L,true),u=ouFair(p.tot,L,false);if(o&&u)ou.push([L,o,u]);}
@@ -54,7 +54,7 @@ function detail(x){const el=$('#fb-detail');if(!el)return;if(!x){el.innerHTML=''
   el.innerHTML=`<div class="lv-head"><div class="lv-score"><div><span>${esc(H)}</span><b>${live?st.gh:'-'}</b></div><div class="lv-mid">${live?(st.ht?'半場':esc(st.clock)):'未開波'}</div><div><b>${live?st.ga:'-'}</b><span>${esc(A)}</span></div></div></div>
   ${st.red.h||st.red.a?`<p class="small amber">紅牌：${esc(H)} ${st.red.h} 張、${esc(A)} ${st.red.a} 張（已計入：少人嗰隊入球率大約減半，對手大約多五成）</p>`:''}
   <p class="small mut">餘下時間預期入球：${esc(H)} ${st.mh.toFixed(2)}、${esc(A)} ${st.ma.toFixed(2)}（賽前模型：${m.lam[0].toFixed(2)} 對 ${m.lam[1].toFixed(2)}）</p>
-  <p class="small">「要幾高先落」＝公平賠率再加 5% 緩衝（模型有誤差）。喺右邊輸入馬會走地賠率，就會計期望值。</p>
+  <p class="small">「要幾高先落」＝公平賠率再加 5% 緩衝（模型有誤差）。喺最右「馬會賠率」欄輸入馬會走地賠率，就會計期望值。</p>
   <h4>主客和（全場結果）</h4><div class="table-wrap"><table class="lv-q"><thead><tr><th></th><th>勝率</th><th>公平價</th><th>要幾高先落</th><th>馬會賠率</th></tr></thead><tbody>
   ${rowHTML(esc(H)+' 勝',p.H,1/p.H,'主勝',m)}${rowHTML('和',p.D,1/p.D,'和',m)}${rowHTML(esc(A)+' 勝',p.A,1/p.A,'客勝',m)}</tbody></table></div>
   <h4>入球大細（全場總入球，已入 ${g} 球）</h4><div class="table-wrap"><table class="lv-q"><thead><tr><th></th><th>勝率</th><th>公平價</th><th>要幾高先落</th><th>馬會賠率</th></tr></thead><tbody>

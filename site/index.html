@@ -35,7 +35,7 @@
     <div class="tabs2" id="tabs2" hidden>
       <button data-tab="sum">結論總覽</button>
       <button data-tab="ai">AI 分析</button>
-      <button data-tab="live">NBA 走地</button>
+      <button data-tab="live">走地（足球／NBA）</button>
       <button data-tab="backtest">模型數據</button>
       <button data-tab="rec">全部盤口</button>
       <button data-tab="about">說明</button>
@@ -291,6 +291,12 @@
         <li><b>保本勝率</b> = 1 ÷ 賠率。賠率 1.25 需要勝率超過 80% 才不虧。</li>
         <li><b>淨優勢</b> = 模型勝率 − 保本勝率。為正才表示按模型有期望值。</li>
         <li>回測結果：單一模型在足球和 NBA 所有盤口都長期虧損；融合模型（結合莊家賠率）的準確度與莊家相若，足球個別盤口的小幅正回報屬樣本雜訊範圍，NBA 則虧損。</li>
+      </ul>
+      <h2>足球走地</h2>
+      <ul>
+        <li>比分、比賽時間、紅牌來自 ESPN 免費即時比分；賽前入球期望由融合模型嘅主客和同大細 2.5 勝率反推。</li>
+        <li>剩餘入球按時段（下半場尾段同補時入波較多）、比分（落後隊會壓上）同紅牌（少一人入球率約減半，對手約 ×1.5）調整，參數用約 2000 場歐洲聯賽擬合，校準良好。</li>
+        <li>冇用射門、控球等即時數據；馬會走地抽水較高，期望值為正只代表按模型有值博。</li>
       </ul>
       <h2>NBA 走地</h2>
       <ul>

@@ -477,3 +477,6 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .fb-o{width:78px;background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:6px;color:var(--text)}
 #lv-fb .lv-q td,#lv-fb .lv-q th{padding:6px 5px;font-size:13px}
 #lv-fb h4{margin:14px 0 6px}
+.fb-o{width:62px!important;-moz-appearance:textfield}.fb-o::-webkit-inner-spin-button{display:none}
+.fb-evo{display:block;white-space:nowrap;margin-top:3px}
+#fb-detail table{width:100%;table-layout:auto}
