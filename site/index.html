@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261213n">
+<link rel="stylesheet" href="style.css?v=20261213o">
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -111,6 +111,14 @@
   <!-- 投注建議 -->
   <!-- NBA 走地 -->
   <section id="tab-live" class="panel">
+    <div class="toolbar"><div class="seg" id="lv-sport"><button data-s="fb" class="on">足球走地</button><button data-s="nba">NBA 走地</button></div></div>
+    <div id="lv-fb">
+    <div class="toolbar"><button type="button" id="fb-refresh" class="more">立即更新</button><span class="hint small" id="fb-stamp"></span></div>
+    <div class="lv-how"><b>點用：</b>① 揀一場進行中嘅比賽　② 睇「要幾高先落」　③ 輸入馬會走地賠率，綠色「可以落」先落。比分、時間同紅牌來自 ESPN，可能慢馬會幾十秒，入波或者紅牌之後等更新先好落。</div>
+    <p class="bad small" id="fb-err"></p>
+    <div class="lv-wrap"><div id="fb-list" class="lv-list"></div><div id="fb-detail" class="lv-detail"></div></div>
+    </div>
+    <div id="lv-nba" hidden>
     <div class="toolbar">
       <div class="seg" id="lv-day"><button data-off="-1">上一日</button><button data-off="0" class="on">今日</button><button data-off="1">下一日</button></div>
       <button type="button" id="lv-refresh" class="more">立即更新</button>
@@ -121,6 +129,7 @@
     <div id="lv-sum" class="lv-sum"></div>
     <div class="lv-wrap"><div id="lv-list" class="lv-list"></div><div id="lv-detail" class="lv-detail"></div></div>
     <details class="chart-box fold"><summary><h3>走地模型回測（進階）</h3></summary><div id="lv-bt"></div></details>
+  </div>
   </section>
 
   <section id="tab-rec" class="panel">
@@ -323,10 +332,11 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261213n"></script>
-<script src="app.js?v=20261213n"></script>
-<script src="live.js?v=20261213n"></script>
-<script src="sel.js?v=20261213n"></script>
+<script src="names.js?v=20261213o"></script>
+<script src="app.js?v=20261213o"></script>
+<script src="live.js?v=20261213o"></script>
+<script src="livefb.js?v=20261213o"></script>
+<script src="sel.js?v=20261213o"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>
