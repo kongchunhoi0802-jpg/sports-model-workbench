@@ -147,6 +147,7 @@ sp: football 或 nba；m: 勝負 / 讓球 / 大小；s（可選）: 主勝 / 和
 {{"judge":[{{"k":"上面方括號入面嘅編號（數字）","m":"盤口","s":"選項","verdict":"運氣|模型估錯|正常波動|中得穩陣|中得幸運","why":"一句理由"}}],
 "notes":[{{"id":"n1","text":"一條規律或觀察（保留舊嘅、更新、或者刪走冇證據嘅）","ev":"支持嘅例子","n":支持嘅唔同場次數目（整數，要老實數，包括舊筆記累積落嚟嘅）,"sp":"football 或 nba 或 null","m":"勝負/讓球/大小 或 null","s":"選項 或 null","lg":"聯賽 或 null","dir":"neg（呢類推介要小心）或 pos（呢類推介做得好）或 null"}}],
 "proposals":[{{"sp":"football","m":"大小","s":"大","lg":null,"ps_min":null,"ps_max":null,"odds_min":null,"odds_max":null,"action":"raise","why":"點解"}}],
+"ai_tips":["畀 AI 分析員嘅提示（根據上面 AI 否決／發現啱定錯，例如：足球傷兵消息未證實就唔好否決），最多 3 條，冇證據就空陣列"],
 "diary":"3-5 句：今日學到乜、邊啲係運氣、邊啲係模型問題、下一步觀察乜"}}
 proposals 最多 3 條，冇把握就用空陣列。notes 最多 12 條。"""
 ran = False
@@ -168,6 +169,7 @@ if KEY and (S.get('day') != DAY or os.environ.get('LEARNER_FORCE')) and R and (T
             rec_ = {**{k: p.get(k) for k in ('sp', 'm', 's', 'lg', 'ps_min', 'ps_max', 'odds_min', 'odds_max', 'action')}, 'why': str(p.get('why', ''))[:200], 'day': DAY, 'ok': ok, 'res': res, 'bt': bt, 'live': lv}
             S['props'].append(rec_)
             if ok and key(p) not in seen: S['rules'].append({**rec_, 'on': True}); seen.add(key(p))
+        S['ai_tips'] = {'day': DAY, 'tips': [str(t)[:120] for t in (v.get('ai_tips') or []) if t][:3]}
         S['diary'] = ([{'day': DAY, 'txt': str(v.get('diary', ''))[:600], 'mdl': v.get('_mdl')}] + [d for d in S['diary'] if d['day'] != DAY])[:30]
 # ---------- 核對筆記：場數夠唔夠、六季回測支唔支持 ----------
 NOTE_N = 5
@@ -183,7 +185,7 @@ S['props'] = S['props'][-60:]
 S['judge'] = {k: x for k, x in S['judge'].items() if x.get('day', '') >= (now - dt.timedelta(days=30)).strftime('%Y-%m-%d')}
 json.dump(S, open('learner.json', 'w'), ensure_ascii=False, indent=1)
 D = json.load(open('data.json'))
-D.setdefault('track', {})['learner'] = {'day': S['day'], 'diary': S['diary'][:7], 'notes': S['notes'], 'rules': S['rules'], 'props': S['props'][-10:][::-1], 'aiw': S['aiw'],
+D.setdefault('track', {})['learner'] = {'day': S['day'], 'diary': S['diary'][:7], 'notes': S['notes'], 'rules': S['rules'], 'props': S['props'][-10:][::-1], 'aiw': S['aiw'], 'ai_tips': S.get('ai_tips'),
                                         'judge': {k: x for k, x in S['judge'].items() if x.get('day', '') >= (now - dt.timedelta(days=8)).strftime('%Y-%m-%d')}}
 open('data.json', 'w').write(json.dumps(D, ensure_ascii=False).replace('NaN', 'null'))
 print('learner ran', ran, 'notes', len(S['notes']), 'rules on', sum(1 for r in S['rules'] if r.get('on')), 'props', len(S['props']), 'aiw', S['aiw'])

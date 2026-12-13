@@ -53,6 +53,8 @@ def brief(sp,m):
     try:
         NT=[n['text'] for n in json.load(open('learner.json')).get('notes',[]) if n.get('st')=='ok' and n.get('sp') in (None,sp)][:5]
         if NT: L.append('學習員筆記（由過往結果整理嘅規律，請參考）：'+' / '.join(NT))
+        TP=(json.load(open('learner.json')).get('ai_tips') or {}).get('tips') or []
+        if TP: L.append('學習員畀你嘅提示（根據你哋之前否決／發現啱定錯整理）：'+' / '.join(TP))
     except Exception: pass
     gap=[f"{r['m']} {r['s']} {'' if r['line'] is None else r['line']}：模型 {pct(r.get('ps'))} vs 市場 {pct(r.get('pm'))}" for r in m['mkts'] if r.get('o') and r.get('ps') is not None and r.get('pm') is not None and r['ps']-r['pm']>=.04]
     if gap: L.append('【模型比市場睇好得多嘅選項（最需要你查證點解市場唔同意）】'+'；'.join(gap[:4]))
@@ -130,6 +132,7 @@ def call_relay(sp,m):
     if ex: p+='\n\n'+ex+'\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）'
     p+=f"\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n{news[:2500]}\n\n只輸出 JSON。"
     if HIST: p+='\n\n'+HIST
+    if AITX.get('Gemini'): p+='\n'+AITX['Gemini']
     def s2(rl,mdl):
         txt,_=_gem(rl,mdl,p,False);g=re.search(r'\{.*\}',txt,re.S);return json.loads(g.group(0))
     m2,v=_try(s2)
@@ -167,7 +170,12 @@ HIST=_hist()
 A_KEY,A_BASE,A_DEF=(('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com','deepseek-v4-pro,gpt-6.2-sol,grok-4.7,claude-sonnet-5-5,p4:gpt-6.2-astra,p4:gemini-3.1-pro-preview') if os.environ.get('RELAY2_API_KEY')
     else ('RELAY_API_KEY',os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn','grok-4.7,claude-opus-5-5[次],deepseek-v4-pro'))
 ARENA=[x for x in (os.environ.get('ARENA_MODELS') or A_DEF).split(',') if x and (not x.startswith('zly:') or os.environ.get('RELAY_API_KEY')) and (not x.startswith('p4:') or os.environ.get('RELAY4_API_KEY'))]
+try: AIST=json.load(open('ai_status.json',encoding='utf-8'))
+except Exception: AIST={}
+AITX={r['name']:r.get('txt','') for r in AIST.get('rows',[])}
 ARENA_NAME={'p4:gpt-6.2-astra':'GPT Astra','p4:gemini-3.1-pro-preview':'Gemini Pro','claude-sonnet-5-5':'Claude Sonnet','claude-opus-5-5':'Claude','gpt-6.2-sol':'GPT','zly:grok-4.7':'Grok','grok-4.7':'Grok','claude-opus-5-5[次]':'Claude','deepseek-v4-pro':'DeepSeek Pro','qwen4-max':'Qwen','qwen3.8-max':'Qwen Max','glm-5.4':'GLM','deepseek-v4-flash':'DeepSeek','qwen3.8-flash':'Qwen','glm-5.3-flash':'GLM'}
+ARENA=[x for x in ARENA if (AIST.get('ai',{}).get(ARENA_NAME.get(x,x)) or {}).get('st')!='off']  # 成績表停用咗嘅 AI 唔再叫
+print('擂台 AI',[ARENA_NAME.get(x,x) for x in ARENA])
 def arena_one(mdl,p):
     import time
     base,key=A_BASE,os.environ[A_KEY]
@@ -187,12 +195,14 @@ def indep(p):
     p=re.sub(r'，莊家隱含 [0-9.NA%]+','',p);p=re.sub(r'，融合模型 [0-9.NA%]+','',p)
     p=re.sub(r'\n本地模型[^\n]*','',p);p=re.sub(r'\n本地缺陣調整[^\n]*','',p)
     p=re.sub(r'2\. 你的勝率應以融合模型[^\n]*','2. 你要獨立估計機會率：系統冇俾你任何模型數字，唔好照抄賠率換算出嚟嘅機會率；按傷兵、首發、近況、主客場、賽程密度、對賽等自己判斷。同賠率相差超過 3 個百分點就要喺 summary 講清楚理由。summary 要係你自己嘅分析，3-5 句。',p)
+    if HIST: p=p.replace('\n\n'+HIST,'')
+    if AITX.get('Gemini'): p=p.replace('\n'+AITX['Gemini'],'')
     p=p.replace('如果沒有明確優勢，lean 用空陣列。','lean 只放你估嘅機會率高過賠率保本所需（1/賠率）嘅選項；如果冇，用空陣列。')
     return p
 def arena(sp,m,p,only=None):
     out={};p=indep(p);L=list(only or ARENA);HL['at']+=len(L)
     def one(mdl):
-        try: return mdl,clean(sp,m,arena_one(mdl,p)),None
+        try: return mdl,clean(sp,m,arena_one(mdl,p+('\n\n'+AITX[ARENA_NAME.get(mdl,mdl)] if AITX.get(ARENA_NAME.get(mdl,mdl)) else ''))),None
         except Exception as e: return mdl,None,e
     with ThreadPoolExecutor(max_workers=len(L) or 1) as ex: R=list(ex.map(one,L))  # 四個 AI 同時做，唔使一個等一個
     for mdl,c,e in R:

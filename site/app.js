@@ -1043,7 +1043,18 @@ const aiHasLean=m=>{const c=aiCons(m);return c&&c.t>1?c.n>=Math.ceil(c.t/2):(m.a
 function aiAgree(m,v){const a=m.ai;if(!a||!v.x||v.k!=='go')return false;const r=v.x.main;const sd=x=>x.includes('主')?'h':x.includes('客')?'a':x;const hv=x=>x==='勝負'||x==='讓球';return (a.lean||[]).some(l=>(l.m===r.m&&l.s===r.s)||(hv(l.m)&&hv(r.m)&&sd(l.s)===sd(r.s)&&sd(l.s).length===1));}
 function aiLeanTxt(m){const a=m.ai;if(!a||!(a.lean||[]).length)return '冇明確傾向';
   return a.lean.map(l=>{const r=aiRow(m,l);return `${l.m} ${recLabel(m,r||{m:l.m,s:l.s,line:a.ou&&a.ou.line})}（信心${l.conf}）`;}).join('、');}
-function renderAI(){const el=$('#ai-list');if(!el||!DATA||!DATA.markets)return;renderParlays();
+function aiScoreHTML(){const A=(DATA.track||{}).aiscore;if(!A||!A.rows)return '';const U=A.rule||{},stN={on:'使用中',off:'已停用',trial:'試用中'};
+  const rows=[...A.rows].sort((a,b)=>(a.core?-1:b.core?1:0)||((a.g??9)-(b.g??9))).map(r=>{const g=r.g==null?'未夠場':`${r.g<0?'好過':'差過'}市場 ${Math.abs(r.g).toFixed(3)}（${r.n} 場）`;
+    const v=r.vn?`否決 ${r.vn} 注，其中 ${r.vw} 注其實贏；照買會 ${r.vp>=0?'+':''}${r.vp.toFixed(1)} 注（${r.vp<0?'否決幫到手':'否決冇幫到'}）`:`睇過 ${r.pn} 注精選，未否決過`;
+    const tag=r.core?'主 AI，唔會停':(r.warn?(r.st==='off'?'':'⚠ 而家計會被停用'):'');
+    return `<div class="as-row"><div class="as-top"><b>${esc(r.name)}</b><span class="as-st as-${r.st}">${stN[r.st]||r.st}</span>${tag?`<span class="small ${r.warn?'neg':'mut'}">${tag.replace('⚠ ','')}</span>`:''}</div><div class="small mut">勝負判斷：${g}<br>${v}${r.st==='off'&&r.off?`<br>${r.off.slice(5).replace('-','月')}日停用，${U.OFF_DAYS} 日後自動試用返`:''}${r.st==='trial'?`<br>${r.since.slice(5).replace('-','月')}日開始試用，重新計分`:''}</div></div>`;}).join('');
+  const lg=(A.log||[]).length?A.log.slice(0,10).map(l=>`<li>${l.d.slice(5).replace('-','月')}日　<b>${esc(l.ai)}</b>：${stN[l.from]||l.from} → ${stN[l.to]||l.to}。${esc(l.why||'')}</li>`).join(''):'<li>暫時冇 AI 被停用或者恢復。</li>';
+  const gr=U.GRACE&&A.day<U.GRACE?`<p class="small">而家係觀察期，${U.GRACE.slice(5).replace('-','月')}日之前唔會自動停用任何 AI，只會標「而家計會被停用」。</p>`:'';
+  return `<details class="card as-card"><summary><b>AI 成績表</b>　<span class="small mut">每次更新（約 15 分鐘）重新計；${A.rows.filter(r=>r.st==='off').length?A.rows.filter(r=>r.st==='off').map(r=>r.name).join('、')+' 已停用':'全部使用中'}</span></summary>
+  <p class="small mut">勝負判斷：用 log loss 同市場（莊家賠率）比，「好過市場」先算有用。否決：AI 叫你唔好買嘅精選，賽後睇返照買會點。每個 AI 會見到自己嘅成績，用嚟校準。</p>${gr}
+  <p class="small mut">自動停用規則：勝負判斷 ${U.N_MIN} 場或以上而平均差過市場 ${U.BAD_LL}，而且否決冇幫到手；或者否決 ${U.V_MIN} 次或以上，照買反而贏 3 注或以上。停用 ${U.OFF_DAYS} 日後自動試用返，試用 ${U.N_MIN} 場合格就恢復。停用嘅 AI 唔會再收費。</p>
+  ${rows}<p class="small"><b>停用／恢復記錄</b></p><ul class="small as-log">${lg}</ul></details>`;}
+function renderAI(){const el=$('#ai-list');if(!el||!DATA||!DATA.markets)return;{const z=$('#ai-score');if(z)z.innerHTML=aiScoreHTML();}renderParlays();
   const T=(DATA.track||{}).arena||[];
   $('#ai-rec').innerHTML=T.length?`<div class="pk-safe"><h3>AI 過往戰績</h3>${T.map(a=>`<div class="ps-row"><div><b>${esc(a.name)}</b><span>已完場 ${a.n} 場${a.n<30?'（樣本太少，未有參考價值）':''}</span></div><div class="ps-bet"><span>首選命中 ${a.hit!=null?fmtP(a.hit):'—'}<small class="mut">（佢估最大機會嘅賽果）</small></span><span class="small mut">跟佢傾向落 ${a.ln} 注${a.lhit!=null?'，中 '+fmtP(a.lhit):''}，回報 ${a.lroi!=null?((a.lroi>0?'+':'')+(a.lroi*100).toFixed(1)+'%'):'—'}</span></div></div>`).join('')}<p class="small mut">要累積到 100 場以上先知 AI 係咪真係幫到手。未夠數之前，唔好單靠 AI 落重注。</p></div>`:'';
   const now=Date.now();let L=[];
@@ -1197,6 +1208,7 @@ function wirePick(){const g=(id,k,num)=>{const e=$(id);if(!e)return;e.addEventLi
 function healthBar(){const el=$('#hlbar');if(!el||!DATA)return;const H=(DATA.markets||{}).health||{},P=[];
   const mi=DATA.generated_at?Math.round((Date.now()-hk(DATA.generated_at))/60000):0;
   if(mi>90)P.push(`數據已經 ${mi>=120?Math.floor(mi/60)+' 小時':mi+' 分鐘'}冇更新，賠率同推介可能過時，落注前請自己再核對。`);
+  {const A=(DATA.track||{}).aiscore,lim=new Date(Date.now()-3*864e5+8*36e5).toISOString().slice(0,10);for(const l of ((A&&A.log)||[]).filter(l=>l.d>=lim))P.push(`AI 成績表：${l.d.slice(5).replace('-','月')}日 ${l.ai} ${l.to==='off'?'已自動停用':l.to==='trial'?'開始試用返':'已恢復使用'}。${l.why||''}（AI 分析頁「AI 成績表」有詳情）`);}
   if(H.enabled){if(H.nobal)P.push('AI 服務餘額不足，AI 分析暫停咗。');
     else if((H.ai_streak||0)>=3)P.push(`AI 分析連續失敗 ${H.ai_streak} 次${H.ai_ok?'（上次成功：'+hkDate(hk(H.ai_ok)).slice(5).replace('-','月')+'日 '+hkTime(hk(H.ai_ok))+'）':''}，新場次可能未有 AI 意見。`);
     if((H.ar_streak||0)>=3)P.push(`AI 擂台連續 ${H.ar_streak} 次全部冇回覆。`);
