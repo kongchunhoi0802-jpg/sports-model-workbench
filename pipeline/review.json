@@ -12392,7 +12392,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T14:00:00Z|Cagliari|Venezia": {
   "sp": "football",
@@ -12778,7 +12778,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T14:30:00Z|Stuttgart|Union Berlin": {
   "sp": "football",
@@ -12911,7 +12911,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T14:30:00Z|Dortmund|Augsburg": {
   "sp": "football",
@@ -13054,7 +13054,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T15:00:00Z|Fulham|Brentford": {
   "sp": "football",
@@ -13177,7 +13177,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T15:00:00Z|Ipswich|Newcastle": {
   "sp": "football",
@@ -13305,7 +13305,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T15:15:00Z|Villarreal|Vallecano": {
   "sp": "football",
@@ -13433,7 +13433,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T16:15:00Z|Paris SG|Paris FC": {
   "sp": "football",
@@ -13556,7 +13556,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T17:00:00Z|Lecce|Sassuolo": {
   "sp": "football",
@@ -13674,7 +13674,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T17:30:00Z|Man City|Chelsea": {
   "sp": "football",
@@ -13817,7 +13817,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T17:30:00Z|Malaga|Barcelona": {
   "sp": "football",
@@ -13960,7 +13960,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T17:30:00Z|M'gladbach|Ein Frankfurt": {
   "sp": "football",
@@ -14220,7 +14220,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T19:45:00Z|Angers|Strasbourg": {
   "sp": "football",
@@ -14338,7 +14338,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T19:45:00Z|Brest|Troyes": {
   "sp": "football",
@@ -14456,7 +14456,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T19:45:00Z|Le Havre|Le Mans": {
   "sp": "football",
@@ -14579,7 +14579,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T19:45:00Z|Nice|Lens": {
   "sp": "football",
@@ -14707,7 +14707,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-12T20:00:00Z|Betis|Santander": {
   "sp": "football",
@@ -14830,7 +14830,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "nba|2026-12-12T22:00:00Z|Memphis Grizzlies|Milwaukee Bucks": {
   "sp": "nba",
@@ -14927,6 +14927,6 @@
   "ev": [],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  }
 }
