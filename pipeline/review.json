@@ -19736,5 +19736,142 @@
   ],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-13T19:00:00Z|Ajax|Cambuur": {
+  "sp": "football",
+  "utc": "2026-12-13T19:00:00Z",
+  "lg": "荷甲",
+  "home": "Ajax",
+  "away": "Cambuur",
+  "res": [
+   2,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.27,
+    "ps": 0.7152,
+    "pnl": 0.27,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 6 比 7，對手其實唔差。另外有紅牌（84'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 6.5,
+    "ps": 0.1613,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 7。打和本身就難估。另外有紅牌（84'），打亂咗比賽。模型估呢注有 16% 會中，即係本身都有 84% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 8.5,
+    "ps": 0.1235,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 6，雙方表現接近，細節決定勝負。另外有紅牌（84'），打亂咗比賽。模型估呢注有 12% 會中，即係本身都有 88% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.29,
+    "ps": 0.7717,
+    "pnl": 0.29,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 13 次，入咗 3 球，同模型估計一致。另外有紅牌（84'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 3.6,
+    "ps": 0.2283,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 13 次，比賽好開放，模型低估咗入球。另外有紅牌（84'），打亂咗比賽。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 1.645,
+    "ps": 0.5527,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 6 比 7，雙方表現接近，細節決定勝負。另外有紅牌（84'），打亂咗比賽。模型估呢注有 55% 會中，即係本身都有 45% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 2.1,
+    "ps": 0.4473,
+    "pnl": 1.1,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 6，表現佔優。另外有紅牌（84'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "21",
+    "shotsOnTarget": "6",
+    "wonCorners": "3",
+    "possessionPct": "58.1",
+    "saves": "6",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "17",
+    "shotsOnTarget": "7",
+    "wonCorners": "4",
+    "possessionPct": "41.9",
+    "saves": "4",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "14'",
+    "Goal",
+    "Goal! Ajax 1, Cambuur 0. Julian Brandt (Ajax) right footed shot from the centre of the box to the centre of th"
+   ],
+   [
+    "47'",
+    "Goal",
+    "Goal! Ajax 1, Cambuur 1. Morgan Costarelli (Cambuur) left footed shot from outside the box to the top right co"
+   ],
+   [
+    "79'",
+    "Goal",
+    "Goal! Ajax 2, Cambuur 1. Oliver Edvardsen (Ajax) right footed shot from very close range to the centre of the "
+   ],
+   [
+    "84'",
+    "Red Card",
+    "Second yellow card to Ismaël Baouf (Cambuur) for a bad foul."
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "兩隊全場合共產生 13 次射正，進攻意欲強烈令大 2.5 順利穩陣開出。不過阿積士射正次數以 6 比 7 仲少過客隊，未能完全壓制對手，就算客隊 84 分鐘食紅牌亦唔夠時間拉開比分，讓球輸盤屬於雙方表現接近嘅正常波動。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-14"
  }
 }
