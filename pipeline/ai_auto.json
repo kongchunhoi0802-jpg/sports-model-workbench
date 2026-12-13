@@ -36681,5 +36681,382 @@
   "arena_asof": "2026-12-14 03:02 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-14（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：葡超　主隊 Porto 對 客隊 Estrela，開賽 UTC 2026-12-13T20:30:00Z\n本地模型預期入球：主 2.99　客 0.7\n- 勝負 主勝 ：賠率 1.133，莊家隱含 83.9%，融合模型 85.4%\n- 勝負 和 ：賠率 9.0，莊家隱含 10.6%，融合模型 10.2%\n- 勝負 客勝 ：賠率 17.0，莊家隱含 5.6%，融合模型 4.4%\n- 大小 大 2.5：賠率 1.5，莊家隱含 62.5%，融合模型 63.3%\n- 大小 小 2.5：賠率 2.5，莊家隱含 37.5%，融合模型 36.7%\n- 讓球 主 -2.5：賠率 2.25，莊家隱含 41.1%，融合模型 39.3%\n- 讓球 客 2.5：賠率 1.571，莊家隱含 58.9%，融合模型 60.7%\n本系統過往實盤（模型推介）：大小 實盤 64 注、回報 +0.2%；勝負 實盤 38 注、回報 -9.1%；讓球 實盤 23 注、回報 -24.3%\n過往賽後檢討教訓（請參考，避免重犯）：下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。\n莊家 DraftKings：ml [1.1333333333333333, 9.0, 17.0]；sp [-2.5, 2.25, 1.5714285714285714]；tot [3.5, 2.3, 1.5714285714285714]\n莊家 Bet365：ml [1.14, 6.5, 17.0]；tot [2.5, 1.5, 2.5]；sp [-2.0, 1.85, 2.0]\n莊家 Bet&Win：ml [1.14, 8.25, 17.0]\n莊家 BetVictor：ml [1.13, 7.0, 15.0]\n莊家 Betfred：ml [1.14, 7.0, 13.0]\n莊家 Paddy Power：ml [1.1, 9.5, 16.0]\n莊家 Sky Bet：ml [1.11, 8.5, 13.0]\n莊家 Betfair 交易所：ml [1.15, 11.0, 20.0]；tot [2.5, 1.5, 2.74]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Ogden: Time catches up with everyone, even Cristiano Ronaldo\nESPN 新聞標題：Source: Sporting agree buyout with Lyon for Fonseca to replace Borges\nESPN 新聞標題：Weekend predictions: Madrid derby heats up LaLiga, Brighton to stun Arsenal?\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵同停賽**\n* [2026-12-13｜Bolavip] 波圖：Vasco Sousa、Chris Smalling 因傷缺陣；艾斯杜尼：未有球員傷停。\n\n**預計首發**\n* [2026-12-13｜Bolavip] 波圖（4-1-2-3）：Diogo Costa；Martim Fernandes、Jakub Kiwior、Jan Bednarek、Zaidu Sanusi；Victor Mow Froholdt、Pablo Rosario、Gabriel Veiga；William Gomes、Samu Omorodion、Pepê。\n* [2026-12-13｜Bolavip] 艾斯杜尼（4-2-3-1）：Léo Linck；Luan Patrick、Stefan Leković、Bernardo Schappo、Lucas Mincarelli；Kevin Höög Jansson、Lovro Zvonarek；Joan Jordán、Alisson Souza、Leandro Antonetti；Ianis Stoica。\n\n**換教練或輪換**\n* 搵唔到\n\n**最近 5 場成績同狀態**\n* [2026-12-13｜Soccerway] 波圖聯賽 13 戰不敗排榜首，近 5 場聯賽獲 4 勝 1 和（上場 2:2 和聖達卡拉）。\n* [2026-12-13｜FC Porto vs Estrela Amadora Preview] 艾斯杜尼上輪聯賽以 1:0 擊敗基維辛迪，終止 7 場不勝。\n\n**其他重要新聞**\n* [2026-12-10｜Flashscore] 波圖日前喺歐聯作客以 2:1 反勝利物浦。\n* [2026-12-08｜Flashscore] 波圖宣佈與丹麥國腳中場 Victor Froholdt 續約。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」16 次，中 5 次（31%），每注平均回報 -15%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 36 場嘅勝負機會率比市場差（平均 log loss 差 +0.005，負數代表好過市場）。你否決過 1 注精選，其中 0 注其實贏咗，如果照買 -1.0 注（負數代表你嘅否決幫到手）。",
   "arr": 1
+ },
+ "football|2026-12-14T19:30:00Z|Eldense|Andorra": {
+  "summary": "艾丹斯近期賽程頻密後迎來 9 日充份休賽調節體能，主場體能狀況佔優；安道爾雖有聯賽兩連勝走勢，但門將 Jesús Owono 停賽帶來一定後防隱憂。各莊家盤口與模型推算極為接近，未見任何一方存在顯著博弈價值。",
+  "risk": "西乙賽事普遍節奏膠著且雙方實力接近，一球定勝負或握手言和的隨機性極高。",
+  "src": [
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnfS3zcZKpkUXff0Qg33xB_7sefZa9byHh_FN6dJ7hSqiJ_VKxxk4xSetwPGPPc_R-mNRSL1UdY6mgxhxcy46W9cKza6ujQT_wIC2kjMDMJdLs9b9Kancf3qFRn4H7mJHjnVgKRLIYRTlQ9vZWyN5AX-I="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESDETU72VXeItQ3qGlzoWFGjE5rabFKjNhjy-Bz8Ln6GF1ySBrTojHlT5k0wLbuudacdvQs_4dd0ucI4t1rgF0nLv7B56qs0_BCxWgxWDm6wnUMSfX6BX0BHOEPRKAODJpKH7CzYfbT90Dnn-fZJ_ssCR7tO9RrOr-fxdl6aRjm4578434dgHwXnHgpBxESh_SKvYiqmPhxOw9hRwsrSUnZwM="
+   },
+   {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt2UBNP0lfavj9oC2Sqc8K6gM7O-HlEuH6n-ZlU4vh-56fsM9-xJ9Uc4a7OUSAOJtxToE1utRPvlg9bVA60fwyc8e9kXO3S6FLBIk3MtHBEmUHO8zVtO83mc4j"
+   },
+   {
+    "t": "ratingbet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWccSHRqG3rR-xxhaRG1wRdaDzsLvJcMi7HUK372VRTJ7GXtXX-UoKuDqx5l-3LJ38B86B8ptq_RWwxmkkJMJgo8edF06CUQw7GDBL1A_kimt1DWIQRd181KMOQbohpa6fP9Vawpk9PtbZ0Kz1qWJOZLWU8d5jGvr7xGgjibxFd761LiTRRoe9IzSjEqVhMT0hV_rRSDurKUl6YPb7t46D0VxMMaCDikCuWb2cFPg="
+   }
+  ],
+  "p3": [
+   0.375,
+   0.298,
+   0.327
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-14 03:31 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客隊安道爾作客賠率約 2.80 且有門將停賽隱憂，面對體能回滿的艾丹斯並無足夠賠率溢價優勢。",
+   "m": "勝負",
+   "o": 2.8,
+   "ev": -0.095,
+   "ps": 0.3232
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.485
+  },
+  "flags": [
+   {
+    "fact": "艾丹斯在經歷 8 日 3 戰後獲得 9 天完整休賽期調節體能",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "src": "All Football",
+    "date": "2026-12-07",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.39,
+     0.3,
+     0.31
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝賠率約 2.8，隱含約 35.7%；我估算安道爾客勝僅約 31%，其近況為 2 勝 3 負且有停賽/傷兵，未見值博。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "艾丹斯有 Fidel、Mariano Carmona、Jesús Clemente、Guille Macho 四名傷兵，安道爾則有 Jesús Owono 停賽及 Alex Calvo、Théo Le Normand 受傷，但預測正選仍顯示兩隊有可用主力。艾丹斯賽前有 9 日休整，安道爾聯賽 2 連勝但整體近況 2 勝 3 負。我估算主勝 39% 大致貼近市場，客勝 31% 比 2.8 賠率隱含約 35.7% 低約 4.7 個百分點，主要因安道爾整體近況不穩兼陣容有缺。大小盤接近 2.5 中位數，未見明顯值博方向。",
+    "flags": [
+     {
+      "fact": "FotMob 列出艾丹斯有 Fidel、Mariano Carmona、Jesús Clemente 及 Guille Macho 受傷，或削弱中前場輪換深度。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.2 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "FotMob 列出安道爾有 Jesús Owono 停賽，Alex Calvo 及 Théo Le Normand 受傷；Sportsgambler 預計 Pau López 把關。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.1 至 -0.2 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "Sportsgambler 於 2026-12-13 公布預計首發：艾丹斯以 4-4-2 排出 Roberto López 與 Manuel Nieto；安道爾以 4-2-3-1 排出 Lautaro De León。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "主 0 至 0.1 球",
+      "src": "Sportsgambler",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "艾丹斯在 8 日 3 戰後，本場賽前有 9 日休賽期調節體能。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.1 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     },
+     {
+      "fact": "艾丹斯由 Javi Calleja 領軍，未見換教練或輪換消息。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 0 至 0.1 球",
+      "src": "All Football",
+      "date": "2026-12-12",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.39,
+     0.28,
+     0.33
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "安道爾客勝估 33%，低過 2.80 所需嘅 35.7%，亦略低過 3.00 所需嘅 33.3%。主勝同和局亦未達各自報價嘅保本門檻。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    },
+    "summary": "12 月 13 日只有預計首發，傷停名單同近五場戰績都欠日期，因此未能確認有邊位主力缺陣，亦未有足夠證據按輪換或近況調整。艾丹斯捱過 8 日 3 戰後，賽前有 9 日休息，體能恢復令我略為傾向主隊，但未有近期射正同攻門質量數據支持更高嘅主勝估計。大 2.5 估 50%，接近五五開，因為現有資料未能判斷兩隊有冇足夠實質攻勢支持偏向任何一邊。小 2.5 同樣估 50%，比 1.833 賠率嘅保本門檻低約 4.6 個百分點，未達出手條件。",
+    "flags": [
+     {
+      "fact": "All Football 於 2026-12-07 報道，艾丹斯踢完 8 日 3 戰後，本仗賽前有 9 日休息，可望紓緩短期賽程造成嘅疲勞。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球 +0.0 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "['系統列出主勝最高價為 2.40，但同一批資料內 DraftKings 主勝報 2.55。主勝保本比較採用本場指定報價 2.55。']",
+    "nd": null,
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.38,
+     0.3,
+     0.32
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "客勝賠率2.8約需35.7%先保本，但傷停日期不明、正式首發未出，加上主隊有休整，不足以判斷客勝被低估。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "艾丹斯主場對安道爾，盤口主客非常接近。12月7日消息指主隊在8日3戰後獲約9日休整，體能上略有利；FotMob所列雙方傷停沒有發布日期，12月13日預計首發未列入該批缺陣球員，但正式首發仍未公佈，影響難以量化。近況主隊2勝1和2負，客隊2勝3負但聯賽兩連勝。獨立估計主勝38%、和局30%、客勝32%，與所給賠率隱含機會相差不足3個百分點，大小球亦貼近市場，未見可落注價值。",
+    "flags": [
+     {
+      "fact": "艾丹斯經歷8日3戰後，本仗賽前迎來約9日休賽期調節體能",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.05 至 +0.15 球",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     },
+     {
+      "fact": "艾丹斯Fidel、Mariano Carmona、Jesús Clemente、Guille Macho受傷",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.05 至 -0.30 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "安道爾Jesús Owono停賽，Alex Calvo、Théo Le Normand受傷",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.05 至 -0.25 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.4,
+     0.28,
+     0.32
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "安道爾雖然 2 連勝但門將停賽影響防守，估計勝算 32% 低於保本所需 35.7%。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "安道爾門將 Jesús Owono 停賽，由 Pau López 頂上，防守穩定性存疑。艾丹斯在密集賽程後迎來 9 日休息期，體能恢復良好，主場作戰略佔優勢。安道爾雖然聯賽近況 2 連勝，但門將變動抵銷部分優勢。盤口反映勢均力敵，主隊略受看好但優勢不明顯。",
+    "flags": [
+     {
+      "fact": "安道爾主力門將 Jesús Owono 停賽，改由 Pau López 鎮守",
+      "side": "客",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.2 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "艾丹斯在 8 日 3 戰後，本仗前迎來 9 日休息期，體能恢復良好",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.05 至 +0.1 球",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.38,
+     0.29,
+     0.33
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝粗估 33%，低過 2.80 所需嘅 35.7%，亦略低過 3.00 所需嘅 33.3%；未有具日期嘅消息證明客隊被低估。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "All Football 12 月 7 日報道，艾丹斯踢完 8 日 3 戰後有 9 日休整，我只畀主隊輕微體能加成，唔將之前嘅密集賽程當成本仗劣勢。12 月 13 日只有預計首發，FotMob 嘅傷停同近況摘要冇日期，亦冇同期射正或攻門質量數據，所以唔因傳聞缺陣或連勝大幅調整。DraftKings 主讓半球同主勝係同一結果，受讓半球等於客隊不敗；兩邊估值都低過讓球盤保本率逾 3 個百分點，主要係該盤兩邊報價合計水位較高，唔係有新消息支持反方向。大細兩邊估值亦比保本率低逾 3 個百分點：冇足夠攻門質量證據支持偏向任何一邊，而報價本身令兩邊保本率都高過一半。",
+    "flags": [
+     {
+      "fact": "All Football 12 月 7 日報道，艾丹斯經歷 8 日 3 戰後，本仗前有 9 日休整。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.0 至 +0.2 球（相對仍受早前密集賽程拖累嘅情境）",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "['同一批報價中，『最高價』主勝 2.40 低過 DraftKings 嘅 2.55；未能確認係咪同一時間截取，以題列 DraftKings 價作主要比較。']",
+    "nd": null,
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.39,
+     0.3,
+     0.31
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 2.55
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "安道爾有主力門將停賽，且作客面對休息充足的對手，難以看好。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "艾丹斯賽前有9日充裕休息，體能佔優。安道爾雖有聯賽兩連勝佳績，但門將Jesús Owono停賽，防線或受影響。主隊賠率稍高，考慮到體能優勢，主勝具一定值博率。",
+    "flags": [
+     {
+      "fact": "艾丹斯賽前有9日休賽期調節體能",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     },
+     {
+      "fact": "安道爾門將Jesús Owono停賽",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-14 03:31 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-14（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西乙　主隊 Eldense 對 客隊 Andorra，開賽 UTC 2026-12-14T19:30:00Z\n本地模型預期入球：主 1.68　客 1.34\n- 勝負 主勝 ：賠率 2.55，莊家隱含 37.1%，融合模型 37.7%\n- 勝負 和 ：賠率 3.25，莊家隱含 29.1%，融合模型 30.0%\n- 勝負 客勝 ：賠率 2.8，莊家隱含 33.8%，融合模型 32.3%\n- 大小 大 2.5：賠率 1.909，莊家隱含 49.0%，融合模型 48.2%\n- 大小 小 2.5：賠率 1.833，莊家隱含 51.0%，融合模型 51.8%\n- 讓球 主 -0.5：賠率 2.4，莊家隱含 38.5%，融合模型 36.1%\n- 讓球 客 0.5：賠率 1.5，莊家隱含 61.5%，融合模型 63.9%\n本系統過往實盤（模型推介）：大小 實盤 65 注、回報 +0.8%；勝負 實盤 38 注、回報 -9.1%；讓球 實盤 24 注、回報 -27.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。\n莊家 DraftKings：ml [2.55, 3.25, 2.8]；sp [-0.5, 2.4, 1.5]；tot [2.5, 1.9090909090909092, 1.8333333333333335]\n莊家 Bet365：ml [2.33, 3.2, 3.0]；tot [2.5, 1.95, 1.85]；sp [-0.25, 2.03, 1.78]\n莊家 Bet&Win：ml [2.3, 3.25, 2.75]\n莊家 BetVictor：ml [2.3, 3.25, 2.8]\n莊家 Betfred：ml [2.38, 3.2, 2.8]\n莊家 Paddy Power：ml [2.38, 3.1, 2.75]\n莊家 Sky Bet：ml [2.3, 3.0, 2.63]\n莊家 最高價：ml [2.4, 3.3, 3.0]；tot [2.5, 1.95, 1.91]；sp [-0.25, 2.05, 1.78]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Gerard Piqué criticised for questioning ban length after Spanish player's death\nESPN 新聞標題：Tenerife pay tribute to Jesús de Miguel in first match since his death\nESPN 新聞標題：Goalkeeper banned 12 games for collision that led to Spanish player's death\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵同停賽**\n* [日期不明｜FotMob] 艾丹斯：Fidel、Mariano Carmona、Jesús Clemente、Guille Macho 受傷；安道爾：Jesús Owono 停賽，Alex Calvo、Théo Le Normand 受傷。\n\n**已公佈或預計首發**\n* [2026-12-13｜Sportsgambler] 預計首發：\n  * 艾丹斯（4-4-2）：Ramon Vila；Alejandro Ibarrondo、Floris Smand、Iker Recio、David Ruiz；Jordi Martín、Marcos Bustillo、Justin Smith、Pau Cabanes；Roberto López、Manuel Nieto。\n  * 安道爾（4-2-3-1）：Pau López；Juan Sebastian Serrano、Gael Alonso、Marc Bombardó、Thomas Carrique；Marc Doménech、Hugo Solozábal；Diego Díaz、Hugo Lopez、Moro Sidibe；Lautaro De León。\n  * 已公佈首發：搵唔到。\n\n**換教練或輪換**\n* [2026-12-12｜All Football] 艾丹斯由主教練 Javi Calleja 領軍；換教練或輪換消息：搵唔到。\n\n**最近 5 場成績同狀態**\n* [日期不明｜FotMob] 艾丹斯：2勝1和2負；安道爾：2勝3負（聯賽近況 2 連勝）。\n\n**其他重要新聞**\n* [2026-12-07｜All Football] 艾丹斯在經歷 8 日 3 戰後，本仗賽前迎來 9 日休賽期調節體能。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」16 次，中 5 次（31%），每注平均回報 -15%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 36 場嘅勝負機會率比市場差（平均 log loss 差 +0.005，負數代表好過市場）。你否決過 1 注精選，其中 0 注其實贏咗，如果照買 -1.0 注（負數代表你嘅否決幫到手）。"
  }
 }

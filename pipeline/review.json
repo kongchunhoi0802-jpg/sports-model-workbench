@@ -18802,5 +18802,137 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-14"
+ },
+ "football|2026-12-13T17:30:00Z|Mechelen|St. Gilloise": {
+  "sp": "football",
+  "utc": "2026-12-13T17:30:00Z",
+  "lg": "比甲",
+  "home": "Mechelen",
+  "away": "St. Gilloise",
+  "res": [
+   0,
+   4
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 6.5,
+    "ps": 0.1334,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 5，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 13% 會中，即係本身都有 87% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.9,
+    "ps": 0.1873,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 5。打和本身就難估。模型估呢注有 19% 會中，即係本身都有 81% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.417,
+    "ps": 0.6793,
+    "pnl": 0.41700000000000004,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 2，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.556,
+    "ps": 0.5887,
+    "pnl": 0.556,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 4 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.35,
+    "ps": 0.4113,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 4 球，入波效率異常地高。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 1.5,
+    "o": 1.69,
+    "ps": 0.5476,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 2 比 5，對手表現好啲，模型高估咗呢邊。模型估呢注有 55% 會中，即係本身都有 45% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -1.5,
+    "o": 2.05,
+    "ps": 0.4524,
+    "pnl": 1.05,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 2，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "7",
+    "shotsOnTarget": "2",
+    "wonCorners": "3",
+    "possessionPct": "38.4",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "17",
+    "shotsOnTarget": "5",
+    "wonCorners": "4",
+    "possessionPct": "61.6",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "32'",
+    "Goal",
+    "Besfort Zeneli (Union St.-Gilloise) Goal at 32'"
+   ],
+   [
+    "35'",
+    "Goal",
+    "Raul Florucz (Union St.-Gilloise) Goal at 35'"
+   ],
+   [
+    "73'",
+    "Penalty - Scored",
+    "Kevin Rodríguez (Union St.-Gilloise) Penalty - Scored at 73'"
+   ],
+   [
+    "86'",
+    "Goal",
+    "Ondrej Kricfalusi (Union St.-Gilloise) Goal at 86'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
