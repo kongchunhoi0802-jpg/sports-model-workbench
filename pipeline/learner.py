@@ -100,17 +100,24 @@ def ask(p):
             v = json.loads(re.search(r'\{.*\}', t, re.S).group(0)); v['_mdl'] = '優質 gemini-3.8-flash'; return v
         except Exception as e: print('learner ai fail premium', repr(e)[:150])
     return None
+def aitx(k, p):
+    """AI 對呢注嘅意見（新版：發現／否決），等學習員學埋 AI 幾時啱幾時錯"""
+    a = (T['matches'].get(k) or {}).get('ai') or {}
+    if not a: return 'AI 冇分析'
+    fl = '；'.join(f.get('fact', '') for f in (a.get('flags') or [])[:2]); vt = any(z.get('m') == p['m'] and z.get('s') == p['s'] for z in (a.get('veto') or []))
+    ln = '、'.join(f"{l.get('m')} {l.get('s')}" for l in (a.get('lean') or []))
+    return f"AI {'否決咗呢注' if vt else '冇否決'}" + (f"，AI 發現：{fl}" if fl else '') + (f"，AI 傾向：{ln}" if ln else '')
 IDX = {}
 def prompt():
     L = []
-    for k, v in sorted(R.items(), key=lambda kv: kv[1]['utc'], reverse=True)[:40]:
+    for k, v in sorted(R.items(), key=lambda kv: kv[1]['utc'], reverse=True)[:80]:
         ps = [p for p in v['picks'] if p.get('rec', 1)]
         if not ps: continue
         st = '；'.join(f"{n} {v['st']['h'].get(n)}:{v['st']['a'].get(n)}" for n in ('totalShots', 'shotsOnTarget', 'wonCorners', 'possessionPct', 'saves', 'fieldGoalPct', 'threePointFieldGoalPct', 'totalRebounds', 'turnovers') if v['st']['h'].get(n) is not None)
         ev = '；'.join(f"{e[0]} {'紅牌' if 'Red' in e[1] else '入球'}" for e in v.get('ev') or [])
         for p in ps:
             i = len(IDX) + 1; IDX[str(i)] = (k, p['m'], p['s'])
-            L.append(f"[{i}] {v.get('lg')} {v['home']} {v['res'][0]}-{v['res'][1]} {v['away']}｜推介 {p['m']} {p['s']} {p.get('line') if p.get('line') is not None else ''} @{p['o']} 模型 {p['ps']*100:.0f}%｜結果 {'贏' if p['pnl']>0 else '輸' if p['pnl']<0 else '走'}｜規則判斷 {p.get('tag')}｜統計 {st}｜{ev}")
+            L.append(f"[{i}] {v.get('lg')} {v['home']} {v['res'][0]}-{v['res'][1]} {v['away']}｜推介 {p['m']} {p['s']} {p.get('line') if p.get('line') is not None else ''} @{p['o']} 模型 {p['ps']*100:.0f}%｜結果 {'贏' if p['pnl']>0 else '輸' if p['pnl']<0 else '走'}｜規則判斷 {p.get('tag')}｜統計 {st}｜{ev}｜{aitx(k, p)}")
     cats = '；'.join(f"{k} {v['n']}注 回報{v['roi']*100:+.1f}% 估錯比例{v['miss']*100:.0f}%" for k, v in LR.get('cats', {}).items() if v['n'] >= 3)
     notes = '\n'.join(f"- ({n['id']}) {n['text']}〔證據：{n.get('ev','')}；支持 {n.get('n',0)} 場〕" + (f"〔系統核對：回測同類推介 {n['bt']['n']} 注、回報 {n['bt']['roi']*100:+.1f}%，唔支持呢條筆記，除非有新證據請刪走或改寫〕" if n.get('st') == 'bt_no' else '') for n in S['notes']) or '（暫時冇）'
     props = '\n'.join(f"- {p['why'][:80]} → {'已採用' if p.get('ok') else '唔採用：'+p.get('res','')}" for p in S['props'][-15:]) or '（暫時冇）'
@@ -119,6 +126,7 @@ def prompt():
 重要原則：
 - 單場結果運氣成分好大。判斷要靠技術統計（足球睇射正、射門、撲救、紅牌、入球時間；NBA 睇命中率、三分、失誤、籃板），唔好見輸就話模型錯。
 - 「模型估錯」= 比賽內容本身同推介方向相反（例如推大球但兩隊射正好少）；「運氣」= 內容支持推介但結果唔係（例如射正多但門將神勇、極端手風、紅牌）；其他係「正常波動」。
+- 每注後面有 AI 嘅意見：請判斷 AI 嘅否決／發現係咪啱（例如 AI 話主力缺陣而結果真係輸），喺筆記記低 AI 喺乜嘢情況下有用、乜嘢情況下會誤導。
 - 只有喺同一類情況重複出現（唔同場次）先可以寫成規律；少過 5 場只可以寫「觀察中」，唔好寫成結論。系統會用歷史回測核對你嘅筆記，回測唔支持嘅筆記唔會用。唔好編造資料以外嘅嘢。
 
 近期推介同結果（最多 40 注）：

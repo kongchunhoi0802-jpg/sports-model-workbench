@@ -1074,15 +1074,27 @@ function aiVotes(m,r){const a=m.ai;if(!a)return null;const E=[['Gemini',a],...Ob
     else if(L.some(l=>(l.m===r.m&&l.s===r.s)||(hv(l.m)&&hv(r.m)&&sd(l.s||'')===sd(r.s)&&sd(r.s).length===1)))k='y';
     else if(L.some(l=>l.m===r.m||(hv(l.m)&&hv(r.m))))k='n';else k='c';
     if(k==='y')y++;else if(k==='n')n++;else c++;W.push([nm,k,p]);});return {y,n,c,t:E.length,W};}
-function aiShort(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析</div>';const k=v.y+v.n;
+// AI 新角色：搵模型漏咗嘅事實，只可以否決，唔可以加注
+function aiVeto(m,r){const a=m.ai;if(!a||!('flags' in a))return null;const E=[['Gemini',a],...Object.entries(a.arena||{}).filter(([n])=>!['Qwen','Qwen Max','Claude','DeepSeek','GLM'].includes(n))];
+  const hit=v=>(v.flags||[]).length&&(v.veto||[]).some(z=>z.m===r.m&&z.s===r.s);const H=E.filter(([,v])=>hit(v));
+  const on=hit(a)||2*H.length>=E.length;const w=H.length?(H[0][1].veto||[]).find(z=>z.m===r.m&&z.s===r.s):null;
+  const F=[];E.forEach(([,v])=>(v.flags||[]).forEach(f=>{if(F.length<4&&!F.some(g=>g.fact===f.fact))F.push(f);}));
+  return {on,n:H.length,t:E.length,why:w?w.why:'',flags:F,late:a.stage==='late'||a.lu};}
+function aiShort(m,r){const X=aiVeto(m,r);
+  if(X){if(X.on)return `<div class="pk-ai"><b class="neg">AI 否決：建議唔買</b> <span class="small">${esc(X.why)}（${X.n}/${X.t} 個 AI）</span></div>`;
+    if(X.flags.length)return `<div class="pk-ai"><b class="amber">AI 發現：</b><span class="small">${esc(X.flags[0].fact)}</span>${X.flags.length>1?`<span class="small mut">（另有 ${X.flags.length-1} 項）</span>`:''}</div>`;
+    return '<div class="pk-ai mut">AI 檢查：冇發現模型漏咗嘢</div>';}
+const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析</div>';const k=v.y+v.n;
   if(!k)return '<div class="pk-ai mut">AI：冇獨立意見</div>';const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut';const g=aiChg(m);return `<div class="pk-ai"><b class="${c}">AI：${v.y} 同意、${v.n} 唔同意</b>${v.c?`<span class="small mut">（${v.c} 個冇講呢個盤）</span>`:''}${g&&!g.same?` <span class="amber small">${m.ai.stage==='bed'?'瞓前':'臨場'}改口</span>`:''}</div>`;}
 function pkWhy1(x){const t=pkWhy(x),i=t.indexOf('。');return i>0?t.slice(0,i+1):t;}
-function aiVoteHTML(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（足球精選同冷門會自動分析；NBA 要你喺賽程撳「要 AI 分析呢場」）</div>';
+function aiVoteHTML(m,r){const X=aiVeto(m,r);const ck=X?`<div class="pk-ai"><b class="${X.on?'neg':X.flags.length?'amber':'mut'}">${X.on?'AI 否決：建議唔買呢注':X.flags.length?'AI 發現模型可能漏咗：':'AI 檢查：冇發現模型漏咗嘢'}</b>${X.on&&X.why?`<br><span class="small">${esc(X.why)}（${X.n}/${X.t} 個 AI 否決）</span>`:''}${X.flags.length?'<ul class="small">'+X.flags.map(f=>`<li>${esc(f.fact)}（${esc(f.side)}，影響${esc(f.impact)}${f.src?'，'+esc(f.src):''}）</li>`).join('')+'</ul>':''}<span class="small mut">${X.late?'開波前臨場分析（有首發）':'早段分析，未有首發，開波前 1 小時會再查'}。AI 只會叫你唔買，唔會叫你加注。</span></div>`:'';
+  return X?ck+`<details class="fold"><summary>各 AI 估嘅勝率（只供參考，唔好跟）</summary>${aiVoteOld(m,r)}</details>`:aiVoteOld(m,r);}
+function aiVoteOld(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（足球精選同冷門會自動分析；NBA 要你喺賽程撳「要 AI 分析呢場」）</div>';
   const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}
 function pkAiSum(){const P=(DATA.track||{}).pkai;if(!P)return '';const f=(l,x)=>x&&x.n?`${l} ${x.n} 注，命中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:`${l} 未有結果`;
-  return `<p class="small mut pk-aisum">精選按 AI 意見分組至今：${f('AI 同意',P.yes)}；${f('AI 唔同意／一半半',P.no)}；${f('未分析',P.none)}。${P.decision==='ai_helps'?'AI 同意嗰組明顯好啲，可以優先揀。':P.decision==='ai_no_help'?'AI 同意嗰組冇明顯好啲，唔使理 AI 意見。':'每組要夠 100 注先知 AI 有冇幫到手，未夠之前只作參考。'}</p>`;}
+  return `<p class="small mut pk-aisum">精選按 AI 意見分組至今：${f('AI 同意',P.yes)}；${f('AI 唔同意／一半半',P.no)}；${f('未分析',P.none)}。${P.veto?`新版 AI 否決：${f('被否決',P.veto)}；${f('冇否決',P.pass)}。`:''}${P.decision==='ai_helps'?'AI 同意嗰組明顯好啲，可以優先揀。':P.decision==='ai_no_help'?'AI 同意嗰組冇明顯好啲，唔使理 AI 意見。':'每組要夠 100 注先知 AI 有冇幫到手，未夠之前只作參考。'}</p>`;}
 let REVS=null,REVp=null;
 function loadRevs(){if(!REVp)REVp=(async()=>{try{const r=await fetch(DBASE+'reviews.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;REVS=await r.json();}catch(e){try{const r=await fetch('reviews.json');REVS=r.ok?await r.json():[];}catch(e2){REVS=[];}}return REVS;})();return REVp;}
 function revPickStr(v,p){const m={home:v.home,away:v.away,sport:v.sp};return p.m+' '+recLabel(m,p).replace(zh(v.home),v.home).replace(zh(v.away),v.away);}

@@ -54,6 +54,8 @@ def brief(sp,m):
         NT=[n['text'] for n in json.load(open('learner.json')).get('notes',[]) if n.get('st')=='ok' and n.get('sp') in (None,sp)][:5]
         if NT: L.append('學習員筆記（由過往結果整理嘅規律，請參考）：'+' / '.join(NT))
     except Exception: pass
+    gap=[f"{r['m']} {r['s']} {'' if r['line'] is None else r['line']}：模型 {pct(r.get('ps'))} vs 市場 {pct(r.get('pm'))}" for r in m['mkts'] if r.get('o') and r.get('ps') is not None and r.get('pm') is not None and r['ps']-r['pm']>=.04]
+    if gap: L.append('【模型比市場睇好得多嘅選項（最需要你查證點解市場唔同意）】'+'；'.join(gap[:4]))
     for b in (m.get('books') or [])[:8]:
         L.append(f"莊家 {b['b']}：" + '；'.join(f"{k} {v}" for k,v in b.items() if k!='b'))
     return '\n'.join(L)
@@ -71,8 +73,10 @@ def prompt(sp,m):
 2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。
 3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。
 4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。
-5. 只輸出一個 JSON 物件，不要其他文字：
-{{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"dog":{{"s":"冷門選項，例如 客勝","view":"值博|不值博|不確定","why":"一兩句理由"}},"risk":"一句主要風險","src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
+5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。
+6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。
+7. 只輸出一個 JSON 物件，不要其他文字：
+{{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"dog":{{"s":"冷門選項，例如 客勝","view":"值博|不值博|不確定","why":"一兩句理由"}},"risk":"一句主要風險","flags":[{{"fact":"具體事實（邊個、點解、幾時公佈）","side":"主|客|兩隊","impact":"小|中|大","src":"來源名稱"}}],"veto":[{{"m":"勝負|讓球|大小","s":"選項","why":"用邊條事實解釋市場點解唔同意模型"}}],"src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
 USED={}
 def _gem(rl,mdl,text,search):
     body={'contents':[{'role':'user','parts':[{'text':text}]}],'generationConfig':{'temperature':0.2}}
@@ -192,7 +196,7 @@ def arena(sp,m,p,only=None):
         except Exception as e: return mdl,None,e
     with ThreadPoolExecutor(max_workers=len(L) or 1) as ex: R=list(ex.map(one,L))  # 四個 AI 同時做，唔使一個等一個
     for mdl,c,e in R:
-        if c is not None: out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary')},ind=1)
+        if c is not None: out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary','flags','veto')},ind=1)
         else: print('arena fail',mdl,repr(e)[:120]);HL['af']+=1;HL['am']=f'{ARENA_NAME.get(mdl,mdl)}：{repr(e)[:80]}'
     return out
 def call(sp,m):
@@ -248,6 +252,8 @@ def clean(sp,m,v):
     try: out['ou']={'line':float(ou['line']),'over':round(min(.95,max(.05,float(ou['over']))),3)}
     except Exception: out['ou']=None
     ok={(r['m'],r['s']) for r in m['mkts'] if r.get('o')}
+    out['flags']=[{'fact':str(f.get('fact',''))[:160],'side':str(f.get('side',''))[:4],'impact':f.get('impact') if f.get('impact') in('小','中','大') else '小','src':str(f.get('src',''))[:40]} for f in (v.get('flags') or []) if isinstance(f,dict) and f.get('fact')][:5]
+    out['veto']=[{'m':x['m'],'s':x['s'],'why':str(x.get('why',''))[:200]} for x in (v.get('veto') or []) if isinstance(x,dict) and (x.get('m'),x.get('s')) in ok and out['flags']][:3]
     for l in v.get('lean') or []:
         if isinstance(l,dict) and (l.get('m'),l.get('s')) in ok: out['lean'].append({'m':l['m'],'s':l['s'],'conf':l.get('conf','低')})
     for l in out['lean']:  # 記低分析當刻嘅賠率，網站會同最新賠率比較（1.71 → 1.61）
