@@ -37673,5 +37673,81 @@
   ],
   "conflict": "",
   "veto": []
+ },
+ "football|2026-12-14T20:15:00Z|Benfica|Sp Braga": {
+  "summary": "賓菲加近兩場聯賽狂轟 10 球走勢凌厲，但今仗後防有主力 Tomás Araújo 累積黃牌停賽，前鋒 Jhon Durán 遭紀律處分停賽；布拉加亦有主力翼鋒 Gabri Martínez 停賽及後防 Niakaté 缺陣。盤口深讓球半，考慮到雙方防線均有停賽破綻，大波及客受讓均有一定拉鋸空間。",
+  "risk": "賓菲加近況火力極為兇悍（兩場合計攻入 10 球），一旦早段撕破布拉加防線，客隊有大敗風險導致受讓落空。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1ayXn0yGPcazgPDwSh_fMQSQciKMgkmmE-pwOMGPal0spw37wLYFf0Eys9obiXvbNGoPaQdrQagkQIJGC0DH3O1FQgY1JhunZ7FLJ7jW4e0tS_AwnsiCD83rf2iHmBV6wMzh7yJVgpXqyeOv-OiRUfYWez-RA19MV2CYwtUDyhASgP3OkPRypP_tIWoKYGrxFqLwRLNjOgiTuAQIR5USTMdNsfP8="
+   },
+   {
+    "t": "footballpredictions.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIsleeuQoPFdxdCr9AcoQxwWHWbXvDk8Yebv0z6YRam65XHml5wP14nY9h7hrlwEYsPUYDLYjY5blFeesLz0xiREXccZ6qAg6FFEbZq5ZpETUmQTIeof9AS_glpK9EuPrqAuIpRtJswBN4fX9EroP-NQZfrHe2auXZ2sv6CIncJB4M3B3jvtqPzyy8LW-d6lCxbu_GxAp5aDV4N7LeQyW1SYNpJEypbUClhwaMuMDDJ02_uqo="
+   },
+   {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZmshoe3jEluO2NioTE1dLaahsZ-Atby-kIHysfpT9DsGqxzYaYNBc70ALRSwsN6QtlTQEFvyGL-KcpNo9hh_1CfXh08IwWS8J6hUUDn36-lCKH2jWQfE6q6lDPg=="
+   },
+   {
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG16x8lTcQWTYDshUd2vOh_If4mB2lHY_5MVYziSM3qsC-9TLudMyPvGM2Qo9_UGJNjEffMJLFu8yGVF5GjN1xsdZx3m5OcBYydht5dxvJ2-HByccYZwzXtfuV6JIVm3_zGOXranTVFeJkLC1_r-Nd7I1sx5RUGUW62Z29HKC-e96gQKGC_GZUaxdLXJyFl5MwPAPVSBMBiqA=="
+   }
+  ],
+  "p3": [
+   0.65,
+   0.205,
+   0.145
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低",
+    "o": 1.625
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-14 04:17 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "布拉加剛在歐戰輸波，陣中亦有主力停賽，作客光明球場要全取三分難度極高，冷門勝出機率偏低。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.1841,
+   "ps": 0.136
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.605
+  },
+  "flags": [
+   {
+    "fact": "賓菲加 Tomás Araújo 累積黃牌停賽，Jhon Durán 遭紀律處分停賽 1 場",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球，客 +0.1 至 +0.2 球",
+    "src": "Sports Mole",
+    "date": "2026-12-12",
+    "ok": true
+   },
+   {
+    "fact": "布拉加 Gabri Martínez 領紅停賽，Sikou Niakaté 跟腱傷缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球，主 +0.1 至 +0.2 球",
+    "src": "Sports Mole",
+    "date": "2026-12-12",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": []
  }
 }
