@@ -16710,6 +16710,285 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
+ },
+ "football|2026-12-13T13:30:00Z|Groningen|Feyenoord": {
+  "sp": "football",
+  "utc": "2026-12-13T13:30:00Z",
+  "lg": "荷甲",
+  "home": "Groningen",
+  "away": "Feyenoord",
+  "res": [
+   6,
+   5
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.55,
+    "ps": 0.266,
+    "pnl": 2.55,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 9 比 12，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.9,
+    "ps": 0.2378,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 9 比 12。打和本身就難估。模型估呢注有 24% 會中，即係本身都有 76% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.909,
+    "ps": 0.4962,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 12 比 9，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.4,
+    "ps": 0.6702,
+    "pnl": 0.4,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 21 次，入咗 11 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.88,
+    "ps": 0.3298,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 21 次，比賽好開放，模型低估咗入球。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.833,
+    "ps": 0.4907,
+    "pnl": 0.833,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 9 比 12，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.87,
+    "ps": 0.5093,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "運氣",
+    "why": "射正 12 比 9，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 51% 會中，即係本身都有 49% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "14",
+    "shotsOnTarget": "9",
+    "wonCorners": "2",
+    "possessionPct": "39.7",
+    "saves": "7",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "21",
+    "shotsOnTarget": "12",
+    "wonCorners": "8",
+    "possessionPct": "60.3",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "3'",
+    "Goal",
+    "Goal! Groningen 1, Feyenoord 0. Jacob Ondrejka (Groningen) right footed shot from the centre of the box to the"
+   ],
+   [
+    "25'",
+    "Goal",
+    "Goal! Groningen 2, Feyenoord 0. Brynjólfur Willumsson (Groningen) right footed shot from the centre of the box"
+   ],
+   [
+    "31'",
+    "Goal",
+    "Goal! Groningen 3, Feyenoord 0. Jacob Ondrejka (Groningen) left footed shot from the centre of the box to the "
+   ],
+   [
+    "40'",
+    "Goal",
+    "Goal! Groningen 3, Feyenoord 1. Gjivai Zechiël (Feyenoord) right footed shot from the centre of the box to the"
+   ],
+   [
+    "45'+2'",
+    "Goal - Header",
+    "Goal! Groningen 3, Feyenoord 2. Mika Mármol (Feyenoord) header from the right side of the six yard box to the "
+   ],
+   [
+    "47'",
+    "Goal",
+    "Goal! Groningen 3, Feyenoord 3. Anis Hadj Moussa (Feyenoord) right footed shot from the right side of the box "
+   ],
+   [
+    "58'",
+    "Goal",
+    "Goal! Groningen 4, Feyenoord 3. Thom van Bergen (Groningen) right footed shot from the centre of the box to th"
+   ],
+   [
+    "84'",
+    "Goal",
+    "Goal! Groningen 5, Feyenoord 3. Thom van Bergen (Groningen) right footed shot from the left side of the box to"
+   ],
+   [
+    "87'",
+    "Goal",
+    "Goal! Groningen 6, Feyenoord 3. Brynjólfur Willumsson (Groningen) left footed shot from very close range to th"
+   ],
+   [
+    "90'",
+    "Goal",
+    "Goal! Groningen 6, Feyenoord 4. Jakub Moder (Feyenoord) right footed shot from outside the box to the bottom r"
+   ],
+   [
+    "90'+4'",
+    "Goal - Volley",
+    "Goal! Groningen 6, Feyenoord 5. Sem Steijn (Feyenoord) left footed shot from very close range to the bottom le"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
+ },
+ "football|2026-12-13T13:30:00Z|Willem II|Den Haag": {
+  "sp": "football",
+  "utc": "2026-12-13T13:30:00Z",
+  "lg": "荷甲",
+  "home": "Willem II",
+  "away": "Den Haag",
+  "res": [
+   0,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.2,
+    "ps": 0.327,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 0 比 2，雙方表現接近，細節決定勝負。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.6,
+    "ps": 0.2637,
+    "pnl": 2.6,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 2 比 0，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.15,
+    "ps": 0.4094,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 0，雙方表現接近，細節決定勝負。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.645,
+    "ps": 0.5817,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共只射正 2 次，比賽比預期悶，模型高估咗入球。模型估呢注有 58% 會中，即係本身都有 42% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.15,
+    "ps": 0.4183,
+    "pnl": 1.15,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 2 次，入咗 0 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.69,
+    "ps": 0.534,
+    "pnl": 0.69,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 0 比 2，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.05,
+    "ps": 0.466,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 0，雙方表現接近，細節決定勝負。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "6",
+    "shotsOnTarget": "0",
+    "wonCorners": "0",
+    "possessionPct": "52.9",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "2",
+    "wonCorners": "5",
+    "possessionPct": "47.1",
+    "saves": "0",
+    "redCards": "0"
+   }
+  },
+  "ev": [],
+  "v": 2,
+  "ai": null
  }
 }
