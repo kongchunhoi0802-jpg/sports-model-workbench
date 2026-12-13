@@ -37531,5 +37531,147 @@
   ],
   "conflict": "",
   "veto": []
+ },
+ "football|2026-12-14T20:00:00Z|Hull|Tottenham": {
+  "summary": "熱刺陣中沙維奧、梅迪克及沙維西蒙斯等多名進攻主力持續因傷缺陣，作客攻力受限；侯城近 4 輪聯賽不敗且排名反壓熱刺，加上首席中鋒麥般尼解禁復出，主場具備抗衡力。熱刺作客讓半球盤口偏熱，贏波阻力不小。",
+  "risk": "熱刺前場雖有多名傷兵，但孫興慜接班體系及普蘭基等正選攻力仍在，一旦早段取得入球或能迅速掌控戰局。",
+  "src": [
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAaEA_BLsSDMXGcDWT4AoCXvmhSFI6MtrHxW3rLeRm3m3X5Qsj16fB1jxej9eUhJK4SuLVNlbVs0PAyJA1J4jCMkXkFCtHKffbxvgANdDD14xmbd_ZBoR-jQWVTeFcJN9Uvhf1K10yzkHrUrZnrMEP4FJlaVUV4e4bxezEkZBfW5Lyvbie6KBUzdpjxKgQNsvp9oHCTENEPJhTUvc1vWA="
+   },
+   {
+    "t": "reddit.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeAwmUJVZARf0ZU22TtCmJi44VIknnSisNGenqdL_lxYtuwpFLS4hfZ_ViHE5P0FSgjJqeLmB_QiVnjmfi-H2YvfOSGdJDzUFeKHTu0JFSB6j9rX3sMbn2v_BaeZMXJ13pa_Ga--yarv6R_TucclTnWxaThwhvluTc7-GLX5umwq5ZF695_qSVA99y88DU6uF7-ox1"
+   },
+   {
+    "t": "sofascore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHKf1cjA9ghFZ9aosVCZU3wy40UZwlqy_234NHBFSZv-QnHmsyDWQ1pIO-W-bbDX_2D8eRbKre60goo6JxfWk-PhUipS0odvt9FOyQheQUPfFsqq3BuED6beA-Pzg7gnlcHGFHFkONQjQw6PQ7O35yKuXVZNd10Awscq1HLl3c"
+   },
+   {
+    "t": "tips.gg",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEibUSvr779Hip45fio5HJCwMoyYVH5tj2fiqsOeWxf-5p_8Fu6brT_qPvYVNgWDBe4WgjbZMS1yCF16dBHUovTRGiEdIafSUvYfcaHej8XIhGi7AMCW6AP8rAqvRyaIZ62OgYB4kcrett9EddOXyqYDN-yyKC33pej8rbmgpLwBHee9Ojp"
+   }
+  ],
+  "p3": [
+   0.19,
+   0.26,
+   0.55
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-14 04:03 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "侯城近況雖佳兼有麥般尼復出，但陣中同樣有 5 名傷兵，面對剛在北倫敦打吡逼和阿仙奴的熱刺，要全取 3 分難度仍高。",
+   "m": "勝負",
+   "o": 4.4,
+   "ev": -0.2452,
+   "ps": 0.1715
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.49
+  },
+  "flags": [
+   {
+    "fact": "熱刺多名翼鋒及進攻主力傷缺（沙維奧、梅迪克、沙維西蒙斯及奧度拔續因傷缺陣）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "Sportsgambler",
+    "date": "2026-12-13",
+    "ok": true
+   },
+   {
+    "fact": "侯城主力前鋒麥般尼停賽刑滿復出並預計重返正選",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.1 至 +0.2 球",
+    "src": "Sportsgambler",
+    "date": "2026-12-13",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "why": "熱刺前場持續缺乏沙維奧、梅迪克及沙維西蒙斯等創造力主力，加上作客面對聯賽 4 場不敗兼有麥般尼復出的侯城，客勝把握不如模型預期的高。"
+   }
+  ]
+ },
+ "football|2026-12-14T20:00:00Z|Espanol|Celta": {
+  "summary": "愛斯賓奴換帥後近5場聯賽2勝3和保持不敗，防守與組織表現平穩；施達維高近期各項賽事5戰不勝（聯賽三連敗），更有後衛阿爾瓦羅·紐涅斯因闌尾炎手術缺陣。盤口開平手中水至主讓平半高水，本地模型預期入球偏低，兩隊攻力均未見突出。",
+  "risk": "兩隊進攻轉化率均偏低，平局機率較高，若主隊久攻不下易陷入悶局或被突擊破門。",
+  "src": [
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHszEZ3muQcA4I9uerFLXHW00c1gZ3S5XGEZxZXkHnv88HYi5tjdXlmJgVztyQCVYsxNkhTOpGLLjOa2g9mYFzARhJbZH7BgC6jfgmFLwwsKhfJV-zX6zxxa6egtr1NwUDZ18L5sEsjPPEVKJ9bHTH15uyCcKLicC9gUygdGv86bkYLJe-kUnVVtie7zIhlL5luFjSVcb8="
+   },
+   {
+    "t": "theguardian.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSUnz1XtJrU4Suc_pqelI34YWKvJlNLNmWwKTEkRThqPoAThs4OrJp7G-2GA_oEvTO1gYJ_2v2PPF_Xvox-l3piInEUiAJKgWMikzFmrf3iYY5Ze3ujJ9zwk6x60mWIKqAC5FrTs6YS1I1xRU5fS6AFURBSZDCUGt0oPfWVZFDQCM="
+   },
+   {
+    "t": "flashscoreusa.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGkcanufKv7epbyAVz1vOhsvrtAd6Ds4QhNdbLtfjUe5RottHT5ivYRG0aiwFoz9pcJI79tStMDLVeYevDL7_xGrz3jIVZSn7UEFuXPMViG3gxImwiYEtrJSasOCYJXIgPZ_0Zy3DJL0nXfkC3AvelC7lrFTVaDmIQmvJnO6gIFzVrG3thEQ=="
+   },
+   {
+    "t": "sofascore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV_hxPFFkQmtpMrGVxr6uW-SeB5RlZ5M3BP-n331sUhGq-Ypchywoe-y8Fi8gri64iyOOiabY-_pir0LGfZoyRWiBb7GBj9nKctGHqiI3wEePclF2izZQvxoKxFiCsRtgg26QTCwHvj5337zJ1XrKwyyg6t9rwfjocXA=="
+   }
+  ],
+  "p3": [
+   0.36,
+   0.31,
+   0.33
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低至中",
+    "o": 1.714
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-14 04:03 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "施達維高近5戰不勝且作客表現疲弱，加上後防有人員缺陣，2.95倍客勝欠缺足夠說服力。",
+   "m": "勝負",
+   "o": 2.95,
+   "ev": 0.036,
+   "ps": 0.3512
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.45
+  },
+  "flags": [
+   {
+    "fact": "施達維高後衛阿爾瓦羅·紐涅斯（Alvaro Nunez）剛做闌尾炎手術預計缺陣一個月",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "FOX Sports",
+    "date": "2026-12-12",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": []
  }
 }
