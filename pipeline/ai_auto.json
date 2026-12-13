@@ -28225,516 +28225,6 @@
   },
   "arena_asof": "2026-12-13 21:46 HKT"
  },
- "football|2026-12-13T15:45:00Z|AZ Alkmaar|Nijmegen": {
-  "summary": "AZ 阿爾克馬爾雖有主帥 Lee-Roy Echteld 停賽及多名傷兵，但客隊 NEC 奈梅亨防線重創，Nuytinck、Schuurs 及 Sandler 等後防主力齊缺。雖然 NEC 有前鋒 Linssen 解禁復出，但防守漏洞恐難抵擋 AZ 主場攻勢。各項賠率已充分反映兩隊實力與傷情差距，盤口優勢並不明顯。",
-  "risk": "AZ 阿爾克馬爾主教練被罰停賽無法場邊督師，加上陣中亦有 Resink 及 Smit 等傷兵，可能影響臨場戰術調動。",
-  "src": [
-   {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPLUkc_u10hw3ELPtXxX0EsxnR0_jfEwtnyDzevMZxWU-2seCYIhaNbQHnsaFquHUtlgPVCkW-mcUemk9IT6P2HPCNkXBf7B6LyyIMWrYoJTcrZmIaZLYZ8P2xd_HDatOVnu4TmJJhqaN-xxheLuz7FcWspEWysjq7h-vS2daWtIsBM5Ql8oWfh46lwVLq-Acpiqsj7ATXAcq_jQ4ZeadYlCKgdx8n9flVr97dmIjqM2XX"
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaeZOlQaJU8yiBjFpV93XDKbDIo9qZ-KdTLpzoV4LrVZSTOotmGnwrhhed754gAbyKD7xyG8GOv93SKoNxmCxXenoBWz1K9GeoCigk67CZx37JbKUgNYTB-9n0-84W8CR7qScwof_FtRS2JjRk96QPlu9h2se56ZfDIe4lqbwoavw4xB3IL3c81e7_gtdnIkX2y0YjLdyNM1rV-R1WpN-K"
-   }
-  ],
-  "p3": [
-   0.59,
-   0.22,
-   0.19
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-13 22:02 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "NEC 奈梅亨防線主力多達三至四人受傷缺陣，作客防守隱憂極大，難以對抗主場火力不俗的 AZ。",
-   "m": "勝負",
-   "o": 4.7,
-   "ev": -0.1165,
-   "ps": 0.188
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.7
-  },
-  "flags": [
-   {
-    "fact": "AZ 阿爾克馬爾主教練 Lee-Roy Echteld 因上輪聯賽領紅牌今場停賽受罰",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.15 球",
-    "src": "Scores24",
-    "date": "2026-12-12",
-    "ok": true
-   },
-   {
-    "fact": "NEC 奈梅亨防線受重創，Nuytinck、Schuurs 及 Sandler 等多名守將受傷缺陣",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "src": "Scores24",
-    "date": "2026-12-13",
-    "ok": true
-   },
-   {
-    "fact": "NEC 奈梅亨前鋒 Bryan Linssen 停賽期滿復出",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 +0.05 至 +0.15 球",
-    "src": "Scores24",
-    "date": "2026-12-13",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-13 08:14 HKT",
-   "lean": [],
-   "p3": [
-    0.59,
-    0.22,
-    0.19
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.71
-   }
-  },
-  "first": {
-   "asof": "2026-12-13 08:14 HKT",
-   "lean": [],
-   "p3": [
-    0.59,
-    0.22,
-    0.19
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.71
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.6,
-     0.21,
-     0.19
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "NEC防線傷兵多，作客對AZ往績大敗，客勝賠率4.7的保本機率約21%，我估算只有約19%。",
-     "m": "勝負",
-     "o": 4.7,
-     "ev": -0.1165,
-     "ps": 0.188
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.7
-    },
-    "summary": "AZ主場加上往績5:1佔優，但主帥停賽及多名傷兵令主勝不應盲目高追；NEC亦缺三名後衛，Linssen復出只有少許補強。市場主勝1.625隱含約61.5%，我估算主勝約60%，未見明顯值博；大2.5雖熱但AZ前場傷患令我不高追。",
-    "flags": [
-     {
-      "fact": "AZ主帥Lee-Roy Echteld上輪聯賽領紅牌，今場停賽受罰。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "Scores24",
-      "date": "2026-12-12",
-      "ok": true
-     },
-     {
-      "fact": "AZ多達6人傷缺：Hornkamp、Oufkir、Schouten、Smit、Resink、Zoet。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.5 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "NEC後防主力Nuytinck、Schuurs、Sandler及Thomas缺陣；前鋒Linssen停賽期滿復出。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.4 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "AZ翼鋒Wesley Patati傷癒恢復訓練。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.1 至 +0.3 球",
-      "src": "Scores24",
-      "date": "2026-12-12",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.59,
-     0.225,
-     0.185
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "小 2.5",
-     "view": "不值博",
-     "why": "小 2.5 估計有 30% 機會，低過 3.10 所需嘅 32.3%，但係三個冷門選項之中最接近保本。和局估計 22.5%，低過所需嘅 23.3%，客勝估計 18.5%，亦低過所需嘅 21.3%。"
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.7
-    },
-    "summary": "Scores24 報道 AZ 有多名傷兵，主帥 Lee-Roy Echteld 今場停賽，NEC 亦有四名球員傷缺，但前鋒 Bryan Linssen 解禁復出。AZ 有主場優勢，但雙方正式首發未有提供，近五場射正同攻門質量亦無從核實，因此只估 AZ 有 59% 主勝機會。大 2.5 估計為 70%，比 1.36 賠率嘅保本門檻低約 3.5 個百分點，因為 AZ 多人傷缺令進攻配置有變數，而 NEC 有傷兵同 Linssen 復出兩項變化，現有資料不足以支持更高嘅入球預期。七個選項嘅估計機會率都低過各自嘅保本門檻。",
-    "flags": [
-     {
-      "fact": "Scores24 於 12 月 12 日報道，AZ 主帥 Lee-Roy Echteld 因上輪聯賽領紅牌，今場停賽。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.15 至 0 球",
-      "src": "Scores24",
-      "date": "2026-12-12",
-      "ok": true
-     },
-     {
-      "fact": "Scores24 於 12 月 13 日報道，AZ 嘅 Hornkamp、Oufkir、Schouten、Smit、Resink 同 Zoet 因傷缺陣，當中 Smit 傷及腹股溝，Resink 傷及十字韌帶。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.35 至 0 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "Scores24 於 12 月 13 日報道，NEC 嘅 Nuytinck、Schuurs、Sandler 同 Thomas 因傷缺陣，當中 Nuytinck 傷及腳踝，Schuurs 傷及腿筋。",
-      "side": "客",
-      "impact": "中",
-      "rng": "主 0 至 +0.30 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "Scores24 於 12 月 13 日報道，NEC 前鋒 Bryan Linssen 停賽期滿，可以復出。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 0 至 +0.15 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "Scores24 於 12 月 12 日報道，AZ 翼鋒 Wesley Patati 傷癒復操，出場時間未有確認。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 0 至 +0.15 球",
-      "src": "Scores24",
-      "date": "2026-12-12",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.56,
-     0.24,
-     0.2
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "主帥停賽同 AZ 多名傷兵對冷門有利，但 NEC 後防同樣多人缺陣，Linssen 復出不足以扭轉客勝定價。",
-     "m": "勝負",
-     "o": 4.7,
-     "ev": -0.1165,
-     "ps": 0.188
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.69
-    },
-    "summary": "AZ 主帥 Lee-Roy Echteld 因上輪聯賽紅牌今場停賽，Hornkamp、Oufkir、Schouten、Smit（腹股溝）、Resink（十字韌帶）及 Zoet 等同時傷缺，主隊要打折。NEC 缺 Nuytinck（腳踝）、Schuurs（腿筋）、Sandler、Thomas，但 Bryan Linssen 停賽期滿復出；Wesley Patati 只係恢復訓練，正式首發未公佈（預計 AZ 4-3-3、NEC 3-5-2），近五場成績亦搵唔到。雙方傷停大致對沖，我估主勝 0.56，低過 1.625 對應嘅約 61.5% 超過 3 個百分點，主因係主帥停賽加 AZ 傷兵，只被客隊後防缺陣部分抵消，未見價值。2.5 大球賠率已偏短，而 DraftKings 開到 3.5 且偏細，不宜再追大球；客勝未見被低估。",
-    "flags": [
-     {
-      "fact": "AZ 主帥 Lee-Roy Echteld 因上輪聯賽領紅牌，本場停賽，未有換帥。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "Scores24",
-      "date": "2026-12-12",
-      "ok": true
-     },
-     {
-      "fact": "AZ 傷缺包括 Hornkamp、Oufkir、Schouten、Smit（腹股溝）、Resink（十字韌帶）及 Zoet 等。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.5 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "NEC 的 Nuytinck（腳踝）、Schuurs（腿筋）、Sandler 及 Thomas 因傷缺陣。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.2 至 -0.5 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "NEC 前鋒 Bryan Linssen 停賽期滿，本場可復出。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 +0.1 至 +0.2 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "AZ 翼鋒 Wesley Patati 傷癒並恢復訓練，但未確認入選正式首發。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.0 至 +0.1 球",
-      "src": "Scores24",
-      "date": "2026-12-12",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "Claude Sonnet": {
-    "p3": [
-     0.56,
-     0.25,
-     0.19
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "AZ 雖受主帥停賽和傷兵困擾，但主場作戰且整體實力仍明顯優於 NEC",
-     "m": "勝負",
-     "o": 4.7,
-     "ev": -0.1165,
-     "ps": 0.188
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.7
-    },
-    "summary": "AZ 主帥 Echteld 因上輪紅牌停賽，加上 Hornkamp、Schouten、Smit、Resink 等多人傷缺削弱進攻；NEC 前鋒 Linssen 復出補強火力。市場主勝 1.625 已反映主場人手問題，主帥臨場缺席影響戰術部署。",
-    "flags": [
-     {
-      "fact": "AZ 主帥 Lee-Roy Echteld 因上輪領紅牌今場停賽受罰，無法在場邊指揮",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "Scores24",
-      "date": "2026-12-12",
-      "ok": true
-     },
-     {
-      "fact": "AZ 多名球員傷缺：Hornkamp、Oufkir、Schouten、Smit（腹股溝）、Resink（十字韌帶）、Zoet",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.4 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "NEC 前鋒 Bryan Linssen 停賽期滿復出，補強進攻火力",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 +0.1 至 +0.2 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     }
-    ],
-    "veto": [
-     {
-      "m": "讓球",
-      "s": "主",
-      "why": "主帥停賽和多人傷缺削弱 AZ 戰力，模型未必計入主帥臨場缺席的戰術影響"
-     }
-    ],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.6,
-     0.21,
-     0.19
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "AZ 主帥停賽同 Linssen 復出都係支持冷門嘅因素，但 NEC 後防亦有缺員，未有足夠證據將客勝估值推高至 4.7 所需嘅 21.3%。和局同小 2.5 亦未過各自保本門檻。",
-     "m": "勝負",
-     "o": 4.7,
-     "ev": -0.1165,
-     "ps": 0.188
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.69
-    },
-    "summary": "按所附消息，AZ 有多名球員傷缺兼主帥停賽，但 NEC 亦有多名後防球員傷缺，所以我仍然睇高主場嘅 AZ 一線，粗估主勝六成。NEC 前鋒 Linssen 停賽期滿，令客隊有多一個進攻選擇，但正式首發未有，未能確認佢會唔會正選，亦未能判斷 AZ 有冇額外輪換。我估大 2.5 有 69%，比 1.36 嘅保本門檻低約 4.5 個百分點，但同去水後嘅市場估值接近：NEC 後防缺員有利入球，AZ 嘅傷缺就可能抵銷部分影響。冇近五場射正同機會質量數據，唔會用上次 5:1 當作今場會多波嘅依據。",
-    "flags": [
-     {
-      "fact": "Scores24 於 12 月 12 日報道，AZ 主帥 Lee-Roy Echteld 因上輪聯賽領紅牌，今場停賽。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.2 至 0.0 球",
-      "src": "Scores24",
-      "date": "2026-12-12",
-      "ok": true
-     },
-     {
-      "fact": "Scores24 於 12 月 13 日報道，NEC 前鋒 Bryan Linssen 停賽期滿復出；未有正式首發確認其上陣。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 0.0 至 +0.2 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "Scores24 於 12 月 12 日報道，AZ 翼鋒 Wesley Patati 傷癒恢復訓練；未確認入選比賽名單。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 0.0 至 +0.2 球",
-      "src": "Scores24",
-      "date": "2026-12-12",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.55,
-     0.24,
-     0.21
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "低",
-      "o": 2.25
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "雖然主隊有教練停賽及傷兵問題，但客隊防線同樣有多名主力缺陣，作客全取三分難度仍高。",
-     "m": "勝負",
-     "o": 4.7,
-     "ev": -0.1165,
-     "ps": 0.188
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.65
-    },
-    "summary": "AZ 阿爾克馬爾目前面臨嚴重的傷兵潮，加上主帥 Lee-Roy Echteld 因紅牌停賽，臨場指揮將受影響。客軍 NEC 奈梅亨雖然有前鋒 Bryan Linssen 復出，但防線同樣有多名主力因傷缺陣。考慮到雙方陣容均不完整，主隊的勝率可能略低於賠率預期。",
-    "flags": [
-     {
-      "fact": "AZ 主帥 Lee-Roy Echteld 因上輪領紅牌今場停賽",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.2 球",
-      "src": "Scores24",
-      "date": "2026-12-12",
-      "ok": true
-     },
-     {
-      "fact": "AZ 有 Hornkamp、Resink 等多人傷缺",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.4 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "NEC 有 Nuytinck、Schuurs 等防線球員傷缺",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.2 至 -0.4 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "NEC 前鋒 Bryan Linssen 停賽期滿復出",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 +0.1 至 +0.2 球",
-      "src": "Scores24",
-      "date": "2026-12-13",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-13 22:02 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：荷甲　主隊 AZ Alkmaar 對 客隊 Nijmegen，開賽 UTC 2026-12-13T15:45:00Z\n本地模型預期入球：主 1.89　客 1.24\n- 勝負 主勝 ：賠率 1.625，莊家隱含 58.0%，融合模型 60.3%\n- 勝負 和 ：賠率 4.3，莊家隱含 21.9%，融合模型 20.9%\n- 勝負 客勝 ：賠率 4.7，莊家隱含 20.1%，融合模型 18.8%\n- 大小 大 2.5：賠率 1.36，莊家隱含 69.5%，融合模型 72.6%\n- 大小 小 2.5：賠率 3.1，莊家隱含 30.5%，融合模型 27.4%\n- 讓球 主 -0.5：賠率 1.588，莊家隱含 58.6%，融合模型 58.9%\n- 讓球 客 0.5：賠率 2.25，莊家隱含 41.4%，融合模型 41.1%\n本系統過往實盤（模型推介）：大小 實盤 59 注、回報 +0.1%；勝負 實盤 32 注、回報 -13.2%；讓球 實盤 16 注、回報 -35.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n莊家 DraftKings：ml [1.625, 4.3, 4.7]；sp [-0.5, 1.5882352941176472, 2.25]；tot [3.5, 2.15, 1.6666666666666665]\n莊家 Bet365：ml [1.62, 4.5, 4.75]；tot [2.5, 1.36, 3.1]；sp [-1.0, 2.0, 1.8]\n莊家 Bet&Win：ml [1.62, 4.6, 4.5]\n莊家 BetVictor：ml [1.6, 4.4, 4.6]\n莊家 Betfred：ml [1.57, 4.33, 4.33]\n莊家 Paddy Power：ml [1.57, 4.4, 4.33]\n莊家 Sky Bet：ml [1.55, 4.2, 4.2]\n莊家 Betfair 交易所：ml [1.66, 4.6, 4.7]；tot [2.5, 1.37, 3.15]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：PSV make improved bid for Kevin De Bruyne, Napoli star open to move - sources\nESPN 新聞標題：Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December\nESPN 新聞標題：Soccer's best 2026-27 kits: The most stylish jerseys you probably missed\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵及停賽**  \n- [2026-12-13｜Scores24] AZ 阿爾克馬爾：Hornkamp、Oufkir、Schouten、Smit（腹股溝）、Resink（十字韌帶）及 Zoet 等多人傷缺。NEC 奈梅亨：Nuytinck（腳踝）、Schuurs（腿筋）、Sandler 及 Thomas 因傷缺陣；前鋒 Bryan Linssen 停賽期滿復出。\n\n**已公佈或預計首發**  \n- [2026-12-12｜WhoScored.com] 正式名單未公佈；預計陣式為 AZ 阿爾克馬爾 4-3-3、NEC 奈梅亨 3-5-2。\n\n**換教練或輪換**  \n- [2026-12-12｜Scores24] 未有換帥消息；AZ 主帥 Lee-Roy Echteld 因上輪聯賽領紅牌今場停賽受罰。\n\n**最近 5 場成績同狀態**  \n- 搵唔到\n\n**其他重要新聞**  \n- [2026-12-12｜Scores24] AZ 翼鋒 Wesley Patati 傷癒恢復訓練；兩隊上次交手由 AZ 主場以 5:1 大勝。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 21 場嘅勝負機會率比市場差（平均 log loss 差 +0.016，負數代表好過市場）。"
- },
  "football|2026-12-13T16:15:00Z|Rennes|Monaco": {
   "summary": "雷恩正選門將辛巴及中場主力卡馬夏等續因傷缺陣，雖迎來2連勝但防線近仗失球不少；摩納哥近7場不敗走勢較穩，惟主力高路雲缺陣兼周中歐協聯遠赴英格蘭作客後留在當地操練，體能及後勤備戰稍處下風。盤口主讓平半至半球合理反映雷恩主場輕微優勢，雙方均各有隱憂。",
   "risk": "雷恩正選門將辛巴缺陣導致防守穩定性成疑，加上看守領隊最後一戰戰術執行或現變數。",
@@ -31565,12 +31055,86 @@
     "conflict": "",
     "nd": null,
     "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "米蘭六連勝且落後榜首只得3分，近況與動機優於只得一勝的拿玻里，但作客加上Rabiot長期缺陣、Gila成疑及查沙利輪休，3.2未明顯高過合理機會。",
+     "m": "勝負",
+     "o": 3.2,
+     "ev": -0.099,
+     "ps": 0.2816
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "拿玻里主場傷兵清白，預計四三三有迪布尼、麥湯文尼及賀隆特，但聯賽近五場只得一勝，包括0-1負萊切、0-0和薩斯索羅，週中先於歐聯2-1勝布魯日。AC米蘭各項六連勝、聯賽五連勝，排第4只落後榜首3分，爭標動機較明確；惟Rabiot傷缺至2027年、Mario Gila上陣成疑，中場查沙利亦因賽程頻密預計輪休。主勝公平機會約四成，低過2.1賠率除水後約44%超過三個百分點，因熱門聯賽近況低迷，冷門狀態與動機較強，主場優勢未能完全抵消。入球方面雙方近期證據不足，大2.5大約五成二，未見明顯偏向。",
+    "flags": [
+     {
+      "fact": "AC米蘭中場Rabiot確定傷缺至2027年，不入預計首發",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "SportPesa Blog",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "AC米蘭後衛Mario Gila上陣成疑，未能確認可踢",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.05 至 -0.15 球",
+      "src": "SportPesa Blog",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "AC米蘭中場查沙利（Jashari）因賽程頻密預計輪休，未列入預計首發",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.05 至 -0.2 球",
+      "src": "AC Milan",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "拿玻里週中歐聯2-1勝布魯日，緊接聯賽，賽程較密",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 -0.2 球",
+      "src": "beIN SPORTS",
+      "date": "2026-12-12",
+      "ok": true
+     },
+     {
+      "fact": "AC米蘭聯賽第4、落後榜首拉素3分；拿玻里第9、落後米蘭14分",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "客 +0.05 至 +0.15 球",
+      "src": "SempreMilan",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
    }
   },
   "arena_asof": "2026-12-13 22:18 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意甲　主隊 Napoli 對 客隊 Milan，開賽 UTC 2026-12-13T19:45:00Z\n本地模型預期入球：主 1.22　客 1.2\n- 勝負 主勝 ：賠率 2.1，莊家隱含 43.8%，融合模型 42.4%\n- 勝負 和 ：賠率 3.35，莊家隱含 27.5%，融合模型 29.4%\n- 勝負 客勝 ：賠率 3.2，莊家隱含 28.7%，融合模型 28.2%\n- 大小 大 2.5：賠率 1.769，莊家隱含 53.7%，融合模型 54.7%\n- 大小 小 2.5：賠率 2.05，莊家隱含 46.3%，融合模型 45.3%\n- 讓球 主 -0.5：賠率 2.1，莊家隱含 44.2%，融合模型 43.5%\n- 讓球 客 0.5：賠率 1.667，莊家隱含 55.8%，融合模型 56.5%\n本系統過往實盤（模型推介）：大小 實盤 59 注、回報 +0.1%；勝負 實盤 32 注、回報 -13.2%；讓球 實盤 16 注、回報 -35.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n莊家 DraftKings：ml [2.1, 3.35, 3.2]；sp [-0.5, 2.1, 1.6666666666666665]；tot [2.5, 1.7692307692307692, 2.05]\n莊家 Bet365：ml [2.25, 3.4, 3.2]；tot [2.5, 1.8, 2.0]；sp [-0.25, 1.98, 1.88]\n莊家 Bet&Win：ml [2.25, 3.5, 3.1]\n莊家 BetVictor：ml [2.2, 3.3, 3.13]\n莊家 Betfred：ml [2.3, 3.4, 3.1]\n莊家 Paddy Power：ml [2.2, 3.25, 3.1]\n莊家 Sky Bet：ml [2.25, 3.25, 3.1]\n莊家 Betfair 交易所：ml [2.36, 3.5, 3.35]；tot [2.5, 1.89, 2.06]；sp [-0.25, 2.04, 1.95]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Unbeaten Lazio extend Serie A lead with derby win as Roma coach sent off\nESPN 新聞標題：Napoli vs. AC Milan: TV channel, kick-off time (Sun Nov 22)\nESPN 新聞標題：PSV make improved bid for Kevin De Bruyne, Napoli star open to move - sources\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵與停賽**\n* [2026-12-13｜SportPesa Blog] AC米蘭中場 Rabiot 傷缺至 2027 年，後衛 Mario Gila 上陣成疑；停賽：搵唔到。\n* [2026-12-13｜World Soccer Talk] 拿玻里無傷兵缺陣；停賽：搵唔到。\n\n**預計首發**\n* [2026-12-13｜World Soccer Talk] 拿玻里（4-3-3）：米連高域沙域；迪羅倫素、拉文尼、巴迪亞舒尼、史賓亞蘇拿；迪布尼、安古沙、麥湯文尼；普列坦奴、賀隆特、朗格。\n* [2026-12-13｜World Soccer Talk] AC米蘭（4-4-1-1）：美治蘭；基拿、迪雲達、柏夫洛域、戴亞華拉；赫捷臣、穆沙、莫迪歷、摩利拿；佩利錫；干卡路拉莫斯。\n\n**換教練或輪換**\n* [2026-12-13｜AC Milan] 雙方無換帥（拿玻里為主帥艾歷尼，AC米蘭為阿摩廉）。米蘭賽程頻密，中場查沙利（Jashari）預計輪休。\n\n**最近 5 場成績同狀態**\n* [2026-12-12｜beIN SPORTS] 拿玻里近況低迷，近 5 場聯賽僅 1 勝（包括 0-1 負萊切、0-0 和薩斯索羅），週中歐聯則 2-1 勝布魯日。\n* [2026-12-13｜Flashscore] AC米蘭狀態大勇，各項賽事 6 連勝（聯賽 5 連勝）。\n\n**其他重要新聞**\n* [2026-12-13｜SempreMilan] AC米蘭聯賽排第 4，僅落後榜首拉素 3 分；拿玻里僅列第 9，落後米蘭達 14 分。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 21 場嘅勝負機會率比市場差（平均 log loss 差 +0.016，負數代表好過市場）。",
-  "ap": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意甲　主隊 Napoli 對 客隊 Milan，開賽 UTC 2026-12-13T19:45:00Z\n本地模型預期入球：主 1.22　客 1.2\n- 勝負 主勝 ：賠率 2.1，莊家隱含 43.8%，融合模型 42.4%\n- 勝負 和 ：賠率 3.35，莊家隱含 27.5%，融合模型 29.4%\n- 勝負 客勝 ：賠率 3.2，莊家隱含 28.7%，融合模型 28.2%\n- 大小 大 2.5：賠率 1.769，莊家隱含 53.7%，融合模型 54.7%\n- 大小 小 2.5：賠率 2.05，莊家隱含 46.3%，融合模型 45.3%\n- 讓球 主 -0.5：賠率 2.1，莊家隱含 44.2%，融合模型 43.5%\n- 讓球 客 0.5：賠率 1.667，莊家隱含 55.8%，融合模型 56.5%\n本系統過往實盤（模型推介）：大小 實盤 59 注、回報 +0.1%；勝負 實盤 32 注、回報 -13.2%；讓球 實盤 16 注、回報 -35.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n莊家 DraftKings：ml [2.1, 3.35, 3.2]；sp [-0.5, 2.1, 1.6666666666666665]；tot [2.5, 1.7692307692307692, 2.05]\n莊家 Bet365：ml [2.25, 3.4, 3.2]；tot [2.5, 1.8, 2.0]；sp [-0.25, 1.98, 1.88]\n莊家 Bet&Win：ml [2.25, 3.5, 3.1]\n莊家 BetVictor：ml [2.2, 3.3, 3.13]\n莊家 Betfred：ml [2.3, 3.4, 3.1]\n莊家 Paddy Power：ml [2.2, 3.25, 3.1]\n莊家 Sky Bet：ml [2.25, 3.25, 3.1]\n莊家 Betfair 交易所：ml [2.36, 3.5, 3.35]；tot [2.5, 1.89, 2.06]；sp [-0.25, 2.04, 1.95]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Unbeaten Lazio extend Serie A lead with derby win as Roma coach sent off\nESPN 新聞標題：Napoli vs. AC Milan: TV channel, kick-off time (Sun Nov 22)\nESPN 新聞標題：PSV make improved bid for Kevin De Bruyne, Napoli star open to move - sources\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵與停賽**\n* [2026-12-13｜SportPesa Blog] AC米蘭中場 Rabiot 傷缺至 2027 年，後衛 Mario Gila 上陣成疑；停賽：搵唔到。\n* [2026-12-13｜World Soccer Talk] 拿玻里無傷兵缺陣；停賽：搵唔到。\n\n**預計首發**\n* [2026-12-13｜World Soccer Talk] 拿玻里（4-3-3）：米連高域沙域；迪羅倫素、拉文尼、巴迪亞舒尼、史賓亞蘇拿；迪布尼、安古沙、麥湯文尼；普列坦奴、賀隆特、朗格。\n* [2026-12-13｜World Soccer Talk] AC米蘭（4-4-1-1）：美治蘭；基拿、迪雲達、柏夫洛域、戴亞華拉；赫捷臣、穆沙、莫迪歷、摩利拿；佩利錫；干卡路拉莫斯。\n\n**換教練或輪換**\n* [2026-12-13｜AC Milan] 雙方無換帥（拿玻里為主帥艾歷尼，AC米蘭為阿摩廉）。米蘭賽程頻密，中場查沙利（Jashari）預計輪休。\n\n**最近 5 場成績同狀態**\n* [2026-12-12｜beIN SPORTS] 拿玻里近況低迷，近 5 場聯賽僅 1 勝（包括 0-1 負萊切、0-0 和薩斯索羅），週中歐聯則 2-1 勝布魯日。\n* [2026-12-13｜Flashscore] AC米蘭狀態大勇，各項賽事 6 連勝（聯賽 5 連勝）。\n\n**其他重要新聞**\n* [2026-12-13｜SempreMilan] AC米蘭聯賽排第 4，僅落後榜首拉素 3 分；拿玻里僅列第 9，落後米蘭達 14 分。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 21 場嘅勝負機會率比市場差（平均 log loss 差 +0.016，負數代表好過市場）。",
-  "arr": 1
+  "arr": 2
  },
  "football|2026-12-13T15:15:00Z|La Coruna|Ath Bilbao": {
   "summary": "畢爾包剛在週中聯賽 5-0 大勝且各項賽事 4 場不敗，威廉斯兄弟、辛斯特及拉樸迪等主力均正選列陣，實力與近況皆佔優。拉科魯尼亞雖有奧巴美揚領銜，但面對強勢的客隊防線難有大便宜，作客讓平半下畢爾包贏面稍高。",
@@ -31789,5 +31353,690 @@
    }
   },
   "arena_asof": "2026-12-13 08:12 HKT"
+ },
+ "football|2026-12-13T15:45:00Z|AZ Alkmaar|Nijmegen": {
+  "summary": "AZ Alkmaar 雖有主場優勢但多名球員傷缺且主帥 Echteld 停賽受罰無法場邊督師。客隊 NEC Nijmegen 近期接連作客大勝狀態火熱，惟後防線同樣有 Schuurs、Sandler 等多人缺陣。盤口深開大球且主勝賠率合理反映基本面，未見顯著投注價值。",
+  "risk": "雙方後防線均有多名傷兵，一旦提早失球可能演變成互攻對攻戰局。",
+  "src": [
+   {
+    "t": "footballpredictions.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9tR_8QSBFmb82VKjmLGCRizDvik-HsQ9vItu8wM0x7rW_RexQH2euIdDSzskJ4Tg46MrO8xCVmDl08y66ITd99HXBM8r1AfPb_Rh3k4ov8v001eMV_bCJsyhe5rocKtV-Hus8TWEUWBFRPFZ5sMYtFuzEGleIpF0p-eDuFgJO59Qpo_krXKW-rgvOfLO4IEE4LuApzIYcDW1ud1q5-zrbLB4igs2ZolwOcoJBkgZ1SwMt"
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDst7bvo6kbJdoH6gAZ68rlf1aBGhLxTBqUNPAw8uqVI2ImNh0CBWI4hFaFPbNLJxk14IsLDe2svx2BGL4ICAHdbtUmuzdnxtbQjseuTHDZPOFJ6mLg09sKFQrQ69Zrxj4aqy8yASa47ne00VH3c5jwf5Pz2rdO3IF"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTgO_KYjDCR4WsxKec5z0fS0_W8PHPufFCNxu1PQLVG_8oTrP2gjGQTlbutE8m2Fid4pdKOD2BChZFksfs1uM-0me61FJAujv4c7PooKimcQaILCzhd4K9wfzzVWpTXGyo-8-ResOM3Zqi0ucio3tuOP6KhIMlMQnaLFVD79l1T_cPbPCIVFrDCWECdmlsEhg0bgDNL6EcXvbVY4YtmCNa"
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMfnOCfvZcdtACCyynML2VrfjPTZpJDMpVQZiChjhGBO006Lx2Lsqvs8Yy8OenS2kf2_a4tQ_SpcHtNrQ2MLFxFkIJCSWlWdWQv-Gyw_RwkkCmT8T6_kaEKu5pNtc9VZXBkGGVwt5Vew-bnXdrMwMfbf7SvUHluTOVC-KixCq3u6GeTgFlbCOK5h0JGzFRkoCHHYn3zRSk5-rg8RdnwUS9NA7qCDnE2jE="
+   }
+  ],
+  "p3": [
+   0.58,
+   0.22,
+   0.2
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-13 22:45 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "NEC 近況連勝且鋒線迎回 Linssen，但後防 Schuurs 及 Sandler 等多名主力傷缺，面對 AZ 難以保證客勝穩定度。",
+   "m": "勝負",
+   "o": 4.7,
+   "ev": -0.1165,
+   "ps": 0.188
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.71
+  },
+  "flags": [
+   {
+    "fact": "AZ Alkmaar 主帥 Echteld 上輪領紅需停賽，今場無法於場邊親自督師",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "Sportsgambler",
+    "date": "2026-12-13",
+    "ok": true
+   },
+   {
+    "fact": "NEC 後防主力 Schuurs、Nuytinck、Sandler 缺陣，但前鋒 Linssen 刑滿復出",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 +0.1 球",
+    "src": "Sportsgambler",
+    "date": "2026-12-13",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-13 22:02 HKT",
+   "lean": [],
+   "p3": [
+    0.59,
+    0.22,
+    0.19
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.7
+   }
+  },
+  "first": {
+   "asof": "2026-12-13 08:14 HKT",
+   "lean": [],
+   "p3": [
+    0.59,
+    0.22,
+    0.19
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.71
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.6,
+     0.21,
+     0.19
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "NEC防線傷兵多，作客對AZ往績大敗，客勝賠率4.7的保本機率約21%，我估算只有約19%。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.1165,
+     "ps": 0.188
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.7
+    },
+    "summary": "AZ主場加上往績5:1佔優，但主帥停賽及多名傷兵令主勝不應盲目高追；NEC亦缺三名後衛，Linssen復出只有少許補強。市場主勝1.625隱含約61.5%，我估算主勝約60%，未見明顯值博；大2.5雖熱但AZ前場傷患令我不高追。",
+    "flags": [
+     {
+      "fact": "AZ主帥Lee-Roy Echteld上輪聯賽領紅牌，今場停賽受罰。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "Scores24",
+      "date": "2026-12-12",
+      "ok": true
+     },
+     {
+      "fact": "AZ多達6人傷缺：Hornkamp、Oufkir、Schouten、Smit、Resink、Zoet。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.5 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "NEC後防主力Nuytinck、Schuurs、Sandler及Thomas缺陣；前鋒Linssen停賽期滿復出。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.4 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "AZ翼鋒Wesley Patati傷癒恢復訓練。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.1 至 +0.3 球",
+      "src": "Scores24",
+      "date": "2026-12-12",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.59,
+     0.225,
+     0.185
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "小 2.5",
+     "view": "不值博",
+     "why": "小 2.5 估計有 30% 機會，低過 3.10 所需嘅 32.3%，但係三個冷門選項之中最接近保本。和局估計 22.5%，低過所需嘅 23.3%，客勝估計 18.5%，亦低過所需嘅 21.3%。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.7
+    },
+    "summary": "Scores24 報道 AZ 有多名傷兵，主帥 Lee-Roy Echteld 今場停賽，NEC 亦有四名球員傷缺，但前鋒 Bryan Linssen 解禁復出。AZ 有主場優勢，但雙方正式首發未有提供，近五場射正同攻門質量亦無從核實，因此只估 AZ 有 59% 主勝機會。大 2.5 估計為 70%，比 1.36 賠率嘅保本門檻低約 3.5 個百分點，因為 AZ 多人傷缺令進攻配置有變數，而 NEC 有傷兵同 Linssen 復出兩項變化，現有資料不足以支持更高嘅入球預期。七個選項嘅估計機會率都低過各自嘅保本門檻。",
+    "flags": [
+     {
+      "fact": "Scores24 於 12 月 12 日報道，AZ 主帥 Lee-Roy Echteld 因上輪聯賽領紅牌，今場停賽。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.15 至 0 球",
+      "src": "Scores24",
+      "date": "2026-12-12",
+      "ok": true
+     },
+     {
+      "fact": "Scores24 於 12 月 13 日報道，AZ 嘅 Hornkamp、Oufkir、Schouten、Smit、Resink 同 Zoet 因傷缺陣，當中 Smit 傷及腹股溝，Resink 傷及十字韌帶。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.35 至 0 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "Scores24 於 12 月 13 日報道，NEC 嘅 Nuytinck、Schuurs、Sandler 同 Thomas 因傷缺陣，當中 Nuytinck 傷及腳踝，Schuurs 傷及腿筋。",
+      "side": "客",
+      "impact": "中",
+      "rng": "主 0 至 +0.30 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "Scores24 於 12 月 13 日報道，NEC 前鋒 Bryan Linssen 停賽期滿，可以復出。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 0 至 +0.15 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "Scores24 於 12 月 12 日報道，AZ 翼鋒 Wesley Patati 傷癒復操，出場時間未有確認。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 0 至 +0.15 球",
+      "src": "Scores24",
+      "date": "2026-12-12",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.56,
+     0.24,
+     0.2
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "主帥停賽同 AZ 多名傷兵對冷門有利，但 NEC 後防同樣多人缺陣，Linssen 復出不足以扭轉客勝定價。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.1165,
+     "ps": 0.188
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.69
+    },
+    "summary": "AZ 主帥 Lee-Roy Echteld 因上輪聯賽紅牌今場停賽，Hornkamp、Oufkir、Schouten、Smit（腹股溝）、Resink（十字韌帶）及 Zoet 等同時傷缺，主隊要打折。NEC 缺 Nuytinck（腳踝）、Schuurs（腿筋）、Sandler、Thomas，但 Bryan Linssen 停賽期滿復出；Wesley Patati 只係恢復訓練，正式首發未公佈（預計 AZ 4-3-3、NEC 3-5-2），近五場成績亦搵唔到。雙方傷停大致對沖，我估主勝 0.56，低過 1.625 對應嘅約 61.5% 超過 3 個百分點，主因係主帥停賽加 AZ 傷兵，只被客隊後防缺陣部分抵消，未見價值。2.5 大球賠率已偏短，而 DraftKings 開到 3.5 且偏細，不宜再追大球；客勝未見被低估。",
+    "flags": [
+     {
+      "fact": "AZ 主帥 Lee-Roy Echteld 因上輪聯賽領紅牌，本場停賽，未有換帥。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "Scores24",
+      "date": "2026-12-12",
+      "ok": true
+     },
+     {
+      "fact": "AZ 傷缺包括 Hornkamp、Oufkir、Schouten、Smit（腹股溝）、Resink（十字韌帶）及 Zoet 等。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.5 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "NEC 的 Nuytinck（腳踝）、Schuurs（腿筋）、Sandler 及 Thomas 因傷缺陣。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.5 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "NEC 前鋒 Bryan Linssen 停賽期滿，本場可復出。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 +0.1 至 +0.2 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "AZ 翼鋒 Wesley Patati 傷癒並恢復訓練，但未確認入選正式首發。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.0 至 +0.1 球",
+      "src": "Scores24",
+      "date": "2026-12-12",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.56,
+     0.25,
+     0.19
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "AZ 雖受主帥停賽和傷兵困擾，但主場作戰且整體實力仍明顯優於 NEC",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.1165,
+     "ps": 0.188
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.7
+    },
+    "summary": "AZ 主帥 Echteld 因上輪紅牌停賽，加上 Hornkamp、Schouten、Smit、Resink 等多人傷缺削弱進攻；NEC 前鋒 Linssen 復出補強火力。市場主勝 1.625 已反映主場人手問題，主帥臨場缺席影響戰術部署。",
+    "flags": [
+     {
+      "fact": "AZ 主帥 Lee-Roy Echteld 因上輪領紅牌今場停賽受罰，無法在場邊指揮",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "Scores24",
+      "date": "2026-12-12",
+      "ok": true
+     },
+     {
+      "fact": "AZ 多名球員傷缺：Hornkamp、Oufkir、Schouten、Smit（腹股溝）、Resink（十字韌帶）、Zoet",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.4 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "NEC 前鋒 Bryan Linssen 停賽期滿復出，補強進攻火力",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 +0.1 至 +0.2 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "讓球",
+      "s": "主",
+      "why": "主帥停賽和多人傷缺削弱 AZ 戰力，模型未必計入主帥臨場缺席的戰術影響"
+     }
+    ],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.6,
+     0.21,
+     0.19
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "AZ 主帥停賽同 Linssen 復出都係支持冷門嘅因素，但 NEC 後防亦有缺員，未有足夠證據將客勝估值推高至 4.7 所需嘅 21.3%。和局同小 2.5 亦未過各自保本門檻。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.1165,
+     "ps": 0.188
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.69
+    },
+    "summary": "按所附消息，AZ 有多名球員傷缺兼主帥停賽，但 NEC 亦有多名後防球員傷缺，所以我仍然睇高主場嘅 AZ 一線，粗估主勝六成。NEC 前鋒 Linssen 停賽期滿，令客隊有多一個進攻選擇，但正式首發未有，未能確認佢會唔會正選，亦未能判斷 AZ 有冇額外輪換。我估大 2.5 有 69%，比 1.36 嘅保本門檻低約 4.5 個百分點，但同去水後嘅市場估值接近：NEC 後防缺員有利入球，AZ 嘅傷缺就可能抵銷部分影響。冇近五場射正同機會質量數據，唔會用上次 5:1 當作今場會多波嘅依據。",
+    "flags": [
+     {
+      "fact": "Scores24 於 12 月 12 日報道，AZ 主帥 Lee-Roy Echteld 因上輪聯賽領紅牌，今場停賽。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.2 至 0.0 球",
+      "src": "Scores24",
+      "date": "2026-12-12",
+      "ok": true
+     },
+     {
+      "fact": "Scores24 於 12 月 13 日報道，NEC 前鋒 Bryan Linssen 停賽期滿復出；未有正式首發確認其上陣。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 0.0 至 +0.2 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "Scores24 於 12 月 12 日報道，AZ 翼鋒 Wesley Patati 傷癒恢復訓練；未確認入選比賽名單。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 0.0 至 +0.2 球",
+      "src": "Scores24",
+      "date": "2026-12-12",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.55,
+     0.24,
+     0.21
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 2.25
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "雖然主隊有教練停賽及傷兵問題，但客隊防線同樣有多名主力缺陣，作客全取三分難度仍高。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.1165,
+     "ps": 0.188
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.65
+    },
+    "summary": "AZ 阿爾克馬爾目前面臨嚴重的傷兵潮，加上主帥 Lee-Roy Echteld 因紅牌停賽，臨場指揮將受影響。客軍 NEC 奈梅亨雖然有前鋒 Bryan Linssen 復出，但防線同樣有多名主力因傷缺陣。考慮到雙方陣容均不完整，主隊的勝率可能略低於賠率預期。",
+    "flags": [
+     {
+      "fact": "AZ 主帥 Lee-Roy Echteld 因上輪領紅牌今場停賽",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.2 球",
+      "src": "Scores24",
+      "date": "2026-12-12",
+      "ok": true
+     },
+     {
+      "fact": "AZ 有 Hornkamp、Resink 等多人傷缺",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.4 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "NEC 有 Nuytinck、Schuurs 等防線球員傷缺",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.4 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "NEC 前鋒 Bryan Linssen 停賽期滿復出",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 +0.1 至 +0.2 球",
+      "src": "Scores24",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-13 22:02 HKT"
+ },
+ "football|2026-12-13T17:00:00Z|AEK|Volos NFC": {
+  "summary": "AEK 聯賽主場錄得 6 連勝高踞前列，陣容主力齊整；反觀 Volos NFC 近 5 戰 1 和 4 負深陷榜尾，攻防兩端表現低迷。雖然 AEK 贏面極高，但主讓 2.5 球深盤門檻頗高，賠率上各主流玩法缺乏顯著價值空間。",
+  "risk": "AEK 剛經歷多線作戰，若早段領先可能放緩進攻節奏控場，令深讓 2.5 球之讓球盤存在卡盤風險。",
+  "src": [
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwam9s0jxPj23AJSW-YOmP3LjJ9ZqKCFrKMFqtMT3LwLvyrLY5HCnM3zHNXCf5BIJD01iBHQKAZ9hoAiGAdkVymN5rUhl1hLKgQ-dOeC_8W3Qe0g98sDWCZQxb12lox0xUwDQsfNz4_US1Af4zUszQ8rwt7T4FGZszxdOoD_RoiaBgD3zZ-0DoBVM9Tt56mAmibqhL8VBmMF6E"
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcjTRxmcEiSEcmEVctnfXfI-QwQHom5XXL_lbAJhpSqtSuEFBgmpCoPsNpCdophjndFy1DpY8zQMIy8IJIulDIziiq5M9mlYTlTQMNU8eDHQ3Xhx156x6KOUDzkGN_QGMgz7OZXTaKnWVz3ZoaLeWuV9I4cTtGGN12aJj1hPZ4cj8i-IqRuuDTc5hY3DYclBq3IDysSGljYfbi"
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_G5sL1mZzz6tp5jyBFq6rXClscv25ici4ccrB_M-D6oC6Pq54rIARAIKNRC-x7dOBOfDS7ZJZMUDvDLk29jU7MwXjyPby2f4e5J_H8dt0QPRj7efpZK8A4BF5fgZztVFSHrqqmmhIWqvYOlcY6woQxuM7p-I="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmp4TZKc9AL2IPWW2a7_6KfFJrKPTxtc5u2FowUn0knM7MZvJQ6QFsyDGA-KU200dl8icPny2zpEwoXjkyq2CBG0SDzRlYvCphqFDVC5ZnrWPe4d0NcxtjZh6ahK1w0OHfazKmmPo28cL8h7fz2GDx1PqiL3eYlK6cDq3vadhMA8wHYcVuCqaXtSnAVX5ftJnnGZ6KHm_xxycmkw=="
+   }
+  ],
+  "p3": [
+   0.85,
+   0.1,
+   0.05
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-13 22:45 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Volos NFC 聯賽僅積 1 分排榜尾且客場三連敗，實力差距過大兼缺乏足夠破門能力，爆冷機會極微。",
+   "m": "勝負",
+   "o": 15.0,
+   "ev": -0.3205,
+   "ps": 0.0453
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.7
+  },
+  "flags": [],
+  "conflict": "",
+  "veto": [],
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.86,
+     0.1,
+     0.04
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "Volos排榜尾、客場三連敗兼火力疲弱，AEK主場強勢且未見主力缺陣消息。",
+     "m": "勝負",
+     "o": 15.0,
+     "ev": -0.3205,
+     "ps": 0.0453
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.68
+    },
+    "summary": "AEK主場6連勝兼近況穩定，Volos客場三連敗兼排榜尾，主勝機率約86%同市場貼近，冇明顯值博。官方首發未出，加上AEK有歐戰分心，讓球-2.5需大勝風險不小。大2.5我估約68%，略低於賠率保本約71.4%，因Volos攻力弱，總入球可能集中喺AEK單邊。冷門和/客勝未見足夠低估證據。",
+    "flags": [
+     {
+      "fact": "AEK聯賽主場6連勝，暫列第3；Volos排第14位，聯賽僅得1分。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "Sportsgambler",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "Volos近5場1和4負，客場三連敗（0-2 PAOK、0-1 Panetolikos、1-3 Kifisia），火力疲弱。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "FotMob",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "AEK近期有歐冠戰線，近5場包含3-3加拉塔沙雷及0-1 Como，賽程密度較高。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "FotMob",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.87,
+     0.085,
+     0.045
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 1.154
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "Volos近5場不勝兼4負、入球能力偏弱，雖然15.0賠率保本只需6.7%，但我估客勝僅4.5%；現有資料亦冇AEK重大缺陣或輪換消息支持爆冷。",
+     "m": "勝負",
+     "o": 15.0,
+     "ev": -0.3205,
+     "ps": 0.0453
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.7
+    },
+    "summary": "AEK 近5場3勝1和1負、聯賽主場6連勝；Volos 近5場1和4負兼火力疲弱，基本面明顯偏向主隊，但未有官方傷停名單或正式首發，亦冇證據顯示大輪換。獨立估計主勝87.0%，只比1.154保本線86.7%高約0.3個百分點，優勢極薄；我對主勝機率亦低於多數莊家盤口所反映嘅強勢程度，主要因AEK近期亦有多場僅一球優勢勝仗，而過往檢討顯示唔應因表面攻勢或弱旅低迷而高估大勝幅度。大2.5估70.0%，略低於1.40所需71.4%，因此唔追大；主讓-2.5亦冇足夠值博空間。",
+    "flags": [],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.88,
+     0.09,
+     0.03
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "Volos 榜尾只得 1 分、客場三連敗，無任何爆冷跡象",
+     "m": "勝負",
+     "o": 15.0,
+     "ev": -0.3205,
+     "ps": 0.0453
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.68
+    },
+    "summary": "AEK 主場 6 連勝兼排第 3，狀態極佳；Volos 榜尾只得 1 分、客場三連敗且進攻疲弱。實力差距懸殊，主勝機率略高於賠率反映（約 88% vs 86.6%），但大球要審慎，Volos 火力太弱可能令比賽變成單向攻擊，未必夠 3 球。",
+    "flags": [],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-13 22:45 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：希超　主隊 AEK 對 客隊 Volos NFC，開賽 UTC 2026-12-13T17:00:00Z\n本地模型預期入球：主 2.79　客 0.45\n- 勝負 主勝 ：賠率 1.154，莊家隱含 82.5%，融合模型 85.4%\n- 勝負 和 ：賠率 8.5，莊家隱含 11.2%，融合模型 10.1%\n- 勝負 客勝 ：賠率 15.0，莊家隱含 6.3%，融合模型 4.5%\n- 大小 大 2.5：賠率 1.4，莊家隱含 67.3%，融合模型 70.8%\n- 大小 小 2.5：賠率 2.88，莊家隱含 32.7%，融合模型 29.2%\n- 讓球 主 -2.5：賠率 2.15，莊家隱含 43.0%，融合模型 41.5%\n- 讓球 客 2.5：賠率 1.625，莊家隱含 57.0%，融合模型 58.5%\n本系統過往實盤（模型推介）：大小 實盤 60 注、回報 -1.6%；勝負 實盤 33 注、回報 -9.2%；讓球 實盤 18 注、回報 -32.2%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n莊家 DraftKings：ml [1.1538461538461537, 8.5, 15.0]；sp [-2.5, 2.15, 1.625]；tot [3.5, 2.0, 1.7692307692307692]\n莊家 Bet365：ml [1.1, 8.5, 17.0]；tot [2.5, 1.4, 2.88]；sp [-2.5, 2.05, 1.75]\n莊家 Bet&Win：ml [1.14, 8.25, 16.0]\n莊家 BetVictor：ml [1.1, 8.0, 17.0]\n莊家 Betfred：ml [1.1, 7.5, 13.0]\n莊家 Paddy Power：ml [1.07, 9.0, 15.0]\n莊家 Sky Bet：ml [1.08, 8.5, 13.0]\n莊家 Betfair 交易所：ml [1.14, 9.6, 23.0]；tot [2.5, 1.32, 3.1]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Most exciting title races, UCL spots in Premier League, LaLiga, Scotland and more\nESPN 新聞標題：Laurens' weekend preview: Will Spurs haunt title-chasing Man City again?\nESPN 新聞標題：Ex-Liverpool manager Rafa Benítez hired by Panathinaikos\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**  \n[2026-12-13｜Sportsgambler] 搵唔到兩隊賽前官方傷停確定名單。\n\n**已公佈或預計首發**  \n[2026-12-13｜FotMob] 官方首發未公佈。預計 AEK 陣式為 4-4-2（主力包括 Strakosha、Moukoudi、Luka Jovic 等）；Volos 預計為 4-1-4-1（主力包括 Siabanis、Agyakwa、Joca 等）。\n\n**換教練或輪換**  \n[2026-12-11｜Sportsgambler] AEK 主帥仍為 Marko Nikolic，Volos 主帥為 Juan Carlos Garrido，近期冇換教練；輪換消息搵唔到。\n\n**最近 5 場成績同狀態**  \n[2026-12-13｜FotMob]  \n- **AEK**：3 勝 1 和 1 負（歐聯 3-3 和加拉塔沙雷、希臘盃 1-0 勝 Asteras、希超 3-2 勝 PAOK、歐聯 0-1 負 Como、希超 1-0 勝 Kalamata），近況正盛、主場攻力強。  \n- **Volos**：1 和 4 負（希超 0-2 負 PAOK、盃賽 1-2 負 OFI Crete、0-0 和 Asteras、0-1 負 Panetolikos、1-3 負 Kifisia），客場三連敗且火力疲弱。\n\n**其他重要新聞**  \n[2026-12-13｜Sportsgambler] AEK 暫居希超第 3 兼聯賽主場 6 連勝；Volos 僅得 1 分排榜尾第 14。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 24 場嘅勝負機會率比市場差（平均 log loss 差 +0.009，負數代表好過市場）。你否決過 1 注精選，其中 0 注其實贏咗，如果照買 -1.0 注（負數代表你嘅否決幫到手）。",
+  "ap": "你是審慎的體育數據分析員。今日係 2026-12-13（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：希超　主隊 AEK 對 客隊 Volos NFC，開賽 UTC 2026-12-13T17:00:00Z\n本地模型預期入球：主 2.79　客 0.45\n- 勝負 主勝 ：賠率 1.154，莊家隱含 82.5%，融合模型 85.4%\n- 勝負 和 ：賠率 8.5，莊家隱含 11.2%，融合模型 10.1%\n- 勝負 客勝 ：賠率 15.0，莊家隱含 6.3%，融合模型 4.5%\n- 大小 大 2.5：賠率 1.4，莊家隱含 67.3%，融合模型 70.8%\n- 大小 小 2.5：賠率 2.88，莊家隱含 32.7%，融合模型 29.2%\n- 讓球 主 -2.5：賠率 2.15，莊家隱含 43.0%，融合模型 41.5%\n- 讓球 客 2.5：賠率 1.625，莊家隱含 57.0%，融合模型 58.5%\n本系統過往實盤（模型推介）：大小 實盤 60 注、回報 -1.6%；勝負 實盤 33 注、回報 -9.2%；讓球 實盤 18 注、回報 -32.2%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。 / 下次要留意當對賽雙方射門創造力偏低嗰陣，唔好對開出大波過分樂觀。\n莊家 DraftKings：ml [1.1538461538461537, 8.5, 15.0]；sp [-2.5, 2.15, 1.625]；tot [3.5, 2.0, 1.7692307692307692]\n莊家 Bet365：ml [1.1, 8.5, 17.0]；tot [2.5, 1.4, 2.88]；sp [-2.5, 2.05, 1.75]\n莊家 Bet&Win：ml [1.14, 8.25, 16.0]\n莊家 BetVictor：ml [1.1, 8.0, 17.0]\n莊家 Betfred：ml [1.1, 7.5, 13.0]\n莊家 Paddy Power：ml [1.07, 9.0, 15.0]\n莊家 Sky Bet：ml [1.08, 8.5, 13.0]\n莊家 Betfair 交易所：ml [1.14, 9.6, 23.0]；tot [2.5, 1.32, 3.1]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Most exciting title races, UCL spots in Premier League, LaLiga, Scotland and more\nESPN 新聞標題：Laurens' weekend preview: Will Spurs haunt title-chasing Man City again?\nESPN 新聞標題：Ex-Liverpool manager Rafa Benítez hired by Panathinaikos\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**  \n[2026-12-13｜Sportsgambler] 搵唔到兩隊賽前官方傷停確定名單。\n\n**已公佈或預計首發**  \n[2026-12-13｜FotMob] 官方首發未公佈。預計 AEK 陣式為 4-4-2（主力包括 Strakosha、Moukoudi、Luka Jovic 等）；Volos 預計為 4-1-4-1（主力包括 Siabanis、Agyakwa、Joca 等）。\n\n**換教練或輪換**  \n[2026-12-11｜Sportsgambler] AEK 主帥仍為 Marko Nikolic，Volos 主帥為 Juan Carlos Garrido，近期冇換教練；輪換消息搵唔到。\n\n**最近 5 場成績同狀態**  \n[2026-12-13｜FotMob]  \n- **AEK**：3 勝 1 和 1 負（歐聯 3-3 和加拉塔沙雷、希臘盃 1-0 勝 Asteras、希超 3-2 勝 PAOK、歐聯 0-1 負 Como、希超 1-0 勝 Kalamata），近況正盛、主場攻力強。  \n- **Volos**：1 和 4 負（希超 0-2 負 PAOK、盃賽 1-2 負 OFI Crete、0-0 和 Asteras、0-1 負 Panetolikos、1-3 負 Kifisia），客場三連敗且火力疲弱。\n\n**其他重要新聞**  \n[2026-12-13｜Sportsgambler] AEK 暫居希超第 3 兼聯賽主場 6 連勝；Volos 僅得 1 分排榜尾第 14。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」14 次，中 4 次（29%），每注平均回報 -28%。 你信心「低」嘅傾向 18 注，平均回報 -10%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 24 場嘅勝負機會率比市場差（平均 log loss 差 +0.009，負數代表好過市場）。你否決過 1 注精選，其中 0 注其實贏咗，如果照買 -1.0 注（負數代表你嘅否決幫到手）。"
  }
 }
