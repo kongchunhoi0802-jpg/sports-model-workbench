@@ -1052,7 +1052,7 @@ function aiScoreHTML(){const A=(DATA.track||{}).aiscore;if(!A||!A.rows)return ''
   const gr=U.GRACE&&A.day<U.GRACE?`<p class="small">而家係觀察期，${U.GRACE.slice(5).replace('-','月')}日之前唔會自動停用任何 AI，只會標「而家計會被停用」。</p>`:'';
   return `<details class="card as-card"><summary><b>AI 成績表</b>　<span class="small mut">每次更新（約 15 分鐘）重新計；${A.rows.filter(r=>r.st==='off').length?A.rows.filter(r=>r.st==='off').map(r=>r.name).join('、')+' 已停用':'全部使用中'}</span></summary>
   <p class="small mut">勝負判斷：用 log loss 同市場（莊家賠率）比，「好過市場」先算有用。否決：AI 叫你唔好買嘅精選，賽後睇返照買會點。每個 AI 會見到自己嘅成績，用嚟校準。</p>${gr}
-  <p class="small mut">自動停用規則：勝負判斷 ${U.N_MIN} 場或以上而平均差過市場 ${U.BAD_LL}，而且否決冇幫到手；或者否決 ${U.V_MIN} 次或以上，照買反而贏 3 注或以上。停用 ${U.OFF_DAYS} 日後自動試用返，試用 ${U.N_MIN} 場合格就恢復。停用嘅 AI 唔會再收費。</p>
+  <p class="small mut">自動停用規則：勝負判斷 ${U.N_MIN} 場或以上而平均差過市場 ${U.BAD_LL}，而且否決冇幫到手；或者否決 ${U.V_MIN} 次或以上，而嗰啲注照買反而淨賺 3 注本金或以上（例如否決 10 注、其中大約 7 注其實贏；否決得越多，要求越寬，例如 30 注要淨賺 5.5 注先停）。停用 ${U.OFF_DAYS} 日後自動試用返，試用 ${U.N_MIN} 場合格就恢復。停用嘅 AI 唔會再收費。</p>
   ${rows}<p class="small"><b>停用／恢復記錄</b></p><ul class="small as-log">${lg}</ul></details>`;}
 function renderAI(){const el=$('#ai-list');if(!el||!DATA||!DATA.markets)return;{const z=$('#ai-score');if(z)z.innerHTML=aiScoreHTML();}renderParlays();
   const T=(DATA.track||{}).arena||[];

@@ -40,11 +40,11 @@ def run(T, pkday, OLD, now, path='ai_status.json'):
     out = []
     for n in names:
         t = R[n]; s = st[n]; g = (t['ll'] - t['llm']) / t['n'] if t['n'] else None
-        pbad = t['n'] >= N_MIN and g >= BAD_LL; vgood = t['vn'] >= V_MIN and t['vp'] < 0; vbad = t['vn'] >= V_MIN and t['vp'] >= 3
+        pbad = t['n'] >= N_MIN and g >= BAD_LL; vgood = t['vn'] >= V_MIN and t['vp'] < 0; vbad = t['vn'] >= V_MIN and t['vp'] >= max(3, math.sqrt(t['vn']))  # 照買淨贏超過大約 1 個標準差先算否決錯
         why = None; new = s['st']; warn = n != CORE and s['st'] != 'off' and ((pbad and not vgood) or vbad)
         if n != CORE and today >= GRACE:
             if s['st'] in ('on', 'trial') and ((pbad and not vgood) or vbad):
-                new = 'off'; why = (f"機會率比市場差（{t['n']} 場，平均差 {g:.3f}）" if pbad else '') + ('；' if pbad and vbad else '') + (f"否決咗 {t['vn']} 注，結果嗰啲注照買反而贏 {t['vp']:+.1f} 注" if vbad else '') + (f"，否決亦冇幫到手" if pbad and not vbad else '')
+                new = 'off'; why = (f"機會率比市場差（{t['n']} 場，平均差 {g:.3f}）" if pbad else '') + ('；' if pbad and vbad else '') + (f"否決咗 {t['vn']} 注，其中 {t['vw']} 注其實贏，照買反而淨賺 {t['vp']:+.1f} 注本金" if vbad else '') + (f"，否決亦冇幫到手" if pbad and not vbad else '')
             elif s['st'] == 'off' and s['off'] and (dt.date.fromisoformat(today) - dt.date.fromisoformat(s['off'])).days >= OFF_DAYS:
                 new = 'trial'; why = f'停用咗 {OFF_DAYS} 日，自動試用返，由今日起重新計分'
             elif s['st'] == 'trial' and t['n'] >= N_MIN and not pbad and not vbad:
