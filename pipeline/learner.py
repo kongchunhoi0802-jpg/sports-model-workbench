@@ -52,11 +52,13 @@ def passes(bt, lv):
 def key(p): return '|'.join(str(p.get(k) or '') for k in ('sp', 'm', 's', 'lg', 'ps_min', 'ps_max', 'odds_min', 'odds_max', 'action'))
 
 # ---------- AI 比重（勝負盤：模型 vs 模型＋AI 平均，按實盤 log loss 揀比重） ----------
+AI_RESET = '2026-12-13'
 def ai_weight():
     rows = []
     for k, x in T['matches'].items():
         a = x.get('ai') or {}; r = x.get('res')
         if not r or not a: continue
+        if (dt.datetime.fromisoformat(x['utc'].replace('Z', '+00:00')) + dt.timedelta(hours=8)).strftime('%Y-%m-%d') < AI_RESET: continue  # 新版 AI 由 12/13 開始，之前嘅唔計
         nba = x['sp'] == 'nba'; keys = ['主勝', '客勝'] if nba else ['主勝', '和', '客勝']
         w = {z['s']: z for z in x['mkts'] if z['m'] == '勝負'}
         if not all(s in w for s in keys): continue
