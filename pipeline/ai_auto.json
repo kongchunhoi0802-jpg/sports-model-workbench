@@ -37555,77 +37555,335 @@
   "stage": "bed",
   "bed": 1
  },
- "football|2026-12-14T17:30:00Z|Atalanta|Genoa": {
-  "summary": "阿特蘭大近7場各賽事不敗（近5場3勝2和，入17球失10球），展現攻強守弱特性，但門將卡尼錫基、拉斯柏度尼及龐佩傷缺，中堅希恩成疑，加上主帥沙利擬輪換陣容，增添變數。客軍熱拿亞近5場僅1勝1和3負，亦有哥倫布、奧斯迪加特及紐雷甸尼缺陣，惟奧圖亞與巴丹斯復出，且今季累積17分創近10年同期最佳開局。盤口方面，融合模型與莊家隱含機率（主勝53.0%對51.5%、大2.5球57.4%對58.1%）非常接近，雙方傷停與輪換因素已大致反映於賠率中，暫缺明確值博空間。",
-  "risk": "主隊輪換幅度及希恩能否趕及復出仍待正式首發公佈，加上阿特蘭大近期失球較多，防守穩定性存在隱憂。",
+ "football|2026-12-14T20:00:00Z|Espanol|Celta": {
+  "summary": "愛斯賓奴近 5 場不敗（2 勝 3 和）但主場已 6 場不勝，今仗有希拉利停賽及 R.費南迪斯、傑基加西亞等多人傷缺。切爾達近 5 場僅 1 和 4 負兼受歐霸雙賽消耗，進攻核心阿斯帕斯傷缺，博爾哈亦需限時上陣。雙方鋒線均有主力缺陣或受限，配合本地模型僅 1.91 球嘅總預期入球，盤口與融合模型分歧不大，暫無明確價值優勢。",
+  "risk": "官方正選名單尚未公佈，若切爾達復出球員狀態理想或主隊殘陣防守出現失誤，將影響低入球與賽果預期。",
   "src": [
    {
-    "t": "oddschecker.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6-H2B0JIZjIWiW2Nbo8paRITdIcYrj21kPZF6GiWeYLF-uAy-KKloQFuE-LuiJhgmEm9mJNFnFxLFGNTE0Y4hVAtPtY3r8hIVGTanlODQOzPOLIjbizPhKrqScI1iplTUEI2c6g5JUnjo7E0Cr2CUHLgtYWLGhp27GSBNL9Grcx8ZxY9gN5bpbd4d-HQc_cpKGWdDsS1Aw_D3Hm0i-OqmYOkcRi6RKZ_v3-LokrOhwyw="
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL16PfeDiVhaX73m6kGKtGQw02_F1fv4s20R_2cFWQ3rhrl_yflMdtUQ3A3cLBJ4Dqvm6iCrD7MkapPs6CIytL6h2v3_B7oLiSBGAtktX2Y8rueCsGi_gnK-W0lwSpeaez-lu0WmYMTC1d278XneE83vy8lByoOkk3d-xD8CpaRi8m1lgPmRpKre9TivuLPPNt-puR6Rq0DpCz"
    },
    {
-    "t": "bergamonews.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH9UbzR8OpoG2vpFW59QK-iDjxbQ3PrJH44Ic4jq88jfH-BPUm0DpUVnYTvRRl6S-3IGHnxbiBNVb3Ua-0E8-tQumQeRDwJb836rXs-zUkyyGQHuMoXuM_JM7HM-7GrGE39itglO91xx6e1FnmS0T4OXl9PnpMZqGaGQqSln1r-cX8vE9E8w9MWJBboEVe75CLJGEkFiFbcJMA8K13HNsNoG-OhJ83RvjDu0KLf1o="
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTXWCL60tvZxSXcBAPeT58DL2pXGG_EskBRPOdiT52bxIjHGjQ5x5AKr4wq3j3fOiBpwyDYfLoqEbLX_XUjhNOomDfT_c_bSDcJNbEbLEW0iIYhsKTV4HDn5o3SYOwjx2LaDU4_W16QOggKI78gBvZhmmS25_KASBgKIeaxBd_LqMxhf68gPLPKujhLu1tx82FaA=="
    },
    {
-    "t": "sky.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELjoc3eoyKw0L0X9sqJO543H7RO089wZVwuHNFDIgWCBXwVOxX36Cj19Eew6PR1mgYa7DYHY9euELbB_sHs-goN5J3GGIghUMy14ns0-owKTYzNT-oWPW9vBqC77zvbt5NLqPHLwQI-w2Wn6D9JDIamEMCEnDCDZbjRliA2OeMZOTmGfZFtNUrtqBZHyEeWBP_YkAF"
+    "t": "lavozdegalicia.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErMmFMi36ihgFZerId3i6w5kdTGFRyg4Km8ofxp9NQ0sTgqB1_MTudRio-9Azn24xE-lnYpQG-bAQndEyDz6QdxPl9JkAooYOiByzu8MgXdoRTQ-pVpMsyPZDgJoZCbyxlkMsbl6XNiHQ2H1KQlX_qBdHb-55TGhUsBKAFrXmA6H09VWqRwQtZLHJqB8v_EevQYvVFh077p9GGzNwy9Dr2tUd1dkXLmkrYZzi_7xALG8dKWDtClUotXOK8cgr7EZsJ0gijvN_goCs05AaiyZlviZ-8eQU4Iz2zr57-mwg="
    },
    {
-    "t": "tuttomercatoweb.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEmQS_Vv0LMoNC8MwKyHI0FTbrONKMQKqE-bFEHbaGjYTxq_EbnAgEgu0WoP3DtYeVPIn1FCaBXNVQa0pmpqP3E1DpUIPNDbtKv3RGJcMW4bASljrLDEsm_Q4cIFRZm3ytwzbuDILsSXtghKrImn66U_gNMY9MW6JUz-Msj7pxmgUZA1NW7HXf_8qMRJh4jjb4MeOuC9MgGL04sS43o6oDJEfPWIZdlH3CiGb4TXmk7u90R_UA2dHtWahQPt_huEyI5plJr9sK"
+    "t": "besoccer.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7uRH7is0x1k5EiZOT7qDx9CiCwxZrlMw3rsMvSP6vnAhnfWugpZwapPzv4NJ4qbCsOTfNoa0wEJvDSRLZP3u8zNsOEgPz0bNyuwyYv7BJXDQcV9edzi0Sp1ul90LKu5HphYOa80AR-g6I54sbTo8fQFY1fRjQGX9PLkY1fHY1NZ14pMjitxni4uxWNXy9ANEiXdDLGQ=="
    }
   ],
   "p3": [
-   0.515,
-   0.25,
-   0.235
+   0.355,
+   0.315,
+   0.33
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-14 23:26 HKT",
+  "asof": "2026-12-14 23:56 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "熱拿亞近5場僅1勝3負且有主力哥倫布與奧斯迪加特傷缺，意甲近13次對阿特蘭大亦不勝；融合模型僅予客勝21.7%機率，低於莊家隱含的23.8%，未能構成冷門價值。",
+   "why": "切爾達近 5 場僅 1 和 4 負且剛戰歐霸耗力，加上阿斯帕斯缺陣及博爾哈限時上陣，Betfair 賠率已回軟至 3.05，客勝缺乏足夠支持。",
    "m": "勝負",
-   "o": 3.9,
-   "ev": -0.1545,
+   "o": 2.85,
+   "ev": 0.0009,
+   "ps": 0.3512
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.445
+  },
+  "flags": [
+   {
+    "fact": "愛斯賓奴後衛希拉利停賽，卡拉特拉瓦、莫斯卡多、傑基加西亞及烏爾科傷缺，希諾約上陣成疑。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "TuFutbolero",
+    "date": "2026-12-13",
+    "ok": true
+   },
+   {
+    "fact": "愛斯賓奴球員 R.費南迪斯因膝傷缺陣。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "WhoScored",
+    "date": "2026-12-14",
+    "ok": true
+   },
+   {
+    "fact": "切爾達進攻主力阿斯帕斯，以及卡沙里斯、紐尼斯傷缺。",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.15 至 -0.35 球",
+    "src": "La Voz de Galicia",
+    "date": "2026-12-13",
+    "ok": true
+   },
+   {
+    "fact": "切爾達經歷雙賽後，博爾哈喺歇冬前需限時上陣，剛復出嘅羅曼亦難踢足全場。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "ElDesmarque",
+    "date": "2026-12-13",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-14 23:56 HKT",
+   "odds": []
+  },
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-14 04:03 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低至中",
+     "o": 1.714
+    }
+   ],
+   "p3": [
+    0.36,
+    0.31,
+    0.33
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.45
+   }
+  },
+  "first": {
+   "asof": "2026-12-14 04:03 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低至中",
+     "o": 1.714
+    }
+   ],
+   "p3": [
+    0.36,
+    0.31,
+    0.33
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.45
+   }
+  },
+  "stage": "bed",
+  "bed": 1
+ },
+ "football|2026-12-14T17:00:00Z|Gaziantep|Besiktas": {
+  "summary": "比錫達斯雖有 Trossard 停賽兼傷缺，以及 Ndidi、Agbadou 傷缺與 Bulut 病缺，但主力前鋒 Vlahovic 及後衛 Murillo 傷癒復出擔正，整體戰力仍明顯佔優。主隊 Gaziantep 聯賽九連敗排第17位，陣中有四人傷缺，領隊亦承認入球乏力，今仗改派 Maxim 及 Serdar Dursun 正選。融合模型與莊家隱含勝率（客勝約 63.5%、大 2.5 球約 62.5% 至 63.5%）高度一致，計及賠率抽水後各盤口均無明顯正期望值，故今場不作推介。",
+  "risk": "比錫達斯上週歐霸曾大敗 0-4 兼近五場各項賽事場場失波，且 Murillo 與 Salih Özcan 等人差一黃牌即停賽，客軍防守穩定性仍是隱憂。",
+  "src": [
+   {
+    "t": "fotomac.com.tr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFENzkoy9y-BNkBiHkuxvc9NwnWV1aE26ZMpg0OlifUoZE9504kLtnMwGeooEWj6pz11Zv3JDD20ULXV_cZi_WVReMEi4tk__w4GFkJu_SMMvkOIkUiHGs1kncr1j49GwGp51QJijAFIVZ8RJZmmCB157Q3A4TRraaKKcULnujr4VloieSRMH5e5hhZKY0NcSh4CHXmbOGuBy8Lh1KTKmv5L-wrjcbqCDZe3xM="
+   },
+   {
+    "t": "cnnturk.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKfr-9XhuoKiTaJ6s91LG--XG3lgxhQQWIJRb_aoPu2pSc2x7jeHK1Vw-mR0C48gEX8CEAnddlU6FJV22F5zVS3Z-Su4gH73pR5nso8HQ8L01dBdSV1HQhGZix8CFI51O92QyKta2HyNsYxXI9qtYBQ3mPUdrX3BvbVaSWsTLGikaJnL7XZGEA9s_NnAdU5h_nDlIP9BqpJZQdLzapAJUTyygwGufhWDO6HSGPV4zMb49BG1OLv3coPuNqwof5PhET_4J6FfZ0CbqhU_28c-25lvnw-DI8Htkbeduv5DBGSvl3Rw=="
+   },
+   {
+    "t": "haberturk.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0yTq-ZetWIeppWqZsMXUjmnvb1AV-j2Dsu2OHefUJUmy6w61YUgKp72wYFZL58P2ddzy9UtE9Uc1Bt0F7POMsYg4cOYOyATJDaRsZSpqfmbzVcQAbpKT6v1qlANLO74oCpMC9y5tNGroDHU2j-ya8GrCkVfahxBx5Ut_Zd3McZ1MVJAAOZxGsLLTNdbw90iIWD_EP6kdOES6UJJiaTNsJ21tRDp03Zuzsr6heu9Jf8IpoBBj2SZHyRj8oPhUj9m58aOq2CQsvFk54n3uE6voD6t12UYTuLANKcOf_xtN2GN8p"
+   },
+   {
+    "t": "turkiyegazetesi.com.tr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE07wjmmsojZGhSoWHHgWsri4-JqRYE8-aJOsscjl0uH7sMI0wFol1arWeug7hP-fHicZilIVDWqZbtwULqlvA0wekJAaVyuHQBPAuNYLLvrsajPzlMpfKF8eWSQ3kkdKjDVr8o-Pe7mYbw95bf3H3Ct_q8st3ZgA033d3lMltyQ-yhcILWSMssduDlzBIqmoQ-hOf6yQq-5coSUmWutU7VMN24l6M="
+   }
+  ],
+  "p3": [
+   0.155,
+   0.195,
+   0.65
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-15 00:10 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "Gaziantep 聯賽九連敗兼有四人傷缺，攻力疲弱；雖然比錫達斯有 Trossard 及 Ndidi 缺陣且近五場場場失波，但 Vlahovic 復出正選加上市場與模型完全一致，冷門並無值博空間。",
+   "m": "勝負",
+   "o": 5.75,
+   "ev": -0.0744,
+   "ps": 0.161
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.65
+  },
+  "flags": [
+   {
+    "fact": "比錫達斯翼鋒 Trossard 停賽兼傷缺，Ndidi、Agbadou 傷缺及 Bulut 病缺，已公佈首發由 İlhan Fakılı 及 Yasin Ozcan 頂上（12月14日公佈）。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "CNN Türk / Habertürk",
+    "date": "2026-12-14",
+    "ok": true
+   },
+   {
+    "fact": "比錫達斯前鋒 Vlahovic 及後衛 Murillo 傷癒復出並進入已公佈正選名單（12月14日公佈）。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 +0.2 至 +0.4 球",
+    "src": "Habertürk",
+    "date": "2026-12-14",
+    "ok": true
+   },
+   {
+    "fact": "Gaziantep 有 Bavuk、Stewart、Tobiasz 及 Camara 四名球員傷缺，已公佈首發調整並改派 Maxim 與 Serdar Dursun 擔正（12月14日公佈）。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "CNN Türk / Habertürk",
+    "date": "2026-12-14",
+    "ok": true
+   },
+   {
+    "fact": "Gaziantep 主帥於12月11日公開表示球隊入球乏力並計劃冬窗引援，該隊近期於聯賽已錄得九連敗。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "DHA",
+    "date": "2026-12-11",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-15 00:10 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-14 23:54 HKT",
+   "lean": [],
+   "p3": [
+    0.16,
+    0.2,
+    0.64
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.63
+   }
+  },
+  "first": {
+   "asof": "2026-12-14 07:04 HKT",
+   "lean": [],
+   "p3": [
+    0.165,
+    0.205,
+    0.63
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.63
+   }
+  },
+  "stage": "late",
+  "bed": 1
+ },
+ "football|2026-12-14T17:30:00Z|Atalanta|Genoa": {
+  "summary": "阿特蘭大近7場各賽事4勝3和不敗，週中歐協聯輪換後今仗恢復主力並有 Kessie 傷癒復出正選，但正選門將 Carnesecchi、中堅 Hien 及前鋒 Raspadori 傷缺，主力中場 Éderson 亦未入正選改由 Pašalić 頂替。熱拿亞近5場1勝1和3負，前鋒 Colombo 及後衛 Østigård 缺陣，不過 Otoa 與 Baldanzi 傷癒入選名單。融合模型與莊家隱含勝率（主勝約52.2%-53.0%、大2.5球約57.4%-57.8%）幾乎完全一致，盤口已充分反映雙方戰力差距與陣容變動，並無明顯價值偏差。",
+  "risk": "阿特蘭大缺少正選門將 Carnesecchi 及中堅 Hien，加上主場讓半球的市場熱度不低，若臨場進攻轉化率不足或防線出現失誤，隨時面臨失分風險。",
+  "src": [
+   {
+    "t": "tuttomercatoweb.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESEv0HckvtvYrpVGuaeeBb_CD_oBqW82HOnczd2rIcERFJo7-cZJFik61cIz-EZU6Zfhv6Ps6-fm3j-L4-snyATxWJsjaePOCEo6TeRiuNCHI-nbg_EQgAm89i8M7urJe7hZBFIAY8wpXFJ_l2DlZEQQ1ext0xwfNOWY_tRFidDVd8Nu0PlUVipXi9yv74MBre2rZUh8FYJrEl1_Vuc5ASfIY6dRC21dPtTIFBeDb4WgeEuaP3LCdPCeyDsajuwE9OtKffOBc="
+   },
+   {
+    "t": "tuttomercatoweb.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK8Glk5VXujfJ7Y85Z4mC8XqYCBrtkOqtbthnPrkOKPeVB07IUAmIEeHwnOmrh58o6s-qxG1tnD3uYGw6eX6t1ft8mxN2XY_ygB_oS3idKuAJ57w5TCFzKt10EwPZgJTRuCjz7ND_zKLVBJfneHaz8jV6WqDegkopZBv08j-UpL7O1sQeRKGrLSLFk8unIAZnBS9cdM_lQYhbZQDEpUA=="
+   },
+   {
+    "t": "ilsecoloxix.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGiLth-aQiHwkNC_P-dP8U8VlpQPywCCl6Xk8jvvkKF81Eo2Q0zxopzmeWN7-_rZnZw29WNAxweg_5cqMDZUouSsjiv9NIcq1Oh_2UVdmkNEiUN_w22ta-P7WFhS2r7MNBXL6KrwUw76Q2D5j2hyT6AZpanzF88jViO65fftASBNTKfWrgTh7cDLf62mEsgw=="
+   },
+   {
+    "t": "bergamonews.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1RDF6b5DqIp2xXcLnwOCuJvBs_bPKCzG0F0Ar95YoCbyYSAOdQ87m3wAr_g5GsYspvS3wdaHBuazKn5wQroklImT67B4bZPEYHuXfN45oNxx3Fid_XoSeA5P2OlJWOew3Qp5efDA4HoWCC6TD2dMIViLkjrblvdq8GhT6kTkiLEAyN5842x5DXh2POLAoQ4Zh3pEqn_uecJWCAjdxNSOwLs7lHEjR5Nok20qyRA=="
+   }
+  ],
+  "p3": [
+   0.525,
+   0.255,
+   0.22
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-15 00:40 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "熱拿亞近5場錄得3敗兼缺少 Colombo 與 Østigård，面對近7場不敗且週中曾輪換留力的阿特蘭大難以製造足夠威脅；加上模型評估客勝機率（21.7%）低於莊家隱含機率（23.1%），4.0倍賠率未見值博空間。",
+   "m": "勝負",
+   "o": 4.0,
+   "ev": -0.1328,
    "ps": 0.2168
   },
   "ou": {
    "line": 2.5,
-   "over": 0.575
+   "over": 0.57
   },
   "flags": [
    {
-    "fact": "阿特蘭大主帥沙利計劃在今仗輪換陣容，基斯復出，艾達臣、路爾及高拿辛歷爭奪正選席位（未公佈正式首發）。",
+    "fact": "阿特蘭大確定正選門將 Carnesecchi、中堅 Hien 及前鋒 Raspadori 傷缺，由 Sportiello 把關，且主力中場 Éderson 未列正選改由 Pašalić 頂上",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球；客 +0.05 至 +0.2 球",
+    "src": "TUTTOmercatoWEB / Gianluca Di Marzio",
+    "date": "2026-12-14",
+    "ok": true
+   },
+   {
+    "fact": "阿特蘭大週中歐協聯輪換後今仗恢復主力陣容，Kessie 亦傷癒復出並即時正選上陣",
     "side": "主",
     "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "BergamoNews",
+    "rng": "主 +0.1 至 +0.25 球",
+    "src": "BergamoNews / TUTTOmercatoWEB / Gianluca",
     "date": "2026-12-14",
     "ok": true
    },
    {
-    "fact": "阿特蘭大主力門將卡尼錫基、拉斯柏度尼及龐佩傷缺，中堅希恩上陣成疑，預計由史樸迪路把守最後一關。",
-    "side": "主",
-    "impact": "中",
-    "rng": "客 +0.1 至 +0.2 球",
-    "src": "Oddschecker",
-    "date": "2026-12-14",
-    "ok": true
-   },
-   {
-    "fact": "熱拿亞缺少傷兵哥倫布、奧斯迪加特及紐雷甸尼，同時奧圖亞及巴丹斯傷癒復出。",
+    "fact": "熱拿亞前鋒 Colombo、後衛 Østigård 及 Nuredini 傷缺，但 Otoa 及 Baldanzi 傷癒入選比賽名單（先列後備）",
     "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "src": "Oddschecker / Sky Sport",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "src": "Il Secolo XIX / Gianluca Di Marzio",
     "date": "2026-12-14",
     "ok": true
    }
@@ -37633,22 +37891,22 @@
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-14 23:26 HKT",
+   "asof": "2026-12-15 00:40 HKT",
    "odds": []
   },
-  "lp": 0,
+  "lp": 1,
   "prev": {
-   "asof": "2026-12-14 01:50 HKT",
+   "asof": "2026-12-14 23:26 HKT",
    "lean": [],
    "p3": [
-    0.525,
-    0.255,
-    0.22
+    0.515,
+    0.25,
+    0.235
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.57
+    "over": 0.575
    }
   },
   "first": {
@@ -37665,7 +37923,7 @@
     "over": 0.57
    }
   },
-  "stage": "bed",
+  "stage": "late",
   "bed": 1,
   "arena": {
    "DeepSeek Pro": {
@@ -38000,263 +38258,5 @@
    }
   },
   "arena_asof": "2026-12-14 01:50 HKT"
- },
- "football|2026-12-14T20:00:00Z|Espanol|Celta": {
-  "summary": "愛斯賓奴近 5 場不敗（2 勝 3 和）但主場已 6 場不勝，今仗有希拉利停賽及 R.費南迪斯、傑基加西亞等多人傷缺。切爾達近 5 場僅 1 和 4 負兼受歐霸雙賽消耗，進攻核心阿斯帕斯傷缺，博爾哈亦需限時上陣。雙方鋒線均有主力缺陣或受限，配合本地模型僅 1.91 球嘅總預期入球，盤口與融合模型分歧不大，暫無明確價值優勢。",
-  "risk": "官方正選名單尚未公佈，若切爾達復出球員狀態理想或主隊殘陣防守出現失誤，將影響低入球與賽果預期。",
-  "src": [
-   {
-    "t": "tufutbolero.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL16PfeDiVhaX73m6kGKtGQw02_F1fv4s20R_2cFWQ3rhrl_yflMdtUQ3A3cLBJ4Dqvm6iCrD7MkapPs6CIytL6h2v3_B7oLiSBGAtktX2Y8rueCsGi_gnK-W0lwSpeaez-lu0WmYMTC1d278XneE83vy8lByoOkk3d-xD8CpaRi8m1lgPmRpKre9TivuLPPNt-puR6Rq0DpCz"
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTXWCL60tvZxSXcBAPeT58DL2pXGG_EskBRPOdiT52bxIjHGjQ5x5AKr4wq3j3fOiBpwyDYfLoqEbLX_XUjhNOomDfT_c_bSDcJNbEbLEW0iIYhsKTV4HDn5o3SYOwjx2LaDU4_W16QOggKI78gBvZhmmS25_KASBgKIeaxBd_LqMxhf68gPLPKujhLu1tx82FaA=="
-   },
-   {
-    "t": "lavozdegalicia.es",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErMmFMi36ihgFZerId3i6w5kdTGFRyg4Km8ofxp9NQ0sTgqB1_MTudRio-9Azn24xE-lnYpQG-bAQndEyDz6QdxPl9JkAooYOiByzu8MgXdoRTQ-pVpMsyPZDgJoZCbyxlkMsbl6XNiHQ2H1KQlX_qBdHb-55TGhUsBKAFrXmA6H09VWqRwQtZLHJqB8v_EevQYvVFh077p9GGzNwy9Dr2tUd1dkXLmkrYZzi_7xALG8dKWDtClUotXOK8cgr7EZsJ0gijvN_goCs05AaiyZlviZ-8eQU4Iz2zr57-mwg="
-   },
-   {
-    "t": "besoccer.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7uRH7is0x1k5EiZOT7qDx9CiCwxZrlMw3rsMvSP6vnAhnfWugpZwapPzv4NJ4qbCsOTfNoa0wEJvDSRLZP3u8zNsOEgPz0bNyuwyYv7BJXDQcV9edzi0Sp1ul90LKu5HphYOa80AR-g6I54sbTo8fQFY1fRjQGX9PLkY1fHY1NZ14pMjitxni4uxWNXy9ANEiXdDLGQ=="
-   }
-  ],
-  "p3": [
-   0.355,
-   0.315,
-   0.33
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-14 23:56 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "切爾達近 5 場僅 1 和 4 負且剛戰歐霸耗力，加上阿斯帕斯缺陣及博爾哈限時上陣，Betfair 賠率已回軟至 3.05，客勝缺乏足夠支持。",
-   "m": "勝負",
-   "o": 2.85,
-   "ev": 0.0009,
-   "ps": 0.3512
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.445
-  },
-  "flags": [
-   {
-    "fact": "愛斯賓奴後衛希拉利停賽，卡拉特拉瓦、莫斯卡多、傑基加西亞及烏爾科傷缺，希諾約上陣成疑。",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.25 球",
-    "src": "TuFutbolero",
-    "date": "2026-12-13",
-    "ok": true
-   },
-   {
-    "fact": "愛斯賓奴球員 R.費南迪斯因膝傷缺陣。",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "WhoScored",
-    "date": "2026-12-14",
-    "ok": true
-   },
-   {
-    "fact": "切爾達進攻主力阿斯帕斯，以及卡沙里斯、紐尼斯傷缺。",
-    "side": "客",
-    "impact": "大",
-    "rng": "客 -0.15 至 -0.35 球",
-    "src": "La Voz de Galicia",
-    "date": "2026-12-13",
-    "ok": true
-   },
-   {
-    "fact": "切爾達經歷雙賽後，博爾哈喺歇冬前需限時上陣，剛復出嘅羅曼亦難踢足全場。",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.25 球",
-    "src": "ElDesmarque",
-    "date": "2026-12-13",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-14 23:56 HKT",
-   "odds": []
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-14 04:03 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "小",
-     "conf": "低至中",
-     "o": 1.714
-    }
-   ],
-   "p3": [
-    0.36,
-    0.31,
-    0.33
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.45
-   }
-  },
-  "first": {
-   "asof": "2026-12-14 04:03 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "小",
-     "conf": "低至中",
-     "o": 1.714
-    }
-   ],
-   "p3": [
-    0.36,
-    0.31,
-    0.33
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.45
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
- "football|2026-12-14T17:00:00Z|Gaziantep|Besiktas": {
-  "summary": "比錫達斯雖有 Trossard 停賽兼傷缺，以及 Ndidi、Agbadou 傷缺與 Bulut 病缺，但主力前鋒 Vlahovic 及後衛 Murillo 傷癒復出擔正，整體戰力仍明顯佔優。主隊 Gaziantep 聯賽九連敗排第17位，陣中有四人傷缺，領隊亦承認入球乏力，今仗改派 Maxim 及 Serdar Dursun 正選。融合模型與莊家隱含勝率（客勝約 63.5%、大 2.5 球約 62.5% 至 63.5%）高度一致，計及賠率抽水後各盤口均無明顯正期望值，故今場不作推介。",
-  "risk": "比錫達斯上週歐霸曾大敗 0-4 兼近五場各項賽事場場失波，且 Murillo 與 Salih Özcan 等人差一黃牌即停賽，客軍防守穩定性仍是隱憂。",
-  "src": [
-   {
-    "t": "fotomac.com.tr",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFENzkoy9y-BNkBiHkuxvc9NwnWV1aE26ZMpg0OlifUoZE9504kLtnMwGeooEWj6pz11Zv3JDD20ULXV_cZi_WVReMEi4tk__w4GFkJu_SMMvkOIkUiHGs1kncr1j49GwGp51QJijAFIVZ8RJZmmCB157Q3A4TRraaKKcULnujr4VloieSRMH5e5hhZKY0NcSh4CHXmbOGuBy8Lh1KTKmv5L-wrjcbqCDZe3xM="
-   },
-   {
-    "t": "cnnturk.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKfr-9XhuoKiTaJ6s91LG--XG3lgxhQQWIJRb_aoPu2pSc2x7jeHK1Vw-mR0C48gEX8CEAnddlU6FJV22F5zVS3Z-Su4gH73pR5nso8HQ8L01dBdSV1HQhGZix8CFI51O92QyKta2HyNsYxXI9qtYBQ3mPUdrX3BvbVaSWsTLGikaJnL7XZGEA9s_NnAdU5h_nDlIP9BqpJZQdLzapAJUTyygwGufhWDO6HSGPV4zMb49BG1OLv3coPuNqwof5PhET_4J6FfZ0CbqhU_28c-25lvnw-DI8Htkbeduv5DBGSvl3Rw=="
-   },
-   {
-    "t": "haberturk.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0yTq-ZetWIeppWqZsMXUjmnvb1AV-j2Dsu2OHefUJUmy6w61YUgKp72wYFZL58P2ddzy9UtE9Uc1Bt0F7POMsYg4cOYOyATJDaRsZSpqfmbzVcQAbpKT6v1qlANLO74oCpMC9y5tNGroDHU2j-ya8GrCkVfahxBx5Ut_Zd3McZ1MVJAAOZxGsLLTNdbw90iIWD_EP6kdOES6UJJiaTNsJ21tRDp03Zuzsr6heu9Jf8IpoBBj2SZHyRj8oPhUj9m58aOq2CQsvFk54n3uE6voD6t12UYTuLANKcOf_xtN2GN8p"
-   },
-   {
-    "t": "turkiyegazetesi.com.tr",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE07wjmmsojZGhSoWHHgWsri4-JqRYE8-aJOsscjl0uH7sMI0wFol1arWeug7hP-fHicZilIVDWqZbtwULqlvA0wekJAaVyuHQBPAuNYLLvrsajPzlMpfKF8eWSQ3kkdKjDVr8o-Pe7mYbw95bf3H3Ct_q8st3ZgA033d3lMltyQ-yhcILWSMssduDlzBIqmoQ-hOf6yQq-5coSUmWutU7VMN24l6M="
-   }
-  ],
-  "p3": [
-   0.155,
-   0.195,
-   0.65
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-15 00:10 HKT",
-  "lu": true,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "Gaziantep 聯賽九連敗兼有四人傷缺，攻力疲弱；雖然比錫達斯有 Trossard 及 Ndidi 缺陣且近五場場場失波，但 Vlahovic 復出正選加上市場與模型完全一致，冷門並無值博空間。",
-   "m": "勝負",
-   "o": 5.75,
-   "ev": -0.0744,
-   "ps": 0.161
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.65
-  },
-  "flags": [
-   {
-    "fact": "比錫達斯翼鋒 Trossard 停賽兼傷缺，Ndidi、Agbadou 傷缺及 Bulut 病缺，已公佈首發由 İlhan Fakılı 及 Yasin Ozcan 頂上（12月14日公佈）。",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.2 至 -0.4 球",
-    "src": "CNN Türk / Habertürk",
-    "date": "2026-12-14",
-    "ok": true
-   },
-   {
-    "fact": "比錫達斯前鋒 Vlahovic 及後衛 Murillo 傷癒復出並進入已公佈正選名單（12月14日公佈）。",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 +0.2 至 +0.4 球",
-    "src": "Habertürk",
-    "date": "2026-12-14",
-    "ok": true
-   },
-   {
-    "fact": "Gaziantep 有 Bavuk、Stewart、Tobiasz 及 Camara 四名球員傷缺，已公佈首發調整並改派 Maxim 與 Serdar Dursun 擔正（12月14日公佈）。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "CNN Türk / Habertürk",
-    "date": "2026-12-14",
-    "ok": true
-   },
-   {
-    "fact": "Gaziantep 主帥於12月11日公開表示球隊入球乏力並計劃冬窗引援，該隊近期於聯賽已錄得九連敗。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "DHA",
-    "date": "2026-12-11",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-15 00:10 HKT",
-   "odds": []
-  },
-  "lp": 2,
-  "prev": {
-   "asof": "2026-12-14 23:54 HKT",
-   "lean": [],
-   "p3": [
-    0.16,
-    0.2,
-    0.64
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.63
-   }
-  },
-  "first": {
-   "asof": "2026-12-14 07:04 HKT",
-   "lean": [],
-   "p3": [
-    0.165,
-    0.205,
-    0.63
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.63
-   }
-  },
-  "stage": "late",
-  "bed": 1
  }
 }
