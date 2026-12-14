@@ -38449,5 +38449,105 @@
   },
   "stage": "late",
   "bed": 1
+ },
+ "football|2026-12-15T19:45:00Z|Peterboro|Notts County": {
+  "summary": "彼德堡聯賽近4場不勝且有Hughes、Johnston傷缺及Adebisi長休，但上週英錦賽曾輪換主力留力，今仗亦有Woods及Mills復出；諾士郡雖近4場不敗兼迎回停賽期滿的Kanu，惟仍有Roberts、Platt等6名傷兵，雙方陣容同受削弱。融合模型與莊家隱含勝率在勝負及讓球盤口分歧極微，大小球2.5雖見融合模型略看好大球（53.3%對50.5%），但本地模型預期總入球僅2.01球加上護級戰壓力，整體未見明確投注優勢。",
+  "risk": "正式首發尚未公佈，雙方多人傷缺下臨場陣容調整及護級大戰的戰術取態將左右入球數與勝負。",
+  "src": [
+   {
+    "t": "peterboroughtoday.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWSkyYjLnXFbgOEKAtuCxMKkWDG3e0Fc2GwhAqZxBYCk-qddNgWUSH78RN6HC-tSNarMRYXIFJ0spIqqskVz7U6A8pkAsUjZTjBtdbasJ-h0oMMs81Z-1xaTMIgc1EcKEkmhChh6vCpFos3qFyyleOkHmhcacw8jgYvWSfIgtitqPLPFXgzOvekmqTbr6HXXNOMWsppxRmoa2HzYySztcTtgu-G7hZSRotyrHQCi6UpWarrTl6a4lDZKZ5TPdbXL5K2gOT"
+   },
+   {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYAqavlLLRSMKLNIUlZ9ACkgIquce0Cp3vPPjnglLA1mipmENcYp3QjBnvZaKaKr6HmoTs7K9T92pglgiQivH9E_P12xWH_r0g0YFhOnHWH-xN_s-1zQn-xWGJvw=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi4XqtEYk4R4DLc6FaLiCtr3CSzcPHCpV3JRKo2_058vowyVi3OMO3vyribMVjd3iMVLv_3AlNMBEGz8rZWk3CFarthW-88fun_H8SNwzXjXFP6giT8mPUbSA-EvY0njiyLhR49n08JQyQMgQJp8ihVEd78UkAXyO0Hvv4un9nQLLpcOcJBAIT2edjxRgDkbOGcCxHIwJUJj3EeoX0AnNbBENCK7tGuCcFvvUyA3lNIvKGMf5sd8pnf97xQF4="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUl-0GSNHvB4kg4NGvmiPQoObEPPRTD9oiarFgoAe6JHL_VwzFS16w6ov_HCAGv5el1XM-UNQAI697m1FWW9uoHjL4SoOgf7dYxfMSVpE2mbGUAcgPEDqWi3eriuEL2isNHGPDKsSaBhg2twV1IoHAYTrcJQS8Ge8x7pvBN_88TztcwS8ELnGfc--UgadA99B8ubCrMrJB92f_KfUIIu1hJe3KybIIBik7og=="
+   }
+  ],
+  "p3": [
+   0.42,
+   0.27,
+   0.31
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-15 06:59 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "諾士郡雖近4場不敗且Kanu復出，但傷兵多達6人加上近8次對賽不勝，3.0賠率（隱含31.6%）與模型（30.3%）相若，未見明顯被低估。",
+   "m": "勝負",
+   "o": 3.0,
+   "ev": -0.0907,
+   "ps": 0.3031
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.5
+  },
+  "flags": [
+   {
+    "fact": "彼德堡Hughes（小腿）及Johnston（腦震盪）傷缺，Woods、Mills復出，料由Okagbue及Feeney補防。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.2 球",
+    "src": "Peterborough Telegraph",
+    "date": "2026-12-14",
+    "ok": true
+   },
+   {
+    "fact": "彼德堡Adebisi接受第5次膝蓋手術長期休戰。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.1 球",
+    "src": "All Football",
+    "date": "2026-12-11",
+    "ok": true
+   },
+   {
+    "fact": "彼德堡上週英錦賽曾大幅輪換讓主力休息留力聯賽。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "src": "All Football",
+    "date": "2026-12-08",
+    "ok": true
+   },
+   {
+    "fact": "諾士郡Platt、Enoru、Lipsiuc、Longelo、Cooper五名球員傷缺。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "WhoScored",
+    "date": "2026-12-11",
+    "ok": true
+   },
+   {
+    "fact": "諾士郡Roberts傷缺，Kanu停賽期滿復出並料任正選。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 +0.1 球",
+    "src": "Sports Mole",
+    "date": "2026-12-13",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-15 06:59 HKT",
+   "odds": []
+  }
  }
 }
