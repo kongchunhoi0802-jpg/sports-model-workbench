@@ -23410,5 +23410,137 @@
   ],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-14T17:30:00Z|Atalanta|Genoa": {
+  "sp": "football",
+  "utc": "2026-12-14T17:30:00Z",
+  "lg": "意甲",
+  "home": "Atalanta",
+  "away": "Genoa",
+  "res": [
+   3,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.741,
+    "ps": 0.5302,
+    "pnl": 0.7410000000000001,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.75,
+    "ps": 0.253,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 8 比 3。打和本身就難估。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 4.2,
+    "ps": 0.2168,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.645,
+    "ps": 0.5739,
+    "pnl": 0.645,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 3 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.2,
+    "ps": 0.4261,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.69,
+    "ps": 0.542,
+    "pnl": 0.69,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 3，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 2.05,
+    "ps": 0.458,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 3 比 8，對手表現好啲，模型高估咗呢邊。模型估呢注有 46% 會中，即係本身都有 54% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "20",
+    "shotsOnTarget": "8",
+    "wonCorners": "5",
+    "possessionPct": "49.4",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "3",
+    "wonCorners": "3",
+    "possessionPct": "50.6",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "28'",
+    "Goal",
+    "Goal! Atalanta 1, Genoa 0. Eljif Elmas (Atalanta) right footed shot from outside the box to the bottom left co"
+   ],
+   [
+    "56'",
+    "Goal",
+    "Goal! Atalanta 2, Genoa 0. Nikola Krstovic (Atalanta) right footed shot from very close range to the bottom ri"
+   ],
+   [
+    "90'+1'",
+    "Goal",
+    "Goal! Atalanta 3, Genoa 0. Gianluca Scamacca (Atalanta) left footed shot from the centre of the box to the bot"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "呢場兩個推介都贏得合理，唔係靠運。主勝方面，Atalanta射正8比3、總射門20比12，表現明顯秤先，3個入波都係實質起腳，唔係烏龍或省中人。大2.5亦都同模型估計一致，兩隊合共射正11次，最終3球係正常兌現。",
+   "lesson": "呢場唔使改，賽前判斷同臨場走勢都對應到。",
+   "mdl": "deepseek-v4-flash"
+  },
+  "ai_day": "2026-12-15"
  }
 }
