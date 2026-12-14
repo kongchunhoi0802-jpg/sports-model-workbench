@@ -481,3 +481,4 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .fb-evo{display:block;white-space:nowrap;margin-top:3px}
 #fb-detail table{width:100%;table-layout:auto}
 .hl-fold summary{cursor:pointer}.hl-fold[open] summary{margin-bottom:4px}
+.seg.dnav{flex-wrap:wrap}.seg.dnav button{white-space:nowrap;flex:1 0 auto}

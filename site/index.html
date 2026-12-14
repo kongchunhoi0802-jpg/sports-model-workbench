@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261214j">
+<link rel="stylesheet" href="style.css?v=20261214k">
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -36,8 +36,7 @@
       <button data-tab="sum">結論總覽</button>
       <button data-tab="ai">AI 分析</button>
       <button data-tab="live">走地（足球／NBA）</button>
-      <button data-tab="backtest">模型數據</button>
-      <button data-tab="rec">全部盤口</button>
+      <button data-tab="backtest">數據</button>
       <button data-tab="about">說明</button>
     </div>
   </nav>
@@ -133,6 +132,7 @@
   </section>
 
   <section id="tab-rec" class="panel">
+    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button><button data-dt="rec">全部盤口</button></div>
     <div class="toolbar">
       <div class="seg" id="rec-seg"><button data-sport="football" class="on">足球</button><button data-sport="nba">NBA</button></div>
       <label>盤口<select id="rec-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
@@ -152,7 +152,7 @@
 
   <!-- 賽果回顧 -->
   <section id="tab-review" class="panel">
-    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button></div>
+    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button><button data-dt="rec">全部盤口</button></div>
     <div class="toolbar">
       <div class="seg" id="sport-seg2">
         <button data-sport="football" class="on">足球</button>
@@ -180,7 +180,7 @@
 
   <!-- 排行榜 -->
   <section id="tab-board" class="panel">
-    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button></div>
+    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button><button data-dt="rec">全部盤口</button></div>
     <div class="toolbar">
       <div class="seg" id="bd-seg"><button data-sport="all" class="on">全部</button><button data-sport="football">足球</button><button data-sport="nba">NBA</button></div>
       <label>盤口<select id="bd-mkt"><option>全部</option><option>勝負</option><option>讓球</option><option>大小</option></select></label>
@@ -199,7 +199,7 @@
 
   <!-- 篩選測試 -->
   <section id="tab-lab" class="panel">
-    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button></div>
+    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button><button data-dt="rec">全部盤口</button></div>
     <p class="hint">在歷史數據上測試一套選注條件，看看過去幾季如果照做會怎樣。只用融合模型的滾動預測和收盤賠率，每注 1 單位。條件越多越容易「湊出」好看的過去成績，所以請留意最新一季是否仍然成立。</p>
     <div class="lab-form">
       <div class="seg" id="lab-seg"><button data-sport="football" class="on">足球</button><button data-sport="nba">NBA</button></div>
@@ -218,7 +218,7 @@
   </section>
 
   <section id="tab-backtest" class="panel">
-    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button></div>
+    <div class="seg dnav"><button data-dt="backtest">模型戰績</button><button data-dt="review">賽果回顧</button><button data-dt="board">排行榜</button><button data-dt="lab">篩選測試</button><button data-dt="rec">全部盤口</button></div>
     <div class="toolbar">
       <div class="seg" id="sport-seg3">
         <button data-sport="football" class="on">足球</button>
@@ -338,11 +338,11 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261214j"></script>
-<script src="app.js?v=20261214j"></script>
-<script src="live.js?v=20261214j"></script>
-<script src="livefb.js?v=20261214j"></script>
-<script src="sel.js?v=20261214j"></script>
+<script src="names.js?v=20261214k"></script>
+<script src="app.js?v=20261214k"></script>
+<script src="live.js?v=20261214k"></script>
+<script src="livefb.js?v=20261214k"></script>
+<script src="sel.js?v=20261214k"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>
