@@ -22850,7 +22850,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-13T14:00:00Z|Inter|Torino": {
   "sp": "football",
@@ -22998,6 +22998,148 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
+ },
+ "football|2026-12-13T16:15:00Z|Rennes|Monaco": {
+  "sp": "football",
+  "utc": "2026-12-13T16:15:00Z",
+  "lg": "法甲",
+  "home": "Rennes",
+  "away": "Monaco",
+  "res": [
+   4,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.35,
+    "ps": 0.3948,
+    "pnl": 1.35,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 5，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.65,
+    "ps": 0.2735,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 11 比 5。打和本身就難估。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.9,
+    "ps": 0.3317,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 11，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.62,
+    "ps": 0.564,
+    "pnl": 0.62,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 16 次，入咗 6 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.3,
+    "ps": 0.436,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 16 次，比賽好開放，模型低估咗入球。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.2,
+    "ps": 0.402,
+    "pnl": 1.2,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 5，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.588,
+    "ps": 0.598,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 5 比 11，對手表現好啲，模型高估咗呢邊。模型估呢注有 60% 會中，即係本身都有 40% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "30",
+    "shotsOnTarget": "11",
+    "wonCorners": "14",
+    "possessionPct": "56.8",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "8",
+    "shotsOnTarget": "5",
+    "wonCorners": "3",
+    "possessionPct": "43.2",
+    "saves": "7",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "25'",
+    "Goal",
+    "Goal! Rennes 1, Monaco 0. Eliezer Mayenda (Rennes) right footed shot from the right side of the six yard box t"
+   ],
+   [
+    "29'",
+    "Goal",
+    "Goal! Rennes 1, Monaco 1. Folarin Balogun (Monaco) right footed shot from the right side of the box to the bot"
+   ],
+   [
+    "45'+3'",
+    "Goal",
+    "Goal! Rennes 2, Monaco 1. Estéban Lepaul (Rennes) left footed shot from the centre of the box to the bottom ri"
+   ],
+   [
+    "67'",
+    "Goal",
+    "Goal! Rennes 2, Monaco 2. Folarin Balogun (Monaco) right footed shot from the centre of the box to the centre "
+   ],
+   [
+    "73'",
+    "Goal",
+    "Goal! Rennes 3, Monaco 2. Arnaud Nordin (Rennes) left footed shot from outside the box to the bottom left corn"
+   ],
+   [
+    "78'",
+    "Goal - Volley",
+    "Goal! Rennes 4, Monaco 2. Boulaye Dia (Rennes) right footed shot from very close range to the centre of the go"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
