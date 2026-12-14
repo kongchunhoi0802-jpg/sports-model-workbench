@@ -80,7 +80,8 @@ def prompt(sp,m):
 7. 只輸出一個 JSON 物件，不要其他文字：
 {{"summary":"2-4 句重點（傷兵、狀態、與盤口的關係）",{SCHEMA_NBA if sp=='nba' else SCHEMA_FB},"ou":{{"line":{ou if ou is not None else 'null'},"over":大分機率}},"lean":[{{"m":"勝負|讓球|大小","s":"主勝|和|客勝|主|客|大|小","conf":"低"}}],"dog":{{"s":"冷門選項，例如 客勝","view":"值博|不值博|不確定","why":"一兩句理由"}},"risk":"一句主要風險","flags":[{{"fact":"具體事實（邊個、點解、幾時公佈）","side":"主|客|兩隊","impact":"小|中|大","range":"影響範圍，例如 主 -0.1 至 -0.3 球","src":"網站名","date":"YYYY-MM-DD 或 不明"}}],"veto":[{{"m":"勝負|讓球|大小","s":"選項","why":"用邊條事實解釋市場點解唔同意模型"}}],"src":[{{"t":"來源名稱","u":"https://..."}}]}}"""
 USED={}
-def _gem(rl,mdl,text,search):
+USE=[]  # 每次叫主 AI：[完成時間, 模型, 用途]，費用記錄用嚟分「上網搵資料／AI 分析」
+def _gem(rl,mdl,text,search,stage=None):
     body={'contents':[{'role':'user','parts':[{'text':text}]}],'generationConfig':{'temperature':0.2}}
     if search: body['tools']=[{'google_search':{}}]
     kv=os.environ[rl[0]]
@@ -90,6 +91,7 @@ def _gem(rl,mdl,text,search):
     txt=''.join(p.get('text','') for p in c['content'].get('parts',[]) if not p.get('thought'))
     gm=c.get('groundingMetadata') or {}
     u=j.get('usageMetadata') or {};TOK[0]+=u.get('promptTokenCount',0);TOK[1]+=u.get('candidatesTokenCount',0)+u.get('thoughtsTokenCount',0)
+    USE.append([round(time.time(),1),mdl,stage or ('search' if search else 'ana')])
     return txt,[x['web'] for x in gm.get('groundingChunks',[]) if x.get('web',{}).get('uri')]
 TOK=[0,0]
 def _try(fn):
@@ -140,7 +142,35 @@ def call_relay(sp,m):
     v['_lu']=bool(ex and '已公佈首發' in ex)
     v['_by']=f'{m2}（Google 搜尋）';USED[m2]=USED.get(m2,0)+2
     v['_p']=p
+    if sp=='football' and os.environ.get('AI_XP','1')!='0':
+        try: v['_xp']=xp_test(sp,m,news,p)
+        except Exception as e: print('xp fail',repr(e)[:120])
     return v
+# ---------- 上網試驗（12/14 起）：同一注精選，分三組否決，睇邊組有用 ----------
+# news＝只睇上網搵到嘅新聞；data＝只睇系統數據（唔畀新聞）；both＝兩樣一齊（即係原本主 AI）
+XP_NOSEARCH='你不能上網，只可以根據以下由系統提供的資料分析（ESPN 傷病報告、缺陣價值、多莊家賠率、模型勝率）。唔好提及資料以外嘅新聞、球員近況或傷病；你嘅訓練資料可能過時。'
+def xp_test(sp,m,news,p_both):
+    C=[r for r in m['mkts'] if r.get('o') and (r.get('ps') or 0)>=.5 and (r.get('ev') or -1)>0]
+    od=[{'m':r['m'],'s':r['s'],'line':r.get('line'),'o':r['o']} for r in C]
+    out={'asof':dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M HKT'),'odds':od}
+    if not C: return out
+    d=(ts(m)+dt.timedelta(hours=8)).strftime('%Y-%m-%d')
+    pk='；'.join(f"{r['m']} {r['s']}{'' if r.get('line') is None else ' '+str(r['line'])}（賠率 {r['o']}）" for r in C)
+    qn=(f"你係審慎嘅足球資料核對員。比賽：{m['home']}（主）對 {m['away']}（客），{m.get('lg','')}，{d} 香港時間開波。\n"
+        f"系統打算推介：{pk}。\n你只可以用下面呢段上網搵到嘅新聞，唔可以用其他資料或者你自己嘅印象。\n"
+        "搵出新聞入面有日期、有來源、而且會影響上面推介嘅具體事實（傷停、停賽、輪換、換教練、天氣、動機）。如果有事實清楚對某個推介不利，就放入 veto；冇具體事實就唔好否決，唔好估。\n"
+        '只輸出 JSON：{"flags":[{"fact":"具體事實","side":"主|客|兩隊","impact":"小|中|大","src":"網站名","date":"YYYY-MM-DD 或 不明"}],"veto":[{"m":"勝負|讓球|大小","s":"選項","why":"用邊條事實"}]}'
+        f"\n\n新聞：\n{news[:2500]}")
+    pd=re.sub(r'(?:請先用搜尋查最新|以下附上剛剛用 Google 搜尋到的最新).*?再分析以下賽事。',XP_NOSEARCH+'再分析以下賽事。',p_both.split('\n\n剛剛用 Google 搜尋到的最新消息')[0],flags=re.S)
+    pd=re.sub(r'\n\nESPN 已公佈首發[\s\S]*?調整。）','',pd)+'\n\n只輸出 JSON。'
+    def run(text,stage):
+        def f(rl,mdl):
+            txt,_=_gem(rl,mdl,text,False,stage);g=re.search(r'\{.*\}',txt,re.S);return json.loads(g.group(0))
+        c=clean(sp,m,_try(f)[1]);return {'flags':c.get('flags'),'veto':c.get('veto')}
+    for nm,t,st_ in (('news',qn,'xp_news'),('data',pd,'xp_data')):
+        try: out[nm]=run(t,st_)
+        except Exception as e: out[nm]={'err':repr(e)[:80]}
+    return out
 # ---------- AI 過往表現（由 track.json 自動統計，放入提示詞，等 AI 知道自己準唔準） ----------
 def _hist():
     try: T=json.load(open('track.json'))
@@ -401,7 +431,7 @@ if prov:
             if sp=='football' and not pk_ and not os.environ.get('AI_ALL') and k+'|old' not in cache and not ((m.get('q') or {}).get('good') or (m.get('q') or {}).get('dog') or any(r.get('o') and (r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01 for r in m['mkts'])): continue  # 足球只分析優質賽事或有冷門值博的場次，控制費用
             oldA=None
             try:
-                raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;HL['ok']+=1;print('AI ok',k)
+                raw=call(sp,m);cache[k]=clean(sp,m,raw);n+=1;cache[k]['xp']=raw.get('_xp');HL['ok']+=1;print('AI ok',k)
                 if sp=='nba': cache[k]['nbaone']=1
                 if k+'|old' in cache:
                     o_=cache.pop(k+'|old');cache[k]['lp']=o_.get('lp',0)+(0 if k in BED else 1)
@@ -427,6 +457,10 @@ if prov:
         cache.pop(k)
     json.dump(cache,open('ai_auto.json','w'),ensure_ascii=False,indent=1)
     if TOK[0]: print('AI tokens in/out',TOK)
+    try:  # 主 AI 每次呼叫嘅用途（保留 3 日），cost_log.py 用時間對返扣費記錄
+        U=json.load(open('ai_use.json')) if os.path.exists('ai_use.json') else []
+        U=[u for u in U+USE if u[0]>time.time()-3*86400];json.dump(U,open('ai_use.json','w'))
+    except Exception as e: print('ai_use fail',repr(e)[:80])
 else: print('AI: no API key set, skipped')
 # attach views (manual first, else auto)
 legs=[]

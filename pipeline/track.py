@@ -36,7 +36,7 @@ for sp in('football','nba'):
                 r['av']=int(r.get('ev') is not None and r['ev']>=.03 and (r.get('ag') or 0)>=-(-(r.get('n') or 0)//2))
             if r.get('lo') is None and late: r['lo']=r['o']
         T['matches'][k0]={'eid':m.get('eid') or old.get('eid'),'sp':sp,'utc':m['utc'],'lg':m.get('lg','NBA'),'home':m['home'],'away':m['away'],'snap':now.strftime('%Y-%m-%dT%H:%MZ'),
-            'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena','asof','stage','flags','veto','pv','conflict','nd')} if m.get('ai') else None),'res':None}
+            'mkts':rows,'ai':({k:m['ai'].get(k) for k in('lean','p3','ml','ou','by','dog','arena','asof','stage','flags','veto','pv','conflict','nd','xp')} if m.get('ai') else None),'res':None}
         # 最早一次 AI 意見（之後重做都唔覆蓋），用嚟比較早分析同瞓前／臨場分析邊個準
         if old.get('ai0'): T['matches'][k0]['ai0']=old['ai0']
         elif m.get('ai'):
@@ -297,6 +297,7 @@ for k,x in T['matches'].items():
             PA[g].append([k,g,r['m'],r['s'],r['line'],r['o'],r['ps'],r.get('pnl'),None,None])
 pkai={g:st(L) for g,L in PA.items()}
 # 每日精選回顧：pk_hist.json（pk_drop.py 記低每場入過今日精選頭 6 名、期望值正數時嘅選項同賠率），按晚（香港時間，06:00 前算前一晚）分組
+XPR={}
 PH=json.load(open('pk_hist.json',encoding='utf-8')) if os.path.exists('pk_hist.json') else {}
 PD={}
 for k,h in PH.items():
@@ -307,6 +308,14 @@ for k,h in PH.items():
     if r:
         y,n,t=votes(x,dict(r,o=h['o'],ps=h['ps']));g='none' if not t else 'yes' if y>n else 'no'
     d=(dt.datetime.fromisoformat(h['utc'].replace('Z','+00:00'))+dt.timedelta(hours=2)).strftime('%Y-%m-%d')
+    X=((x or {}).get('ai') or {}).get('xp') or {}
+    if d>='2026-12-14' and k.startswith('football') and X.get('news') and r:
+        oa=next((q['o'] for q in X.get('odds') or [] if q['m']==h['m'] and q['s']==h['s'] and (q.get('line') or 0)==(h.get('line') or 0)),None)
+        cl=round(oa/r['o']-1,4) if oa and r.get('o') else None  # 正數＝分析嗰陣嘅賠率好過收盤
+        hv=lambda v:any(f.get('ok') for f in (v.get('flags') or [])) and any(q.get('m')==h['m'] and q.get('s')==h['s'] for q in (v.get('veto') or []))
+        for arm,v in (('news',X.get('news') or {}),('data',X.get('data') or {}),('both',(x or {}).get('ai') or {})):
+            if v.get('err'): continue
+            XPR.setdefault(arm,{'veto':[],'pass':[]})['veto' if hv(v) else 'pass'].append([k,arm,h['m'],h['s'],h.get('line'),h['o'],h['ps'],pl,None,cl])
     PD.setdefault(d,[]).append([k,h['m'],h['s'],h.get('line'),h['o'],h['ps'],h['ev'],pl,g,y,t,vetoed(x,h['m'],h['s']) if x else 0,n if r else 0])
 pkday={d:sorted(L,key=lambda z:-z[6]) for d,L in sorted(PD.items())[-30:]}
 # 每週健康報告：近 7 日 vs 全部
@@ -342,6 +351,7 @@ health_wk={'d7':_hw(7),'all':_hw(0)}
 # AI 同意分組：同「每日精選回顧」一樣，只計真正入過今日精選嘅選項（第一次入榜嗰陣嘅賠率同 AI 意見）
 pkai={g:st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for L in pkday.values() for z in L if z[8]==g]) for g in('yes','no','none')}
 pkai['veto']=st([[z[0],'v',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if len(z)>11 and z[11]]);pkai['pass']=st([[z[0],'p',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if not(len(z)>11 and z[11])])  # 新版 AI（搵錯員）由 12/13 開始
+pkai['xp']={arm:{g:st(L) for g,L in G.items()} for arm,G in XPR.items()}  # 上網試驗：只睇新聞／只睇數據／兩樣一齊，各自否決同冇否決
 # 三組分開（12/13 起，只計有 AI 分析嘅場次）：支持＝同意多過反對；冇表態＝兩邊一樣多（通常全部冇講）；多數反對＝反對多過同意
 _g3=lambda z:'sup' if z[9]>z[12] else 'opp' if z[12]>z[9] else 'neu'
 for g in('sup','neu','opp'):

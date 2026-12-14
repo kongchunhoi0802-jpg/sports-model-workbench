@@ -349,9 +349,14 @@ function renderCost(){const el=$('#cost-box');if(!el)return;const C=(DATA&&DATA.
   const today=new Date(Date.now()+8*3600e3).toISOString().slice(0,10),t0=tot(today),w=ks.slice(0,7),wk=w.reduce((a,d)=>a+tot(d),0);
   const rows=w.map(d=>`<tr><td>${d.slice(5)}</td><td class="mono">${cnt(d)}</td><td class="mono">${y(tot(d))}</td></tr>`).join('');
   const bm=Object.entries(D[today]||{}).sort((a,b)=>b[1][1]-a[1][1]).map(([m,v])=>`<tr><td>${esc(m)}</td><td class="mono">${v[0]}</td><td class="mono">${y(v[1])}</td></tr>`).join('');
+  const SP=C.split||{},KN={search:'上網搵資料',ana:'主 AI 分析',arena:'擂台（7 個 AI 分析）',xp_news:'試驗：只睇新聞',xp_data:'試驗：只睇數據',other:'其他（賽後檢討、學習員等）'};
+  const sk=Object.keys(SP).sort().reverse().slice(0,7),sum7={};sk.forEach(d=>Object.entries(SP[d]).forEach(([k,v])=>{sum7[k]=(sum7[k]||[0,0]);sum7[k][0]+=v[0];sum7[k][1]+=v[1];}));
+  const sp7=Object.entries(sum7).sort((a,b)=>b[1][1]-a[1][1]).map(([k,v])=>`<tr><td>${esc(KN[k]||k)}</td><td class="mono">${v[0]}</td><td class="mono">${y(v[1])}</td><td class="mono">${y(v[1]/sk.length)}</td></tr>`).join('');
+  const spT=Object.entries(SP[today]||{}).sort((a,b)=>b[1][1]-a[1][1]).map(([k,v])=>`<tr><td>${esc(KN[k]||k)}</td><td class="mono">${v[0]}</td><td class="mono">${y(v[1])}</td></tr>`).join('');
+  const spH=sp7?`<p class="small"><b>按用途分（近 ${sk.length} 日）</b></p><div class="table-wrap"><table class="mini"><thead><tr><th>用途</th><th>次數</th><th>費用</th><th>每日</th></tr></thead><tbody>${sp7}</tbody></table></div>${spT?`<p class="small"><b>今日按用途分</b></p><div class="table-wrap"><table class="mini"><thead><tr><th>用途</th><th>次數</th><th>費用</th></tr></thead><tbody>${spT}</tbody></table></div>`:''}<p class="small mut">由 12 月 14 日起先有呢個分類。「上網搵資料」同「主 AI 分析」都係用 Gemini Flash，系統按每次呼叫嘅時間對返扣費記錄嚟分。</p>`:'<p class="small mut">按用途分（上網搵資料／AI 分析／擂台）：下一次更新後開始記錄。</p>';
   el.innerHTML=`<summary><h3>AI 費用　今日 ${y(t0)}</h3></summary><p class="small mut">按 tiantoken 扣費記錄計（香港時間），每次更新自動加。近 7 日共 ${y(wk)}，平均每日 ${y(wk/w.length)}。更新時間 ${esc(C.asof||'')}。</p>
   <div class="table-wrap"><table class="mini"><thead><tr><th>日期</th><th>次數</th><th>費用</th></tr></thead><tbody>${rows}</tbody></table></div>
-  ${bm?`<p class="small"><b>今日按 AI 分</b></p><div class="table-wrap"><table class="mini"><thead><tr><th>AI</th><th>次數</th><th>費用</th></tr></thead><tbody>${bm}</tbody></table></div>`:''}`;}
+  ${bm?`<p class="small"><b>今日按 AI 分</b></p><div class="table-wrap"><table class="mini"><thead><tr><th>AI</th><th>次數</th><th>費用</th></tr></thead><tbody>${bm}</tbody></table></div>`:''}${spH}`;}
 async function renderLog(reload=true){try{renderCost();}catch(e){}
   if(reload){await loadBets();if(apiOk){const n=await autoSettle();if(n){await loadBets();window._AUTO_N=(window._AUTO_N||0)+n;}}}
   renderDraft();
@@ -1127,7 +1132,7 @@ function aiVoteOld(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}
 function pkAiSum(){const P=(DATA.track||{}).pkai;if(!P)return '';const f=(l,x)=>x&&x.n?`${l} ${x.n} 注，命中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:`${l} 未有結果`;
-  return `<p class="small mut pk-aisum">AI 否決（12月13日起）：${f('被否決',P.veto)}；${f('冇否決',P.pass)}。被否決要夠 50 注先知準唔準，詳細睇「更多 › 結論總覽」。</p>`+(P.sup?`<p class="small mut pk-aisum">AI 意見分三組（12月13日起，只計有 AI 分析嘅精選）：${f('支持',P.sup)}；${f('冇表態',P.neu)}；${f('多數反對',P.opp)}。每組要夠 50 注先比較得到。</p>`:'');}
+  return `<p class="small mut pk-aisum">AI 否決（12月13日起）：${f('被否決',P.veto)}；${f('冇否決',P.pass)}。被否決要夠 50 注先知準唔準，詳細睇「更多 › 結論總覽」。</p>`+(P.sup?`<p class="small mut pk-aisum">AI 意見分三組（12月13日起，只計有 AI 分析嘅精選）：${f('支持',P.sup)}；${f('冇表態',P.neu)}；${f('多數反對',P.opp)}。每組要夠 50 注先比較得到。</p>`:'')+xpHTML(P.xp);}
 let REVS=null,REVp=null;
 function loadRevs(){if(!REVp)REVp=(async()=>{try{const r=await fetch(DBASE+'reviews.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;REVS=await r.json();}catch(e){try{const r=await fetch('reviews.json');REVS=r.ok?await r.json():[];}catch(e2){REVS=[];}}return REVS;})();return REVp;}
 function revPickStr(v,p){const m={home:v.home,away:v.away,sport:v.sp};return p.m+' '+recLabel(m,p).replace(zh(v.home),v.home).replace(zh(v.away),v.away);}
@@ -1192,6 +1197,15 @@ function shortHTML(L){const S=L.filter(x=>shortOK(x.m,x.main)).sort((a,b)=>b.mai
   const rec=n?`呢套揀法至今（過往精選照計）：${n} 注，中 ${w} 注，${p>=0?'賺':'蝕'} ${Math.abs(p).toFixed(1)} 注本金（回報 ${sgn(p/n)}）。樣本仲細，要 100 注先有說服力。`:'呢套揀法未有結果。';
   return `<div class="pk-verdict go pk-short"><h2>唔知點揀？今日只揀呢 ${S.length||''} 注</h2>${S.length?S.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>勝率 ${Math.round(x.main.ps*100)}%　賠率 ${x.main.o.toFixed(2)}${x.main.fo?`（馬會要 ${x.main.fo.toFixed(2)} 或以上）`:''}</span></div></div>`).join(''):'<p>今日冇一注夠晒條件，唔落都得。</p>'}
   <p class="small">條件：只揀足球；模型勝率 55% 或以上；賠率 2.5 以下（唔買冷門）；AI 冇否決；馬會賠率唔低過公平價。按勝率排，最多 ${SH.n} 注，每注同一個金額。下面其他精選、跌出榜、冷門都可以唔理。所有測試嘅結論集中喺「更多 › 結論總覽」。</p><p class="small mut">${rec}</p></div>`;}
+// 上網試驗（12/14 起）：只睇新聞／只睇數據／兩樣一齊，各自否決嘅精選賽後點
+const XPN={news:'只睇新聞',data:'只睇數據',both:'兩樣一齊'};
+function xpN(X){X=X||{};return Math.min(...['news','data','both'].map(a=>((X[a]||{}).veto||{}).n||0));}
+function xpA(X){X=X||{};const f=v=>v&&v.n?`${v.n} 注，中 ${pctS(v.hit)}，回報 ${sgn(v.roi)}${v.clv!=null?'，賠率變動 '+sgn(v.clv):''}`:'未有';
+  return ['news','data','both'].map(a=>`${XPN[a]}：否決 ${f((X[a]||{}).veto)}；冇否決 ${f((X[a]||{}).pass)}`).join('<br>');}
+function xpR(X){const g=a=>{const v=(X[a]||{}).veto||{},p=(X[a]||{}).pass||{};return (p.roi??0)-(v.roi??0);};const b=['news','data','both'].sort((a,c)=>g(c)-g(a));
+  return g(b[0])>.05?`${XPN[b[0]]}最準（被佢否決嘅注明顯差過冇否決嘅）`:'三組都唔準：否決冇幫到手，可以考慮減少 AI';}
+function xpHTML(X){if(!X||!Object.keys(X).length)return '<p class="small mut pk-aisum">上網試驗（12月14日起）：分三組否決精選，「只睇新聞」、「只睇數據」、「兩樣一齊」。未有完場結果。</p>';
+  return `<p class="small mut pk-aisum"><b>上網試驗（12月14日起）</b><br>${xpA(X)}<br>每組要夠 50 次否決先比較。「賠率變動」正數＝分析嗰陣嘅賠率好過收盤；被否決嘅注如果係負數，即係市場之後都唔睇好，否決有道理。</p>`;}
 // 結論總覽：所有測試集中一頁
 function renderSum(){const el=$('#sum-body');if(!el||!DATA)return;const T=DATA.track||{},P=T.pkai||{},U=T.lineup||{},A=T.aiscore||{},V=T.verdict||{},W=(T.learner||{}).aiw||{};
   const r=(x)=>x&&x.n?`${x.n} 注，中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:'未有';
@@ -1200,6 +1214,7 @@ function renderSum(){const el=$('#sum-body');if(!el||!DATA)return;const T=DATA.t
   const ar=A.rows||[],aoff=ar.filter(x=>x.st==='off'),awarn=ar.filter(x=>x.warn&&x.st!=='off'),an=Math.max(0,...ar.filter(x=>!x.core).map(x=>x.n||0));
   const I=[
    {q:'照「只揀呢幾注」落注，長遠賺唔賺？',a:sn?`${sn} 注，中 ${sw} 注，${sp>=0?'賺':'蝕'} ${Math.abs(sp).toFixed(1)} 注本金`:'未有',n:sn,need:100,done:sn>=100,res:sn>=100?(sp>0?'賺：繼續照呢套揀':'蝕：要改揀法'):'',todo:'照住落，每注同金額',where:'今日精選最頂'},
+   {q:'上網搵資料定 AI 分析，邊樣否決得準啲？',a:xpA(P.xp),n:xpN(P.xp),need:50,done:xpN(P.xp)>=50,res:xpN(P.xp)>=50?xpR(P.xp):'',todo:'未夠 50 次否決之前，三組都照記錄，唔改做法',where:'更多 › 結論總覽'},
    {q:'AI 支持、冇表態、多數反對，邊組回報好啲？',a:`支持 ${r(P.sup)}；冇表態 ${r(P.neu)}；多數反對 ${r(P.opp)}`,n:Math.min((P.sup||{}).n||0,(P.opp||{}).n||0),need:50,done:Math.min((P.sup||{}).n||0,(P.opp||{}).n||0)>=50,res:Math.min((P.sup||{}).n||0,(P.opp||{}).n||0)>=50?(((P.sup||{}).roi??0)>((P.opp||{}).roi??0)+.05?'支持組明顯好過多數反對組：AI 意見有用':'兩組差唔多：AI 意見未見有用'):'',todo:'未夠樣本之前，「冇人否決」唔等於 AI 支持，唔好因此加注',where:'精選回顧「AI 意見分三組」'},
    {q:'AI 否決（叫你唔好買）準唔準？',a:`被否決 ${r(P.veto)}；冇否決 ${r(P.pass)}`,n:(P.veto||{}).n||0,need:50,done:((P.veto||{}).n||0)>=50,res:((P.veto||{}).n||0)>=50?(((P.veto||{}).roi??0)<((P.pass||{}).roi??0)-.05?'準：AI 否決嘅注真係差啲，聽佢':'唔準：唔使理 AI 否決'):'',todo:'AI 否決咗就唔好買（系統已經自動剔走）',where:'精選卡「AI 檢查」'},
    {q:'邊個 AI 有用？',a:aoff.length?`已停用：${aoff.map(x=>x.name).join('、')}`:awarn.length?`表現差（觀察中）：${awarn.map(x=>x.name).join('、')}`:'全部使用中',n:an,need:(A.rule||{}).N_MIN||40,done:aoff.length>0,res:aoff.length?`已自動停用 ${aoff.length} 個`:'',todo:'唔使做嘢，系統自動停用差嘅 AI',where:'更多 › AI 分析 › AI 成績表'},
