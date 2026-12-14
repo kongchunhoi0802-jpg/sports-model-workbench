@@ -22723,5 +22723,281 @@
   "v": 2,
   "ai": null,
   "ait": 3
+ },
+ "football|2026-12-13T14:00:00Z|Brighton|Everton": {
+  "sp": "football",
+  "utc": "2026-12-13T14:00:00Z",
+  "lg": "英超",
+  "home": "Brighton",
+  "away": "Everton",
+  "res": [
+   2,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.714,
+    "ps": 0.5565,
+    "pnl": 0.714,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.85,
+    "ps": 0.2493,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 3。打和本身就難估。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 4.8,
+    "ps": 0.1941,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 6，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 19% 會中，即係本身都有 81% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.741,
+    "ps": 0.5867,
+    "pnl": 0.741,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 9 次，入咗 3 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.1,
+    "ps": 0.4133,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 9 次，入咗 3 球，屬於正常波動。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.667,
+    "ps": 0.541,
+    "pnl": 0.667,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 3，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 2.05,
+    "ps": 0.459,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 3 比 6，對手表現好啲，模型高估咗呢邊。模型估呢注有 46% 會中，即係本身都有 54% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "18",
+    "shotsOnTarget": "6",
+    "wonCorners": "1",
+    "possessionPct": "45.7",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "13",
+    "shotsOnTarget": "3",
+    "wonCorners": "6",
+    "possessionPct": "54.3",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "21'",
+    "Goal",
+    "Goal! Brighton and Hove Albion 1, Everton 0. Pascal Groß (Brighton and Hove Albion) with an attempt from very "
+   ],
+   [
+    "61'",
+    "Goal",
+    "Goal! Brighton and Hove Albion 2, Everton 0. Charalampos Kostoulas (Brighton and Hove Albion) right footed sho"
+   ],
+   [
+    "72'",
+    "Goal",
+    "Goal! Brighton and Hove Albion 2, Everton 1. Tyler Dibling (Everton) left footed shot from the right side of t"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
+ },
+ "football|2026-12-13T14:00:00Z|Inter|Torino": {
+  "sp": "football",
+  "utc": "2026-12-13T14:00:00Z",
+  "lg": "意甲",
+  "home": "Inter",
+  "away": "Torino",
+  "res": [
+   3,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.25,
+    "ps": 0.799,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 7 比 5，雙方表現接近，細節決定勝負。另外有紅牌（84'），打亂咗比賽。模型估呢注有 80% 會中，即係本身都有 20% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 5.75,
+    "ps": 0.1282,
+    "pnl": 4.75,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 5 比 7，對手其實唔差。另外有紅牌（84'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 9.5,
+    "ps": 0.0728,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 7，雙方表現接近，細節決定勝負。另外有紅牌（84'），打亂咗比賽。模型估呢注有 7% 會中，即係本身都有 93% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.4,
+    "ps": 0.682,
+    "pnl": 0.4,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 12 次，入咗 6 球，同模型估計一致。另外有紅牌（84'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 3.0,
+    "ps": 0.318,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 12 次，比賽好開放，模型低估咗入球。另外有紅牌（84'），打亂咗比賽。模型估呢注有 32% 會中，即係本身都有 68% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 1.714,
+    "ps": 0.5236,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 5，雙方表現接近，細節決定勝負。另外有紅牌（84'），打亂咗比賽。模型估呢注有 52% 會中，即係本身都有 48% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 2.0,
+    "ps": 0.4764,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 5 比 7，對手其實唔差。另外有紅牌（84'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "24",
+    "shotsOnTarget": "7",
+    "wonCorners": "9",
+    "possessionPct": "66.8",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "5",
+    "wonCorners": "6",
+    "possessionPct": "33.2",
+    "saves": "4",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "8'",
+    "Goal",
+    "Goal! Inter Milan 0, Torino 1. Ché Adams (Torino) right footed shot from outside the box to the bottom left co"
+   ],
+   [
+    "14'",
+    "Goal - Header",
+    "Goal! Inter Milan 1, Torino 1. Nicolò Barella (Inter Milan) header from the centre of the box to the bottom le"
+   ],
+   [
+    "29'",
+    "Goal",
+    "Goal! Inter Milan 1, Torino 2. Rolando Mandragora (Torino) left footed shot from outside the box to the centre"
+   ],
+   [
+    "50'",
+    "Goal",
+    "Goal! Inter Milan 2, Torino 2. Lautaro Martínez (Inter Milan) right footed shot from the centre of the box to "
+   ],
+   [
+    "60'",
+    "Goal - Header",
+    "Goal! Inter Milan 2, Torino 3. Giovanni Simeone (Torino) header from the centre of the box to the bottom right"
+   ],
+   [
+    "84'",
+    "Red Card",
+    "Second yellow card to Pietro Comuzzo (Torino) for a bad foul."
+   ],
+   [
+    "89'",
+    "Goal - Header",
+    "Goal! Inter Milan 3, Torino 3. Lautaro Martínez (Inter Milan) header from the right side of the six yard box t"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
  }
 }
