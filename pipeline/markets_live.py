@@ -182,6 +182,15 @@ def entry(mkt,side,line,o,pm,models,pp=0.,primary='Blend'):
 def devig(*o):
     if any(x is None for x in o): return [None]*len(o)
     s=sum(1/x for x in o);return [(1/x)/s for x in o]
+def ah_bad(h,ho,ao,p3,f=None):
+    # 盤口自相矛盾就唔用：兩邊賠率反推概率加埋 <100%（冇莊家會咁開）；或者 ±0.5 讓球同勝負盤對唔上
+    why=None
+    if 1/ho+1/ao<1.0: why=f'兩邊賠率反推合共 {100/ho+100/ao:.0f}%'
+    elif p3 and p3[0] is not None and abs(abs(h)-0.5)<1e-9:
+        pa=1/ho/(1/ho+1/ao);pr=p3[0] if h<0 else p3[0]+p3[1]
+        if abs(pa-pr)>0.12: why=f'讓球反推主隊 {pa:.0%}，勝負盤推 {pr:.0%}'
+    if why: print('盤口矛盾，剔走讓球',(f or {}).get('home'),(f or {}).get('away'),h,ho,ao,why)
+    return bool(why)
 # ---------- football fixtures ----------
 codeOf={v:k for k,v in LGN.items()};recF=[]
 for f in fxo:
@@ -225,7 +234,7 @@ for f in fxo:
     mkts.append(entry('大小','大',L,oo,mo,md,pp0,primary=PRIM['ou']));mkts.append(entry('大小','小',L,uo,None if mo is None else 1-mo,{k:1-v-pp0 for k,v in md.items()},pp0,primary=PRIM['ou']))
     if OUS:
         for x in mkts[-2:]: x['sb']=OUS
-    if o and o.get('hl') is not None and o.get('ho') and o.get('ao'):
+    if o and o.get('hl') is not None and o.get('ho') and o.get('ao') and not ah_bad(o['hl'],o['ho'],o['ao'],pmk,f):
         h=o['hl'];awh,app,alh=ah_probs(pdf,[h]);cP=float(awh[0]/max(awh[0]+alh[0],1e-9));mH=pov(o['ho'],o['ao'])
         cB=float(fin_ah.predict_proba(np.array([[lg_(mH),lg_(cP)]]))[0,1]);ppu=float(app[0])
         mh={'Poisson':float(awh[0]),'Blend':cB*(1-ppu)};ma={'Poisson':float(alh[0]),'Blend':(1-cB)*(1-ppu)}
@@ -272,7 +281,7 @@ for f in nfx:
     if au is not None: pr['Auto']=float(au)
     mkts.append(entry('勝負','主勝',None,o and o['h'],pmk,pr,primary=NPRIM));mkts.append(entry('勝負','客勝',None,o and o['a'],None if pmk is None else 1-pmk,{k:1-v for k,v in pr.items()},primary=NPRIM))
     mus={'Ridge':mR,'XGBoost':float(fB.predict(g)[0]),'Avg':mM};sdd=sd_fm
-    if o and o['hl'] is not None:
+    if o and o['hl'] is not None and not(o['ho'] and o['ao'] and ah_bad(o['hl'],o['ho'],o['ao'],None,f)):
         hl=o['hl'];ms={k:float(cover(np.array([v]),sd_fm,-hl)[0][0]) for k,v in mus.items()};pp0=float(cover(np.array([mM]),sd_fm,-hl)[1][0])
         mB=float(lmF.predict(np.array([[-hl,mM]]))[0]);ms['Blend']=float(cover(np.array([mB]),sdBMf,-hl)[0][0])
         msa={k:1-v-pp0 for k,v in ms.items()}

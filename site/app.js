@@ -5,6 +5,14 @@ const MN={'Features-LR':'特徵邏輯迴歸','Elo-LR':'Elo','XGBoost':'XGBoost',
 const MODELS={football:['Features-LR','Elo-LR','XGBoost','Poisson','Avg'],nba:['Features-LR','Elo-LR','XGBoost','Elo (raw)','Avg']};
 const WD=['日','一','二','三','四','五','六'];
 let DATA=null;
+// 盤口自相矛盾（兩邊賠率反推合共 <100%，或 ±0.5 讓球同勝負盤差 12% 以上）就唔俾入選：清走 ev 同賠率，標記 bad
+function mktSanity(){const M=(DATA&&DATA.markets)||{};[...(M.football||[]),...(M.nba||[])].forEach(r=>{const X=r.mkts||[],g=(m,s)=>X.find(x=>x.m===m&&x.s===s);
+  const kill=(L,why)=>L.forEach(x=>{if(!x)return;x.bad=why;x.ev=null;x.o0=x.o;x.o=null;});
+  [['讓球','主','客'],['大小','大','小']].forEach(([m,a,b])=>{const A=g(m,a),B=g(m,b);if(!A||!B||!A.o||!B.o)return;
+    if(1/A.o+1/B.o<1){kill([A,B],'盤口矛盾：兩邊賠率反推合共 '+Math.round(100/A.o+100/B.o)+'%');return;}
+    if(m==='讓球'&&r.sport!=='nba'&&A.line!=null&&Math.abs(Math.abs(A.line)-.5)<1e-9){const H=g('勝負','主勝'),D=g('勝負','和'),C=g('勝負','客勝');
+      if(H&&D&&C&&H.o&&D.o&&C.o){const t=1/H.o+1/D.o+1/C.o,pr=A.line<0?(1/H.o)/t:(1/H.o+1/D.o)/t,pa=(1/A.o)/(1/A.o+1/B.o);if(Math.abs(pa-pr)>.12)kill([A,B],'盤口矛盾：讓球同勝負盤對唔上');}}});
+  const W=['主勝','和','客勝'].map(s=>g('勝負',s));if(W.every(x=>x&&x.o)&&W.reduce((a,x)=>a+1/x.o,0)<1)kill(W,'盤口矛盾：三邊賠率反推合共 <100%');});}
 const S={sport:'football',model:'Features-LR',lg:'全部',sort:'time',tab:'fixtures'};
 const charts={};
 const zh=n=>(window.ZH&&ZH[n])||n;
@@ -1214,7 +1222,7 @@ function shortHTML(L){const S=L.filter(x=>shortOK(x.m,x.main)).sort((a,b)=>b.mai
   const R=Object.values((DATA.track||{}).pkday||{}).flat().filter(z=>z[0].startsWith('football')&&z[7]!=null&&z[5]>=SH.ps&&z[4]<=SH.omax&&!(z.length>11&&z[11]));
   const n=R.length,w=R.filter(z=>z[7]>0).length,p=R.reduce((a,z)=>a+z[7],0);
   const rec=n?`呢套揀法至今（過往精選照計）：${n} 注，中 ${w} 注，${p>=0?'賺':'蝕'} ${Math.abs(p).toFixed(1)} 注本金（回報 ${sgn(p/n)}）。樣本仲細，要 100 注先有說服力。`:'呢套揀法未有結果。';
-  return `<div class="pk-verdict go pk-short"><h2>唔知點揀？今日只揀呢 ${S.length||''} 注</h2>${S.length?S.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>勝率 ${Math.round(x.main.ps*100)}%　賠率 ${x.main.o.toFixed(2)}${x.main.fo?`（馬會要 ${x.main.fo.toFixed(2)} 或以上）`:''}</span></div></div>`).join(''):'<p>今日冇一注夠晒條件，唔落都得。</p>'}
+  return `<div class="pk-verdict go pk-short"><h2>${S.length?`唔知點揀？今日只揀呢 ${S.length} 注`:'唔知點揀？今日只揀：冇'}</h2>${S.length?S.map(x=>`<div class="pv-row"><div><b>${esc(zh(x.m.home))} vs ${esc(zh(x.m.away))}</b><span>${pkTime(x.m)}　${esc(x.m.lg)}</span></div><div class="pv-bet"><b>${esc(x.main.m)}：${esc(pkLab(x.m,x.main))}</b><span>勝率 ${Math.round(x.main.ps*100)}%　賠率 ${x.main.o.toFixed(2)}${x.main.fo?`（馬會要 ${x.main.fo.toFixed(2)} 或以上）`:''}</span></div></div>`).join(''):'<p>今日冇一注夠晒條件，唔落都得。</p>'}
   <p class="small">條件：只揀足球；模型勝率 55% 或以上；賠率 2.5 以下（唔買冷門）；AI 冇否決；馬會賠率唔低過公平價。按勝率排，最多 ${SH.n} 注，每注同一個金額。下面其他精選、跌出榜、冷門都可以唔理。所有測試嘅結論集中喺「更多 › 結論總覽」。</p><p class="small mut">${rec}</p></div>`;}
 // 上網試驗（12/14 起）：只睇新聞／只睇數據／兩樣一齊，各自否決嘅精選賽後點
 const XPN={news:'只睇新聞',data:'只睇數據',both:'兩樣一齊'};
@@ -1313,7 +1321,7 @@ async function init(){
   let live=false;
   try{const r=await fetch(LIVE+'?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json();live=true;}
   catch(e){try{const r=await fetch('data.json');DATA=await r.json();}catch(e2){$('main').innerHTML='<div class="empty">數據載入失敗。</div>';return;}}
-  window.APPDATA=DATA;
+  mktSanity();window.APPDATA=DATA;
   {const OLD=new Set(['Qwen','Qwen Max','Claude','DeepSeek','GLM']);if(DATA.track&&DATA.track.arena)DATA.track.arena=DATA.track.arena.filter(a=>!OLD.has(a.name));
    for(const sp of ['football','nba'])for(const m of ((DATA.markets||{})[sp]||[]))if(m.ai&&m.ai.arena)for(const n of Object.keys(m.ai.arena))if(OLD.has(n))delete m.ai.arena[n];}
   const stamp=()=>{const e=$('#stamp');if(!e)return;if(!DATA.generated_at){e.textContent='數據快照 '+DATA.generated;return;}const t=hk(DATA.generated_at),mi=Math.max(0,Math.round((Date.now()-t)/60000));
