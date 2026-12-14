@@ -46,16 +46,6 @@
   "ps": 0.5874,
   "t": "2026-12-14T17:23Z"
  },
- "football|2026-12-14T17:00:00Z|Gaziantep|Besiktas": {
-  "m": "讓球",
-  "s": "客",
-  "line": 0.5,
-  "o": 2.25,
-  "ev": 0.5524,
-  "ps": 0.69,
-  "t": "2026-12-14T12:56Z",
-  "out": "2026-12-14T14:51Z"
- },
  "nba|2026-12-15T01:00:00Z|Memphis Grizzlies|Golden State Warriors": {
   "m": "勝負",
   "s": "客勝",
