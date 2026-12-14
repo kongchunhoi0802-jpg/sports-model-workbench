@@ -24171,5 +24171,142 @@
   ],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-14T20:15:00Z|Benfica|Sp Braga": {
+  "sp": "football",
+  "utc": "2026-12-14T20:15:00Z",
+  "lg": "葡超",
+  "home": "Benfica",
+  "away": "Sp Braga",
+  "res": [
+   3,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.351,
+    "ps": 0.6593,
+    "pnl": 0.351,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 10 比 5，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 5.25,
+    "ps": 0.2047,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 10 比 5。打和本身就難估。模型估呢注有 20% 會中，即係本身都有 80% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 8.0,
+    "ps": 0.136,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 10，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 14% 會中，即係本身都有 86% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.57,
+    "ps": 0.6074,
+    "pnl": 0.57,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 15 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.35,
+    "ps": 0.3926,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 15 次，比賽好開放，模型低估咗入球。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 1.952,
+    "ps": 0.4615,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 10 比 5，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 46% 會中，即係本身都有 54% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.769,
+    "ps": 0.5385,
+    "pnl": 0.769,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 5 比 10，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "27",
+    "shotsOnTarget": "10",
+    "wonCorners": "8",
+    "possessionPct": "61.3",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "5",
+    "wonCorners": "4",
+    "possessionPct": "38.7",
+    "saves": "7",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "23'",
+    "Goal",
+    "Goal! Benfica 1, Sporting Braga 0. Andreas Schjelderup (Benfica) right footed shot from the right side of the "
+   ],
+   [
+    "51'",
+    "Goal",
+    "Goal! Benfica 1, Sporting Braga 1. Pau Víctor (Sporting Braga) right footed shot from the centre of the box to"
+   ],
+   [
+    "58'",
+    "Goal",
+    "Goal! Benfica 2, Sporting Braga 1. Claudio Echeverri (Benfica) right footed shot from the centre of the box to"
+   ],
+   [
+    "62'",
+    "Goal",
+    "Goal! Benfica 2, Sporting Braga 2. Ricardo Horta (Sporting Braga) right footed shot from outside the box to th"
+   ],
+   [
+    "90'+5'",
+    "Goal",
+    "Goal! Benfica 3, Sporting Braga 2. João Palhinha (Benfica) right footed shot from very close range to the bott"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
