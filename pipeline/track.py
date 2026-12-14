@@ -307,7 +307,7 @@ for k,h in PH.items():
     if r:
         y,n,t=votes(x,dict(r,o=h['o'],ps=h['ps']));g='none' if not t else 'yes' if y>n else 'no'
     d=(dt.datetime.fromisoformat(h['utc'].replace('Z','+00:00'))+dt.timedelta(hours=2)).strftime('%Y-%m-%d')
-    PD.setdefault(d,[]).append([k,h['m'],h['s'],h.get('line'),h['o'],h['ps'],h['ev'],pl,g,y,t,vetoed(x,h['m'],h['s']) if x else 0])
+    PD.setdefault(d,[]).append([k,h['m'],h['s'],h.get('line'),h['o'],h['ps'],h['ev'],pl,g,y,t,vetoed(x,h['m'],h['s']) if x else 0,n if r else 0])
 pkday={d:sorted(L,key=lambda z:-z[6]) for d,L in sorted(PD.items())[-30:]}
 # 每週健康報告：近 7 日 vs 全部
 def _hw(days):
@@ -342,6 +342,10 @@ health_wk={'d7':_hw(7),'all':_hw(0)}
 # AI 同意分組：同「每日精選回顧」一樣，只計真正入過今日精選嘅選項（第一次入榜嗰陣嘅賠率同 AI 意見）
 pkai={g:st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for L in pkday.values() for z in L if z[8]==g]) for g in('yes','no','none')}
 pkai['veto']=st([[z[0],'v',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if len(z)>11 and z[11]]);pkai['pass']=st([[z[0],'p',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if not(len(z)>11 and z[11])])  # 新版 AI（搵錯員）由 12/13 開始
+# 三組分開（12/13 起，只計有 AI 分析嘅場次）：支持＝同意多過反對；冇表態＝兩邊一樣多（通常全部冇講）；多數反對＝反對多過同意
+_g3=lambda z:'sup' if z[9]>z[12] else 'opp' if z[12]>z[9] else 'neu'
+for g in('sup','neu','opp'):
+    pkai[g]=st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if len(z)>12 and z[10] and _g3(z)==g])
 import aiscore
 try: aiscore_out=aiscore.run(T,pkday,OLD,now)
 except Exception as e: print('aiscore fail',repr(e)[:200]);aiscore_out=None

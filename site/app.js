@@ -1127,7 +1127,7 @@ function aiVoteOld(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}
 function pkAiSum(){const P=(DATA.track||{}).pkai;if(!P)return '';const f=(l,x)=>x&&x.n?`${l} ${x.n} 注，命中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:`${l} 未有結果`;
-  return `<p class="small mut pk-aisum">AI 否決（12月13日起）：${f('被否決',P.veto)}；${f('冇否決',P.pass)}。被否決要夠 30 注先知準唔準，詳細睇「更多 › 結論總覽」。</p>`;}
+  return `<p class="small mut pk-aisum">AI 否決（12月13日起）：${f('被否決',P.veto)}；${f('冇否決',P.pass)}。被否決要夠 50 注先知準唔準，詳細睇「更多 › 結論總覽」。</p>`+(P.sup?`<p class="small mut pk-aisum">AI 意見分三組（12月13日起，只計有 AI 分析嘅精選）：${f('支持',P.sup)}；${f('冇表態',P.neu)}；${f('多數反對',P.opp)}。每組要夠 50 注先比較得到。</p>`:'');}
 let REVS=null,REVp=null;
 function loadRevs(){if(!REVp)REVp=(async()=>{try{const r=await fetch(DBASE+'reviews.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;REVS=await r.json();}catch(e){try{const r=await fetch('reviews.json');REVS=r.ok?await r.json():[];}catch(e2){REVS=[];}}return REVS;})();return REVp;}
 function revPickStr(v,p){const m={home:v.home,away:v.away,sport:v.sp};return p.m+' '+recLabel(m,p).replace(zh(v.home),v.home).replace(zh(v.away),v.away);}
@@ -1200,6 +1200,7 @@ function renderSum(){const el=$('#sum-body');if(!el||!DATA)return;const T=DATA.t
   const ar=A.rows||[],aoff=ar.filter(x=>x.st==='off'),awarn=ar.filter(x=>x.warn&&x.st!=='off'),an=Math.max(0,...ar.filter(x=>!x.core).map(x=>x.n||0));
   const I=[
    {q:'照「只揀呢幾注」落注，長遠賺唔賺？',a:sn?`${sn} 注，中 ${sw} 注，${sp>=0?'賺':'蝕'} ${Math.abs(sp).toFixed(1)} 注本金`:'未有',n:sn,need:100,done:sn>=100,res:sn>=100?(sp>0?'賺：繼續照呢套揀':'蝕：要改揀法'):'',todo:'照住落，每注同金額',where:'今日精選最頂'},
+   {q:'AI 支持、冇表態、多數反對，邊組回報好啲？',a:`支持 ${r(P.sup)}；冇表態 ${r(P.neu)}；多數反對 ${r(P.opp)}`,n:Math.min((P.sup||{}).n||0,(P.opp||{}).n||0),need:50,done:Math.min((P.sup||{}).n||0,(P.opp||{}).n||0)>=50,res:Math.min((P.sup||{}).n||0,(P.opp||{}).n||0)>=50?(((P.sup||{}).roi??0)>((P.opp||{}).roi??0)+.05?'支持組明顯好過多數反對組：AI 意見有用':'兩組差唔多：AI 意見未見有用'):'',todo:'未夠樣本之前，「冇人否決」唔等於 AI 支持，唔好因此加注',where:'精選回顧「AI 意見分三組」'},
    {q:'AI 否決（叫你唔好買）準唔準？',a:`被否決 ${r(P.veto)}；冇否決 ${r(P.pass)}`,n:(P.veto||{}).n||0,need:50,done:((P.veto||{}).n||0)>=50,res:((P.veto||{}).n||0)>=50?(((P.veto||{}).roi??0)<((P.pass||{}).roi??0)-.05?'準：AI 否決嘅注真係差啲，聽佢':'唔準：唔使理 AI 否決'):'',todo:'AI 否決咗就唔好買（系統已經自動剔走）',where:'精選卡「AI 檢查」'},
    {q:'邊個 AI 有用？',a:aoff.length?`已停用：${aoff.map(x=>x.name).join('、')}`:awarn.length?`表現差（觀察中）：${awarn.map(x=>x.name).join('、')}`:'全部使用中',n:an,need:(A.rule||{}).N_MIN||40,done:aoff.length>0,res:aoff.length?`已自動停用 ${aoff.length} 個`:'',todo:'唔使做嘢，系統自動停用差嘅 AI',where:'更多 › AI 分析 › AI 成績表'},
    {q:'主力冇上嘅資料值唔值得俾錢買？',a:`缺主力 ${r(U.mine)}；冇乜缺 ${r(U.ok)}`,n:(U.mine||{}).n||0,need:30,done:U.decision&&U.decision!=='wait',res:U.decision==='useful'?'值得：考慮俾 US$19／月':U.decision==='not_useful'?'唔值得：唔使俾錢':'',todo:'唔使做嘢，等結論',where:'今日精選最底「首發測試」'},
