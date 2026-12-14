@@ -1056,14 +1056,14 @@ const aiHasLean=m=>{const c=aiCons(m);return c&&c.t>1?c.n>=Math.ceil(c.t/2):(m.a
 function aiAgree(m,v){const a=m.ai;if(!a||!v.x||v.k!=='go')return false;const r=v.x.main;const sd=x=>x.includes('主')?'h':x.includes('客')?'a':x;const hv=x=>x==='勝負'||x==='讓球';return (a.lean||[]).some(l=>(l.m===r.m&&l.s===r.s)||(hv(l.m)&&hv(r.m)&&sd(l.s)===sd(r.s)&&sd(l.s).length===1));}
 function aiLeanTxt(m){const a=m.ai;if(!a||!(a.lean||[]).length)return '冇明確傾向';
   return a.lean.map(l=>{const r=aiRow(m,l);return `${l.m} ${recLabel(m,r||{m:l.m,s:l.s,line:a.ou&&a.ou.line})}（信心${l.conf}）`;}).join('、');}
-function aiScoreHTML(){const A=(DATA.track||{}).aiscore;if(!A||!A.rows)return '';const U=A.rule||{},stN={on:'使用中',off:'已停用',trial:'試用中'};
+function aiScoreHTML(){const A=(DATA.track||{}).aiscore;if(!A||!A.rows)return '';const U=A.rule||{},stN={on:'使用中',off:'已停用',trial:'試用中',cut:'已停用（慳錢）'};
   const rows=[...A.rows].sort((a,b)=>(a.core?-1:b.core?1:0)||((a.g??9)-(b.g??9))).map(r=>{const g=r.g==null?'未夠場':`${r.g<0?'好過':'差過'}市場 ${Math.abs(r.g).toFixed(3)}（${r.n} 場）`;
     const v=r.vn?`否決 ${r.vn} 注，其中 ${r.vw} 注其實贏；照買會 ${r.vp>=0?'+':''}${r.vp.toFixed(1)} 注（${r.vp<0?'否決幫到手':'否決冇幫到'}）`:`睇過 ${r.pn} 注精選，未否決過`;
     const tag=r.core?'主 AI，唔會停':(r.warn?(r.st==='off'?'':'⚠ 而家計會被停用'):'');
     return `<div class="as-row"><div class="as-top"><b>${esc(r.name)}</b><span class="as-st as-${r.st}">${stN[r.st]||r.st}</span>${tag?`<span class="small ${r.warn?'neg':'mut'}">${tag.replace('⚠ ','')}</span>`:''}</div><div class="small mut">勝負判斷：${g}<br>${v}${r.st==='off'&&r.off?`<br>${r.off.slice(5).replace('-','月')}日停用，${U.OFF_DAYS} 日後自動試用返`:''}${r.st==='trial'?`<br>${r.since.slice(5).replace('-','月')}日開始試用，重新計分`:''}</div>${(r.cal||[]).length?`<details class="small"><summary>校準表（佢講幾多 %，實際發生幾多 %）</summary><table class="mini"><tr><th>佢講</th><th>次數</th><th>平均講</th><th>實際</th></tr>${r.cal.map(c=>`<tr><td>${c.bin}</td><td>${c.n}</td><td>${Math.round(c.say*100)}%</td><td class="${c.n>=20?(Math.abs(c.act-c.say)>.1?'neg':'pos'):'mut'}">${Math.round(c.act*100)}%</td></tr>`).join('')}</table><span class="mut">實際同講嘅差唔多＝校準得好；實際明顯低過講嘅＝過度自信。每格要 20 次或以上先有參考價值。</span></details>`:''}</div>`;}).join('');
   const lg=(A.log||[]).length?A.log.slice(0,10).map(l=>`<li>${l.d.slice(5).replace('-','月')}日　<b>${esc(l.ai)}</b>：${stN[l.from]||l.from} → ${stN[l.to]||l.to}。${esc(l.why||'')}</li>`).join(''):'<li>暫時冇 AI 被停用或者恢復。</li>';
   const gr=(U.RESET?`<p class="small">新版分析由 ${U.RESET.slice(5).replace('-','月')}日開始，所有 AI 由嗰日起重新計分，之前嘅成績唔計。</p>`:'')+(U.GRACE&&A.day<U.GRACE?`<p class="small">而家係觀察期，${U.GRACE.slice(5).replace('-','月')}日之前唔會自動停用任何 AI，只會標「而家計會被停用」。</p>`:'');
-  return `<details class="card as-card"><summary><b>AI 成績表</b>　<span class="small mut">每次更新（約 15 分鐘）重新計；${A.rows.filter(r=>r.st==='off').length?A.rows.filter(r=>r.st==='off').map(r=>r.name).join('、')+' 已停用':'全部使用中'}</span></summary>
+  return `<details class="card as-card"><summary><b>AI 成績表</b>　<span class="small mut">每次更新（約 15 分鐘）重新計；${A.rows.filter(r=>r.st==='off'||r.st==='cut').length?A.rows.filter(r=>r.st==='off'||r.st==='cut').map(r=>r.name).join('、')+' 已停用':'全部使用中'}</span></summary>
   <p class="small mut">勝負判斷：用 log loss 同市場（莊家賠率）比，「好過市場」先算有用。否決：AI 叫你唔好買嘅精選，賽後睇返照買會點。每個 AI 會見到自己嘅成績，用嚟校準。</p>${gr}
   <p class="small mut">自動停用規則：勝負判斷 ${U.N_MIN} 場或以上而平均差過市場 ${U.BAD_LL}，而且否決冇幫到手；或者否決 ${U.V_MIN} 次或以上，而嗰啲注照買反而淨賺 3 注本金或以上（例如否決 10 注、其中大約 7 注其實贏；否決得越多，要求越寬，例如 30 注要淨賺 5.5 注先停）。停用 ${U.OFF_DAYS} 日後自動試用返，試用 ${U.N_MIN} 場合格就恢復。停用嘅 AI 唔會再收費。</p>
   ${rows}${(A.err||[]).length?`<p class="small"><b>否決錯嘅原因（學習員分類）</b></p><ul class="small as-log">${A.err.map(e=>`<li>${esc(e.cat)}：${e.n} 次，走漏 ${e.loss.toFixed(1)} 注本金${e.ex.length?'<br><span class="mut">例如：'+e.ex.map(esc).join('；')+'</span>':''}</li>`).join('')}</ul><p class="small mut">錯得最多、損失最大嗰類會先修。</p>`:'<p class="small mut">否決錯嘅原因：未有（AI 否決錯咗先會有，學習員每日分類一次）。</p>'}
@@ -1132,7 +1132,7 @@ function aiVoteOld(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}
 function pkAiSum(){const P=(DATA.track||{}).pkai;if(!P)return '';const f=(l,x)=>x&&x.n?`${l} ${x.n} 注，命中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:`${l} 未有結果`;
-  return `<p class="small mut pk-aisum">AI 否決（12月13日起）：${f('被否決',P.veto)}；${f('冇否決',P.pass)}。被否決要夠 50 注先知準唔準，詳細睇「更多 › 結論總覽」。</p>`+(P.sup?`<p class="small mut pk-aisum">AI 意見分三組（12月13日起，只計有 AI 分析嘅精選）：${f('支持',P.sup)}；${f('冇表態',P.neu)}；${f('多數反對',P.opp)}。每組要夠 50 注先比較得到。</p>`:'')+xpHTML(P.xp);}
+  return `<p class="small mut pk-aisum">AI 否決（12月13日起）：${f('被否決',P.veto)}；${f('冇否決',P.pass)}。被否決要夠 50 注先知準唔準，詳細睇「更多 › 結論總覽」。</p>`+(P.sup?`<p class="small mut pk-aisum">AI 意見分三組（改版 12月15日起：主 AI＋GPT Astra＋GPT，同舊 7 票分開計）：${f('支持',P.sup)}；${f('冇表態',P.neu)}；${f('多數反對',P.opp)}。每組要夠 50 注先比較得到。</p>`:'')+xpHTML(P.xp,P.xp_ll);}
 let REVS=null,REVp=null;
 function loadRevs(){if(!REVp)REVp=(async()=>{try{const r=await fetch(DBASE+'reviews.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;REVS=await r.json();}catch(e){try{const r=await fetch('reviews.json');REVS=r.ok?await r.json():[];}catch(e2){REVS=[];}}return REVS;})();return REVp;}
 function revPickStr(v,p){const m={home:v.home,away:v.away,sport:v.sp};return p.m+' '+recLabel(m,p).replace(zh(v.home),v.home).replace(zh(v.away),v.away);}
@@ -1204,17 +1204,18 @@ function xpA(X){X=X||{};const f=v=>v&&v.n?`${v.n} 注，中 ${pctS(v.hit)}，回
   return ['news','data','both'].map(a=>`${XPN[a]}：否決 ${f((X[a]||{}).veto)}；冇否決 ${f((X[a]||{}).pass)}`).join('<br>');}
 function xpR(X){const g=a=>{const v=(X[a]||{}).veto||{},p=(X[a]||{}).pass||{};return (p.roi??0)-(v.roi??0);};const b=['news','data','both'].sort((a,c)=>g(c)-g(a));
   return g(b[0])>.05?`${XPN[b[0]]}最準（被佢否決嘅注明顯差過冇否決嘅）`:'三組都唔準：否決冇幫到手，可以考慮減少 AI';}
-function xpHTML(X){if(!X||!Object.keys(X).length)return '<p class="small mut pk-aisum">上網試驗（12月14日起）：分三組否決精選，「只睇新聞」、「只睇數據」、「兩樣一齊」。未有完場結果。</p>';
-  return `<p class="small mut pk-aisum"><b>上網試驗（12月14日起）</b><br>${xpA(X)}<br>每組要夠 50 次否決先比較。「賠率變動」正數＝分析嗰陣嘅賠率好過收盤；被否決嘅注如果係負數，即係市場之後都唔睇好，否決有道理。</p>`;}
+function xpHTML(X,L){if(!X||!Object.keys(X).length)return '<p class="small mut pk-aisum">上網試驗（12月14日起）：分三組否決精選，「只睇新聞」、「只睇數據」、「兩樣一齊」。未有完場結果。</p>';
+  return `<p class="small mut pk-aisum"><b>上網試驗（12月14日起）</b><br>${xpA(X)}${xpLL(L)}<br>12月27日檢討一次：否決有幾多次就報幾多次，唔夠數就照講未夠。被否決嘅注回報要低過冇否決最少 10 個百分點，兼睇賠率變動同注數，先算新聞有用；log loss 每組夠 100 場先比較。「賠率變動」正數＝分析嗰陣嘅賠率好過收盤；被否決嘅注如果係負數，即係市場之後都唔睇好，否決有道理。</p>`;}
+function xpLL(L){if(!L||!L.both||!L.both.n)return '<br>勝負準確度（log loss，越低越準）：未有完場結果。';return `<br>勝負準確度（log loss，越低越準，${L.both.n} 場）：只睇數據 ${L.data.ll?.toFixed(3)}；兩樣一齊 ${L.both.ll?.toFixed(3)}；市場 ${L.mkt.ll?.toFixed(3)}${L.both.n<100?'（未夠 100 場）':''}`;}
 // 結論總覽：所有測試集中一頁
 function renderSum(){const el=$('#sum-body');if(!el||!DATA)return;const T=DATA.track||{},P=T.pkai||{},U=T.lineup||{},A=T.aiscore||{},V=T.verdict||{},W=(T.learner||{}).aiw||{};
   const r=(x)=>x&&x.n?`${x.n} 注，中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:'未有';
   const SR=Object.values(T.pkday||{}).flat().filter(z=>z[0].startsWith('football')&&z[7]!=null&&z[5]>=SH.ps&&z[4]<=SH.omax&&!(z.length>11&&z[11])),sn=SR.length,sp=SR.reduce((a,z)=>a+z[7],0),sw=SR.filter(z=>z[7]>0).length;
   const vb=Object.entries(V).filter(([,v])=>v.n).sort((a,b)=>b[1].n-a[1].n)[0];const vd=Object.entries(V).filter(([,v])=>v.st&&v.st!=='wait');
-  const ar=A.rows||[],aoff=ar.filter(x=>x.st==='off'),awarn=ar.filter(x=>x.warn&&x.st!=='off'),an=Math.max(0,...ar.filter(x=>!x.core).map(x=>x.n||0));
+  const ar=A.rows||[],aoff=ar.filter(x=>x.st==='off'||x.st==='cut'),awarn=ar.filter(x=>x.warn&&x.st!=='off'),an=Math.max(0,...ar.filter(x=>!x.core).map(x=>x.n||0));
   const I=[
    {q:'照「只揀呢幾注」落注，長遠賺唔賺？',a:sn?`${sn} 注，中 ${sw} 注，${sp>=0?'賺':'蝕'} ${Math.abs(sp).toFixed(1)} 注本金`:'未有',n:sn,need:100,done:sn>=100,res:sn>=100?(sp>0?'賺：繼續照呢套揀':'蝕：要改揀法'):'',todo:'照住落，每注同金額',where:'今日精選最頂'},
-   {q:'上網搵資料定 AI 分析，邊樣否決得準啲？',a:xpA(P.xp),n:xpN(P.xp),need:50,done:xpN(P.xp)>=50,res:xpN(P.xp)>=50?xpR(P.xp):'',todo:'未夠 50 次否決之前，三組都照記錄，唔改做法',where:'更多 › 結論總覽'},
+   {q:'上網搵資料定 AI 分析，邊樣否決得準啲？',a:xpA(P.xp)+xpLL(P.xp_ll),n:((P.xp_ll||{}).both||{}).n||0,need:100,done:(((P.xp_ll||{}).both||{}).n||0)>=100,res:(((P.xp_ll||{}).both||{}).n||0)>=100?xpR(P.xp):'',todo:'12月27日檢討一次；未夠數之前三組照記錄，唔改做法',where:'更多 › 結論總覽'},
    {q:'AI 支持、冇表態、多數反對，邊組回報好啲？',a:`支持 ${r(P.sup)}；冇表態 ${r(P.neu)}；多數反對 ${r(P.opp)}`,n:Math.min((P.sup||{}).n||0,(P.opp||{}).n||0),need:50,done:Math.min((P.sup||{}).n||0,(P.opp||{}).n||0)>=50,res:Math.min((P.sup||{}).n||0,(P.opp||{}).n||0)>=50?(((P.sup||{}).roi??0)>((P.opp||{}).roi??0)+.05?'支持組明顯好過多數反對組：AI 意見有用':'兩組差唔多：AI 意見未見有用'):'',todo:'未夠樣本之前，「冇人否決」唔等於 AI 支持，唔好因此加注',where:'精選回顧「AI 意見分三組」'},
    {q:'AI 否決（叫你唔好買）準唔準？',a:`被否決 ${r(P.veto)}；冇否決 ${r(P.pass)}`,n:(P.veto||{}).n||0,need:50,done:((P.veto||{}).n||0)>=50,res:((P.veto||{}).n||0)>=50?(((P.veto||{}).roi??0)<((P.pass||{}).roi??0)-.05?'準：AI 否決嘅注真係差啲，聽佢':'唔準：唔使理 AI 否決'):'',todo:'AI 否決咗就唔好買（系統已經自動剔走）',where:'精選卡「AI 檢查」'},
    {q:'邊個 AI 有用？',a:aoff.length?`已停用：${aoff.map(x=>x.name).join('、')}`:awarn.length?`表現差（觀察中）：${awarn.map(x=>x.name).join('、')}`:'全部使用中',n:an,need:(A.rule||{}).N_MIN||40,done:aoff.length>0,res:aoff.length?`已自動停用 ${aoff.length} 個`:'',todo:'唔使做嘢，系統自動停用差嘅 AI',where:'更多 › AI 分析 › AI 成績表'},
@@ -1271,7 +1272,8 @@ function wirePick(){const g=(id,k,num)=>{const e=$(id);if(!e)return;e.addEventLi
 function healthBar(){const el=$('#hlbar');if(!el||!DATA)return;const H=(DATA.markets||{}).health||{},P=[];
   const mi=DATA.generated_at?Math.round((Date.now()-hk(DATA.generated_at))/60000):0;
   if(mi>90)P.push(`數據已經 ${mi>=120?Math.floor(mi/60)+' 小時':mi+' 分鐘'}冇更新，賠率同推介可能過時，落注前請自己再核對。`);
-  {const A=(DATA.track||{}).aiscore,lim=new Date(Date.now()-3*864e5+8*36e5).toISOString().slice(0,10);for(const l of ((A&&A.log)||[]).filter(l=>l.d>=lim))P.push(`AI 成績表：${l.d.slice(5).replace('-','月')}日 ${l.ai} ${l.to==='off'?'已自動停用':l.to==='trial'?'開始試用返':'已恢復使用'}。${l.why||''}（AI 分析頁「AI 成績表」有詳情）`);}
+  if(H.arena_cap_hit)P.push(`AI 擂台已自動暫停：本月擂台費用 ¥${H.arena_mtd} 已到上限 ¥${H.arena_cap}，下個月 1 號自動恢復。主 AI 照常分析。`);
+  {const A=(DATA.track||{}).aiscore,lim=new Date(Date.now()-3*864e5+8*36e5).toISOString().slice(0,10);for(const l of ((A&&A.log)||[]).filter(l=>l.d>=lim))P.push(`AI 成績表：${l.d.slice(5).replace('-','月')}日 ${l.ai} ${l.to==='cut'?'已停用（你批准，慳錢）':l.to==='off'?'已自動停用':l.to==='trial'?'開始試用返':'已恢復使用'}。${l.why||''}（AI 分析頁「AI 成績表」有詳情）`);}
   if(H.enabled){if(H.nobal)P.push('AI 服務餘額不足，AI 分析暫停咗。');
     else if((H.ai_streak||0)>=3)P.push(`AI 分析連續失敗 ${H.ai_streak} 次${H.ai_ok?'（上次成功：'+hkDate(hk(H.ai_ok)).slice(5).replace('-','月')+'日 '+hkTime(hk(H.ai_ok))+'）':''}，新場次可能未有 AI 意見。`);
     if((H.ar_streak||0)>=3)P.push(`AI 擂台連續 ${H.ar_streak} 次全部冇回覆。`);

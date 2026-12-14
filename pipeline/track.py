@@ -1,6 +1,6 @@
 """實盤追蹤：每次運行時，為未開賽且已有賠率的場次保存最新賽前快照（開賽後即凍結），
 並用賽果自動結算。輸出 track.json（完整記錄）並把摘要寫入 data.json。"""
-import json,os,glob,difflib,datetime as dt,unicodedata
+import json,os,glob,difflib,datetime as dt,unicodedata,math
 import pandas as pd
 from season import NBS
 now=dt.datetime.now(dt.timezone.utc)
@@ -263,8 +263,11 @@ def aip(sp,v,r):
     ou=v.get('ou') or {}
     if r['m']=='大小' and ou.get('line')==r['line'] and ou.get('over') is not None: return ou['over'] if r['s']=='大' else 1-ou['over']
     return None
+import aiscore as _as
+def _live(x,nm,v):  # 計票用：唔計舊 AI、輪換挑戰（obs），同埋 12/15 起人手停用嘅 AI
+    return nm not in OLD and not v.get('obs') and not (nm in _as.CUT and x['utc']>='2026-12-14T16:00:00Z')
 def votes(x,r):
-    a=x.get('ai') or {};E=([a] if a else [])+[v for nm,v in (a.get('arena') or {}).items() if nm not in OLD];y=n=0
+    a=x.get('ai') or {};E=([a] if a else [])+[v for nm,v in (a.get('arena') or {}).items() if _live(x,nm,v)];y=n=0
     hv=lambda m:m in('勝負','讓球')
     for v in E:
         L=v.get('lean') or [];p=aip(x['sp'],v,r)
@@ -285,7 +288,7 @@ def dedup(E):
     return out
 def vetoed(x,m,s):
     """AI 否決：Gemini（有上網）否決，或者一半或以上 AI 否決，而且要有具體事實（flags）"""
-    a=x.get('ai') or {};E=([a] if a else [])+[v for nm,v in (a.get('arena') or {}).items() if nm not in OLD]
+    a=x.get('ai') or {};E=([a] if a else [])+[v for nm,v in (a.get('arena') or {}).items() if _live(x,nm,v)]
     E=dedup(E)
     hit=lambda v:any(f.get('ok',True) for f in (v.get('flags') or [])) and any(z.get('m')==m and z.get('s')==s for z in (v.get('veto') or []))
     return int(bool(E) and (hit(a) or 2*sum(hit(v) for v in E)>=len(E)))
@@ -351,11 +354,22 @@ health_wk={'d7':_hw(7),'all':_hw(0)}
 # AI 同意分組：同「每日精選回顧」一樣，只計真正入過今日精選嘅選項（第一次入榜嗰陣嘅賠率同 AI 意見）
 pkai={g:st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for L in pkday.values() for z in L if z[8]==g]) for g in('yes','no','none')}
 pkai['veto']=st([[z[0],'v',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if len(z)>11 and z[11]]);pkai['pass']=st([[z[0],'p',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if not(len(z)>11 and z[11])])  # 新版 AI（搵錯員）由 12/13 開始
-pkai['xp']={arm:{g:st(L) for g,L in G.items()} for arm,G in XPR.items()}  # 上網試驗：只睇新聞／只睇數據／兩樣一齊，各自否決同冇否決
-# 三組分開（12/13 起，只計有 AI 分析嘅場次）：支持＝同意多過反對；冇表態＝兩邊一樣多（通常全部冇講）；多數反對＝反對多過同意
+pkai['xp']={arm:{g:st(L) for g,L in G.items()} for arm,G in XPR.items()}
+# 上網試驗 log loss：同一批場，只睇數據 vs 兩樣一齊 vs 市場
+_XL={'data':[0,0.],'both':[0,0.],'mkt':[0,0.]}
+for k,x in T['matches'].items():
+    a=x.get('ai') or {};X=a.get('xp') or {};r=x.get('res');pd_=(X.get('data') or {}).get('p3')
+    if x['sp']!='football' or not r or not pd_ or not a.get('p3'): continue
+    w={z['s']:z.get('pm') for z in x['mkts'] if z['m']=='勝負'};pm=[w.get(q) for q in('主勝','和','客勝')]
+    if None in pm: continue
+    i=0 if r[0]>r[1] else 1 if r[0]==r[1] else 2
+    for nm,p in(('data',pd_),('both',a['p3']),('mkt',pm)):
+        sm=sum(p) or 1;_XL[nm][0]+=1;_XL[nm][1]+=-math.log(max(1e-6,p[i]/sm))
+pkai['xp_ll']={nm:{'n':v[0],'ll':round(v[1]/v[0],4) if v[0] else None} for nm,v in _XL.items()}  # 上網試驗：只睇新聞／只睇數據／兩樣一齊，各自否決同冇否決
+# 三組分開（改版 12/15 起：主 AI＋GPT Astra＋GPT，同舊 7 票分開；只計有 AI 分析嘅場次）：支持＝同意多過反對；冇表態＝兩邊一樣多（通常全部冇講）；多數反對＝反對多過同意
 _g3=lambda z:'sup' if z[9]>z[12] else 'opp' if z[12]>z[9] else 'neu'
 for g in('sup','neu','opp'):
-    pkai[g]=st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if len(z)>12 and z[10] and _g3(z)==g])
+    pkai[g]=st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-15' for z in L if len(z)>12 and z[10] and _g3(z)==g])
 import aiscore
 try: aiscore_out=aiscore.run(T,pkday,OLD,now)
 except Exception as e: print('aiscore fail',repr(e)[:200]);aiscore_out=None

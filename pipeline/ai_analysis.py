@@ -166,7 +166,7 @@ def xp_test(sp,m,news,p_both):
     def run(text,stage):
         def f(rl,mdl):
             txt,_=_gem(rl,mdl,text,False,stage);g=re.search(r'\{.*\}',txt,re.S);return json.loads(g.group(0))
-        c=clean(sp,m,_try(f)[1]);return {'flags':c.get('flags'),'veto':c.get('veto')}
+        c=clean(sp,m,_try(f)[1]);return {'flags':c.get('flags'),'veto':c.get('veto'),'p3':c.get('p3') if stage=='xp_data' else None}
     for nm,t,st_ in (('news',qn,'xp_news'),('data',pd,'xp_data')):
         try: out[nm]=run(t,st_)
         except Exception as e: out[nm]={'err':repr(e)[:80]}
@@ -204,7 +204,22 @@ try: AIST=json.load(open('ai_status.json',encoding='utf-8'))
 except Exception: AIST={}
 AITX={r['name']:r.get('txt','') for r in AIST.get('rows',[])}
 ARENA_NAME={'p4:gpt-6.2-astra':'GPT Astra','p4:gemini-3.1-pro-preview':'Gemini Pro','claude-sonnet-5-5':'Claude Sonnet','claude-opus-5-5':'Claude','gpt-6.2-sol':'GPT','zly:grok-4.7':'Grok','grok-4.7':'Grok','claude-opus-5-5[次]':'Claude','deepseek-v4-pro':'DeepSeek Pro','qwen4-max':'Qwen','qwen3.8-max':'Qwen Max','glm-5.4':'GLM','deepseek-v4-flash':'DeepSeek','qwen3.8-flash':'Qwen','glm-5.3-flash':'GLM'}
-ARENA=[x for x in ARENA if (AIST.get('ai',{}).get(ARENA_NAME.get(x,x)) or {}).get('st')!='off']  # 成績表停用咗嘅 AI 唔再叫
+_ST=lambda x:(AIST.get('ai',{}).get(ARENA_NAME.get(x,x)) or {}).get('st')
+CH=[x for x in ARENA if _ST(x)=='cut']  # 人手停用（慳錢）嘅 AI：每月輪換挑戰用
+ARENA=[x for x in ARENA if _ST(x) not in('off','cut')]  # 成績表停用咗嘅 AI 唔再叫
+# 擂台每月上限（只計擂台，唔計主 AI）：由改版日（12/15）或者月頭起計，用 cost.json 嘅扣費記錄
+ARENA_CAP=float(os.environ.get('ARENA_CAP',100))
+def _arena_mtd():
+    try: C=json.load(open('cost.json'))['days']
+    except Exception: return 0.
+    hk=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(hours=8));m0=max(hk.strftime('%Y-%m-01'),'2026-12-15')
+    AM=('deepseek','gpt-','grok','claude-sonnet','gemini-3.1-pro')
+    return round(sum(v[1] for d,M in C.items() if d>=m0 and d[:7]==hk.strftime('%Y-%m') for mm,v in M.items() if any(a in mm for a in AM)),2)
+AMTD=_arena_mtd();ACAP_HIT=AMTD>=ARENA_CAP
+if ACAP_HIT: print('擂台本月費用',AMTD,'已到上限',ARENA_CAP,'，暫停擂台');ARENA=[]
+_hk=dt.datetime.now(dt.timezone.utc)+dt.timedelta(hours=8)
+NIGHT=_hk.hour>=23 or _hk.hour<8  # 香港時間 23:00-08:00 你瞓緊：唔做擂台（你要求嘅照做）
+CH_MON=_hk.strftime('%Y-%m');CH_ON=_hk.day>=20 and not ACAP_HIT
 print('擂台 AI',[ARENA_NAME.get(x,x) for x in ARENA])
 def arena_one(mdl,p):
     import time
@@ -232,14 +247,14 @@ def indep(p):
 import hashlib,inspect
 PV=hashlib.sha1((inspect.getsource(brief)+inspect.getsource(prompt)+inspect.getsource(indep)).encode()).hexdigest()[:6]  # 提示詞版本號：改提示詞就自動變
 print('提示詞版本',PV)
-def arena(sp,m,p,only=None):
-    out={};p=indep(p);L=list(only or ARENA);HL['at']+=len(L)
+def arena(sp,m,p,only=None,ch=False):
+    out={};p=indep(p);L=list(only or ARENA)+(CH if ch else []);HL['at']+=len(L)
     def one(mdl):
         try: return mdl,clean(sp,m,arena_one(mdl,p+('\n\n'+AITX[ARENA_NAME.get(mdl,mdl)] if AITX.get(ARENA_NAME.get(mdl,mdl)) else ''))),None
         except Exception as e: return mdl,None,e
     with ThreadPoolExecutor(max_workers=len(L) or 1) as ex: R=list(ex.map(one,L))  # 四個 AI 同時做，唔使一個等一個
     for mdl,c,e in R:
-        if c is not None: out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary','flags','veto','pv','conflict','nd')},ind=1)
+        if c is not None: out[ARENA_NAME.get(mdl,mdl)]=dict({k:c.get(k) for k in('p3','ml','lean','dog','ou','summary','flags','veto','pv','conflict','nd')},ind=1,**({'obs':1} if mdl in CH else {}))  # obs＝輪換挑戰，只作觀察唔計票
         else: print('arena fail',mdl,repr(e)[:120]);HL['af']+=1;HL['am']=f'{ARENA_NAME.get(mdl,mdl)}：{repr(e)[:80]}'
     return out
 def call(sp,m):
@@ -328,6 +343,8 @@ def _age(v):
 DAY=(now+dt.timedelta(hours=8)).strftime('%Y-%m-%d');DCAP=int(os.environ.get('AI_DAILY',60));dn=sum(1 for v in cache.values() if isinstance(v,dict) and str(v.get('asof','')).startswith(DAY))
 # 今日精選（未來 24 小時、勝率 50%+ 嘅主推按期望值排頭 10 場）一定分析，唔受篩選限制，並且優先做
 def _pev(r): return max(r.get('ev') if r.get('ev') is not None else -9,r.get('evb') if r.get('evb') is not None else -9)
+def _short(sp,m):  # 「只揀呢幾注」條件（同網站一樣，未計 AI 否決）：足球、勝率 55%+、期望值正數、賠率 2.5 以下
+    return sp=='football' and any(r.get('o') and (r.get('ps') or 0)>=.55 and (r.get('ev') or -1)>0 and r['o']<=2.5 and r.get('pb') in('Blend','Blend-Plus','Auto') for r in m['mkts'])
 PKS=[]
 for sp in('football','nba'):
     for m in M[sp]:
@@ -394,11 +411,11 @@ if prov and prov[0]=='RELAY_ANY':
         for sp in('football','nba'):
             for m in M[sp]:
                 k=key(sp,m);v=cache.get(k);hrs=(ts(m)-now).total_seconds()/3600
-                if v and not v.get('arena') and not v.get('ap') and not v.get('arr') and 0<hrs<=(NBA_WIN if sp=='nba' else 24 if k in PKS else H) and k in PKS: cand.append((k in PKS,_bev(m),k,v))
+                if v and not v.get('arena') and not v.get('ap') and not v.get('arr') and 0<hrs<=(NBA_WIN if sp=='nba' else 24 if k in PKS else H) and k in PKS and (k in REQ or not NIGHT): cand.append((k in REQ,_short(sp,m),_bev(m),k,v))
         cand.sort(reverse=True);room=max(0,ACAP-an)
-        for pk_,_,k,v in cand:
-            if k not in REQ:  # 精選都計入每日擂台上限（之前精選唔計，星期六日會爆到 40 幾場）
-                if room<=0: continue
+        for rq_,sh_,_,k,v in cand:
+            if k not in REQ:  # 精選都計入每日擂台上限；「只揀呢幾注」優先，其他精選要留低 3 場位先做
+                if room<=0 or (not sh_ and room<=3): continue
                 room-=1
             cache[k+'|old']=v;cache.pop(k);print('擂台補做',k)
         # 擂台有 AI 冇回覆：下一次更新只補返缺咗嗰幾個（每場補一次）
@@ -442,8 +459,10 @@ if prov:
                     if k in BED or o_.get('bed'): cache[k]['bed']=1
                     if o_.get('arena') and k not in REDO_A: cache[k]['arena']=o_['arena'];cache[k]['arena_asof']=o_.get('arena_asof')
                     oldA=(o_.get('arena'),o_.get('arena_asof')) if k in REDO_A else None
-                if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and (an<ACAP or k in REQ) and (pk_ or any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])):
-                    A=arena(sp,m,raw['_p'])
+                if not cache[k].get('arena') and raw.get('_p') and os.environ.get(A_KEY) and ARENA and (k in REQ or (not NIGHT and (an<ACAP if _short(sp,m) else an<ACAP-3))) and (pk_ or any(r.get('o') and (((r.get('ps') or 0)>=.5 and max(r.get('ev') or -1,r.get('evb') or -1)>-.01) or (r['m']=='勝負' and r['o']>=2.5 and (r.get('ev') or -1)>0)) for r in m['mkts'])):
+                    _ch=CH_ON and CH and sum(1 for z in cache.values() if isinstance(z,dict) and z.get('ch')==CH_MON)<12
+                    A=arena(sp,m,raw['_p'],ch=_ch)
+                    if _ch and A: cache[k]['ch']=CH_MON;print('輪換挑戰',k,CH)
                     if A: cache[k]['arena']=A;cache[k]['arena_asof']=cache[k]['asof'];an+=1;print('arena ok',k,list(A))
                     if A: cache[k]['ap0']=raw['_p']  # 保留題目：日後加新 AI 可以用同一份資料補做
                     if len(A)<len(ARENA): cache[k]['ap']=raw['_p'];cache[k].pop('arr',None)  # 有 AI 冇回覆，下次更新補
@@ -517,7 +536,7 @@ HP['miss']=_miss[:5]
 _soon=[m for sp in('football','nba') for m in M[sp] if 0<(ts(m)-now).total_seconds()/3600<=24]
 HP['n24']=len(_soon);HP['o24']=sum(1 for m in _soon if any(r.get('o') for r in m['mkts']))
 json.dump(HP,open('health.json','w'),ensure_ascii=False)
-M['health']=dict(HP,enabled=bool(prov))
+M['health']=dict(HP,enabled=bool(prov),arena_mtd=AMTD,arena_cap=ARENA_CAP,arena_cap_hit=ACAP_HIT)
 D['generated_at']=now.strftime('%Y-%m-%dT%H:%M:%SZ')
 open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
 print('AI views attached',sum(1 for sp in('football','nba') for m in M[sp] if 'ai' in m),'parlays',len(M['ai_parlays']))

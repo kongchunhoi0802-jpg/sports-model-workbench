@@ -6,6 +6,10 @@ BAD_LL = .03    # 平均 log loss 比市場差 0.03 或以上 = 明顯差過市�
 OFF_DAYS = 14   # 停用 14 日之後自動試用返
 GRACE = '2026-12-27'  # 否決功能 12/13 先開始，觀察兩星期先會自動停用
 RESET = '2026-12-13'  # 新版分析（搵錯員＋否決）由呢日開始，之前嘅成績唔計
+# 人手停用（用戶 12/14 批准，慳錢）：唔再做擂台投票；每月 20 號起輪換挑戰一次（12 場），只作觀察，唔會自動恢復
+CUT_DAY = '2026-12-14'
+CUT = {'DeepSeek Pro': '最貴之一，12/13 起機會率比市場差 0.033', 'Gemini Pro': '最貴之一，12/13 起機會率比市場差 0.034',
+       'Grok': '12/13 起機會率比市場差 0.026', 'Claude Sonnet': '12/13 起機會率比市場差 0.033'}
 CORE = 'Gemini' # 負責上網搵消息嘅主 AI，唔會自動停用
 def _ll(p, i): return -math.log(max(1e-6, p[i]))
 def _hit(v, m, s): return bool(v.get('flags')) and any(z.get('m') == m and z.get('s') == s for z in (v.get('veto') or []))
@@ -51,7 +55,10 @@ def run(T, pkday, OLD, now, path='ai_status.json'):
         t = R[n]; s = st[n]; g = (t['ll'] - t['llm']) / t['n'] if t['n'] else None
         pbad = t['n'] >= N_MIN and g >= BAD_LL; vgood = t['vn'] >= V_MIN and t['vp'] < 0; vbad = t['vn'] >= V_MIN and t['vp'] >= max(3, math.sqrt(t['vn']))  # 照買淨贏超過大約 1 個標準差先算否決錯
         why = None; new = s['st']; warn = n != CORE and s['st'] != 'off' and ((pbad and not vgood) or vbad)
-        if n != CORE and today >= GRACE:
+        if n in CUT and s['st'] != 'cut':
+            new = 'cut'; why = f"你批准停用（慳錢）：{CUT[n]}。擂台只留 GPT Astra 同 GPT；每月 20 號起輪換挑戰 12 場，只作觀察"
+        elif n in CUT: pass
+        elif n != CORE and today >= GRACE:
             if s['st'] in ('on', 'trial') and ((pbad and not vgood) or vbad):
                 new = 'off'; why = (f"機會率比市場差（{t['n']} 場，平均差 {g:.3f}）" if pbad else '') + ('；' if pbad and vbad else '') + (f"否決咗 {t['vn']} 注，其中 {t['vw']} 注其實贏，照買反而淨賺 {t['vp']:+.1f} 注本金" if vbad else '') + (f"，否決亦冇幫到手" if pbad and not vbad else '')
             elif s['st'] == 'off' and s['off'] and (dt.date.fromisoformat(today) - dt.date.fromisoformat(s['off'])).days >= OFF_DAYS:
@@ -60,7 +67,7 @@ def run(T, pkday, OLD, now, path='ai_status.json'):
                 new = 'on'; why = f"試用期 {t['n']} 場表現合格，恢復正常使用"
         if new != s['st']:
             S['log'].insert(0, {'d': today, 'ai': n, 'from': s['st'], 'to': new, 'why': why})
-            s = {'st': new, 'since': today if new == 'trial' else s['since'], 'off': today if new == 'off' else s['off']}
+            s = {'st': new, 'since': today if new == 'trial' else s['since'], 'off': today if new in ('off', 'cut') else s['off']}
         st[n] = s
         txt = ''
         if t['n'] >= 10: txt += f"你過去 {t['n']} 場嘅勝負機會率{'比市場準' if g < 0 else '比市場差'}（平均 log loss 差 {g:+.3f}，負數代表好過市場）。"
