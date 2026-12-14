@@ -207,12 +207,12 @@ ARENA_NAME={'p4:gpt-6.2-astra':'GPT Astra','p4:gemini-3.1-pro-preview':'Gemini P
 _ST=lambda x:(AIST.get('ai',{}).get(ARENA_NAME.get(x,x)) or {}).get('st')
 CH=[x for x in ARENA if _ST(x)=='cut']  # 人手停用（慳錢）嘅 AI：每月輪換挑戰用
 ARENA=[x for x in ARENA if _ST(x) not in('off','cut')]  # 成績表停用咗嘅 AI 唔再叫
-# 擂台每月上限（只計擂台，唔計主 AI）：由改版日（12/15）或者月頭起計，用 cost.json 嘅扣費記錄
+# 擂台每月上限（只計擂台，唔計主 AI）：由改版日（12/14）或者月頭起計，用 cost.json 嘅扣費記錄
 ARENA_CAP=float(os.environ.get('ARENA_CAP',100))
 def _arena_mtd():
     try: C=json.load(open('cost.json'))['days']
     except Exception: return 0.
-    hk=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(hours=8));m0=max(hk.strftime('%Y-%m-01'),'2026-12-15')
+    hk=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(hours=8));m0=max(hk.strftime('%Y-%m-01'),'2026-12-14')
     AM=('deepseek','gpt-','grok','claude-sonnet','gemini-3.1-pro')
     return round(sum(v[1] for d,M in C.items() if d>=m0 and d[:7]==hk.strftime('%Y-%m') for mm,v in M.items() if any(a in mm for a in AM)),2)
 # 過咗 ¥100 唔暫停：網站出通知問你要唔要繼續；只有到安全上限（預設 ¥150）先會停，免得冇人睇住無限燒錢

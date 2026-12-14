@@ -265,7 +265,7 @@ def aip(sp,v,r):
     return None
 import aiscore as _as
 def _live(x,nm,v):  # 計票用：唔計舊 AI、輪換挑戰（obs），同埋 12/15 起人手停用嘅 AI
-    return nm not in OLD and not v.get('obs') and not (nm in _as.CUT and x['utc']>='2026-12-14T16:00:00Z')
+    return nm not in OLD and not v.get('obs') and not (nm in _as.CUT and x['utc']>='2026-12-13T16:00:00Z')
 def votes(x,r):
     a=x.get('ai') or {};E=([a] if a else [])+[v for nm,v in (a.get('arena') or {}).items() if _live(x,nm,v)];y=n=0
     hv=lambda m:m in('勝負','讓球')
@@ -353,7 +353,7 @@ def _hw(days):
 health_wk={'d7':_hw(7),'all':_hw(0)}
 # AI 同意分組：同「每日精選回顧」一樣，只計真正入過今日精選嘅選項（第一次入榜嗰陣嘅賠率同 AI 意見）
 pkai={g:st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for L in pkday.values() for z in L if z[8]==g]) for g in('yes','no','none')}
-pkai['veto']=st([[z[0],'v',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if len(z)>11 and z[11]]);pkai['pass']=st([[z[0],'p',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-13' for z in L if not(len(z)>11 and z[11])])  # 新版 AI（搵錯員）由 12/13 開始
+pkai['veto']=st([[z[0],'v',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-14' for z in L if len(z)>11 and z[11]]);pkai['pass']=st([[z[0],'p',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-14' for z in L if not(len(z)>11 and z[11])])  # 新版 AI（搵錯員）由 12/13 開始
 pkai['xp']={arm:{g:st(L) for g,L in G.items()} for arm,G in XPR.items()}
 # 上網試驗 log loss：同一批場，只睇數據 vs 兩樣一齊 vs 市場
 _XL={'data':[0,0.],'both':[0,0.],'mkt':[0,0.]}
@@ -366,10 +366,10 @@ for k,x in T['matches'].items():
     for nm,p in(('data',pd_),('both',a['p3']),('mkt',pm)):
         sm=sum(p) or 1;_XL[nm][0]+=1;_XL[nm][1]+=-math.log(max(1e-6,p[i]/sm))
 pkai['xp_ll']={nm:{'n':v[0],'ll':round(v[1]/v[0],4) if v[0] else None} for nm,v in _XL.items()}  # 上網試驗：只睇新聞／只睇數據／兩樣一齊，各自否決同冇否決
-# 三組分開（改版 12/15 起：主 AI＋GPT Astra＋GPT，同舊 7 票分開；只計有 AI 分析嘅場次）：支持＝同意多過反對；冇表態＝兩邊一樣多（通常全部冇講）；多數反對＝反對多過同意
+# 三組分開（改版 12/14 起：主 AI＋GPT Astra＋GPT，同舊 7 票分開；只計有 AI 分析嘅場次）：支持＝同意多過反對；冇表態＝兩邊一樣多（通常全部冇講）；多數反對＝反對多過同意
 _g3=lambda z:'sup' if z[9]>z[12] else 'opp' if z[12]>z[9] else 'neu'
 for g in('sup','neu','opp'):
-    pkai[g]=st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-15' for z in L if len(z)>12 and z[10] and _g3(z)==g])
+    pkai[g]=st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-14' for z in L if len(z)>12 and z[10] and _g3(z)==g])
 import aiscore
 try: aiscore_out=aiscore.run(T,pkday,OLD,now)
 except Exception as e: print('aiscore fail',repr(e)[:200]);aiscore_out=None

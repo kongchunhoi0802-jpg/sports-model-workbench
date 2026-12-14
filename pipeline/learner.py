@@ -52,7 +52,7 @@ def passes(bt, lv):
 def key(p): return '|'.join(str(p.get(k) or '') for k in ('sp', 'm', 's', 'lg', 'ps_min', 'ps_max', 'odds_min', 'odds_max', 'action'))
 
 # ---------- AI 比重（勝負盤：模型 vs 模型＋AI 平均，按實盤 log loss 揀比重） ----------
-AI_RESET = '2026-12-13'
+AI_RESET = '2026-12-14'
 def _aw():
     """每個 AI 嘅權重：夠 40 場先按成績調；差過市場（log loss 高過市場）愈多，權重愈低，高過市場 0.05 就係 0"""
     try: R = json.load(open('ai_status.json', encoding='utf-8')).get('rows') or []
