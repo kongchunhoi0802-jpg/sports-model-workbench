@@ -137,7 +137,7 @@ Avg 4050 {'mae': 14.758, 'acc': 0.4871} [(0, 3226, 0.483, -0.08), (0.03, 2713, 0
 Blend 4050 {'mae': 14.2345, 'acc': 0.5027} [(0, 1061, 0.511, -0.019), (0.03, 214, 0.441, -0.152), (0.05, 61, 0.426, -0.186), (0.1, 5, 0.0, -1.0)]
 final sd 13.358016007118948 18.374005813870127 13.38137870727969 17.899818399227044
 bt_rows 230408 24300 cur matches 2381 370
-espn football events 259 mapped 258 fixtures 215 with odds 152
+espn football events 257 mapped 256 fixtures 215 with odds 150
 espn nba events 88 with odds 11
 injury teams 29
 football-data books for 157 matches
