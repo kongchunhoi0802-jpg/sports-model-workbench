@@ -36365,188 +36365,6 @@
   },
   "arena_asof": "2026-12-14 01:13 HKT"
  },
- "football|2026-12-14T19:45:00Z|Sochaux|Montpellier": {
-  "summary": "索肖聯賽已連續 8 場不勝兼上輪 0-0 悶和第戎，今仗有 N'Gatta 傷停及 Nomel 等缺陣，並考慮續用五後衛陣式；客軍蒙彼利埃同樣近 3 場聯賽不勝，且主力 Pays 傷缺、Gueguin 與 Benhattab 等亦無緣上陣。勝負與讓球盤口上，市場與融合模型分歧極微，欠缺明顯價值。反而融合模型睇好大 2.5 球（51.0% vs 市場 45.5%），但結合雙方進攻兵源受損、索肖偏守部署及本地模型預期入球僅 1.85 球，市場偏向下盤更有理據。",
-  "risk": "正式首發尚未公佈，若索肖臨場放棄五後衛或蒙彼利埃輪換球員展現高效率進攻，入球數可能高於預期。",
-  "src": [
-   {
-    "t": "tufutbolero.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7R_Q35uwkp8-xoBwGGancR2gL2zTdqu8n84qKC3Ea-YF1Yras2Hpk6xEnNHlDt63i-IUj3az0ywUNqvueW7ZDmCv6QDu5XzVWU2w2m0hzxmfV9Tp3uwsJpo0zVuaX2K9CgreP3vp5lCEghECJqw0ul7cfZ85Cfo2fGG51h7YjuD-DwppLn8D5r4Jc8C9dF5BHEQ0="
-   },
-   {
-    "t": "fcsochaux.fr",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJf5LFWMmwCScLs_wmg245YlVfCWEgo4S8sv_CSoU65cDACyLCpGsbd7bJ2n5xJufwSD2XCyyQpkqbaClzEQVEs3n9v1y9cFr8wfzy0rH3bAGoZbJOM3Y-vd6mAKcYg7Qr0adw58nUQOIgYOc6215wyQ2nNLBsWsli3ev7gOVBMH9m"
-   },
-   {
-    "t": "tufutbolero.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdSDZRxUvnZbdUXeeujerRkh_M1TNLleATntW0HzsBNgrQ3KJcO23l-CO7F0QUb1kVGJqEu_QGc4Lzcv2hnAdPk2PotlJSGWkvzgShuNGHSetZt8wR63_VNkIYGiMWtc7FALyVAfXDuu-ORzBg8z0TYNAU7TH0KBbq7WemFWxPEjc4ydc-5kfXCtUvtlnOW8O2lEzlFXAf2adH_4DNDJE="
-   },
-   {
-    "t": "onefootball.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFNSy7DLar3JO5nBynyhsbtVQyVZhHGrG4I3d7uqvwABZ2yz2ghx-nwoW62xX9zUu5jEfSi0I3g1Y4r9DltVYZtFT-4aJojXGfO9u0ZqVsjVR3Vjp0GA0q_KFLe_zJUh0KlasQw_0qoFwfNRyWUeFesPHvFidQCrXEg-80gm7O5-Q7LjnredsD_0FtQGwtuxMfx_yjNvD8p3O1E2qZm9ml21RiRbt3Dq9On6oAEpRUoOd6"
-   }
-  ],
-  "p3": [
-   0.25,
-   0.295,
-   0.455
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-14 22:25 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "索肖近 8 場法乙不勝且本地預期入球僅 0.69 球，加上 N'Gatta 與 Nomel 缺陣及可能續踢五後衛，即使蒙彼利埃有主力傷缺，主隊反勝博冷仍缺乏入球保證。",
-   "m": "勝負",
-   "o": 3.8,
-   "ev": -0.0296,
-   "ps": 0.2554
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.46
-  },
-  "flags": [
-   {
-    "fact": "索肖確定有 N'Gatta（傷缺兼停賽）、Nomel 及 Schübler-Lecart 缺陣，而 Gomel 與 Masson 等復出",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.25 球",
-    "src": "FC Sochaux",
-    "date": "2026-12-14",
-    "ok": true
-   },
-   {
-    "fact": "索肖考慮續用五後衛偏守陣式或調整陣式",
-    "side": "兩隊",
-    "impact": "小",
-    "rng": "兩隊合共 -0.1 至 -0.3 球",
-    "src": "AntiChambre",
-    "date": "2026-12-14",
-    "ok": true
-   },
-   {
-    "fact": "蒙彼利埃確定有 Pays（足踝傷）、Gueguin、Benhattab 及 Vidal-Cartoux 缺陣",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "src": "OneFootball",
-    "date": "2026-12-14",
-    "ok": true
-   },
-   {
-    "fact": "蒙彼利埃因 Pays 缺陣加上 Megnan 狀態成疑，或輪換安排 Hatchi 擔任正選",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.2 球",
-    "src": "AllezPaillade",
-    "date": "2026-12-13",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [
-   {
-    "m": "大小",
-    "s": "大",
-    "why": "融合模型未充份反映索肖 N'Gatta、Nomel 缺陣及考慮續用五後衛陣式，加上蒙彼利埃缺少 Pays、Gueguin 與 Benhattab 且 Megnan 狀態成疑，雙方進攻火力受損正是市場將大 2.5 球壓低至 45.5% 的具體原因。"
-   }
-  ],
-  "xp": {
-   "asof": "2026-12-14 22:23 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 2.05
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "索肖：N'Gatta（傷缺兼停賽）、Nomel、Schübler-Lecart 缺陣；Gomel、Masson 等復出",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "src": "FC Sochaux",
-      "date": "2026-12-14",
-      "ok": true
-     },
-     {
-      "fact": "蒙彼利埃：Pays（足踝傷）、Gueguin、Benhattab、Vidal-Cartoux 缺陣；Megnan 入選大軍",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "OneFootball",
-      "date": "2026-12-14",
-      "ok": true
-     },
-     {
-      "fact": "索肖考慮續用五後衛或調整陣式",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "src": "AntiChambre",
-      "date": "2026-12-14",
-      "ok": true
-     },
-     {
-      "fact": "蒙彼利埃因 Pays 缺陣，Megnan 狀態成疑，或輪換 Hatchi 正選",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "AllezPaillade",
-      "date": "2026-12-13",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-14 03:50 HKT",
-   "lean": [],
-   "p3": [
-    0.25,
-    0.28,
-    0.47
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.49
-   }
-  },
-  "first": {
-   "asof": "2026-12-14 03:50 HKT",
-   "lean": [],
-   "p3": [
-    0.25,
-    0.28,
-    0.47
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.49
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
  "football|2026-12-14T20:00:00Z|Hull|Tottenham": {
   "summary": "模型預期入球主1.27、客0.97，總入球約2.24，大2.5屬中位盤。客勝模型概率58.3%高於莊家隱含約51.0%，但未有有日期嘅傷兵或輪換事實可進一步驗證。主勝屬冷門，綜合模型與莊家隱含後僅約19.7%，未見值博催化。",
   "risk": "模型與莊家主要分歧集中喺客勝，但缺乏有日期事實支持；若熱刺客場把握力略遜，和局風險會係主要威脅。",
@@ -37849,42 +37667,42 @@
   "arena_asof": "2026-12-14 03:31 HKT"
  },
  "football|2026-12-14T19:45:00Z|Juventus|Monza": {
-  "summary": "祖記近5場錄得4勝1負，但今仗陣容受嚴重傷停及輪換影響，缺杜林等6名傷兵及梅安尼停賽，且據報擬作大輪換。蒙沙近5場2勝3負，同樣缺5名球員及有華利拿上陣成疑（預計首發與傷停名單略有出入）。融合模型主勝 69.8% 僅略高於莊家隱含 67.5%，加上雙方均有多名主力缺陣及主隊輪換因素，讓球 -1.5 及大小球 2.5 盤口定價與實際形勢接近，未見明顯值博空間。",
-  "risk": "祖記實際正選輪換幅度及華利拿最終能否上陣，將直接影響兩隊進攻轉化率與總入球走勢。",
+  "summary": "祖雲達斯近況強勢（三連勝、主場五連勝且近兩戰入9球），面對作客五連敗兼五名球員缺陣的蒙沙佔有明顯實力優勢；然而祖記中前場有K·圖拉姆、洛卡特利傷缺及高路梅安尼停賽，伊爾迪茲料先任後備，加上主帥史巴列堤取消賽前記者會並預計大幅輪換，令主勝與入球上限存暗湧。現時盤口主勝約1.37至1.45、大小2.5球大波水喉在1.606至1.74之間，與模型預測相近，市場已大致反映主隊強勢與輪換風險，未見明顯錯價。",
+  "risk": "官方正選尚未公佈，史巴列堤大幅輪換的幅度及蒙沙傷疑前鋒華利拉能否正選上陣，將直接影響祖記進攻流暢度與總入球數。",
   "src": [
    {
     "t": "football-italia.net",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELMi6oS5CTPiF2aX5xq5EqhK-M99oZi2Ui9SYqiGMyfAuLNeybn1T2L15IW1-DQ2HAZYsEacZBlyv2UbmEa6L9jYNmETEF3fGbZiptixCYoM87rcM4bO4j_WcDDnQX_kHaKPlQpRfu9KWKDYfQ4umCivaohJYAB1dEH9qr"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ7MvLkjIlYem0Waj9YoDmfpt1UoXKW3s05bD2pGN0I1j8P9Zs5SVC4PnPc2tl7uqR4lCueImIjYC58cAW-ssp8LYhdBA_dfC50pZiHia0yuJ5puU9GT9QRvTQv5Shlo_SkhSNK0ltifMmxft07hzQEIut4MuGDwlzzxAzlg=="
    },
    {
     "t": "juventus.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENUf1qbHTKBXFg8pVCeV-D-SfuYkQZ3va2W7OzPwF_C5rtrClXN8uxgrEKxVHwslMY1nv_F16dEwV8maVxZIiQUQS9xNFwblspg3lCXHoyon2vCHNQuS3RxLDeD3h6P2_9PkXUvhUn0RMxURPana0lyLkZjqfssaljrj83QHdQSpgjtz-ooddjFSPwNa8CoVxd"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6rAD2bbdGAi7XcZzt0hIx_lRaQw4lDkzOiD6QH2x6nkT7BuyQdUwst3STT6_0eThT2XgPNRHYIgnaH32DIKlSKKst9z3Kk7s4liCAFZnA0XCbtgYKGEZtfE09LvpQ-cmDs7EGoeqbYoHXPTeEOYVLfN19vhrz-g8k0JYtAsewj05brS5MGHKOfVsnm6duKqCycg=="
    },
    {
-    "t": "goal.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEePYnAiwYxsGO_OufqhItRFSwuSqiswDWl0kaRLCihVmJqtxFyw5toUY0mwharJo73FCh0lvrRAG5L1lQ1Qq6yJ4mREZ09hbDMJU2Ped1SDyPN1KkokkdWZKA08W7Ta0jXpxhCF6_WA6tbSnAngzSRoJoEE22Brv_BLLO-HPThV95c_PPPV46xgbCA7QDI7oS7cZhSCz0Bj03-"
+    "t": "football-italia.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8MrFjXaj-obWOoLzKWUquYZI1MoILOT26DLbZeHdNEdDjlVm4Q1y4yQ_eUn9wDHmzc9PoL_SdeGmovSaGHoJu6hbSiVn7xl1gB-ZFQ5OUhjpH2OweIWK100vjfmoApvVXWSIFzg5jbbxWBNIe5B8681nmhMypEkRN0zsOXAo="
    },
    {
-    "t": "juvefc.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_1r4ZZhzRQTMKJqoLek5iwjw1nfPU_0WEk2InC7mIl_OL-yY0mm_R2pHduwL-rE2oYH16A7rY6OnR77hYVVOLI4KFAhgwwqD1d4Pz01GqvF4gcXpgRm3dATzkzXlsjbXvnn5nrGcjbqg3Ww650Bw2405kzWPIe6aGhNg_PRi7A-52FCkFJYBZPz6qXV3i_xW4V7NzdMFwtdv_BQX9EJwrPEJECoKn"
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKEVSOrMVrLnfo_6riY7HfL5EPMoMClAtrf9nA9HR0ffbNo6hxrRMFgrAHo4pCKc5Rbnf4F2UiyTeCU8GxIECd2DxawaKQrePb_mB6oaMA4PHMq5YR8Z7CWmoxFA=="
    }
   ],
   "p3": [
-   0.665,
+   0.67,
    0.205,
-   0.13
+   0.125
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-15 01:17 HKT",
+  "asof": "2026-12-15 02:40 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "雖然祖記擬大輪換及有7人傷停，但蒙沙自身亦缺5人且華利拿上陣成疑，加上近5場僅2勝3負，7.5至8.2倍客勝賠率未見明顯被低估。",
+   "why": "雖然祖雲達斯預計輪換且有主力缺陣，但蒙沙作客五連敗兼五人缺陣、華利拉傷疑，加上史巴列堤對尤里奇八戰全勝，客軍爆冷條件不足。",
    "m": "勝負",
    "o": 7.5,
    "ev": -0.1497,
@@ -37892,29 +37710,29 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.535
+   "over": 0.54
   },
   "flags": [
    {
-    "fact": "祖記據報擬在今仗進行大輪換（未公佈正式正選前之消息）。",
+    "fact": "祖雲達斯主帥史巴列堤取消賽前記者會，預計今仗會作出大幅輪換，正式正選亦未公佈。",
     "side": "主",
     "impact": "中",
     "rng": "主 -0.15 至 -0.35 球",
-    "src": "Juvefc",
-    "date": "2026-12-13",
+    "src": "All Football",
+    "date": "2026-12-12",
     "ok": true
    },
    {
-    "fact": "祖記共有7人缺陣，包括杜林等6名傷兵及梅安尼停賽。",
+    "fact": "祖雲達斯中前場多名球員缺陣：高路梅安尼停賽，K·圖拉姆、洛卡特利、格拉巴拉、卡巴爾及賓素利奧傷缺，米歷未註冊，傷癒復出的伊爾迪茲亦預計先任後備。",
     "side": "主",
     "impact": "中",
-    "rng": "主 -0.1 至 -0.3 球",
+    "rng": "主 -0.15 至 -0.3 球",
     "src": "Football Italia",
     "date": "2026-12-14",
     "ok": true
    },
    {
-    "fact": "蒙沙有5名球員缺陣及華利拿上陣成疑（GOAL 預計首發仍列華利拿在陣中）。",
+    "fact": "蒙沙有比連德利、喬里亞、科森、恩干基及盧切西五人缺陣，前鋒華利拉雖在預計正選名單內但同時列為傷疑。",
     "side": "客",
     "impact": "中",
     "rng": "客 -0.1 至 -0.25 球",
@@ -37926,22 +37744,22 @@
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-15 01:17 HKT",
+   "asof": "2026-12-15 02:40 HKT",
    "odds": []
   },
-  "lp": 0,
+  "lp": 1,
   "prev": {
-   "asof": "2026-12-14 03:47 HKT",
+   "asof": "2026-12-15 01:17 HKT",
    "lean": [],
    "p3": [
-    0.68,
-    0.2,
-    0.12
+    0.665,
+    0.205,
+    0.13
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.54
+    "over": 0.535
    }
   },
   "first": {
@@ -37958,7 +37776,7 @@
     "over": 0.54
    }
   },
-  "stage": "bed",
+  "stage": "late",
   "bed": 1,
   "arena": {
    "DeepSeek Pro": {
@@ -38311,5 +38129,187 @@
    }
   },
   "arena_asof": "2026-12-14 03:47 HKT"
+ },
+ "football|2026-12-14T19:45:00Z|Sochaux|Montpellier": {
+  "summary": "索察主場缺少停賽的N'Gatta及傷兵Nomel等，近三個月未嘗勝果且攻力屬法乙最弱，預計續用五後衛應戰；蒙彼利埃雖排第4且贏波可升三甲，但缺少Pays及Gueguin並需起用首次在法乙正選的Hatchi，進攻火力同樣受損。現時讓球及勝負盤口與融合模型幾乎一致，惟融合模型對大2.5球明顯比市場樂觀。考慮到客軍進攻殘陣及主隊保守踢法，市場看淡大波更為合理，今仗未見具明確值博率的投注方向。",
+  "risk": "蒙彼利埃傷兵回歸或小將Abderrebi、Hatchi臨場爆發，若早段打破僵局將令五後衛佈陣的索察被迫壓上，推高總入球風險。",
+  "src": [
+   {
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuZIf28A3yB4oDxsbMltCE5NooTlGos95EXmkKSqWXHAXRr8ipXi9YTaVgqizz30yJhdlHB1sSt9_kQ_jtHbpJMsJBDLyH1bcF8QjDhTwDFroPSwIC8KvwsCS2i7OKnNUqkRQOc7a_fZPKqI2eKnceVXu1nEWcoWcJhrlog3qsK2dkqSHSngZb5HFK0OrMRe4yUVo="
+   },
+   {
+    "t": "fcsochaux.fr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd7GZGDlKAzIpmqZtCCAGY8DM3N7t_ACEyp5pZgwiqPyh7twuRQmi4bKtIFfvCIgjXJIzqSq3cfxF2mWMsMKMqnSfhxeSIvDC3fZCpzNpNK92VQwooZsKgXOmCiCEUCqCQaxPNMIJQJurwOI9sMQv7XVeZcd4ae_7LNRAXTsq6Cv46Iw=="
+   },
+   {
+    "t": "dailyfootball.org",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhzRHcCXNY_scydfzjb7aXHDvTWwTjO7RCqqaD033--iK3PEHVKl1p3lkRljCBKdq_E_-4br1nGtFwZrmEjQ3PXWq6qBVm5I2oNf6kFA9FpY6Puxdp1zNP_Z7WelBuKrHAZLKvYsHSqAsNYah-"
+   },
+   {
+    "t": "allezpaillade.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE431HAgUFJheeQdcyvCwPfi-xzOLJP_mFaSfg6x7N_xpWT1yEyEYKRplx5T2vPcD3DcIwalrJHnJd9zEf2Ri9Sx-_htR0FRvy3S0nWpKmOiYqppx0aNLGRGYGQBMoA-XHFupJe5qLG9YyuyQ0RbcSs2Z03OBKkqpeJVMKIGqwz_63QVIZtbGtKEm10o08BG5RsgA2ERocHFsME0OdgNY4kiE5yOIgtfkDNDUbGht1_K9qH"
+   }
+  ],
+  "p3": [
+   0.255,
+   0.29,
+   0.455
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-15 02:44 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "雖然蒙彼利埃缺少Pays令中前場威力受限，但索察聯賽排第16兼攻力最弱，已三個月不勝且有N'Gatta停賽，3.9倍主勝仍欠足夠入球本錢支撐。",
+   "m": "勝負",
+   "o": 3.9,
+   "ev": -0.0041,
+   "ps": 0.2554
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.46
+  },
+  "flags": [
+   {
+    "fact": "索察N'Gatta停賽，Nomel及Schübler-Lecart傷缺，Gomel、Masson與Gomis傷癒歸隊（2026-12-14公佈）。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.15 至 +0.05 球",
+    "src": "FCSM官網",
+    "date": "2026-12-14",
+    "ok": true
+   },
+   {
+    "fact": "蒙彼利埃Pays（足踝）及Gueguin傷缺，Megnan上陣成疑，Vidal-Cartoux與Benhattab落選，料派Hatchi首任法乙正選（2026-12-14公佈）。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "AllezPaillade / All Football",
+    "date": "2026-12-14",
+    "ok": true
+   },
+   {
+    "fact": "索察正考慮續用五後衛陣式應戰，預計正選亦排出五後衛加強防守（2026-12-13報道）。",
+    "side": "主",
+    "impact": "小",
+    "rng": "兩隊合計 -0.1 至 -0.25 球",
+    "src": "All Football / Ruedesjoueurs",
+    "date": "2026-12-13",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "融合模型看好大2.5（51.0% vs 市場45.5%），但未反映蒙彼利埃因Pays及Gueguin傷缺、改派Hatchi首任法乙正選而削弱前場磨合與攻力，加上索察考慮續用五後衛陣式且進攻能力薄弱，市場低估大波發生機率具備實質理據。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-15 02:43 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 2.05
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "N'Gatta停賽，Nomel及Schübler-Lecart傷缺；Gomel、Masson與Gomis傷癒歸隊。",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "FCSM官網",
+      "date": "2026-12-14",
+      "ok": true
+     },
+     {
+      "fact": "Pays（足踝）及Gueguin傷缺；Megnan入名單但上陣成疑，Vidal-Cartoux與Benhattab落選。",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "AllezPaillade",
+      "date": "2026-12-14",
+      "ok": true
+     },
+     {
+      "fact": "索察正考慮續用五後衛或改回傳統陣式加強控球。",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "蒙彼利埃因Pays缺陣，料派Hatchi首任法乙正選。",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "All Football",
+      "date": "2026-12-14",
+      "ok": true
+     },
+     {
+      "fact": "索察近5場各項賽事0勝3和2負，聯賽排16且攻力為法乙最弱，已3個月未嘗勝果。",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "src": "OneFootball",
+      "date": "2026-12-14",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-14 22:25 HKT",
+   "lean": [],
+   "p3": [
+    0.25,
+    0.295,
+    0.455
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.46
+   }
+  },
+  "first": {
+   "asof": "2026-12-14 03:50 HKT",
+   "lean": [],
+   "p3": [
+    0.25,
+    0.28,
+    0.47
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.49
+   }
+  },
+  "stage": "late",
+  "bed": 1
  }
 }
