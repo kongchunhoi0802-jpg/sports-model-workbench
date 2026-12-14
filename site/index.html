@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27none%27 stroke=%27%233ecf8e%27 stroke-width=%272%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261214n">
+<link rel="stylesheet" href="style.css?v=20261215a">
 <div id="tip" hidden></div>
 <div id="pk-modal" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -59,6 +59,7 @@
   <!-- 賽程預測 -->
   <section id="tab-pick" class="panel on">
     <div class="pk-head"><h1>今日精選</h1><p class="small mut">只揀勝率 50% 或以上；撳卡片睇原因。</p></div>
+    <div id="hk-alert"></div>
     <div class="seg" id="pk-seg"><button data-sp="all" class="on">全部</button><button data-sp="football">足球</button><button data-sp="nba">NBA</button></div>
     <div class="toolbar">
       <label style="display:none">項目<select id="pk-sp"><option value="all">足球＋NBA</option><option value="football">足球</option><option value="nba">NBA</option></select></label>
@@ -113,7 +114,8 @@
     <div class="toolbar"><div class="seg" id="lv-sport"><button data-s="fb" class="on">足球走地</button><button data-s="nba">NBA 走地</button></div></div>
     <div id="lv-fb">
     <div class="toolbar"><button type="button" id="fb-mine" class="more">睇全部比賽</button><button type="button" id="fb-refresh" class="more">立即更新</button><span class="hint small" id="fb-stamp"></span></div>
-    <div class="lv-how"><b>點用：</b>① 揀一場進行中嘅比賽　② 睇「要幾高先落」　③ 輸入馬會走地賠率，綠色「可以落」先落。比分、時間同紅牌來自 ESPN，可能慢馬會幾十秒，入波或者紅牌之後等更新先好落。</div>
+    <div id="hk-box"></div>
+    <div class="lv-how"><b>點用：</b>上面「馬會走地」會自動讀馬會賠率，有值得買先會列出。下面可以逐場睇，或者自己輸入其他賠率。比分、時間同紅牌來自 ESPN，可能慢馬會幾十秒，入波或者紅牌之後等更新先好落。</div>
     <p class="bad small" id="fb-err"></p>
     <div class="lv-wrap"><div id="fb-list" class="lv-list"></div><div id="fb-detail" class="lv-detail"></div></div>
     </div>
@@ -338,11 +340,11 @@
   </section>
 </main>
 <script>window.__API_BASE__='__PORT_8000__';</script>
-<script src="names.js?v=20261214n"></script>
-<script src="app.js?v=20261214n"></script>
-<script src="live.js?v=20261214n"></script>
-<script src="livefb.js?v=20261214n"></script>
-<script src="sel.js?v=20261214n"></script>
+<script src="names.js?v=20261215a"></script>
+<script src="app.js?v=20261215a"></script>
+<script src="live.js?v=20261215a"></script>
+<script src="livefb.js?v=20261215a"></script>
+<script src="sel.js?v=20261215a"></script>
 <script>if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}</script>
 </body>
 </html>

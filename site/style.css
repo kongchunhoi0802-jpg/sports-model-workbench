@@ -482,3 +482,7 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 #fb-detail table{width:100%;table-layout:auto}
 .hl-fold summary{cursor:pointer}.hl-fold[open] summary{margin-bottom:4px}
 .seg.dnav{flex-wrap:wrap}.seg.dnav button{white-space:nowrap;flex:1 0 auto}
+.hk-panel{border-left:3px solid var(--accent,#2a7)}
+.hk-tip{padding:6px 0;border-top:1px dashed rgba(127,127,127,.3);font-size:14px;line-height:1.5}
+.hk-alert .hk-tip:first-of-type{border-top:0}
+.hk-alert{margin:8px 0}

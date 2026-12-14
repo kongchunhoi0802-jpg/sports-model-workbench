@@ -129,5 +129,9 @@ def login(a:Acc,x_visitor_id:Optional[str]=Header(None)):
 def logout(x_visitor_id:Optional[str]=Header(None)):
     if x_visitor_id: db.execute("DELETE FROM links WHERE visitor=?",[x_visitor_id]);db.commit()
     return {'ok':True}
+import hkjc_live
+@app.get('/api/live_value')
+def live_value(): return hkjc_live.summary()
+if os.environ.get('HKJC_LIVE','1')=='1': hkjc_live.start()
 if __name__=='__main__':
     import uvicorn;uvicorn.run(app,host='0.0.0.0',port=8000)

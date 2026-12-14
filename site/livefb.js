@@ -106,5 +106,31 @@ document.addEventListener('DOMContentLoaded',()=>{
   const r=$('#fb-refresh');if(r)r.addEventListener('click',refresh);
   const mn=$('#fb-mine');if(mn)mn.addEventListener('click',()=>{F.mine=!F.mine;F.sel=null;render();});
 });
-window.__FBLIVE__={F,probs,ouFair,mu,W,betNow,myBets};
+// ---- 馬會走地賠率（後台每 40 秒自動讀，冇開網頁都照記錄）----
+const HK={d:null,t:0,timer:null};
+const hm=ts=>ts?new Date(ts*1000).toLocaleTimeString('zh-HK',{timeZone:'Asia/Hong_Kong',hour:'2-digit',minute:'2-digit',hour12:false}):'—';
+const sg=x=>(x>=0?'+':'')+(x*100).toFixed(1)+'%';
+function tipLine(x){return `<div class="hk-tip"><b>${esc(Z(x.match.split(' vs ')[0]))} vs ${esc(Z(x.match.split(' vs ')[1]||''))}</b>　${esc(x.clock||'')} ${x.sc[0]}:${x.sc[1]}<br>${esc(x.mkt)}：<b>${esc(x.side)}${x.line?' '+esc(x.line):''}</b> @ <b>${x.odds.toFixed(2)}</b>　模型 ${pc(x.p)}　公平價 ${x.fair.toFixed(2)}　期望值 <b class="pos">${sg(x.ev)}</b></div>`;}
+function hkStat(d){if(!d)return '<p class="small mut">馬會走地數據載入中…</p>';
+  if(d.ok===false)return `<p class="bad small"><b>${esc(d.err||'馬會數據停咗')}</b>（最後成功：${hm(d.last_ok)}）。期間唔會有走地提示，亦唔會記錄。</p>`;
+  return `<p class="small mut">馬會數據正常，最後讀取 ${hm(d.upd)}，馬會開咗 ${d.hk_n} 場。${d.err?'<span class="bad">'+esc(d.err)+'</span>':''}</p>`;}
+function hkRec(d){const r=d.rec,c=d.cal;return `<details class="fold small"><summary>走地紙上測試：${r.n} 注（已結算 ${r.settled}，${r.settled?`中 ${r.win}，回報 ${sg(r.roi)}`:'未有結果'}）</summary>
+  <p>每次出提示，後台會鎖死當時嘅時間、比分、馬會賠率同模型概率，賽後自動對數。要大約 100 注先有說服力，之前唔好落重注。</p>
+  ${r.last.length?`<div class="table-wrap"><table class="lv-q"><thead><tr><th>時間</th><th>場次</th><th>揀</th><th>賠率</th><th>期望值</th><th>結果</th></tr></thead><tbody>${r.last.map(x=>`<tr><td>${hm(x.ts)}<br><span class="mut">${Math.round(x.minute)}' ${x.sc[0]}:${x.sc[1]}</span></td><td>${esc(Z(x.match.split(' vs ')[0]))} vs ${esc(Z(x.match.split(' vs ')[1]||''))}</td><td>${esc(x.side)}${x.line!=null&&x.mkt==='入球大細'?' '+x.line:''}</td><td class="mono">${x.odds.toFixed(2)}</td><td>${sg(x.ev)}</td><td>${x.res?`<b class="${x.pnl>0?'pos':x.pnl<0?'neg':'mut'}">${esc(x.res)}</b>${x.fin?' '+x.fin[0]+':'+x.fin[1]:''}`:'未完'}</td></tr>`).join('')}</tbody></table></div>`:''}
+  <p><b>準確度測試（唔使賠率）</b>：第 60／70／80 分鐘自動記低模型估「仲會唔會再入球」，賽後對答案。${c.n?`已有 ${c.n} 個樣本，對數損失 ${c.ll}（越低越準）。`:'未有樣本。'}</p>
+  ${c.by.length?`<table class="lv-q"><thead><tr><th>分鐘</th><th>次數</th><th>模型估再入球</th><th>實際</th></tr></thead><tbody>${c.by.map(b=>`<tr><td>${b[0]}'</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td></tr>`).join('')}</tbody></table>`:''}</details>`;}
+function hkRender(){const d=HK.d;const box=$('#hk-box'),al=$('#hk-alert');const now=(d&&d.ok!==false&&d.now)||[];
+  if(box)box.innerHTML=`<div class="lv-how hk-panel"><b>馬會走地（自動）</b>　${now.length?`而家有 <b class="pos">${now.length}</b> 個值得買：`:'而家冇值得買嘅走地盤口。'}
+    ${now.map(tipLine).join('')}${hkStat(d)}<p class="small mut">條件：期望值 ${d?Math.round(d.ev_min*100):5}% 以上、模型勝率 8%–92%、馬會同 ESPN 比分一致。只計模型有預測嘅聯賽。馬會走地有延遲同暫停，落注前睇清楚賠率仲係咪一樣。</p>${d&&d.rec?hkRec(d):''}</div>`;
+  if(al)al.innerHTML=now.length?`<div class="pk-verdict go hk-alert"><b>走地有 ${now.length} 個值得買（測試中）</b>${now.slice(0,3).map(tipLine).join('')}<button type="button" class="more" id="hk-go">去走地睇詳細</button></div>`:(d&&d.ok===false?`<p class="bad small">${esc(d.err||'馬會走地數據停咗')}，走地提示暫停。</p>`:'');
+  const g=$('#hk-go');if(g)g.onclick=()=>{const b=document.querySelector('#tabs button[data-tab="live"]');if(b)b.click();};
+  const x=F.sel&&rows().find(r=>r.m.id===F.sel);if(x)hkDetail(x);}
+function hkDetail(x){const el=$('#fb-detail');if(!el||!HK.d)return;const r=(HK.d.matches||[]).find(m=>m.k===x.m.k);let h=el.querySelector('.hk-det');if(!h){h=document.createElement('div');h.className='hk-det';el.prepend(h);}
+  if(!r){h.innerHTML='';return;}
+  h.innerHTML=`<div class="lv-how"><b>馬會走地賠率（自動，${hm(HK.d.upd)}）</b>${r.note?`<p class="small amber">${esc(r.note)}</p>`:''}${r.lines.length?`<div class="table-wrap"><table class="lv-q"><thead><tr><th>盤</th><th>馬會</th><th>模型</th><th>公平價</th><th>期望值</th></tr></thead><tbody>${r.lines.map(l=>['大','細'].map(sd=>{const o=sd==='大'?l.oO:l.oU,p=sd==='大'?l.pO:l.pU,f=sd==='大'?l.fO:l.fU,ev=sd==='大'?l.evO:l.evU;return `<tr><td>${sd} ${esc(l.line)}</td><td class="mono">${o.toFixed(2)}</td><td>${pc(p)}</td><td class="mono">${f?f.toFixed(2):'—'}</td><td><b class="${ev>=HK.d.ev_min?'pos':ev>0?'amber':'neg'}">${sg(ev)}</b></td></tr>`;}).join('')).join('')}</tbody></table></div>`:(r.note?'':'<p class="small mut">未開波或者馬會未開走地大細。</p>')}
+  ${r.had?`<p class="small">主客和：主 ${esc(r.had.o.H||'—')}（模型 ${pc(r.had.p[0])}）、和 ${esc(r.had.o.D||'—')}（${pc(r.had.p[1])}）、客 ${esc(r.had.o.A||'—')}（${pc(r.had.p[2])}）</p>`:''}</div>`;}
+async function hkLoad(){if(document.hidden)return;try{const base=(typeof API!=='undefined'?API:'');const r=await fetch(base+'/api/live_value',{cache:'no-store'});if(!r.ok)throw 0;HK.d=await r.json();HK.t=Date.now();}catch(e){if(!HK.d)HK.d={ok:false,err:'走地伺服器暫時連唔到',now:[],matches:[]};}hkRender();}
+document.addEventListener('DOMContentLoaded',()=>{setTimeout(hkLoad,1500);HK.timer=setInterval(hkLoad,40000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-HK.t>30000)hkLoad();});});
+const _render=render;render=function(){_render();if(HK.d)hkRender();};
+window.__FBLIVE__={F,probs,ouFair,mu,W,betNow,myBets,HK};
 })();
