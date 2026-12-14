@@ -1154,8 +1154,13 @@ function myReviews(){if(!REVS||!REVS.length)return [];const legs=[];
   BETS.forEach(b=>{if(b.status==='待定')return;let L=[];if(b.kind==='parlay'){try{L=JSON.parse(b.legs||'[]');}catch(e){}}else L=[{match:b.match,pick:b.pick}];L.forEach(l=>legs.push(l));});
   const norm=t=>String(t||'').replace(/\s+/g,' ').trim().toLowerCase();
   const out=[];REVS.forEach(v=>{const mk=norm(v.home+' vs '+v.away);const mine=legs.filter(l=>norm(l.match)===mk);if(!mine.length)return;
-    const want=new Set(mine.map(l=>norm(l.pick)));const ps=v.picks.filter(p=>want.has(norm(revPickStr(v,p))));
-    out.push({v,picks:ps,unk:ps.length?[]:mine.map(l=>l.pick)});});return out;}
+    const want=new Set(mine.map(l=>norm(l.pick)));let ps=v.picks.filter(p=>want.has(norm(revPickStr(v,p))));
+    // 盤口線唔同（例如你買 大 2.5/3、模型檢討 大 2.5）：同一盤口同一邊就用模型嗰條檢討，註明你買嘅線
+    const nl=t=>norm(t).replace(/[+\-−]?\d+(\.\d+)?(\/[+\-−]?\d+(\.\d+)?)?/g,'').replace(/\s+/g,' ').trim();
+    const nm=t=>nl(t).replace(/^(勝負|大小|讓球)\s*/,'').replace(/\s+/g,'');
+    mine.filter(l=>!ps.some(p=>norm(revPickStr(v,p))===norm(l.pick))).forEach(l=>{const p=v.picks.find(p=>nm(revPickStr(v,p))===nm(l.pick)&&!ps.includes(p));if(p){const n=(String(l.pick).match(/\d+(\.\d+)?(\/\d+(\.\d+)?)?/)||[''])[0],same=n===''||(p.line!=null&&n===String(Math.abs(p.line)));ps.push(Object.assign({},p,same?{}:{mine:l.pick}));}});
+    const bs=BETS.filter(b=>b.kind!=='parlay'&&norm(b.match)===mk&&(b.status==='贏'||b.status==='輸'));
+    out.push({v,picks:ps,unk:ps.length?[]:mine.map(l=>l.pick),w:bs.filter(b=>b.status==='贏').length,l:bs.filter(b=>b.status==='輸').length});});return out;}
 function reviewHTML(list){if(!list||!list.length)return '';
   const TC={'運氣':'rv-luck','模型估錯':'rv-bad','正常波動':'rv-mid','中得穩陣':'rv-ok','中得有啲運氣':'rv-ok','中咗':'rv-ok'};
   const LJ=((DATA.track||{}).learner||{}).judge||{},L=list.flatMap(x=>x.picks.filter(p=>p.pnl<0).map(p=>((LJ[[x.v.sp,x.v.utc,x.v.home,x.v.away,p.m,p.s].join('|')]||{}).v)||p.tag)),cnt=t=>L.filter(g=>g===t).length;
@@ -1163,13 +1168,13 @@ function reviewHTML(list){if(!list||!list.length)return '';
   const exp=SB.length?`<p class="small"><b>你落過 ${SB.length} 注已完場：模型賽前估平均會中 ${ew.toFixed(1)} 注，實際中咗 ${aw} 注</b>${Math.abs(aw-ew)<=Math.max(1,Math.sqrt(ew*(1-ew/SB.length)))?'，同預期差唔多，即係模型冇失準，輸嗰啲係本身估咗會輸嘅部分':aw<ew?'，比預期少，要再觀察多啲注先知係唔係模型問題':'，比預期多，有少少運氣'}。</p>`:'';
   const top=exp+(L.length?`<p class="small">你最近輸咗 ${L.length} 注：運氣 ${cnt('運氣')}、正常波動 ${cnt('正常波動')}、模型估錯 ${cnt('模型估錯')}。「模型估錯」係指嗰場推介嗰邊踢得差過對手，單場唔代表模型壞；同一類情況重複出現先要改。</p>`:'');
   const nba=v=>v.sp==='nba',S=(v,k)=>`${esc(v.st.h[k]??'—')} : ${esc(v.st.a[k]??'—')}`;
-  const rows=list.map(({v,picks,unk})=>{const m={home:v.home,away:v.away,sport:v.sp};
+  const rows=list.map(({v,picks,unk,w,l})=>{const m={home:v.home,away:v.away,sport:v.sp};
     const st=nba(v)?[['命中率 %','fieldGoalPct'],['三分 %','threePointFieldGoalPct'],['籃板','totalRebounds'],['失誤','turnovers']]:[['射門','totalShots'],['射正','shotsOnTarget'],['角球','wonCorners'],['控球 %','possessionPct'],['撲救','saves']];
-    const ps=picks.map(p=>`<div class="rv-p"><span class="rv-r ${p.pnl>0?'pos':p.pnl<0?'neg':'mut'}">${p.pnl>0?'贏':p.pnl<0?'輸':'走盤'}</span><b>${esc(p.m)} ${esc(recLabel(m,p))}</b><span class="small mut">模型 ${Math.round(p.ps*100)}%</span><span class="rv-t ${TC[p.tag]||'rv-mid'}">${esc(p.tag)}</span><p class="small">${esc(p.why)}</p>${(()=>{const J=(((DATA.track||{}).learner||{}).judge||{})[[v.sp,v.utc,v.home,v.away,p.m,p.s].join('|')];return J?`<p class="small"><b>學習員判斷：${esc(J.v)}</b>　${esc(J.why)}</p>`:'';})()}</div>`).join('')+(unk.length?`<p class="small mut">你買咗：${unk.map(esc).join('、')}（呢個盤口冇自動檢討，可以參考下面嘅技術統計）</p>`:'');
+    const ps=picks.map(p=>`<div class="rv-p"><span class="rv-r ${p.pnl>0?'pos':p.pnl<0?'neg':'mut'}">${p.pnl>0?'贏':p.pnl<0?'輸':'走盤'}</span><b>${esc(p.m)} ${esc(recLabel(m,p))}</b><span class="small mut">模型 ${Math.round(p.ps*100)}%</span><span class="rv-t ${TC[p.tag]||'rv-mid'}">${esc(p.tag)}</span>${p.mine?`<p class="small mut">你買嘅係「${esc(p.mine)}」，盤口線唔同，用模型「${esc(p.m)} ${esc(recLabel(m,p))}」嚟檢討</p>`:''}<p class="small">${esc(p.why)}</p>${(()=>{const J=(((DATA.track||{}).learner||{}).judge||{})[[v.sp,v.utc,v.home,v.away,p.m,p.s].join('|')];return J?`<p class="small"><b>學習員判斷：${esc(J.v)}</b>　${esc(J.why)}</p>`:'';})()}</div>`).join('')+(unk.length?`<p class="small mut">你買咗：${unk.map(esc).join('、')}（呢個盤口冇自動檢討，可以參考下面嘅技術統計）</p>`:'');
     const gl=(v.ev||[]).length?`<p class="small mut">${v.ev.map(e=>esc(e[0]+' '+(e[1].includes('Red')?'紅牌':'入球')+'：'+e[2])).join('<br>')}</p>`:'';
     const ai=v.ai?`<div class="rv-ai"><b>AI 檢討（模型推介）：</b>${esc(v.ai.why)}${v.ai.lesson?`<br><span class="mut">下次留意：${esc(v.ai.lesson)}</span>`:''}</div>`:'';
-    const lost=picks.some(p=>p.pnl<0);
-    return `<details class="rv${lost?' lost':''}"><summary><b>${esc(zh(v.home))} ${v.res[0]} : ${v.res[1]} ${esc(zh(v.away))}</b><span class="small mut">${pkTime({utc:v.utc})}　${nba(v)?'NBA':esc(v.lg)}　${picks.filter(p=>p.pnl>0).length} 贏 ${picks.filter(p=>p.pnl<0).length} 輸</span></summary>${ps}
+    const lost=l!=null?l>0:picks.some(p=>p.pnl<0);
+    return `<details class="rv${lost?' lost':''}"><summary><b>${esc(zh(v.home))} ${v.res[0]} : ${v.res[1]} ${esc(zh(v.away))}</b><span class="small mut">${pkTime({utc:v.utc})}　${nba(v)?'NBA':esc(v.lg)}　${w??picks.filter(p=>p.pnl>0).length} 贏 ${l??picks.filter(p=>p.pnl<0).length} 輸</span></summary>${ps}
       <table class="mini rv-st"><thead><tr><th></th><th>${esc(zh(v.home))} : ${esc(zh(v.away))}</th></tr></thead><tbody>${st.filter(([,k])=>v.st.h[k]!=null).map(([n,k])=>`<tr><td>${n}</td><td class="mono">${S(v,k)}</td></tr>`).join('')}</tbody></table>${gl}${ai}</details>`;}).join('');
   return `<details class="pk-safe fold rv-box" open><summary><h3>賽後檢討（你買過嘅）　${list.length} 場</h3></summary><p class="small mut">只檢討你記錄咗、已經完場嘅注，用 ESPN 技術統計睇點解贏／輸。保留最近 7 日。</p>${top}${rows}</details>`;}
 async function renderMyRev(){const el=$('#log-review');if(!el)return;await loadRevs();el.innerHTML=reviewHTML(myReviews())+learnHTML()+clvHTML()+elHTML()+learnerHTML();}
