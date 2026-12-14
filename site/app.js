@@ -1131,8 +1131,11 @@ function aiVoteOld(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut
   const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}
+function verHTML(P){const V=P.ver,O=P.v1;if(!V)return '';const f=(l,x)=>x&&x.n?`${l} ${x.n} 注，回報 ${sgn(x.roi)}`:`${l} 冇記錄`;
+  const g=O&&O.g?Object.entries(O.g).map(([n,v])=>`${n} 差過市場 ${v.toFixed(3)}`).join('、'):'';
+  return `<p class="small pk-aisum"><b>而家用緊新版 ${V.v}（${V.from.slice(5).replace('-','月')}日起）</b>：${V.chg.join('；')}。之後命中率、回報、log loss、否決表現只用新版數據判斷。</p>`+(O?`<p class="small mut pk-aisum">舊版 ${O.v}（${O.span||O.from}）只作對照，唔加埋：${f('被否決',O.veto)}；${f('冇否決',O.pass_)}${g?`。各 AI 勝負機會率：${g}`:''}${O.arena_ll?`。擂台 ${O.arena_ll.n} 場 log loss ${O.arena_ll.arena}，市場 ${O.arena_ll.mkt}`:''}。12月27日檢討會新舊並排比較。</p>`:'');}
 function pkAiSum(){const P=(DATA.track||{}).pkai;if(!P)return '';const f=(l,x)=>x&&x.n?`${l} ${x.n} 注，命中 ${pctS(x.hit)}，回報 ${sgn(x.roi)}`:`${l} 未有結果`;
-  return `<p class="small mut pk-aisum">AI 否決（12月14日改版起）：${f('被否決',P.veto)}；${f('冇否決',P.pass)}。被否決要夠 50 注先知準唔準，詳細睇「更多 › 結論總覽」。</p>`+(P.sup?`<p class="small mut pk-aisum">AI 意見分三組（12月14日改版起：主 AI＋GPT Astra＋GPT，之前嘅唔計）：${f('支持',P.sup)}；${f('冇表態',P.neu)}；${f('多數反對',P.opp)}。每組要夠 50 注先比較得到。</p>`:'')+xpHTML(P.xp,P.xp_ll);}
+  return verHTML(P)+`<p class="small mut pk-aisum">新版 v2 AI 否決（12月14日改版起）：${f('被否決',P.veto)}；${f('冇否決',P.pass)}。被否決要夠 50 注先知準唔準，詳細睇「更多 › 結論總覽」。</p>`+(P.sup?`<p class="small mut pk-aisum">AI 意見分三組（12月14日改版起：主 AI＋GPT Astra＋GPT，之前嘅唔計）：${f('支持',P.sup)}；${f('冇表態',P.neu)}；${f('多數反對',P.opp)}。每組要夠 50 注先比較得到。</p>`:'')+xpHTML(P.xp,P.xp_ll);}
 let REVS=null,REVp=null;
 function loadRevs(){if(!REVp)REVp=(async()=>{try{const r=await fetch(DBASE+'reviews.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;REVS=await r.json();}catch(e){try{const r=await fetch('reviews.json');REVS=r.ok?await r.json():[];}catch(e2){REVS=[];}}return REVS;})();return REVp;}
 function revPickStr(v,p){const m={home:v.home,away:v.away,sport:v.sp};return p.m+' '+recLabel(m,p).replace(zh(v.home),v.home).replace(zh(v.away),v.away);}

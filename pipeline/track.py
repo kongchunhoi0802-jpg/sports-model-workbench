@@ -354,6 +354,12 @@ health_wk={'d7':_hw(7),'all':_hw(0)}
 # AI 同意分組：同「每日精選回顧」一樣，只計真正入過今日精選嘅選項（第一次入榜嗰陣嘅賠率同 AI 意見）
 pkai={g:st([[z[0],g,z[1],z[2],z[3],z[4],z[5],z[7],None,None] for L in pkday.values() for z in L if z[8]==g]) for g in('yes','no','none')}
 pkai['veto']=st([[z[0],'v',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-14' for z in L if len(z)>11 and z[11]]);pkai['pass']=st([[z[0],'p',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d>='2026-12-14' for z in L if not(len(z)>11 and z[11])])  # 新版 AI（搵錯員）由 12/13 開始
+# 版本：新版 v2 由 12/14 起計；舊版 v1（12/13）保留作對照，唔加埋
+pkai['ver']={'v':'v2','from':'2026-12-14','chg':['擂台只留 GPT Astra 同 GPT（停用 DeepSeek Pro、Gemini Pro、Grok、Claude Sonnet）','香港時間 23:00–08:00 唔做擂台','「只揀呢幾注」優先做擂台','擂台每月 ¥100 預算（過咗出通知問你）','上網搵資料試驗分開記錄']}
+_v1=lambda f:st([[z[0],'v',z[1],z[2],z[3],z[4],z[5],z[7],None,None] for d,L in pkday.items() if d=='2026-12-13' for z in L if len(z)>11 and f(z)])
+try: _snap=json.load(open('v1_snapshot.json',encoding='utf-8'))
+except Exception: _snap={}
+pkai['v1']=dict(_snap,veto=_v1(lambda z:z[11]),pass_=_v1(lambda z:not z[11]))
 pkai['xp']={arm:{g:st(L) for g,L in G.items()} for arm,G in XPR.items()}
 # 上網試驗 log loss：同一批場，只睇數據 vs 兩樣一齊 vs 市場
 _XL={'data':[0,0.],'both':[0,0.],'mkt':[0,0.]}
