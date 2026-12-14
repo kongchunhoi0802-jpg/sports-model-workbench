@@ -215,8 +215,10 @@ def _arena_mtd():
     hk=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(hours=8));m0=max(hk.strftime('%Y-%m-01'),'2026-12-15')
     AM=('deepseek','gpt-','grok','claude-sonnet','gemini-3.1-pro')
     return round(sum(v[1] for d,M in C.items() if d>=m0 and d[:7]==hk.strftime('%Y-%m') for mm,v in M.items() if any(a in mm for a in AM)),2)
-AMTD=_arena_mtd();ACAP_HIT=AMTD>=ARENA_CAP
-if ACAP_HIT: print('擂台本月費用',AMTD,'已到上限',ARENA_CAP,'，暫停擂台');ARENA=[]
+# 過咗 ¥100 唔暫停：網站出通知問你要唔要繼續；只有到安全上限（預設 ¥150）先會停，免得冇人睇住無限燒錢
+ARENA_HARD=float(os.environ.get('ARENA_HARD',150))
+AMTD=_arena_mtd();ACAP_HIT=AMTD>=ARENA_CAP;AHARD_HIT=AMTD>=ARENA_HARD
+if AHARD_HIT: print('擂台本月費用',AMTD,'到安全上限',ARENA_HARD,'，暫停擂台');ARENA=[]
 _hk=dt.datetime.now(dt.timezone.utc)+dt.timedelta(hours=8)
 NIGHT=_hk.hour>=23 or _hk.hour<8  # 香港時間 23:00-08:00 你瞓緊：唔做擂台（你要求嘅照做）
 CH_MON=_hk.strftime('%Y-%m');CH_ON=_hk.day>=20 and not ACAP_HIT
@@ -536,7 +538,7 @@ HP['miss']=_miss[:5]
 _soon=[m for sp in('football','nba') for m in M[sp] if 0<(ts(m)-now).total_seconds()/3600<=24]
 HP['n24']=len(_soon);HP['o24']=sum(1 for m in _soon if any(r.get('o') for r in m['mkts']))
 json.dump(HP,open('health.json','w'),ensure_ascii=False)
-M['health']=dict(HP,enabled=bool(prov),arena_mtd=AMTD,arena_cap=ARENA_CAP,arena_cap_hit=ACAP_HIT)
+M['health']=dict(HP,enabled=bool(prov),arena_mtd=AMTD,arena_cap=ARENA_CAP,arena_cap_hit=ACAP_HIT,arena_hard=ARENA_HARD,arena_hard_hit=AHARD_HIT)
 D['generated_at']=now.strftime('%Y-%m-%dT%H:%M:%SZ')
 open('data.json','w').write(json.dumps(D,ensure_ascii=False).replace('NaN','null'))
 print('AI views attached',sum(1 for sp in('football','nba') for m in M[sp] if 'ai' in m),'parlays',len(M['ai_parlays']))

@@ -1269,10 +1269,16 @@ function wirePick(){const g=(id,k,num)=>{const e=$(id);if(!e)return;e.addEventLi
   g('#pk-win','win',1);g('#pk-n','n',1);g('#pk-bank','bank',1);g('#pk-mode','mode');g('#pk-sp','sp');$$('#pk-seg button').forEach(b=>b.addEventListener('click',()=>{const sel=$('#pk-sp');sel.value=b.dataset.sp;if(b.dataset.sp==='nba'&&PK.win<48){$('#pk-win').value='48';PK.win=48;}sel.dispatchEvent(new Event('change'));$$('#pk-seg button').forEach(x=>x.classList.toggle('on',x===b));}));
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#pk-modal').hidden){$('#pk-modal').hidden=true;document.body.classList.remove('noscroll');}});}
 
+function arenaAsk(H){const T=DATA.track||{},R=((T.aiscore||{}).rows||[]).filter(r=>r.name==='GPT Astra'||r.name==='GPT'),K=T.pkai||{};
+  const g=R.map(r=>`${r.name} ${r.n} 場${r.g<0?'好過':'差過'}市場 ${Math.abs(r.g).toFixed(3)}`).join('、'),o=K.opp,u=K.sup;
+  const best=Math.min(...R.map(r=>r.g)),gap=o&&u&&o.n>=5&&u.n>=5?u.roi-o.roi:null;
+  const v=best<0||(gap!=null&&gap>=.1)?'有用，建議繼續':best>=.005&&(gap==null||gap<.1)?'睇落冇乜用，建議等下個月先再開':'未夠數講，可以照你預算決定';
+  const tail=H.arena_hard_hit?`已到安全上限 ¥${H.arena_hard}，擂台而家暫停咗；要繼續就同我講。`:`擂台仍然做緊（唔會自動暫停），到 ¥${H.arena_hard} 先會停。要繼續定暫停，同我講一聲就得。`;
+  return `AI 擂台本月費用 ¥${H.arena_mtd}，已過 ¥${H.arena_cap} 預算。成績：${g||'未有'}${gap!=null?`；AI 支持嘅注回報 ${sgn(u.roi)}，多數反對 ${sgn(o.roi)}`:''}。判斷：${v}。${tail}`;}
 function healthBar(){const el=$('#hlbar');if(!el||!DATA)return;const H=(DATA.markets||{}).health||{},P=[];
   const mi=DATA.generated_at?Math.round((Date.now()-hk(DATA.generated_at))/60000):0;
   if(mi>90)P.push(`數據已經 ${mi>=120?Math.floor(mi/60)+' 小時':mi+' 分鐘'}冇更新，賠率同推介可能過時，落注前請自己再核對。`);
-  if(H.arena_cap_hit)P.push(`AI 擂台已自動暫停：本月擂台費用 ¥${H.arena_mtd} 已到上限 ¥${H.arena_cap}，下個月 1 號自動恢復。主 AI 照常分析。`);
+  if(H.arena_cap_hit)P.push(arenaAsk(H));
   {const A=(DATA.track||{}).aiscore,lim=new Date(Date.now()-3*864e5+8*36e5).toISOString().slice(0,10);for(const l of ((A&&A.log)||[]).filter(l=>l.d>=lim))P.push(`AI 成績表：${l.d.slice(5).replace('-','月')}日 ${l.ai} ${l.to==='cut'?'已停用（你批准，慳錢）':l.to==='off'?'已自動停用':l.to==='trial'?'開始試用返':'已恢復使用'}。${l.why||''}（AI 分析頁「AI 成績表」有詳情）`);}
   if(H.enabled){if(H.nobal)P.push('AI 服務餘額不足，AI 分析暫停咗。');
     else if((H.ai_streak||0)>=3)P.push(`AI 分析連續失敗 ${H.ai_streak} 次${H.ai_ok?'（上次成功：'+hkDate(hk(H.ai_ok)).slice(5).replace('-','月')+'日 '+hkTime(hk(H.ai_ok))+'）':''}，新場次可能未有 AI 意見。`);
