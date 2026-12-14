@@ -38062,79 +38062,139 @@
   "bed": 1
  },
  "football|2026-12-14T20:15:00Z|Benfica|Sp Braga": {
-  "summary": "賓菲加近兩場聯賽狂轟 10 球走勢凌厲，但今仗後防有主力 Tomás Araújo 累積黃牌停賽，前鋒 Jhon Durán 遭紀律處分停賽；布拉加亦有主力翼鋒 Gabri Martínez 停賽及後防 Niakaté 缺陣。盤口深讓球半，考慮到雙方防線均有停賽破綻，大波及客受讓均有一定拉鋸空間。",
-  "risk": "賓菲加近況火力極為兇悍（兩場合計攻入 10 球），一旦早段撕破布拉加防線，客隊有大敗風險導致受讓落空。",
+  "summary": "兩隊均受停賽及傷兵困擾，賓菲加有阿拿奧祖及杜蘭停賽、巴利路傷缺，但近3場狂入14球且急於追趕榜首波圖6分差距；布拉加則有加比馬天尼斯停賽及4名球員傷缺被迫變陣，剛亦負白蘭恩0-1。莊家與融合模型對主勝及大細2.5球評估非常接近（主勝67.7%對65.9%、大2.5球60.0%對60.7%），雙方缺陣影響大致抵銷下盤口缺乏明顯水位優勢，不宜勉強出手。",
+  "risk": "賓菲加近4次對布拉加不勝（3和1負），加上杜蘭、阿拿奧祖停賽及朗格勒上陣成疑，或影響攻守穩定性。",
   "src": [
    {
+    "t": "observador.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0iIKfkg1SvsRnqW9chNmEVJvDFOOGc41dKNyrjGILfIL6iHNP8ihW3_MZs51LYcJZ3xFmrFzUmefn1aTmJCOhJzMIoU5JFLZINFXNPAyPx-p6dKnt-eDdm5LrQcHxczhJYYBuq3CGSgxBOsZPHxjq2duVgEj3XC4Jm4z_G4WkCGcFxxEZoNRR4AhBdIdc75UtfZh_BmpNoW9sXOaUwPEV"
+   },
+   {
+    "t": "observador.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzS1EID7R4a-UE__GhslHaYaOcGyqdJ7G2d_RT7HRzuTJt0KWe-j5Nf4svTewmbzft0sRirs2qX8AkSmomsN9Yy2D6Mf5W_DIrvXRAlhV_69BNoa0m5KpLcQypuOSxPB7absusWCARKcBPicO8dNY3u9xsQMTAEi_svZVy_oRhvAmTPHJON8raXye3ujeSeuaoY2lpnvAC-GQvI9huEgU="
+   },
+   {
     "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1ayXn0yGPcazgPDwSh_fMQSQciKMgkmmE-pwOMGPal0spw37wLYFf0Eys9obiXvbNGoPaQdrQagkQIJGC0DH3O1FQgY1JhunZ7FLJ7jW4e0tS_AwnsiCD83rf2iHmBV6wMzh7yJVgpXqyeOv-OiRUfYWez-RA19MV2CYwtUDyhASgP3OkPRypP_tIWoKYGrxFqLwRLNjOgiTuAQIR5USTMdNsfP8="
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG9BvS1mH5tYTnJRT1FMtrBhHycUUAu0RvE52VtR6leh_9oe3ehqtdwHHf8fnmdAH3vRyq_IRZE1_tJlsB4x3bPWUdM7Q_ewEAsFQUWIhg4TXrc6i8QoSqRARnLzc1bvpA5rwDDePGWxeKEAACT_VrRoVUeTDJZD-eOhUuV0yYGvj9wVHvQLwL8QtBvMkZXvWA72JX2YajOpbwog9a7oh7oPx-kQ=="
    },
    {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIsleeuQoPFdxdCr9AcoQxwWHWbXvDk8Yebv0z6YRam65XHml5wP14nY9h7hrlwEYsPUYDLYjY5blFeesLz0xiREXccZ6qAg6FFEbZq5ZpETUmQTIeof9AS_glpK9EuPrqAuIpRtJswBN4fX9EroP-NQZfrHe2auXZ2sv6CIncJB4M3B3jvtqPzyy8LW-d6lCxbu_GxAp5aDV4N7LeQyW1SYNpJEypbUClhwaMuMDDJ02_uqo="
-   },
-   {
-    "t": "dongqiudi.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZmshoe3jEluO2NioTE1dLaahsZ-Atby-kIHysfpT9DsGqxzYaYNBc70ALRSwsN6QtlTQEFvyGL-KcpNo9hh_1CfXh08IwWS8J6hUUDn36-lCKH2jWQfE6q6lDPg=="
-   },
-   {
-    "t": "tufutbolero.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG16x8lTcQWTYDshUd2vOh_If4mB2lHY_5MVYziSM3qsC-9TLudMyPvGM2Qo9_UGJNjEffMJLFu8yGVF5GjN1xsdZx3m5OcBYydht5dxvJ2-HByccYZwzXtfuV6JIVm3_zGOXranTVFeJkLC1_r-Nd7I1sx5RUGUW62Z29HKC-e96gQKGC_GZUaxdLXJyFl5MwPAPVSBMBiqA=="
+    "t": "ojogo.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9-Un_nfdtGaUf1Udtwaf4zr_tIHV_xU-k_5X1Fs0LjyWLgi4pgaOoTWSHVpNsaNsJv9ES6pTdsXk-NuCocKarJw5a-8nR2XD9APjdPOgpOKdAj7eaWmUp1lIArIYC6879tvx1UOQ_Ta-kAQumP7RKxlIZzUVvLwiB6DYAWGKGwKUQUj4DYVcWl7ibPBRpNWoAq-yiePhfX9ZoDY9Jz98hRs_p_7MGBw=="
    }
   ],
   "p3": [
-   0.65,
-   0.205,
-   0.145
+   0.66,
+   0.2,
+   0.14
   ],
   "ml": null,
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "客",
-    "conf": "低",
-    "o": 1.625
-   }
-  ],
+  "lean": [],
   "auto": true,
-  "asof": "2026-12-14 04:17 HKT",
+  "asof": "2026-12-14 22:38 HKT",
   "lu": false,
   "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "布拉加剛在歐戰輸波，陣中亦有主力停賽，作客光明球場要全取三分難度極高，冷門勝出機率偏低。",
+   "why": "布拉加有加比馬天尼斯停賽及拉格比基、尼亞卡特等四人傷缺被迫變陣，加上剛負白蘭恩0-1，面對近3場攻入14球的賓菲加難見明顯爆冷空間。",
    "m": "勝負",
-   "o": 6.0,
-   "ev": -0.1841,
+   "o": 7.0,
+   "ev": -0.0481,
    "ps": 0.136
   },
   "ou": {
    "line": 2.5,
-   "over": 0.605
+   "over": 0.6
   },
   "flags": [
    {
-    "fact": "賓菲加 Tomás Araújo 累積黃牌停賽，Jhon Durán 遭紀律處分停賽 1 場",
+    "fact": "賓菲加阿拿奧祖、杜蘭停賽，巴希及朗格勒傷疑。",
     "side": "主",
     "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球，客 +0.1 至 +0.2 球",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "Observador",
+    "date": "2026-12-13",
+    "ok": true
+   },
+   {
+    "fact": "賓菲加中場巴利路傷缺。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
     "src": "Sports Mole",
     "date": "2026-12-12",
     "ok": true
    },
    {
-    "fact": "布拉加 Gabri Martínez 領紅停賽，Sikou Niakaté 跟腱傷缺陣",
+    "fact": "布拉加加比馬天尼斯停賽，拉格比基、韋恩德、馬基斯及尼亞卡特傷缺，被迫變陣。",
     "side": "客",
     "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球，主 +0.1 至 +0.2 球",
-    "src": "Sports Mole",
-    "date": "2026-12-12",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "Observador / Conversa de Relvado",
+    "date": "2026-12-13",
+    "ok": true
+   },
+   {
+    "fact": "賓菲加防線微調。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主失球 +0.05 至 +0.15 球",
+    "src": "A Bola",
+    "date": "2026-12-14",
     "ok": true
    }
   ],
-  "conflict": "",
-  "veto": []
+  "conflict": "2026-12-13 Observador 指賓菲加朗格勒傷疑，但 2026-12-14 O Jogo 預計首發將其列入正選。",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-14 22:38 HKT",
+   "odds": []
+  },
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-14 04:17 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低",
+     "o": 1.625
+    }
+   ],
+   "p3": [
+    0.65,
+    0.205,
+    0.145
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.605
+   }
+  },
+  "first": {
+   "asof": "2026-12-14 04:17 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低",
+     "o": 1.625
+    }
+   ],
+   "p3": [
+    0.65,
+    0.205,
+    0.145
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.605
+   }
+  },
+  "stage": "bed",
+  "bed": 1
  }
 }
