@@ -480,3 +480,4 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .fb-o{width:62px!important;-moz-appearance:textfield}.fb-o::-webkit-inner-spin-button{display:none}
 .fb-evo{display:block;white-space:nowrap;margin-top:3px}
 #fb-detail table{width:100%;table-layout:auto}
+.hl-fold summary{cursor:pointer}.hl-fold[open] summary{margin-bottom:4px}

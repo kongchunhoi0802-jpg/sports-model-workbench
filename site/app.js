@@ -1291,13 +1291,16 @@ function healthBar(){const el=$('#hlbar');if(!el||!DATA)return;const H=(DATA.mar
   const mi=DATA.generated_at?Math.round((Date.now()-hk(DATA.generated_at))/60000):0;
   if(mi>90)P.push(`數據已經 ${mi>=120?Math.floor(mi/60)+' 小時':mi+' 分鐘'}冇更新，賠率同推介可能過時，落注前請自己再核對。`);
   if(H.arena_cap_hit)P.push(arenaAsk(H));
-  {const A=(DATA.track||{}).aiscore,lim=new Date(Date.now()-3*864e5+8*36e5).toISOString().slice(0,10);for(const l of ((A&&A.log)||[]).filter(l=>l.d>=lim))P.push(`AI 成績表：${l.d.slice(5).replace('-','月')}日 ${l.ai} ${l.to==='cut'?'已停用（你批准，慳錢）':l.to==='off'?'已自動停用':l.to==='trial'?'開始試用返':'已恢復使用'}。${l.why||''}（AI 分析頁「AI 成績表」有詳情）`);}
+  {const A=(DATA.track||{}).aiscore,lim=new Date(Date.now()-3*864e5+8*36e5).toISOString().slice(0,10),TO={cut:'停用（你批准，慳錢）',off:'自動停用',trial:'開始試用返',on:'恢復使用'},G={};
+   for(const l of ((A&&A.log)||[]).filter(l=>l.d>=lim)){const k=l.d+'|'+l.to;(G[k]=G[k]||[]).push(l);}
+   for(const [k,L] of Object.entries(G)){const [d,to]=k.split('|');  // 同日同類合做一行，撳開先睇原因
+     P.push(`<details class="hl-fold"><summary>AI 成績表：${d.slice(5).replace('-','月')}日${TO[to]||to}：${L.map(l=>esc(l.ai)).join('、')}（撳睇原因）</summary>${L.map(l=>`<span class="small">${esc(l.ai)}：${esc((l.why||'').split('。')[0].replace(/^你批准停用（慳錢）：/,''))}</span>`).join('<br>')}<br><span class="small mut">詳情喺 AI 分析頁「AI 成績表」</span></details>`);}}
   if(H.enabled){if(H.nobal)P.push('AI 服務餘額不足，AI 分析暫停咗。');
     else if((H.ai_streak||0)>=3)P.push(`AI 分析連續失敗 ${H.ai_streak} 次${H.ai_ok?'（上次成功：'+hkDate(hk(H.ai_ok)).slice(5).replace('-','月')+'日 '+hkTime(hk(H.ai_ok))+'）':''}，新場次可能未有 AI 意見。`);
     if((H.ar_streak||0)>=3)P.push(`AI 擂台連續 ${H.ar_streak} 次全部冇回覆。`);
     if((H.miss||[]).length)P.push(`今日精選有 ${H.miss.length} 場 3 小時內開波但未有 AI 分析：${H.miss.map(z=>Array.isArray(z)?esc(zh(z[0]))+' vs '+esc(zh(z[1])):esc(z)).join('、')}。`);}
   if(H.n24>=3&&!H.o24)P.push('未來 24 小時嘅場次全部冇賠率，賠率來源可能出咗問題。');
-  el.hidden=!P.length;el.innerHTML=P.length?'<b>系統提示</b>'+P.map(x=>`<p>${x}</p>`).join(''):'';}
+  el.hidden=!P.length;el.innerHTML=P.length?'<b>系統提示</b>'+P.map(x=>x.startsWith('<details')?x:`<p>${x}</p>`).join(''):'';}
 async function init(){
   const LIVE='https://raw.githubusercontent.com/kongchunhoi0802-jpg/sports-model-workbench/main/data/data.json';
   let live=false;
