@@ -35906,804 +35906,6 @@
   "arena_asof": "2026-12-14 03:02 HKT",
   "arr": 1
  },
- "football|2026-12-14T19:30:00Z|Eldense|Andorra": {
-  "summary": "艾丹斯近期賽程頻密後迎來 9 日充份休賽調節體能，主場體能狀況佔優；安道爾雖有聯賽兩連勝走勢，但門將 Jesús Owono 停賽帶來一定後防隱憂。各莊家盤口與模型推算極為接近，未見任何一方存在顯著博弈價值。",
-  "risk": "西乙賽事普遍節奏膠著且雙方實力接近，一球定勝負或握手言和的隨機性極高。",
-  "src": [
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnfS3zcZKpkUXff0Qg33xB_7sefZa9byHh_FN6dJ7hSqiJ_VKxxk4xSetwPGPPc_R-mNRSL1UdY6mgxhxcy46W9cKza6ujQT_wIC2kjMDMJdLs9b9Kancf3qFRn4H7mJHjnVgKRLIYRTlQ9vZWyN5AX-I="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESDETU72VXeItQ3qGlzoWFGjE5rabFKjNhjy-Bz8Ln6GF1ySBrTojHlT5k0wLbuudacdvQs_4dd0ucI4t1rgF0nLv7B56qs0_BCxWgxWDm6wnUMSfX6BX0BHOEPRKAODJpKH7CzYfbT90Dnn-fZJ_ssCR7tO9RrOr-fxdl6aRjm4578434dgHwXnHgpBxESh_SKvYiqmPhxOw9hRwsrSUnZwM="
-   },
-   {
-    "t": "dongqiudi.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt2UBNP0lfavj9oC2Sqc8K6gM7O-HlEuH6n-ZlU4vh-56fsM9-xJ9Uc4a7OUSAOJtxToE1utRPvlg9bVA60fwyc8e9kXO3S6FLBIk3MtHBEmUHO8zVtO83mc4j"
-   },
-   {
-    "t": "ratingbet.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWccSHRqG3rR-xxhaRG1wRdaDzsLvJcMi7HUK372VRTJ7GXtXX-UoKuDqx5l-3LJ38B86B8ptq_RWwxmkkJMJgo8edF06CUQw7GDBL1A_kimt1DWIQRd181KMOQbohpa6fP9Vawpk9PtbZ0Kz1qWJOZLWU8d5jGvr7xGgjibxFd761LiTRRoe9IzSjEqVhMT0hV_rRSDurKUl6YPb7t46D0VxMMaCDikCuWb2cFPg="
-   }
-  ],
-  "p3": [
-   0.375,
-   0.298,
-   0.327
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-14 03:31 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "客隊安道爾作客賠率約 2.80 且有門將停賽隱憂，面對體能回滿的艾丹斯並無足夠賠率溢價優勢。",
-   "m": "勝負",
-   "o": 2.8,
-   "ev": -0.095,
-   "ps": 0.3232
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.485
-  },
-  "flags": [
-   {
-    "fact": "艾丹斯在經歷 8 日 3 戰後獲得 9 天完整休賽期調節體能",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 +0.05 至 +0.15 球",
-    "src": "All Football",
-    "date": "2026-12-07",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.39,
-     0.3,
-     0.31
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客勝賠率約 2.8，隱含約 35.7%；我估算安道爾客勝僅約 31%，其近況為 2 勝 3 負且有停賽/傷兵，未見值博。",
-     "m": "勝負",
-     "o": 2.8,
-     "ev": -0.095,
-     "ps": 0.3232
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.48
-    },
-    "summary": "艾丹斯有 Fidel、Mariano Carmona、Jesús Clemente、Guille Macho 四名傷兵，安道爾則有 Jesús Owono 停賽及 Alex Calvo、Théo Le Normand 受傷，但預測正選仍顯示兩隊有可用主力。艾丹斯賽前有 9 日休整，安道爾聯賽 2 連勝但整體近況 2 勝 3 負。我估算主勝 39% 大致貼近市場，客勝 31% 比 2.8 賠率隱含約 35.7% 低約 4.7 個百分點，主要因安道爾整體近況不穩兼陣容有缺。大小盤接近 2.5 中位數，未見明顯值博方向。",
-    "flags": [
-     {
-      "fact": "FotMob 列出艾丹斯有 Fidel、Mariano Carmona、Jesús Clemente 及 Guille Macho 受傷，或削弱中前場輪換深度。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.2 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "FotMob 列出安道爾有 Jesús Owono 停賽，Alex Calvo 及 Théo Le Normand 受傷；Sportsgambler 預計 Pau López 把關。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.1 至 -0.2 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "Sportsgambler 於 2026-12-13 公布預計首發：艾丹斯以 4-4-2 排出 Roberto López 與 Manuel Nieto；安道爾以 4-2-3-1 排出 Lautaro De León。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "主 0 至 0.1 球",
-      "src": "Sportsgambler",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "艾丹斯在 8 日 3 戰後，本場賽前有 9 日休賽期調節體能。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.1 至 +0.2 球",
-      "src": "All Football",
-      "date": "2026-12-07",
-      "ok": true
-     },
-     {
-      "fact": "艾丹斯由 Javi Calleja 領軍，未見換教練或輪換消息。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 0 至 0.1 球",
-      "src": "All Football",
-      "date": "2026-12-12",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.39,
-     0.28,
-     0.33
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "安道爾客勝估 33%，低過 2.80 所需嘅 35.7%，亦略低過 3.00 所需嘅 33.3%。主勝同和局亦未達各自報價嘅保本門檻。",
-     "m": "勝負",
-     "o": 2.8,
-     "ev": -0.095,
-     "ps": 0.3232
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.5
-    },
-    "summary": "12 月 13 日只有預計首發，傷停名單同近五場戰績都欠日期，因此未能確認有邊位主力缺陣，亦未有足夠證據按輪換或近況調整。艾丹斯捱過 8 日 3 戰後，賽前有 9 日休息，體能恢復令我略為傾向主隊，但未有近期射正同攻門質量數據支持更高嘅主勝估計。大 2.5 估 50%，接近五五開，因為現有資料未能判斷兩隊有冇足夠實質攻勢支持偏向任何一邊。小 2.5 同樣估 50%，比 1.833 賠率嘅保本門檻低約 4.6 個百分點，未達出手條件。",
-    "flags": [
-     {
-      "fact": "All Football 於 2026-12-07 報道，艾丹斯踢完 8 日 3 戰後，本仗賽前有 9 日休息，可望紓緩短期賽程造成嘅疲勞。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主隊預期入球 +0.0 至 +0.2 球",
-      "src": "All Football",
-      "date": "2026-12-07",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "['系統列出主勝最高價為 2.40，但同一批資料內 DraftKings 主勝報 2.55。主勝保本比較採用本場指定報價 2.55。']",
-    "nd": null,
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.38,
-     0.3,
-     0.32
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "客勝賠率2.8約需35.7%先保本，但傷停日期不明、正式首發未出，加上主隊有休整，不足以判斷客勝被低估。",
-     "m": "勝負",
-     "o": 2.8,
-     "ev": -0.095,
-     "ps": 0.3232
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.49
-    },
-    "summary": "艾丹斯主場對安道爾，盤口主客非常接近。12月7日消息指主隊在8日3戰後獲約9日休整，體能上略有利；FotMob所列雙方傷停沒有發布日期，12月13日預計首發未列入該批缺陣球員，但正式首發仍未公佈，影響難以量化。近況主隊2勝1和2負，客隊2勝3負但聯賽兩連勝。獨立估計主勝38%、和局30%、客勝32%，與所給賠率隱含機會相差不足3個百分點，大小球亦貼近市場，未見可落注價值。",
-    "flags": [
-     {
-      "fact": "艾丹斯經歷8日3戰後，本仗賽前迎來約9日休賽期調節體能",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.05 至 +0.15 球",
-      "src": "All Football",
-      "date": "2026-12-07",
-      "ok": true
-     },
-     {
-      "fact": "艾丹斯Fidel、Mariano Carmona、Jesús Clemente、Guille Macho受傷",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.05 至 -0.30 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "安道爾Jesús Owono停賽，Alex Calvo、Théo Le Normand受傷",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.05 至 -0.25 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "Claude Sonnet": {
-    "p3": [
-     0.4,
-     0.28,
-     0.32
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "安道爾雖然 2 連勝但門將停賽影響防守，估計勝算 32% 低於保本所需 35.7%。",
-     "m": "勝負",
-     "o": 2.8,
-     "ev": -0.095,
-     "ps": 0.3232
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.52
-    },
-    "summary": "安道爾門將 Jesús Owono 停賽，由 Pau López 頂上，防守穩定性存疑。艾丹斯在密集賽程後迎來 9 日休息期，體能恢復良好，主場作戰略佔優勢。安道爾雖然聯賽近況 2 連勝，但門將變動抵銷部分優勢。盤口反映勢均力敵，主隊略受看好但優勢不明顯。",
-    "flags": [
-     {
-      "fact": "安道爾主力門將 Jesús Owono 停賽，改由 Pau López 鎮守",
-      "side": "客",
-      "impact": "中",
-      "rng": "主 +0.1 至 +0.2 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "艾丹斯在 8 日 3 戰後，本仗前迎來 9 日休息期，體能恢復良好",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.05 至 +0.1 球",
-      "src": "All Football",
-      "date": "2026-12-07",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.38,
-     0.29,
-     0.33
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客勝粗估 33%，低過 2.80 所需嘅 35.7%，亦略低過 3.00 所需嘅 33.3%；未有具日期嘅消息證明客隊被低估。",
-     "m": "勝負",
-     "o": 2.8,
-     "ev": -0.095,
-     "ps": 0.3232
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.49
-    },
-    "summary": "All Football 12 月 7 日報道，艾丹斯踢完 8 日 3 戰後有 9 日休整，我只畀主隊輕微體能加成，唔將之前嘅密集賽程當成本仗劣勢。12 月 13 日只有預計首發，FotMob 嘅傷停同近況摘要冇日期，亦冇同期射正或攻門質量數據，所以唔因傳聞缺陣或連勝大幅調整。DraftKings 主讓半球同主勝係同一結果，受讓半球等於客隊不敗；兩邊估值都低過讓球盤保本率逾 3 個百分點，主要係該盤兩邊報價合計水位較高，唔係有新消息支持反方向。大細兩邊估值亦比保本率低逾 3 個百分點：冇足夠攻門質量證據支持偏向任何一邊，而報價本身令兩邊保本率都高過一半。",
-    "flags": [
-     {
-      "fact": "All Football 12 月 7 日報道，艾丹斯經歷 8 日 3 戰後，本仗前有 9 日休整。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.0 至 +0.2 球（相對仍受早前密集賽程拖累嘅情境）",
-      "src": "All Football",
-      "date": "2026-12-07",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "['同一批報價中，『最高價』主勝 2.40 低過 DraftKings 嘅 2.55；未能確認係咪同一時間截取，以題列 DraftKings 價作主要比較。']",
-    "nd": null,
-    "ind": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.39,
-     0.3,
-     0.31
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 2.55
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "安道爾有主力門將停賽，且作客面對休息充足的對手，難以看好。",
-     "m": "勝負",
-     "o": 2.8,
-     "ev": -0.095,
-     "ps": 0.3232
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.48
-    },
-    "summary": "艾丹斯賽前有9日充裕休息，體能佔優。安道爾雖有聯賽兩連勝佳績，但門將Jesús Owono停賽，防線或受影響。主隊賠率稍高，考慮到體能優勢，主勝具一定值博率。",
-    "flags": [
-     {
-      "fact": "艾丹斯賽前有9日休賽期調節體能",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 +0.1 至 +0.2 球",
-      "src": "All Football",
-      "date": "2026-12-07",
-      "ok": true
-     },
-     {
-      "fact": "安道爾門將Jesús Owono停賽",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-14 03:31 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-14（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西乙　主隊 Eldense 對 客隊 Andorra，開賽 UTC 2026-12-14T19:30:00Z\n本地模型預期入球：主 1.68　客 1.34\n- 勝負 主勝 ：賠率 2.55，莊家隱含 37.1%，融合模型 37.7%\n- 勝負 和 ：賠率 3.25，莊家隱含 29.1%，融合模型 30.0%\n- 勝負 客勝 ：賠率 2.8，莊家隱含 33.8%，融合模型 32.3%\n- 大小 大 2.5：賠率 1.909，莊家隱含 49.0%，融合模型 48.2%\n- 大小 小 2.5：賠率 1.833，莊家隱含 51.0%，融合模型 51.8%\n- 讓球 主 -0.5：賠率 2.4，莊家隱含 38.5%，融合模型 36.1%\n- 讓球 客 0.5：賠率 1.5，莊家隱含 61.5%，融合模型 63.9%\n本系統過往實盤（模型推介）：大小 實盤 65 注、回報 +0.8%；勝負 實盤 38 注、回報 -9.1%；讓球 實盤 24 注、回報 -27.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。\n莊家 DraftKings：ml [2.55, 3.25, 2.8]；sp [-0.5, 2.4, 1.5]；tot [2.5, 1.9090909090909092, 1.8333333333333335]\n莊家 Bet365：ml [2.33, 3.2, 3.0]；tot [2.5, 1.95, 1.85]；sp [-0.25, 2.03, 1.78]\n莊家 Bet&Win：ml [2.3, 3.25, 2.75]\n莊家 BetVictor：ml [2.3, 3.25, 2.8]\n莊家 Betfred：ml [2.38, 3.2, 2.8]\n莊家 Paddy Power：ml [2.38, 3.1, 2.75]\n莊家 Sky Bet：ml [2.3, 3.0, 2.63]\n莊家 最高價：ml [2.4, 3.3, 3.0]；tot [2.5, 1.95, 1.91]；sp [-0.25, 2.05, 1.78]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Gerard Piqué criticised for questioning ban length after Spanish player's death\nESPN 新聞標題：Tenerife pay tribute to Jesús de Miguel in first match since his death\nESPN 新聞標題：Goalkeeper banned 12 games for collision that led to Spanish player's death\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵同停賽**\n* [日期不明｜FotMob] 艾丹斯：Fidel、Mariano Carmona、Jesús Clemente、Guille Macho 受傷；安道爾：Jesús Owono 停賽，Alex Calvo、Théo Le Normand 受傷。\n\n**已公佈或預計首發**\n* [2026-12-13｜Sportsgambler] 預計首發：\n  * 艾丹斯（4-4-2）：Ramon Vila；Alejandro Ibarrondo、Floris Smand、Iker Recio、David Ruiz；Jordi Martín、Marcos Bustillo、Justin Smith、Pau Cabanes；Roberto López、Manuel Nieto。\n  * 安道爾（4-2-3-1）：Pau López；Juan Sebastian Serrano、Gael Alonso、Marc Bombardó、Thomas Carrique；Marc Doménech、Hugo Solozábal；Diego Díaz、Hugo Lopez、Moro Sidibe；Lautaro De León。\n  * 已公佈首發：搵唔到。\n\n**換教練或輪換**\n* [2026-12-12｜All Football] 艾丹斯由主教練 Javi Calleja 領軍；換教練或輪換消息：搵唔到。\n\n**最近 5 場成績同狀態**\n* [日期不明｜FotMob] 艾丹斯：2勝1和2負；安道爾：2勝3負（聯賽近況 2 連勝）。\n\n**其他重要新聞**\n* [2026-12-07｜All Football] 艾丹斯在經歷 8 日 3 戰後，本仗賽前迎來 9 日休賽期調節體能。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」16 次，中 5 次（31%），每注平均回報 -15%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 36 場嘅勝負機會率比市場差（平均 log loss 差 +0.005，負數代表好過市場）。你否決過 1 注精選，其中 0 注其實贏咗，如果照買 -1.0 注（負數代表你嘅否決幫到手）。"
- },
- "football|2026-12-14T19:45:00Z|Juventus|Monza": {
-  "summary": "祖雲達斯雖有主場之利且整體實力佔優，但前鋒高路梅安尼停賽，加上盧卡迪利及杜林缺陣削弱中前場戰力；蒙沙近5場聯賽輸3場，且主力射手華利拿有傷上陣成疑。雙方均有主力進攻球員缺陣，祖雲要淨勝兩球以上具一定難度。",
-  "risk": "祖雲達斯剛於歐霸輪換後主場出擊，若早段取得入球或能順利掌控大局，但鋒線缺高路梅安尼把握力始終存疑。",
-  "src": [
-   {
-    "t": "dongqiudi.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOHlNiI51Kn1LPc--gkOQrJu4UkGyVNloqPN8vlWyKXNdNUrPZo8HQuI5wKUWGui-BgmvyNBvUlbN7oqH529a8KotScQdFELa35JEXHFtlS31x2GCjy8wqYuR97A=="
-   },
-   {
-    "t": "juvefc.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuvgz4PiXHfap_JfXY8wWyalJ7bFWTqyMEGs3tu_CdMX-_czSztgF4FFFQZbs5awBw0GH9vixhDLm1zJrY_1mKLl8UZFKFaPYHbzSgxTDyXRKn5OzrXMgbcXPbpCiZPrQfAXuyKKghfBHQIwue5hD8Tf8ydMMZoir2G6BOD5FvJ2gnkvUjXUwb844w6V4D8hNoORhMCcFTsoNlJT21q_nGMAunXN2v"
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqUE0Kp4RssngCBK8rDZe2aVhNgmzd2Vt0OY6X6foB_5ODwpkhC3r2W05fbmp8RTE5PwM7iUiaz_5tjkH0k54EAphGLw-qvX6BbFBZ5yaub6D6KUSJ3t4k7wM8ffi9i8GZr5bdzz7mWeF9QXwx83_Ibav9kRg0__x7re9RT5alvvlncFLxYvclCdl4Tost7ZATvfkDfpO6DWGV6IUv9kGQlyWuzvXL7w=="
-   },
-   {
-    "t": "dongqiudi.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh8ntdac1mVRKtKL-1_-ur_svJSBwq1P4p07cdFAWbfP8aLjDNujqGZUznnPU3iEyAy15O4CYrd338q44L5ZlR3vNAk77u0eM7W7xhDHSYgs5-R66AF-Hcd61vgQ=="
-   }
-  ],
-  "p3": [
-   0.68,
-   0.2,
-   0.12
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-14 03:47 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "蒙沙近5戰3負走勢平平，且頭號射手華利拿有傷上陣成疑，作客攻力受限難以爆冷取勝。",
-   "m": "勝負",
-   "o": 7.0,
-   "ev": -0.2064,
-   "ps": 0.1134
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.54
-  },
-  "flags": [
-   {
-    "fact": "祖雲達斯前鋒高路梅安尼停賽，中場杜林及盧卡迪利傷缺",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.2 至 -0.4 球",
-    "src": "All Football",
-    "date": "2026-12-13",
-    "ok": true
-   },
-   {
-    "fact": "蒙沙後衛比連迪利骨折缺陣，頭號射手華利拿有傷上陣成疑",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "src": "All Football",
-    "date": "2026-12-13",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "arena": {
-   "DeepSeek Pro": {
-    "p3": [
-     0.66,
-     0.21,
-     0.13
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.1
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "祖雲達斯中前場缺員增加不確定性，但蒙沙頭號射手亦有傷，作客爆冷條件不足。",
-     "m": "勝負",
-     "o": 7.0,
-     "ev": -0.2064,
-     "ps": 0.1134
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.51
-    },
-    "summary": "祖雲達斯主場仍明顯強過蒙沙，但高路梅安尼停賽、杜林、盧卡迪利及卡巴傷缺，中前場創造力受損。蒙沙頭號射手華利拿上陣成疑，客隊入球能力進一步削弱。我估主勝約66%、和21%、客勝13%，與市場接近；大2.5賠率偏熱，我估僅51%，因雙方攻擊線缺員而傾向小球。",
-    "flags": [
-     {
-      "fact": "祖雲達斯前鋒高路梅安尼停賽；杜林、盧卡迪利、卡巴傷缺。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.5 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "蒙沙頭號射手華利拿（Gustavo Varela）有傷上陣成疑；比連迪利骨折缺陣。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "祖雲達斯戰畢歐霸後輪換，維卡里奧、卡盧盧及禾達馬迪重返聯賽首發。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.1 至 +0.2 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "['Sports Mole 預計蒙沙由華利拿領銜，但 All Football 指華利拿有傷上陣成疑']",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT": {
-    "p3": [
-     0.69,
-     0.19,
-     0.12
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "祖雲多名球員缺陣令蒙沙有一定爆冷空間，但華利拿上陣成疑，我估客勝只有 12%，低於 7.0 所需嘅 14.3%，亦略低於所附最高客勝賠率 8.2 嘅保本門檻。和局估 19%，同樣低於所附最高和局賠率 5.1 所需嘅 19.6%。",
-     "m": "勝負",
-     "o": 7.0,
-     "ev": -0.2064,
-     "ps": 0.1134
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.55
-    },
-    "summary": "據所附 12 月 13 日報道，祖雲達斯近五場聯賽錄得 3 勝 1 和 1 負，蒙沙則 2 勝 3 負，祖雲仍然較有機會主場贏波。高路梅安尼停賽，加上杜林、盧卡迪利及卡巴傷缺，我估祖雲主勝 69%，較 1.37 嘅保本門檻低約 4 個百分點，亦削弱主讓 1.5 嘅吸引力。祖雲進攻人腳受限，蒙沙頭號射手華利拿亦上陣成疑，所以我估大 2.5 機率為 55%，較 1.714 嘅保本門檻低約 3.3 個百分點。所附資料未有正式首發或近期射正及射門質量數據，近五場戰績只足以判斷大致強弱。",
-    "flags": [
-     {
-      "fact": "All Football 於 12 月 13 日報道，祖雲前鋒高路梅安尼停賽，杜林、盧卡迪利及卡巴因傷缺陣。進攻影響範圍係對幾項缺陣嘅合併估算。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.4 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "All Football 於 12 月 13 日報道，祖雲戰畢歐霸後將輪換，指維卡里奧、卡盧盧及禾達馬迪會重返聯賽首發，仍待正式名單確認。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.2 至 +0.1 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "All Football 於 12 月 13 日報道，蒙沙後衛比連迪利骨折缺陣。",
-      "side": "客",
-      "impact": "小",
-      "rng": "主 +0.0 至 +0.2 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "All Football 於 12 月 13 日報道，蒙沙頭號射手華利拿因傷上陣成疑，實際影響視乎佢能否上陣同可踢幾耐。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.3 至 0.0 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "['Sports Mole 12 月 12 日將華利拿列入蒙沙預計首發，All Football 12 月 13 日則指佢因傷上陣成疑。較新消息增加正選變數，兩則報道都未確認佢最終會否上陣。']",
-    "nd": null,
-    "ind": 1
-   },
-   "Grok": {
-    "p3": [
-     0.66,
-     0.22,
-     0.12
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "蒙沙近況較差且頭號射手成疑，即使祖雲有攻擊手缺陣，客勝仍未高過去水後約12%至13%的市場水平。",
-     "m": "勝負",
-     "o": 7.0,
-     "ev": -0.2064,
-     "ps": 0.1134
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.52
-    },
-    "summary": "祖雲達斯主場對蒙沙，但高路梅安尼停賽，杜林、盧卡迪利同卡巴傷缺，攻擊同中場受損；蒙沙比連迪利骨折缺陣，頭號射手華利拿有傷成疑，近五場聯賽兩勝三負。正式首發未公佈，消息指歐霸後維卡里奧、卡盧盧同禾達馬迪重回聯賽，雙方都冇換帥。我估主勝約66%、和22%、客勝12%，主勝低過1.37未去水約73%，但貼近去水後約67%，因為兩邊攻擊手都唔齊，唔會靠名氣再抬高熱門。大2.5我估約52%，略低過市場去水後約55%；華利拿同時被列入預計攻擊組合又報成疑，資料有衝突。",
-    "flags": [
-     {
-      "fact": "祖雲達斯前鋒高路梅安尼（Randal Kolo Muani）停賽，唔會出戰蒙沙。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.15 至 -0.35 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "祖雲達斯杜林、盧卡迪利、卡巴傷缺；預計首發未包括上述球員。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.45 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "歐霸後輪換，維卡里奧、卡盧盧及禾達馬迪預計重返聯賽首發；正式名單仍未公佈。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.05 至 +0.2 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "蒙沙比連迪利（Samuele Birindelli）骨折缺陣。",
-      "side": "客",
-      "impact": "小",
-      "rng": "主 +0.05 至 +0.2 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "蒙沙頭號射手華利拿（Gustavo Varela）有傷上陣成疑，但12月12日預計陣容仍把他列為領銜之一。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.05 至 -0.25 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "['華利拿於2026-12-13被報有傷成疑，但2026-12-12預計蒙沙由迪安姆、柏仙拿及華利拿領銜，正式首發尚未公佈。']",
-    "nd": null,
-    "ind": 1
-   },
-   "Claude Sonnet": {
-    "p3": [
-     0.7,
-     0.2,
-     0.1
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "蒙沙頭號射手有傷成疑，近況差，客場作戰勝算低",
-     "m": "勝負",
-     "o": 7.0,
-     "ev": -0.2064,
-     "ps": 0.1134
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.57
-    },
-    "summary": "祖雲達斯主場實力佔優，但前鋒高路梅安尼停賽削弱火力。蒙沙頭號射手華利拿有傷成疑，近況差（2勝3負）。祖雲歐霸後主力回歸聯賽，體能狀態佳。市場讓球盤反映祖雲攻力有限，與傷兵情況吻合。",
-    "flags": [
-     {
-      "fact": "祖雲達斯前鋒高路梅安尼（Randal Kolo Muani）停賽",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.4 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "蒙沙頭號射手華利拿（Gustavo Varela）有傷上陣成疑",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.2 至 -0.5 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "祖雲達斯戰畢歐霸後輪換，維卡里奧、卡盧盧、禾達馬迪重返聯賽首發",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.1 至 +0.2 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": null,
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "7.0 嘅保本門檻係 14.3%；祖雲達斯嘅缺陣同蒙沙頭號射手嘅上陣情況都未核實，冇足夠依據判斷客勝機率有冇高過呢條線。",
-     "m": "勝負",
-     "o": 7.0,
-     "ev": -0.2064,
-     "ps": 0.1134
-    },
-    "ou": null,
-    "summary": "你提供嘅 12 月 12 至 13 日摘錄有日期同網站名，但冇原文連結，未能核實賽事、停賽、傷缺同輪換消息，亦冇正式首發可供比較。近五場勝和負只反映賽果，唔足以判斷祖雲達斯有冇足夠高質素攻勢支持讓 1.5 球或大 2.5。資料未核實，唔用賠率代替獨立估算，今場唔出機率、推介或否決。",
-    "flags": [],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "['Sports Mole（2026-12-12）將華利拿列入預計首發，All Football（2026-12-13）指佢有傷上陣成疑；唔係直接矛盾，但較新嘅傷情令舊預測唔宜當成確認。']",
-    "nd": true,
-    "ind": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.65,
-     0.23,
-     0.12
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "中",
-      "o": 2.1
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "蒙沙作客且頭號射手華利拿上陣成疑，缺乏足夠火力爆冷擊敗祖雲達斯。",
-     "m": "勝負",
-     "o": 7.0,
-     "ev": -0.2064,
-     "ps": 0.1134
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.52
-    },
-    "summary": "祖雲達斯剛戰畢歐霸盃，賽程頻密，且中前場有高路梅安尼停賽，杜林及盧卡迪利等主力傷缺，創造力及攻力受損。蒙沙方面，頭號射手華利拿上陣成疑，同樣削弱反擊威脅。考慮到祖雲達斯讓步較深且大盤偏熱，預計今場入球不多，主隊未必能輕鬆大勝。",
-    "flags": [
-     {
-      "fact": "祖雲達斯前鋒高路梅安尼停賽，中場杜林、盧卡迪利傷缺",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.4 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "蒙沙頭號射手華利拿有傷上陣成疑",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     },
-     {
-      "fact": "祖雲達斯剛戰畢歐霸盃，賽程較密",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.1 至 -0.2 球",
-      "src": "All Football",
-      "date": "2026-12-13",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-14 03:47 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-14（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意甲　主隊 Juventus 對 客隊 Monza，開賽 UTC 2026-12-14T19:45:00Z\n本地模型預期入球：主 2.25　客 0.91\n- 勝負 主勝 ：賠率 1.37，莊家隱含 67.2%，融合模型 69.8%\n- 勝負 和 ：賠率 4.7，莊家隱含 19.6%，融合模型 18.9%\n- 勝負 客勝 ：賠率 7.0，莊家隱含 13.2%，融合模型 11.3%\n- 大小 大 2.5：賠率 1.714，莊家隱含 55.1%，融合模型 55.8%\n- 大小 小 2.5：賠率 2.1，莊家隱含 44.9%，融合模型 44.2%\n- 讓球 主 -1.5：賠率 2.05，莊家隱含 45.2%，融合模型 43.9%\n- 讓球 客 1.5：賠率 1.69，莊家隱含 54.8%，融合模型 56.1%\n本系統過往實盤（模型推介）：大小 實盤 65 注、回報 +0.8%；勝負 實盤 38 注、回報 -9.1%；讓球 實盤 24 注、回報 -27.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。 / 下次要留意控球率高唔等於有威脅，面對進攻轉化率低兼零射正嘅客隊唔好盲目博受讓。 / 下次要留意起腳次數多唔代表威脅大，若果射正轉化率偏低，推介大波時就要更加審慎。\n莊家 DraftKings：ml [1.3703703703703702, 4.7, 7.0]；sp [-1.5, 2.05, 1.6896551724137931]；tot [2.5, 1.7142857142857144, 2.1]\n莊家 Bet365：ml [1.42, 4.5, 8.0]；tot [2.5, 1.73, 2.1]；sp [-1.25, 1.93, 1.93]\n莊家 Bet&Win：ml [1.43, 4.75, 7.0]\n莊家 BetVictor：ml [1.4, 4.5, 7.0]\n莊家 Betfred：ml [1.4, 5.0, 7.5]\n莊家 Paddy Power：ml [1.36, 4.75, 6.5]\n莊家 Sky Bet：ml [1.4, 4.75, 6.5]\n莊家 Betfair 交易所：ml [1.45, 5.1, 8.2]；tot [2.5, 1.74, 2.22]；sp [-1.25, 1.97, 1.94]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Napoli vs. AC Milan: TV channel, kick-off time (Sun Nov 22)\nESPN 新聞標題：Unbeaten Lazio extend Serie A lead with derby win as Roma coach sent off\nESPN 新聞標題：PSV make improved bid for Kevin De Bruyne, Napoli star open to move - sources\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**  \n[2026-12-13｜All Football] 祖雲達斯：前鋒高路梅安尼（Randal Kolo Muani）停賽；杜林、盧卡迪利、卡巴傷缺。蒙沙：比連迪利（Samuele Birindelli）骨折缺陣，頭號射手華利拿（Gustavo Varela）有傷上陣成疑。\n\n**預計首發**  \n[2026-12-12｜Sports Mole] 正式首發尚未公佈。預計祖雲達斯（3-4-2-1）：維卡里奧；卡盧盧、巴爾馬、盧卡美；施歷、麥堅尼、卡普美拿斯、甘比亞素；干斯卡奧、艾拉積碧高域；禾達馬迪。蒙沙預計由迪安姆、柏仙拿及華利拿等人領銜。\n\n**換教練或輪換**  \n[2026-12-13｜All Football] 雙方均無換帥（祖雲主帥史巴列堤、蒙沙主帥尤歷）。祖雲達斯戰畢歐霸後輪換，維卡里奧、卡盧盧及禾達馬迪重返聯賽首發。\n\n**最近 5 場成績**  \n[2026-12-13｜FutAve] 祖雲達斯聯賽 3 勝 1 和 1 負；蒙沙聯賽 2 勝 3 負。\n\n**其他重要新聞**  \n[2026-12-13｜All Football] 祖雲主帥史巴列堤賽前取消出席新聞發布會，專注備戰。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」16 次，中 5 次（31%），每注平均回報 -15%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 19 注，平均回報 +4%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 36 場嘅勝負機會率比市場差（平均 log loss 差 +0.005，負數代表好過市場）。你否決過 1 注精選，其中 0 注其實贏咗，如果照買 -1.0 注（負數代表你嘅否決幫到手）。"
- },
  "football|2026-12-14T17:00:00Z|Kifisia|OFI Crete": {
   "summary": "基菲西亞上輪聯賽 4-1 大勝態勇，今仗僅安東尼斯傷缺並迎來庫蘇路斯及謝臣蘇沙復出；OFI 雖於聯賽三連勝且不失球，但剛於歐霸 1-6 慘敗予賓菲加後由里斯本返國，球員帶疲勞並擬作小輪換，加上布哈拉基斯停賽及兩名球員傷缺。盤口方面，DraftKings 主勝 2.05（隱含 46.2%）較平均市場價（2.18）及融合模型（41.7%）進取，已反映客隊歐戰疲勞與缺陣因素；各選項經調整後均欠明顯值博空間。",
   "risk": "OFI 近三場聯賽全勝兼保持清白之身，若輪換後體能影響比預期細而主隊未能延續上輪進攻效率，和局或客隊偷雞風險仍在。",
@@ -38258,5 +37460,856 @@
    }
   },
   "arena_asof": "2026-12-14 01:50 HKT"
+ },
+ "football|2026-12-14T19:30:00Z|Eldense|Andorra": {
+  "summary": "系統未提供最近兩星期內有日期嘅具體傷病、停賽或陣容事實，因此只能以融合模型與莊家隱含勝率比較。勝負盤模型與市場差距極小；大細盤模型稍為看好大2.5，但未足以形成明確優勢。讓球客0.5模型較市場高約2.5個百分點，惟讓球模型過往實盤回報為負，宜審慎。",
+  "risk": "缺乏近期陣容、傷病與戰意資訊；讓球盤模型與市場雖有分歧，但過往讓球實盤回報為負，不宜放大參考。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-15 01:12 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "和",
+   "view": "不確定",
+   "why": "和局賠率3.3屬冷門，模型隱含30.0%稍高於市場28.6%，但差距小且無具體事實支持被低估。",
+   "m": "勝負",
+   "o": 3.3,
+   "ev": -0.01,
+   "ps": 0.3
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.482
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-14 03:31 HKT",
+   "lean": [],
+   "p3": [
+    0.375,
+    0.298,
+    0.327
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.485
+   }
+  },
+  "first": {
+   "asof": "2026-12-14 03:31 HKT",
+   "lean": [],
+   "p3": [
+    0.375,
+    0.298,
+    0.327
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.485
+   }
+  },
+  "stage": "bed",
+  "bed": 1,
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.39,
+     0.3,
+     0.31
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝賠率約 2.8，隱含約 35.7%；我估算安道爾客勝僅約 31%，其近況為 2 勝 3 負且有停賽/傷兵，未見值博。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "艾丹斯有 Fidel、Mariano Carmona、Jesús Clemente、Guille Macho 四名傷兵，安道爾則有 Jesús Owono 停賽及 Alex Calvo、Théo Le Normand 受傷，但預測正選仍顯示兩隊有可用主力。艾丹斯賽前有 9 日休整，安道爾聯賽 2 連勝但整體近況 2 勝 3 負。我估算主勝 39% 大致貼近市場，客勝 31% 比 2.8 賠率隱含約 35.7% 低約 4.7 個百分點，主要因安道爾整體近況不穩兼陣容有缺。大小盤接近 2.5 中位數，未見明顯值博方向。",
+    "flags": [
+     {
+      "fact": "FotMob 列出艾丹斯有 Fidel、Mariano Carmona、Jesús Clemente 及 Guille Macho 受傷，或削弱中前場輪換深度。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.2 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "FotMob 列出安道爾有 Jesús Owono 停賽，Alex Calvo 及 Théo Le Normand 受傷；Sportsgambler 預計 Pau López 把關。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.1 至 -0.2 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "Sportsgambler 於 2026-12-13 公布預計首發：艾丹斯以 4-4-2 排出 Roberto López 與 Manuel Nieto；安道爾以 4-2-3-1 排出 Lautaro De León。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "主 0 至 0.1 球",
+      "src": "Sportsgambler",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "艾丹斯在 8 日 3 戰後，本場賽前有 9 日休賽期調節體能。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.1 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     },
+     {
+      "fact": "艾丹斯由 Javi Calleja 領軍，未見換教練或輪換消息。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 0 至 0.1 球",
+      "src": "All Football",
+      "date": "2026-12-12",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.39,
+     0.28,
+     0.33
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "安道爾客勝估 33%，低過 2.80 所需嘅 35.7%，亦略低過 3.00 所需嘅 33.3%。主勝同和局亦未達各自報價嘅保本門檻。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    },
+    "summary": "12 月 13 日只有預計首發，傷停名單同近五場戰績都欠日期，因此未能確認有邊位主力缺陣，亦未有足夠證據按輪換或近況調整。艾丹斯捱過 8 日 3 戰後，賽前有 9 日休息，體能恢復令我略為傾向主隊，但未有近期射正同攻門質量數據支持更高嘅主勝估計。大 2.5 估 50%，接近五五開，因為現有資料未能判斷兩隊有冇足夠實質攻勢支持偏向任何一邊。小 2.5 同樣估 50%，比 1.833 賠率嘅保本門檻低約 4.6 個百分點，未達出手條件。",
+    "flags": [
+     {
+      "fact": "All Football 於 2026-12-07 報道，艾丹斯踢完 8 日 3 戰後，本仗賽前有 9 日休息，可望紓緩短期賽程造成嘅疲勞。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球 +0.0 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "['系統列出主勝最高價為 2.40，但同一批資料內 DraftKings 主勝報 2.55。主勝保本比較採用本場指定報價 2.55。']",
+    "nd": null,
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.38,
+     0.3,
+     0.32
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "客勝賠率2.8約需35.7%先保本，但傷停日期不明、正式首發未出，加上主隊有休整，不足以判斷客勝被低估。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "艾丹斯主場對安道爾，盤口主客非常接近。12月7日消息指主隊在8日3戰後獲約9日休整，體能上略有利；FotMob所列雙方傷停沒有發布日期，12月13日預計首發未列入該批缺陣球員，但正式首發仍未公佈，影響難以量化。近況主隊2勝1和2負，客隊2勝3負但聯賽兩連勝。獨立估計主勝38%、和局30%、客勝32%，與所給賠率隱含機會相差不足3個百分點，大小球亦貼近市場，未見可落注價值。",
+    "flags": [
+     {
+      "fact": "艾丹斯經歷8日3戰後，本仗賽前迎來約9日休賽期調節體能",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.05 至 +0.15 球",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     },
+     {
+      "fact": "艾丹斯Fidel、Mariano Carmona、Jesús Clemente、Guille Macho受傷",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.05 至 -0.30 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "安道爾Jesús Owono停賽，Alex Calvo、Théo Le Normand受傷",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.05 至 -0.25 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.4,
+     0.28,
+     0.32
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "安道爾雖然 2 連勝但門將停賽影響防守，估計勝算 32% 低於保本所需 35.7%。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "安道爾門將 Jesús Owono 停賽，由 Pau López 頂上，防守穩定性存疑。艾丹斯在密集賽程後迎來 9 日休息期，體能恢復良好，主場作戰略佔優勢。安道爾雖然聯賽近況 2 連勝，但門將變動抵銷部分優勢。盤口反映勢均力敵，主隊略受看好但優勢不明顯。",
+    "flags": [
+     {
+      "fact": "安道爾主力門將 Jesús Owono 停賽，改由 Pau López 鎮守",
+      "side": "客",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.2 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "艾丹斯在 8 日 3 戰後，本仗前迎來 9 日休息期，體能恢復良好",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.05 至 +0.1 球",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.38,
+     0.29,
+     0.33
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝粗估 33%，低過 2.80 所需嘅 35.7%，亦略低過 3.00 所需嘅 33.3%；未有具日期嘅消息證明客隊被低估。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "All Football 12 月 7 日報道，艾丹斯踢完 8 日 3 戰後有 9 日休整，我只畀主隊輕微體能加成，唔將之前嘅密集賽程當成本仗劣勢。12 月 13 日只有預計首發，FotMob 嘅傷停同近況摘要冇日期，亦冇同期射正或攻門質量數據，所以唔因傳聞缺陣或連勝大幅調整。DraftKings 主讓半球同主勝係同一結果，受讓半球等於客隊不敗；兩邊估值都低過讓球盤保本率逾 3 個百分點，主要係該盤兩邊報價合計水位較高，唔係有新消息支持反方向。大細兩邊估值亦比保本率低逾 3 個百分點：冇足夠攻門質量證據支持偏向任何一邊，而報價本身令兩邊保本率都高過一半。",
+    "flags": [
+     {
+      "fact": "All Football 12 月 7 日報道，艾丹斯經歷 8 日 3 戰後，本仗前有 9 日休整。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.0 至 +0.2 球（相對仍受早前密集賽程拖累嘅情境）",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "['同一批報價中，『最高價』主勝 2.40 低過 DraftKings 嘅 2.55；未能確認係咪同一時間截取，以題列 DraftKings 價作主要比較。']",
+    "nd": null,
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.39,
+     0.3,
+     0.31
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 2.55
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "安道爾有主力門將停賽，且作客面對休息充足的對手，難以看好。",
+     "m": "勝負",
+     "o": 2.8,
+     "ev": -0.095,
+     "ps": 0.3232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.48
+    },
+    "summary": "艾丹斯賽前有9日充裕休息，體能佔優。安道爾雖有聯賽兩連勝佳績，但門將Jesús Owono停賽，防線或受影響。主隊賠率稍高，考慮到體能優勢，主勝具一定值博率。",
+    "flags": [
+     {
+      "fact": "艾丹斯賽前有9日休賽期調節體能",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-07",
+      "ok": true
+     },
+     {
+      "fact": "安道爾門將Jesús Owono停賽",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-14 03:31 HKT"
+ },
+ "football|2026-12-14T19:45:00Z|Juventus|Monza": {
+  "summary": "祖記近5場錄得4勝1負，但今仗陣容受嚴重傷停及輪換影響，缺杜林等6名傷兵及梅安尼停賽，且據報擬作大輪換。蒙沙近5場2勝3負，同樣缺5名球員及有華利拿上陣成疑（預計首發與傷停名單略有出入）。融合模型主勝 69.8% 僅略高於莊家隱含 67.5%，加上雙方均有多名主力缺陣及主隊輪換因素，讓球 -1.5 及大小球 2.5 盤口定價與實際形勢接近，未見明顯值博空間。",
+  "risk": "祖記實際正選輪換幅度及華利拿最終能否上陣，將直接影響兩隊進攻轉化率與總入球走勢。",
+  "src": [
+   {
+    "t": "football-italia.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELMi6oS5CTPiF2aX5xq5EqhK-M99oZi2Ui9SYqiGMyfAuLNeybn1T2L15IW1-DQ2HAZYsEacZBlyv2UbmEa6L9jYNmETEF3fGbZiptixCYoM87rcM4bO4j_WcDDnQX_kHaKPlQpRfu9KWKDYfQ4umCivaohJYAB1dEH9qr"
+   },
+   {
+    "t": "juventus.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENUf1qbHTKBXFg8pVCeV-D-SfuYkQZ3va2W7OzPwF_C5rtrClXN8uxgrEKxVHwslMY1nv_F16dEwV8maVxZIiQUQS9xNFwblspg3lCXHoyon2vCHNQuS3RxLDeD3h6P2_9PkXUvhUn0RMxURPana0lyLkZjqfssaljrj83QHdQSpgjtz-ooddjFSPwNa8CoVxd"
+   },
+   {
+    "t": "goal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEePYnAiwYxsGO_OufqhItRFSwuSqiswDWl0kaRLCihVmJqtxFyw5toUY0mwharJo73FCh0lvrRAG5L1lQ1Qq6yJ4mREZ09hbDMJU2Ped1SDyPN1KkokkdWZKA08W7Ta0jXpxhCF6_WA6tbSnAngzSRoJoEE22Brv_BLLO-HPThV95c_PPPV46xgbCA7QDI7oS7cZhSCz0Bj03-"
+   },
+   {
+    "t": "juvefc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_1r4ZZhzRQTMKJqoLek5iwjw1nfPU_0WEk2InC7mIl_OL-yY0mm_R2pHduwL-rE2oYH16A7rY6OnR77hYVVOLI4KFAhgwwqD1d4Pz01GqvF4gcXpgRm3dATzkzXlsjbXvnn5nrGcjbqg3Ww650Bw2405kzWPIe6aGhNg_PRi7A-52FCkFJYBZPz6qXV3i_xW4V7NzdMFwtdv_BQX9EJwrPEJECoKn"
+   }
+  ],
+  "p3": [
+   0.665,
+   0.205,
+   0.13
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-15 01:17 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "雖然祖記擬大輪換及有7人傷停，但蒙沙自身亦缺5人且華利拿上陣成疑，加上近5場僅2勝3負，7.5至8.2倍客勝賠率未見明顯被低估。",
+   "m": "勝負",
+   "o": 7.5,
+   "ev": -0.1497,
+   "ps": 0.1134
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.535
+  },
+  "flags": [
+   {
+    "fact": "祖記據報擬在今仗進行大輪換（未公佈正式正選前之消息）。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.35 球",
+    "src": "Juvefc",
+    "date": "2026-12-13",
+    "ok": true
+   },
+   {
+    "fact": "祖記共有7人缺陣，包括杜林等6名傷兵及梅安尼停賽。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "Football Italia",
+    "date": "2026-12-14",
+    "ok": true
+   },
+   {
+    "fact": "蒙沙有5名球員缺陣及華利拿上陣成疑（GOAL 預計首發仍列華利拿在陣中）。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "Football Italia",
+    "date": "2026-12-14",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-15 01:17 HKT",
+   "odds": []
+  },
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-14 03:47 HKT",
+   "lean": [],
+   "p3": [
+    0.68,
+    0.2,
+    0.12
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.54
+   }
+  },
+  "first": {
+   "asof": "2026-12-14 03:47 HKT",
+   "lean": [],
+   "p3": [
+    0.68,
+    0.2,
+    0.12
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.54
+   }
+  },
+  "stage": "bed",
+  "bed": 1,
+  "arena": {
+   "DeepSeek Pro": {
+    "p3": [
+     0.66,
+     0.21,
+     0.13
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.1
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "祖雲達斯中前場缺員增加不確定性，但蒙沙頭號射手亦有傷，作客爆冷條件不足。",
+     "m": "勝負",
+     "o": 7.0,
+     "ev": -0.2064,
+     "ps": 0.1134
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.51
+    },
+    "summary": "祖雲達斯主場仍明顯強過蒙沙，但高路梅安尼停賽、杜林、盧卡迪利及卡巴傷缺，中前場創造力受損。蒙沙頭號射手華利拿上陣成疑，客隊入球能力進一步削弱。我估主勝約66%、和21%、客勝13%，與市場接近；大2.5賠率偏熱，我估僅51%，因雙方攻擊線缺員而傾向小球。",
+    "flags": [
+     {
+      "fact": "祖雲達斯前鋒高路梅安尼停賽；杜林、盧卡迪利、卡巴傷缺。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.5 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "蒙沙頭號射手華利拿（Gustavo Varela）有傷上陣成疑；比連迪利骨折缺陣。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "祖雲達斯戰畢歐霸後輪換，維卡里奧、卡盧盧及禾達馬迪重返聯賽首發。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.1 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "['Sports Mole 預計蒙沙由華利拿領銜，但 All Football 指華利拿有傷上陣成疑']",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT": {
+    "p3": [
+     0.69,
+     0.19,
+     0.12
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "祖雲多名球員缺陣令蒙沙有一定爆冷空間，但華利拿上陣成疑，我估客勝只有 12%，低於 7.0 所需嘅 14.3%，亦略低於所附最高客勝賠率 8.2 嘅保本門檻。和局估 19%，同樣低於所附最高和局賠率 5.1 所需嘅 19.6%。",
+     "m": "勝負",
+     "o": 7.0,
+     "ev": -0.2064,
+     "ps": 0.1134
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "summary": "據所附 12 月 13 日報道，祖雲達斯近五場聯賽錄得 3 勝 1 和 1 負，蒙沙則 2 勝 3 負，祖雲仍然較有機會主場贏波。高路梅安尼停賽，加上杜林、盧卡迪利及卡巴傷缺，我估祖雲主勝 69%，較 1.37 嘅保本門檻低約 4 個百分點，亦削弱主讓 1.5 嘅吸引力。祖雲進攻人腳受限，蒙沙頭號射手華利拿亦上陣成疑，所以我估大 2.5 機率為 55%，較 1.714 嘅保本門檻低約 3.3 個百分點。所附資料未有正式首發或近期射正及射門質量數據，近五場戰績只足以判斷大致強弱。",
+    "flags": [
+     {
+      "fact": "All Football 於 12 月 13 日報道，祖雲前鋒高路梅安尼停賽，杜林、盧卡迪利及卡巴因傷缺陣。進攻影響範圍係對幾項缺陣嘅合併估算。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.4 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "All Football 於 12 月 13 日報道，祖雲戰畢歐霸後將輪換，指維卡里奧、卡盧盧及禾達馬迪會重返聯賽首發，仍待正式名單確認。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.2 至 +0.1 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "All Football 於 12 月 13 日報道，蒙沙後衛比連迪利骨折缺陣。",
+      "side": "客",
+      "impact": "小",
+      "rng": "主 +0.0 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "All Football 於 12 月 13 日報道，蒙沙頭號射手華利拿因傷上陣成疑，實際影響視乎佢能否上陣同可踢幾耐。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.3 至 0.0 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "['Sports Mole 12 月 12 日將華利拿列入蒙沙預計首發，All Football 12 月 13 日則指佢因傷上陣成疑。較新消息增加正選變數，兩則報道都未確認佢最終會否上陣。']",
+    "nd": null,
+    "ind": 1
+   },
+   "Grok": {
+    "p3": [
+     0.66,
+     0.22,
+     0.12
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "蒙沙近況較差且頭號射手成疑，即使祖雲有攻擊手缺陣，客勝仍未高過去水後約12%至13%的市場水平。",
+     "m": "勝負",
+     "o": 7.0,
+     "ev": -0.2064,
+     "ps": 0.1134
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "祖雲達斯主場對蒙沙，但高路梅安尼停賽，杜林、盧卡迪利同卡巴傷缺，攻擊同中場受損；蒙沙比連迪利骨折缺陣，頭號射手華利拿有傷成疑，近五場聯賽兩勝三負。正式首發未公佈，消息指歐霸後維卡里奧、卡盧盧同禾達馬迪重回聯賽，雙方都冇換帥。我估主勝約66%、和22%、客勝12%，主勝低過1.37未去水約73%，但貼近去水後約67%，因為兩邊攻擊手都唔齊，唔會靠名氣再抬高熱門。大2.5我估約52%，略低過市場去水後約55%；華利拿同時被列入預計攻擊組合又報成疑，資料有衝突。",
+    "flags": [
+     {
+      "fact": "祖雲達斯前鋒高路梅安尼（Randal Kolo Muani）停賽，唔會出戰蒙沙。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.15 至 -0.35 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "祖雲達斯杜林、盧卡迪利、卡巴傷缺；預計首發未包括上述球員。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.45 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "歐霸後輪換，維卡里奧、卡盧盧及禾達馬迪預計重返聯賽首發；正式名單仍未公佈。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.05 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "蒙沙比連迪利（Samuele Birindelli）骨折缺陣。",
+      "side": "客",
+      "impact": "小",
+      "rng": "主 +0.05 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "蒙沙頭號射手華利拿（Gustavo Varela）有傷上陣成疑，但12月12日預計陣容仍把他列為領銜之一。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.05 至 -0.25 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "['華利拿於2026-12-13被報有傷成疑，但2026-12-12預計蒙沙由迪安姆、柏仙拿及華利拿領銜，正式首發尚未公佈。']",
+    "nd": null,
+    "ind": 1
+   },
+   "Claude Sonnet": {
+    "p3": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "蒙沙頭號射手有傷成疑，近況差，客場作戰勝算低",
+     "m": "勝負",
+     "o": 7.0,
+     "ev": -0.2064,
+     "ps": 0.1134
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.57
+    },
+    "summary": "祖雲達斯主場實力佔優，但前鋒高路梅安尼停賽削弱火力。蒙沙頭號射手華利拿有傷成疑，近況差（2勝3負）。祖雲歐霸後主力回歸聯賽，體能狀態佳。市場讓球盤反映祖雲攻力有限，與傷兵情況吻合。",
+    "flags": [
+     {
+      "fact": "祖雲達斯前鋒高路梅安尼（Randal Kolo Muani）停賽",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.4 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "蒙沙頭號射手華利拿（Gustavo Varela）有傷上陣成疑",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.5 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "祖雲達斯戰畢歐霸後輪換，維卡里奧、卡盧盧、禾達馬迪重返聯賽首發",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.1 至 +0.2 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": null,
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "7.0 嘅保本門檻係 14.3%；祖雲達斯嘅缺陣同蒙沙頭號射手嘅上陣情況都未核實，冇足夠依據判斷客勝機率有冇高過呢條線。",
+     "m": "勝負",
+     "o": 7.0,
+     "ev": -0.2064,
+     "ps": 0.1134
+    },
+    "ou": null,
+    "summary": "你提供嘅 12 月 12 至 13 日摘錄有日期同網站名，但冇原文連結，未能核實賽事、停賽、傷缺同輪換消息，亦冇正式首發可供比較。近五場勝和負只反映賽果，唔足以判斷祖雲達斯有冇足夠高質素攻勢支持讓 1.5 球或大 2.5。資料未核實，唔用賠率代替獨立估算，今場唔出機率、推介或否決。",
+    "flags": [],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "['Sports Mole（2026-12-12）將華利拿列入預計首發，All Football（2026-12-13）指佢有傷上陣成疑；唔係直接矛盾，但較新嘅傷情令舊預測唔宜當成確認。']",
+    "nd": true,
+    "ind": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.65,
+     0.23,
+     0.12
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "中",
+      "o": 2.1
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "蒙沙作客且頭號射手華利拿上陣成疑，缺乏足夠火力爆冷擊敗祖雲達斯。",
+     "m": "勝負",
+     "o": 7.0,
+     "ev": -0.2064,
+     "ps": 0.1134
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "祖雲達斯剛戰畢歐霸盃，賽程頻密，且中前場有高路梅安尼停賽，杜林及盧卡迪利等主力傷缺，創造力及攻力受損。蒙沙方面，頭號射手華利拿上陣成疑，同樣削弱反擊威脅。考慮到祖雲達斯讓步較深且大盤偏熱，預計今場入球不多，主隊未必能輕鬆大勝。",
+    "flags": [
+     {
+      "fact": "祖雲達斯前鋒高路梅安尼停賽，中場杜林、盧卡迪利傷缺",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.4 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "蒙沙頭號射手華利拿有傷上陣成疑",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     },
+     {
+      "fact": "祖雲達斯剛戰畢歐霸盃，賽程較密",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 -0.2 球",
+      "src": "All Football",
+      "date": "2026-12-13",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-14 03:47 HKT"
  }
 }
