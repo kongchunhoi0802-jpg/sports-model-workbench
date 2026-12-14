@@ -21440,7 +21440,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-13T17:00:00Z|Parma|Fiorentina": {
   "sp": "football",
@@ -21558,7 +21558,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-13T17:30:00Z|Sociedad|Getafe": {
   "sp": "football",
@@ -21686,7 +21686,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-13T18:30:00Z|Werder Bremen|Leverkusen": {
   "sp": "football",
@@ -21819,7 +21819,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-13T19:00:00Z|Crystal Palace|Man United": {
   "sp": "football",
@@ -22069,7 +22069,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-13T19:45:00Z|Lyon|Marseille": {
   "sp": "football",
@@ -22197,7 +22197,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-13T20:00:00Z|Real Madrid|Osasuna": {
   "sp": "football",
@@ -22335,6 +22335,6 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  }
 }
