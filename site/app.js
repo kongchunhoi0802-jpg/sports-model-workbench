@@ -45,6 +45,7 @@ function barHTML(p,sport){
 }
 const TAB2=new Set(['test','sum','rec','board','review','backtest','lab','about','ai','live']);const DT=new Set(['board','review','backtest','lab','rec']);
 function setTab(t){
+  if(t==='log'&&window.PKBUILD)setTimeout(window.PKBUILD,0);
   const t2=$('#tabs2'),mb=$('#tabs button[data-tab="more"]');
   if(t==='more'){const o=t2.hidden;t2.hidden=!o;mb.setAttribute('aria-expanded',o);return;}
   t2.hidden=!TAB2.has(t);mb.setAttribute('aria-expanded',TAB2.has(t));
@@ -1345,13 +1346,44 @@ async function init(){
   $('#fx-show').addEventListener('change',e=>{S.show=e.target.value;renderFixtures()});
   $('#fx-ps').addEventListener('change',e=>{S.ps=e.target.value;renderFixtures()});
   $$('#ai-seg button').forEach(b=>b.addEventListener('click',()=>{AIS.f=b.dataset.f;$$('#ai-seg button').forEach(y=>y.classList.toggle('on',y===b));renderAI();}));
+  /* 選項下拉：按賽事列出主客和、讓球、大小，自動填賠率同模型勝率 */
+  const PK={rec:null,key:''};
+  const pkMk=()=>{const [h,a]=String($('#b-match').value||'').split(' vs ').map(x=>(x||'').trim());if(!h||!a||!DATA||!DATA.markets)return null;
+    for(const sp of ['football','nba'])for(const m of DATA.markets[sp]||[])if(m.home===h&&m.away===a)return m;return null;};
+  const pkTxt=(m,z)=>{const H=m.home,A=m.away,ln=v=>(v>0?'+':'')+v;
+    if(z.m==='勝負')return z.s==='和'?'和':z.s+' '+(z.s==='主勝'?H:A);
+    if(z.m==='讓球')return '讓球 '+(z.s==='主'?H:A)+' '+ln(+z.line);
+    return (z.s==='大'?'大 ':'細 ')+z.line;};
+  const pkLbl=(m,z)=>{const zh=n=>(window.ZH&&window.ZH[n])||n,ln=v=>(v>0?'+':'')+v;
+    if(z.m==='勝負')return '主客和：'+(z.s==='和'?'和':zh(z.s==='主勝'?m.home:m.away)+' 勝');
+    if(z.m==='讓球')return '讓球：'+zh(z.s==='主'?m.home:m.away)+' '+ln(+z.line);
+    return '大小：'+(z.s==='大'?'大 ':'細 ')+z.line;};
+  const pkOdd=z=>z.ob||z.o,pkEv=z=>z.ob?(z.evb!=null?z.evb:z.ps*z.ob-1):(z.ev!=null?z.ev:z.ps*z.o-1);
+  const same=(m,a,b)=>{const x=parsePick(a,m.home,m.away),y=parsePick(b,m.home,m.away);return x&&y&&x.m===y.m&&x.s===y.s&&(x.line==null||y.line==null||Math.abs(x.line-y.line)<1e-6);};
+  function pkHint(){const sel=$('#b-pick-sel'),h=$('#b-pick-hint'),m=pkMk();if(!m||sel.hidden||sel.value==='own'){h.textContent='';return;}
+    const z=m.mkts[+sel.value];if(!z)return;const be=z.ps?1/z.ps:null,ev=pkEv(z),isRec=PK.rec&&same(m,pkTxt(m,z),PK.rec);
+    h.innerHTML=`模型 ${(z.ps*100).toFixed(1)}%，保本要 ${be?be.toFixed(2):'—'}，期望值 <b class="${ev>0?'pos':'neg'}">${ev>0?'+':''}${(ev*100).toFixed(1)}%</b>${isRec?'（推薦）':PK.rec?'　<span class="amber">唔係推薦嗰注</span>':''}。賠率以你實際買到為準，可以自己改。`;}
+  function pkBuild(){const sel=$('#b-pick-sel'),inp=$('#b-pick'),m=pkMk(),k=m?m.home+'|'+m.away:'';
+    if(!m){sel.hidden=true;inp.hidden=false;$('#b-pick-hint').textContent='';PK.key='';return;}
+    if(PK.key!==k){PK.key=k;PK.rec=inp.value.trim()||null;}
+    const cur=inp.value.trim();let pick=-1;
+    sel.innerHTML=m.mkts.map((z,i)=>{if(pick<0&&cur&&same(m,pkTxt(m,z),cur))pick=i;return `<option value="${i}">${esc(pkLbl(m,z))} @ ${(+pkOdd(z)).toFixed(2)}${PK.rec&&same(m,pkTxt(m,z),PK.rec)?'（推薦）':''}</option>`;}).join('')+'<option value="own">自己輸入（例如角球、波膽）</option>';
+    sel.hidden=false;
+    if(pick<0&&!cur)pick=0;
+    if(pick>=0){sel.value=String(pick);inp.hidden=true;}else{sel.value='own';inp.hidden=false;}
+    pkHint();}
+  $('#b-pick-sel').addEventListener('change',()=>{const sel=$('#b-pick-sel'),inp=$('#b-pick'),m=pkMk();
+    if(sel.value==='own'){inp.hidden=false;inp.value='';inp.focus();pkHint();return;}
+    const z=m&&m.mkts[+sel.value];if(!z)return;inp.hidden=true;inp.value=pkTxt(m,z);$('#b-odds').value=(+pkOdd(z)).toFixed(2);$('#b-prob').value=(z.ps*100).toFixed(1);pkHint();});
+  $('#b-match').addEventListener('change',()=>{PK.key='';pkBuild();if(!$('#b-pick-sel').hidden&&$('#b-pick-sel').value!=='own')$('#b-pick-sel').dispatchEvent(new Event('change'));});
+  window.PKBUILD=()=>{PK.key='';pkBuild();};
   $('#b-date').value=hkDate(new Date());
   $('#bet-form').addEventListener('submit',async e=>{
     e.preventDefault();
     const row={date:$('#b-date').value,sport:$('#b-sport').value,match:$('#b-match').value.trim(),pick:$('#b-pick').value.trim(),stake:parseFloat($('#b-stake').value),odds:parseFloat($('#b-odds').value),status:$('#b-status').value,prob:parseFloat($('#b-prob').value)>0?parseFloat($('#b-prob').value)/100:null};
     {const mp=modelProb(row.match,row.pick);if(mp!=null)row.prob=mp;}  // 自己打字都會對返模型勝率（大小、和、讓球各自唔同）
     try{await api('/api/bets',{method:'POST',body:JSON.stringify(row)});$('#b-match').value='';$('#b-pick').value='';$('#b-stake').value='';$('#b-odds').value='';$('#b-prob').value='';}catch(err){apiOk=false;}
-    renderLog();
+    window.PKBUILD();renderLog();
   });
   $('#exp-csv').addEventListener('click',()=>{
     const h=['date','sport','match','pick','stake','odds','status','kind','legs','prob'];

@@ -508,3 +508,4 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 
 .tt-src{display:inline-block;font-size:11px;padding:0 6px;border-radius:8px;background:rgba(80,140,255,.18)}.tt-src.arb{background:rgba(240,170,40,.22)}
 .tt-row{border-top:1px solid rgba(128,128,128,.25);padding:6px 0;line-height:1.5}.tt-sum{margin:6px 0;padding-left:18px}
+.bet-form label.pk-full{grid-column:1/-1}#b-pick-hint{line-height:1.5}
