@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 site/bets.db
 pipeline/*.log
+site/ntfy_topic.txt
