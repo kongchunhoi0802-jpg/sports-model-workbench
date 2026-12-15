@@ -1,0 +1,23 @@
+name: 走地後台
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+concurrency:
+  group: live
+  cancel-in-progress: false
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: site
+      - run: python3 site/hkjc_live.py
+        env:
+          LIVE_SECRET: ${{ secrets.LIVE_SECRET }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          LIVE_DB: /tmp/live.db
+          LIVE_MAX_S: '20700'
+          LIVE_RUNNER: github

@@ -8,7 +8,7 @@ import json, math, os, re, sqlite3, threading, time, urllib.request
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DB = os.path.join(HERE, 'bets.db')
+DB = os.environ.get('LIVE_DB') or os.path.join(HERE, 'bets.db')
 Q = open(os.path.join(HERE, 'hkjc_query.txt')).read()
 GQL = 'https://info.cld.hkjc.com/graphql/base/'
 RAW = 'https://raw.githubusercontent.com/kongchunhoi0802-jpg/sports-model-workbench/main/data/data.json'
@@ -209,12 +209,12 @@ SUPA = 'https://gcdlnuluzfrusxjdfybt.supabase.co/functions/v1/api'
 def publish():
     """將走地狀態推上 Supabase，App（GitHub Pages）同舊網址都讀呢份"""
     try:
-        sec = open(os.path.join(HERE, '.live_secret')).read().strip()
+        sec = os.environ.get('LIVE_SECRET') or open(os.path.join(HERE, '.live_secret')).read().strip()
         r = urllib.request.Request(SUPA + '/api/live_push', data=json.dumps(summary(), default=float).encode(), headers={'Content-Type': 'application/json', 'x-live-secret': sec}, method='POST')
         urllib.request.urlopen(r, timeout=20).read()
     except Exception as e: print('publish fail', e, flush=True)
 def ntfy(title, msg, pri=4, tags='soccer'):
-    try: topic = open(TOPIC_F).read().strip()
+    try: topic = os.environ.get('NTFY_TOPIC') or open(TOPIC_F).read().strip()
     except Exception: return
     hr = (datetime.now(timezone.utc).hour + 8) % 24
     if hr >= 23 or hr < 8: pri = min(pri, 2)   # 夜晚 23:00–08:00 靜音（照出通知，唔響唔震）
@@ -265,13 +265,33 @@ def summary():
     T = c.execute('SELECT ts,match,mkt,side,line,odds,p,fair,ev,minute,gh,ga,fh,fa,res,pnl FROM live_tips ORDER BY ts DESC').fetchall()
     st = [r for r in T if r[14]]; n = len(st); pnl = sum(r[15] for r in st)
     C = c.execute('SELECT minute,p,hit FROM live_cal WHERE hit IS NOT NULL').fetchall()
+    DBT = [list(r) for r in c.execute('SELECT * FROM live_tips').fetchall()]; DBC = [list(r) for r in c.execute('SELECT * FROM live_cal').fetchall()]
     c.close()
     cal = {}
     for mi, p, hit in C:
         c = cal.setdefault(mi, [0, 0, 0]); c[0] += 1; c[1] += p; c[2] += hit
     ll = -sum(math.log(max(1e-6, p if hit else 1 - p)) for _, p, hit in C) / len(C) if C else None
     with LOCK:
-        return dict(upd=S['upd'], ok=S['ok'], err=S['err'], last_ok=S['last_ok'], hk_n=S['hk_n'], loop=S['loop'], ev_min=EV_MIN, matches=S['matches'], now=S['now'],
+        return dict(_db=dict(tips=DBT, cal=DBC), runner=os.environ.get('LIVE_RUNNER', 'sandbox'), upd=S['upd'], ok=S['ok'], err=S['err'], last_ok=S['last_ok'], hk_n=S['hk_n'], loop=S['loop'], ev_min=EV_MIN, matches=S['matches'], now=S['now'],
                     rec=dict(n=len(T), settled=n, win=sum(1 for r in st if r[15] > 0), pnl=round(pnl, 2), roi=round(pnl / n, 4) if n else None,
                              last=[dict(ts=r[0], match=r[1], mkt=r[2], side=r[3], line=r[4], odds=r[5], p=round(r[6], 3), fair=round(r[7], 2), ev=round(r[8], 3), minute=r[9], sc=[r[10], r[11]], fin=[r[12], r[13]] if r[12] is not None else None, res=r[14], pnl=r[15]) for r in T[:30]]),
                     cal=dict(n=len(C), ll=round(ll, 4) if ll else None, by=[[mi, c[0], round(c[1] / c[0], 3), round(c[2] / c[0], 3)] for mi, c in sorted(cal.items())]))
+
+def restore():
+    """GitHub 每次換班：由 Supabase 攞返之前嘅走地記錄（鎖定咗嘅提示同準確度測試）"""
+    try:
+        d = _get(SUPA + '/api/live_value', t=20).get('_db') or {}
+        for r in d.get('tips', []): db.execute('INSERT OR IGNORE INTO live_tips VALUES(%s)' % ','.join('?' * len(r)), r)
+        for r in d.get('cal', []): db.execute('INSERT OR IGNORE INTO live_cal VALUES(%s)' % ','.join('?' * len(r)), r)
+        db.commit(); print('restored', len(d.get('tips', [])), len(d.get('cal', [])), flush=True)
+    except Exception as e: print('restore fail', e, flush=True)
+
+if __name__ == '__main__':
+    # GitHub Actions：每班行最多約 5 小時 45 分鐘，下一班自動接手
+    restore(); end = time.time() + int(os.environ.get('LIVE_MAX_S', '20700'))
+    while time.time() < end:
+        try: busy = step()
+        except Exception as e: busy = False; S['err'] = '走地計算出錯：%s' % str(e)[:80]
+        S['loop'] = time.time(); publish()
+        print(time.strftime('%H:%M:%S'), 'ok' if S['ok'] else S['err'], 'hk', S['hk_n'], 'busy', busy, flush=True)
+        time.sleep(max(1, min(40 if busy else 600, end - time.time())))
