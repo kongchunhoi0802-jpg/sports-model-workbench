@@ -39227,5 +39227,65 @@
    }
   },
   "arena_asof": "2026-12-15 08:21 HKT"
+ },
+ "football|2026-12-16T17:00:00Z|Atromitos|AEK": {
+  "summary": "AEK 處於聯賽 4 連勝強勢且對賽往績近 10 次交鋒錄得 9 勝 1 和，心理同實力均大幅佔優。Atromitos 聯賽 3 連敗深陷低谷，雖有 Mountes 停賽復出，但整體攻防表現低迷。盤口開出 AEK 客讓 1.0/1.5 球，融合模型客勝率約 64.2%，與市場相當吻合。",
+  "risk": "AEK 陣中 Zubkov 等人傷缺，加上客場作戰，若未能及早打破僵局可能面臨小勝走水或被悶和風險。",
+  "src": [
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG83I2L_Fl70kRNeC0dgatoqBRIUc82gtoi_K9nLMfzTNSMmxSuJPHoFiL0GxOY8ISOpvvwVy6rSc401n2q7jRIy_N1L93BaKArVDrvsuqLS75U4bIuSgR1buEooE144TFuMvIxaaTNWwofiu0cZZwDpZpp2o8kgfF4TufIZk8dPeHmUhQqV86QyU8WVJeIAVsDT9uZHMZB96zqdix9Bg=="
+   },
+   {
+    "t": "ratingbet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2011IL_b8BGPl8RVO8Y_WYsIrDBJKlhSzoWGhasSOZPwqrVi7_g_6wYToQqXUbjvFJxkq-ncduM6CmTMNHdU7uYz0E2VAxmmLEmfW-tdZlarOMEf_tFZeQN1klqkmkhpZ8QcJ8CrFW4WyToxcIUEcrcNMpj1T1SFSmUPoUigJHtHqzva9bMhUvc0mLqdQ2tIiMpepsvM="
+   },
+   {
+    "t": "dailysportpick.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3KhEWUAPlcD8wF2o-ZMW-3SL1p_Wb0lG70bw7UfJVgxCwmJInCjFBA7jqjSiRCj_4sbC08aOL_QD07qIf5LnUo5VTITeS8a6zyn_hAXxZdkIbCQrSgtZchnn0g_A3G95C6WsnXo4CZ2weCdTo2uty6csP3lhyLbO2ZBSjGUBAZW9ukOVxnS7qtQWD"
+   }
+  ],
+  "p3": [
+   0.145,
+   0.205,
+   0.65
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-16 01:09 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "Atromitos 聯賽 3 連敗且近 10 次面對 AEK 未嘗一勝（1 和 9 負），缺乏偷雞爆冷的基本理據。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.08,
+   "ps": 0.1533
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  },
+  "flags": [
+   {
+    "fact": "AEK 近 10 次對賽取得 9 勝 1 和壓倒性優勢，Atromitos 聯賽亦正處 3 連敗",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "客 +0.1 至 +0.2 球",
+    "src": "Sportsgambler",
+    "date": "2026-12-15",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-16 01:09 HKT",
+   "odds": []
+  }
  }
 }
