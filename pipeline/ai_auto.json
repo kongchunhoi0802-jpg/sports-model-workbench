@@ -38788,257 +38788,6 @@
   },
   "arena_asof": "2026-12-15 08:14 HKT"
  },
- "football|2026-12-15T19:45:00Z|Doncaster|Oxford": {
-  "summary": "唐卡士打排英甲第 20 位僅高出降班區 2 分，近 5 場只得 1 勝且中場 Harry Clifton 出戰成疑；牛津聯高踞第 2 位且各項賽事保持 15 場不敗，近況與實力均明顯佔優。雖然牛津聯有後衛 Helik 缺陣，但整體攻力強勁，莊家及模型均睇好客隊能全取三分並傾向開出大波。",
-  "risk": "唐卡士打位列降班區邊緣有強烈護級搶分動力，加上補賽賽程密集可能對作客的牛津聯構成體能考驗。",
-  "src": [
-   {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLwGtVxYHSVqJQH-KPV_t-iaUdsJgaL_UpDCZ02Qm4ML8O-vqNZvkBANtRCzRL9G0GgeUrQu5C-cLI3Dm7OWw0F3MaBeymlMnsaAjWaxTnEjtK_wnqvja6reYmGFZRsRLjQgt5Zo0zA4OXx_FinaPGeeXcrVOxdlTcgxhN7rW0E6nGmahCfvw="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTM_RilETwVbFT-3sbVxixSv2L3IOfdT4NrpxBJ2G9s5RS7g_Yql6Vm96K0bviiOIrLulVHz5BU8M7WUEUOATl3-zgp-TqZbRYsLgvVKePEclu6ksTcQ6l5wh8yPLLrxQqGxKWGs0m7R4IE5uOYz_xWEWDcSOUS-qX2ivcEAx9w3OeSYlzz6X7XPBWOiIQQ5kJmgjt9bpMEVt-rxmspTAYRlEy"
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTM_RilETwVbFT-3sbVxixSv2L3IOfdT4NrpxBJ2G9s5RS7g_Yql6Vm96K0bviiOIrLulVHz5BU8M7WUEUOATl3-zgp-TqZbRYsLgvVKePEclu6ksTcQ6l5wh8yPLLrxQqGxKWGs0m7R4IE5uOYz_xWEWDcSOUS-qX2ivcEAx9w3OeSYlzz6X7XPBWOiIQQ5kJmgjt9bpMEVt-rxmspTAYRlEy"
-   },
-   {
-    "t": "radiotimes.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7fjEtVIjYGTDMvZU813je4MOrhyv5vDi9s_LpXrqT5MxPpqYYvA7cMbmyNhoyMFsMe-ul4ChJUF2FtzmFMLCYp5uT1VAMYb_YkaoRNe252tEkRUIEvx6VtLQFajZ0l1_eUyxfSYGz2jq37SUIlBNTXqdUegtcZgMKfePdn4ud_aCEh3vVG1Y7VxB0p-ikP00ImCLRhnc="
-   }
-  ],
-  "p3": [
-   0.29,
-   0.27,
-   0.44
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "conf": "低至中",
-    "o": 2.2
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-16 02:40 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "唐卡士打近況低迷（近5場僅1勝）兼深陷降班邊緣，面對15場不敗的爭冠熱門牛津聯，實力差距過大，冷門賠率未見足夠值博空間。",
-   "m": "勝負",
-   "o": 3.05,
-   "ev": -0.0492,
-   "ps": 0.3117
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.56
-  },
-  "flags": [
-   {
-    "fact": "唐卡士打中場 Harry Clifton 傷勢未明出戰成疑",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.15 球",
-    "src": "Flashscore",
-    "date": "2026-12-15",
-    "ok": true
-   },
-   {
-    "fact": "牛津聯後衛 Helik 確定缺陣",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "src": "Sports Mole",
-    "date": "2026-12-14",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-16 02:40 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-15 22:07 HKT",
-   "lean": [],
-   "p3": [
-    0.31,
-    0.26,
-    0.43
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.57
-   }
-  },
-  "first": {
-   "asof": "2026-12-15 08:18 HKT",
-   "lean": [],
-   "p3": [
-    0.32,
-    0.26,
-    0.42
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.565
-   }
-  },
-  "stage": "late",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.27,
-     0.25,
-     0.48
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低",
-      "o": 2.25
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "主勝賠率達 2.9，但唐卡士打有 Clifton、Okoronkwo 傷缺，Keane 狀況亦有矛盾報道，對手則有 15 場聯賽不敗紀錄。",
-     "m": "勝負",
-     "o": 2.9,
-     "ev": -0.0573,
-     "ps": 0.3251
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.55
-    },
-    "summary": "牛津聯近 5 場 3 勝 2 和，聯賽 15 場不敗排第 2，對比唐卡士打排第 20 且有多名傷兵，令我估客勝 48%，較 2.25 賠率隱含約 44.4% 高 3.6 個百分點。唐卡士打主勝估 27%，較 2.9 賠率隱含約 34.5% 低 7.5 個百分點，主要受主隊傷缺及牛津聯近況影響。大小球我估大 2.5 為 55%，較 1.645 賠率隱含約 60.8% 低 5.8 個百分點，因此未有大小球取向。Keane 的傷缺資料互相矛盾，而首發仍未正式公布，增加判斷風險。",
-    "flags": [
-     {
-      "fact": "唐卡士打 Clifton 及 Okoronkwo 傷缺，Last Word On Football 報道 Keane 已復操，但 Sports Mole 另報 Keane 缺陣，形成傷情衝突。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "Last Word On Football、Sports Mole",
-      "date": "2026-12-14",
-      "ok": true
-     },
-     {
-      "fact": "牛津聯 Helik、McDonnell、Dembélé 及 Currie 傷缺，Sports Mole 另報 Kent 缺陣。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.2 至 -0.4 球",
-      "src": "Last Word On Football、Sports Mole",
-      "date": "2026-12-14",
-      "ok": true
-     },
-     {
-      "fact": "牛津聯各項賽事近 5 場 3 勝 2 和，聯賽 15 場不敗並排第 2。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 +0.1 至 +0.3 球",
-      "src": "MightyTips",
-      "date": "2026-12-14",
-      "ok": true
-     },
-     {
-      "fact": "唐卡士打各項賽事近 5 場 2 勝 2 和 1 負，近 3 場不敗，但聯賽排第 20 位。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.1 至 +0.1 球",
-      "src": "Sports Mole",
-      "date": "2026-12-14",
-      "ok": true
-     },
-     {
-      "fact": "未有正式首發。WhoScored 預計唐卡士打或輪換召回 Adelakun，Sports Mole 預計牛津聯原陣出擊。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "主 -0.1 至 +0.1 球，客 -0.1 至 +0.1 球",
-      "src": "WhoScored、Sports Mole",
-      "date": "2026-12-15",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.29,
-     0.28,
-     0.43
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 3.7
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "值博",
-     "why": "唐卡士打近5場有2和，牛津聯雖然排名高好多，但有多名球員報缺；和局3.70僅屬薄利選項。主勝2.90要約34.5%先保本，我估29%，牛津聯持續不敗係兩個冷門之間偏向和局嘅原因。",
-     "m": "勝負",
-     "o": 3.7,
-     "ev": -0.029,
-     "ps": 0.2624
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.54
-    },
-    "summary": "牛津聯聯賽15場不敗、排第2，作客仍係較可能贏嗰隊；但有多名球員報缺，而唐卡士打近3場不敗，我估客勝43%、和局28%。和局3.70嘅保本線約27.0%，只係略有值博空間。大2.5我估54%，比1.645嘅保本線60.8%低約7個百分點：牛津聯不敗走勢支持佢哋搶分，唔等於支持高入球，而現有資料冇近期攻門質量或正式首發，未足以支持大波熱度。",
-    "flags": [
-     {
-      "fact": "12月14日賽前報道指唐卡士打 Clifton、Okoronkwo 傷缺；未有正式首發確認替補人選。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主隊預期入球約 -0.2 至 0 球",
-      "src": "Last Word On Football",
-      "date": "2026-12-14",
-      "ok": true
-     },
-     {
-      "fact": "12月14日賽前報道指牛津聯 Helik、McDonnell、Dembélé、Currie 傷缺；未能確認邊幾位原本會正選。",
-      "side": "客",
-      "impact": "中",
-      "rng": "主隊預期入球約 0 至 +0.2 球；客隊約 -0.2 至 0 球",
-      "src": "Last Word On Football",
-      "date": "2026-12-14",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "['12月14日 Last Word On Football 指唐卡士打 Keane 已復操，Sports Mole 則報佢缺陣；復操唔等於可以上陣，今場可用性未確認。']",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-15 08:18 HKT"
- },
  "football|2026-12-15T19:45:00Z|Peterboro|Notts County": {
   "summary": "彼德堡近4場聯賽不勝跌入降班區，後防有中堅Hughes及Adebisi等主力傷缺；諾士郡近3場不敗稍見回勇，雖有Roberts傷退但前鋒Kanu刑滿復出。雙方身處護級泥沼，攻力均偏弱且此戰搶分謹慎，莊家盤口開出平手至客受讓平半低水，偏向緊湊均勢。",
   "risk": "彼德堡防線殘缺若被諾士郡早段偷襲得手，比賽節奏或會被逼拉開而轉為對攻大波。",
@@ -39315,5 +39064,308 @@
    }
   },
   "arena_asof": "2026-12-15 08:21 HKT"
+ },
+ "football|2026-12-15T19:45:00Z|Doncaster|Oxford": {
+  "summary": "牛津聯近期狀態極佳，各項賽事連續 15 場不敗高踞聯賽次席，今場補賽只要贏波即可登頂，戰意極為鮮明。唐卡士打近 5 戰僅 1 勝排第 20 位，防線表現不穩且有 Okoronkwo 等傷兵。首發名單顯示雙方主力前鋒均有正選，牛津聯火力強勁且主流莊家普遍壓低大球賠率，賽事傾向開出較多入球。",
+  "risk": "唐卡士打若主場擺出鐵桶陣防守，牛津聯若久攻不下可能令賽事走向悶局。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeTSJPaHh2szfSBXIUnQl422VsZPqi5AJUBkCj0-Zl4a_a1U4egs1bUKfRhK_Z46dA6dHJT38-FE_2V6XI4BzDpCY87OQ66JqzYBYrBiu4YjGsDhTqmdf-YsINv71PE_CdFVCoVWDDtpZ_uC6LqfVtfCJRRswXTi9HdRr36vNSI7CDPlYIRncDUBlSLsgp5L9GdWSSIq1V7nNzrmUxSX1kaClqt3CvmDfOM_CiofE="
+   },
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsqQORzXhcgMvysRHp8FnQD1wKVM2S6QIzbxhT29zwQsx9JGhbzvvV-e2XtivvGoEJwWD_Xe4w46s5LEP9js9qSxipXwRx40G_HYLI76YvOWxeMAEYVoLnCvKUEYIgQo4-_Lh8msmJc-ZnC1TYXvv_Zrgdu5fXRV5KF4iC3EyVKLudQF7bv27mzvZZjAgw6TXfS4x9IEL_1Vh7gtnAwWVX9_KpQOYZesxF9iMo3j0CXxI="
+   },
+   {
+    "t": "oddschecker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrv2-zLP8fJ3K0PIv9TSPzhUWv-i1ChDgt8y1yMqWmd1Xm5E71iYS3kO3T9goS0Gwuyl018XY6tui9V5oYZT2CtgrBhHVT7BOzhN4wXXvOOrN9qqwA4bo0I8bei_ugYpH9o4TvvGDF5zHeiMw2hEiaLmeXUbvcMGmfYVER9qR2ZSGHDl7bo1oVYYxDB1_9uEbesIak8PaMAyDkqyLa14FkeGd3WlH-FRNV8IQTn39Hw3Azkhk9g4GpCWdelqAeZ1q8"
+   },
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBX8P_1aImtwJkNTfxWoHacBLMeQmYSrD9qZPjRKYzc7WcdwRB6yTR0BrKVIZn2an8mgh4gT0TDY8jJmShw6L96N8_dyMfCsCQjqmM4Y0zyhE3AIhDaax4nKNxhZLHb-GRdNyZoY-29mEBcTEWX4jr29d0ZsVHIaxftSUc7dIesoft6-me9w=="
+   }
+  ],
+  "p3": [
+   0.3,
+   0.27,
+   0.43
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低至中",
+    "o": 1.833
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-16 02:54 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "唐卡士打近況持續低迷排第 20 位，面對聯賽 15 場不敗且正衝擊榜首的牛津聯，實力及士氣均處明顯下風，主勝賠率未見足夠防守價值。",
+   "m": "勝負",
+   "o": 3.1,
+   "ev": -0.0336,
+   "ps": 0.3117
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.57
+  },
+  "flags": [
+   {
+    "fact": "牛津聯聯賽 15 場不敗升上第 2 位，本場若全取 3 分即可登上榜首，進攻戰意極強",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 +0.1 至 +0.2 球",
+    "src": "Radio Times",
+    "date": "2026-12-15",
+    "ok": true
+   },
+   {
+    "fact": "唐卡士打 Francis Okoronkwo 及 Harry Clifton 傷缺，前場調配受限",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "WhoScored",
+    "date": "2026-12-15",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-16 02:54 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.833
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "唐卡士打有 Francis Okoronkwo、Harry Clifton 傷缺；牛津聯有 Jamie McDonnell、Siriki Dembélé、Michał Helik 傷缺",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "WhoScored",
+      "date": "2026-12-15",
+      "ok": true
+     },
+     {
+      "fact": "唐卡士打領隊考慮重召 Adelakun 進行輪換，牛津聯領隊於贏波後預計不作變動",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "Oddschecker",
+      "date": "2026-12-15",
+      "ok": true
+     },
+     {
+      "fact": "本場為補賽，牛津聯只要勝出即可登上榜首，具備爭勝動機",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Radio Times",
+      "date": "2026-12-15",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-16 02:40 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "低至中",
+     "o": 2.2
+    }
+   ],
+   "p3": [
+    0.29,
+    0.27,
+    0.44
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.56
+   }
+  },
+  "first": {
+   "asof": "2026-12-15 08:18 HKT",
+   "lean": [],
+   "p3": [
+    0.32,
+    0.26,
+    0.42
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.565
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.27,
+     0.25,
+     0.48
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 2.25
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主勝賠率達 2.9，但唐卡士打有 Clifton、Okoronkwo 傷缺，Keane 狀況亦有矛盾報道，對手則有 15 場聯賽不敗紀錄。",
+     "m": "勝負",
+     "o": 2.9,
+     "ev": -0.0573,
+     "ps": 0.3251
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "summary": "牛津聯近 5 場 3 勝 2 和，聯賽 15 場不敗排第 2，對比唐卡士打排第 20 且有多名傷兵，令我估客勝 48%，較 2.25 賠率隱含約 44.4% 高 3.6 個百分點。唐卡士打主勝估 27%，較 2.9 賠率隱含約 34.5% 低 7.5 個百分點，主要受主隊傷缺及牛津聯近況影響。大小球我估大 2.5 為 55%，較 1.645 賠率隱含約 60.8% 低 5.8 個百分點，因此未有大小球取向。Keane 的傷缺資料互相矛盾，而首發仍未正式公布，增加判斷風險。",
+    "flags": [
+     {
+      "fact": "唐卡士打 Clifton 及 Okoronkwo 傷缺，Last Word On Football 報道 Keane 已復操，但 Sports Mole 另報 Keane 缺陣，形成傷情衝突。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "Last Word On Football、Sports Mole",
+      "date": "2026-12-14",
+      "ok": true
+     },
+     {
+      "fact": "牛津聯 Helik、McDonnell、Dembélé 及 Currie 傷缺，Sports Mole 另報 Kent 缺陣。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.4 球",
+      "src": "Last Word On Football、Sports Mole",
+      "date": "2026-12-14",
+      "ok": true
+     },
+     {
+      "fact": "牛津聯各項賽事近 5 場 3 勝 2 和，聯賽 15 場不敗並排第 2。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 +0.1 至 +0.3 球",
+      "src": "MightyTips",
+      "date": "2026-12-14",
+      "ok": true
+     },
+     {
+      "fact": "唐卡士打各項賽事近 5 場 2 勝 2 和 1 負，近 3 場不敗，但聯賽排第 20 位。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 +0.1 球",
+      "src": "Sports Mole",
+      "date": "2026-12-14",
+      "ok": true
+     },
+     {
+      "fact": "未有正式首發。WhoScored 預計唐卡士打或輪換召回 Adelakun，Sports Mole 預計牛津聯原陣出擊。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "主 -0.1 至 +0.1 球，客 -0.1 至 +0.1 球",
+      "src": "WhoScored、Sports Mole",
+      "date": "2026-12-15",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.29,
+     0.28,
+     0.43
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.7
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "唐卡士打近5場有2和，牛津聯雖然排名高好多，但有多名球員報缺；和局3.70僅屬薄利選項。主勝2.90要約34.5%先保本，我估29%，牛津聯持續不敗係兩個冷門之間偏向和局嘅原因。",
+     "m": "勝負",
+     "o": 3.7,
+     "ev": -0.029,
+     "ps": 0.2624
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.54
+    },
+    "summary": "牛津聯聯賽15場不敗、排第2，作客仍係較可能贏嗰隊；但有多名球員報缺，而唐卡士打近3場不敗，我估客勝43%、和局28%。和局3.70嘅保本線約27.0%，只係略有值博空間。大2.5我估54%，比1.645嘅保本線60.8%低約7個百分點：牛津聯不敗走勢支持佢哋搶分，唔等於支持高入球，而現有資料冇近期攻門質量或正式首發，未足以支持大波熱度。",
+    "flags": [
+     {
+      "fact": "12月14日賽前報道指唐卡士打 Clifton、Okoronkwo 傷缺；未有正式首發確認替補人選。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球約 -0.2 至 0 球",
+      "src": "Last Word On Football",
+      "date": "2026-12-14",
+      "ok": true
+     },
+     {
+      "fact": "12月14日賽前報道指牛津聯 Helik、McDonnell、Dembélé、Currie 傷缺；未能確認邊幾位原本會正選。",
+      "side": "客",
+      "impact": "中",
+      "rng": "主隊預期入球約 0 至 +0.2 球；客隊約 -0.2 至 0 球",
+      "src": "Last Word On Football",
+      "date": "2026-12-14",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "['12月14日 Last Word On Football 指唐卡士打 Keane 已復操，Sports Mole 則報佢缺陣；復操唔等於可以上陣，今場可用性未確認。']",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-15 08:18 HKT"
  }
 }
