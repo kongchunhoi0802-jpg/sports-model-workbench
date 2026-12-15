@@ -38450,71 +38450,55 @@
   "stage": "late",
   "bed": 1
  },
- "football|2026-12-15T19:45:00Z|Barnsley|Milton Keynes Dons": {
-  "summary": "班士利各項賽事已連續 14 場不勝敬陪末席，後衛 Arley Kay 停賽加上多名鋒線傷缺令攻守受挫；反觀 MK Dons 保持 8 場不敗且剛仗大勝 4-1 狀態正盛，盤口主流莊家普遍壓低客勝賠率至 1.95 左右，形勢明確傾向作客一方。",
-  "risk": "英甲快車期輪換頻密，且 MK Dons 作客若未能早早破門，易被榜尾球隊以體能戰術逼和。",
+ "football|2026-12-16T17:00:00Z|Atromitos|AEK": {
+  "summary": "AEK 處於聯賽 4 連勝強勢且對賽往績近 10 次交鋒錄得 9 勝 1 和，心理同實力均大幅佔優。Atromitos 聯賽 3 連敗深陷低谷，雖有 Mountes 停賽復出，但整體攻防表現低迷。盤口開出 AEK 客讓 1.0/1.5 球，融合模型客勝率約 64.2%，與市場相當吻合。",
+  "risk": "AEK 陣中 Zubkov 等人傷缺，加上客場作戰，若未能及早打破僵局可能面臨小勝走水或被悶和風險。",
   "src": [
    {
     "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa93NC4Gy9mzJS1CJ06JM4W-vBiBe7lyBP7Zovn_yXq_jbuj55fSTZwjJJ9qxDKq2dIzL6iKFH5WVqkyXt8XAzw-BVoGGmpF5aNFRlAsU_RJcJTOpr2QuQdLD_7PJOcTXmsNe-S9oM3GFxcAW0HDOpU5b5-YfAvLf48uSPdzRhpWtKHCMzXk_oxm7pOkm4m4BeLHbIHN7Oqdupuxc_rZpORw=="
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG83I2L_Fl70kRNeC0dgatoqBRIUc82gtoi_K9nLMfzTNSMmxSuJPHoFiL0GxOY8ISOpvvwVy6rSc401n2q7jRIy_N1L93BaKArVDrvsuqLS75U4bIuSgR1buEooE144TFuMvIxaaTNWwofiu0cZZwDpZpp2o8kgfF4TufIZk8dPeHmUhQqV86QyU8WVJeIAVsDT9uZHMZB96zqdix9Bg=="
    },
    {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUFT3_YGjNywjbeQMbPp7P8WSLOJLUpBX7nL4Dnqrh6om4P0ZstAdOakazq7sfEF2HNclO3p3Uc5EpBaJCssruWLkmypJFLfNLCG17D_5Mac5XePKJszOqMgZj4jbWScexFzne1PxuMzboSD25ADBhEUlFX9yzNI-qxeZ_JECExId9vYpaor8JjITEET6HFsltdRT-AmnJBnBM0yJ9aOQCvybQMmT0xD4l"
+    "t": "ratingbet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2011IL_b8BGPl8RVO8Y_WYsIrDBJKlhSzoWGhasSOZPwqrVi7_g_6wYToQqXUbjvFJxkq-ncduM6CmTMNHdU7uYz0E2VAxmmLEmfW-tdZlarOMEf_tFZeQN1klqkmkhpZ8QcJ8CrFW4WyToxcIUEcrcNMpj1T1SFSmUPoUigJHtHqzva9bMhUvc0mLqdQ2tIiMpepsvM="
    },
    {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOzGQmfCsbkVMu8v_IGLmWtryqD457VAUi8oAbrZEijbuEI2aE3IfBbeFSYbPYehvLPMMF1--l88jt5MuTrjOK_b3IhHuyj7lPCI5gumL0rvDD2fsXJktV5ciWADqghxdkiUk7uyRzLynDmMztuWvs89niYJz21CIUIOsSgX6m-jmBTsyQW01GQTPskO9_"
+    "t": "dailysportpick.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3KhEWUAPlcD8wF2o-ZMW-3SL1p_Wb0lG70bw7UfJVgxCwmJInCjFBA7jqjSiRCj_4sbC08aOL_QD07qIf5LnUo5VTITeS8a6zyn_hAXxZdkIbCQrSgtZchnn0g_A3G95C6WsnXo4CZ2weCdTo2uty6csP3lhyLbO2ZBSjGUBAZW9ukOVxnS7qtQWD"
    }
   ],
   "p3": [
-   0.26,
-   0.25,
-   0.49
+   0.145,
+   0.205,
+   0.65
   ],
   "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "conf": "低至中",
-    "o": 2.15
-   }
-  ],
+  "lean": [],
   "auto": true,
-  "asof": "2026-12-15 22:07 HKT",
+  "asof": "2026-12-16 01:09 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "主勝",
    "view": "不值博",
-   "why": "班士利已連續 14 場不勝兼防線有主力停賽，面對近 8 場不敗兼剛仗大勝的 MK Dons，反彈理據極弱。",
+   "why": "Atromitos 聯賽 3 連敗且近 10 次面對 AEK 未嘗一勝（1 和 9 負），缺乏偷雞爆冷的基本理據。",
    "m": "勝負",
-   "o": 2.95,
-   "ev": -0.1313,
-   "ps": 0.2945
+   "o": 6.0,
+   "ev": -0.08,
+   "ps": 0.1533
   },
   "ou": {
    "line": 2.5,
-   "over": 0.66
+   "over": 0.55
   },
   "flags": [
    {
-    "fact": "班士利後衛 Arley Kay 停賽，Amani Richards、Fabio Jalo 及 Tobi Adeyemo 因傷缺陣",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.2 至 -0.3 球",
-    "src": "SportsGambler",
-    "date": "2026-12-15",
-    "ok": true
-   },
-   {
-    "fact": "MK Dons 前後場有 Craig MacGillivray、Kane Wilson、Hepburn-Murphy 及 Sam Nombe 四名傷兵",
-    "side": "客",
+    "fact": "AEK 近 10 次對賽取得 9 勝 1 和壓倒性優勢，Atromitos 聯賽亦正處 3 連敗",
+    "side": "兩隊",
     "impact": "小",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "SportsGambler",
+    "rng": "客 +0.1 至 +0.2 球",
+    "src": "Sportsgambler",
     "date": "2026-12-15",
     "ok": true
    }
@@ -38522,22 +38506,102 @@
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-15 22:07 HKT",
+   "asof": "2026-12-16 01:09 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-15T19:45:00Z|Barnsley|Milton Keynes Dons": {
+  "summary": "班士利聯賽已連續 14 場不勝深陷榜尾，本場更有後衛 Arley Kay 停賽及多名傷兵；反觀 MK Dons 處於 12 場不敗強勢，神射手 Aaron Collins 狀態大勇。盤口與融合模型對客勝（約 45.5%）及大分均相當看好，但市場賠率已充分反映兩隊近況差距。",
+  "risk": "班士利近兩場聯賽連和力拼防守，若主場擺大巴可能拖慢客隊節奏並壓低入球數。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ9wvZCxTuCQs47K97en7JSEakVXJp8PbdzQHIh4vpC7hKw6BM-GL6CwgbMcj-RApMAr1h5YwJ9kuQVjDGvYthdupJR-gwS0eOPeS7F_iMrF915xYE9e1_0OOO21YuosjZRCH3ViWrlgK2SKLYbrlFE_FzngasfEyVo7W96YxeHmas5v27qkJRnZsz5yP3t08naN4ISD6xa9lbWVYkrSsu-exREz3Kf3M="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ9wvZCxTuCQs47K97en7JSEakVXJp8PbdzQHIh4vpC7hKw6BM-GL6CwgbMcj-RApMAr1h5YwJ9kuQVjDGvYthdupJR-gwS0eOPeS7F_iMrF915xYE9e1_0OOO21YuosjZRCH3ViWrlgK2SKLYbrlFE_FzngasfEyVo7W96YxeHmas5v27qkJRnZsz5yP3t08naN4ISD6xa9lbWVYkrSsu-exREz3Kf3M="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGylPNKq3pUVjC68nSeGFBn1wgdW4-J2PGWqIRbfSvsvR9p4yT6ioOBcYaCSETcAuax4w9KNrhmPKw-rTzn9XHKS7JLJjCLQLB6ZOgpdj8HrSlhTX8vpIs8jQ9yCUcDjMQXU-puM7l_SHG8b_0BmcecD3RA3uS0sKLX2Zy-tbdhFMCU3OeXzh4LcptbrGSlmrYHGUsLoYwIjCCfp6NbhT-8QYUlQASIp0YU"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ9wvZCxTuCQs47K97en7JSEakVXJp8PbdzQHIh4vpC7hKw6BM-GL6CwgbMcj-RApMAr1h5YwJ9kuQVjDGvYthdupJR-gwS0eOPeS7F_iMrF915xYE9e1_0OOO21YuosjZRCH3ViWrlgK2SKLYbrlFE_FzngasfEyVo7W96YxeHmas5v27qkJRnZsz5yP3t08naN4ISD6xa9lbWVYkrSsu-exREz3Kf3M="
+   }
+  ],
+  "p3": [
+   0.28,
+   0.25,
+   0.47
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-16 02:39 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "班士利 14 場不勝且後防受停賽與傷病困擾，面對火力全開的 MK Dons 難言反彈。",
+   "m": "勝負",
+   "o": 3.15,
+   "ev": -0.0724,
+   "ps": 0.2945
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.65
+  },
+  "flags": [
+   {
+    "fact": "班士利後衛 Arley Kay 累積黃牌停賽，Richards、Jalo、Adeyemo 傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "Sports Mole",
+    "date": "2026-12-13",
+    "ok": true
+   },
+   {
+    "fact": "客隊神射手 Aaron Collins 今季已入 15 球，MK Dons 近 12 場各項賽事不敗",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.1 至 +0.2 球",
+    "src": "Radio Times",
+    "date": "2026-12-15",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-16 02:39 HKT",
    "odds": []
   },
-  "lp": 0,
+  "lp": 1,
   "prev": {
-   "asof": "2026-12-15 08:14 HKT",
-   "lean": [],
+   "asof": "2026-12-15 22:07 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "低至中",
+     "o": 2.15
+    }
+   ],
    "p3": [
-    0.29,
+    0.26,
     0.25,
-    0.46
+    0.49
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.65
+    "over": 0.66
    }
   },
   "first": {
@@ -38554,7 +38618,7 @@
     "over": 0.65
    }
   },
-  "stage": "bed",
+  "stage": "late",
   "bed": 1,
   "arena": {
    "GPT": {
@@ -38725,59 +38789,74 @@
   "arena_asof": "2026-12-15 08:14 HKT"
  },
  "football|2026-12-15T19:45:00Z|Doncaster|Oxford": {
-  "summary": "牛津聯在聯賽保持連續15場不敗且進攻火力穩定，近6場有5場攻入兩球或以上。唐卡士打近況偏弱兼有進攻傷兵，盤口客讓半球或平半合理反映作客優勢，與模型預期相符。",
-  "risk": "牛津聯有後防中堅赫利克及翼鋒丹比利缺陣，作客防線及反擊銳度或略受削弱。",
+  "summary": "唐卡士打排英甲第 20 位僅高出降班區 2 分，近 5 場只得 1 勝且中場 Harry Clifton 出戰成疑；牛津聯高踞第 2 位且各項賽事保持 15 場不敗，近況與實力均明顯佔優。雖然牛津聯有後衛 Helik 缺陣，但整體攻力強勁，莊家及模型均睇好客隊能全取三分並傾向開出大波。",
+  "risk": "唐卡士打位列降班區邊緣有強烈護級搶分動力，加上補賽賽程密集可能對作客的牛津聯構成體能考驗。",
   "src": [
    {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp0mXQi0LroDKPIPmtyCrb-hYm9IJszFQ3SXOI1dCFdzVQYYkyP38XadsmdUsXB7XzyJnlYUocJ5MDYSaro7TMKXV0TETQ8vrCtVT2StXqdoosWz-BJBEMw5AAtgrN14qH9d8rXL_WnL9dwcJ6tO4XOHvbyw3Z9pZVsHUm9h3GREXyoEABsPeL0R9r4m0S12kWkWevVQI="
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLwGtVxYHSVqJQH-KPV_t-iaUdsJgaL_UpDCZ02Qm4ML8O-vqNZvkBANtRCzRL9G0GgeUrQu5C-cLI3Dm7OWw0F3MaBeymlMnsaAjWaxTnEjtK_wnqvja6reYmGFZRsRLjQgt5Zo0zA4OXx_FinaPGeeXcrVOxdlTcgxhN7rW0E6nGmahCfvw="
    },
    {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1kCIlGhI_QqyrdCi_2rXsQ21yl6ZTl9x3srTueT7HE619RmHJ5jPXTDDuy0vGaqCkKg4JqnKbV2nkUEjQq5s4yvrGiiiZ3hlOU2Yb1Pku5CNzHCEG6wSz6c8e-7uM84V-3WNulVg6E4SC-KCjufA="
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTM_RilETwVbFT-3sbVxixSv2L3IOfdT4NrpxBJ2G9s5RS7g_Yql6Vm96K0bviiOIrLulVHz5BU8M7WUEUOATl3-zgp-TqZbRYsLgvVKePEclu6ksTcQ6l5wh8yPLLrxQqGxKWGs0m7R4IE5uOYz_xWEWDcSOUS-qX2ivcEAx9w3OeSYlzz6X7XPBWOiIQQ5kJmgjt9bpMEVt-rxmspTAYRlEy"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTM_RilETwVbFT-3sbVxixSv2L3IOfdT4NrpxBJ2G9s5RS7g_Yql6Vm96K0bviiOIrLulVHz5BU8M7WUEUOATl3-zgp-TqZbRYsLgvVKePEclu6ksTcQ6l5wh8yPLLrxQqGxKWGs0m7R4IE5uOYz_xWEWDcSOUS-qX2ivcEAx9w3OeSYlzz6X7XPBWOiIQQ5kJmgjt9bpMEVt-rxmspTAYRlEy"
+   },
+   {
+    "t": "radiotimes.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7fjEtVIjYGTDMvZU813je4MOrhyv5vDi9s_LpXrqT5MxPpqYYvA7cMbmyNhoyMFsMe-ul4ChJUF2FtzmFMLCYp5uT1VAMYb_YkaoRNe252tEkRUIEvx6VtLQFajZ0l1_eUyxfSYGz2jq37SUIlBNTXqdUegtcZgMKfePdn4ud_aCEh3vVG1Y7VxB0p-ikP00ImCLRhnc="
    }
   ],
   "p3": [
-   0.31,
-   0.26,
-   0.43
+   0.29,
+   0.27,
+   0.44
   ],
   "ml": null,
-  "lean": [],
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中",
+    "o": 2.2
+   }
+  ],
   "auto": true,
-  "asof": "2026-12-15 22:07 HKT",
+  "asof": "2026-12-16 02:40 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "主勝",
    "view": "不值博",
-   "why": "牛津聯近15場聯賽保持不敗，唐卡士打近況欠佳且有傷兵，冷門主勝缺乏有力數據支持。",
+   "why": "唐卡士打近況低迷（近5場僅1勝）兼深陷降班邊緣，面對15場不敗的爭冠熱門牛津聯，實力差距過大，冷門賠率未見足夠值博空間。",
    "m": "勝負",
-   "o": 2.95,
-   "ev": -0.0804,
+   "o": 3.05,
+   "ev": -0.0492,
    "ps": 0.3117
   },
   "ou": {
    "line": 2.5,
-   "over": 0.57
+   "over": 0.56
   },
   "flags": [
    {
-    "fact": "牛津聯有攻擊手 Siriki Dembélé 及中堅 Michal Helik 缺陣",
-    "side": "客",
+    "fact": "唐卡士打中場 Harry Clifton 傷勢未明出戰成疑",
+    "side": "主",
     "impact": "小",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "WhoScored.com",
-    "date": "2026-12-14",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "Flashscore",
+    "date": "2026-12-15",
     "ok": true
    },
    {
-    "fact": "唐卡士打有 Francis Okoronkwo 及 Harry Clifton 傷缺",
-    "side": "主",
+    "fact": "牛津聯後衛 Helik 確定缺陣",
+    "side": "客",
     "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "WhoScored.com",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "Sports Mole",
     "date": "2026-12-14",
     "ok": true
    }
@@ -38785,22 +38864,22 @@
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-15 22:07 HKT",
+   "asof": "2026-12-16 02:40 HKT",
    "odds": []
   },
-  "lp": 0,
+  "lp": 1,
   "prev": {
-   "asof": "2026-12-15 08:18 HKT",
+   "asof": "2026-12-15 22:07 HKT",
    "lean": [],
    "p3": [
-    0.32,
+    0.31,
     0.26,
-    0.42
+    0.43
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.565
+    "over": 0.57
    }
   },
   "first": {
@@ -38817,7 +38896,7 @@
     "over": 0.565
    }
   },
-  "stage": "bed",
+  "stage": "late",
   "bed": 1,
   "arena": {
    "GPT": {
@@ -38961,24 +39040,24 @@
   "arena_asof": "2026-12-15 08:18 HKT"
  },
  "football|2026-12-15T19:45:00Z|Peterboro|Notts County": {
-  "summary": "彼德堡近 5 場 3 和 2 負狀態低迷且有多名傷兵，排名跌至第 21 位；客隊諾士郡近況稍好（2 勝 2 和 1 負），但陣中同樣有 6 名球員傷缺。雙方預期入球合計僅約 2.01 球，整體攻力偏弱，盤口開出主讓平半至半球反映主場微弱優勢，但贏波把握度皆不高。",
-  "risk": "雙方防守近期均有漏洞（彼德堡近 5 場失 8 球），若開局過早失球可能打亂低入球走勢。",
+  "summary": "彼德堡近4場聯賽不勝跌入降班區，後防有中堅Hughes及Adebisi等主力傷缺；諾士郡近3場不敗稍見回勇，雖有Roberts傷退但前鋒Kanu刑滿復出。雙方身處護級泥沼，攻力均偏弱且此戰搶分謹慎，莊家盤口開出平手至客受讓平半低水，偏向緊湊均勢。",
+  "risk": "彼德堡防線殘缺若被諾士郡早段偷襲得手，比賽節奏或會被逼拉開而轉為對攻大波。",
   "src": [
    {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrafEGTbhzR-9VBQ91w9hPftFL6PXVzEiL8pXmmraJJMqwZUnO0wjZlpXi_cXaN4yWZADyVtKe3gVAnhnOYL3UT8Ffyw0wU-UHCJXPWO7fG7Nrcxcf9QNBMfRqINRLwDrLLqGJkKnf1vo26LEzlv3GYFXdnuqYKzSb2aH5MdIKInngMCGA2lZiXBGOPEQz_1DGU7rKsvRgf2UvbboT5YF9wbLFJbMkcfEHIg=="
+    "t": "oddschecker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG05KazKPgBYLo-OAJRNiajj-R-2db--WvO0hek5B9TSS1Bm7MN5otJAHiMedozO3zySqUhZhQcE9miAztEuXMJPG88ZnAimSskstyzZUXTZl0E9ic8el0naFFQwwpYFavEqPdqVV-QAEAuHX83XWKuMH_jDiKNqmzkaEmoDMVvDz5PtpslbT4Un0CXxexWoMDZHcIyl_l7Rp0nxthX0Toqhw7TM7eU5snSoX45eb6tPAKnUX9ujr005OM2MzHH8-BE7CvkmKHluy1tkfGlYhsU-g=="
+   },
+   {
+    "t": "footballpredictions.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6vVjiyAiNzGDMaAhHOZRi6e-6txmnpNAoPQsmwOt9tvg2SUg9_QrTpIA3cIemvJDPThaE2n1nKhHRfgqr9FeOZvJ-WkgYnp4FuzmKqzn6F1rObV0SPc-SMrb-PEu1Gmq8cnmZZaba3uLMi2_8HPSs0RY4pvh0JUgso1uZxjYEfRHAnhhlJAnFmeuI3jfpJbbMj7VtwyFPLU_SPeSa1-4yZHPUZ1MMOPqBA6NO7MbYK0RV"
    },
    {
     "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOU9D_xEXwPmZKj90s9Y3ehdwisYqskSTxUly_9cBzcr4VRajWxt16PFL-v8XwLoQgm3cxObHP5Zj1RstIL9XJPnemoc1Z7xnqpoi8eHHJ7zcbYKm_wWTQI1LqE_0nej80MrrZYTLyXeoF0Q_7n4zgKekWRT9mQMgD_-nELDZzaYlOaFxXgrP8bLMyzgkB1k7_y-BHEvPyqXzY"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzirapLvimhzCgy3o2NIqg5fEzmZLaa9ejLc9Ti9Jb84d1l8IlmSZ_6_v-yvI2o4KzwLM7wBy0eLZH0DWU6lo3m8fF10c5riXvwnx57Ourn_hNgd0I8bv7eC05SdCrOEjM2zQ2bIpEyNHv_93oyOkEUl6c-PqdLQ3PaAyElWRIFCoMGRNiNGy3nzx1XujIEFyBySGky8h26PbsIWBSD6TB0EnvDKoPBcgilUaPNaEFaI6jzwN4K5YHj3fDErgbBQ=="
    },
    {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIwB8SbIozVphoapVjCyuZ_mvMvOeLSR9kum4Epxz608MgqDKRXW71Rc16EEK4NWsXq3ZOCf9rD8XRq_oBs-St7uQ7Vj_Q2IgXvdYgJtYycLy23125KCCI-4bs3Rp6Z81Z9p2W_qDJtFKWPHZykXhIQDfs44IW2a0JHW48SoJDmkQ84Jms0f4TqV2eyfeU_lZlc9TJoR1QG5VM"
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY2nwQLB5qfyWG2uH-umyBqD_UJuwBEGB5yj09p_vTq5Kc9u7fqJLDRrCpCUnDTSeJVb8517R3g0c2eDsnbyd3rWz33xAuCrsZpV6TbbxxDkZIs6n50te6_3_9sKUIorqV-S4-pC_UUxI8efxHWIk="
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMEQssLQMD00ufNFfhxIlnbMG9BV35uX10XWJMun-wOA2kbfAYiCDqOVYlIPA6o9WSW2Zs582P13al4YZgHiyWBtL4drUdVN1XCGJLL7bPI0yKwN8j1o9Dyb6W45Qmk7KSeuzfMFDiKqecpejuk4T1aBXntpJ6cGowIW2Mk9eBqu3rNW9INdLwI2OA"
    }
   ],
   "p3": [
@@ -38989,39 +39068,39 @@
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-15 22:09 HKT",
+  "asof": "2026-12-16 02:41 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不確定",
-   "why": "諾士郡近況雖好過彼德堡，但陣中多達 6 人傷缺，作客讓半球下受讓雖穩，但客勝賠率 2.9 未見明顯溢價。",
+   "why": "諾士郡雖有主力射手Kanu復出且近況略好，但客場勝率不高，加上邊路主力Roberts傷缺，客勝回報未有足夠安全邊際。",
    "m": "勝負",
-   "o": 2.9,
-   "ev": -0.0952,
+   "o": 2.75,
+   "ev": -0.142,
    "ps": 0.312
   },
   "ou": {
    "line": 2.5,
-   "over": 0.48
+   "over": 0.485
   },
   "flags": [
    {
-    "fact": "彼德堡多名球員缺陣，包括 Johnston（腦震盪）、Garbett、O'Connor、Ormerod，Hughes 成疑",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "Sportsgambler",
+    "fact": "諾士郡進攻中場Callum Roberts傷退缺陣，由小將Mustapha頂替首發",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Football-Lineups",
     "date": "2026-12-15",
     "ok": true
    },
    {
-    "fact": "諾士郡有 Roberts、Macari、Acquah、Enoru、Cooper、Platt 共 6 人傷缺",
-    "side": "客",
+    "fact": "彼德堡防線主力Sam Hughes小腿受傷及Rio Adebisi膝傷缺陣，中後場防守默契受損",
+    "side": "主",
     "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "Sportsgambler",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "Football-Lineups",
     "date": "2026-12-15",
     "ok": true
    }
@@ -39029,7 +39108,7 @@
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-15 22:08 HKT",
+   "asof": "2026-12-16 02:41 HKT",
    "odds": [
     {
      "m": "大小",
@@ -39041,21 +39120,30 @@
    "news": {
     "flags": [
      {
-      "fact": "彼德堡多名球員缺陣（Johnston腦震盪、Hughes成疑、Garbett、O'Connor、Ormerod缺陣）；諾士郡多名球員缺陣（Roberts、Macari、Acquah、Enoru、Cooper、Platt缺陣，Kanu刑滿復出）",
-      "side": "兩隊",
+      "fact": "彼德堡有 Sam Hughes（小腿傷）、Carl Johnston、Rio Adebisi、Thomas O'Connor 等傷缺，預計由 David Okagbue 頂替 Hughes 扼守中路",
+      "side": "主",
       "impact": "中",
       "rng": "",
-      "src": "Sportsgambler",
+      "src": "Football-Lineups",
       "date": "2026-12-15",
       "ok": true
      },
      {
-      "fact": "彼德堡各項賽事近5場3和2負未嘗一勝排第21位；諾士郡近5場2勝2和1負排第19位",
+      "fact": "諾士郡有 Lewis Macari、Darius Lipsiuc、Callum Roberts 等傷缺，但前鋒 Daniel Kanu 停賽期滿復出，上場絕殺嘅 Hindolo Mustapha 預計頂替 Roberts 正選",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Football-Lineups",
+      "date": "2026-12-15",
+      "ok": true
+     },
+     {
+      "fact": "本場為護級補賽（彼德堡排第 21 位，諾士郡排第 19 位），原定 10 月進行受國際賽徵召影響延期至今",
       "side": "兩隊",
       "impact": "小",
       "rng": "",
-      "src": "Sports Mole",
-      "date": "2026-12-13",
+      "src": "Radio Times",
+      "date": "2026-12-15",
       "ok": true
      }
     ],
@@ -39066,25 +39154,25 @@
     "flags": [],
     "veto": [],
     "p3": [
-     0.4,
+     0.39,
      0.28,
-     0.32
+     0.33
     ]
    }
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-15 08:21 HKT",
+   "asof": "2026-12-15 22:09 HKT",
    "lean": [],
    "p3": [
-    0.41,
-    0.275,
-    0.315
+    0.39,
+    0.29,
+    0.32
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.51
+    "over": 0.48
    }
   },
   "first": {
@@ -39101,7 +39189,7 @@
     "over": 0.5
    }
   },
-  "stage": "bed",
+  "stage": "late",
   "bed": 1,
   "arena": {
    "GPT": {
@@ -39227,65 +39315,5 @@
    }
   },
   "arena_asof": "2026-12-15 08:21 HKT"
- },
- "football|2026-12-16T17:00:00Z|Atromitos|AEK": {
-  "summary": "AEK 處於聯賽 4 連勝強勢且對賽往績近 10 次交鋒錄得 9 勝 1 和，心理同實力均大幅佔優。Atromitos 聯賽 3 連敗深陷低谷，雖有 Mountes 停賽復出，但整體攻防表現低迷。盤口開出 AEK 客讓 1.0/1.5 球，融合模型客勝率約 64.2%，與市場相當吻合。",
-  "risk": "AEK 陣中 Zubkov 等人傷缺，加上客場作戰，若未能及早打破僵局可能面臨小勝走水或被悶和風險。",
-  "src": [
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG83I2L_Fl70kRNeC0dgatoqBRIUc82gtoi_K9nLMfzTNSMmxSuJPHoFiL0GxOY8ISOpvvwVy6rSc401n2q7jRIy_N1L93BaKArVDrvsuqLS75U4bIuSgR1buEooE144TFuMvIxaaTNWwofiu0cZZwDpZpp2o8kgfF4TufIZk8dPeHmUhQqV86QyU8WVJeIAVsDT9uZHMZB96zqdix9Bg=="
-   },
-   {
-    "t": "ratingbet.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2011IL_b8BGPl8RVO8Y_WYsIrDBJKlhSzoWGhasSOZPwqrVi7_g_6wYToQqXUbjvFJxkq-ncduM6CmTMNHdU7uYz0E2VAxmmLEmfW-tdZlarOMEf_tFZeQN1klqkmkhpZ8QcJ8CrFW4WyToxcIUEcrcNMpj1T1SFSmUPoUigJHtHqzva9bMhUvc0mLqdQ2tIiMpepsvM="
-   },
-   {
-    "t": "dailysportpick.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3KhEWUAPlcD8wF2o-ZMW-3SL1p_Wb0lG70bw7UfJVgxCwmJInCjFBA7jqjSiRCj_4sbC08aOL_QD07qIf5LnUo5VTITeS8a6zyn_hAXxZdkIbCQrSgtZchnn0g_A3G95C6WsnXo4CZ2weCdTo2uty6csP3lhyLbO2ZBSjGUBAZW9ukOVxnS7qtQWD"
-   }
-  ],
-  "p3": [
-   0.145,
-   0.205,
-   0.65
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-16 01:09 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "Atromitos 聯賽 3 連敗且近 10 次面對 AEK 未嘗一勝（1 和 9 負），缺乏偷雞爆冷的基本理據。",
-   "m": "勝負",
-   "o": 6.0,
-   "ev": -0.08,
-   "ps": 0.1533
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.55
-  },
-  "flags": [
-   {
-    "fact": "AEK 近 10 次對賽取得 9 勝 1 和壓倒性優勢，Atromitos 聯賽亦正處 3 連敗",
-    "side": "兩隊",
-    "impact": "小",
-    "rng": "客 +0.1 至 +0.2 球",
-    "src": "Sportsgambler",
-    "date": "2026-12-15",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-16 01:09 HKT",
-   "odds": []
-  }
  }
 }
