@@ -204,7 +204,15 @@ def step():
     return bool(act)
 
 TOPIC_F = os.path.join(HERE, 'ntfy_topic.txt')   # 唔入 git：個 topic 名就係「密碼」
-SITE = 'https://www.perplexity.ai/computer/a/sai-shi-mo-xing-gong-zuo-tai-cYf9jSOaR96A_S6xEGS16Q'
+SITE = 'https://kongchunhoi0802-jpg.github.io/sports-model-workbench/'
+SUPA = 'https://gcdlnuluzfrusxjdfybt.supabase.co/functions/v1/api'
+def publish():
+    """將走地狀態推上 Supabase，App（GitHub Pages）同舊網址都讀呢份"""
+    try:
+        sec = open(os.path.join(HERE, '.live_secret')).read().strip()
+        r = urllib.request.Request(SUPA + '/api/live_push', data=json.dumps(summary(), default=float).encode(), headers={'Content-Type': 'application/json', 'x-live-secret': sec}, method='POST')
+        urllib.request.urlopen(r, timeout=20).read()
+    except Exception as e: print('publish fail', e, flush=True)
 def ntfy(title, msg, pri=4, tags='soccer'):
     try: topic = open(TOPIC_F).read().strip()
     except Exception: return
@@ -246,6 +254,7 @@ def loop():
         try: busy = step()
         except Exception as e: busy = False; S['err'] = '走地計算出錯：%s' % str(e)[:80]
         S['loop'] = time.time()
+        publish()
         time.sleep(40 if busy else 600)
 
 def start():

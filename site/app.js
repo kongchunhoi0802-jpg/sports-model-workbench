@@ -273,9 +273,12 @@ function renderBacktest(){
 }
 
 /* ---------- Bet log ---------- */
-const API=(()=>{const raw=window.__API_BASE__||'';if(raw.startsWith('__PORT_'))return ['localhost','127.0.0.1'].includes(location.hostname)?'http://localhost:8000':'';return raw;})();
+// 自己網址（GitHub Pages）：直接用 Supabase，自己記住呢部機嘅編號；舊網址（Perplexity）照用原本後台（後台再轉發去 Supabase）
+const OWN=/github\.io$/.test(location.hostname);
+const VID=(()=>{if(!OWN)return null;let v=null;try{v=localStorage.getItem('smw_vid');}catch(e){}if(!v){v='g'+Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('');try{localStorage.setItem('smw_vid',v);}catch(e){}}return v;})();
+const API=(()=>{if(OWN)return 'https://gcdlnuluzfrusxjdfybt.supabase.co/functions/v1/api';const raw=window.__API_BASE__||'';if(raw.startsWith('__PORT_'))return ['localhost','127.0.0.1'].includes(location.hostname)?'http://localhost:8000':'';return raw;})();
 let BETS=[],apiOk=true;
-async function api(path,opt){const r=await fetch(API+path,Object.assign({headers:{'Content-Type':'application/json'}},opt||{}));if(!r.ok)throw new Error(r.status);return r.json();}
+async function api(path,opt){const h={'Content-Type':'application/json'};if(VID)h['x-visitor-id']=VID;const r=await fetch(API+path,Object.assign({headers:h},opt||{}));if(!r.ok)throw new Error(r.status);return r.json();}
 async function wireSync(){const el=$('#acct');if(!el||!apiOk)return;let me={};try{me=await api('/api/me');}catch(e){return;}
   if(me.user){el.className='acct in';el.innerHTML=`<span class="small">已登入：<b>${esc(me.user)}</b>　${me.expires?`限時體驗，到 ${new Date(me.expires*1000).toLocaleString('zh-HK',{timeZone:'Asia/Hong_Kong',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false})} 自動失效。`:'手機、電腦、iPad 登入同一個帳戶都會見到呢份記錄。'}</span><button type="button" id="acct-out" class="lnk">登出</button>`;
     $('#acct-out').onclick=async()=>{if(!confirm('登出之後，呢部機會睇唔到帳戶入面嘅記錄（記錄唔會刪除，再登入就見返）。確定登出？'))return;try{await api('/api/logout',{method:'POST'});}catch(e){}location.reload();};return;}

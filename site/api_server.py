@@ -16,6 +16,26 @@ for ddl in ("ALTER TABLE users ADD COLUMN trial_h REAL","ALTER TABLE users ADD C
     except sqlite3.OperationalError: pass
 db.commit()
 app=FastAPI();app.add_middleware(CORSMiddleware,allow_origins=["*"],allow_methods=["*"],allow_headers=["*"])
+# 2026-12-15 起資料搬咗去 Supabase：舊網址（Perplexity）嘅 /api/* 全部轉發過去，兩邊用同一份記錄
+SUPA='https://gcdlnuluzfrusxjdfybt.supabase.co/functions/v1/api'
+from fastapi import Request
+from fastapi.responses import Response
+from starlette.concurrency import run_in_threadpool
+@app.middleware('http')
+async def _fwd(request:Request,call_next):
+    if request.url.path.startswith('/api/') and os.environ.get('LOCAL_API')!='1':
+        import urllib.request,urllib.error
+        body=await request.body();h={'content-type':'application/json'}
+        if request.headers.get('x-visitor-id'): h['x-visitor-id']=request.headers['x-visitor-id']
+        def go():
+            r=urllib.request.Request(SUPA+request.url.path+(('?'+request.url.query) if request.url.query else ''),data=body or None,headers=h,method=request.method)
+            try:
+                with urllib.request.urlopen(r,timeout=30) as f: return f.status,f.read()
+            except urllib.error.HTTPError as e: return e.code,e.read()
+            except Exception as e: return 502,b'{"err":"upstream"}'
+        st,data=await run_in_threadpool(go)
+        return Response(data,status_code=st,media_type='application/json',headers={'Access-Control-Allow-Origin':'*'})
+    return await call_next(request)
 class Bet(BaseModel):
     date:str;sport:str='足球';match:str='';pick:str='';stake:float;odds:float;status:str='待定';kind:str='single';legs:str='';prob:Optional[float]=None
 class St(BaseModel):
