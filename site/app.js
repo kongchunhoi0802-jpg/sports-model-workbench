@@ -43,7 +43,7 @@ function barHTML(p,sport){
   const cls=sport==='nba'?['h','a']:['h','d','a'];
   return '<div class="bar">'+p.map((x,i)=>`<div class="${cls[i]}${x===mx?' pick':''}" style="width:${x*100}%">${x>=0.12?Math.round(x*100):''}</div>`).join('')+'</div>';
 }
-const TAB2=new Set(['sum','rec','board','review','backtest','lab','about','ai','live']);const DT=new Set(['board','review','backtest','lab','rec']);
+const TAB2=new Set(['test','sum','rec','board','review','backtest','lab','about','ai','live']);const DT=new Set(['board','review','backtest','lab','rec']);
 function setTab(t){
   const t2=$('#tabs2'),mb=$('#tabs button[data-tab="more"]');
   if(t==='more'){const o=t2.hidden;t2.hidden=!o;mb.setAttribute('aria-expanded',o);return;}
