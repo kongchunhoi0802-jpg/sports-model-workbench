@@ -101,7 +101,7 @@ function anim(){
 
 async function load(){
   const box=$('#ts-body');if(box&&!T.d)box.innerHTML='<p class="mut">載入緊……</p>';
-  try{if(!T.d){const r=await fetch('data.json',{cache:'no-store'});T.d=await r.json();}}catch(e){if(box)box.innerHTML='<p class="neg">數據載入失敗。</p>';return;}
+  try{if(!T.d&&window.APPDATA)T.d=window.APPDATA;if(!T.d){const r=await fetch('https://raw.githubusercontent.com/kongchunhoi0802-jpg/sports-model-workbench/main/data/data.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'});T.d=await r.json();}}catch(e){if(box)box.innerHTML='<p class="neg">數據載入失敗。</p>';return;}
   try{const base=/github\.io$/.test(location.hostname)?SUPA:'';const r=await fetch(base+'/api/live_value',{cache:'no-store'});if(r.ok)T.lv=await r.json();}catch(e){}
   render();
 }
