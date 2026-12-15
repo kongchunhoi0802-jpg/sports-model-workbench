@@ -275,7 +275,7 @@ function renderBacktest(){
 /* ---------- Bet log ---------- */
 // 自己網址（GitHub Pages）：直接用 Supabase，自己記住呢部機嘅編號；舊網址（Perplexity）照用原本後台（後台再轉發去 Supabase）
 const OWN=/github\.io$/.test(location.hostname);
-const VID=(()=>{if(!OWN)return null;let v=null;try{v=localStorage.getItem('smw_vid');}catch(e){}if(!v){v='g'+Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('');try{localStorage.setItem('smw_vid',v);}catch(e){}}return v;})();
+const VID=(()=>{if(!OWN)return null;const m=document.cookie.match(/(?:^|; )smw_vid=([a-z0-9]+)/);let v=m&&m[1];if(!v){v='g'+Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('');}document.cookie='smw_vid='+v+'; max-age=34560000; path=/; SameSite=Lax; Secure';return v;})();
 const API=(()=>{if(OWN)return 'https://gcdlnuluzfrusxjdfybt.supabase.co/functions/v1/api';const raw=window.__API_BASE__||'';if(raw.startsWith('__PORT_'))return ['localhost','127.0.0.1'].includes(location.hostname)?'http://localhost:8000':'';return raw;})();
 let BETS=[],apiOk=true;
 async function api(path,opt){const h={'Content-Type':'application/json'};if(VID)h['x-visitor-id']=VID;const r=await fetch(API+path,Object.assign({headers:h},opt||{}));if(!r.ok)throw new Error(r.status);return r.json();}
