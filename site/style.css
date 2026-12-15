@@ -505,3 +505,6 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .ts-sw{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
 .ts-feed{list-style:none;padding:0;margin:0;max-height:260px;overflow:auto}.ts-feed li{padding:4px 0;border-bottom:1px solid rgba(255,255,255,.06)}
 @keyframes tsspin{to{transform:rotate(360deg)}}@keyframes tspulse{50%{transform:scale(1.25);opacity:.6}}
+
+.tt-src{display:inline-block;font-size:11px;padding:0 6px;border-radius:8px;background:rgba(80,140,255,.18)}.tt-src.arb{background:rgba(240,170,40,.22)}
+.tt-row{border-top:1px solid rgba(128,128,128,.25);padding:6px 0;line-height:1.5}.tt-sum{margin:6px 0;padding-left:18px}

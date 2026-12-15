@@ -119,16 +119,31 @@ function hkRec(d){const r=d.rec,c=d.cal;return `<details class="fold small"><sum
   ${r.last.length?`<div class="table-wrap"><table class="lv-q"><thead><tr><th>時間</th><th>場次</th><th>揀</th><th>賠率</th><th>期望值</th><th>結果</th></tr></thead><tbody>${r.last.map(x=>`<tr><td>${hm(x.ts)}<br><span class="mut">${Math.round(x.minute)}' ${x.sc[0]}:${x.sc[1]}</span></td><td>${esc(Z(x.match.split(' vs ')[0]))} vs ${esc(Z(x.match.split(' vs ')[1]||''))}</td><td>${esc(x.side)}${x.line!=null&&x.mkt==='入球大細'?' '+x.line:''}</td><td class="mono">${x.odds.toFixed(2)}</td><td>${sg(x.ev)}</td><td>${x.res?`<b class="${x.pnl>0?'pos':x.pnl<0?'neg':'mut'}">${esc(x.res)}</b>${x.fin?' '+x.fin[0]+':'+x.fin[1]:''}`:'未完'}</td></tr>`).join('')}</tbody></table></div>`:''}
   <p><b>準確度測試（唔使賠率）</b>：第 60／70／80 分鐘自動記低模型估「仲會唔會再入球」，賽後對答案。${c.n?`已有 ${c.n} 個樣本，對數損失 ${c.ll}（越低越準）。`:'未有樣本。'}</p>
   ${c.by.length?`<table class="lv-q"><thead><tr><th>分鐘</th><th>次數</th><th>模型估再入球</th><th>實際</th></tr></thead><tbody>${c.by.map(b=>`<tr><td>${b[0]}'</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td></tr>`).join('')}</tbody></table>`:''}</details>`;}
-function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec||{n:0,last:[]},c=T.cal||{n:0,by:[]};
-  const st=T.ok===false?`<p class="bad small"><b>${esc(T.err||'球探數據停咗')}</b>（最後成功：${hm(T.last_ok)}）。期間唔會有提示，亦唔會記錄。</p>`:`<p class="small mut">球探數據正常，最後讀取 ${hm(T.upd)}，今日 ${T.n} 場、進行緊 ${T.live} 場。${T.err?'<span class="bad">'+esc(T.err)+'</span>':''}</p>`;
-  const line=x=>`<div class="hk-tip"><b>${esc(x.match)}</b> <span class="mut small">${esc(x.lg)}</span>　${x.t}' ${x.sc[0]}:${x.sc[1]}<br>大 <b>${x.line}</b> @ <b>${x.odds.toFixed(2)}</b>（皇冠）　模型 ${pc(x.p)}　市場 ${pc(x.mk)}　期望值 <b class="pos">${sg(x.ev)}</b></div>`;
-  return `<div class="lv-how hk-panel"><b>球探走地大球（測試）</b>　${now.length?`而家有 <b class="pos">${now.length}</b> 場：`:'而家冇合條件嘅場次。'}${now.map(line).join('')}${st}
-  <p class="small mut">只揀「大」。條件：第 ${10}–${82} 分鐘、入波後 3 分鐘內唔計、盤口要高過而家總入球最少 0.5 球、期望值 ${Math.round((T.ev_min||.05)*100)}% 以上、同市場概率差唔多過 25%。用賽前大細盤估預期入球，再按分鐘、比分、紅牌計。冇球隊數據，準確度低過上面嘅馬會走地。唔入今日精選，只係紙上測試。</p>
-  <details class="fold small"><summary>紙上測試：${r.n} 場（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}，模型平均估 ${pc(r.avgp)}`:''}）</summary>
-  <p>每場第一次出提示就鎖死當時分鐘、比分、皇冠賠率同模型概率，完場自動對數。夠 100 場先睇得出準唔準。</p>
-  ${r.last.length?`<div class="table-wrap"><table class="lv-q"><thead><tr><th>時間</th><th>場次</th><th>揀</th><th>賠率</th><th>期望值</th><th>結果</th></tr></thead><tbody>${r.last.map(x=>`<tr><td>${hm(x.ts)}<br><span class="mut">${Math.round(x.minute)}' ${x.sc[0]}:${x.sc[1]}</span></td><td>${esc(x.match)}<br><span class="mut">${esc(x.lg)}</span></td><td>大 ${x.line}</td><td class="mono">${x.odds.toFixed(2)}</td><td>${sg(x.ev)}</td><td>${x.res?`<b class="${x.pnl>0?'pos':x.pnl<0?'neg':'mut'}">${esc(x.res)}</b>${x.fin?`<br><span class="mut">${x.fin[0]}:${x.fin[1]}</span>`:''}`:'<span class="mut">未完</span>'}</td></tr>`).join('')}</tbody></table></div>`:''}
-  <p><b>準確度測試</b>：所有進行緊嘅場次，第 60／70 分鐘記低模型估「仲會唔會再入球」，完場對答案。${c.n?`已有 ${c.n} 個樣本，對數損失 ${c.ll}（越低越準）。`:'未有樣本。'}</p>
-  ${c.by.length?`<table class="lv-q"><thead><tr><th>分鐘</th><th>次數</th><th>模型估再入球</th><th>實際</th></tr></thead><tbody>${c.by.map(b=>`<tr><td>${b[0]}'</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td></tr>`).join('')}</tbody></table>`:''}</details></div>`;}
+function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec||{n:0},c=T.cal||{n:0,by:[]},bs=T.by_src||{},L=T.last||[];
+  const st=T.ok===false?`<p class="bad small"><b>${esc(T.err||'球探數據停咗')}</b>（最後成功：${hm(T.last_ok)}）。期間唔會有提示，亦唔會記錄。</p>`:`<p class="small mut">球探數據正常，最後讀取 ${hm(T.upd)}，今日 ${T.n} 場、進行緊 ${T.live} 場、讀到 ${T.books||0} 間莊家。${T.err?'<span class="bad">'+esc(T.err)+'</span>':''}</p>`;
+  const cnr=x=>x.cn?`　角球 ${x.cn[0]}:${x.cn[1]}`:(x.ch!=null?`　角球 ${x.ch}:${x.ca}`:'');
+  const why=x=>x.src==='差價'?`${x.nb} 間莊家公平價 ${x.fair.toFixed(2)}（${pc(x.p)}）`:`模型 ${pc(x.p)}　皇冠 ${pc(x.mk)}`;
+  const line=x=>`<div class="hk-tip"><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src)}</span> <b>${esc(x.match)}</b> <span class="mut small">${esc(x.lg)}</span>　${x.t}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}<br>大 <b>${x.line}</b> @ <b>${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　${why(x)}　期望值 <b class="pos">${sg(x.ev)}</b></div>`;
+  const clvTxt=x=>x.clv!=null?`<span class="${x.clv>0?'pos':x.clv<0?'neg':'mut'}">3 分鐘後 ${x.l3!==x.line?'盤口 '+x.l3:'@ '+(x.o3||0).toFixed(2)}（${sg(x.clv)}）</span>`:(x.g3!=null&&x.g3>=0?'<span class="mut">3 分鐘內入咗波，唔計</span>':'<span class="mut">未有 3 分鐘後賠率</span>');
+  const rec=x=>`<div class="tt-row"><div><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src||'模型')}</span> <b>${esc(x.match)}</b> <span class="mut">${esc(x.lg)}</span></div>
+    <div>${hm(x.ts)}　${Math.round(x.minute)}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}　大 ${x.line} @ <b class="mono">${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　期望值 ${sg(x.ev)}</div>
+    <div>${clvTxt(x)}　${x.res?`<b class="${x.pnl>0?'pos':x.pnl<0?'neg':'mut'}">${esc(x.res)}</b>${x.fin?` <span class="mut">完場 ${x.fin[0]}:${x.fin[1]}</span>`:''}`:'<span class="mut">未完</span>'}</div></div>`;
+  const sum=(k,o)=>o&&o.n?`<li><b>${k}</b>：${o.n} 場，已結算 ${o.settled}${o.settled?`，中 ${o.win}，回報 ${sg(o.roi)}`:''}${o.clv_n?`；3 分鐘後賠率：平均 ${sg(o.clv)}，${o.clv_up}/${o.clv_n} 次市場跟咗我哋方向`:''}</li>`:`<li><b>${k}</b>：未有記錄</li>`;
+  const tb=(h,rows)=>rows&&rows.length?`<table class="lv-q"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`:'';
+  const nlg=(T.lg||[]).filter(x=>x[4]!=null).length;
+  return `<div class="lv-how hk-panel"><b>球探走地大球（測試）</b>　${now.length?`而家有 <b class="pos">${now.length}</b> 個：`:'而家冇合條件嘅場次。'}${now.map(line).join('')}${st}
+  <p class="small mut">只揀「大」，兩種方法：<b>模型</b>＝用賽前大細盤估入球，按分鐘、比分、紅牌、聯賽校正計，對比皇冠，期望值 ${Math.round((T.ev_min||.05)*100)}% 以上；<b>差價</b>＝唔靠模型，最少 4 間莊家同一個盤去水後取中位數做公平價，邊間高過公平價 ${Math.round((T.arb_min||.03)*100)}% 以上就提。共同條件：第 10–82 分鐘、入波後 3 分鐘內唔計、盤口要高過而家總入球最少 0.5 球。唔入今日精選，只係紙上測試。</p>
+  <details class="fold small"><summary>紙上測試：${r.n} 個（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}`:''}）</summary>
+  <ul class="tt-sum">${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}</ul>
+  <p class="mut">每場每種方法第一次出提示就鎖死當時賠率。3 分鐘後再睇同一間莊家：賠率跌或者盤口升＝市場跟咗我哋方向（正數），長遠正數多先有真本事。完場自動對數，夠 100 個先睇得出準唔準。</p>
+  ${L.map(rec).join('')}
+  <p><b>準確度測試</b>：第 60／70 分鐘記低模型估「仲會唔會再入球」，完場對答案。${c.n?`已有 ${c.n} 個樣本，對數損失 ${c.ll}（越低越準）。`:'未有樣本。'}</p>
+  ${tb(['分鐘','次數','模型估','實際'],c.by.map(b=>`<tr><td>${b[0]}'</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td></tr>`))}
+  <p><b>角球</b>（只記錄，未用落模型）：睇角球多嘅場次係咪實際入多過模型估。</p>
+  ${tb(['角球情況','次數','模型估','實際'],(T.cb||[]).map(b=>`<tr><td>${esc(b[0])}</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td></tr>`))||'<p class="mut">未有樣本。</p>'}
+  <p><b>聯賽校正</b>：每個聯賽夠 ${T.lg_min||40} 個樣本先自動調整預期入球（最多 ±25–30%）。而家已校正 ${nlg} 個聯賽。</p>
+  ${tb(['聯賽','樣本','模型估','實際','調整'],(T.lg||[]).map(b=>`<tr><td>${esc(b[0])}</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td><td>${b[4]!=null?'×'+b[4].toFixed(2):'<span class="mut">未夠</span>'}</td></tr>`))}
+  </details></div>`;}
 function hkRender(){const d=HK.d;const box=$('#hk-box'),al=$('#hk-alert');const now=(d&&d.ok!==false&&d.now)||[];
   if(box)box.innerHTML=`<div class="lv-how hk-panel"><b>馬會走地（自動）</b>　${now.length?`而家有 <b class="pos">${now.length}</b> 個值得買：`:'而家冇值得買嘅走地盤口。'}
     ${now.map(tipLine).join('')}${hkStat(d)}<p class="small mut">條件：期望值 ${d?Math.round(d.ev_min*100):5}% 以上、模型勝率 8%–92%、馬會同 ESPN 比分一致。只計模型有預測嘅聯賽。馬會走地有延遲同暫停，落注前睇清楚賠率仲係咪一樣。</p>${d&&d.rec?hkRec(d):''}</div>${d?ttHTML(d.tt):''}`;
