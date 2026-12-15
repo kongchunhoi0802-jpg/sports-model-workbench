@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '*/20 * * * *'
   workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
 concurrency:
   group: live
   cancel-in-progress: false
@@ -21,3 +24,10 @@ jobs:
           LIVE_DB: /tmp/live.db
           LIVE_MAX_S: '20700'
           LIVE_RUNNER: github
+      - name: 接力：開下一輪（手動取消就唔接）
+        if: success() || failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ job.status }}" = "failure" ]; then sleep 120; fi
+          gh workflow run live.yml --ref main -R ${{ github.repository }}
