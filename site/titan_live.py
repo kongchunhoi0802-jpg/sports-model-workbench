@@ -12,7 +12,7 @@ PUSH_CAP = 6                   # 每小時最多推 6 個，費事洗版
 CAL_AT = (60, 70)              # 準確度測試：呢兩個分鐘記低「仲會唔會再入球」
 HKT = timezone(timedelta(hours=8))
 S = dict(ok=None, err='', fails=0, last_ok=0, n=0, live=0, upd=0, now=[], pushes=[], sc={})
-GAP = 0.75        # 盤口要比而家總入球高最少 0.75 球，貼住比分＝盤口未跟上入波
+GAP = 0.5         # 盤口要比而家總入球高最少 0.5 球，貼住比分＝盤口未跟上入波
 COOL = 180        # 入波後 3 分鐘內唔計（球探比分快過皇冠盤口）
 
 H.db.execute("""CREATE TABLE IF NOT EXISTS tt_tips(k TEXT PRIMARY KEY, ts REAL, tid TEXT, match TEXT, lg TEXT, side TEXT, line REAL, odds REAL,
@@ -134,7 +134,7 @@ def restore(d):
     for t in ('tt_tips', 'tt_cal', 'tt_agg'):
         for r in d.get(t, []): H.db.execute('INSERT OR IGNORE INTO %s VALUES(%s)' % (t, ','.join('?' * len(r))), r)
     # 舊規則下錯收嘅提示（盤口貼住比分）：標做無效，唔計成績
-    H.db.execute("UPDATE tt_tips SET res='無效（盤口未跟上入波）',pnl=0 WHERE (res IS NULL OR res NOT LIKE '無效%') AND line-(gh+ga)<?", [GAP])
+    H.db.execute("UPDATE tt_tips SET res='無效（盤口未跟上入波）',pnl=0 WHERE (res IS NULL OR res NOT LIKE '無效%') AND line-(gh+ga)<0.5")
     H.db.commit()
 
 def summary(c):
