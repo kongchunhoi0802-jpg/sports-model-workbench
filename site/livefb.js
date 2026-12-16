@@ -121,7 +121,7 @@ function hkRec(d){const r=d.rec,c=d.cal;return `<details class="fold small"><sum
   ${c.by.length?`<table class="lv-q"><thead><tr><th>分鐘</th><th>次數</th><th>模型估再入球</th><th>實際</th></tr></thead><tbody>${c.by.map(b=>`<tr><td>${b[0]}'</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td></tr>`).join('')}</tbody></table>`:''}</details>`;}
 function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec||{n:0},c=T.cal||{n:0,by:[]},bs=T.by_src||{},L=T.last||[];
   const st=T.ok===false?`<p class="bad small"><b>${esc(T.err||'球探數據停咗')}</b>（最後成功：${hm(T.last_ok)}）。期間唔會有提示，亦唔會記錄。</p>`:`<p class="small mut">球探數據正常，最後讀取 ${hm(T.upd)}，今日 ${T.n} 場、進行緊 ${T.live} 場、讀到 ${T.books||0} 間莊家。${T.err?'<span class="bad">'+esc(T.err)+'</span>':''}</p>`;
-  const cnr=x=>x.cn?`　角球 ${x.cn[0]}:${x.cn[1]}`:(x.ch!=null?`　角球 ${x.ch}:${x.ca}`:'');
+  const cnr=x=>(x.cn?`　角球 ${x.cn[0]}:${x.cn[1]}`:(x.ch!=null?`　角球 ${x.ch}:${x.ca}`:''))+(x.sot?`　射正 ${x.sot}　危險進攻 ${x.da}${x.sf&&Math.abs(x.sf-1)>.005?`（入球 ×${x.sf.toFixed(2)}）`:''}`:'');
   const why=x=>x.src==='差價'?`${x.nb} 間莊家公平價 ${x.fair.toFixed(2)}（${pc(x.p)}）`:`模型 ${pc(x.p)}　皇冠 ${pc(x.mk)}`;
   const line=x=>`<div class="hk-tip"><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src)}</span> <b>${esc(x.match)}</b> <span class="mut small">${esc(x.lg)}</span>　${x.t}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}<br>大 <b>${x.line}</b> @ <b>${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　${why(x)}　期望值 <b class="pos">${sg(x.ev)}</b></div>`;
   const chips=x=>(x.tg||[]).map(t=>`<span class="tt-tag ${t==='疑似延遲'||t==='同場重複'?'off':''}">${esc(t)}</span>`).join(' ')+(x.ver==='v1'?' <span class="tt-tag">v1</span>':'');
@@ -147,7 +147,8 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
   <p class="mut">每場每種方法第一次出提示就鎖死當時賠率；同一場只計先出嗰個。3 分鐘後再睇同一間莊家，已經扣返時間影響（冇入波，「大」個價本身會升）：比模型估嘅升得少＝市場跟咗我哋方向（正數）。完場自動對數，夠 150–200 個先睇得出準唔準。</p>
   ${L.map(rec).join('')}
   <p><b>準確度測試</b>：第 60／70 分鐘記低模型（未校正）估「仲會唔會再入球」，完場對答案。${c.n?`已有 ${c.n} 個樣本，對數損失 ${c.ll}（越低越準）。`:'未有樣本。'}</p>
-  <p><b>整體校正</b>：${T.kg&&T.kg!==1?`模型一直估少入波，而家剩餘入球自動乘 <b>×${T.kg.toFixed(2)}</b>（夠 ${T.glb_min||100} 個樣本先開，會隨新樣本更新）。`:`未夠 ${T.glb_min||100} 個樣本，未開。`}</p>
+  <p><b>整體校正</b>：而家剩餘入球乘 <b>×${(T.kg||1).toFixed(2)}</b>。起點係 ×${(T.kg0||.97).toFixed(2)}（${T.st_n||3180} 場歷史比賽顯示模型半場後只係估高少少），之後按走地樣本慢慢調整。</p>
+  <p><b>射正同危險進攻</b>：用 ${T.st_n||3180} 場已完場比賽訓練。比賽前大細盤預期多射正、多危險進攻嘅場，剩餘入球會調高，少就調低，範圍 ×0.88–×1.15。效果唔大：射正每多一個標準差，大約多 3% 入球。而家讀緊 ${T.st_live||0} 場嘅即時統計。</p>
   ${tb(['分鐘','次數','模型估','實際'],c.by.map(b=>`<tr><td>${b[0]}'</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td></tr>`))}
   <p><b>角球</b>：每種角球情況夠 ${T.cb_min||50} 個樣本，先自動加入模型。</p>
   ${tb(['角球情況','次數','模型估','實際','調整'],(T.cb||[]).map(b=>`<tr><td>${esc(b[0])}</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td><td>${b[4]!=null?'×'+b[4].toFixed(2):'<span class="mut">未夠</span>'}</td></tr>`))||'<p class="mut">未有樣本。</p>'}
