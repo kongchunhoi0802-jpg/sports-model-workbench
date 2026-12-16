@@ -159,7 +159,8 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
     return `<b class="amber">可以細注試，但未有成績證明</b>：雙重確認暫時 ${DR.settled} 注有結果，要 50 注先知準唔準。<br><span class="mut">${how}</span>`;};
   const ok3=i=>i.x&&!i.d.res&&!Object.keys(RISK).some(k=>(i.d.tg||[]).includes(k)),act=items.filter(ok3),old=items.filter(i=>!ok3(i));
   const item=({d,x})=>`<div class="hk-tip"><b>${esc(d.match)}</b> <span class="mut small">${esc(d.lg)}</span><br><span class="mut small">${hm(d.ts)} 出提示（${Math.round(d.minute)}' ${d.sc[0]}:${d.sc[1]}）${x?`　而家 ${x.t}' ${x.sc[0]}:${x.sc[1]}`:''}</span><br>
-    <span class="tt-src ${d.src==='差價'?'arb':d.src==='跟市場'?'mv':''}">${esc(d.src)}</span> ${esc(d.side)} <b>${d.line}</b> @ <b>${d.odds.toFixed(2)}</b>（${esc(d.book)}）${duo(x||d)}<br>${advice(d,x)}</div>`;
+    <span class="tt-src ${d.src==='差價'?'arb':d.src==='跟市場'?'mv':''}">${esc(d.src)}</span> ${esc(d.side)} <b>${d.line}</b> @ <b>${d.odds.toFixed(2)}</b>（${esc(d.book)}）${duo(x||d)}<br>${advice(d,x)}
+    <div class="tt-buy small">我買咗：<input type="number" step="0.01" min="1.01" inputmode="decimal" class="tb-o" placeholder="賠率" value="${(x||d).odds.toFixed(2)}"> <input type="number" min="1" inputmode="decimal" class="tb-s" placeholder="注碼"> <button type="button" class="tb-go" data-m="${esc(d.match)}" data-p="${esc(d.side)} ${d.line}">記錄</button><span class="tb-msg mut"></span></div></div>`;
   return `<div class="lv-how hk-panel"><b>球探走地大細（測試）</b>
   ${act.length?act.map(item).join(''):'<p class="mut small">而家冇值得留意嘅場，有就會推送。</p>'}
   ${old.length?`<details class="fold small"><summary>唔建議／已過咗嘅提示（${old.length}）</summary>${old.map(item).join('')}</details>`:''}${T.ok===false?st:''}
@@ -181,7 +182,7 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
   <p><b>聯賽校正</b>：每個聯賽夠 ${T.lg_min||40} 個樣本，先用佢自己嘅數取代整體校正（範圍 ×0.80–×1.35）。而家已校正 ${nlg} 個聯賽。</p>
   ${tb(['聯賽','樣本','模型估','實際','調整'],(T.lg||[]).map(b=>`<tr><td>${esc(b[0])}</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td><td>${b[4]!=null?'×'+b[4].toFixed(2):'<span class="mut">未夠</span>'}</td></tr>`))}
   </details></div>`;}
-function hkRender(){const d=HK.d;const box=$('#hk-box'),al=$('#hk-alert');const now=(d&&d.ok!==false&&d.now)||[];
+function hkRender(){{const ae=document.activeElement,bx=document.getElementById('hk-box');if(ae&&bx&&bx.contains(ae)&&ae.tagName==='INPUT'){setTimeout(hkRender,5000);return;}}const d=HK.d;const box=$('#hk-box'),al=$('#hk-alert');const now=(d&&d.ok!==false&&d.now)||[];
   if(box)box.innerHTML=`<div class="lv-how hk-panel"><b>馬會走地（自動）</b>　${now.length?`而家有 <b class="pos">${now.length}</b> 個值得買：`:'而家冇值得買嘅走地盤口。'}
     ${now.map(tipLine).join('')}${hkStat(d)}<p class="small mut">條件：期望值 ${d?Math.round(d.ev_min*100):5}% 以上、模型勝率 8%–92%、馬會同 ESPN 比分一致。只計模型有預測嘅聯賽。馬會走地有延遲同暫停，落注前睇清楚賠率仲係咪一樣。</p>${d&&d.rec?hkRec(d):''}</div>${d?ttHTML(d.tt):''}`;
   if(al)al.innerHTML=now.length?`<div class="pk-verdict go hk-alert"><b>走地有 ${now.length} 個值得買（測試中）</b>${now.slice(0,3).map(tipLine).join('')}<button type="button" class="more" id="hk-go">去走地睇詳細</button></div>`:(d&&d.ok===false?`<p class="bad small">${esc(d.err||'馬會走地數據停咗')}，走地提示暫停。</p>`:'');
@@ -196,3 +197,11 @@ document.addEventListener('DOMContentLoaded',()=>{setTimeout(hkLoad,1500);HK.tim
 const _render=render;render=function(){_render();if(HK.d)hkRender();};
 window.__FBLIVE__={F,probs,ouFair,mu,W,betNow,myBets,HK};
 })();
+
+document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('.tb-go');if(!b)return;const w=b.parentNode,o=parseFloat(w.querySelector('.tb-o').value),st=parseFloat(w.querySelector('.tb-s').value),msg=w.querySelector('.tb-msg');
+  if(!(o>1)||!(st>0)){msg.textContent=' 請填賠率同注碼';return;}
+  b.disabled=true;msg.textContent=' 記錄緊…';
+  try{const dt=window.APPDATE?window.APPDATE():new Date().toISOString().slice(0,10);
+    await window.APPAPI('/api/bets',{method:'POST',body:JSON.stringify({date:dt,sport:'足球',match:b.dataset.m,pick:b.dataset.p,stake:st,odds:o,status:'待定',prob:null})});
+    msg.textContent=' 已記錄，喺「我的記錄」睇得到';try{if(window.APPRELOAD)await window.APPRELOAD();}catch(_){}}
+  catch(err){msg.textContent=' 記錄唔到，請再試或者去「我的記錄」手動加';b.disabled=false;}});
