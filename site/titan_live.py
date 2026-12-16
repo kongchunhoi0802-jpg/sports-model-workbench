@@ -22,7 +22,7 @@ CAL_AT = (60, 70)
 LG_MIN, LG_K = 40, 30   # 聯賽校正：夠 40 個樣本先用；向整體校正收縮
 GLB_MIN, CB_MIN = 100, 50   # 整體校正夠 100 個樣本先用；角球分組夠 50 個先用
 K_LO, K_HI = 0.8, 1.35
-VER = 'v2'   # 2026-12-16 07:5x 起新規則
+VER = 'v3'   # 2026-12-16 08:3x 起加射正／危險進攻（v2：07:5x 起新規則）
 # 技術統計（射正、危險進攻）：用球探 3180 場已完場比賽嘅上半場統計 → 下半場入球訓練（12 月 16 日）
 STC = dict(sot=(1.5869, 1.0182, 2.2029, 0.03148), da=(4.6801, 0.0719, 1.5799, 0.01572))   # (常數, ×賽前盤, 標準差, 系數)；危險進攻以 10 次為單位
 SF_LO, SF_HI, ST_TTL = 0.88, 1.15, 110
@@ -309,6 +309,7 @@ def restore(d):
     db.execute("UPDATE tt_tips SET res='無效（盤口未跟上入波）',pnl=0 WHERE (res IS NULL OR res NOT LIKE '無效%') AND line-(gh+ga)<0.5")
     db.execute("UPDATE tt_tips SET src='模型',book='皇冠' WHERE src IS NULL")
     db.execute("UPDATE tt_tips SET ver='v1',cnt=1 WHERE ver IS NULL")
+    db.execute("UPDATE tt_tips SET ver='v3' WHERE ver='v2' AND sf IS NOT NULL")
     db.commit()
 
 def _rec(T):
@@ -323,13 +324,13 @@ def summary(c):
     cols = ['ts', 'match', 'lg', 'line', 'odds', 'p', 'ev', 'minute', 'gh', 'ga', 'l0', 'fh', 'fa', 'res', 'pnl', 'src', 'book', 'pc', 'nb', 'ch', 'ca', 'l3', 'o3', 'g3', 'clv', 'ver', 'tags', 'cnt', 'ex3', 'kf', 'sot', 'da', 'sf']
     T = [dict(zip(cols, r)) for r in c.execute('SELECT %s FROM tt_tips ORDER BY ts DESC' % ','.join(cols)).fetchall()]
     for r in T: r['tg'] = [x for x in (r['tags'] or '').split(',') if x]
-    V2 = [r for r in T if r['ver'] == VER]; V2c = [r for r in V2 if r['cnt']]; V1 = [r for r in T if r['ver'] != VER]
+    V2 = [r for r in T if r['ver'] == VER]; V2c = [r for r in V2 if r['cnt']]; V1 = [r for r in T if r['ver'] == 'v1']; Vo = [r for r in T if r['ver'] == 'v2' and r['cnt']]
     Ag = c.execute('SELECT minute,n,sp,sh,ll FROM tt_agg ORDER BY minute').fetchall(); N = sum(r[1] for r in Ag)
     CB = c.execute('SELECT cb,n,sp,sh FROM tt_cb ORDER BY n DESC').fetchall()
     LG = c.execute('SELECT lg,n,sp,sh FROM tt_lg ORDER BY n DESC LIMIT 12').fetchall()
     kg = kglob()
     return dict(ok=S['ok'], err=S['err'], last_ok=S['last_ok'], upd=S['upd'], n=S['n'], live=S['live'], books=S['books'], ev_min=EV_MIN, arb_min=ARB_MIN, delay_ev=DELAY_EV, now=S['now'][:10],
-                ver=VER, rec=_rec(V2c), v1=_rec(V1), by_src={s: _rec([r for r in V2c if r['src'] == s]) for s in ('模型', '差價')},
+                ver=VER, rec=_rec(V2c), v1=_rec(V1), v2=_rec(Vo), v2_src={s: _rec([r for r in Vo if r['src'] == s]) for s in ('模型', '差價')}, by_src={s: _rec([r for r in V2c if r['src'] == s]) for s in ('模型', '差價')},
                 v1_src={s: _rec([r for r in V1 if r['src'] == s]) for s in ('模型', '差價')},
                 by_tag={t: [_rec([r for r in V2c if t in r['tg']]), _rec([r for r in V2c if t not in r['tg']])] for t in TAGS},
                 skip={t: _rec([r for r in V2 if t in r['tg']]) for t in ('同場重複', '疑似延遲')},
