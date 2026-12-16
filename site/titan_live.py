@@ -426,7 +426,7 @@ def _rec(T):
 
 TAGS = ('雙重確認', '6間以上', '賽前盤用其他莊家', '早段', '尾段', '利記', '青年後備', '冇技術統計')
 def summary(c):
-    cols = ['ts', 'match', 'lg', 'line', 'odds', 'p', 'ev', 'minute', 'gh', 'ga', 'l0', 'fh', 'fa', 'res', 'pnl', 'src', 'book', 'pc', 'nb', 'ch', 'ca', 'l3', 'o3', 'g3', 'clv', 'ver', 'tags', 'cnt', 'ex3', 'kf', 'sot', 'da', 'sf', 'me', 'ae', 'side', 'mv', 'nm']
+    cols = ['ts', 'match', 'lg', 'line', 'odds', 'p', 'ev', 'minute', 'gh', 'ga', 'l0', 'fh', 'fa', 'res', 'pnl', 'src', 'book', 'pc', 'nb', 'ch', 'ca', 'l3', 'o3', 'g3', 'clv', 'ver', 'tags', 'cnt', 'ex3', 'kf', 'sot', 'da', 'sf', 'me', 'ae', 'side', 'mv', 'nm', 'tid']
     T = [dict(zip(cols, r)) for r in c.execute('SELECT %s FROM tt_tips ORDER BY ts DESC' % ','.join(cols)).fetchall()]
     for r in T: r['tg'] = [x for x in (r['tags'] or '').split(',') if x]
     V2 = [r for r in T if r['ver'] == VER]; V2c = [r for r in V2 if r['cnt']]; V1 = [r for r in T if r['ver'] == 'v1']; Vo = [r for r in T if r['ver'] == 'v2' and r['cnt']]; V3 = [r for r in T if r['ver'] == 'v3' and r['cnt']]
@@ -442,6 +442,10 @@ def summary(c):
                 v1_src={s: _rec([r for r in V1 if r['src'] == s]) for s in ('模型', '差價')},
                 by_tag={t: [_rec([r for r in V2c if t in r['tg']]), _rec([r for r in V2c if t not in r['tg']])] for t in TAGS},
                 skip={t: _rec([r for r in V2 if t in r['tg']]) for t in ('同場重複', '疑似延遲')},
+                duo=[dict(ts=r['ts'], tid=r['tid'], match=r['match'], lg=r['lg'], line=r['line'], odds=r['odds'], minute=r['minute'], sc=[r['gh'], r['ga']], side=r['side'] or '大',
+                          fin=[r['fh'], r['fa']] if r['fh'] is not None else None, res=r['res'], pnl=r['pnl'], src=r['src'], book=r['book'], me=r['me'], ae=r['ae'], tg=r['tg'], cnt=r['cnt'],
+                          g3=r['g3'], clv=r['clv'], ver=r['ver']) for r in T if '雙重確認' in r['tg'] and time.time() - r['ts'] < 4 * 3600][:12],
+                duo_rec=_rec([r for r in T if '雙重確認' in r['tg'] and r['cnt'] and r['ver'] == VER]),
                 kg=round(kg, 3), glb_min=GLB_MIN, kg0=KG0, st_n=3180, st_live=sum(1 for v in S.get('st', {}).values() if v[1]), cb_min=CB_MIN,
                 last=[dict(ts=r['ts'], match=r['match'], lg=r['lg'], line=r['line'], odds=r['odds'], p=r['p'], ev=r['ev'], minute=r['minute'], sc=[r['gh'], r['ga']],
                            fin=[r['fh'], r['fa']] if r['fh'] is not None else None, res=r['res'], pnl=r['pnl'], src=r['src'], book=r['book'], nb=r['nb'],
