@@ -510,3 +510,4 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .tt-row{border-top:1px solid rgba(128,128,128,.25);padding:6px 0;line-height:1.5}.tt-sum{margin:6px 0;padding-left:18px}
 .bet-form label.pk-full{grid-column:1/-1}#b-pick-hint{line-height:1.5}
 .tt-tag{display:inline-block;font-size:11px;padding:0 6px;border-radius:8px;border:1px solid rgba(128,128,128,.4);margin-right:2px}.tt-tag.off{border-color:rgba(240,90,90,.6);color:#f07a7a}
+.tt-tag.duo{background:color-mix(in srgb,var(--color-positive-primary,#2e9d5b) 22%,transparent);font-weight:600}

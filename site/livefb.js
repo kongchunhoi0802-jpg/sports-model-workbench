@@ -123,11 +123,12 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
   const st=T.ok===false?`<p class="bad small"><b>${esc(T.err||'球探數據停咗')}</b>（最後成功：${hm(T.last_ok)}）。期間唔會有提示，亦唔會記錄。</p>`:`<p class="small mut">球探數據正常，最後讀取 ${hm(T.upd)}，今日 ${T.n} 場、進行緊 ${T.live} 場、讀到 ${T.books||0} 間莊家。${T.err?'<span class="bad">'+esc(T.err)+'</span>':''}</p>`;
   const cnr=x=>(x.cn?`　角球 ${x.cn[0]}:${x.cn[1]}`:(x.ch!=null?`　角球 ${x.ch}:${x.ca}`:''))+(x.sot?`　射正 ${x.sot}　危險進攻 ${x.da}${x.sf&&Math.abs(x.sf-1)>.005?`（入球 ×${x.sf.toFixed(2)}）`:''}`:'');
   const why=x=>x.src==='差價'?`${x.nb} 間莊家公平價 ${x.fair.toFixed(2)}（${pc(x.p)}）`:`模型 ${pc(x.p)}　皇冠 ${pc(x.mk)}`;
-  const line=x=>`<div class="hk-tip"><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src)}</span> <b>${esc(x.match)}</b> <span class="mut small">${esc(x.lg)}</span>　${x.t}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}<br>大 <b>${x.line}</b> @ <b>${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　${why(x)}　期望值 <b class="pos">${sg(x.ev)}</b></div>`;
-  const chips=x=>(x.tg||[]).map(t=>`<span class="tt-tag ${t==='疑似延遲'||t==='同場重複'?'off':''}">${esc(t)}</span>`).join(' ')+(x.ver&&x.ver!==T.ver?` <span class="tt-tag">${esc(x.ver)}</span>`:'');
+  const duo=x=>x.me!=null&&x.ae!=null?`<br><span class="${x.me>=.03&&x.ae>=.03?'pos':'mut'}">模型期望值 ${sg(x.me)}　市場期望值 ${sg(x.ae)}</span>`:'';
+  const line=x=>`<div class="hk-tip"><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src)}</span> <b>${esc(x.match)}</b> <span class="mut small">${esc(x.lg)}</span>　${x.t}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}<br>大 <b>${x.line}</b> @ <b>${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　${why(x)}　期望值 <b class="pos">${sg(x.ev)}</b>${duo(x)}</div>`;
+  const chips=x=>(x.tg||[]).map(t=>`<span class="tt-tag ${t==='疑似延遲'||t==='同場重複'?'off':t==='雙重確認'?'duo':''}">${esc(t)}</span>`).join(' ')+(x.ver&&x.ver!==T.ver?` <span class="tt-tag">${esc(x.ver)}</span>`:'');
   const clvTxt=x=>x.clv!=null?`<span class="${x.clv>0?'pos':x.clv<0?'neg':'mut'}">3 分鐘後 ${x.l3!==x.line?'盤口 '+x.l3:'@ '+(x.o3||0).toFixed(2)}（${sg(x.clv)}）</span>`:(x.g3!=null&&x.g3>=0?'<span class="mut">3 分鐘內入咗波，唔計</span>':'<span class="mut">未有 3 分鐘後賠率</span>');
   const rec=x=>`<div class="tt-row"><div><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src||'模型')}</span> <b>${esc(x.match)}</b> <span class="mut">${esc(x.lg)}</span></div>
-    <div>${hm(x.ts)}　${Math.round(x.minute)}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}　大 ${x.line} @ <b class="mono">${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　期望值 ${sg(x.ev)}</div>
+    <div>${hm(x.ts)}　${Math.round(x.minute)}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}　大 ${x.line} @ <b class="mono">${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　期望值 ${sg(x.ev)}${duo(x)}</div>
     <div>${chips(x)}${x.cnt===0?' <span class="mut">唔計成績</span>':''}</div>
     <div>${clvTxt(x)}　${x.res?`<b class="${x.pnl>0?'pos':x.pnl<0?'neg':'mut'}">${esc(x.res)}</b>${x.fin?` <span class="mut">完場 ${x.fin[0]}:${x.fin[1]}</span>`:''}`:'<span class="mut">未完</span>'}</div></div>`;
   const one=o=>o&&o.n?`${o.n} 個，已結算 ${o.settled}${o.settled?`，中 ${o.win}，盈虧 ${o.pnl>0?'+':''}${o.pnl}，回報 ${sg(o.roi)}`:''}${o.clv_n?`；3 分鐘後：平均 ${sg(o.clv)}，${o.clv_up}/${o.clv_n} 次市場跟咗我哋`:''}`:'未有記錄';
@@ -137,7 +138,7 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
   const tb=(h,rows)=>rows&&rows.length?`<table class="lv-q"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`:'';
   const nlg=(T.lg||[]).filter(x=>x[4]!=null).length;
   return `<div class="lv-how hk-panel"><b>球探走地大球（測試）</b>　${now.length?`而家有 <b class="pos">${now.length}</b> 個：`:'而家冇合條件嘅場次。'}${now.map(line).join('')}${st}
-  <p class="small mut">只揀「大」，兩種方法：<b>模型</b>＝用賽前大細盤估入球，按分鐘、比分、紅牌、聯賽校正計，對比皇冠，期望值 ${Math.round((T.ev_min||.05)*100)}% 以上；<b>差價</b>＝唔靠模型，最少 4 間莊家同一個盤去水後取中位數做公平價，邊間高過公平價 ${Math.round((T.arb_min||.03)*100)}% 以上就提。共同條件：第 10–82 分鐘、同一場只計先出嗰個、期望值超過 ${Math.round((T.delay_ev||.15)*100)}% 當疑似延遲唔計、入波後 3 分鐘內唔計、盤口要高過而家總入球最少 0.5 球。唔入今日精選，只係紙上測試。</p>
+  <p class="small mut">只揀「大」，兩種方法：<b>模型</b>＝用賽前大細盤估入球，按分鐘、比分、紅牌、聯賽校正計，對比皇冠，期望值 ${Math.round((T.ev_min||.05)*100)}% 以上；<b>差價</b>＝唔靠模型，最少 4 間莊家同一個盤去水後取中位數做公平價，邊間高過公平價 ${Math.round((T.arb_min||.03)*100)}% 以上就提。<b>雙重確認</b>＝同一個價，模型計同其他莊家公平價計，期望值都有 3% 以上，即係兩個方法都覺得抵，會喺標籤表度同其他提示比較成績。共同條件：第 10–82 分鐘、同一場只計先出嗰個、期望值超過 ${Math.round((T.delay_ev||.15)*100)}% 當疑似延遲唔計、入波後 3 分鐘內唔計、盤口要高過而家總入球最少 0.5 球。唔入今日精選，只係紙上測試。</p>
   <details class="fold small"><summary>紙上測試 ${esc(T.ver||'v2')}：${r.n} 個計成績（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}`:''}）</summary>
   <p class="mut">${esc(T.ver||'v3')} 由 12 月 16 日 08:30 左右開始計（加咗射正、危險進攻，整體校正降到約 ×1.04），同 v1、v2 分開，唔會加埋。</p>
   <ul class="tt-sum">${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}
