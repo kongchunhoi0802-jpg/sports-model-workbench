@@ -23,8 +23,8 @@ LG_MIN, LG_K = 40, 30   # 聯賽校正：夠 40 個樣本先用；向整體校�
 GLB_MIN, CB_MIN = 100, 50   # 整體校正夠 100 個樣本先用；角球分組夠 50 個先用
 K_LO, K_HI = 0.8, 1.35
 DUO = 0.03   # 雙重確認：模型同市場公平價都要高過 3%
-VER = 'v5'   # 版本：v5 12/16 18:xx 起加「跟市場」方法、只推送雙重確認、每朝總結、樣本里程碑；v1 舊規則；v2 12/16 08:30 起射正／危險進攻（只揀大）；v3 16:00 起大細都揀；v4 18:00 起加明陞、6間以上標籤
-PREV = (('v4', '12/16 18:00–18:30，加咗明陞同 6間以上標籤'), ('v3', '12/16 16:00–18:00，大細都揀'), ('v2', '12/16 08:30–16:00，只揀大，加咗射正同危險進攻'), ('v1', '舊規則'))
+VER = 'v6'   # 版本：v6 12/16 20:3x 起皇冠冇賽前盤就用其他莊家賽前盤中位數；v5 12/16 18:xx 起加「跟市場」方法、只推送雙重確認、每朝總結、樣本里程碑；v1 舊規則；v2 12/16 08:30 起射正／危險進攻（只揀大）；v3 16:00 起大細都揀；v4 18:00 起加明陞、6間以上標籤
+PREV = (('v5', '12/16 18:30–20:30，加咗跟市場、只推雙重確認'), ('v4', '12/16 18:00–18:30，加咗明陞同 6間以上標籤'), ('v3', '12/16 16:00–18:00，大細都揀'), ('v2', '12/16 08:30–16:00，只揀大，加咗射正同危險進攻'), ('v1', '舊規則'))
 # 技術統計（射正、危險進攻）：用球探 3180 場已完場比賽嘅上半場統計 → 下半場入球訓練（12 月 16 日）
 STC = dict(sot=(1.5869, 1.0182, 2.2029, 0.03148), da=(4.6801, 0.0719, 1.5799, 0.01572))   # (常數, ×賽前盤, 標準差, 系數)；危險進攻以 10 次為單位
 SF_LO, SF_HI, ST_TTL = 0.88, 1.15, 110
@@ -158,6 +158,7 @@ def tags_of(x):
     if not x.get('sot'): t.append('冇技術統計')
     if x.get('me') is not None and x.get('ae') is not None and x['me'] >= DUO and x['ae'] >= DUO: t.append('雙重確認')
     if (x.get('nb') or 0) >= 6: t.append('6間以上')
+    if x.get('l0o'): t.append('賽前盤用其他莊家')
     if re.search(r'U1\d|U2\d|青年|後備|預備|B隊', x['lg'] + x['match']): t.append('青年後備')
     return t
 
@@ -191,8 +192,14 @@ def step(P):
             continue
         if st not in ('1', '2', '3') or not P: continue
         live += 1
-        t = minute(a, now); L0 = fl(a[46]); hc = fl(a[29]) or 0.0
+        t = minute(a, now); L0 = fl(a[46]); hc = fl(a[29]) or 0.0; l0o = False
         if t is None: continue
+        if L0 is None:   # 皇冠冇開賽前盤：用其他莊家自己嘅賽前盤（每行最尾兩欄：讓球、大細）取中位數，最少 2 間
+            rw = [G[b].get(tid) for b in BOOKS if b != 3]; rw = [r for r in rw if r and len(r) >= 40]
+            ls = sorted(x for x in (fl(r[-1]) for r in rw) if x and 0.5 <= x <= 8)
+            if len(ls) >= 2:
+                L0 = ls[len(ls) // 2]; l0o = True
+                hs = sorted(x for x in (fl(r[-2]) for r in rw) if x is not None and abs(x) <= 6); hc = hs[len(hs) // 2] if hs else 0.0
         try: gh, ga, rh, ra = int(a[14] or 0), int(a[15] or 0), int(a[18] or 0), int(a[19] or 0)
         except Exception: continue
         name = clean(a[6]) + ' vs ' + clean(a[9]); lg = clean(a[3]); cn = CN.get(tid)
@@ -218,7 +225,7 @@ def step(P):
                     db.execute('INSERT OR IGNORE INTO tt_cal(k,ts,tid,minute,p,g0,lg,cb) VALUES(?,?,?,?,?,?,?,?)', ['%s|%d' % (tid, cm), now, tid, cm, pg, gh + ga, lg, cb])
         if st == '2' or not (T_MIN <= t <= T_MAX) or now - pv[1] < COOL or not bk: continue
         base = dict(tid=tid, match=name, lg=lg, t=round(t), sc=[gh, ga], l0=L0, ch=cn and cn[0], ca=cn and cn[1],
-                    sot=tv and '%d:%d' % tv[:2], da=tv and '%d:%d' % tv[2:], sf=round(sf, 3))
+                    sot=tv and '%d:%d' % tv[:2], da=tv and '%d:%d' % tv[2:], sf=round(sf, 3), l0o=l0o)
         # 大多數莊家開緊嘅盤（有皇冠就跟皇冠）
         cnt = {}
         for v in bk.values(): cnt[v[0]] = cnt.get(v[0], 0) + 1
@@ -417,7 +424,7 @@ def _rec(T):
                 avgp=round(sum(r['p'] for r in st) / n, 3) if n else None,
                 clv_n=len(cv), clv=round(sum(cv) / len(cv), 4) if cv else None, clv_up=sum(1 for x in cv if x > 0), clv_goal=sum(1 for r in T if r['g3'] is not None and r['g3'] >= 0 and r['clv'] is None))
 
-TAGS = ('雙重確認', '6間以上', '早段', '尾段', '利記', '青年後備', '冇技術統計')
+TAGS = ('雙重確認', '6間以上', '賽前盤用其他莊家', '早段', '尾段', '利記', '青年後備', '冇技術統計')
 def summary(c):
     cols = ['ts', 'match', 'lg', 'line', 'odds', 'p', 'ev', 'minute', 'gh', 'ga', 'l0', 'fh', 'fa', 'res', 'pnl', 'src', 'book', 'pc', 'nb', 'ch', 'ca', 'l3', 'o3', 'g3', 'clv', 'ver', 'tags', 'cnt', 'ex3', 'kf', 'sot', 'da', 'sf', 'me', 'ae', 'side', 'mv', 'nm']
     T = [dict(zip(cols, r)) for r in c.execute('SELECT %s FROM tt_tips ORDER BY ts DESC' % ','.join(cols)).fetchall()]
