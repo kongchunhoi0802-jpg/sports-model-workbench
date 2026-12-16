@@ -157,12 +157,13 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
     if(rk.length)return `<b class="bad">唔建議落注</b>：${rk.map(k=>RISK[k]).join('、')}。<br><span class="mut">${how}</span>`;
     if(proven)return `<b class="pos">建議落注（細注）</b>：${how}。`;
     return `<b class="amber">可以細注試，但未有成績證明</b>：雙重確認暫時 ${DR.settled} 注有結果，要 50 注先知準唔準。<br><span class="mut">${how}</span>`;};
+  const ok3=i=>i.x&&!i.d.res&&!Object.keys(RISK).some(k=>(i.d.tg||[]).includes(k)),act=items.filter(ok3),old=items.filter(i=>!ok3(i));
   const item=({d,x})=>`<div class="hk-tip"><b>${esc(d.match)}</b> <span class="mut small">${esc(d.lg)}</span><br><span class="mut small">${hm(d.ts)} 出提示（${Math.round(d.minute)}' ${d.sc[0]}:${d.sc[1]}）${x?`　而家 ${x.t}' ${x.sc[0]}:${x.sc[1]}`:''}</span><br>
     <span class="tt-src ${d.src==='差價'?'arb':d.src==='跟市場'?'mv':''}">${esc(d.src)}</span> ${esc(d.side)} <b>${d.line}</b> @ <b>${d.odds.toFixed(2)}</b>（${esc(d.book)}）${duo(x||d)}<br>${advice(d,x)}</div>`;
   return `<div class="lv-how hk-panel"><b>球探走地大細（測試）</b>
-  <p class="small mut">只顯示模型同市場都覺得抵（雙重確認）嘅場，出咗會留 4 個鐘，唔會突然唔見；其他提示照記錄，喺下面「紙上測試」先睇到。${proven?'':`雙重確認未夠 50 注結果，暫時全部只係測試。`}</p>
-  ${items.length?items.map(item).join(''):'<p class="mut">而家冇值得留意嘅場。有就會推送通知你。</p>'}${st}
-  <p class="small mut">「大」同「細」都會計，兩種方法：<b>模型</b>＝用賽前大細盤估入球（皇冠冇開賽前盤就用其他莊家賽前盤嘅中位數，會加「賽前盤用其他莊家」標籤分開計），按分鐘、比分、紅牌、聯賽校正計，對比皇冠，期望值 ${Math.round((T.ev_min||.05)*100)}% 以上；<b>差價</b>＝唔靠模型，最少 4 間莊家同一個盤去水後取中位數做公平價，邊間高過公平價 ${Math.round((T.arb_min||.03)*100)}% 以上就提；<b>跟市場</b>＝其他最少 3 間莊家 30–120 秒內一齊郁 ${Math.round((T.mv_min||.03)*100)}% 以上，有一間未跟，而且佢個價高過其他莊家公平價 3% 以上就提。<b>雙重確認</b>＝同一個價，模型計同其他莊家公平價計，期望值都有 3% 以上，即係兩個方法都覺得抵，會喺標籤表度同其他提示比較成績。共同條件：第 10–82 分鐘、同一場只計先出嗰個、期望值超過 ${Math.round((T.delay_ev||.15)*100)}% 當疑似延遲唔計、入波後 3 分鐘內唔計、盤口要高過而家總入球最少 0.5 球。唔入今日精選，只係紙上測試。<b>推送</b>：只係雙重確認先會響（之前已記錄、後來先變雙重確認都會推一次）；每朝 8 點推送琴日總結；某個方法或者標籤夠 50、100、150、200、300 注已結算，會推送一次結果同結論。</p>
+  ${act.length?act.map(item).join(''):'<p class="mut small">而家冇值得留意嘅場，有就會推送。</p>'}
+  ${old.length?`<details class="fold small"><summary>唔建議／已過咗嘅提示（${old.length}）</summary>${old.map(item).join('')}</details>`:''}${T.ok===false?st:''}
+
   <details class="fold small"><summary>紙上測試 ${esc(T.ver||'v2')}：${r.n} 個計成績（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}`:''}）</summary>
   <p class="mut">${esc(T.ver||'v4')} 由 12 月 16 日晚 6 點左右開始計（大細都揀、加咗明陞做比較、多咗「6間以上」標籤），同舊版本分開，唔會加埋。${r.n?'':'而家未有記錄。'}睇準唔準最重要係「3 分鐘後」嗰個數（市場有冇跟我哋方向），樣本少時比贏輸可靠。</p>
   <ul class="tt-sum">${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}${sum('跟市場',bs['跟市場'])}${T.by_side?sum('大',T.by_side['大'])+sum('細',T.by_side['細']):''}${T.by_ss?Object.entries(T.by_ss).filter(([k,v])=>v.n).map(([k,v])=>`<li class="mut">${esc(k)}：${one(v)}</li>`).join(''):''}
