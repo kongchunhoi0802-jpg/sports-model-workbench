@@ -119,6 +119,15 @@ function hkRec(d){const r=d.rec,c=d.cal;return `<details class="fold small"><sum
   ${r.last.length?`<div class="table-wrap"><table class="lv-q"><thead><tr><th>時間</th><th>場次</th><th>揀</th><th>賠率</th><th>期望值</th><th>結果</th></tr></thead><tbody>${r.last.map(x=>`<tr><td>${hm(x.ts)}<br><span class="mut">${Math.round(x.minute)}' ${x.sc[0]}:${x.sc[1]}</span></td><td>${esc(Z(x.match.split(' vs ')[0]))} vs ${esc(Z(x.match.split(' vs ')[1]||''))}</td><td>${esc(x.side)}${x.line!=null&&x.mkt==='入球大細'?' '+x.line:''}</td><td class="mono">${x.odds.toFixed(2)}</td><td>${sg(x.ev)}</td><td>${x.res?`<b class="${x.pnl>0?'pos':x.pnl<0?'neg':'mut'}">${esc(x.res)}</b>${x.fin?' '+x.fin[0]+':'+x.fin[1]:''}`:'未完'}</td></tr>`).join('')}</tbody></table></div>`:''}
   <p><b>準確度測試（唔使賠率）</b>：第 60／70／80 分鐘自動記低模型估「仲會唔會再入球」，賽後對答案。${c.n?`已有 ${c.n} 個樣本，對數損失 ${c.ll}（越低越準）。`:'未有樣本。'}</p>
   ${c.by.length?`<table class="lv-q"><thead><tr><th>分鐘</th><th>次數</th><th>模型估再入球</th><th>實際</th></tr></thead><tbody>${c.by.map(b=>`<tr><td>${b[0]}'</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td></tr>`).join('')}</tbody></table>`:''}</details>`;}
+const OUD=new Set();
+function ouRes(sd,L,g){const one=l=>{const d=sd==='大'?g-l:l-g;return d>0?1:d<0?-1:0;};const q=Math.abs(L*4%2-1)<1e-6;const v=q?one(L-.25)+one(L+.25):2*one(L);return v;}
+const OUT={'2':'贏','1':'贏半','0':'走盤','-1':'輸半','-2':'輸'};
+function mine(T){const B=(window.APPBETS||[]).filter(b=>b.status==='待定'&&b.kind!=='parlay'&&T.bs&&T.bs[b.match]);if(!B.length)return '';
+  return `<div class="tt-mine"><b>我買咗嘅場</b>${B.map(b=>{const z=T.bs[b.match],g=z[0]+z[1],m=/^(大|細|小)\s*([\d.]+)$/.exec((b.pick||'').trim());let t='';
+    if(m){const sd=m[1]==='小'?'細':m[1],L=+m[2],v=ouRes(sd,L,g);
+      if(z[2]==='完場'){t=`<b class="${v>0?'pos':v<0?'neg':''}">${OUT[v]}</b>`;if(b.id&&!OUD.has(b.id)&&window.APPAPI){OUD.add(b.id);window.APPAPI('/api/bets/'+b.id,{method:'PATCH',body:JSON.stringify({status:OUT[v]})}).then(()=>window.APPRELOAD&&window.APPRELOAD()).catch(()=>OUD.delete(b.id));}}
+      else{let k=0;if(sd==='大'){while(k<6&&ouRes(sd,L,g+k)<1)k++;t=k===0?'<b class="pos">而家計贏緊</b>':`再入 ${k} 球就贏`;}else{while(k<6&&ouRes(sd,L,g+k)>-1)k++;t=v>0?`<b class="pos">而家計贏緊</b>，再入 ${k} 球就輸`:`再入 ${k} 球就輸`;}}}
+    return `<div class="hk-tip">${esc(b.match)}　<b>${z[0]}:${z[1]}</b> <span class="mut">${esc(z[2])}</span><br>${esc(b.pick)} @ ${esc(b.odds)} × $${esc(b.stake)}　${t}</div>`;}).join('')}</div>`;}
 function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec||{n:0},c=T.cal||{n:0,by:[]},bs=T.by_src||{},L=T.last||[];
   const st=T.ok===false?`<p class="bad small"><b>${esc(T.err||'球探數據停咗')}</b>（最後成功：${hm(T.last_ok)}）。期間唔會有提示，亦唔會記錄。</p>`:`<p class="small mut">球探數據正常，最後讀取 ${hm(T.upd)}，今日 ${T.n} 場、進行緊 ${T.live} 場、讀到 ${T.books||0} 間莊家。${T.err?'<span class="bad">'+esc(T.err)+'</span>':''}</p>`;
   const cnr=x=>(x.cn?`　角球 ${x.cn[0]}:${x.cn[1]}`:(x.ch!=null?`　角球 ${x.ch}:${x.ca}`:''))+(x.sot?`　射正 ${x.sot}　危險進攻 ${x.da}${x.sf&&Math.abs(x.sf-1)>.005?`（入球 ×${x.sf.toFixed(2)}）`:''}`:'');
@@ -162,7 +171,7 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
     <span class="tt-src ${d.src==='差價'?'arb':d.src==='跟市場'?'mv':''}">${esc(d.src)}</span> ${esc(d.side)} <b>${d.line}</b> @ <b>${d.odds.toFixed(2)}</b>（${esc(d.book)}）${duo(x||d)}<br>${advice(d,x)}
     <div class="tt-buy small">我買咗：<input type="number" step="0.01" min="1.01" inputmode="decimal" class="tb-o" placeholder="賠率" value="${(x||d).odds.toFixed(2)}"> <input type="number" min="1" inputmode="decimal" class="tb-s" placeholder="注碼"> <button type="button" class="tb-go" data-m="${esc(d.match)}" data-p="${esc(d.side)} ${d.line}">記錄</button><span class="tb-msg mut"></span></div></div>`;
   return `<div class="lv-how hk-panel"><b>球探走地大細（測試）</b>
-  ${act.length?act.map(item).join(''):'<p class="mut small">而家冇值得留意嘅場，有就會推送。</p>'}
+  ${mine(T)}${act.length?act.map(item).join(''):'<p class="mut small">而家冇值得留意嘅場，有就會推送。</p>'}
   ${old.length?`<details class="fold small"><summary>唔建議／已過咗嘅提示（${old.length}）</summary>${old.map(item).join('')}</details>`:''}${T.ok===false?st:''}
 
   <details class="fold small"><summary>紙上測試 ${esc(T.ver||'v2')}：${r.n} 個計成績（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}`:''}）</summary>

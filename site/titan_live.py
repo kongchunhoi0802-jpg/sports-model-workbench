@@ -34,7 +34,7 @@ MV_MIN, MV_STILL, MV_N = 0.03, 0.01, 3   # 跟市場：其他最少 3 間莊家 
 MILES = (50, 100, 150, 200, 300)
 DELAY_EV = 0.15   # 期望值超過 15%：疑似盤口延遲，照記但唔計成績
 HKT = timezone(timedelta(hours=8))
-S = dict(hist={}, ok=None, err='', fails=0, last_ok=0, n=0, live=0, upd=0, now=[], pushes=[], sc={}, books=0, lgf={})
+S = dict(hist={}, ok=None, err='', fails=0, last_ok=0, n=0, live=0, upd=0, now=[], pushes=[], sc={}, bs={}, books=0, lgf={})
 
 db = H.db
 db.execute("""CREATE TABLE IF NOT EXISTS tt_tips(k TEXT PRIMARY KEY, ts REAL, tid TEXT, match TEXT, lg TEXT, side TEXT, line REAL, odds REAL,
@@ -186,6 +186,11 @@ def step(P):
     for a in A:
         if len(a) < 47: continue
         tid, st = a[0], a[13]
+        if st in ('1', '2', '3', '-1'):   # 我買咗嘅場：記低比分同分鐘
+            try:
+                mt = minute(a, now) if st != '-1' else None
+                S['bs'][clean(a[6]) + ' vs ' + clean(a[9])] = [int(a[14]), int(a[15]), '完場' if st == '-1' else '半場' if st == '2' else "%d'" % round(mt or 0), now]
+            except Exception: pass
         if st == '-1':
             try: fin[tid] = (int(a[14]), int(a[15]))
             except Exception: pass
@@ -280,6 +285,7 @@ def step(P):
                     hot.append(dict(base, side=sd, src='差價', book=BOOKS[best[0]], line=Lm, odds=round(best[3], 3), p=round(best[2], 4), pl=round(1 - best[2], 4), fair=round(1 / best[2], 2),
                                     ev=round(best[1], 4), mk=round(mk, 4), pc=round(best[2], 4), nb=len(same), dr=fair3(Lm, ov), kf=round(f, 3), **duo(best[0], Lm, best[3], ov)))
     S['hist'] = {k: v for k, v in S['hist'].items() if k in cur}
+    for k in [k for k, v in S['bs'].items() if now - v[3] > 6 * 3600]: S['bs'].pop(k, None)
     S['live'] = live; S['now'] = sorted(hot, key=lambda x: -x['ev']); S['upd'] = now
     S['st'] = {k: v for k, v in S.get('st', {}).items() if now - v[0] < 10800}
     S['pushes'] = [x for x in S['pushes'] if now - x < 3600]
@@ -434,7 +440,7 @@ def summary(c):
     CB = c.execute('SELECT cb,n,sp,sh FROM tt_cb ORDER BY n DESC').fetchall()
     LG = c.execute('SELECT lg,n,sp,sh FROM tt_lg ORDER BY n DESC LIMIT 12').fetchall()
     kg = kglob()
-    return dict(ok=S['ok'], err=S['err'], last_ok=S['last_ok'], upd=S['upd'], n=S['n'], live=S['live'], books=S['books'], ev_min=EV_MIN, arb_min=ARB_MIN, delay_ev=DELAY_EV, now=S['now'][:10],
+    return dict(ok=S['ok'], err=S['err'], last_ok=S['last_ok'], upd=S['upd'], n=S['n'], live=S['live'], books=S['books'], ev_min=EV_MIN, arb_min=ARB_MIN, delay_ev=DELAY_EV, now=S['now'][:10], bs={k: v[:3] for k, v in S['bs'].items() if k in {r['match'] for r in T if r['ts'] > time.time() - 86400}},
                 ver=VER, rec=_rec(V2c), v1=_rec(V1), v2=_rec(Vo), v2_src={s: _rec([r for r in Vo if r['src'] == s]) for s in ('模型', '差價')}, by_src={s: _rec([r for r in V2c if r['src'] == s]) for s in ('模型', '差價', '跟市場')}, mv_min=MV_MIN,
                 by_side={s: _rec([r for r in V2c if (r['side'] or '大') == s]) for s in ('大', '細')}, by_ss={'%s%s' % (a, b): _rec([r for r in V2c if r['src'] == a and (r['side'] or '大') == b]) for a in ('模型', '差價', '跟市場') for b in ('大', '細')},
                 prev=[dict(ver=v, note=nt, rec=_rec([r for r in T if r['ver'] == v and (r['cnt'] or v == 'v1')]),

@@ -513,3 +513,4 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .tt-tag.duo{background:color-mix(in srgb,var(--color-positive-primary,#2e9d5b) 22%,transparent);font-weight:600}
 .tt-opt{margin-top:4px;padding-left:6px;border-left:2px solid rgba(128,128,128,.35)}
 .tt-buy{margin-top:6px}.tt-buy input{width:72px;padding:4px 6px;font-size:14px}.tt-buy button{padding:4px 10px;font-size:14px}
+.tt-mine{margin:6px 0 8px;padding:6px 8px;border:1px solid rgba(120,200,140,.5);border-radius:8px}
