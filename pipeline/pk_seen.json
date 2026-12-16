@@ -1,22 +1,4 @@
 {
- "nba|2026-12-16T01:00:00Z|Cleveland Cavaliers|San Antonio Spurs": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.56,
-  "ev": 0.0833,
-  "ps": 0.6944,
-  "t": "2026-12-15T02:28Z"
- },
- "nba|2026-12-16T04:00:00Z|Portland Trail Blazers|Denver Nuggets": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.84,
-  "ev": 0.0591,
-  "ps": 0.5756,
-  "t": "2026-12-15T04:00Z"
- },
  "football|2026-12-16T17:00:00Z|Atromitos|AEK": {
   "m": "大小",
   "s": "大",
