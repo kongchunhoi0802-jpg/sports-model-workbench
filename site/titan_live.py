@@ -23,7 +23,8 @@ LG_MIN, LG_K = 40, 30   # 聯賽校正：夠 40 個樣本先用；向整體校�
 GLB_MIN, CB_MIN = 100, 50   # 整體校正夠 100 個樣本先用；角球分組夠 50 個先用
 K_LO, K_HI = 0.8, 1.35
 DUO = 0.03   # 雙重確認：模型同市場公平價都要高過 3%
-VER = 'v3c'   # 2026-12-16 18:xx 起加明陞、6 間以上標籤（v3b：16:0x 起大細都計）； 2026-12-16 16:0x 起大細都計（v3：大球 only）； 2026-12-16 08:3x 起加射正／危險進攻（v2：07:5x 起新規則）
+VER = 'v4'   # 版本：v1 舊規則；v2 12/16 08:30 起射正／危險進攻（只揀大）；v3 16:00 起大細都揀；v4 18:00 起加明陞、6間以上標籤
+PREV = (('v3', '12/16 16:00–18:00，大細都揀'), ('v2', '12/16 08:30–16:00，只揀大，加咗射正同危險進攻'), ('v1', '舊規則'))
 # 技術統計（射正、危險進攻）：用球探 3180 場已完場比賽嘅上半場統計 → 下半場入球訓練（12 月 16 日）
 STC = dict(sot=(1.5869, 1.0182, 2.2029, 0.03148), da=(4.6801, 0.0719, 1.5799, 0.01572))   # (常數, ×賽前盤, 標準差, 系數)；危險進攻以 10 次為單位
 SF_LO, SF_HI, ST_TTL = 0.88, 1.15, 110
@@ -325,7 +326,9 @@ def restore(d):
     db.execute("UPDATE tt_tips SET res='無效（盤口未跟上入波）',pnl=0 WHERE (res IS NULL OR res NOT LIKE '無效%') AND line-(gh+ga)<0.5")
     db.execute("UPDATE tt_tips SET src='模型',book='皇冠' WHERE src IS NULL")
     db.execute("UPDATE tt_tips SET ver='v1',cnt=1 WHERE ver IS NULL")
-    db.execute("UPDATE tt_tips SET ver='v3' WHERE ver='v2' AND sf IS NOT NULL")
+    if db.execute("SELECT 1 FROM tt_tips WHERE ver='v3b'").fetchone():   # 12/16 重新編號（只做一次）：v3→v2、v3b→v3、v3c→v4
+        db.execute("UPDATE tt_tips SET ver='v2' WHERE ver='v3'"); db.execute("UPDATE tt_tips SET ver='v3' WHERE ver='v3b'")
+    db.execute("UPDATE tt_tips SET ver='v4' WHERE ver='v3c'")
     db.commit()
 
 def _rec(T):
@@ -348,8 +351,8 @@ def summary(c):
     return dict(ok=S['ok'], err=S['err'], last_ok=S['last_ok'], upd=S['upd'], n=S['n'], live=S['live'], books=S['books'], ev_min=EV_MIN, arb_min=ARB_MIN, delay_ev=DELAY_EV, now=S['now'][:10],
                 ver=VER, rec=_rec(V2c), v1=_rec(V1), v2=_rec(Vo), v2_src={s: _rec([r for r in Vo if r['src'] == s]) for s in ('模型', '差價')}, by_src={s: _rec([r for r in V2c if r['src'] == s]) for s in ('模型', '差價')},
                 by_side={s: _rec([r for r in V2c if (r['side'] or '大') == s]) for s in ('大', '細')}, by_ss={'%s%s' % (a, b): _rec([r for r in V2c if r['src'] == a and (r['side'] or '大') == b]) for a in ('模型', '差價') for b in ('大', '細')},
-                v3=_rec(V3), v3_src={s: _rec([r for r in V3 if r['src'] == s]) for s in ('模型', '差價')},
-                v3b=_rec([r for r in T if r['ver'] == 'v3b' and r['cnt']]), v3b_ss={'%s%s' % (a, b): _rec([r for r in T if r['ver'] == 'v3b' and r['cnt'] and r['src'] == a and (r['side'] or '大') == b]) for a in ('模型', '差價') for b in ('大', '細')},
+                prev=[dict(ver=v, note=nt, rec=_rec([r for r in T if r['ver'] == v and (r['cnt'] or v == 'v1')]),
+                           ss={'%s%s' % (a, b): _rec([r for r in T if r['ver'] == v and (r['cnt'] or v == 'v1') and r['src'] == a and (r['side'] or '大') == b]) for a in ('模型', '差價') for b in ('大', '細')}) for v, nt in PREV],
                 v1_src={s: _rec([r for r in V1 if r['src'] == s]) for s in ('模型', '差價')},
                 by_tag={t: [_rec([r for r in V2c if t in r['tg']]), _rec([r for r in V2c if t not in r['tg']])] for t in TAGS},
                 skip={t: _rec([r for r in V2 if t in r['tg']]) for t in ('同場重複', '疑似延遲')},

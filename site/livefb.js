@@ -139,21 +139,20 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
     <div>${chips(x)}${x.cnt===0?' <span class="mut">唔計成績</span>':''}</div>
     <div>${clvTxt(x)}　${x.res?`<b class="${x.pnl>0?'pos':x.pnl<0?'neg':'mut'}">${esc(x.res)}</b>${x.fin?` <span class="mut">完場 ${x.fin[0]}:${x.fin[1]}</span>`:''}`:'<span class="mut">未完</span>'}</div></div>`;
   const one=o=>o&&o.n?`${o.n} 個，已結算 ${o.settled}${o.settled?`，中 ${o.win}，盈虧 ${o.pnl>0?'+':''}${o.pnl}，回報 ${sg(o.roi)}`:''}${o.clv_n?`；3 分鐘後：平均 ${sg(o.clv)}，${o.clv_up}/${o.clv_n} 次市場跟咗我哋`:''}`:'未有記錄';
-  const sum=(k,o)=>`<li><b>${k}</b>：${one(o)}</li>`;
+  const sum=(k,o)=>o&&o.n?`<li><b>${k}</b>：${one(o)}</li>`:'';
+  const ssTxt=ss=>ss?Object.entries(ss).filter(([k,v])=>v.settled).map(([k,v])=>`${esc(k)} ${v.settled} 個 ${sg(v.roi)}`).join('，'):'';
   const bt=T.by_tag||{},sk=T.skip||{};
-  const tagTb=Object.keys(bt).length?`<table class="lv-q"><thead><tr><th>標籤</th><th>有呢個標籤</th><th>冇呢個標籤</th></tr></thead><tbody>${Object.entries(bt).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v[0].settled?`${v[0].settled} 個，${sg(v[0].roi)}`:'—'}</td><td>${v[1].settled?`${v[1].settled} 個，${sg(v[1].roi)}`:'—'}</td></tr>`).join('')}</tbody></table>`:'';
+  const skTxt=((sk['同場重複']||{}).n||(sk['疑似延遲']||{}).n)?`<li><b>唔計成績</b>：同場重複 ${(sk['同場重複']||{}).n||0} 個${(sk['同場重複']||{}).settled?`（如果計：${sg(sk['同場重複'].roi)}）`:''}；疑似延遲（期望值超過 ${Math.round((T.delay_ev||.15)*100)}%）${(sk['疑似延遲']||{}).n||0} 個${(sk['疑似延遲']||{}).settled?`（如果計：${sg(sk['疑似延遲'].roi)}）`:''}</li>`:'';
+  const btE=Object.entries(bt).filter(([k,v])=>v[0].settled||v[1].settled);const tagTb=btE.length?`<table class="lv-q"><thead><tr><th>標籤</th><th>有呢個標籤</th><th>冇呢個標籤</th></tr></thead><tbody>${btE.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v[0].settled?`${v[0].settled} 個，${sg(v[0].roi)}`:'—'}</td><td>${v[1].settled?`${v[1].settled} 個，${sg(v[1].roi)}`:'—'}</td></tr>`).join('')}</tbody></table>`:'';
   const tb=(h,rows)=>rows&&rows.length?`<table class="lv-q"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`:'';
   const nlg=(T.lg||[]).filter(x=>x[4]!=null).length;
   return `<div class="lv-how hk-panel"><b>球探走地大細（測試）</b>　${now.length?`而家有 <b class="pos">${grp(now).length}</b> 場：`:'而家冇合條件嘅場次。'}${grp(now).map(card).join('')}${st}
   <p class="small mut">「大」同「細」都會計，兩種方法：<b>模型</b>＝用賽前大細盤估入球，按分鐘、比分、紅牌、聯賽校正計，對比皇冠，期望值 ${Math.round((T.ev_min||.05)*100)}% 以上；<b>差價</b>＝唔靠模型，最少 4 間莊家同一個盤去水後取中位數做公平價，邊間高過公平價 ${Math.round((T.arb_min||.03)*100)}% 以上就提。<b>雙重確認</b>＝同一個價，模型計同其他莊家公平價計，期望值都有 3% 以上，即係兩個方法都覺得抵，會喺標籤表度同其他提示比較成績。共同條件：第 10–82 分鐘、同一場只計先出嗰個、期望值超過 ${Math.round((T.delay_ev||.15)*100)}% 當疑似延遲唔計、入波後 3 分鐘內唔計、盤口要高過而家總入球最少 0.5 球。唔入今日精選，只係紙上測試。</p>
   <details class="fold small"><summary>紙上測試 ${esc(T.ver||'v2')}：${r.n} 個計成績（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}`:''}）</summary>
-  <p class="mut">${esc(T.ver||'v3c')} 由 12 月 16 日晚 6 點左右開始計（大細都揀、加咗明陞做比較、多咗「6間以上」標籤），同 v1、v2、v3、v3b 分開，唔會加埋。睇準唔準最重要係「3 分鐘後」嗰個數（市場有冇跟我哋方向），樣本少時比贏輸可靠。</p>
+  <p class="mut">${esc(T.ver||'v4')} 由 12 月 16 日晚 6 點左右開始計（大細都揀、加咗明陞做比較、多咗「6間以上」標籤），同舊版本分開，唔會加埋。${r.n?'':'而家未有記錄。'}睇準唔準最重要係「3 分鐘後」嗰個數（市場有冇跟我哋方向），樣本少時比贏輸可靠。</p>
   <ul class="tt-sum">${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}${T.by_side?sum('大',T.by_side['大'])+sum('細',T.by_side['細']):''}${T.by_ss?Object.entries(T.by_ss).filter(([k,v])=>v.n).map(([k,v])=>`<li class="mut">${esc(k)}：${one(v)}</li>`).join(''):''}
-  <li><b>唔計成績</b>：同場重複 ${(sk['同場重複']||{}).n||0} 個${(sk['同場重複']||{}).settled?`（如果計：${sg(sk['同場重複'].roi)}）`:''}；疑似延遲（期望值超過 ${Math.round((T.delay_ev||.15)*100)}%）${(sk['疑似延遲']||{}).n||0} 個${(sk['疑似延遲']||{}).settled?`（如果計：${sg(sk['疑似延遲'].roi)}）`:''}</li>
-  ${T.v3b?`<li class="mut"><b>v3b（12/16 16:00–18:00，大細都揀）</b>：${one(T.v3b)}</li>`:''}
-  ${T.v3?`<li class="mut"><b>v3（12/16 08:30–16:00，只揀大）</b>：${one(T.v3)}${T.v3_src?`（模型 ${T.v3_src['模型'].settled?sg(T.v3_src['模型'].roi):'—'}，差價 ${T.v3_src['差價'].settled?sg(T.v3_src['差價'].roi):'—'}）`:''}</li>`:''}
-  ${T.v2?`<li class="mut"><b>v2（12/16 07:50–08:30，未有技術統計）</b>：${one(T.v2)}</li>`:''}
-  <li class="mut"><b>v1（舊規則）</b>：${one(T.v1)}</li></ul>
+  ${skTxt}
+  ${(T.prev||[]).filter(p=>p.rec&&p.rec.n).map(p=>{const x=ssTxt(p.ss);return `<li class="mut"><b>${esc(p.ver)}（${esc(p.note)}）</b>：${one(p.rec)}${x?`（${x}）`:''}</li>`;}).join('')}</ul>
   <p><b>假設驗證</b>：以下標籤照出提示，只係分開計，等樣本夠先決定要唔要剔走。</p>${tagTb||'<p class="mut">未有樣本。</p>'}
   <p class="mut">每場每種方法第一次出提示就鎖死當時賠率；同一場只計先出嗰個。3 分鐘後再睇同一間莊家，已經扣返時間影響（冇入波，「大」個價本身會升、「細」會跌）：比模型估嘅升得少＝市場跟咗我哋方向（正數）。完場自動對數，夠 150–200 個先睇得出準唔準。</p>
   ${L.map(rec).join('')}
