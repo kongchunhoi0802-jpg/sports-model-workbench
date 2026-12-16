@@ -158,15 +158,19 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
   const DR=T.duo_rec||{settled:0},proven=DR.settled>=50&&DR.roi>0&&(DR.clv??0)>0;
   const RISK={'青年後備':'青年／後備賽數據唔穩定','賽前盤用其他莊家':'冇皇冠賽前盤，用其他莊家補','疑似延遲':'期望值太高，多數係賠率未更新','尾段':'第 75 分鐘後，時間少變化快','早段':'第 20 分鐘前，樣本少'};
   const nowD=now.filter(x=>ok2(x)&&x.ev<=(T.delay_ev||.15)),key=x=>x.tid+'|'+x.side+'|'+x.src,liveM={};nowD.forEach(x=>{liveM[key(x)]=x;});
-  const items=(T.duo||[]).map(d=>({d,x:liveM[key(d)]}));const seen=new Set(items.map(i=>key(i.d)));nowD.forEach(x=>{if(!seen.has(key(x)))items.unshift({d:Object.assign({},x,{ts:T.upd,minute:x.t,tg:x.tags||[]}),x});});
+  const items=(T.duo||[]).map(d=>({d,x:liveM[key(d)]}));const seen=new Set(items.map(i=>key(i.d)));
+  const WIN=300,nowT=T.upd||Date.now()/1000,win=d=>{if(nowT-d.ts>WIN)return false;const z=T.bs&&T.bs[d.match];if(z&&(z[0]+z[1]!==d.sc[0]+d.sc[1]||z[2]==='完場'))return false;return true;};
   const advice=(d,x)=>{const tg=d.tg||[],rk=Object.keys(RISK).filter(k=>tg.includes(k)),o=x||d,fair=o.ae!=null?o.odds/(o.ae+1):null;
     if(d.res)return `<b class="${d.pnl>0?'pos':d.pnl<0?'neg':'mut'}">結果：${esc(d.res)}</b>${d.fin?`（完場 ${d.fin[0]}:${d.fin[1]}）`:''}`;
-    if(!x)return `<b class="mut">唔好追</b>：${d.g3!=null&&d.g3>d.sc[0]+d.sc[1]?'出提示之後入咗波，':''}個價已經唔抵或者過咗時間，等完場對數。`;
-    const how=`${esc(o.book)} ${esc(o.side)} ${o.line} 而家 ${o.odds.toFixed(2)}${fair?`；馬會要 ${fair.toFixed(2)} 以上先抵`:''}`;
+    if(!win(d))return `<b class="mut">已過咗買入時間</b>，等完場對數。`;
+    const df=d.ae!=null?d.odds/(d.ae+1):null,fx=fair||df;
+    const how=`有效至 ${hm(d.ts+WIN)}（入咗波就作廢）；馬會 ${esc(d.side)} ${d.line} 要 ${fx?fx.toFixed(2):'-'} 以上先抵`;
     if(rk.length)return `<b class="bad">唔建議落注</b>：${rk.map(k=>RISK[k]).join('、')}。<br><span class="mut">${how}</span>`;
     if(proven)return `<b class="pos">建議落注（細注）</b>：${how}。`;
     return `<b class="amber">可以細注試，但未有成績證明</b>：雙重確認暫時 ${DR.settled} 注有結果，要 50 注先知準唔準。<br><span class="mut">${how}</span>`;};
-  const ok3=i=>i.x&&!i.d.res&&!Object.keys(RISK).some(k=>(i.d.tg||[]).includes(k)),act=items.filter(ok3),old=items.filter(i=>!ok3(i));
+  const MB=new Set((window.APPBETS||[]).map(b=>b.match));
+  const ok3=i=>win(i.d)&&!i.d.res&&!MB.has(i.d.match)&&!['同場重複',...Object.keys(RISK)].some(k=>(i.d.tg||[]).includes(k));
+  const ok4=items.filter(ok3).sort((p,q)=>(q.d.ae||0)-(p.d.ae||0)),act=ok4.slice(0,3),old=items.filter(i=>!act.includes(i)&&!MB.has(i.d.match));
   const item=({d,x})=>`<div class="hk-tip"><b>${esc(d.match)}</b> <span class="mut small">${esc(d.lg)}</span><br><span class="mut small">${hm(d.ts)} 出提示（${Math.round(d.minute)}' ${d.sc[0]}:${d.sc[1]}）${x?`　而家 ${x.t}' ${x.sc[0]}:${x.sc[1]}`:''}</span><br>
     <span class="tt-src ${d.src==='差價'?'arb':d.src==='跟市場'?'mv':''}">${esc(d.src)}</span> ${esc(d.side)} <b>${d.line}</b> @ <b>${d.odds.toFixed(2)}</b>（${esc(d.book)}）${duo(x||d)}<br>${advice(d,x)}
     <div class="tt-buy small">我買咗：<input type="number" step="0.01" min="1.01" inputmode="decimal" class="tb-o" placeholder="賠率" value="${(x||d).odds.toFixed(2)}"> <input type="number" min="1" inputmode="decimal" class="tb-s" placeholder="注碼"> <button type="button" class="tb-go" data-m="${esc(d.match)}" data-p="${esc(d.side)} ${d.line}">記錄</button><span class="tb-msg mut"></span></div></div>`;
