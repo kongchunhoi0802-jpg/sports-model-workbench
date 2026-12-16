@@ -1,14 +1,4 @@
 {
- "football|2026-12-16T17:00:00Z|Atromitos|AEK": {
-  "m": "大小",
-  "s": "大",
-  "line": 2.5,
-  "o": 1.8,
-  "ev": 0.0003,
-  "ps": 0.5557,
-  "t": "2026-12-15T17:09Z",
-  "out": "2026-12-16T01:15Z"
- },
  "nba|2026-12-17T00:00:00Z|Indiana Pacers|Golden State Warriors": {
   "m": "勝負",
   "s": "主勝",
