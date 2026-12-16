@@ -39309,86 +39309,86 @@
   "arena_asof": "2026-12-15 08:18 HKT"
  },
  "football|2026-12-16T17:00:00Z|Atromitos|AEK": {
-  "summary": "雅典AEK實力與近況皆佔明顯優勢，雖然有 Zubkov 等部分進攻球員缺陣或存疑，但整體戰力仍遠勝近況低迷的艾杜美圖斯。主隊亦有後衛 Stavropoulos 傷缺，難言爆冷條件。盤口各項走勢與融合模型幾乎完全貼合，值博率均等。",
-  "risk": "AEK 前場存疑球員若悉數缺陣，作客或需面對艾杜美圖斯極深位的死守，致使勝負分差收窄。",
+  "summary": "AEK 雅典聯賽迎來 4 連勝且近 10 次交鋒錄得 9 勝 1 和，不過陣中主力前場 Zubkov 傷缺且 Varga 成疑；阿杜米圖斯深陷 3 連敗排聯賽倒數第二，後衛 Stavropoulos 缺陣令防線受考驗。盤口開出客讓 1.5 球，市場與模型對客勝信心一致，值博邊緣不明顯。",
+  "risk": "AEK 雖佔絕對優勢，但 Zubkov 缺陣及 Varga 出戰成疑可能影響其作客進攻轉化率，淨勝兩球或以上存在變數。",
   "src": [
    {
     "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxv91-PtvXi1BkuYLv32vn7freRIhwNHZhV0R64oSIWa-gwPLIg0h5L1amC3SOeSE-enmv2nMXucvH9DkX3Wl2Hqt49ylWThLVo-ZZmswyPDw5a1t8W9moR4IJWDzf6U2GBioyD9yzCCvWqy7JGoiWTEnwdWR50NQGB7yNcGxAxW8QJIMzZV--L5tq1G13fBJKVnyqM2v2pFwDXsQdNA=="
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVJe7GuA_kC_Y5IJ_HaIvKj1oFqI_gePoLuXolrJi7tLaZzg6ZPBaXmjIqiK4lcHHVWrpiDYj87KRGFvCnPbUtUSWM8T3x_VXrtWLHbbmyt-h-ixDQJckyWGPR0qk_OYXHczUoU7RR7gmWDmE9RoDkMU6PpMNt73eF4-N0jXKRcK3-58lm_JMns5dVXIAsq8Ry_CV6Kkwhmu_C9WNWbw=="
    },
    {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsxHpr9RlXJArQu2oZxANyPJQOCO-rsixEeD0UM68uIK-vabgJeCz_L889xCkp3ftbc59b5uh3CS2BliI2IglMLIhpRHcRuSYtVxP-r5e1GWGNCO2cutYWzlgPsc14K0nenavgB7i7vs0_aq5ldmctbLi_"
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTyaw-x3XA50H5j8ccT5Y87WnpJpvWMUqmx4gZMSLx22iil244SGowP_vrLCIbCJd-73SfD_E7HoElUSff5rVR_UzggYIZocoL-HcQIClxHz_kMCEotZxPXEqR-voUMWfbd8I="
    },
    {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsxHpr9RlXJArQu2oZxANyPJQOCO-rsixEeD0UM68uIK-vabgJeCz_L889xCkp3ftbc59b5uh3CS2BliI2IglMLIhpRHcRuSYtVxP-r5e1GWGNCO2cutYWzlgPsc14K0nenavgB7i7vs0_aq5ldmctbLi_"
-   },
-   {
-    "t": "ground.news",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGssg5QkUsjqDGDSN1t9KkY0x6TyUOPgJjeaNZcGpaktXIn1Ts9ydCmbzo1EXB_8KfEcwEhzGxQTK_VYNjNdinrQJPOAXqV462EdUb7ycp156kYMBMag0uFOl4cbdhH4zsueOA-jKyJ4itI2BUaMOrL2YCyBifBHZE3nFaWJII2r5P5ENJp8gprSPaMml02v2OkVkz6APUTuWeCvtB96yxMn4BSN-U="
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfZBwrDIHhwaGE0TfWUX4SHKpCaDw8uzWR_w3zj_ebA83Ae-ayj594Nm-sDKY7R0ESEdcaqCUdtS2WwWnOKKCajF13h84m3247jp0B5gxOhA4Xw7iCWymWAwll0yQjFnRa44Mr"
    }
   ],
   "p3": [
-   0.15,
-   0.21,
-   0.64
+   0.14,
+   0.2,
+   0.66
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-16 10:29 HKT",
+  "asof": "2026-12-16 22:06 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "主勝",
    "view": "不值博",
-   "why": "艾杜美圖斯近 5 戰僅 1 勝且後防主力缺陣，攻守質量與客隊差距明顯，高賠率並無足夠支持。",
+   "why": "阿杜米圖斯近況 3 連敗且 13 戰僅得 7 分，加上往績近 10 次交鋒 9 負 1 和完全被 AEK 壓制，受讓 1.5 球亦缺乏反彈本錢。",
    "m": "勝負",
-   "o": 6.5,
-   "ev": -0.0034,
+   "o": 7.0,
+   "ev": 0.0733,
    "ps": 0.1533
   },
   "ou": {
    "line": 2.5,
-   "over": 0.56
+   "over": 0.555
   },
   "flags": [
    {
-    "fact": "雅典AEK 傷兵有 Kervin Arriaga 及 Oleksandr Zubkov，Barnabás Varga 與 Kaan Kairinen 存疑",
+    "fact": "AEK 雅典前場 Oleksandr Zubkov 及 Kervin Arriaga 傷缺，Barnabás Varga 出戰成疑",
     "side": "客",
     "impact": "小",
     "rng": "客 -0.1 至 -0.2 球",
     "src": "Sportsgambler",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "ok": true
    },
    {
-    "fact": "艾杜美圖斯後衛 Dimitrios Stavropoulos 傷缺，Mattheos Mountes 刑滿復出",
+    "fact": "阿杜米圖斯後衛 Dimitrios Stavropoulos 傷缺，後防線主力不整",
     "side": "主",
     "impact": "小",
-    "rng": "主 -0.1 至 0.0 球",
+    "rng": "主 -0.1 至 -0.2 球",
     "src": "Sportsgambler",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "ok": true
    }
   ],
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-16 10:29 HKT",
+   "asof": "2026-12-16 22:06 HKT",
    "odds": []
   },
   "lp": 10,
   "prev": {
-   "asof": "2026-12-16 10:15 HKT",
+   "asof": "2026-12-16 10:29 HKT",
    "lean": [],
-   "p3": null,
+   "p3": [
+    0.15,
+    0.21,
+    0.64
+   ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.556
+    "over": 0.56
    }
   },
   "first": {
@@ -39405,7 +39405,8 @@
     "over": 0.55
    }
   },
-  "stage": "late",
+  "stage": "bed",
+  "bed": 1,
   "arena": {
    "GPT": {
     "p3": [
@@ -39550,7 +39551,6 @@
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-16 10:29 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-16（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：希超　主隊 Atromitos 對 客隊 AEK，開賽 UTC 2026-12-16T17:00:00Z\n本地模型預期入球：主 0.72　客 2.16\n- 勝負 主勝 ：賠率 6.5，莊家隱含 14.6%，融合模型 15.3%\n- 勝負 和 ：賠率 4.5，莊家隱含 21.1%，融合模型 20.5%\n- 勝負 客勝 ：賠率 1.476，莊家隱含 64.3%，融合模型 64.2%\n- 大小 大 2.5：賠率 1.667，莊家隱含 55.8%，融合模型 55.6%\n- 大小 小 2.5：賠率 2.1，莊家隱含 44.2%，融合模型 44.4%\n- 讓球 主 1.5：賠率 1.556，莊家隱含 59.7%，融合模型 59.9%\n- 讓球 客 -1.5：賠率 2.3，莊家隱含 40.4%，融合模型 40.1%\n本系統過往實盤（模型推介）：大小 實盤 86 注、回報 +5.6%；勝負 實盤 50 注、回報 -12.3%；讓球 實盤 32 注、回報 -18.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。\n莊家 DraftKings：ml [6.5, 4.5, 1.4761904761904763]；sp [1.5, 1.5555555555555556, 2.3]；tot [2.5, 1.6666666666666665, 2.1]\n莊家 Bet365：ml [6.25, 4.33, 1.45]；tot [2.5, 1.7, 2.1]；sp [1.0, 2.03, 1.78]\n莊家 Bet&Win：ml [5.5, 4.4, 1.51]\n莊家 BetVictor：ml [6.0, 4.2, 1.45]\n莊家 Betfred：ml [5.5, 4.0, 1.44]\n莊家 Paddy Power：ml [5.5, 4.2, 1.44]\n莊家 Sky Bet：ml [5.5, 4.2, 1.44]\n莊家 Betfair 交易所：ml [6.8, 4.6, 1.51]；tot [2.5, 1.74, 2.22]；sp [1.0, 2.08, 1.83]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Most exciting title races, UCL spots in Premier League, LaLiga, Scotland and more\nESPN 新聞標題：Laurens' weekend preview: Will Spurs haunt title-chasing Man City again?\nESPN 新聞標題：Ex-Liverpool manager Rafa Benítez hired by Panathinaikos\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n以下為截至 2026-12-16 賽前兩星期內嘅最新消息：\n\n* **雙方傷兵同停賽**：  \n  [發布日期 2026-12-15｜Sportsgambler] 艾杜美圖斯後衛 Dimitrios Stavropoulos 傷缺，Mattheos Mountes 刑滿復出；雅典AEK 傷兵有 Kervin Arriaga 及 Oleksandr Zubkov，Barnabás Varga 與 Kaan Kairinen 存疑。雙方今場均無停賽球員。\n* **已公佈或預計首發**：  \n  搵唔到（尚未公佈具體首發十一人名單）。\n* **換教練或輪換**：  \n  [發布日期 2026-12-15｜Sportsgambler] 艾杜美圖斯繼續由主帥 Dusan Kerkez 領軍，未有換教練消息；具體輪換安排搵唔到。\n* **最近 5 場成績同狀態**：  \n  [日期不明｜FotMob] 艾杜美圖斯近 5 場錄得 1 勝 2 和 2 負（1-2 負彭尼杜列高斯、5-0 勝基素波利斯、0-4 負彭拿辛奈高斯、1-1 和利華戴亞高斯、0-0 和OFI克里特），聯賽位處下游。  \n  [日期不明｜FotMob] 雅典AEK近 5 場錄得 3 勝 1 和 1 負（3-3 和加拉塔沙雷、1-0 勝卓普利斯、3-2 勝PAOK、0-1 負科木、1-0 勝卡拉馬塔），狀態強勢。\n* **其他重要新聞**：  \n  [發布日期 2026-12-14｜onsports.gr] 官方指派球證 Katsikogiannis 執法今場補賽。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」18 次，中 6 次（33%），每注平均回報 -7%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 23 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 25 場嘅勝負機會率比市場差（平均 log loss 差 +0.004，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
+  "arena_asof": "2026-12-16 10:29 HKT"
  }
 }
