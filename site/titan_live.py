@@ -1,4 +1,4 @@
-"""球探走地大球（測試）：讀球探即時比分、10 間莊家走地大細盤同角球，搵「入球大」。
+"""球探走地大細（測試）：讀球探即時比分、10 間莊家走地大細盤同角球，搵「入球大」。
 兩種方法：
   模型  ─ 用賽前大細盤估入球，按分鐘、比分、紅牌、聯賽校正計（對比皇冠）
   差價  ─ 唔靠模型：幾間莊家同一個盤去水後取中位數做公平價，搵慢咗嘅莊家
@@ -23,7 +23,7 @@ LG_MIN, LG_K = 40, 30   # 聯賽校正：夠 40 個樣本先用；向整體校�
 GLB_MIN, CB_MIN = 100, 50   # 整體校正夠 100 個樣本先用；角球分組夠 50 個先用
 K_LO, K_HI = 0.8, 1.35
 DUO = 0.03   # 雙重確認：模型同市場公平價都要高過 3%
-VER = 'v3'   # 2026-12-16 08:3x 起加射正／危險進攻（v2：07:5x 起新規則）
+VER = 'v3b'   # 2026-12-16 16:0x 起大細都計（v3：大球 only）； 2026-12-16 08:3x 起加射正／危險進攻（v2：07:5x 起新規則）
 # 技術統計（射正、危險進攻）：用球探 3180 場已完場比賽嘅上半場統計 → 下半場入球訓練（12 月 16 日）
 STC = dict(sot=(1.5869, 1.0182, 2.2029, 0.03148), da=(4.6801, 0.0719, 1.5799, 0.01572))   # (常數, ×賽前盤, 標準差, 系數)；危險進攻以 10 次為單位
 SF_LO, SF_HI, ST_TTL = 0.88, 1.15, 110
@@ -202,9 +202,9 @@ def step(P):
         rmh, rma = H.mu(lh, t, rh, ra, gh - ga, P), H.mu(la, t, ra, rh, ga - gh, P)
         stt = dict(gh=gh, ga=ga, mh=f * rmh, ma=f * rma)
         _, _, _, tot = H.dist(stt)
-        def fair3(L):   # 3 分鐘後冇入波，模型估「大」嘅公平價會變幾多（扣時間影響用）
+        def fair3(L, ov=True):   # 3 分鐘後冇入波，模型估公平價會變幾多（大會升、細會跌；扣時間影響用）
             t3 = min(95.0, t + 3); s3 = dict(gh=gh, ga=ga, mh=f * H.mu(lh, t3, rh, ra, gh - ga, P), ma=f * H.mu(la, t3, ra, rh, ga - gh, P))
-            w0, l0_ = H.ou(tot, L, True); w3, l3_ = H.ou(H.dist(s3)[3], L, True)
+            w0, l0_ = H.ou(tot, L, ov); w3, l3_ = H.ou(H.dist(s3)[3], L, ov)
             return (1 + l3_ / w3) / (1 + l0_ / w0) if w0 > 0 and w3 > 0 else None
         if st != '2' and L0 is not None:
             pg = 1 - math.exp(-(rmh + rma))   # 記原始（未校正）概率，校正先唔會自己影響自己
@@ -212,7 +212,7 @@ def step(P):
                 if cm <= t < cm + 4:
                     db.execute('INSERT OR IGNORE INTO tt_cal(k,ts,tid,minute,p,g0,lg,cb) VALUES(?,?,?,?,?,?,?,?)', ['%s|%d' % (tid, cm), now, tid, cm, pg, gh + ga, lg, cb])
         if st == '2' or not (T_MIN <= t <= T_MAX) or now - pv[1] < COOL or not bk: continue
-        base = dict(tid=tid, match=name, lg=lg, side='大', t=round(t), sc=[gh, ga], l0=L0, ch=cn and cn[0], ca=cn and cn[1],
+        base = dict(tid=tid, match=name, lg=lg, t=round(t), sc=[gh, ga], l0=L0, ch=cn and cn[0], ca=cn and cn[1],
                     sot=tv and '%d:%d' % tv[:2], da=tv and '%d:%d' % tv[2:], sf=round(sf, 3))
         # 大多數莊家開緊嘅盤（有皇冠就跟皇冠）
         cnt = {}
@@ -221,35 +221,39 @@ def step(P):
         same = {b: v for b, v in bk.items() if abs(v[0] - Lm) < 1e-6}
         dv = {b: (1 / v[1]) / (1 / v[1] + 1 / v[2]) for b, v in same.items()}
         pc = sorted(dv.values())[len(dv) // 2] if dv else None
-        def duo(b, L, o):   # 同一個價，模型計同其他莊家公平價計，各自期望值
+        def duo(b, L, o, ov=True):   # 同一個價，模型計同其他莊家公平價計，各自期望值
             me = None
             if L0 is not None:
-                w, l_ = H.ou(tot, L, True); me = round(w * (o - 1) - l_, 4)
-            oth = sorted(x for k2, x in dv.items() if k2 != b) if abs(L - Lm) < 1e-6 else []
+                w, l_ = H.ou(tot, L, ov); me = round(w * (o - 1) - l_, 4)
+            oth = sorted((x if ov else 1 - x) for k2, x in dv.items() if k2 != b) if abs(L - Lm) < 1e-6 else []
             ae = round(oth[len(oth) // 2] * o - 1, 4) if len(oth) >= 3 else None
             return dict(me=me, ae=ae)
         # 方法一：模型（對比皇冠）
         if cr and cr[0] - (gh + ga) >= GAP:
-            L, dO, dU = cr
-            wO, lO = H.ou(tot, L, True); ev = wO * (dO - 1) - lO; mk = dv[3]
-            if L0 is not None and ev >= EV_MIN and P_MIN <= wO <= P_MAX and abs(wO - mk) <= 0.25:
-                hot.append(dict(base, src='模型', book='皇冠', line=L, odds=round(dO, 3), p=round(wO, 4), pl=round(lO, 4), fair=round(1 + lO / wO, 2) if wO else None,
-                                ev=round(ev, 4), mk=round(mk, 4), pc=pc and round(pc, 4), nb=len(same), dr=fair3(L), kf=round(f, 3), **duo(3, L, dO)))
+            L = cr[0]
+            for ov, sd in ((True, '大'), (False, '細')):
+                dO = cr[1] if ov else cr[2]
+                wO, lO = H.ou(tot, L, ov); ev = wO * (dO - 1) - lO; mk = dv[3] if ov else 1 - dv[3]
+                if L0 is not None and ev >= EV_MIN and P_MIN <= wO <= P_MAX and abs(wO - mk) <= 0.25:
+                    hot.append(dict(base, side=sd, src='模型', book='皇冠', line=L, odds=round(dO, 3), p=round(wO, 4), pl=round(lO, 4), fair=round(1 + lO / wO, 2) if wO else None,
+                                    ev=round(ev, 4), mk=round(mk, 4), pc=pc and round(pc if ov else 1 - pc, 4), nb=len(same), dr=fair3(L, ov), kf=round(f, 3), **duo(3, L, dO, ov)))
         # 方法二：差價（唔靠模型）
         if len(same) >= ARB_BOOKS and Lm - (gh + ga) >= GAP:
-            best = None
-            for b, v in same.items():
-                o = sorted(x for k2, x in dv.items() if k2 != b); q = o[len(o) // 2]   # 唔計自己嘅中位數
-                ev = q * v[1] - 1
-                if best is None or ev > best[1]: best = (b, ev, q, v[1])
-            if best and best[1] >= ARB_MIN and P_MIN <= best[2] <= P_MAX:
-                hot.append(dict(base, src='差價', book=BOOKS[best[0]], line=Lm, odds=round(best[3], 3), p=round(best[2], 4), pl=round(1 - best[2], 4), fair=round(1 / best[2], 2),
-                                ev=round(best[1], 4), mk=round(dv.get(3) or best[2], 4), pc=round(best[2], 4), nb=len(same), dr=fair3(Lm), kf=round(f, 3), **duo(best[0], Lm, best[3])))
+            for ov, sd in ((True, '大'), (False, '細')):
+                best = None
+                for b, v in same.items():
+                    o = sorted((x if ov else 1 - x) for k2, x in dv.items() if k2 != b); q = o[len(o) // 2]   # 唔計自己嘅中位數
+                    od = v[1] if ov else v[2]; ev = q * od - 1
+                    if best is None or ev > best[1]: best = (b, ev, q, od)
+                if best and best[1] >= ARB_MIN and P_MIN <= best[2] <= P_MAX:
+                    mk = dv.get(3); mk = (mk if ov else 1 - mk) if mk is not None else best[2]
+                    hot.append(dict(base, side=sd, src='差價', book=BOOKS[best[0]], line=Lm, odds=round(best[3], 3), p=round(best[2], 4), pl=round(1 - best[2], 4), fair=round(1 / best[2], 2),
+                                    ev=round(best[1], 4), mk=round(mk, 4), pc=round(best[2], 4), nb=len(same), dr=fair3(Lm, ov), kf=round(f, 3), **duo(best[0], Lm, best[3], ov)))
     S['live'] = live; S['now'] = sorted(hot, key=lambda x: -x['ev']); S['upd'] = now
     S['st'] = {k: v for k, v in S.get('st', {}).items() if now - v[0] < 10800}
     S['pushes'] = [x for x in S['pushes'] if now - x < 3600]
     for x in S['now']:   # 鎖死：每場每種方法只記第一次；同一場只計先出嗰個
-        k = ('t|' if x['src'] == '模型' else 'a|') + x['tid']
+        k = ('t' if x['src'] == '模型' else 'a') + ('|' if x['side'] == '大' else 'u|') + x['tid']   # 大同細分開鎖
         if db.execute('SELECT 1 FROM tt_tips WHERE k=?', [k]).fetchone(): continue
         tg = tags_of(x); cnt = 1
         if db.execute("SELECT 1 FROM tt_tips WHERE tid=? AND cnt=1 AND ver=?", [x['tid'], VER]).fetchone(): tg.append('同場重複'); cnt = 0
@@ -264,29 +268,29 @@ def step(P):
             why = f"模型 {x['p']*100:.0f}%，皇冠 {x['mk']*100:.0f}%" if x['src'] == '模型' else f"{x['nb']} 間莊家公平價 {x['fair']:.2f}（{x['p']*100:.0f}%），{x['book']} 偏高"
             tt = ('\n標籤：' + '、'.join(tg)) if tg else ''
             if x.get('me') is not None and x.get('ae') is not None: tt = f"\n模型期望值 {x['me']*100:+.1f}%，市場期望值 {x['ae']*100:+.1f}%" + tt
-            H.ntfy('球探走地大球（測試・%s）' % ('雙重確認' if '雙重確認' in tg else x['src']), f"{x['lg']}｜{x['match']}  {x['t']}' {x['sc'][0]}:{x['sc'][1]}\n大 {x['line']} @ {x['odds']:.2f}（{x['book']}）\n{why}，期望值 +{x['ev']*100:.1f}%{tt}\n只係測試準唔準，賠率會變", 3, 'soccer')
+            H.ntfy('球探走地%s球（測試・%s）' % (x['side'], '雙重確認' if '雙重確認' in tg else x['src']), f"{x['lg']}｜{x['match']}  {x['t']}' {x['sc'][0]}:{x['sc'][1]}\n{x['side']} {x['line']} @ {x['odds']:.2f}（{x['book']}）\n{why}，期望值 +{x['ev']*100:.1f}%{tt}\n只係測試準唔準，賠率會變", 3, 'soccer')
     clv(cur, now); settle(fin, now); db.commit()
 
 def clv(cur, now):
     """出提示 3 分鐘後：同一間莊家個盤點郁。賠率跌（或者盤口升）＝市場跟我哋方向。中間入咗波就唔計。"""
     inv = {v: k for k, v in BOOKS.items()}
-    for k, tid, ts, line, o, g0, book, ex3 in db.execute('SELECT k,tid,ts,line,odds,gh+ga,book,ex3 FROM tt_tips WHERE o3 IS NULL AND g3 IS NULL AND ts<?', [now - CLV_AT]).fetchall():
+    for k, tid, ts, line, o, g0, book, ex3, sd in db.execute('SELECT k,tid,ts,line,odds,gh+ga,book,ex3,side FROM tt_tips WHERE o3 IS NULL AND g3 IS NULL AND ts<?', [now - CLV_AT]).fetchall():
         if now - ts > 1200: db.execute('UPDATE tt_tips SET g3=-1 WHERE k=?', [k]); continue
         c = cur.get(tid)
         if not c: continue
         g, bk = c; v = bk.get(inv.get(book, 3))
         if g != g0: db.execute('UPDATE tt_tips SET g3=? WHERE k=?', [g, k]); continue
         if not v: continue
-        L3, d3 = v[0], v[1]
+        ov = sd != '細'; L3, d3 = v[0], (v[1] if ov else v[2])
         # 扣返時間影響：冇入波，「大」個價本身會升；同模型估嘅「應該升到」比較
         exp = ex3 or o
-        cl = (exp / d3 - 1) if abs(L3 - line) < 1e-6 else (0.08 if L3 > line else -0.08)   # 盤口升／跌半球大約當 8%
+        cl = (exp / d3 - 1) if abs(L3 - line) < 1e-6 else (0.08 if (L3 > line) == ov else -0.08)   # 盤口升／跌半球大約當 8%
         db.execute('UPDATE tt_tips SET l3=?,o3=?,g3=?,clv=? WHERE k=?', [L3, round(d3, 3), g, round(cl, 4), k])
 
 def settle(fin, now):
-    for k, tid, line, o in db.execute('SELECT k,tid,line,odds FROM tt_tips WHERE res IS NULL').fetchall():
+    for k, tid, line, o, sd in db.execute('SELECT k,tid,line,odds,side FROM tt_tips WHERE res IS NULL').fetchall():
         if tid in fin:
-            fh, fa = fin[tid]; r = H.settle_ou(line, True, fh + fa); pnl = r * (o - 1) if r > 0 else r
+            fh, fa = fin[tid]; r = H.settle_ou(line, sd != '細', fh + fa); pnl = r * (o - 1) if r > 0 else r
             db.execute('UPDATE tt_tips SET fh=?,fa=?,res=?,pnl=? WHERE k=?', [fh, fa, {1: '贏', .5: '贏半', 0: '走盤', -.5: '輸半', -1: '輸'}[r], round(pnl, 4), k])
     for k, tid, mi, p, g0, ts, lg, cb in db.execute('SELECT k,tid,minute,p,g0,ts,lg,cb FROM tt_cal').fetchall():
         if tid in fin:
@@ -332,16 +336,18 @@ def _rec(T):
 
 TAGS = ('雙重確認', '早段', '尾段', '利記', '青年後備', '冇技術統計')
 def summary(c):
-    cols = ['ts', 'match', 'lg', 'line', 'odds', 'p', 'ev', 'minute', 'gh', 'ga', 'l0', 'fh', 'fa', 'res', 'pnl', 'src', 'book', 'pc', 'nb', 'ch', 'ca', 'l3', 'o3', 'g3', 'clv', 'ver', 'tags', 'cnt', 'ex3', 'kf', 'sot', 'da', 'sf', 'me', 'ae']
+    cols = ['ts', 'match', 'lg', 'line', 'odds', 'p', 'ev', 'minute', 'gh', 'ga', 'l0', 'fh', 'fa', 'res', 'pnl', 'src', 'book', 'pc', 'nb', 'ch', 'ca', 'l3', 'o3', 'g3', 'clv', 'ver', 'tags', 'cnt', 'ex3', 'kf', 'sot', 'da', 'sf', 'me', 'ae', 'side']
     T = [dict(zip(cols, r)) for r in c.execute('SELECT %s FROM tt_tips ORDER BY ts DESC' % ','.join(cols)).fetchall()]
     for r in T: r['tg'] = [x for x in (r['tags'] or '').split(',') if x]
-    V2 = [r for r in T if r['ver'] == VER]; V2c = [r for r in V2 if r['cnt']]; V1 = [r for r in T if r['ver'] == 'v1']; Vo = [r for r in T if r['ver'] == 'v2' and r['cnt']]
+    V2 = [r for r in T if r['ver'] == VER]; V2c = [r for r in V2 if r['cnt']]; V1 = [r for r in T if r['ver'] == 'v1']; Vo = [r for r in T if r['ver'] == 'v2' and r['cnt']]; V3 = [r for r in T if r['ver'] == 'v3' and r['cnt']]
     Ag = c.execute('SELECT minute,n,sp,sh,ll FROM tt_agg ORDER BY minute').fetchall(); N = sum(r[1] for r in Ag)
     CB = c.execute('SELECT cb,n,sp,sh FROM tt_cb ORDER BY n DESC').fetchall()
     LG = c.execute('SELECT lg,n,sp,sh FROM tt_lg ORDER BY n DESC LIMIT 12').fetchall()
     kg = kglob()
     return dict(ok=S['ok'], err=S['err'], last_ok=S['last_ok'], upd=S['upd'], n=S['n'], live=S['live'], books=S['books'], ev_min=EV_MIN, arb_min=ARB_MIN, delay_ev=DELAY_EV, now=S['now'][:10],
                 ver=VER, rec=_rec(V2c), v1=_rec(V1), v2=_rec(Vo), v2_src={s: _rec([r for r in Vo if r['src'] == s]) for s in ('模型', '差價')}, by_src={s: _rec([r for r in V2c if r['src'] == s]) for s in ('模型', '差價')},
+                by_side={s: _rec([r for r in V2c if (r['side'] or '大') == s]) for s in ('大', '細')}, by_ss={'%s%s' % (a, b): _rec([r for r in V2c if r['src'] == a and (r['side'] or '大') == b]) for a in ('模型', '差價') for b in ('大', '細')},
+                v3=_rec(V3), v3_src={s: _rec([r for r in V3 if r['src'] == s]) for s in ('模型', '差價')},
                 v1_src={s: _rec([r for r in V1 if r['src'] == s]) for s in ('模型', '差價')},
                 by_tag={t: [_rec([r for r in V2c if t in r['tg']]), _rec([r for r in V2c if t not in r['tg']])] for t in TAGS},
                 skip={t: _rec([r for r in V2 if t in r['tg']]) for t in ('同場重複', '疑似延遲')},
@@ -349,7 +355,7 @@ def summary(c):
                 last=[dict(ts=r['ts'], match=r['match'], lg=r['lg'], line=r['line'], odds=r['odds'], p=r['p'], ev=r['ev'], minute=r['minute'], sc=[r['gh'], r['ga']],
                            fin=[r['fh'], r['fa']] if r['fh'] is not None else None, res=r['res'], pnl=r['pnl'], src=r['src'], book=r['book'], nb=r['nb'],
                            cn=[r['ch'], r['ca']] if r['ch'] is not None else None, o3=r['o3'], l3=r['l3'], clv=r['clv'], g3=r['g3'], ex3=r['ex3'],
-                           ver=r['ver'], tg=r['tg'], cnt=r['cnt'], kf=r['kf'], sot=r['sot'], da=r['da'], sf=r['sf'], me=r['me'], ae=r['ae']) for r in T[:40]],
+                           ver=r['ver'], tg=r['tg'], cnt=r['cnt'], kf=r['kf'], sot=r['sot'], da=r['da'], sf=r['sf'], me=r['me'], ae=r['ae'], side=r['side'] or '大') for r in T[:40]],
                 cal=dict(n=N, ll=round(sum(r[4] for r in Ag) / N, 4) if N else None, by=[[r[0], r[1], round(r[2] / r[1], 3), round(r[3] / r[1], 3)] for r in Ag]),
                 cb=[[r[0], r[1], round(r[2] / r[1], 3), round(r[3] / r[1], 3), round(kfit(r[1], r[2], r[3], k0=kg) / kg, 3) if r[1] >= CB_MIN else None] for r in CB],
                 lg=[[r[0], r[1], round(r[2] / r[1], 3), round(r[3] / r[1], 3), round(kfit(r[1], r[2], r[3], k0=kg), 3) if r[1] >= LG_MIN else None] for r in LG], lg_min=LG_MIN)

@@ -127,15 +127,15 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
   const grp=L=>{const m={};L.forEach(x=>{(m[x.tid||x.match]=m[x.tid||x.match]||[]).push(x);});return Object.values(m);};
   const ok2=x=>x.me!=null&&x.ae!=null&&x.me>=.03&&x.ae>=.03;
   const card=G=>{const x0=G[0],d=G.filter(ok2),best=(d.length?d:G).slice().sort((a,b)=>Math.min(b.me??b.ev,b.ae??b.ev)-Math.min(a.me??a.ev,a.ae??a.ev))[0];
-    const vd=d.length?`<b class="pos">雙重確認</b>：${esc(best.book)} 大 ${best.line} @ ${best.odds.toFixed(2)}，模型同市場都覺得抵。市場公平價大約 ${(best.odds/(best.ae+1)).toFixed(2)}，馬會要開高過呢個價先有著數。`
+    const vd=d.length?`<b class="pos">雙重確認</b>：${esc(best.book)} ${esc(best.side||'大')} ${best.line} @ ${best.odds.toFixed(2)}，模型同市場都覺得抵。市場公平價大約 ${(best.odds/(best.ae+1)).toFixed(2)}，馬會要開高過呢個價先有著數。`
       :`<b class="bad">兩個方法意見唔一致，唔建議買</b>${G.some(x=>x.ev>(T.delay_ev||.15))?'（模型期望值太高，多數係估錯或者賠率未更新）':''}。`;
-    const opt=x=>`<div class="tt-opt"><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src)}</span> 大 <b>${x.line}</b> @ <b>${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）${duo(x)||`　期望值 ${sg(x.ev)}`}</div>`;
+    const opt=x=>`<div class="tt-opt"><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src)}</span> ${esc(x.side||'大')} <b>${x.line}</b> @ <b>${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）${duo(x)||`　期望值 ${sg(x.ev)}`}</div>`;
     return `<div class="hk-tip"><b>${esc(x0.match)}</b> <span class="mut small">${esc(x0.lg)}</span>　${x0.t}' ${x0.sc[0]}:${x0.sc[1]}${cnr(x0)}<br>${vd}${G.map(opt).join('')}</div>`;};
-  const line=x=>`<div class="hk-tip"><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src)}</span> <b>${esc(x.match)}</b> <span class="mut small">${esc(x.lg)}</span>　${x.t}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}<br>大 <b>${x.line}</b> @ <b>${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　${why(x)}　期望值 <b class="pos">${sg(x.ev)}</b>${duo(x)}</div>`;
+  const line=x=>`<div class="hk-tip"><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src)}</span> <b>${esc(x.match)}</b> <span class="mut small">${esc(x.lg)}</span>　${x.t}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}<br>${esc(x.side||'大')} <b>${x.line}</b> @ <b>${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　${why(x)}　期望值 <b class="pos">${sg(x.ev)}</b>${duo(x)}</div>`;
   const chips=x=>(x.tg||[]).map(t=>`<span class="tt-tag ${t==='疑似延遲'||t==='同場重複'?'off':t==='雙重確認'?'duo':''}">${esc(t)}</span>`).join(' ')+(x.ver&&x.ver!==T.ver?` <span class="tt-tag">${esc(x.ver)}</span>`:'');
   const clvTxt=x=>x.clv!=null?`<span class="${x.clv>0?'pos':x.clv<0?'neg':'mut'}">3 分鐘後 ${x.l3!==x.line?'盤口 '+x.l3:'@ '+(x.o3||0).toFixed(2)}（${sg(x.clv)}）</span>`:(x.g3!=null&&x.g3>=0?'<span class="mut">3 分鐘內入咗波，唔計</span>':'<span class="mut">未有 3 分鐘後賠率</span>');
   const rec=x=>`<div class="tt-row"><div><span class="tt-src ${x.src==='差價'?'arb':''}">${esc(x.src||'模型')}</span> <b>${esc(x.match)}</b> <span class="mut">${esc(x.lg)}</span></div>
-    <div>${hm(x.ts)}　${Math.round(x.minute)}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}　大 ${x.line} @ <b class="mono">${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　期望值 ${sg(x.ev)}${duo(x)}</div>
+    <div>${hm(x.ts)}　${Math.round(x.minute)}' ${x.sc[0]}:${x.sc[1]}${cnr(x)}　${esc(x.side||'大')} ${x.line} @ <b class="mono">${x.odds.toFixed(2)}</b>（${esc(x.book||'皇冠')}）　期望值 ${sg(x.ev)}${duo(x)}</div>
     <div>${chips(x)}${x.cnt===0?' <span class="mut">唔計成績</span>':''}</div>
     <div>${clvTxt(x)}　${x.res?`<b class="${x.pnl>0?'pos':x.pnl<0?'neg':'mut'}">${esc(x.res)}</b>${x.fin?` <span class="mut">完場 ${x.fin[0]}:${x.fin[1]}</span>`:''}`:'<span class="mut">未完</span>'}</div></div>`;
   const one=o=>o&&o.n?`${o.n} 個，已結算 ${o.settled}${o.settled?`，中 ${o.win}，盈虧 ${o.pnl>0?'+':''}${o.pnl}，回報 ${sg(o.roi)}`:''}${o.clv_n?`；3 分鐘後：平均 ${sg(o.clv)}，${o.clv_up}/${o.clv_n} 次市場跟咗我哋`:''}`:'未有記錄';
@@ -144,16 +144,17 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
   const tagTb=Object.keys(bt).length?`<table class="lv-q"><thead><tr><th>標籤</th><th>有呢個標籤</th><th>冇呢個標籤</th></tr></thead><tbody>${Object.entries(bt).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v[0].settled?`${v[0].settled} 個，${sg(v[0].roi)}`:'—'}</td><td>${v[1].settled?`${v[1].settled} 個，${sg(v[1].roi)}`:'—'}</td></tr>`).join('')}</tbody></table>`:'';
   const tb=(h,rows)=>rows&&rows.length?`<table class="lv-q"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`:'';
   const nlg=(T.lg||[]).filter(x=>x[4]!=null).length;
-  return `<div class="lv-how hk-panel"><b>球探走地大球（測試）</b>　${now.length?`而家有 <b class="pos">${grp(now).length}</b> 場：`:'而家冇合條件嘅場次。'}${grp(now).map(card).join('')}${st}
-  <p class="small mut">只揀「大」，兩種方法：<b>模型</b>＝用賽前大細盤估入球，按分鐘、比分、紅牌、聯賽校正計，對比皇冠，期望值 ${Math.round((T.ev_min||.05)*100)}% 以上；<b>差價</b>＝唔靠模型，最少 4 間莊家同一個盤去水後取中位數做公平價，邊間高過公平價 ${Math.round((T.arb_min||.03)*100)}% 以上就提。<b>雙重確認</b>＝同一個價，模型計同其他莊家公平價計，期望值都有 3% 以上，即係兩個方法都覺得抵，會喺標籤表度同其他提示比較成績。共同條件：第 10–82 分鐘、同一場只計先出嗰個、期望值超過 ${Math.round((T.delay_ev||.15)*100)}% 當疑似延遲唔計、入波後 3 分鐘內唔計、盤口要高過而家總入球最少 0.5 球。唔入今日精選，只係紙上測試。</p>
+  return `<div class="lv-how hk-panel"><b>球探走地大細（測試）</b>　${now.length?`而家有 <b class="pos">${grp(now).length}</b> 場：`:'而家冇合條件嘅場次。'}${grp(now).map(card).join('')}${st}
+  <p class="small mut">「大」同「細」都會計，兩種方法：<b>模型</b>＝用賽前大細盤估入球，按分鐘、比分、紅牌、聯賽校正計，對比皇冠，期望值 ${Math.round((T.ev_min||.05)*100)}% 以上；<b>差價</b>＝唔靠模型，最少 4 間莊家同一個盤去水後取中位數做公平價，邊間高過公平價 ${Math.round((T.arb_min||.03)*100)}% 以上就提。<b>雙重確認</b>＝同一個價，模型計同其他莊家公平價計，期望值都有 3% 以上，即係兩個方法都覺得抵，會喺標籤表度同其他提示比較成績。共同條件：第 10–82 分鐘、同一場只計先出嗰個、期望值超過 ${Math.round((T.delay_ev||.15)*100)}% 當疑似延遲唔計、入波後 3 分鐘內唔計、盤口要高過而家總入球最少 0.5 球。唔入今日精選，只係紙上測試。</p>
   <details class="fold small"><summary>紙上測試 ${esc(T.ver||'v2')}：${r.n} 個計成績（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}`:''}）</summary>
-  <p class="mut">${esc(T.ver||'v3')} 由 12 月 16 日 08:30 左右開始計（加咗射正、危險進攻，整體校正降到約 ×1.04），同 v1、v2 分開，唔會加埋。</p>
-  <ul class="tt-sum">${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}
+  <p class="mut">${esc(T.ver||'v3b')} 由 12 月 16 日下晝 4 點左右開始計（大同細都揀），同 v1、v2、v3 分開，唔會加埋。</p>
+  <ul class="tt-sum">${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}${T.by_side?sum('大',T.by_side['大'])+sum('細',T.by_side['細']):''}${T.by_ss?Object.entries(T.by_ss).filter(([k,v])=>v.n).map(([k,v])=>`<li class="mut">${esc(k)}：${one(v)}</li>`).join(''):''}
   <li><b>唔計成績</b>：同場重複 ${(sk['同場重複']||{}).n||0} 個${(sk['同場重複']||{}).settled?`（如果計：${sg(sk['同場重複'].roi)}）`:''}；疑似延遲（期望值超過 ${Math.round((T.delay_ev||.15)*100)}%）${(sk['疑似延遲']||{}).n||0} 個${(sk['疑似延遲']||{}).settled?`（如果計：${sg(sk['疑似延遲'].roi)}）`:''}</li>
+  ${T.v3?`<li class="mut"><b>v3（12/16 08:30–16:00，只揀大）</b>：${one(T.v3)}${T.v3_src?`（模型 ${T.v3_src['模型'].settled?sg(T.v3_src['模型'].roi):'—'}，差價 ${T.v3_src['差價'].settled?sg(T.v3_src['差價'].roi):'—'}）`:''}</li>`:''}
   ${T.v2?`<li class="mut"><b>v2（12/16 07:50–08:30，未有技術統計）</b>：${one(T.v2)}</li>`:''}
   <li class="mut"><b>v1（舊規則）</b>：${one(T.v1)}</li></ul>
   <p><b>假設驗證</b>：以下標籤照出提示，只係分開計，等樣本夠先決定要唔要剔走。</p>${tagTb||'<p class="mut">未有樣本。</p>'}
-  <p class="mut">每場每種方法第一次出提示就鎖死當時賠率；同一場只計先出嗰個。3 分鐘後再睇同一間莊家，已經扣返時間影響（冇入波，「大」個價本身會升）：比模型估嘅升得少＝市場跟咗我哋方向（正數）。完場自動對數，夠 150–200 個先睇得出準唔準。</p>
+  <p class="mut">每場每種方法第一次出提示就鎖死當時賠率；同一場只計先出嗰個。3 分鐘後再睇同一間莊家，已經扣返時間影響（冇入波，「大」個價本身會升、「細」會跌）：比模型估嘅升得少＝市場跟咗我哋方向（正數）。完場自動對數，夠 150–200 個先睇得出準唔準。</p>
   ${L.map(rec).join('')}
   <p><b>準確度測試</b>：第 60／70 分鐘記低模型（未校正）估「仲會唔會再入球」，完場對答案。${c.n?`已有 ${c.n} 個樣本，對數損失 ${c.ll}（越低越準）。`:'未有樣本。'}</p>
   <p><b>整體校正</b>：而家剩餘入球乘 <b>×${(T.kg||1).toFixed(2)}</b>。起點係 ×${(T.kg0||.97).toFixed(2)}（${T.st_n||3180} 場歷史比賽顯示模型半場後只係估高少少），之後按走地樣本慢慢調整。</p>

@@ -1,4 +1,4 @@
-"""GitHub Actions 走地後台：馬會走地（有模型聯賽）＋ 球探走地大球（測試）。每班行約 5 小時 45 分鐘。"""
+"""GitHub Actions 走地後台：馬會走地（有模型聯賽）＋ 球探走地大細（測試）。每班行約 5 小時 45 分鐘。"""
 import os, time
 import hkjc_live as H
 import titan_live as T
