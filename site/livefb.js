@@ -165,24 +165,23 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
     if(!win(d))return `<b class="mut">已過咗買入時間</b>，等完場對數。`;
     const df=d.ae!=null?d.odds/(d.ae+1):null,fx=fair||df;
     const how=`有效至 ${hm(d.ts+WIN)}（入咗波就作廢）；馬會 ${esc(d.side)} ${d.line} 要 ${fx?fx.toFixed(2):'-'} 以上先抵`;
-    if(rk.length)return `<b class="bad">唔建議落注</b>：${rk.map(k=>RISK[k]).join('、')}。<br><span class="mut">${how}</span>`;
-    if(proven)return `<b class="pos">建議落注（細注）</b>：${how}。`;
-    return `<b class="amber">可以細注試，但未有成績證明</b>：雙重確認暫時 ${DR.settled} 注有結果，要 50 注先知準唔準。<br><span class="mut">${how}</span>`;};
+    return `<b class="mut">紙上測試，唔建議落真錢</b>（三重確認 ${(T.tri_rec||{settled:0}).settled}/100 注有結果）<br><span class="mut">有效至 ${hm(d.ts+WIN)}，入咗波就作廢</span>`;};
   const MB=new Set((window.APPBETS||[]).map(b=>b.match));
-  const ok3=i=>win(i.d)&&!i.d.res&&!MB.has(i.d.match)&&!['同場重複',...Object.keys(RISK)].some(k=>(i.d.tg||[]).includes(k));
+  const ok3=i=>(i.d.tg||[]).includes('三重確認')&&win(i.d)&&!i.d.res&&!MB.has(i.d.match)&&!['同場重複',...Object.keys(RISK)].some(k=>(i.d.tg||[]).includes(k));
   const ok4=items.filter(ok3).sort((p,q)=>(q.d.ae||0)-(p.d.ae||0)),act=ok4.slice(0,3),old=items.filter(i=>!act.includes(i)&&!MB.has(i.d.match));
   const item=({d,x})=>`<div class="hk-tip"><b>${esc(d.match)}</b> <span class="mut small">${esc(d.lg)}</span><br><span class="mut small">${hm(d.ts)} 出提示（${Math.round(d.minute)}' ${d.sc[0]}:${d.sc[1]}）${x?`　而家 ${x.t}' ${x.sc[0]}:${x.sc[1]}`:''}</span><br>
     <span class="tt-src ${d.src==='差價'?'arb':d.src==='跟市場'?'mv':''}">${esc(d.src)}</span> ${esc(d.side)} <b>${d.line}</b> @ <b>${d.odds.toFixed(2)}</b>（${esc(d.book)}）${duo(x||d)}<br>${advice(d,x)}
     <div class="tt-buy small">我買咗：<input type="number" step="0.01" min="1.01" inputmode="decimal" class="tb-o" placeholder="賠率" value="${(x||d).odds.toFixed(2)}"> <input type="number" min="1" inputmode="decimal" class="tb-s" placeholder="注碼"> <button type="button" class="tb-go" data-m="${esc(d.match)}" data-p="${esc(d.side)} ${d.line}">記錄</button><span class="tb-msg mut"></span></div></div>`;
   return `<div class="lv-how hk-panel"><b>球探走地大細（測試）</b>
-  ${mine(T)}${act.length?act.map(item).join(''):'<p class="mut small">而家冇值得留意嘅場，有就會推送。</p>'}
-  ${old.length?`<details class="fold small"><summary>唔建議／已過咗嘅提示（${old.length}）</summary>${old.map(item).join('')}</details>`:''}${T.ok===false?st:''}
+  ${mine(T)}${act.length?act.map(item).join(''):'<p class="mut small">而家冇三重確認訊號。只做主流聯賽，數量會好少；有就會推送（夜晚 11 點至朝早 8 點唔推）。</p>'}
+  ${old.length?`<details class="fold small"><summary>其他提示（只記錄，唔推送）（${old.length}）</summary>${old.map(item).join('')}</details>`:''}${T.ok===false?st:''}
 
   <details class="fold small"><summary>紙上測試 ${esc(T.ver||'v2')}：${r.n} 個計成績（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}`:''}）</summary>
-  <p class="mut">${esc(T.ver||'v4')} 由 12 月 16 日晚 6 點左右開始計（大細都揀、加咗明陞做比較、多咗「6間以上」標籤），同舊版本分開，唔會加埋。${r.n?'':'而家未有記錄。'}睇準唔準最重要係「3 分鐘後」嗰個數（市場有冇跟我哋方向），樣本少時比贏輸可靠。</p>
-  <ul class="tt-sum">${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}${sum('跟市場',bs['跟市場'])}${T.by_side?sum('大',T.by_side['大'])+sum('細',T.by_side['細']):''}${T.by_ss?Object.entries(T.by_ss).filter(([k,v])=>v.n).map(([k,v])=>`<li class="mut">${esc(k)}：${one(v)}</li>`).join(''):''}
+  <p class="mut">${esc(T.ver||'v7')} 由 12 月 17 日凌晨開始計，同舊版本分開，唔會加埋。夠 100 注已結算先下結論。</p>
+  <ul class="tt-sum"><li><b>三重確認</b>：${one(T.tri_rec)}</li>${sum('雙重確認（冇市場郁動）',T.duo2_rec)}${sum('單方法',T.single)}${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}${sum('跟市場',bs['跟市場'])}${T.by_side?sum('大',T.by_side['大'])+sum('細',T.by_side['細']):''}${T.by_ss?Object.entries(T.by_ss).filter(([k,v])=>v.n).map(([k,v])=>`<li class="mut">${esc(k)}：${one(v)}</li>`).join(''):''}
   ${skTxt}
   ${(T.prev||[]).filter(p=>p.rec&&p.rec.n).map(p=>{const x=ssTxt(p.ss);return `<li class="mut"><b>${esc(p.ver)}（${esc(p.note)}）</b>：${one(p.rec)}${x?`（${x}）`:''}</li>`;}).join('')}</ul>
+  ${T.wl?`<p class="mut"><b>聯賽白名單</b>：${T.wl.map(esc).join('、')}。青年、後備、女子、友誼賽一律唔做。</p>`:''}
   <p><b>假設驗證</b>：以下標籤照出提示，只係分開計，等樣本夠先決定要唔要剔走。</p>${tagTb||'<p class="mut">未有樣本。</p>'}
   <p class="mut">每場每種方法第一次出提示就鎖死當時賠率；同一場只計先出嗰個。3 分鐘後再睇同一間莊家，已經扣返時間影響（冇入波，「大」個價本身會升、「細」會跌）：比模型估嘅升得少＝市場跟咗我哋方向（正數）。完場自動對數，夠 150–200 個先睇得出準唔準。</p>
   ${L.map(rec).join('')}
