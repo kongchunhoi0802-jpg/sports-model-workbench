@@ -10,7 +10,7 @@ import hkjc_live as H
 
 BASE = 'https://live.titan007.com/vbsxml/'
 HD = {'User-Agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36', 'Referer': 'https://live.titan007.com/oldIndexall.aspx'}
-BOOKS = {3: '皇冠', 1: '澳門', 8: 'Bet365', 12: '易勝博', 14: '偉德', 22: '10BET', 31: '利記', 35: '盈禾', 42: '18BET'}
+BOOKS = {3: '皇冠', 1: '澳門', 8: 'Bet365', 12: '易勝博', 14: '偉德', 22: '10BET', 31: '利記', 35: '盈禾', 42: '18BET', 17: '明陞'}   # 12/16 晚加明陞（球探冇平博走地盤；12BET 同明陞數一樣，唔重複計）
 EV_MIN, P_MIN, P_MAX = 0.05, 0.08, 0.92
 ARB_MIN, ARB_BOOKS = 0.03, 4   # 差價：最少 4 間同盤，最好嗰間要高過公平價 3%
 T_MIN, T_MAX = 10, 82
@@ -23,7 +23,7 @@ LG_MIN, LG_K = 40, 30   # 聯賽校正：夠 40 個樣本先用；向整體校�
 GLB_MIN, CB_MIN = 100, 50   # 整體校正夠 100 個樣本先用；角球分組夠 50 個先用
 K_LO, K_HI = 0.8, 1.35
 DUO = 0.03   # 雙重確認：模型同市場公平價都要高過 3%
-VER = 'v3b'   # 2026-12-16 16:0x 起大細都計（v3：大球 only）； 2026-12-16 08:3x 起加射正／危險進攻（v2：07:5x 起新規則）
+VER = 'v3c'   # 2026-12-16 18:xx 起加明陞、6 間以上標籤（v3b：16:0x 起大細都計）； 2026-12-16 16:0x 起大細都計（v3：大球 only）； 2026-12-16 08:3x 起加射正／危險進攻（v2：07:5x 起新規則）
 # 技術統計（射正、危險進攻）：用球探 3180 場已完場比賽嘅上半場統計 → 下半場入球訓練（12 月 16 日）
 STC = dict(sot=(1.5869, 1.0182, 2.2029, 0.03148), da=(4.6801, 0.0719, 1.5799, 0.01572))   # (常數, ×賽前盤, 標準差, 系數)；危險進攻以 10 次為單位
 SF_LO, SF_HI, ST_TTL = 0.88, 1.15, 110
@@ -153,6 +153,7 @@ def tags_of(x):
     if x['book'] == '利記': t.append('利記')
     if not x.get('sot'): t.append('冇技術統計')
     if x.get('me') is not None and x.get('ae') is not None and x['me'] >= DUO and x['ae'] >= DUO: t.append('雙重確認')
+    if (x.get('nb') or 0) >= 6: t.append('6間以上')
     if re.search(r'U1\d|U2\d|青年|後備|預備|B隊', x['lg'] + x['match']): t.append('青年後備')
     return t
 
@@ -334,7 +335,7 @@ def _rec(T):
                 avgp=round(sum(r['p'] for r in st) / n, 3) if n else None,
                 clv_n=len(cv), clv=round(sum(cv) / len(cv), 4) if cv else None, clv_up=sum(1 for x in cv if x > 0), clv_goal=sum(1 for r in T if r['g3'] is not None and r['g3'] >= 0 and r['clv'] is None))
 
-TAGS = ('雙重確認', '早段', '尾段', '利記', '青年後備', '冇技術統計')
+TAGS = ('雙重確認', '6間以上', '早段', '尾段', '利記', '青年後備', '冇技術統計')
 def summary(c):
     cols = ['ts', 'match', 'lg', 'line', 'odds', 'p', 'ev', 'minute', 'gh', 'ga', 'l0', 'fh', 'fa', 'res', 'pnl', 'src', 'book', 'pc', 'nb', 'ch', 'ca', 'l3', 'o3', 'g3', 'clv', 'ver', 'tags', 'cnt', 'ex3', 'kf', 'sot', 'da', 'sf', 'me', 'ae', 'side']
     T = [dict(zip(cols, r)) for r in c.execute('SELECT %s FROM tt_tips ORDER BY ts DESC' % ','.join(cols)).fetchall()]
@@ -348,6 +349,7 @@ def summary(c):
                 ver=VER, rec=_rec(V2c), v1=_rec(V1), v2=_rec(Vo), v2_src={s: _rec([r for r in Vo if r['src'] == s]) for s in ('模型', '差價')}, by_src={s: _rec([r for r in V2c if r['src'] == s]) for s in ('模型', '差價')},
                 by_side={s: _rec([r for r in V2c if (r['side'] or '大') == s]) for s in ('大', '細')}, by_ss={'%s%s' % (a, b): _rec([r for r in V2c if r['src'] == a and (r['side'] or '大') == b]) for a in ('模型', '差價') for b in ('大', '細')},
                 v3=_rec(V3), v3_src={s: _rec([r for r in V3 if r['src'] == s]) for s in ('模型', '差價')},
+                v3b=_rec([r for r in T if r['ver'] == 'v3b' and r['cnt']]), v3b_ss={'%s%s' % (a, b): _rec([r for r in T if r['ver'] == 'v3b' and r['cnt'] and r['src'] == a and (r['side'] or '大') == b]) for a in ('模型', '差價') for b in ('大', '細')},
                 v1_src={s: _rec([r for r in V1 if r['src'] == s]) for s in ('模型', '差價')},
                 by_tag={t: [_rec([r for r in V2c if t in r['tg']]), _rec([r for r in V2c if t not in r['tg']])] for t in TAGS},
                 skip={t: _rec([r for r in V2 if t in r['tg']]) for t in ('同場重複', '疑似延遲')},
