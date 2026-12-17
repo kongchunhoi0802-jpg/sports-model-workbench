@@ -39871,5 +39871,78 @@
    "asof": "2026-12-18 01:43 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-18T19:00:00Z|Telstar|Willem II": {
+  "summary": "泰斯達近5場聯賽未嘗一勝防線脆弱，目前排在聯賽第16位；威廉二世換新帥史特普後防守改善，近兩輪連續零封取得4分，但其後防核心賀馬及正選門將位置受傷病困擾。盤口開出主讓半球低水，雙方皆處護級泥沼，市場預期與模型數值高度重疊，並無顯著邊界優勢。",
+  "risk": "護級直接對碰戰局往往趨於謹慎，威廉二世近期戰術著重先求穩守，可能壓低實際入球數。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFy9EkoY2_oFaM0uZLjmO53zLMjEtnMSK7nOiMFZRKmSAVud-FmLibKDH4fkmXKX1XpsSGYB84yoUi8hep3DvVwYpbo84873iz8LPabIJ1xVNCRcXMotyM9v6tCoj0ac8aU0QJvcSLeptZLPQd-Hpb6KLIa1_FvyshJU50vUB1onGR7rkcm5wIRoEAMgM6bV9CoBYrSsjEC_RYVK7go6hq2ENSB1EkfIi0S"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn1G8y6xaGh03yikhdHWooQSpf7W0_jhoiDzwb563oNi1qMWYKT3wQhbic2DAR5xNbaHCwcRvTDdhq8dbOFQVU7AgflJeq1fyxmfbijsWapUrngXJqcogPoCOBO-70Qew3edV9vRMuYnCsfakA9s5rFXtwvg1wzLQdKoJi84FlIRmdyNCA2MHMOz5619WEBMQgr_U42C2WXnEe6bneVFLFT92fO4akls8="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn1G8y6xaGh03yikhdHWooQSpf7W0_jhoiDzwb563oNi1qMWYKT3wQhbic2DAR5xNbaHCwcRvTDdhq8dbOFQVU7AgflJeq1fyxmfbijsWapUrngXJqcogPoCOBO-70Qew3edV9vRMuYnCsfakA9s5rFXtwvg1wzLQdKoJi84FlIRmdyNCA2MHMOz5619WEBMQgr_U42C2WXnEe6bneVFLFT92fO4akls8="
+   },
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy0V7_bzyw3StP1rY_bTz4Z3JUcJgxT4h1nhTz2fNY7Hg7Lc-kpwhoesQJKYbhp8ej-jreH4ZksHk2feVKtBeH92uDdfXjW13MCTlAvbzz_ajJbgYYxooWgej3JBHkLmXMeDenz2zfrApu8u5Up8yJCspYell534fBdls-dUicSMzTlA=="
+   }
+  ],
+  "p3": [
+   0.52,
+   0.26,
+   0.22
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 03:13 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "威廉二世換帥後近況有所起色且防守改善，但後衛賀馬及門將迪朗希傷缺、主力門將迪迪朗成疑，客場全取三分把握不足。",
+   "m": "勝負",
+   "o": 4.1,
+   "ev": -0.1233,
+   "ps": 0.2138
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.57
+  },
+  "flags": [
+   {
+    "fact": "威廉二世由新帥史特普（Jurgen Streppel）接手後防守表現提升，近期連續兩場零封對手",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 失球",
+    "src": "Sports Mole",
+    "date": "2026-12-16",
+    "ok": true
+   },
+   {
+    "fact": "威廉二世後衛賀馬、中場拿卡及門將迪朗希確定傷缺，正選門將迪迪朗上陣成疑",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 +0.2 至 +0.4 失球",
+    "src": "Sports Mole",
+    "date": "2026-12-16",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 03:13 HKT",
+   "odds": []
+  }
  }
 }
