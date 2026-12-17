@@ -39661,5 +39661,215 @@
   "nd": true,
   "veto": [],
   "xp": null
+ },
+ "football|2026-12-18T17:30:00Z|Frosinone|Lazio": {
+  "summary": "榜首拉素開季15場不敗氣勢如虹，但下週要應付意超盃兼有後防傷患，主帥加度素預告可能作適度輪換。費辛隆尼位列第6主場具韌力，惟後防主力蒙迪利斯累積黃牌停賽，攻守平衡受損。各項盤口與模型差距極微，拉素客勝獲基本支持但並非毫無隱憂。",
+  "risk": "拉素下週轉戰意超盃或留力輪換，且薩卡尼與泰華利斯帶輕傷上陣，客隊作客未必出盡全力。",
+  "src": [
+   {
+    "t": "sky.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVBJZQuEi8u8NslrfSwTKnkp_Lge5HCpEN9Z5XhS-ZJSX5_T-C1Baj55S-p7HHXqaZRwtFxI_a5iRmcMgx1XxxyC3e0UMFCoJJCQCnsJW-EhUdySGjqV1KO9MOrrv7SgeKKqcgR73fAHMivj6DsJhDnNkVYzw_gy1dqPPIV8LMXw8eurRUbcoWxY9ObcudO-qR0lhsMu7oeDGDEUlUig=="
+   },
+   {
+    "t": "tips.gg",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH98sm1l1sW16aGEAsZWRWTg4PJ-LclpksQsFpMnHqZzw-Wxj7k9H37D_G3_lPNfeuepnAezLllyv0qIXk0LR2AzV4wTj9x4KUSK9rbv5K6j5SiRLomD1CMne0kEXkoQsw7r9arGzAY7yLLbFWLDbACVYGqJt7aLcTJFkP-5BNQOA8="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0VeiUcOlE7u01130Pdt-3yifjdX3GPpqkCXZakF9MDs3dv_ikPMElC47WnMRhcalDaMFwpsYl6CTysoqBni7OIs9V4a0UqP6sqW47WtBpVnGL8XBXayI8wf2bKbYzbX12o1qxZ5NTj7RcujE-DyIuTRRwbFf6FKwf4LpVm54ynRxw6JK0sWEEMg6qxD4b"
+   },
+   {
+    "t": "rotowire.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEyEX9KUg9GvTG7KPuIfN_wjeEO2ZfKdKbVoGzIUitl9NvabDmNZLiF3eAMKjZ7TRXMHlClNAHUY75KjpsKQFsRLN-G8R-rBsYwfVw3w6U1F0KQMvrNMIs7aghllrKTgGLQ8acokAsc9vFExCHYWMdp2KWi9_jfT5HQ_rWQ9YiJr5mMNzLm58Lsl0A2SAKc5KqGVn73_OnB9NI"
+   }
+  ],
+  "p3": [
+   0.3,
+   0.24,
+   0.46
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 01:42 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "費辛隆尼有正選後衛蒙迪利斯停賽及比利捷亞傷缺，面對攻力強勁且保持不敗的拉素，主勝賠率3.0並無溢價優勢。",
+   "m": "勝負",
+   "o": 3.0,
+   "ev": -0.1161,
+   "ps": 0.2946
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.71
+  },
+  "flags": [
+   {
+    "fact": "費辛隆尼後衛蒙迪利斯累積黃牌停賽，前鋒比利捷亞大腿受傷缺陣",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "Sky Sport",
+    "date": "2026-12-15",
+    "ok": true
+   },
+   {
+    "fact": "拉素後衛柏查沙及蘇達路傷缺，加度素考慮備戰下週意超盃輪換泰萊等中場球員",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "Sky Sport",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 01:42 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-18T17:30:00Z|Nurnberg|Osnabruck": {
+  "summary": "紐倫堡近4場不勝且防守不穩，前場亦有佐馬（Zoma）及基馬迪（Grimaldi）等傷兵；但客隊奧斯納貝克近況更差，近5場不勝且僅攻入1球，進攻端極度疲弱。歐洲主流莊家主勝水位普遍壓至1.65至1.75，主隊坐鎮主場依然佔優但贏波說服力不足。",
+  "risk": "兩隊近期勝率皆極低且進攻端各有問題，若奧斯納貝克再次排出極端鐵桶陣悶和，主隊恐難破局。",
+  "src": [
+   {
+    "t": "tipico.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbHatUHBprfdCAJuiLi2RGFvEFRR4a7ls4nDQjAwCZ05zCn5L-pvuKZPzY1ACFGCXwx_rVzqYBUinPRJZJApjQsPkGr3D9puVnP-N2vbuXSI5PR8MQWsAIrk4xjUcZppzz1N162qs4xkkMTVzDaPaf6EO4QrUvLGR3OvkcZIN80GgTnZK3hLwNkbfzhaObOo6nlJR1sjW_kngKICeU3feAsNDkiRu4gg=="
+   },
+   {
+    "t": "bild.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCe-fPSxzgdi35O0Od3_51dXGDiaN1cKW-Tc28b7OZYLTCLregrYK-BiCexSdilo7fVjLVrv2BG9UcUD3qSMDN2HfhAN9dADPMmrTmbuhaxnpVeA5PhdDkfmqKE3fcE8xvYFu9ZTfVwpJgRH1cM3jkyB5PYcapHzVPx7MN5XhWj-_cZVlZr8JI"
+   },
+   {
+    "t": "liga-zwei.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI4aB7tqPZ6m6escrg3hu7BeJkqPhtpqJRvYvEZ5RqjOvdxxNJyLVw8grmk_vgQu2r0jm68AATTEHPsfEPiz6kihZT3Kspn7HHhpkHAP25pdLBygtVwc2HpAEZpViIG_TC-uukqB740Z-G4puzQuRpDY8BjYJETi8O"
+   },
+   {
+    "t": "wettfreunde.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENe-Ol032rSO3e06r2ZrOE_KA3a2D9wagMbjdHzsZadZzi7EVjjVEvU7LCX8PIVg45OKKx9Hl7GRiaq4-S7KGMIudwz9UO7S0KQo9bPu1L-spfNueT3Ma6LUIpnSXizxa4LEpxD5xfPZ3w2tMHAj_Mj0wRBUyzpvs6mxcDUSR-CwA_lQcowaALRSOOsbQG5CA3ykapMS5mNHH_udI="
+   }
+  ],
+  "p3": [
+   0.52,
+   0.25,
+   0.23
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 01:42 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "奧斯納貝克近5場僅入1球且中場華拿（Wagner）缺陣，火力嚴重匱乏，難以在作客環境威脅紐倫堡爆冷取勝。",
+   "m": "勝負",
+   "o": 3.9,
+   "ev": -0.0769,
+   "ps": 0.2367
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  },
+  "flags": [
+   {
+    "fact": "奧斯納貝克近5場不勝兼且僅入1球，進攻端嚴重啞火，中場華拿（Wagner）因傷缺陣。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "Bild Sportwetten",
+    "date": "2026-12-16",
+    "ok": true
+   },
+   {
+    "fact": "紐倫堡近4場不勝，佐馬、基馬迪及芬恩碧卡缺陣，前線正考慮輪換小將盧巴赫及史高比爾。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Tipico",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 01:42 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-18T17:30:00Z|Cottbus|Holstein Kiel": {
+  "summary": "基爾近期狀態極佳迎來 4 連勝，上仗更以 4:0 大破漢諾威；反觀科特布斯近 5 戰吞 3 敗，且陣中有恩格爾哈特等 5 名傷兵，主帥賽前更公開批評球員欠缺團隊精神並考慮輪換核心。盤口客勝支持度高，客隊勝望甚濃但水位已充分反映差距。",
+  "risk": "基爾作客防線偶有疏漏，且科特布斯主場若變陣收縮防守可能令比賽節奏變慢陷入僵局。",
+  "src": [
+   {
+    "t": "tipico.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDgpaD_9PeJY-mCMGGa_KMUJE7JstX7eELdCuC1HsPmHFHiS3GyfThro0Pe2KTAxsnwcNaxPtLBCGUh3gBz_oH9g3zKUMqVQ8pAGJ3z-zZl52i4uFcavfKfhQKBMhlRYnF_V0eFzJH832-rNs_AA4WyLcFldphYuKe7ocWKpJsgLMJk3rIWnCAZ1aOi3qgVUKs-ffZKHzO70BCHApeTdfLmwfA38Kczg=="
+   },
+   {
+    "t": "lr-online.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENHAIx0TkoqnEXc6BfsXixBvwakOiA_l2qDjIRoXgbEvhk6664zUBX87qcpAcPQLAUEss7Sm8_dcucYQe9TIIdS7UL-yJB4UaAkOQyasAMjoTROBWIZ6VIrGUsh4aBx2oEIJqKMSw8BCWPsgkTzUhlbKCHOUup5klTwVXlHDNrbX7B7jfmjIJpqr3fcCnMPhGczTifaxaYcedj3ZeQ435noAARpsBXct5nP1u_LS4yldTpty31xCMkRF3qxRFs5-mxcA=="
+   },
+   {
+    "t": "holstein-kiel.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEklTO7-dKJN0vSTBmNNPbwyJlqjzsW9wFl_x7Px6pPhn_GYxY09PzbIansIIypHTRttiPKsyqfI5xdgdQbPxv7gGp8bFAX_pVGk8wcRQBwQ-YXAZ2X6XBra_c="
+   },
+   {
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtGhQcKJ6SBVpEknIadyLN-3rciFbk44DsU-YpsAxS9zzZ3K26_m2M1W34ud3gh17eppNzmpdLR_8XlshSVJMM-uoqy0jFnfTc9i_9clVHEuee0PoNvwwsgcnV8n1P0r7rWqP-vLRhuEvOIN_Yd8TcFqjGFMxRALh2u40NH_A0rQa--Wu3PIGCFTziE_p8CHMbyjx-C2V64QKITFS_"
+   }
+  ],
+  "p3": [
+   0.245,
+   0.245,
+   0.51
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 01:43 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "科特布斯傷兵較多且更衣室氣氛緊張，面對 4 連勝勢頭強勁的基爾難有反彈本錢。",
+   "m": "勝負",
+   "o": 3.5,
+   "ev": -0.0947,
+   "ps": 0.2587
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.64
+  },
+  "flags": [
+   {
+    "fact": "科特布斯確認傷缺 5 人（Engelhardt、Guttau、Erlein、Copado、Guwara），主帥公開指責球員並暗示可能輪換核心 Cigerci",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "Tipico",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 01:43 HKT",
+   "odds": []
+  }
  }
 }
