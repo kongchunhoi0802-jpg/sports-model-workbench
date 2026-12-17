@@ -40150,5 +40150,78 @@
    "asof": "2026-12-18 03:58 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-18T20:00:00Z|West Brom|Sheffield United": {
+  "summary": "西布朗剛被史篤城打破11場不敗走勢，陣中續有高利亞及佩雷拉等傷缺；錫菲聯近6場保持不敗但和局偏多。雙方實力接近且打法相對穩健，盤口與融合模型高度吻合，預期戰況偏向緊湊。",
+  "risk": "英冠賽程緊密，兩隊中後場傷兵可能導致下半場體力下降而出現防守失誤，影響小分走勢。",
+  "src": [
+   {
+    "t": "the72.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh7sI6VUuQupRvQKvhFPh_gB7IxlygpuOuZJp0KI2tE-4G0nbOlbXpLLpqOTScj7uXNBO-7No386ZKhT3zDABegx894PUdHK7M2pyBPhauqfW8O1SDpAdllEuRFQ3YEfV3yeyQ1QTb4PzT32fW30t9nNUZZMLfGaaK_rLc-pr-5w=="
+   },
+   {
+    "t": "expressandstar.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfqLd9svQb6eIvt3kOPhdtL90OcJXthMb8OODW94IUOssO5Mi-HfMht9Bfhb66cGp1cIV7urstmculXR7kR-oLk4eOE0e_x0D6miwv8qslIhdOg6vvXxfovb9zg_FotioFLx4rMQ9pwjzLTrNLJ2LgO4s_9wrIbpm38rDmzlJMf_vTj3g0vbWZfecUZxj9FY9NUVvwb8EK-sE0NHa62-RBiKd8F7Jgl0hFDIQIROjxVc79cCFqmPznBEVdq_3EAQefZUZD7sCmCIg="
+   },
+   {
+    "t": "footballwhispers.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuag1dxgUqlBPzFoXZyg0Ur9t3dUjT8VP_qsjr9_1M48o6Nfp-bR3546euE6RDJ3IsBTGCmUSyDB39JJOpBMNA1y86iba0WZu93In0qPBwYxmmCZgt8O5qk1w_cVE-ZfH9X2GOW-Nt6ufCaC8nrp1BuWtWFt43rTBdyiI97W8UQnq9Hn-c40W2kKK5fg=="
+   },
+   {
+    "t": "livescore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbhRe5ZO19b86JumJyPWSkccoQYctwms5k-EnbLj4a6udGacZxHI6WDwE_xPieZY1dvFEKTjP6Q3QyaGm30qQsDVAf1nUdqwHEXVrW9PXmdRWd1b1YJFt2uDZQDeG0WkefRy5w_ppSlW-e6RwtlET1yNR8_WpVdGNs2JfZBk5mzFowmV2y6KtH0euKXIzJfEgZsSu1stM7d9fvyc3qetamnxqaYgmRPLNj6JV3M9XSopCcj-IoyRvTCw=="
+   }
+  ],
+  "p3": [
+   0.478,
+   0.282,
+   0.24
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 04:14 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "錫菲聯近況雖然6場不敗，但近5場出現4場和局，贏波能力稍顯不足，客勝賠率3.9並無明顯價值空間。",
+   "m": "勝負",
+   "o": 3.9,
+   "ev": -0.0781,
+   "ps": 0.2364
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.46
+  },
+  "flags": [
+   {
+    "fact": "西布朗主力翼衛唐辛特及中場高利亞需長休至2月，艾錫派斯及佩雷拉亦確認缺陣。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Express and Star",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "錫菲聯守將杜靴迪及安尼缺陣，中場鍾達希出戰成疑。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "Express and Star",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 04:14 HKT",
+   "odds": []
+  }
  }
 }
