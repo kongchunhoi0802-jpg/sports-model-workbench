@@ -39944,5 +39944,138 @@
    "asof": "2026-12-18 03:13 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-18T19:30:00Z|Bayern Munich|Werder Bremen": {
+  "summary": "拜仁慕尼黑受傷病困擾，主力射手哈利·卡尼長期缺陣，穆斯亞拿與奧利斯亦告缺席，前場進攻把握力受挫。然而客隊雲達不萊梅近況更為低迷（近5場吞4敗），盤口雖深開主讓1.5球但拜仁殘陣穿盤阻力大。",
+  "risk": "拜仁缺少三大進攻核心（卡尼、穆斯亞拿、奧利斯），若久攻不下容易陷入悶局或僅能小勝。",
+  "src": [
+   {
+    "t": "goal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZbJ54p-TWGgbSbbEi_ejhM9u16zOpKSxIYCVbjaTHufDy-hTLGd9CDZeo7QzRU5loncJetnKVRE5JIRaJipn7QCF2peWNAl5IhOChmTW_2UzUu21h8O6c29md2-fAlo9uaacoCo6r7_40BY88mPf1EgrvZZI_o3seLuC9MpqtSJJMCVYxnK9k4p3usdy9ZExvcEckHZxsEUL0xHj9nzKUKjQuGclnLNUidEA="
+   },
+   {
+    "t": "werder.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp9mjMGNyNGzVI3lJiAi4UNLwvbEOBbjUnZzEyPWm9JFxIqwxIFnZtQO1SrEIOBqPgFKIasXOCUDMMnaG3SCGhat3du13fehFw4khnvG76A30E7CkQfpY2FY9fLKcHHWer5VMx0ZkjKSJU8sKrekIlEILT58muzyNP9SzXt8TTdSJIA6Vgz5ijzZJFaJcwTg=="
+   },
+   {
+    "t": "sofascore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYfWXeriOjT1aSIroP_3xTN_H8xFpHSr0a-nn0J3MJ4nQ_OiEgtgE0-ICgJ7nMKFMlOgqOd1pFg7AzIadpw1SUArW9VxNgciOr07Q-q7evbPu_aIEyagNPqoJtzf03u0kgq10L--ogAF2eUMZfKzfBBjvx_ipKKssBQlNk9X1k-BJoXAq6Ieucww=="
+   }
+  ],
+  "p3": [
+   0.685,
+   0.175,
+   0.14
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 03:43 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "不萊梅近5場輸足4場且防線漏洞百出，即使拜仁前場主力缺陣，客隊客場偷勝能力依然有限。",
+   "m": "勝負",
+   "o": 6.5,
+   "ev": -0.1909,
+   "ps": 0.1245
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.76
+  },
+  "flags": [
+   {
+    "fact": "拜仁慕尼黑進攻主力哈利·卡尼長期傷缺，穆斯亞拿及奧利斯亦確認缺陣。",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.3 至 -0.6 球",
+    "src": "Goal.com",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 03:43 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-18T19:30:00Z|Verona|Cremonese": {
+  "summary": "維羅納前鋒 Ekuban 傷缺但 Mosquera 趕及候命，近況 5 戰僅 1 勝；克雷莫納迎來 Bonazzoli 等復原，惟 26 日踢 8 場賽程極度密集，右閘 Barbieri 缺陣需輪換。盤口開出維羅納讓半球，與兩隊攻守模型高度貼合，無顯著錯價。",
+  "risk": "克雷莫納近 3 場聯賽全數打和，作客韌性強，提防主隊久攻不下言和。",
+  "src": [
+   {
+    "t": "calciohellas.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-cDUiabLug1-RbDW2mrMcz3nnDykIzJ4h4llqkpPUq-gTM0mankevJGQ0TQzJlqVjKAsII0vn21f_3qPkr6R-8CxZsckGRXCoqImT_La6wUyml359f1x8Jx8MunS0yq2SiXPEMWTusyfxFfDqwM_vCX--72j5s8JtTfmOeY-NxGHwr8FMOMW12Pn-y1dTun9waalcrIxXlMsUAhW8aQ=="
+   },
+   {
+    "t": "cremonasport.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNbqAUMgzocb3rDwcXqBvMRJfjCuyaOSWmIImGegaFK-Y3q6cLGFI7kX81gfd58JImOzva871AopdkfwK8pi_fr4ztnUX0fxGvtO-_TKCgGnsrgfNIEbcnl2OhokShtEULKfDgv22c4OaTAiK6xlBOOGCsS1vJuRpstgapwCcL7aX0H0IHmGm77BU_-YUCz1mczBGTxhQWPfRzKcpcKppxIJzduGCh9se0AA3h"
+   },
+   {
+    "t": "cuoregrigiorosso.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETPl2gykvafvewq3DsB2rDrGKesohTs5IDTBlDJYkINZz0bDU4KCHVY9PKL7BeU2nnKnCV9yteBXuNsqAlHZ9WEEBG6LUrcssh_fbOP1i8lSnAo1eHjNZv-1qbefi652ai_kIO1xl0rDzDuxmD30SqbWFmAb7_sp8B59OYfbRp-Y7c_g2V4XJ4anDM5vckwXMUHQM="
+   },
+   {
+    "t": "keplerquant.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFra_lDcxEF5bz2x8iWoNzzV63tQY1-wNHn0cPC8Xbapmrc1ysIOUcxCp3AcOnG7jUGEY7CyvuuzbHGZFN7ltMC6TXwpIrFqIb9qul7iM6RNwpXqDoMaw_n_1GL5LUQOGM647uD0KEdI3Z5HWn64bortpQTqD4BkoO7GhgNkP2apoLizPAa_8xOsfeuFlK90iua5w=="
+   }
+  ],
+  "p3": [
+   0.5,
+   0.275,
+   0.225
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 03:43 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "克雷莫納受制於密集賽程體能透支，加上右路防線受傷患困擾，客勝難度偏高。",
+   "m": "勝負",
+   "o": 3.95,
+   "ev": -0.1433,
+   "ps": 0.2169
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  },
+  "flags": [
+   {
+    "fact": "克雷莫納右閘 Barbieri 受傷缺陣，主帥 Pecchia 證實 26 日內踢第 8 場需被逼輪換後防陣容",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Cuore Grigiorosso",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "維羅納前鋒 Ekuban 確定傷缺，Sarr 與 Bradaric 預計難以趕及復出",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Calcio Hellas",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 03:43 HKT",
+   "odds": []
+  }
  }
 }
