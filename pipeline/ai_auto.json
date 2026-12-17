@@ -39552,5 +39552,114 @@
    }
   },
   "arena_asof": "2026-12-16 10:29 HKT"
+ },
+ "football|2026-12-18T17:00:00Z|Amedspor|Goztep": {
+  "summary": "Amedspor 雖有前鋒 Ballet 停賽，但迎來 Soyalp 及 Sabi'a 復出，加上 Orban 近期腳風順，火力有保證；Göztepe 則受 Miroshi、Bekiroglu 等多名主力出戰成疑困擾。市場盤口普遍偏向主隊小幅讓步，但大小球 2.5 球水位對大波較為保守，與兩隊近期入球偏多走勢出現少許分歧。",
+  "risk": "兩隊首發尚未正式公佈，Göztepe 成疑主力若最終全數登場可能拉近實力差距。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoPs8xDx7pCQ07NRTu6tHbFfUQ6wwjNkDSYRhfyEHaoeHZiXYJgw9GGnGnZQPqMPsLYa1tIpiDGOPE6rxMJEazDyaJVVrw5FX6H-PzmYBGbYF9T68iWyntzFB25zS2dbJGnc_d0YtLDd-EQnLN573KYqByiw8hVKMmZi1mU03bTV_ET9oD4mCqc3FAhH2ZOB7nJBBnnlou"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoPs8xDx7pCQ07NRTu6tHbFfUQ6wwjNkDSYRhfyEHaoeHZiXYJgw9GGnGnZQPqMPsLYa1tIpiDGOPE6rxMJEazDyaJVVrw5FX6H-PzmYBGbYF9T68iWyntzFB25zS2dbJGnc_d0YtLDd-EQnLN573KYqByiw8hVKMmZi1mU03bTV_ET9oD4mCqc3FAhH2ZOB7nJBBnnlou"
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4gDeUOen1mEznILAfV2nq1OeDuaXRPN5Talw18ZxGCnPM5NIl-oP5_ffiGkTmdluENCPiNsxWba27j3_HKO-Irjf3Pd-TnLdq0LfAO6jcZxQoxtXuRLkATOqAL66HTzE44ygXQEpEqhIxnUlkiZjuUOvHWxqJongd4AnV8cDjyX8D_UyTpZyUIp8f4GrMyw8QdDJXJY2mKIcpsvzzdJBMszFBGQHKC0L-RQ=="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFe97Dn0mh9nkfXBl95o73H4nCP6FOy1bRypT6vSWoAVmCJ1rJAEyxWB5j7__bdOAmiTtoal1JRwBMZQGFPCDXU8zYH4RXN2sRQ0PdBWf-t3JZre_iZF870JkxipGubzg9sUpYXwNoUlUwQREURrvkOT9AsA0-EzBp3JQk47bTzmfw7x-9QCqz5HDmTR0EVJCdzXkcjpz1Byr1_wwxbbJlsA=="
+   }
+  ],
+  "p3": [
+   0.44,
+   0.28,
+   0.28
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 01:11 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Göztepe 受多名主力出戰成疑困擾，且作客面對近期大勝狀態正佳的 Amedspor，客勝賠率約 2.85-3.05 並無明顯值博空間。"
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  },
+  "flags": [
+   {
+    "fact": "Amedspor 前鋒 Samuel Ballet 停賽，但 Furkan Soyalp 及 Diaa Sabi'a 解禁復出",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 +0.05 球",
+    "src": "WhoScored",
+    "date": "2026-12-16",
+    "ok": true
+   },
+   {
+    "fact": "Göztepe 包括 Miroshi、Bekiroglu、Bayrakdar 及 Anjorin 等多人出戰成疑",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "Forebet",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 01:11 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-18T17:00:00Z|Kasimpasa|Fenerbahce": {
+  "summary": "系統資料未提供近期具體傷停或輪換事實。客勝被市場及模型明顯睇好，融合模型客勝略高於莊家隱含，大球亦略高於市場；讓球主+1.5模型與市場接近。整體分歧不大，不宜因單場波動調整策略。",
+  "risk": "資料不足，無法掌握近期傷停或輪換；若客隊作出大幅輪換，客勝與大球可能受影響。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 01:16 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "主勝賠率6.0屬冷門，但融合模型主勝13.5%略低於莊家隱含15.7%，且無具體事實顯示被低估。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.1922,
+   "ps": 0.1346
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.642
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null
  }
 }
