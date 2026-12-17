@@ -1,1 +1,11 @@
-{}
+{
+ "nba|2026-12-18T00:00:00Z|Indiana Pacers|Portland Trail Blazers": {
+  "m": "勝負",
+  "s": "客勝",
+  "line": null,
+  "o": 1.893,
+  "ev": 0.0005,
+  "ps": 0.5285,
+  "t": "2026-12-17T05:17Z"
+ }
+}
