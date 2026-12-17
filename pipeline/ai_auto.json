@@ -40077,5 +40077,78 @@
    "asof": "2026-12-18 03:43 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-18T19:45:00Z|Lecce|Inter": {
+  "summary": "國米雖在中場缺少卡漢路古及施連斯基，且下週初分心意超盃，但實力仍遠超近5場僅入3球的萊切。國米近期防線欠穩近兩場失7球，不過歷史交鋒完全壓制萊切，客勝賠率極熱但優勢合理。",
+  "risk": "國米下週初出戰意超盃或留力及進行輪換，加上近期防線不穩，存在小勝或被逼和風險。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcnqkE72hMUGHFnrD6E_n3QwePtUZnMTE23tEo6r8JeXE6hvSia10u2h17gpeXaRvsNM2SHTsOWVZZEoummODUM_A2_x2OEFusmEjDfMo3Z_lbMDOCHbXuJDvZdlFwYKRz8G1_BwkdD4nYzuh5jbMDZSERSooybfTBOzoCE2K_eUUFmufmF-3c8Jg="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJXu2LFI58-D8geRUXas2MBzGkVZQrpvOyj6lEw051m6l598292iX1vTY2nDF9OfbwhLlzUMVjeHgalulN-Llrmp70LIDa7qKLhIVxPrhMTd5zEmBu3GUpvFLOhEIuu2xXi9mu_igL2F8CGfascs2p7Pq2fnm2P3XEHvfyzE7vFxk7XPSw0Q3K1HY="
+   },
+   {
+    "t": "footballwhispers.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8tEG8Uql2C7MeIySidC4Z2dTEKeMthK5YnqRIeT9MBUA755dOeLPmW6Aq8c_DsH4ToV1Pa3CayvdP07Ta079O6IuH4Li8VBDMzn-8yMBd5_9rDpyNtoPyNDO9IXf2y4mSqw-Ur46oIguPbrGp4kcf5ntWJbwo4x1NZdA8DWOxn5Sw8A=="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWcl4zPlC4pT_GNQyeCu3ZcsO-arVTRkc9vO0E0gRcQRFEJdMxn3pJ-9Bhd6CixXQ1h6z0U07nHbMEiHuS9c6C-3kKH2OA2FBmqYreIpU1nxwB2fhSnAoKSojdHKcfwaE8UG7txJML4umeY4Z_b6mHWCMFkqDHuZEzrL0kUWS17C_cX2N4140cn2F_"
+   }
+  ],
+  "p3": [
+   0.11,
+   0.16,
+   0.73
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 03:58 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "萊切近期進攻火力疲弱（近5場僅入3球），且歷史對賽近5次全敗兼一球未入，難以利用國米的輪換爆冷取得勝局。",
+   "m": "勝負",
+   "o": 8.0,
+   "ev": -0.1869,
+   "ps": 0.1016
+  },
+  "ou": {
+   "line": 3.5,
+   "over": 0.47
+  },
+  "flags": [
+   {
+    "fact": "國米中場 Calhanoglu 及 Zielinski 傷缺，且下週初需出戰意超盃，Thuram 剛傷癒預計先列後備，陣容有輪換調整",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "WhoScored.com",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "國米近兩場聯賽防線嚴重失準，狂失 7 球先後賽和費辛隆尼及拖連奴",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "SamSports",
+    "date": "2026-12-16",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 03:58 HKT",
+   "odds": []
+  }
  }
 }
