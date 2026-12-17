@@ -498,6 +498,12 @@ function renderRec(){
       const av=m.avail;if(av&&(av.home.d.length||av.away.d.length)){const w=x=>x.w>=1?'缺陣':x.w>=.75?'成疑':x.w>=.4?'存疑':'每日觀察';const side=t=>av[t].d.length?`${esc(zh(t==='home'?m.home:m.away))}：`+av[t].d.map(x=>`${esc(x.n)}（${w(x)}，價值 ${x.v}）`).join('、'):'';
         info+=`<div class="pinfo avl">缺陣調整：模型讓分因傷病變動 <b class="mono ${av.adj>0?'pos':av.adj<0?'neg':''}">${av.adj>0?'+':''}${av.adj.toFixed(1)}</b> 分（以主隊計）。${[side('home'),side('away')].filter(Boolean).join('；')}</div>`;}
       const a=ij('home')+ij('away');if(a)info+=`<details class="inj"><summary>ESPN 傷兵名單</summary>${a}</details>`;
+      {const ex=m.pred.ex,mc=m.pred.mc,H=esc(zh(m.home)),A=esc(zh(m.away)),pc=x=>(x*100).toFixed(0)+'%';let b='';
+        if(mc)b+=`<div><b>模擬 ${mc.n.toLocaleString()} 次</b>：${H} 贏 ${pc(mc.win)}；平均比分 ${mc.hp} : ${mc.ap}。分差 80% 落喺 ${mc.m[0]>0?'+':''}${mc.m[0]} 至 ${mc.m[2]>0?'+':''}${mc.m[2]}（以 ${H} 計），總分 80% 落喺 ${mc.t[0]} 至 ${mc.t[2]}。${mc.cov!=null?`主隊贏盤 ${pc(mc.cov)}。`:''}${mc.ov!=null?`大分 ${pc(mc.ov)}。`:''}</div>`;
+        if(ex){const ld=ex.load,one=(n,x)=>`${n}：${x.b2b?'<b class="amber">背靠背</b>、':''}${x.rest!=null?`休息 ${x.rest>=7?'7 日或以上':x.rest-1+' 日'}`:''}、7 日內 ${x.g7} 場${x.smin?`、正選近 7 日平均 ${x.smin} 分鐘`:''}`;
+          b+=`<div><b>體能</b>：${one(H,ld.home)}；${one(A,ld.away)}</div>`;
+          b+=`<div><b>最近交手</b>：${ex.h2h.length?ex.h2h.map(x=>`${x.d.slice(5)} ${esc(zh(x.home))} ${x.hp}:${x.ap} ${esc(zh(x.away))}`).join('；'):'近兩季未有'}</div>`;}
+        if(b)info+=`<details class="inj"><summary>交手、體能、模擬</summary>${b}<div class="mut small">交手同體能只供參考：回測加入模型冇變準，所以冇計入勝率。</div></details>`;}
     }else{info=`<div class="pinfo">模型預期入球：${esc(zh(m.home))} ${m.xg[0]}　${esc(zh(m.away))} ${m.xg[1]}。${m.src?'賠率來源 '+esc(m.src)+'。':'<span class="mut">暫無賠率。</span>'}</div>`;}
     const det=booksBlock(m)+`<details class="mdl"><summary>各模型勝率</summary>${modelTable(m)}</details>`;
     h+=`<article class="rc"><header><span class="rt-time">${hkTime(d)}</span><span class="lgchip">${sp==='nba'?'NBA':m.lg}</span>${sp==='football'?qChip(m):''}<b>${esc(zh(m.home))} <em>vs</em> ${esc(zh(m.away))}</b></header>${sp==='football'?qLine(m):''}${info}${aiBlock(m)}<div class="mgs">${groups}</div>${det}</article>`;

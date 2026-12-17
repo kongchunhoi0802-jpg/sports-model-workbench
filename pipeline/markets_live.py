@@ -1,3 +1,4 @@
+import zlib
 import time
 import os
 # ---------- live odds + recommendations ----------
@@ -293,7 +294,17 @@ for f in nfx:
         mB=float(ltF.predict(np.array([[L,mT]]))[0]);mo['Blend']=float(cover(np.array([mB]),sdBTf,L)[0][0])
         mu_=devig(o['oo'],o['uo'])[0] if o['oo'] and o['uo'] else None
         mkts.append(entry('大小','大',L,o['oo'],mu_,mo,pp0));mkts.append(entry('大小','小',L,o['uo'],None if mu_ is None else 1-mu_,{k:1-v-pp0 for k,v in mo.items()},pp0))
-    recN.append(dict(sport='nba',utc=f['utc'],date=f['date'],home=f['home'],away=f['away'],pred=dict(margin=round(mM,1),total=round(mT,1)),src=(o or {}).get('prov') if o else None,inj=dict(home=inj.get(f['home'],[]),away=inj.get(f['away'],[])),avail=dict(adj=round(adj,1),home=dict(v=round(mh_,1),d=dh[:5]),away=dict(v=round(ma_,1),d=da[:5])),mkts=mkts))
+    try:
+        exi=EXS.info(f['home'],f['away'],pd.Timestamp(f['date']),NBS)
+    except Exception: exi=None
+    # 蒙地卡羅：模擬 10,000 場（分差、總分用模型平均值同歷史誤差；打和當加時各半）
+    rng=np.random.default_rng(zlib.crc32((f['home']+f['away']+f['date']).encode()))
+    sM=np.round(rng.normal(mM,sd_fm,10000));sT=np.round(rng.normal(mT,sd_ft,10000))
+    q=lambda v,p:float(np.percentile(v,p))
+    mc=dict(n=10000,win=round(float(np.mean(sM>0)+.5*np.mean(sM==0)),4),m=[round(q(sM,10)),round(q(sM,50)),round(q(sM,90))],t=[round(q(sT,10)),round(q(sT,50)),round(q(sT,90))],
+            hp=round(float(np.mean((sT+sM)/2)),1),ap=round(float(np.mean((sT-sM)/2)),1),
+            cov=(round(float(np.mean(sM+o['hl']>0)),4) if o and o.get('hl') is not None else None),ov=(round(float(np.mean(sT>float(o['tl']))),4) if o and o.get('tl') else None))
+    recN.append(dict(sport='nba',utc=f['utc'],date=f['date'],home=f['home'],away=f['away'],pred=dict(margin=round(mM,1),total=round(mT,1)),ex=exi,mc=mc,src=(o or {}).get('prov') if o else None,inj=dict(home=inj.get(f['home'],[]),away=inj.get(f['away'],[])),avail=dict(adj=round(adj,1),home=dict(v=round(mh_,1),d=dh[:5]),away=dict(v=round(ma_,1),d=da[:5])),mkts=mkts))
     attach_books(recN[-1],[espn_row(o,(o or {}).get('prov'),True)]+OAPI.get(('nba',f['home'],f['away'],f['date']),[]),True)
 nba['fixtures']=nfx
 OUT['markets']=dict(backtest=BT,football=recF,nba=recN,injuries_date=str(TODAY.date()),odds_api=dict(on=bool(OAPI_T),t=OAPI_T,remaining=OAPI_REM))

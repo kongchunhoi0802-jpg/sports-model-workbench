@@ -270,6 +270,8 @@ G=np.hstack([G,AVX])  # 加入缺陣球員價值（主減客）及前三主力�
 import nba_eff
 EFS,EFX,EFhit=nba_eff.build(NP,etd,NMAP);print('NBA 效率節奏配對',int(EFhit.sum()),'/',len(NP))
 G=np.hstack([G,EFX])  # 加入進攻／防守效率同節奏（預期分差、預期總分、預期回合數、雙方淨效率）
+import nba_extra
+EXS,_EXX=nba_extra.build(NP,etd,NMAP)  # 交手、背靠背、正選上陣負荷：12/17 回測（2024–2027 季）加入模型後分差、總分平均誤差都冇改善，所以只顯示唔入模型
 OD={}
 for l in open('nba_odds.jsonl'):
     j=json.loads(l)
