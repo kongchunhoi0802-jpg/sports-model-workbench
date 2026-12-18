@@ -43385,5 +43385,83 @@
    "asof": "2026-12-19 04:26 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-19T20:30:00Z|Arouca|Casa Pia": {
+  "summary": "阿洛卡積 22 分高居聯賽第 5，但前鋒 Miguel Puche 膝傷缺陣微損鋒線；卡薩比亞近 5 輪不勝深陷降班區，客場攻力薄弱，惟主力後衛 David Sousa 停賽期滿復出有助穩固防線。各項盤口與融合模型差距微細，無明顯超值空間。",
+  "risk": "卡薩比亞防線主力復出若採取極端死守戰術，阿洛卡在鋒線有傷兵下可能出現悶局互交白卷。",
+  "src": [
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElxjEBEv1Do25iLNwyKCrFhnQUyiXzFJh4JV9dQs5GQkYM8NnXBugCA7KCvnenNqcFG0JQEYMaFq1nrlo68fx4Q-L1esrioV5bz2jtY_lsEWOittQLeSsLagokAz7njrD6d5Rn8T4ew-hpep4rcPFfEJv8SQatHLPFhgEqtbUZ75Ydnfxs6SiOFG3uiwPoUWKeYCrl_tAR3RJeHMLp_veb6Qc802gjgWvSrziX6U_TJPKoXRmNb6JmsCCW6g=="
+   },
+   {
+    "t": "footballpredictions.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSimjR4Rn2VIl7qdo48-wixFXEIQ4tOKbNKPXu2AKY22Q6vU5OM41nrOctJep7jHRWM8YcUCcHuN_8EVokV2FfHr165xwjWrgnBgmpimfpcIAeiM6T1YVdilVyUg7HXCl0CH8GVIinrz6yOHLw7ZPveH2fERlhNr1ixmcm3CA8x1B1awPeQ2ZVA5lFGc2sHCpozmf6VW2kwMPHkg6vnWnOHhJ5K2gaQH9kdB4ZczoMMhDAkkyF1w=="
+   },
+   {
+    "t": "thefootballfaithful.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGc1117Zv9Ng64xuOe-MgnRxjS_4jDsZ3ZaHKy6BouKNVYc7tNhjYl8708pXjxC6aIJCirC7slOSAS84SXGKUEzEr-UkAV6b5OFPqoQGxF3HTXxbFtqauuNesJJuWVDH8boD_jA9hf6yDafz2P34PsX5Qd9Di3-3w36pInV_SdbCrNxw=="
+   }
+  ],
+  "p3": [
+   0.49,
+   0.29,
+   0.22
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 04:42 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "卡薩比亞近 5 場聯賽未嘗一勝且位列降班區，作客攻力疲弱，面對前列的阿洛卡難以爆冷全取三分。",
+   "m": "勝負",
+   "o": 4.2,
+   "ev": -0.0778,
+   "ps": 0.2196
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.45
+  },
+  "flags": [
+   {
+    "fact": "阿洛卡前鋒 Miguel Puche 因膝蓋韌帶撕裂缺陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Forebet",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "卡薩比亞後衛 David Sousa 停賽期滿復出",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Soccer Betting Predictions",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "卡薩比亞門將 André Gomes 因肌肉傷勢缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "Forebet",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 04:42 HKT",
+   "odds": []
+  }
  }
 }
