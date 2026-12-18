@@ -43042,5 +43042,123 @@
    }
   },
   "arena_asof": "2026-12-18 08:10 HKT"
+ },
+ "football|2026-12-19T15:00:00Z|Leeds|Fulham": {
+  "summary": "列斯聯近況理想（近5場3勝1和1負），陣容相對整齊，主場出擊爭取前四；富咸近5場不勝兼作客乏力，且有多名傷兵（包括Sessegnon、Bobb等，Smith Rowe成疑）。莊家與模型皆看好列斯聯讓半球主勝，賠率1.80具一定支持力度。",
+  "risk": "富咸新帥執教或會採取極端防守反擊戰術，若列斯聯攻力受阻可能陷入悶局或和局。",
+  "src": [
+   {
+    "t": "ground.news",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMEmc5Dz0tkon9YEcQ_n6aUXH_VKennBKUbSPnnBvK35J26sVNqtFp2hL13VO88LUxwIZ_PkuSEJsyXhMizg04Au6G5STVC2UNcBM-akfOQUwAMzOlAf7nFFZLckrfgSjyfeR67-LLOffdufiSpeMRs1tnCydgM0d2Uuw3ghphhrm2T4Nx-dAUH6Y_4ve6mP_KOBGWiSU1BRfG"
+   },
+   {
+    "t": "thehardtackle.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUxnsPwLBtxmapAJReyTLT3xxpxoWtFMaFsNQlCfkWmKPG6TVPYyAmxCWqtoQfHiw-96Mh8afn9hLPD3I7h-Jnswbu9s1EEdwT7yGKdLp3xth4OgAVAdeEKDqbZeOtTjGbknogX-rz4E4Ti17JwPg-E0GCZ9DzzhIfJ82RAhvMk_Shp1hDzbbgqb965RWZ6oMX36dQdW3kC314Chy1tLtMCEtzTRAr94C7S4z4uKiidOSJaYgMfp8vV9zF6A=="
+   },
+   {
+    "t": "leedsunited.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKZON9gUNN6x9Dmahyo5dK6TTo7ygDJiFhHst6ZCk5W3J8XtaukPkW7OOjFxyIB4eV311-_3cxKkzJg5NPa2ijlRG2zM40yfJSe3Bjqvhw8YghnTsqrR9e0QVPPIDn19p-CrZd9xovPoFTAgUw1MLKeOezPfVnoZlxRxWRHRWCqCKAmE-LYN6zYTLCDA0BomiPMjj9"
+   },
+   {
+    "t": "sofascore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvw1sX18Z463IoTQSe6xaFFLJFsE4ZOhnEh9iZZZpilV8N53l7JPfPkx2yYIbIAVuCG9jCpvVQ-r87g-3tTAh7ARHyv86OX8pKsfNJfTLgeVu7yLni_QGSdi39BeVlg443FvNebo9MvdiryvzdZqlHLcYTBmU="
+   }
+  ],
+  "p3": [
+   0.52,
+   0.27,
+   0.21
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 03:10 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "富咸近期5場不勝狀態低迷，且前場傷兵較多，客場受制於戰意旺盛的列斯聯，爆冷機率偏低。"
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.49
+  },
+  "flags": [
+   {
+    "fact": "富咸多名主力缺陣（Sessegnon、Oscar Bobb、Benjamin Lecomte、Josh King傷缺，Smith Rowe及Larsson成疑），且近5場不勝",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "TheHardTackle.com",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 03:10 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 2.0
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "列斯聯攻擊球員 Brenden Aaronson、Noah Okafor 缺陣",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "TheHardTackle.com",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "富咸 Ryan Sessegnon、Oscar Bobb、Benjamin Lecomte、Josh King 缺陣，Emile Smith Rowe 及 Hugo Larsson 出戰成疑",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "TheHardTackle.com",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "富咸由新帥 Álvaro Arbeloa 領軍",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Leeds United",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "列斯聯迎來 2026 年最後一場主場，若取勝有機會升上聯賽第4位",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "Leeds United",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.53,
+     0.26,
+     0.21
+    ]
+   }
+  }
  }
 }
