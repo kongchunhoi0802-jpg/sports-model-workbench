@@ -39622,79 +39622,6 @@
    "odds": []
   }
  },
- "football|2026-12-18T19:00:00Z|Telstar|Willem II": {
-  "summary": "泰斯達近5場聯賽未嘗一勝防線脆弱，目前排在聯賽第16位；威廉二世換新帥史特普後防守改善，近兩輪連續零封取得4分，但其後防核心賀馬及正選門將位置受傷病困擾。盤口開出主讓半球低水，雙方皆處護級泥沼，市場預期與模型數值高度重疊，並無顯著邊界優勢。",
-  "risk": "護級直接對碰戰局往往趨於謹慎，威廉二世近期戰術著重先求穩守，可能壓低實際入球數。",
-  "src": [
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFy9EkoY2_oFaM0uZLjmO53zLMjEtnMSK7nOiMFZRKmSAVud-FmLibKDH4fkmXKX1XpsSGYB84yoUi8hep3DvVwYpbo84873iz8LPabIJ1xVNCRcXMotyM9v6tCoj0ac8aU0QJvcSLeptZLPQd-Hpb6KLIa1_FvyshJU50vUB1onGR7rkcm5wIRoEAMgM6bV9CoBYrSsjEC_RYVK7go6hq2ENSB1EkfIi0S"
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn1G8y6xaGh03yikhdHWooQSpf7W0_jhoiDzwb563oNi1qMWYKT3wQhbic2DAR5xNbaHCwcRvTDdhq8dbOFQVU7AgflJeq1fyxmfbijsWapUrngXJqcogPoCOBO-70Qew3edV9vRMuYnCsfakA9s5rFXtwvg1wzLQdKoJi84FlIRmdyNCA2MHMOz5619WEBMQgr_U42C2WXnEe6bneVFLFT92fO4akls8="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn1G8y6xaGh03yikhdHWooQSpf7W0_jhoiDzwb563oNi1qMWYKT3wQhbic2DAR5xNbaHCwcRvTDdhq8dbOFQVU7AgflJeq1fyxmfbijsWapUrngXJqcogPoCOBO-70Qew3edV9vRMuYnCsfakA9s5rFXtwvg1wzLQdKoJi84FlIRmdyNCA2MHMOz5619WEBMQgr_U42C2WXnEe6bneVFLFT92fO4akls8="
-   },
-   {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy0V7_bzyw3StP1rY_bTz4Z3JUcJgxT4h1nhTz2fNY7Hg7Lc-kpwhoesQJKYbhp8ej-jreH4ZksHk2feVKtBeH92uDdfXjW13MCTlAvbzz_ajJbgYYxooWgej3JBHkLmXMeDenz2zfrApu8u5Up8yJCspYell534fBdls-dUicSMzTlA=="
-   }
-  ],
-  "p3": [
-   0.52,
-   0.26,
-   0.22
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-18 03:13 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "威廉二世換帥後近況有所起色且防守改善，但後衛賀馬及門將迪朗希傷缺、主力門將迪迪朗成疑，客場全取三分把握不足。",
-   "m": "勝負",
-   "o": 4.1,
-   "ev": -0.1233,
-   "ps": 0.2138
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.57
-  },
-  "flags": [
-   {
-    "fact": "威廉二世由新帥史特普（Jurgen Streppel）接手後防守表現提升，近期連續兩場零封對手",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.2 至 -0.4 失球",
-    "src": "Sports Mole",
-    "date": "2026-12-16",
-    "ok": true
-   },
-   {
-    "fact": "威廉二世後衛賀馬、中場拿卡及門將迪朗希確定傷缺，正選門將迪迪朗上陣成疑",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 +0.2 至 +0.4 失球",
-    "src": "Sports Mole",
-    "date": "2026-12-16",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-18 03:13 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-18T17:00:00Z|Kasimpasa|Fenerbahce": {
   "summary": "費倫巴治近5場錄得3勝2和保持不敗，今仗更有主帥安利倒戈季初曾執教的卡森柏沙；卡森柏沙則有主力中場卡林迪米巴爾停賽及多名傷兵。費倫巴治雖有盧卡古及阿辛斯奧傷缺，但前場仍有格連活特及梅歷基掛帥，整體人腳實力明顯佔優，客勝盤口支持力度充足以反映兩隊戰力差距。",
   "risk": "兩隊同積27分排名相近，費倫巴治缺少盧卡古等鋒線主力，客場作客若過早失球可能陷入苦戰。",
@@ -41820,5 +41747,195 @@
   },
   "arena_asof": "2026-12-18 08:22 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-18（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意甲　主隊 Lecce 對 客隊 Inter，開賽 UTC 2026-12-18T19:45:00Z\n本地模型預期入球：主 0.98　客 2.71\n- 勝負 主勝 ：賠率 8.0，莊家隱含 11.6%，融合模型 10.2%\n- 勝負 和 ：賠率 5.75，莊家隱含 16.1%，融合模型 14.1%\n- 勝負 客勝 ：賠率 1.278，莊家隱含 72.4%，融合模型 75.7%\n- 大小 大 3.5：賠率 2.0，莊家隱含 46.9%，融合模型 48.0%\n- 大小 小 3.5：賠率 1.769，莊家隱含 53.1%，融合模型 52.0%\n- 讓球 主 1.5：賠率 1.952，莊家隱含 47.5%，融合模型 46.5%\n- 讓球 客 -1.5：賠率 1.769，莊家隱含 52.5%，融合模型 53.5%\n本系統過往實盤（模型推介）：大小 實盤 86 注、回報 +5.6%；勝負 實盤 50 注、回報 -12.3%；讓球 實盤 32 注、回報 -18.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。\n莊家 DraftKings：ml [8.0, 5.75, 1.2777777777777777]；sp [1.5, 1.9523809523809523, 1.7692307692307692]；tot [3.5, 2.0, 1.7692307692307692]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":3.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more\nESPN 新聞標題：Roma coach Gasperini gets 2-match ban after red card in Lazio loss\nESPN 新聞標題：Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**\n* [2026-12-16｜WhoScored] 萊切：貝利沙（Berisha）、甘度文（Gandelman）缺陣，伊歷（Ilic）與皮爾奧堤（Pierotti）上陣成疑；後衛加斯柏（Gaspar）停賽期滿復出。國米：奧古斯圖（Carlos Augusto）、卡漢路古（Çalhanoğlu）、施連斯基（Zieliński）傷缺，巴斯東尼（Bastoni）出戰成疑。\n\n**預計首發**\n* [2026-12-16｜WhoScored] \n  * **萊切（4-3-3）：** 法爾干尼；達尼路維加、施拔特、加布里、加路；馬歷、恩甘、哥利巴利；蒙泰路、古比爾斯、恩迪利。\n  * **國米（3-5-2）：** 荷西馬天尼斯；柏華特、史東斯、阿簡治；迪馬高、蘇斯、史坦高域、巴利亞、迪奧夫；拉奧達路、皮奧艾斯普薛圖。\n\n**換教練或輪換**\n* [2026-12-18｜WhoScored] 萊切主帥為迪法蘭斯高，國米由捷禾（Chivu）執教。國米因備戰 12 月 22 日的意超盃決賽，預計本場會輪換部分主力（如杜林先列後備）。\n\n**最近 5 場成績同狀態**\n* [2026-12-17｜Soccerway] 萊切近 5 場聯賽 1 勝 1 和 3 負（排第 15 位）；國米近 5 場 2 勝 3 和（排第 2 位）。\n\n**其他重要新聞**\n* [2026-12-17｜Quotidiano Sportivo] 國米隊長拉奧達路意甲累積入 139 球，超越名宿洛倫齊（Lorenzi），升上隊史聯賽射手榜第二位。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」18 次，中 6 次（33%），每注平均回報 -7%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 23 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 26 場嘅勝負機會率比市場差（平均 log loss 差 +0.004，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
+ },
+ "football|2026-12-18T19:00:00Z|Telstar|Willem II": {
+  "summary": "榜尾護級大戰，Telstar 主場迎戰今季客場 8 戰不勝的 Willem II。兩隊進攻火力均存疑，Telstar 首席射手 Owusu 未入預計首發，客隊亦有正選門將 Delanghe 缺陣。盤口主讓半球低水稍偏熱，但模型與市場各項概率分歧極小，無明顯值博空間。",
+  "risk": "Telstar 首席射手 Owusu 缺席預計首發，主隊把握力若下滑易陷悶局。",
+  "src": [
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3K3WKICidQO3CGLZNrACyrtI96DySKUmYC3TcC0I8DaVaGdyaAabwh6T_HoyCHu8aln1T87fvnPJF7m9_jmaBtKyjIhKbiRgKOvCStwgkGChwbbxQn_a8sPjGE5HknRnfRLL8nFYZ-rtqzjApsW3ACoJT2nvhysMln29zpn4zH-9Znw=="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUpHs1jkorpdorctbVSxTQSar0dtiP4xdyjdWgFEeZ6FZgAanSwIKYUlGXo5KUjg1QwXeagcF3_jxFIgKiV_TrBp-ENwQ5_TBeGRmCyGAqx0UjspCZN6nUu1PLEDou388epjUk3_y96f6m9MSa-ER8Mz_YZ3DtU7_dfgRe3Aw1_BmPMsS0SpY1-KQte97VW14PRad5b5OluoAcjOsy-9r4PPjaNQ=="
+   },
+   {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqjnkssllucCVrGLITCmxdT6z8DSGcrvXufz9Cbiu0eMkNHfVij1h3LlzkcL-1JwOjD_b3zpiahVs6w_aeB7YuWsVEioUatfn_PpIC3ElrBDJtYxGG4kjT2GT4"
+   }
+  ],
+  "p3": [
+   0.55,
+   0.25,
+   0.2
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 15:14 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Willem II 聯賽客場 8 戰不勝排榜尾，加上主力門將傷缺，爆冷取勝說服力嚴重不足。",
+   "m": "勝負",
+   "o": 4.4,
+   "ev": -0.1321,
+   "ps": 0.1973
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.56
+  },
+  "flags": [
+   {
+    "fact": "Telstar 首席射手 Tyrone Owusu 未列入預計首發名單",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Sportsgambler",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "Willem II 正選門將 Maxime Delanghe 因傷缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Flashscore.com",
+    "date": "不明",
+    "ok": false
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 15:14 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-18 03:13 HKT",
+   "lean": [],
+   "p3": [
+    0.52,
+    0.26,
+    0.22
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.57
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 03:13 HKT",
+   "lean": [],
+   "p3": [
+    0.52,
+    0.26,
+    0.22
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.57
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.54,
+     0.25,
+     0.21
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客隊近 5 場只輸 1 場，但聯賽客場已 8 戰不勝；目前資料不足以支持其客勝機率高於 4.4 賠率所需的 22.7%。",
+     "m": "勝負",
+     "o": 4.4,
+     "ev": -0.1321,
+     "ps": 0.1973
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    },
+    "summary": "獨立估計主勝 54%、和局 25%、客勝 21%，與市場去水後約 55%、24%、21% 大致接近；主隊近況差，但客隊聯賽客場 8 戰不勝，抵銷部分主場優勢。預計首發列出多名傷疑球員以外的人選，但首發未確認，亦無可核實的主力名單作比較。大 2.5 估計 58%，低於 1.667 賠率所需的 60%，不列入 lean。現有資料不足以支持有優勢的投注選項。",
+    "flags": [
+     {
+      "fact": "Flashscore 報道兩隊 2026 年最後一場荷甲聯賽；Telstar 總監 Leon Annokkée 賽前呼籲球隊以務實態度面對護級戰。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球 0 至 -0.2 球",
+      "src": "Flashscore.com",
+      "date": "2026-12-15",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": null,
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.95
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "估計客勝率約 22%，略低於 4.4 倍賠率的保本率約 22.7%；客隊受讓則包括和局，估計機會率較高。",
+     "m": "勝負",
+     "o": 4.4,
+     "ev": -0.1321,
+     "ps": 0.1973
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "summary": "我估主勝 49%、和局 29%、客勝 22%；主勝低於市場約 5 個百分點，主要因 Telstar 近況資料雖然偏差，但無日期可核實，而 Willem II 近況同樣缺少日期，不能據此大幅拉高主勝。Sportsgambler 於 12 月 18 日列出預計首發，並非已確認首發；傷停資料無日期，無法確認名單或判斷主力缺陣。和局及客隊受讓有輕微價值，大小球則未達賠率保本門檻。",
+    "flags": [
+     {
+      "fact": "Telstar 總監 Leon Annokkée 賽前呼籲球隊以務實態度面對護級戰；這可能令比賽節奏較保守。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球 -0.0 至 -0.2 球",
+      "src": "Flashscore.com",
+      "date": "2026-12-15",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": true,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-18 15:14 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-18（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：荷甲　主隊 Telstar 對 客隊 Willem II，開賽 UTC 2026-12-18T19:00:00Z\n本地模型預期入球：主 1.97　客 1.02\n- 勝負 主勝 ：賠率 1.741，莊家隱含 54.5%，融合模型 55.2%\n- 勝負 和 ：賠率 3.95，莊家隱含 24.0%，融合模型 25.1%\n- 勝負 客勝 ：賠率 4.4，莊家隱含 21.5%，融合模型 19.7%\n- 大小 大 2.5：賠率 1.667，莊家隱含 55.8%，融合模型 56.5%\n- 大小 小 2.5：賠率 2.1，莊家隱含 44.2%，融合模型 43.5%\n- 讓球 主 -0.5：賠率 1.69，莊家隱含 54.8%，融合模型 53.8%\n- 讓球 客 0.5：賠率 2.05，莊家隱含 45.2%，融合模型 46.2%\n本系統過往實盤（模型推介）：大小 實盤 86 注、回報 +5.6%；勝負 實盤 50 注、回報 -12.3%；讓球 實盤 32 注、回報 -18.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。\n莊家 DraftKings：ml [1.7407407407407407, 3.95, 4.4]；sp [-0.5, 1.6896551724137931, 2.05]；tot [2.5, 1.6666666666666665, 2.1]\n莊家 Betsson：ml [1.76, 3.81, 4.19]；tot [2.5, 1.64, 2.14]\n莊家 1xBet：ml [1.79, 4.03, 4.28]；tot [2.5, 1.65, 2.3]\n莊家 Marathon Bet：ml [1.73, 3.9, 4.15]；tot [3.5, 2.5, 1.49]\n莊家 Betclic (FR)：ml [1.67, 3.7, 3.98]\n莊家 888sport：ml [1.75, 3.7, 4.0]\n莊家 Unibet (FR)：ml [1.63, 3.7, 4.0]\n莊家 LeoVegas (SE)：ml [1.66, 3.65, 4.1]；tot [2.5, 1.55, 2.25]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：PSV make improved bid for Kevin De Bruyne, Napoli star open to move - sources\nESPN 新聞標題：Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December\nESPN 新聞標題：Soccer's best 2026-27 kits: The most stylish jerseys you probably missed\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**\n* [日期不明｜Flashscore.com] Telstar 首席射手 Tyrone Owusu、Emirhan Demircan、Gabi Caschili、Jelani Seedorf 因傷出戰成疑。Willem II 門將 Maxime Delanghe 因傷缺陣，Uriel van Aalst（肩傷）同 Finn Stam（腿傷）出戰成疑。停賽名單：搵唔到。\n\n**預計首發**\n* [2026-12-18｜Sportsgambler] \nTelstar（3-2-4-1）：Ronald Koeman；Sem Valk、Abdelnor Soualhia、Marvin Peersman；Gerald Alders、Jeff Hardeveld；Arjany Martha、Isaiah Ahmed、Nils Rossen、Patrick Brouwer；Rui Mendes。\nWillem II（4-2-3-1）：Karst de Leeuw；Hidde ter Avest、Mats Lemmens、Maxim Dekker、Nathan Tjoe-A-On；Calvin Twigt、Kasper Boogaard；Eser Gurbuz、Tonny Vilhena、Vito van Crooij；Devin Haen。\n\n**換教練或輪換**\n* 搵唔到\n\n**最近 5 場成績同狀態**\n* [日期不明｜Flashscore.com] Telstar 近 5 場 2 和 3 負（剛以 1:4 負 PSV），位列第 16 位；Willem II 近 5 場 1 勝 3 和 1 負（上仗 0:0 和海牙），聯賽客場至今 8 戰不勝，排第 18 位榜尾。\n\n**其他重要新聞**\n* [2026-12-15｜Flashscore.com] 這是兩隊 2026 年最後一場荷甲聯賽，Telstar 總監 Leon Annokkée 賽前呼籲球隊以務實態度面對護級戰。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」18 次，中 6 次（33%），每注平均回報 -7%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 23 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 26 場嘅勝負機會率比市場差（平均 log loss 差 +0.004，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
  }
 }
