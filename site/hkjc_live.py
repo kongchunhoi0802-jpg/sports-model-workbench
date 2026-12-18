@@ -52,6 +52,12 @@ def hkjc():
                         sc=[rr.get('homeScore'), rr.get('awayScore')] if rr else None, pools=pools))
     return out
 
+def hk_cached(now=None, age=30):
+    """馬會走地同球探共用：30 秒內讀過就用返"""
+    now = now or time.time(); c = S.get('hkraw')
+    if c and now - c[0] < age: return c[1]
+    out = hkjc(); S['hkraw'] = (time.time(), out); return out
+
 def _ts(s):
     s = s.replace('.000', '');
     try: return datetime.fromisoformat(s.replace('Z', '+00:00')).timestamp()
@@ -148,7 +154,7 @@ def step():
     now = time.time()
     act = [m for m in X.get('m', []) if -300 < now - _ts(m['utc']) < 2.3 * 3600]
     try:
-        H = hkjc()
+        H = hk_cached(now)
         if S['ok'] is False: ntfy('馬會走地數據恢復', '已經重新讀到馬會賠率，走地提示恢復。', 3, 'white_check_mark')
         S['ok'] = True; S['fails'] = 0; S['last_ok'] = now; S['hk_n'] = len(H)
         if S['err'].startswith('馬會'): S['err'] = ''

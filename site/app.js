@@ -390,7 +390,7 @@ async function renderLog(reload=true){try{renderCost();}catch(e){}
   const chron=bets.filter(b=>b.status!=='待定').slice().sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);let cum=0;
   const B0=PK.bank||1000,bk=[B0];chron.forEach(b=>bk.push(+(B0+(cum+=pnl(b))).toFixed(2)));
   {let pk=B0,dd=0,ls=0,lsM=0;bk.forEach(v=>{pk=Math.max(pk,v);dd=Math.max(dd,pk-v);});chron.forEach(b=>{if(b.status==='輸'||b.status==='輸半'){ls++;lsM=Math.max(lsM,ls);}else if(WINS.has(b.status))ls=0;});
-   const now_=bk[bk.length-1],e=$('#log-bk');if(e)e.innerHTML=chron.length?`而家 <b class="${now_>=B0?'pos':'neg'}">${now_.toFixed(0)}</b>（起始 ${B0}）　最高 ${pk.toFixed(0)}　最大回落 <b class="${dd/pk>0.2?'neg':''}">${dd.toFixed(0)}（${(dd/pk*100).toFixed(0)}%）</b>　最長連輸 ${lsM} 注${dd/pk>0.2?'<br><span class="neg">回落超過兩成，建議減細注碼或者停一停。</span>':''}`:'未有已結算注單。';}
+   const now_=bk[bk.length-1],e=$('#log-bk');if(e)e.innerHTML=chron.length?`而家 <b class="${now_>=B0?'pos':'neg'}">${now_.toFixed(0)}</b>（起始 ${B0}）　最高 ${pk.toFixed(0)}　最大回落 <b class="${dd/pk>0.2?'neg':''}">${dd.toFixed(0)}（${(dd/pk*100).toFixed(0)}%）</b>　最長連輸 ${lsM} 注${now_<=B0*0.7?`<br><b class="neg">已跌到停損線（${(B0*0.7).toFixed(0)}），建議停注幾日先。</b>`:''}${dd/pk>0.2?'<br><span class="neg">回落超過兩成，建議減細注碼或者停一停。</span>':''}`:'未有已結算注單。';}
   drawChart('log',$('#log-chart'),{type:'line',data:{labels:['起始'].concat(chron.map(b=>b.date.slice(5))),datasets:[{label:'本金',data:bk,borderColor:'#3ecf8e',backgroundColor:'#3ecf8e22',fill:true,stepped:true,pointRadius:2},{label:'起始本金',data:bk.map(()=>B0),borderColor:'#8d9aa8',borderDash:[4,4],pointRadius:0,fill:false}]},options:chartOpts({})});
   const gD={};bets.forEach(b=>{(gD[b.date]=gD[b.date]||[]).push(b);});
   const dk=Object.keys(gD).sort().reverse().slice(0,30);
