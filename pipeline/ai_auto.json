@@ -39622,245 +39622,6 @@
    "odds": []
   }
  },
- "football|2026-12-18T19:30:00Z|Bayern Munich|Werder Bremen": {
-  "summary": "拜仁慕尼黑雖有首席射手哈利卡尼因腳踝受傷缺陣，且近況有所起伏，但不萊梅同樣遭遇嚴重傷停打擊，隊長費度停賽加上韋沙及史達治缺陣。拜仁在一週充分休整下主場優勢依然穩固，盤口深開符合兩隊實力差距。",
-  "risk": "哈利卡尼缺陣令拜仁攻力轉化率存在變數，若破密集不順可能出現贏波輸盤情況。",
-  "src": [
-   {
-    "t": "foxsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5cj_3fP972FY1mnOl_5fokV7F3oo5Webzod66lwfCmN2Wf7FUxZ64ApHD_MNLKZAPnptZ8QvgQHcI0chkbdK6FM_qrbck5cZxFNUHuDVKnxwJ204pNwzxDVO4_bnTQV3ssG9H12-wLSaI3JaN32CMAoR7TCp322M8aMe5pWN_VuCWdcfJEZ72nxw363VGT0o75YcswdTqueKrhocjXoT6"
-   },
-   {
-    "t": "werder.de",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwp1k1JGtNF8i91cQ3juT399s-KqurI38PgODbsEN8vt6MSBRyXq_QKTIbEJSYuwDQ5ylUOr3JsNXsFUzU4eJQh21gPlbwYz05v1dQdaZ1ndhmWfBaggu22bozj_Yd_ZZPPu1ofc1xDSZ5F6G4a-czgzwNQSvcgcg6dQpY-Jx-0V1zdbzfseeBaByR6eni"
-   },
-   {
-    "t": "tips.gg",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXz8NBm7M6fef8ZR61Y0MLuADo9kcnMreqShVGZSpn0Tzx_aG9hpAYd3MaZKRVNW6wxMHmD4G3AqXxkDDUxzfsZ3YsV-0UupdRjXQWbT-GpxR2LjPZmHy3HZC7B1UyIQr0276g7vsYc3v7GClwAT6F5lMMcSj4YA45X4UR1rNrS50ufnwRMQ=="
-   },
-   {
-    "t": "fcbayern.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDD2TiT50lS2-m6WMGQVUhhJacVX-RtwrdWn9JlUWx_Whd9H9TbsAIV79CcHxeDI8xqULud4WLYnHZVCuY0Q3ZrtlHkTAdQPGHbgOgj7D95UHVERBRp2vfpXLADLjmlmla_ruoKqqyETISTdeM7Ysst29FxfhSMj4eRZL-Wss_nd4g6NfAn0nF1cQcGCHUNm0s_3k7nkOxGg=="
-   }
-  ],
-  "p3": [
-   0.71,
-   0.17,
-   0.12
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-18 08:10 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "不萊梅隊長費度停賽，加上多名中後場主力受傷，陣容殘缺下作客難以抵擋拜仁。",
-   "m": "勝負",
-   "o": 6.5,
-   "ev": -0.192,
-   "ps": 0.1243
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.77
-  },
-  "flags": [
-   {
-    "fact": "拜仁前鋒哈利卡尼腳踝受傷缺陣",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.2 至 -0.4 球",
-    "src": "FOX Sports",
-    "date": "2026-12-16",
-    "ok": true
-   },
-   {
-    "fact": "不萊梅隊長費度停賽，韋沙、史達治及歷基亞傷缺",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.2 至 -0.3 球",
-    "src": "SV Werder Bremen",
-    "date": "2026-12-17",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-18 08:10 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-18 03:43 HKT",
-   "lean": [],
-   "p3": [
-    0.685,
-    0.175,
-    0.14
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.76
-   }
-  },
-  "first": {
-   "asof": "2026-12-18 03:43 HKT",
-   "lean": [],
-   "p3": [
-    0.685,
-    0.175,
-    0.14
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.76
-   }
-  },
-  "stage": "late",
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.7,
-     0.18,
-     0.12
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "和",
-     "view": "不值博",
-     "why": "估計和局18%、客勝12%、小2.5為24%，分別低於所列賠率要求嘅18.2%、15.4%及25.5%。卡尼缺陣有利和局及小球方向，但不萊梅本身嘅缺陣令客勝支持不足。",
-     "m": "勝負",
-     "o": 5.5,
-     "ev": -0.0843,
-     "ps": 0.1665
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.76
-    },
-    "summary": "按所附近兩星期有日期嘅摘要，卡尼缺陣削弱拜仁入球能力，但不萊梅同時有費度停賽及多名球員傷缺，拜仁仍佔優，獨立估計主勝70%、和局18%、客勝12%。主勝估計較1.339賠率嘅保本機率74.7%低約4.7個百分點，主要考慮卡尼缺陣及拜仁近期防守表現，同時將完整一週休整計作正面因素。大2.5估計76%，較1.26賠率嘅保本機率79.4%低約3.4個百分點，卡尼缺陣令進攻上限有折讓，而其他莊家提供嘅3.5及4.0球盤屬不同結算門檻，須分別評估。現有資料只有用戶提供嘅來源摘要，缺少原文連結及正式首發，所有選項暫未達到足夠清晰嘅值博條件。",
-    "flags": [
-     {
-      "fact": "所附12月16日FOX Sports摘要稱哈利卡尼因腳踝受傷缺陣。以下影響幅度為分析估計，並視乎替代前鋒及正式首發。",
-      "side": "主",
-      "impact": "大",
-      "rng": "主預期入球 -0.2 至 -0.6 球",
-      "src": "FOX Sports（用戶提供摘要，未附原文連結）",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "所附12月17日不萊梅官方摘要稱隊長Marco Friedl紅牌停賽，Youri Regeer、Mitchell Weiser及Jens Stage傷缺，Felix Agu傷癒回歸大名單。影響範圍按整組人腳變動估計。",
-      "side": "客",
-      "impact": "大",
-      "rng": "客預期入球 -0.1 至 -0.4 球，主預期入球 +0.1 至 +0.4 球",
-      "src": "SV Werder Bremen（用戶提供摘要，未附原文連結）",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "所附12月17日拜仁官方摘要稱球隊完成24天7戰後，今仗前獲得一週完整休整，密集賽程造成嘅即時疲勞影響可相應下調。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主預期入球 +0.0 至 +0.2 球",
-      "src": "FC Bayern（用戶提供摘要，未附原文連結）",
-      "date": "2026-12-17",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "[{'fact': 'Sofascore摘要同時列出不萊梅近5場1勝1和3負及「各項賽事輸4場」，後者統計期間未交代，無法確認兩項描述是否採用相同範圍。', 'src': 'Sofascore（用戶提供摘要）', 'date': '2026-12-17'}, {'fact': 'Tips.GG列出嘅拜仁陣容屬預計首發，",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.7,
-     0.16,
-     0.14
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "拜仁有卡尼缺陣及近期防守不穩等不利因素，但不萊梅隊長費度停賽，另有多名傷兵，客勝估計 14% 仍低於 6.5 賠率所需的約 15.4%。",
-     "m": "勝負",
-     "o": 6.5,
-     "ev": -0.192,
-     "ps": 0.1243
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.75
-    },
-    "summary": "哈利卡尼於 2026-12-16 確認因腳踝傷缺，會削弱拜仁前場終結力；不萊梅隊長費度停賽，加上多名傷兵，則令客隊防線及整體競爭力受損。拜仁有一週完整休整，但近五場僅 2 勝 1 和 2 負且剛終止聯賽 27 場不敗，我估主勝 70%，低於市場約 74.7% 超過 3 個百分點，主因係卡尼缺陣及近期防守失球偏多。兩隊近況與人腳因素令大 2.5 的入球傾向仍然偏高，但卡尼缺陣令我估算 75%，低於 1.26 賠率所需約 79.4%，所以不作大小盤推介。",
-    "flags": [
-     {
-      "fact": "拜仁前鋒哈利卡尼確認因腳踝受傷缺陣，直接減少主要入球及支點能力。",
-      "side": "主",
-      "impact": "大",
-      "rng": "主隊預期入球 -0.2 至 -0.5 球",
-      "src": "FOX Sports",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "不萊梅隊長費度因紅牌停賽；Youri Regeer、Mitchell Weiser、Jens Stage 等球員因傷病缺陣，Felix Agu 傷癒回歸大名單。",
-      "side": "客",
-      "impact": "大",
-      "rng": "客隊預期入球 -0.1 至 -0.3 球；客隊失球預期 +0.1 至 +0.3 ",
-      "src": "SV Werder Bremen",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "拜仁在 24 天 7 場密集賽程後獲得一週完整休整，可能改善體能及首發穩定性。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期入球 +0.1 至 +0.2 球，失球預期 -0.05 至 -0.15 ",
-      "src": "FC Bayern",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "拜仁官方首發尚未公布，現有資料只列出預計 4-2-3-1，預計由哥祖伊禾拉頂上前鋒位置；卡尼不在預計名單。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期入球 -0.1 至 -0.3 球，幅度取決於實際前場組合",
-      "src": "Tips.GG",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "拜仁近五場為 2 勝 1 和 2 負，資料指防守失球偏多；不萊梅近五場 1 勝 1 和 3 負，並在各項賽事連輸 4 場。",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "拜仁失球預期 +0.1 至 +0.3 球；不萊梅整體預期入球 -0.1 至 -0",
-      "src": "Sofascore",
-      "date": "2026-12-17",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-18 08:10 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-18（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德甲　主隊 Bayern Munich 對 客隊 Werder Bremen，開賽 UTC 2026-12-18T19:30:00Z\n本地模型預期入球：主 2.95　客 0.98\n- 勝負 主勝 ：賠率 1.339，莊家隱含 69.0%，融合模型 70.9%\n- 勝負 和 ：賠率 5.5，莊家隱含 16.8%，融合模型 16.7%\n- 勝負 客勝 ：賠率 6.5，莊家隱含 14.2%，融合模型 12.4%\n- 大小 大 2.5：賠率 1.26，莊家隱含 75.7%，融合模型 78.0%\n- 大小 小 2.5：賠率 3.92，莊家隱含 24.3%，融合模型 22.0%\n- 讓球 主 -1.5：賠率 1.833，莊家隱含 50.5%，融合模型 48.9%\n- 讓球 客 1.5：賠率 1.87，莊家隱含 49.5%，融合模型 51.1%\n本系統過往實盤（模型推介）：大小 實盤 86 注、回報 +5.6%；勝負 實盤 50 注、回報 -12.3%；讓球 實盤 32 注、回報 -18.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。\n莊家 DraftKings：ml [1.3389830508474576, 5.5, 6.5]；sp [-1.5, 1.8333333333333335, 1.8695652173913042]；tot [3.5, 1.7692307692307692, 2.05]\n莊家 Pinnacle：ml [1.34, 6.17, 7.87]；tot [4.0, 2.11, 1.81]\n莊家 Winamax (DE)：ml [1.3, 6.0, 6.25]\n莊家 Winamax (FR)：ml [1.28, 5.7, 6.0]\n莊家 Coolbet：ml [1.32, 6.25, 8.0]；tot [4.0, 1.93, 1.85]\n莊家 Unibet (FR)：ml [1.28, 5.5, 6.4]\n莊家 Betclic (FR)：ml [1.31, 5.9, 6.9]\n莊家 Tipico：ml [1.3, 6.5, 7.5]；tot [3.5, 1.6, 2.2]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Police rush to Bayern Munich's training ground after masked man climbs floodlight\nESPN 新聞標題：ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?\nESPN 新聞標題：Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵與停賽**\n* [2026-12-16｜FOX Sports] 拜仁前鋒哈利卡尼（Harry Kane）腳踝受傷缺陣；門將烏碧克（Jonas Urbig）頭部受傷已復操。\n* [2026-12-17｜SV Werder Bremen] 不萊梅隊長費度（Marco Friedl）紅牌停賽；歷基亞（Youri Regeer，腦震盪）、韋沙（Mitchell Weiser）、史達治（Jens Stage）等多人傷病缺陣；阿古（Felix Agu）傷癒回歸大名單。\n\n**已公佈或預計首發**\n* [2026-12-17｜Tips.GG] 官方首發未公佈。拜仁預計 4-2-3-1：烏列治；史坦尼錫、伊藤洋輝、烏柏美簡奴、莊拿芬達希；柏夫洛域、比索夫；卡爾、布朗、路爾斯迪亞斯；哥祖伊禾拉。不萊梅預計排出 3-4-2-1 陣式。\n\n**換教練或輪換**\n* [2026-12-17｜FC Bayern] 換教練：搵唔到（拜仁高柏尼、不萊梅天奴續執教）。輪換：拜仁在 24 天 7 戰密集賽程後獲得一週完整休整。\n\n**最近 5 場成績同狀態**\n* [2026-12-17｜Sofascore] 拜仁近 5 場 2 勝 1 和 2 負，防守失球偏多；不萊梅近 5 場 1 勝 1 和 3 負（各項賽事輸 4 場），狀態低迷。\n\n**其他重要新聞**\n* [2026-12-17｜Flashscore] 拜仁聯賽 27 場不敗走勢剛告終，跌至德甲第 4，創近年同期積分新低。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」18 次，中 6 次（33%），每注平均回報 -7%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 23 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 26 場嘅勝負機會率比市場差（平均 log loss 差 +0.004，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
- },
  "football|2026-12-18T19:30:00Z|Verona|Cremonese": {
   "summary": "兩隊目前於意乙同得 21 分排名中游，實力非常接近。Verona 進攻核心 Suslov 腿筋受傷缺陣削弱前線火力，且上仗作客吞敗；Cremonese 雖聯賽三連和展現韌性，但近 5 場各項賽事未逢一勝，客勝勝率偏低。盤口偏向雙方均勢略偏主讓半球，邊際優勢微弱。",
   "risk": "Verona 缺少進攻核心 Suslov 導致前線破密集能力下降，而 Cremonese 聯賽連和成性，有頗高悶局走勢風險。",
@@ -43043,5 +42804,243 @@
    "asof": "2026-12-19 02:10 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-18T19:30:00Z|Bayern Munich|Werder Bremen": {
+  "summary": "拜仁慕尼黑受極嚴重傷停打擊，簡尼、梅斯亞拿、甘美治及紐亞等絕對主力全數缺陣，被迫派遣多名小將首發，近 7 戰僅 2 勝狀態低迷。雲達不萊梅同樣有韋沙與菲度缺陣且近兩輪全敗，但市場對拜仁大幅讓步已顯得審慎，讓球盤主隊水位普遍回升。",
+  "risk": "拜仁後防線沿用正選主力，若不萊梅進攻端無法把握拜仁中場控制力下降的破綻，拜仁仍有機會憑個人素質大勝。",
+  "src": [
+   {
+    "t": "yardbarker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGopde72KsZp-BNb0Q05ffrRyUpM6IJ_JKAZ4zHlr--ebYM89ztVtVtWPQ4CyfmbXm6e9Qm5feGIqfoDdWdkG9GjVWkkqDxLO8V2C2ZB66qkEUlJfWcv6gPuEciiU4Yr4DPDvTmBZcrkKAa--DW74PIsS2Nbj0uTqa8ARJsv3fdv67AVK3xN3vqzi64DMygcP4ORpaL0gSalhz3td8msXqOb9S_NeLtDCT_86DBWVMxDQRPgBu5IZAiqjBP2HZSqQ7"
+   },
+   {
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH06WB66qJss5YHG-Hb58iALkcEDUX0DJT3pqsMxI5HV-wTEv12h0kp73wsLQf1wMI_9y7-ydo8tg1HHp20BRxWu9RnBkie4rRs1pZ8kupfhG7-lUdByvUwF8BRbXjqzECP5Svqujc5MQiqt7bvecXjF3qg2Ew4YDbzTq5UQPRWjNQ4PZASUBKgBlBu"
+   },
+   {
+    "t": "sofascore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxGl_9OfcAjqF4QJwn8oJ4UQvxn3VQJtAMN1ThNY5vrDG9Gh_U_WqbK1wa0dxH1MZ0DDiuZq6JA52O4f5gTEeWQbQQfUuaDDaDImYfdpKAWfoaglgeUmxyGTPfFLLwyDuhWypVaE87e0AefwcmaUyvV-RU4r1kWY5cBB2Ue0d3T8lXOaF4CTkwNw=="
+   },
+   {
+    "t": "footballwhispers.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuTKk47HGc_CMtbTOGc77ocrOsNdmURwI9sYkNb-rZBMFbgPC-snrPg-_x1cd6PjAXbJFBtPGFooPzJ5COf8DLXGm914AeUC7NcPWxHpYy8T9EuF_TfcZWsMT6Tl0ogYjVO_GkL97fo58WG-mAe-njJiaMWaNu3p9E9Zgol5ZLgy8tL6y6m_m2toVlkQU="
+   }
+  ],
+  "p3": [
+   0.71,
+   0.17,
+   0.12
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 02:40 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "不萊梅客場戰力薄弱且防線亦有韋沙及菲度缺陣，拜仁縱然大幅輪換小將，前場仍有戴亞斯與奧利斯壓陣，不萊梅要直接贏波難度偏高。",
+   "m": "勝負",
+   "o": 8.0,
+   "ev": -0.1236,
+   "ps": 0.1096
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.75
+  },
+  "flags": [
+   {
+    "fact": "拜仁主力前鋒簡尼、中場梅斯亞拿、防中甘美治受傷停缺陣，中前場由卡爾、比索夫等年輕球員頂上。",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.3 至 -0.6 球",
+    "src": "OneFootball",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "不萊梅主力右閘韋沙受傷及菲度紅牌停賽，防線實力受損。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "OneFootball",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 02:40 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-18 08:10 HKT",
+   "lean": [],
+   "p3": [
+    0.71,
+    0.17,
+    0.12
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.77
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 03:43 HKT",
+   "lean": [],
+   "p3": [
+    0.685,
+    0.175,
+    0.14
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.76
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.7,
+     0.18,
+     0.12
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "估計和局18%、客勝12%、小2.5為24%，分別低於所列賠率要求嘅18.2%、15.4%及25.5%。卡尼缺陣有利和局及小球方向，但不萊梅本身嘅缺陣令客勝支持不足。",
+     "m": "勝負",
+     "o": 5.5,
+     "ev": -0.0843,
+     "ps": 0.1665
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.76
+    },
+    "summary": "按所附近兩星期有日期嘅摘要，卡尼缺陣削弱拜仁入球能力，但不萊梅同時有費度停賽及多名球員傷缺，拜仁仍佔優，獨立估計主勝70%、和局18%、客勝12%。主勝估計較1.339賠率嘅保本機率74.7%低約4.7個百分點，主要考慮卡尼缺陣及拜仁近期防守表現，同時將完整一週休整計作正面因素。大2.5估計76%，較1.26賠率嘅保本機率79.4%低約3.4個百分點，卡尼缺陣令進攻上限有折讓，而其他莊家提供嘅3.5及4.0球盤屬不同結算門檻，須分別評估。現有資料只有用戶提供嘅來源摘要，缺少原文連結及正式首發，所有選項暫未達到足夠清晰嘅值博條件。",
+    "flags": [
+     {
+      "fact": "所附12月16日FOX Sports摘要稱哈利卡尼因腳踝受傷缺陣。以下影響幅度為分析估計，並視乎替代前鋒及正式首發。",
+      "side": "主",
+      "impact": "大",
+      "rng": "主預期入球 -0.2 至 -0.6 球",
+      "src": "FOX Sports（用戶提供摘要，未附原文連結）",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "所附12月17日不萊梅官方摘要稱隊長Marco Friedl紅牌停賽，Youri Regeer、Mitchell Weiser及Jens Stage傷缺，Felix Agu傷癒回歸大名單。影響範圍按整組人腳變動估計。",
+      "side": "客",
+      "impact": "大",
+      "rng": "客預期入球 -0.1 至 -0.4 球，主預期入球 +0.1 至 +0.4 球",
+      "src": "SV Werder Bremen（用戶提供摘要，未附原文連結）",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "所附12月17日拜仁官方摘要稱球隊完成24天7戰後，今仗前獲得一週完整休整，密集賽程造成嘅即時疲勞影響可相應下調。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主預期入球 +0.0 至 +0.2 球",
+      "src": "FC Bayern（用戶提供摘要，未附原文連結）",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "[{'fact': 'Sofascore摘要同時列出不萊梅近5場1勝1和3負及「各項賽事輸4場」，後者統計期間未交代，無法確認兩項描述是否採用相同範圍。', 'src': 'Sofascore（用戶提供摘要）', 'date': '2026-12-17'}, {'fact': 'Tips.GG列出嘅拜仁陣容屬預計首發，",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.7,
+     0.16,
+     0.14
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "拜仁有卡尼缺陣及近期防守不穩等不利因素，但不萊梅隊長費度停賽，另有多名傷兵，客勝估計 14% 仍低於 6.5 賠率所需的約 15.4%。",
+     "m": "勝負",
+     "o": 6.5,
+     "ev": -0.192,
+     "ps": 0.1243
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.75
+    },
+    "summary": "哈利卡尼於 2026-12-16 確認因腳踝傷缺，會削弱拜仁前場終結力；不萊梅隊長費度停賽，加上多名傷兵，則令客隊防線及整體競爭力受損。拜仁有一週完整休整，但近五場僅 2 勝 1 和 2 負且剛終止聯賽 27 場不敗，我估主勝 70%，低於市場約 74.7% 超過 3 個百分點，主因係卡尼缺陣及近期防守失球偏多。兩隊近況與人腳因素令大 2.5 的入球傾向仍然偏高，但卡尼缺陣令我估算 75%，低於 1.26 賠率所需約 79.4%，所以不作大小盤推介。",
+    "flags": [
+     {
+      "fact": "拜仁前鋒哈利卡尼確認因腳踝受傷缺陣，直接減少主要入球及支點能力。",
+      "side": "主",
+      "impact": "大",
+      "rng": "主隊預期入球 -0.2 至 -0.5 球",
+      "src": "FOX Sports",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "不萊梅隊長費度因紅牌停賽；Youri Regeer、Mitchell Weiser、Jens Stage 等球員因傷病缺陣，Felix Agu 傷癒回歸大名單。",
+      "side": "客",
+      "impact": "大",
+      "rng": "客隊預期入球 -0.1 至 -0.3 球；客隊失球預期 +0.1 至 +0.3 ",
+      "src": "SV Werder Bremen",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "拜仁在 24 天 7 場密集賽程後獲得一週完整休整，可能改善體能及首發穩定性。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期入球 +0.1 至 +0.2 球，失球預期 -0.05 至 -0.15 ",
+      "src": "FC Bayern",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "拜仁官方首發尚未公布，現有資料只列出預計 4-2-3-1，預計由哥祖伊禾拉頂上前鋒位置；卡尼不在預計名單。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期入球 -0.1 至 -0.3 球，幅度取決於實際前場組合",
+      "src": "Tips.GG",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "拜仁近五場為 2 勝 1 和 2 負，資料指防守失球偏多；不萊梅近五場 1 勝 1 和 3 負，並在各項賽事連輸 4 場。",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "拜仁失球預期 +0.1 至 +0.3 球；不萊梅整體預期入球 -0.1 至 -0",
+      "src": "Sofascore",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-18 08:10 HKT"
  }
 }
