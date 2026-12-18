@@ -43463,5 +43463,105 @@
    "asof": "2026-12-19 04:42 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-19T15:00:00Z|Man City|Hull": {
+  "summary": "曼城目前全體主力健康無傷停，預計排出杜古與夏蘭特的強攻組合，惟近期聯賽頻繁言和（近5場僅1勝4和）。客隊侯城近況不俗（近5場4勝1和），但隊內遭遇包括麥般尼在內多達8名球員傷缺的打擊，預料作客排出5-3-2陣式專注深度防守，考驗曼城破密集防線能力。",
+  "risk": "曼城近期聯賽攻門轉化率波動偏大導致屢屢打和，若未能及早打破侯城的5-3-2鐵桶陣，盤口可能陷入焦灼。",
+  "src": [
+   {
+    "t": "goal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfuOXxLkHSKysS39dE6BHDaoiN6LdIH_IT-zx0o2FKqtBhUTM5Ikwz6JDqK5wc0jANMaBOS9Q1hUjRh3XUAPyPzlps4Zy8d1bxa2GfQZ-HXjotchVFPvp5x0LDJSe18dlMMyDMa6u3FOievVM74w29c28VGZK0CE-1EIb2BdTEpMUTByHXk8P3wOZgRJkiVmzjjexXExTBl9TwjyN9HLG4eknBrEs="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE8BN7Hy-KcbSKI8xB9PiIYxGuaT8ZDTfHK71b0s6dyXBJz7-Mzny_LZ-2NJNIzx0XhUjvD-ArLc9XnXk_5REJM8wepbboJZRa1Uu6lSILxNnEoN7fegFgxQaHaHsJ5vyl3Djva7LAfJBL4T-9MAX72BU-WkBjlHZerGSy4CZm6awAFYr_--av12tMkvwMmVLsLr_O9N2E3DLR-ntbYLfX77n9nC0="
+   },
+   {
+    "t": "footballpredictions.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMNExLG20ZOTdYy4OIJGzN-l4WAWW086iJwGRSjstEUNNaV4r51W5O3qBABZp40Ez1-UPIWG_y907hFvqQgoHQzvIFStfl7-CMWSGWRcmOeeb6oVl3taKAlMK_kFTbp5tZy11Pp5ncGGWkjN8LUCKMHaPemg6oDwFSjnGMnvsILm_ddGByg5kBKOq-aops2YxXDCw_96uIQHCB0FFYxWZwoQEHzIqDHTATnPKzvhjI"
+   },
+   {
+    "t": "beinsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWOj1Usdue1pzlbkwYMkCIJTB0qvva0CS3qS3FAJuYbSfd8WTH69dHcpExd5TsX1ByZ2nmPP7B2gpS2ErFdoknf6vw0YfQMz7YX8zqbLmb5nyB8wW5HdQk7WJIQ8W_f61NjiIc0ZtD4DFhxPEu2hIcawkDWqQ2bxNJp-XDe-d-NVTrdmAeicHg3TfVEnaUjlKjFgZxsoAr8o3icCptHhYrsaG_0H0u6zMCmHPf5P-f_u1K4spciuT73ZujmG5ZfimMMQGmtx6bOOnnw8hO0zeYApqqTzzbfhmkH0WmvAA7rEAyWbORvVA="
+   }
+  ],
+  "p3": [
+   0.79,
+   0.14,
+   0.07
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 06:28 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "侯城雖然近5場拿得4勝1和，但陣中多達8名主力傷缺，且作客伊蒂哈德球場實力差距懸殊，擺鐵桶陣求分下極難爆冷全取三分。",
+   "m": "勝負",
+   "o": 11.0,
+   "ev": -0.254,
+   "ps": 0.0678
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.68
+  },
+  "flags": [
+   {
+    "fact": "侯城有麥般尼（Oli McBurnie）、達格特（Matt Targett）等8名球員傷缺，作客排出5-3-2極端防守陣式",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "Goal",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 06:28 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.44
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "侯城有麥般尼、達格特等 8 名傷員缺陣，曼城則無傷兵及停賽球員",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Goal",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "曼城翼鋒尼戴耶預計輪換重返正選",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "Goal",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
