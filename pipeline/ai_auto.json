@@ -42010,5 +42010,69 @@
    "asof": "2026-12-18 18:32 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-19T13:00:00Z|Sabadell|Las Palmas": {
+  "summary": "沙瓦迪爾今季聯賽主場保持不敗但和局偏多（3勝5和），進攻創造力平平；拉斯彭馬斯前鋒Jeremía Recoba持續停賽，加上多名傷員作客火力受損。兩隊近期均陷入和局泥沼，預期戰況偏向膠著低比分。",
+  "risk": "沙瓦迪爾主場和局率超過六成且近期攻力疲弱，主讓半球存在較高開出和局失分的風險。",
+  "src": [
+   {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEhcJszbd8Dfwj1zcH2CouC33LdWcdFnZEfSZUtnnzRAftbkWd5GEsbmBEPOmfMCEoVY_K2ViRX8a0oWdTnNoE6k7pI4ffkTzbmMIzQRz8ycwCAY0ko8N1UK9kQVBTy65uXg=="
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTvvWTNElvRMsgSblc4VpLQ7WI-z58eo1Ps04naCLFwLCoWaGrQVnHXWcwxM3zEHyfnx6ij-NCjtFhmIxHYtiWGiqFoasfsr1nIcklyotTPka3MeHRzB9nXCL7r8N-bL9nSHjAYOpWj9kUWMyY4CnqlzI="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU7Rc6Vwm9BayLmvCG1PCuTjBnJ6O7fpXM4nIjJ3mvyqcHcdLp9XsyqCkKhh55ooKk4z7fYO0_PRQ3B6DD1uyT8mMloHTx4w9dpJaClYI45aTbmlXgpnEpwFRb78NbqZzOe0brRNrphaCo-w8u-h-pdCCp98KYPcmzDtU3pWRSmPNV-gL5QT5MGQIFb0Lppu_cXlIHf7O3pYE8lTYupVWCSKOt"
+   },
+   {
+    "t": "footballant.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXluh3bv3toOoOa9okx57JPA37p21doV5tIR667e82xT8wW2_XILaE61LyM8t8XsYDs_qQPG0wZlj-FRkHsaKlgV6gqJ-sQnFefrjAsZTfyVRidK1lsAOY6GcJmTNGEHMHbWCih23YOPRl0nJftiRyBE_1qZ6P6w=="
+   }
+  ],
+  "p3": [
+   0.505,
+   0.285,
+   0.21
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 21:05 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "拉斯彭馬斯主力前鋒Recoba停賽且客場火力打折，面對主場防守穩健、至今主場不敗的沙瓦迪爾，要全取三分難度極高。",
+   "m": "勝負",
+   "o": 4.0,
+   "ev": -0.1655,
+   "ps": 0.2086
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.475
+  },
+  "flags": [
+   {
+    "fact": "拉斯彭馬斯前鋒 Jeremía Recoba 因西班牙盃辱罵旁證被罰停賽 6 場，此戰繼續停賽",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "All Football",
+    "date": "2026-12-04",
+    "ok": false
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 21:05 HKT",
+   "odds": []
+  }
  }
 }
