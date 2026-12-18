@@ -41081,279 +41081,6 @@
    "odds": []
   }
  },
- "football|2026-12-18T17:00:00Z|Kasimpasa|Fenerbahce": {
-  "summary": "卡森柏沙與費倫巴治賽前同得27分分列聯賽第5及第6位，主隊近5場保持不敗但有中場主力迪米拜停賽；費倫巴治雖然有盧卡古等主力傷缺，但前線依然有格連活特等人坐鎮，整體實力與陣容厚度仍明顯佔優，市場給予客勝充足支持。",
-  "risk": "土超伊斯坦堡打吡戰意高昂且主隊近期不敗，客隊作客讓步較深存在小勝走盤或被逼和風險。",
-  "src": [
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwREPULYLMwyNwFY8rCMiQkrhz-fZ3S8FrP3G2fk6YdynA6Z6y8RY9n87h7RCNy1ycfdA1ht68PU3aRYRhF3lTg0GrlicosLclOnCj7DiHbCY9EKWuQFkpY4C-fYLCmONVvaV-5AbiyXinj_6epcUtxVpHqqPBMtn_tKio-MasB40cSvfppwquK2w_ewpFlPdwkcZimK1M"
-   },
-   {
-    "t": "forebet.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaS2bgnuoabtNihsTGYrk3Si7F8Q-3TWlwKQouhJKrds8XTjp2zPZy1Wsy64W_WGV0TimSuEx4NE3qfxsTUkD7BYvB8ia0gLqUyg3fmSL_ZOYI2XRwcDLkjKP-vWgnq0Du1Z_MVi3RfjCicNz3l0BSr9N5BPU0jxQbMGdRvOZ46glJ6002pnPAyeMa"
-   },
-   {
-    "t": "footystats.org",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXElW_Pyhp1OaWm_TkXQXzWIu42gWWow0t6XXbaBd322K-XQE2WF7P8AWvyx1DhIXHBJ6iUpWsXqXnrPd_wiVjYjMUtZ-KSJl37wf2Dq03IAuKgXaqM2tGGtHnQIQ-aS3WDMbbXpvGiVLSH4AvemuDGnCtytU="
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhOrIy9YO7AfnnvkP-Py7lauer8tdh-Is1gtrxFgfNCcInnc3ydxhAXkb5r5yuxsljAKa8PHhn1rBKzHU29V6RvAEDCJaiLxtp7puU0amuUSCO2YI_5d8aoW1N6sR4cuhpZ8J-OkJMGgBlDpYzODUwwCo__85pF1aFuoXvSoIusBMyzvMdd8Uz0ZzQIpwRKL58_BOurEfHMXP5"
-   }
-  ],
-  "p3": [
-   0.125,
-   0.185,
-   0.69
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-18 22:05 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "主隊有中場核心迪米拜停賽影響攻守轉換，面對客隊星級陣容難以爆冷全取三分。",
-   "m": "勝負",
-   "o": 7.0,
-   "ev": -0.1509,
-   "ps": 0.1213
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.635
-  },
-  "flags": [
-   {
-    "fact": "卡森柏沙主力中場迪米拜（Demirbay）累積黃牌停賽，費林邦（Frimpong）傷缺",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.15 至 -0.3 球",
-    "src": "WhoScored",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "費倫巴治前鋒盧卡古（Lukaku）、阿辛斯奧（Asensio）因傷缺陣",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.25 球",
-    "src": "WhoScored",
-    "date": "2026-12-18",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-18 22:05 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-18 08:01 HKT",
-   "lean": [],
-   "p3": [
-    0.14,
-    0.19,
-    0.67
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.64
-   }
-  },
-  "first": {
-   "asof": "2026-12-18 01:16 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.642
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.15,
-     0.22,
-     0.63
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 4.7
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "中",
-      "o": 1.606
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "主隊有停賽及傷兵，但費倫巴治雖有三名傷兵，近五場仍保持不敗，主勝機率不足以支持6.0賠率以外的明顯優勢。",
-     "m": "勝負",
-     "o": 6.0,
-     "ev": -0.1922,
-     "ps": 0.1346
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.64
-    },
-    "summary": "費倫巴治近五場各項賽事3勝2和不敗，整體實力及近期表現仍較卡森柏沙穩定，但盧卡古、恩達斯及阿辛斯奧缺陣令客隊攻擊及整體強度有下調。卡森柏沙亦有卡林迪米巴爾停賽及多名傷兵，故我仍估客隊較大機會取勝，但客勝機率約63%，比1.465賠率的68.3%保本率低逾5個百分點；大球估約64%，亦比1.48的67.6%保本率低約4個百分點。主隊受讓1.5球較能抵銷雙方實力差距，和波則只有輕微值博空間。",
-    "flags": [
-     {
-      "fact": "卡森柏沙的卡林迪米巴爾因累積黃牌停賽，奧安尼斯及確歷基傷缺，莫安加有肌肉傷患並列為成疑。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.4 球",
-      "src": "Sports Mole",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "費倫巴治的盧卡古肩傷、恩達斯大腿傷，阿辛斯奧亦因傷缺陣。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.2 至 -0.4 球",
-      "src": "Sports Mole",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "費倫巴治主帥安利於11月由卡森柏沙轉投費倫巴治，今場是他接任後首次倒戈舊東家；卡森柏沙則改由舒路達執教。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "客 -0.05 至 -0.15 球，主 +0.00 至 +0.10 球",
-      "src": "Sports Mole",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "費倫巴治各項賽事近五場取得3勝2和，包括土超3比1擊敗特拉布宗，保持不敗。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 +0.1 至 +0.3 球",
-      "src": "WhoScored.com",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "兩隊賽前同得27分，分列土超第5及第6位，雙方沒有已保級或已降班資訊。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "主 -0.00 至 -0.10 球，客 -0.00 至 -0.10 球",
-      "src": "Sports Mole",
-      "date": "2026-12-16",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.18,
-     0.23,
-     0.59
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低至中",
-      "o": 1.606
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "主勝賠率 6.0 的保本率約 16.7%，我的估計為 18%；費倫巴治有三名傷兵，並處於換帥後首次倒戈舊東家的特殊比賽環境，但主勝優勢只屬輕微。",
-     "m": "勝負",
-     "o": 6.0,
-     "ev": -0.1922,
-     "ps": 0.1346
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.62
-    },
-    "summary": "費倫巴治近五場各項賽事 3 勝 2 和，且預計首發未包括盧卡古、恩達斯及阿辛斯奧；卡森柏沙則有卡林迪米巴爾停賽及兩名傷缺、一名成疑。費倫巴治換帥後首次對陣舊東家，增加表現不確定性，而兩隊同得 27 分，主隊具備一定競爭力。我的客勝估計為 59%，較 1.465 的保本率 68.3% 低逾 3 個百分點；大 2.5 估計 62%，較 1.48 的保本率 67.6% 低逾 3 個百分點。",
-    "flags": [
-     {
-      "fact": "卡森柏沙中場卡林迪米巴爾因累積黃牌停賽，奧安尼斯及確歷基傷缺，莫安加有肌肉傷患並列為成疑；預計首發沒有列出上述球員。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.4 球",
-      "src": "Sports Mole",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "費倫巴治的盧卡古肩傷、恩達斯大腿傷及阿辛斯奧傷缺；預計首發沒有列出上述球員。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.2 至 -0.5 球",
-      "src": "Sports Mole",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "費倫巴治主帥安利於 11 月由卡森柏沙轉投費倫巴治，今場是其接任後首次對陣舊東家；卡森柏沙改由舒路達執教。",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "客 -0.0 至 -0.2 球，主 +0.0 至 +0.2 球",
-      "src": "Sports Mole",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "費倫巴治各項賽事近五場 3 勝 2 和保持不敗，當中包括土超 3 比 1 擊敗特拉布宗。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 +0.1 至 +0.3 球",
-      "src": "WhoScored.com",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "兩隊賽前同得 27 分，分列聯賽第 5 及第 6 位，現有資料未顯示任何一隊已保級、降班或失去競爭目標。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "雙方 0.0 至 +0.1 球",
-      "src": "Sports Mole",
-      "date": "2026-12-16",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-18 08:01 HKT"
- },
  "football|2026-12-18T17:30:00Z|Nurnberg|Osnabruck": {
   "summary": "紐倫堡近4場不勝但位列第5，面對近5場不勝且深陷降班區的奧斯納貝克仍佔上風。兩隊各有前場傷兵（紐倫堡缺Zoma、客隊缺Kyereh），盤口與模型差距極微，並無明顯取勝邊界。",
   "risk": "兩隊近期防線均有失球漏洞但近況皆處於低潮，紐倫堡主場能否順利把握機會破密集存在變數。",
@@ -42851,5 +42578,278 @@
    "asof": "2026-12-18 23:10 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-18T17:00:00Z|Kasimpasa|Fenerbahce": {
+  "summary": "費倫巴治雖有格連活特近5場連續入球，但中鋒盧卡古因肩傷缺陣；卡森柏沙雖有迪米亞巴爾停賽，但有兩名主力解禁復出。兩隊目前同積27分，卡森柏沙近8場聯賽僅1敗，主場韌性十足，費倫巴治作客讓至1.5球略顯偏深。",
+  "risk": "費倫巴治前鋒格連活特近況著火連續5場入波，若客隊早段打破僵局或會演變成大勝局面。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8U-LFrYBX4H18jjhjrbjQC2BHuN2PKmxc2i5t3GFKXMURlvHj9Gr-9LgSjoLFlZOKRJPsgEwJmlBYTHGRYDgxVNU0FkaTqrX5jfCwkYR_R25xcXChZwyVGI0uYaDi3H7xU_Qa8i-XcE_ssYrgwB85LVGTrhBOpLaV1yL0DpkLTl8nmTeo_DjOT4sYoiY_3SL9NQYncPup"
+   },
+   {
+    "t": "365scores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEaH1YYFSBxYM0ahXuJQoPbndvIiaZnYKLeCspscb720aIL_x0Ag__uzIGx3gaPhRQgZ-yDZMh6eF_O1qdFYA6huEoJZDcBE4QMQWjEMItI2ndykeo5fT2OFTt5vZ0iVqrZGFRz-jmMwFY0ugVfX-4pcpj-ZpH1GjerUWvNvybIDKA4MQCYYNcCqx3Z4y8xp8KV5CJ"
+   },
+   {
+    "t": "soccerway.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNrGjeptuCg9SzZRNyuGa1ZmewsM-cAc3WzZpLAka1ntTlNoiOwm7hcM1vhUEAkeE3kIRsC-QGCji8G5LGGwQWFd3-7bdA38mMMSekMmLj02N0usVjQx5uE0lVNTH0YQa3msw1_blRQh11Jz2OENoansrDK77FmVMUgg238Q=="
+   },
+   {
+    "t": "footystats.org",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5pD32suq74i7wNNUcr7dPVURiCE1X10x9WX1F5ZdbpdTOh_ZLNozoURUAyxrzHOuTjTxfga-THZcVJl9egA3ylF7hI72AyIt0_1QavfPK0bAQqm6ix3YzZNIn1ANbN_PmgLEX0AEKbNwc_Cez4zY6KpXyfxI="
+   }
+  ],
+  "p3": [
+   0.14,
+   0.2,
+   0.66
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 23:52 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "和",
+   "view": "值博",
+   "why": "雙方目前聯賽積分相同，卡森柏沙近5場聯賽錄得3場和局且防線主力復出，面對缺盧卡古的費倫巴治，和局開出5.0賠率被市場明顯低估。",
+   "m": "勝負",
+   "o": 5.0,
+   "ev": -0.1202,
+   "ps": 0.176
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.63
+  },
+  "flags": [
+   {
+    "fact": "費倫巴治前鋒盧卡古因肩傷缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.15 至 -0.3 球",
+    "src": "WhoScored",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "卡森柏沙中場迪米亞巴爾累積黃牌停賽，但阿路斯與榮克停賽期滿復出",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 0.0 至 +0.1 球",
+    "src": "WhoScored",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 23:52 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-18 22:05 HKT",
+   "lean": [],
+   "p3": [
+    0.125,
+    0.185,
+    0.69
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.635
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 01:16 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.642
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.15,
+     0.22,
+     0.63
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.7
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "中",
+      "o": 1.606
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主隊有停賽及傷兵，但費倫巴治雖有三名傷兵，近五場仍保持不敗，主勝機率不足以支持6.0賠率以外的明顯優勢。",
+     "m": "勝負",
+     "o": 6.0,
+     "ev": -0.1922,
+     "ps": 0.1346
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.64
+    },
+    "summary": "費倫巴治近五場各項賽事3勝2和不敗，整體實力及近期表現仍較卡森柏沙穩定，但盧卡古、恩達斯及阿辛斯奧缺陣令客隊攻擊及整體強度有下調。卡森柏沙亦有卡林迪米巴爾停賽及多名傷兵，故我仍估客隊較大機會取勝，但客勝機率約63%，比1.465賠率的68.3%保本率低逾5個百分點；大球估約64%，亦比1.48的67.6%保本率低約4個百分點。主隊受讓1.5球較能抵銷雙方實力差距，和波則只有輕微值博空間。",
+    "flags": [
+     {
+      "fact": "卡森柏沙的卡林迪米巴爾因累積黃牌停賽，奧安尼斯及確歷基傷缺，莫安加有肌肉傷患並列為成疑。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.4 球",
+      "src": "Sports Mole",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "費倫巴治的盧卡古肩傷、恩達斯大腿傷，阿辛斯奧亦因傷缺陣。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.4 球",
+      "src": "Sports Mole",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "費倫巴治主帥安利於11月由卡森柏沙轉投費倫巴治，今場是他接任後首次倒戈舊東家；卡森柏沙則改由舒路達執教。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "客 -0.05 至 -0.15 球，主 +0.00 至 +0.10 球",
+      "src": "Sports Mole",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "費倫巴治各項賽事近五場取得3勝2和，包括土超3比1擊敗特拉布宗，保持不敗。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 +0.1 至 +0.3 球",
+      "src": "WhoScored.com",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "兩隊賽前同得27分，分列土超第5及第6位，雙方沒有已保級或已降班資訊。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "主 -0.00 至 -0.10 球，客 -0.00 至 -0.10 球",
+      "src": "Sports Mole",
+      "date": "2026-12-16",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.18,
+     0.23,
+     0.59
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低至中",
+      "o": 1.606
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "主勝賠率 6.0 的保本率約 16.7%，我的估計為 18%；費倫巴治有三名傷兵，並處於換帥後首次倒戈舊東家的特殊比賽環境，但主勝優勢只屬輕微。",
+     "m": "勝負",
+     "o": 6.0,
+     "ev": -0.1922,
+     "ps": 0.1346
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.62
+    },
+    "summary": "費倫巴治近五場各項賽事 3 勝 2 和，且預計首發未包括盧卡古、恩達斯及阿辛斯奧；卡森柏沙則有卡林迪米巴爾停賽及兩名傷缺、一名成疑。費倫巴治換帥後首次對陣舊東家，增加表現不確定性，而兩隊同得 27 分，主隊具備一定競爭力。我的客勝估計為 59%，較 1.465 的保本率 68.3% 低逾 3 個百分點；大 2.5 估計 62%，較 1.48 的保本率 67.6% 低逾 3 個百分點。",
+    "flags": [
+     {
+      "fact": "卡森柏沙中場卡林迪米巴爾因累積黃牌停賽，奧安尼斯及確歷基傷缺，莫安加有肌肉傷患並列為成疑；預計首發沒有列出上述球員。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.4 球",
+      "src": "Sports Mole",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "費倫巴治的盧卡古肩傷、恩達斯大腿傷及阿辛斯奧傷缺；預計首發沒有列出上述球員。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.5 球",
+      "src": "Sports Mole",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "費倫巴治主帥安利於 11 月由卡森柏沙轉投費倫巴治，今場是其接任後首次對陣舊東家；卡森柏沙改由舒路達執教。",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "客 -0.0 至 -0.2 球，主 +0.0 至 +0.2 球",
+      "src": "Sports Mole",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "費倫巴治各項賽事近五場 3 勝 2 和保持不敗，當中包括土超 3 比 1 擊敗特拉布宗。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 +0.1 至 +0.3 球",
+      "src": "WhoScored.com",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "兩隊賽前同得 27 分，分列聯賽第 5 及第 6 位，現有資料未顯示任何一隊已保級、降班或失去競爭目標。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "雙方 0.0 至 +0.1 球",
+      "src": "Sports Mole",
+      "date": "2026-12-16",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-18 08:01 HKT"
  }
 }
