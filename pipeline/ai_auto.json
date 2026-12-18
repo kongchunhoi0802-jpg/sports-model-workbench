@@ -42381,5 +42381,475 @@
    "asof": "2026-12-18 22:36 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-19T15:00:00Z|Middlesbrough|Portsmouth": {
+  "summary": "米杜士堡目前位列英冠前列且主場11場不敗，但首席射手Will Lankshear因傷缺陣削弱攻力；樸茨茅夫受嚴重傷病潮打擊逾10人缺陣，近4戰吞3敗。盤口開出主讓1.5球偏深，考量雙方攻力受損，賽事或趨向膠着。",
+  "risk": "米杜士堡主力射手Lankshear傷缺令入球把握力存疑，大勝穿盤難度提高。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0cZFDklaPdrMwbf3vMyYTpADIDIAYIsVTVW63UVqRG9Xx2lkaP2HhesuVuKj3hBFFmqEKsT4QBws2Ew10m3qO85h2hg496BPM-22p4qGovYsagqvovB5zhbqNaP_xKZp1pjeurq4n-ROATJ3lleshUsORWbTdcjz2D3_IrSCPx7LBMJUlWZjWGoYU9zOJ-GG_C2lZozALYWcLWt5sCmYq2TnRVsFuhLtrdhO95M6UB40eHyhe6A=="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK1JrulFJw6pWs5QyaFd466AeGxW_CGF133ya9yZ2J2284ltKcvow00PHWIywiRzYHuonvwx3X7_qIlnVxumlKQmLcDfkaTHhhqBYBmNg04iGn8EcuYtEs4CoO4mx4fO6EaoWBi_i5QjGDRv_EY9tGX0Pgj8bx0glCDIKpvnmbtWeJh_hUtutb8ZP1mTky7SEmsMBE5p_hFxEtlJyhTenfrPb6PgHteZ3c2swAvxb8kA05"
+   },
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH52DJo49q2pXwuB4ffPvfpAeLRh-3bx3Df2D_RY-v9GKqEcRUS35F44everRN1PPKdFMYRb6JDmAaAFsne13blkCNsy_ZyM7WJP0zR5Ubm40gv0KCTaFwULtXRrpJh83P2_-76cTXBrRIsC6LPCgoU6B_KODm6Bzmi04nqLnb8b9OJl5mQZdtOqQj6A0MvCRa4szvJjwQiUFUEwSAPA2XmD_3VFopRUhI="
+   },
+   {
+    "t": "sportskeeda.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtz_hua642ZQ-q9DhsxjmHWISQjMAftbj_U6xn2Z8wgdIht5xkerG7lc7I9X0kUuz8xsx5em5wQ6y6qb71e2-IUucy1cYc5mxGYWLprwK5w6dsFEy1_GlcRNhfzc9B6TsrbI9ZRPjGWuvDFQw-And6WdW_0gDjafd-5oZ6hDMNlcqJQhSe8W8VHlSPlWy07ksGwpzOe28beMB0_3FhBcSbWg=="
+   }
+  ],
+  "p3": [
+   0.675,
+   0.205,
+   0.12
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 23:06 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "樸茨茅夫雖然近3次交手全勝，但陣中逾10人受傷殘缺嚴重，近4戰3敗狀態低迷，作客榜首米堡難以爆冷。",
+   "m": "勝負",
+   "o": 7.0,
+   "ev": -0.1973,
+   "ps": 0.1147
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  },
+  "flags": [
+   {
+    "fact": "米杜士堡首席射手 Will Lankshear 腿筋受傷缺陣至新年",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "Sports Mole",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "樸茨茅夫逾10名球員因傷缺陣（包括Colby Bishop、Josh Murphy等主力）",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "Sports Mole",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 23:06 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.741
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "米杜士堡首席射手 Will Lankshear 腿筋受傷缺陣至新年，Alfie Jones、Connor Barron 等人亦傷缺",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "Sports Mole",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "樸茨茅夫逾10人因傷缺陣（包括 Josh Murphy、Conor Shaughnessy 等），門將 Daniel Bielica 上陣成疑",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "src": "Sports Mole",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "米杜士堡預計由 David Strelec 頂替受傷嘅首席射手 Lankshear 正選攻堅",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "Forebet",
+      "date": "2026-12-14",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.68,
+     0.2,
+     0.12
+    ]
+   }
+  }
+ },
+ "football|2026-12-19T15:00:00Z|Southampton|Blackburn": {
+  "summary": "修咸頓本季主場表現十分強勢（聯賽主場10戰8勝2和未逢敗績），雖然近期各項賽事防線失球偏多，但地頭出擊仍具足夠破門能力。客隊布力般流浪目前僅由看守領隊達米安·莊遜帶隊作客，戰術及陣容磨合存在隱憂，盤口深開主隊讓步合理反映雙方主客戰力差距。",
+  "risk": "修咸頓近期防守不穩，近5場比賽中有2場失掉4球，若防線持續犯錯易失分。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_g2OkLBnvoz2NfLTnSsFr5yNFztDaczKdhlTpi3nxtjO-VMlBXqlZNzTe1-LgmF8fVMVv4Y3lkyAsa9YJoiTt66SmqRCYkpZd3BBQtnH7NvqkLYpmt3iM96z0mMUu79jhY1DQc_s3zf2yfq4uUVwc98ySOwchkG1cfh4oGEPDDRqsUuAnBJdyYk72o-QtsG8YVxPRkJ_l4FVIy3g="
+   },
+   {
+    "t": "dailyecho.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGapBtbzAeDAxpGL7o7HKOYLI3B8wftMitF_237SpMtlDYEotRzy2uL95R15lzQpWJgYkzl5BRktk4Ivt3xpOtF5WyjXGVwU_wcmS2cGEYnMc0p63-Td54MYamLZKUkEB5lGPj4c3--SxlIMHMvJmZ62bRBxPyQJbddVtgY-P7JwXHFMUiQo9l6aERP3J5XdB42WQ=="
+   },
+   {
+    "t": "dailyecho.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAPZlK-FcQwuY_ui0W8HS89G2lJ3Q1B-fvQ0APRhkn3nSLZBC7jAknYm7VEogqGQSBSMy0WyUCd4931w8bDyQ-yN17jRJjjFJ6QDEcKhLsaU5zvHmRoLckbBa4aEXLlW4ph2k7tuRo2Kgwh5EXJmQ1yCDo3vUCgPer3T7FDw1IPw-xfKoWG8WNZ49YIFcQ_8tQPw=="
+   },
+   {
+    "t": "telefootball.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzfy0XglKU7Ry4T-999Ez10In_IR9g3XXQaI5ZeKCHghoKlhn2qjOg0EpO6I07dJ3Hv8aeAFId3jqwovX4KCKfV7v0YXbdbipW-m4FUY_IAE5SxpkE1C23Y9MazHHIyOqOMJslGDS7OUjg4wu_GIddcX21VtjUuvlLmFJvEyqtepm725Oq8WVSqQ=="
+   }
+  ],
+  "p3": [
+   0.585,
+   0.23,
+   0.185
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 23:07 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "修咸頓聯賽主場至今不敗勝率達八成，布力般流浪由看守領隊臨時領軍作客，欠缺足夠造冷理據。",
+   "m": "勝負",
+   "o": 4.8,
+   "ev": -0.1387,
+   "ps": 0.1794
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.61
+  },
+  "flags": [
+   {
+    "fact": "布力般流浪目前由看守領隊達米安·莊遜（Damian Johnson）領軍作客",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 +0.1 球",
+    "src": "Daily Echo",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 23:07 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-19T15:00:00Z|Wrexham|QPR": {
+  "summary": "雷克斯漢姆進攻線受傷病困擾，奧夏亞及雲達斯缺陣，主力中鋒基化摩亞更陷入連續10場入球荒；QPR同樣面臨防線殘缺，鄧恩與奇勒索特等守將傷缺。雙方近期火力與防線各有隱患，盤口開出主讓平半至半球屬合理區間，與模型預期高度吻合。",
+  "risk": "兩隊防線與鋒線皆有傷兵被動輪換，若早段出現失誤導致失球，比賽節奏或會偏離低比分預期。",
+  "src": [
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgyM-JzmPGJzjmlvgj8aEnfr-tDcLQmIdetpQEd8-EvyD777UZNXANRkSFBSOL4JDYGbFlKnIxK1pLwzunfDVboMC1nyIWYcqVztUcunr_xXueQZWEyvbYNLKxSwQuZlkVzMwsDQcUAwtYo4bcwH4gEcXyntv4duFQpA=="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESq_WsU0o6i21uT81SPEm9JIkbIY02_xp0pEIWK-jw23yu7nedVaKAprk-lT6qBSj5ZS-rW3y9YmYjvTrA8_MokNPwljUH6vkENVACCv5TT4UcAjskodBfdGpTkUANsSFHjZ4CH1Z595dApOhED0ypbxTAjd5vGUR3jo2f9D8I1JhdX32U3q04TjmbYKza3q0tjHMQ8HcOFIP2s18="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc6Oq24DT6Wv9kBRQj2xLnCEOTWpaw31bltp2U35ZtaNzm7NG1a9bctF4pgxsy59pJs4dyCCPcNV1f4heOlD2grwBKeuvz4X0mezfC4mU1NzDzwfKZ7izq7cvpgy6pIbtzUZuv_48haUTAned1_wCNg-5VArsxI63RwEU89wiycis5_PmLjMLmtltKbHeVI3x0jiO2asByFaqH3KV1xULmi3x5"
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgPsFWGnKHZmVZb1Vgd1sWQQtVtb5ikcEZTHLa1XJSIjSNFpmYAZ5El4iI2jOfdMGkC9mW90PM7SgxJbb_vM6tjgOXWl66Qp9boeaeysm8erjCneXYY3WIDZj0MvJOxHRh1od4kvnp7iDp6d-Q3EEuQitI-gdHEGY6j1EhKdKU_z2T5ZnANQ4Ejf45GxjThrWsEQoQ5PW5lhh6t25dg7YktHXdVx65Fc6rEsRhW6S0MHUFsgZbk9_Mcg=="
+   }
+  ],
+  "p3": [
+   0.4,
+   0.3,
+   0.3
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 23:07 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "QPR客場後防多名主力傷缺，雖然上輪絕殺屈福特止血，但防線重組下作客難以穩操勝券，賠率3.15未見明顯超值溢價。",
+   "m": "勝負",
+   "o": 3.15,
+   "ev": -0.046,
+   "ps": 0.3029
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.44
+  },
+  "flags": [
+   {
+    "fact": "雷克斯漢姆進攻主力 Callum O'Hare 與 Josh Windass 傷缺，且首席中鋒 Kieffer Moore 連續 10 場陷入入球荒",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "FotMob",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "QPR 防線包括 Jake Clarke-Salter、Jimmy Dunne 及 Dennis Cirkin 多名主力因傷缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "FotMob",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 23:07 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-19T15:00:00Z|Leyton Orient|Notts County": {
+  "summary": "奧連特主場聯賽錄得4連勝但防線連續7場失球，諾士郡近5戰不敗且剛大破彼德堡，惟中場主力芬拿蘭累積黃牌停賽。盤口開平手／半球盤對主隊支持度偏弱，客隊受讓具一定競爭力但欠缺壓倒性值博空間。",
+  "risk": "諾士郡主力中場停賽或削弱中場截擊力，而奧連特連續失球走勢可能引發入球數波動。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQZtJHiVlM2mbs7Ax68PYVf_3lcF6R79ilY5lBrK0K7tBnUPJoHi8iu26HPfR2zV-6qI4W7y_bKoJJGV2tR_ubgdpaJ0-fcBmBud5Gm2ClJJkxDSY2BrJZbMh_S-yJJZ7wbUYKs4tLx9Fo1V0WghrBboEJbx4dvObAYFECM7Kbz04VoVATXgu0u-yHNurKIxV4EwjO4PapbQcVgsIiG4J8rEiDnTDIiaB_t-wf7ozTZm0ckP5qrpmwxA=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElwNN6w-S8sQ5p1zGbDMrD1cdCguZNgvi1COMup8wQIqsexbmOFweDZ3A8CQ-kZYRbHHO--PYL1HAf2mAReAIHXUQYMQn82454I96-KW3ywk1ecS78FI9QVGZ9Pr9npdXTqXQmMZRrCQEQAMdmCn7h50YvifygS9p611qycrEa-hOZdlOgxi-NhitMzeb7byqSDN16KEnyjZLKZchjmWdoXlEBkGxanwuJwuogZi65gwQjp-_B4bKzOg=="
+   }
+  ],
+  "p3": [
+   0.37,
+   0.29,
+   0.34
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 23:09 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客隊中場主力停賽且奧連特主場連勝勢頭強勁，作客全取三分難度不低，且賠率優勢不足。",
+   "m": "勝負",
+   "o": 2.8,
+   "ev": 0.0112,
+   "ps": 0.3612
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  },
+  "flags": [
+   {
+    "fact": "諾士郡中場 Rory Finneran 累積 5 面黃牌停賽缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Sports Mole",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "諾士郡翼鋒 Cal Roberts 因前十字韌帶（ACL）重創季內報銷",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "Sports Mole",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 23:09 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-19T15:00:00Z|Wigan|Peterboro": {
+  "summary": "韋根近期聯賽保持 7 場不敗，上輪作客 3:1 擊敗盧頓展現不俗火力；彼德堡則各項賽事 6 場不勝，上仗主場慘吞諾士郡 4 蛋，防守崩潰。兩隊均受傷兵困擾，但彼德堡防線殘缺且信心低落，盤口開出韋根讓半球偏向主隊合理。",
+  "risk": "韋根中場 Jensen Weir 停賽及多名後防球員傷缺，防線並非固若金湯，存在被偷襲失球的風險。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHENp2vsE4L6C8iRfa87oJ1V5xPlTPM_ZgezU6ZAzJPbvWhzephQOGs4t-UxwwyJmhyDPlLuC0rSPtk2fbNBIhwZqws91rQkx9gazBnijhvAZR3LaELCZUiTFOefpcIEmHjH5hBGYqc9oGSAIlr8ox4zClLaej_2-J8NPbznwaFxNiOQcX2Vig3q0va_RBxszn7Zc04Xr887BMhvnDi1o2H7MIKcutPE1Kf0jVcDTAuKOY="
+   },
+   {
+    "t": "soccer6.co.za",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcgm4g6ZAosQBzJJDF6zwm9FmeX7VfSEXgCfi2z84O3YiidpVSX1kOF6p4DE0g9noTtVhf1VdYg47jQtesX8teV50xWL0JqQcJNjhpg37Aerc0eS1um_hafNiBphJ2uDeOtLQ4MgXAJpS7zQ=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDPuIbkbRSAfaGNWYcFtYLWEeL3jkhY1OMDOhc7RmA4f8qJwJrEHuwcc9YLnaEfL3C2I37Hp6l7ssEZvxUv92Ad0iA4YEFwArycfET1F6Za_h3xdmcVi2Wb1vEhIC7plBlpoGS3wMBjXWF0tYr86nn-NQ_i66LLLq13poNuh2V0AFl21HRkkki2xgs-5rWktk_jVoE9SW6Je8_Op6LS_NzEE3zhVGu5rUJmAo9INyOZbg4LlSZNm7NBHTQy2JFwbERkA=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD4zVWMSNPTt7o3jwr2x7asZ685T7PB1dczJWqDPzJEQrM_l8MJAe7ddxKOpWekRY_LEKl7r8YABVvJVhB0yEFvnXWkhUKRHuiiI2oUe-T_KvsVnrr5I8BfpanuCri82im1P6wEOVgTsHvlfZb4yRDgkZI3lXvin21lxZ7WW35Ux77H0nxGbFOdVDpH0UV6eilm7aACsN-K1eKJcxBCfu2mmCrOnRdd5VgFkhWWSFCink="
+   }
+  ],
+  "p3": [
+   0.42,
+   0.27,
+   0.31
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 23:09 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "彼德堡近 6 場不勝且上輪防線崩潰失 4 球，防線傷兵嚴重，作客難以看好反彈。",
+   "m": "勝負",
+   "o": 3.15,
+   "ev": 0.0094,
+   "ps": 0.3204
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  },
+  "flags": [
+   {
+    "fact": "韋根中場 Jensen Weir 累積黃牌停賽，另有 Ryan Trevitt、Morgan Fox 等多名球員傷缺",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Sports Mole",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "彼德堡中場 Brandon Khela 上半場傷出預計缺陣，夥同 Sam Hughes、Tom O'Connor 等多名防守球員缺席",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.3 球",
+    "src": "Sports Mole",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 23:09 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-19T15:00:00Z|Dundee United|Kilmarnock": {
+  "summary": "登地聯中場萊爾卡梅倫受腿筋傷勢困擾缺陣，球隊上輪亦以0:2不敵聖美倫；客隊基爾馬諾克換帥後狀態顯著回升，新帥大衛格雷領軍首戰告捷且近4場斬獲3勝。盤口主讓半球偏向主隊，但客隊受讓具抗衡力。",
+  "risk": "登地聯中後場傷兵較多，防線穩定度存疑；若基爾馬諾克門將史特積克因傷缺陣，可能加劇失球風險。",
+  "src": [
+   {
+    "t": "thecourier.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBLblmUgNhQmn_x6BSqIe4Sx3_ucM4TYxNq436ErSqxveYezZAh_d3-3qQ9wWygW8kH5asMy2mgAevMkhVx8-NTwbOhklOwXiT9yE4XMPbyzpXDtzjURStKjhOfVzo263di_B-KJqM4ALNDT7Ifa_vdZzI00OOhj_D9TinP7lIXqX7ADKpXTiBN14b0gUUAAcU7uSIwt3lZk_hZbzEkud-hKWXnoxNqDWH04-dY1MF30A="
+   },
+   {
+    "t": "thecourier.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWRYZMPlZBQdVhHzt-doLpROzgdIqFnk43vPgEK3tYzihIgf6mZfwUa149I8ozFpbfbfXQWz3W9c-rqUGrQSIbWAi6NHjWgzNEncH7a0LsWXmC7cSrK68KDj63cTx-JZFVMeE2JdkBySFOugTeayL7vfilxF45nT3r9x4ZMWL-YtMPwEzFCenpDdm5rlYQEyvFTVt-h8YBf02OnBgduGdnVnNvE4RXhuMOG9uYqw=="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfKLla4AFELbK12CxTn5m27W0qqqUybUw-TsR9toPKHxaV9Yu8GdRSPGjcJimMmhliiKOwf0hXpYvX5yVBc0iirMbJrs2SvYX6nFuiyYzNEUgCBY03mNnA_P4EN6p_oPqaI1RJ9qEFFrignLP4EPLGnksp_NtTn8RuBzuSHnCny0OOh4EpeoEn8eUCSNAvQzHUFDCSiLJXG80b0_6Q-jg="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKJMzmkvHJPxhamZD1lZfLILA5KxSlhx785XIHCNLF9Mk26Ht9y6rQJvz6RlNhIN8O-g0eRvEOZaDCRh-ekGulb8r4SxKt-FtCU0xh1oEwXnN2Q-zDCQavTvg-WHHIq7ZfiOvzPjTC1kAv6bhTqXEiTt1uRpT4UNVSJkY_1WB8Rg3XZCidLrIDCEFQQrsfuRyrsAWkQHIWsf2VpZg9Tg=="
+   }
+  ],
+  "p3": [
+   0.47,
+   0.25,
+   0.28
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 23:10 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "基爾馬諾克換帥後近4戰3勝走勢回勇，但作客勝率依然偏低，3.3倍賠率與模型估算基本相符，未見顯著超額價值。",
+   "m": "勝負",
+   "o": 3.3,
+   "ev": -0.1118,
+   "ps": 0.2692
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.67
+  },
+  "flags": [
+   {
+    "fact": "登地聯中場萊爾卡梅倫因腿筋受傷證實缺陣，艾基爾亦上陣成疑",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "The Courier",
+    "date": "2026-12-16",
+    "ok": true
+   },
+   {
+    "fact": "基爾馬諾克由新帥大衛格雷接掌後首戰取勝，近期聯賽取得4戰3勝",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 +0.1 至 +0.3 球",
+    "src": "WhoScored.com",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 23:10 HKT",
+   "odds": []
+  }
  }
 }
