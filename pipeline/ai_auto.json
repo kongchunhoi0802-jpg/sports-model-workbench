@@ -42866,5 +42866,127 @@
    }
   },
   "arena_asof": "2026-12-18 08:03 HKT"
+ },
+ "football|2026-12-19T17:30:00Z|Liverpool|Tottenham": {
+  "summary": "利物浦聯賽近況雖平平，但週中盃賽輪換後主力體力充沛，且主場對熱刺保持18場不敗紀錄。熱刺進攻端受創嚴重，梅迪克、沙維奧及沙維西蒙斯等多名核心前鋒缺陣，作客晏菲路難度極高，主隊勝算稍高但盤口優勢邊際薄弱。",
+  "risk": "利物浦後防核心雲迪克上陣成疑及中場加雲貝治傷缺，若防線失去領袖或會引發防守不穩。",
+  "src": [
+   {
+    "t": "thisisanfield.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaTTgW5d9rnv4YqGMuOLDQaqgHjMmFKNKsWbCqbpR0pZA8KjMib1bsHDsJAje-wMTosBGXZD89hbAl9mWpgcX3oVPVi1GvKR_K-uUUxtqwF8npF6q7Pj1judZTLCswE128tznL2czX6cYA7Ygm4HzXAgNeZxK6z2C-cNBGDzZeyMBHLA4oo_SWUac0upE="
+   },
+   {
+    "t": "tottenhamhotspur.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZJFOPX1qLFeeALQacH9UDHmy2VeQO0qw_xroDAwXy2GtnBNJyWv1JWW-0eKQlPXZ0wCN_fyjx-olhGzpgdJ2WHx6-IGmN7hQ5L-s9MODwVcUiHt0muE5SWTFrxlKVbgVr4iM-mrtm42EWOcHcNqqdWQlPA0M8JqQ5h7cgOPFa4gbtOFjplgkDZgEJs20q7tOChT3KpF3qA_0aGsz6_vS8stFnCzk1_NoZ"
+   },
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFURl5DRVN0vTEhocuD2FJKscubXrK1iDcm6zmoILHYfWcmpOVLigbeew5Eig8usuAkHUd8ZVBlPZJ-iz3XgmeUKxcj03HFPfoB3XbubJXADYrtu32v9BIITms2X3tccSAOeraLCAoOIaOOrp5fGB18c40x0E_Tq1hLPC8jA-i04Cwmd0zPLkyQGKdqX4-G8BTQMLnSpE0HPX6VVeAg9QvUwK68OoY="
+   },
+   {
+    "t": "flashscoreusa.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGanqy8xDfzduFqlJrE-DO6nACIrgpzqhSOO8-FuXU9Z8dDAi2xAXyz-z178WIJrpzfQAkE2V259Jo43trjoXnEqTjkIVGZh2pxi-WwUajoHJ2xbqJ16eydBN4itHuhedFppLaDs5j0Ov02TjD52IxQ-ElUjxBDAAe2JFdVetcHVw9ahqtFjw=="
+   }
+  ],
+  "p3": [
+   0.52,
+   0.25,
+   0.23
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 01:39 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "熱刺近3場聯賽不勝且上仗負於侯城，加上梅迪克、沙維奧及沙維西蒙斯等前場主力全數缺陣，進攻火力嚴重受損，作客凶多吉少。",
+   "m": "勝負",
+   "o": 3.95,
+   "ev": -0.0985,
+   "ps": 0.2282
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.58
+  },
+  "flags": [
+   {
+    "fact": "熱刺進攻核心梅迪克、沙維奧、沙維西蒙斯及奧度拔因傷缺陣",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "Tottenham Hotspur 官網",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "利物浦中場加雲貝治腳跟傷缺陣，中堅雲迪克膝傷上陣成疑",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Tottenham Hotspur 官網",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 01:39 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.625
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "利物浦中場加雲貝治腳跟傷缺陣，中堅雲迪克膝傷上陣成疑",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "Tottenham Hotspur 官網",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "熱刺多名前場及後防球員缺陣（艾達拉比奧約、梅迪克、沙維奧、奧度拔、沙維西蒙斯），杜拿利與雲希基病癒復出",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Tottenham Hotspur 官網",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "利物浦週中英聯盃輪換後主力回歸；熱刺小將威廉斯巴尼斯輪休",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "This Is Anfield",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.515,
+     0.255,
+     0.23
+    ]
+   }
+  }
  }
 }
