@@ -388,7 +388,7 @@ async function renderLog(reload=true){try{renderCost();}catch(e){}
    <div class="card"><div class="k">按日命中</div><div class="v">${dDone.length?fmtP(dWin/dDone.length):'-'}</div><div class="s">賺 ${dWin} 日 / 蝕 ${dLose} 日${dDone.length-dWin-dLose?' / 打和 '+(dDone.length-dWin-dLose)+' 日':''}${(()=>{const f=(((DATA||{}).markets||{}).backtest||{}).filters;const q=f&&f.find(x=>x.dn);return q?`<br>回測（足球勝負）：${fmtP(q.dwin/q.dn)}（${q.dn} 日）`:'';})()}</div></div>
    <div class="card"><div class="k">待定</div><div class="v">${pend.length}</div><div class="s">注額 ${pend.reduce((a,b)=>a+b.stake,0).toFixed(0)}</div></div>`;renderMyRev();
   const chron=bets.filter(b=>b.status!=='待定').slice().sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);let cum=0;
-  const B0=PK.bank||1500,bk=[B0];chron.forEach(b=>bk.push(+(B0+(cum+=pnl(b))).toFixed(2)));
+  const B0=PK.bank||1000,bk=[B0];chron.forEach(b=>bk.push(+(B0+(cum+=pnl(b))).toFixed(2)));
   {let pk=B0,dd=0,ls=0,lsM=0;bk.forEach(v=>{pk=Math.max(pk,v);dd=Math.max(dd,pk-v);});chron.forEach(b=>{if(b.status==='輸'||b.status==='輸半'){ls++;lsM=Math.max(lsM,ls);}else if(WINS.has(b.status))ls=0;});
    const now_=bk[bk.length-1],e=$('#log-bk');if(e)e.innerHTML=chron.length?`而家 <b class="${now_>=B0?'pos':'neg'}">${now_.toFixed(0)}</b>（起始 ${B0}）　最高 ${pk.toFixed(0)}　最大回落 <b class="${dd/pk>0.2?'neg':''}">${dd.toFixed(0)}（${(dd/pk*100).toFixed(0)}%）</b>　最長連輸 ${lsM} 注${dd/pk>0.2?'<br><span class="neg">回落超過兩成，建議減細注碼或者停一停。</span>':''}`:'未有已結算注單。';}
   drawChart('log',$('#log-chart'),{type:'line',data:{labels:['起始'].concat(chron.map(b=>b.date.slice(5))),datasets:[{label:'本金',data:bk,borderColor:'#3ecf8e',backgroundColor:'#3ecf8e22',fill:true,stepped:true,pointRadius:2},{label:'起始本金',data:bk.map(()=>B0),borderColor:'#8d9aa8',borderDash:[4,4],pointRadius:0,fill:false}]},options:chartOpts({})});
@@ -950,7 +950,7 @@ function recOk(m,r){
 
 /* ---------- Init ---------- */
 /* ---------- 今日精選：每日投注指南 ---------- */
-const PK={win:24,n:6,bank:1500,mode:'kelly',sp:'all'};
+const PK={win:24,n:6,bank:1000,mode:'kelly',sp:'all'};
 function pkPois(l,k){let p=Math.exp(-l);for(let i=1;i<=k;i++)p*=l/i;return p;}
 function pkScores(xg){const L=[];for(let h=0;h<=5;h++)for(let a=0;a<=5;a++)L.push([h+'-'+a,pkPois(xg[0],h)*pkPois(xg[1],a)]);return L.sort((x,y)=>y[1]-x[1]).slice(0,4);}
 function pkOU(m,r){let po=0;for(let h=0;h<=10;h++)for(let a=0;a<=10;a++)if(h+a>r.line)po+=pkPois(m.xg[0],h)*pkPois(m.xg[1],a);return r.s==='大'?po:1-po;}
