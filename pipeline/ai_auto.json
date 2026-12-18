@@ -39880,8 +39880,7 @@
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-18 08:11 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-18（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意乙　主隊 Verona 對 客隊 Cremonese，開賽 UTC 2026-12-18T19:30:00Z\n本地模型預期入球：主 1.26　客 1.36\n- 勝負 主勝 ：賠率 1.952，莊家隱含 48.5%，融合模型 50.8%\n- 勝負 和 ：賠率 3.45，莊家隱含 27.5%，融合模型 27.5%\n- 勝負 客勝 ：賠率 3.95，莊家隱含 24.0%，融合模型 21.7%\n- 大小 大 2.5：賠率 1.833，莊家隱含 51.0%，融合模型 51.5%\n- 大小 小 2.5：賠率 1.909，莊家隱含 49.0%，融合模型 48.5%\n- 讓球 主 -0.5：賠率 1.87，莊家隱含 49.5%，融合模型 49.9%\n- 讓球 客 0.5：賠率 1.833，莊家隱含 50.5%，融合模型 50.1%\n本系統過往實盤（模型推介）：大小 實盤 86 注、回報 +5.6%；勝負 實盤 50 注、回報 -12.3%；讓球 實盤 32 注、回報 -18.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。\n莊家 DraftKings：ml [1.9523809523809523, 3.45, 3.95]；sp [-0.5, 1.8695652173913042, 1.8333333333333335]；tot [2.5, 1.8333333333333335, 1.9090909090909092]\n莊家 Winamax (FR)：ml [1.8, 3.2, 3.5]\n莊家 Winamax (DE)：ml [1.86, 3.35, 3.65]\n莊家 Betclic (FR)：ml [1.74, 3.07, 3.88]\n莊家 Unibet (FR)：ml [1.79, 3.15, 3.65]\n莊家 Unibet (SE)：ml [1.93, 3.45, 3.85]；tot [2.5, 1.93, 1.76]\n莊家 William Hill：ml [1.91, 3.4, 3.7]\n莊家 Nordic Bet：ml [1.9, 3.3, 3.9]；tot [2.5, 1.85, 1.85]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：USMNT's Gianluca Busio helps Venezia return to Serie A\nESPN 新聞標題：Ashley Cole 'discouraged' by coaching opportunities in England\nESPN 新聞標題：Ashley Cole wins first match in management as Cesena defeat Catanzaro\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵與停賽**\n* [2026-12-14｜Forebet] 傷兵：Verona 有 S. Korac（十字韌帶）、M. Compagnon（膝韌帶）及 T. Suslov（腿筋）缺陣；Cremonese 傷兵：搵唔到。雙方停賽：搵唔到。\n\n**已公佈或預計首發**\n* [日期不明｜Statz AI] 正式首發未公佈。預計首發：\n  * Verona（4-2-3-1）：Perilli；Zappa、Slotsager、Edmundsson、Frese；Lella、Iannoni；Sezonienko、Harroui、Livramento；Mulattieri。\n  * Cremonese（4-4-1-1）：Fulignati；Lordkipanidze、Bianchetti、Baschirotto、Fellipe Jack；Licina、Tessadri、Pontisso、Lickūnas；Berti；Bonazzoli。\n\n**換教練或輪換**\n* [2026-12-17｜Sky Sport] 兩隊教練分別為 Marco Baroni（Verona）及 Fabio Pecchia（Cremonese），近期冇換教練。輪換消息：搵唔到。\n\n**最近 5 場成績同狀態**\n* [2026-12-17｜Soccer6] Verona 近 5 場 1 勝 2 和 2 負（負和和勝負），上輪作客 0:1 不敵 Südtirol。Cremonese 包含盃賽近 5 場 3 和 2 負（負負和和和），聯賽已 3 連和。\n\n**其他重要新聞**\n* [2026-12-17｜Soccer6] 雙方同得 21 分，分列意乙第 12 及 13 位，Cremonese 前鋒 Bonazzoli 上輪攻入兩球狀態不俗。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」18 次，中 6 次（33%），每注平均回報 -7%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 23 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 26 場嘅勝負機會率比市場差（平均 log loss 差 +0.004，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
+  "arena_asof": "2026-12-18 08:11 HKT"
  },
  "football|2026-12-18T20:00:00Z|West Brom|Sheffield United": {
   "summary": "西布朗聯賽失球僅 20 球為英冠最佳防線，上仗雖打破 11 場不敗但防守底子仍在；錫菲聯近 5 戰錄得 4 和且傷兵名單偏長。歐洲多間莊家將西布朗主勝壓至 1.85 上下，市場對防守戰及主隊小勝或和局預期較高，大球盤口被壓低。",
@@ -43159,6 +43158,79 @@
      0.21
     ]
    }
+  }
+ },
+ "football|2026-12-19T18:30:00Z|Ascoli|Modena": {
+  "summary": "阿斯科利近期錄得三連和，主場維持穩定戰力且預計有逾萬三球迷助威；客隊摩德納雖列聯賽次席，但主力中場布魯格曼（Brugman）停賽兼卡索（Caso）等多名球員傷缺。盤口摩德納作客讓平半至半球，但客勝隱含機率偏高，需提防主隊主場搶分。",
+  "risk": "摩德納近期整體走勢強勁（近5場3勝），若前場早段把握定位球得手，恐逼使阿斯科利壓出進攻而失守。",
+  "src": [
+   {
+    "t": "dazn.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz-w_4xEinBksZyjj0A5ASuBTRPoWGzPxLHd4B5rtBlBEtIJmwoeLCgK93ts-DeE6HdUDvqdH86sMkO2crHW48mZeYXFhAJrzU8bKjGeWU--KnMcRc-olUZrhe0pypaFwW825mbFP5KSkwBriGpKuQDME-2uErg5Iux6Y2EdVPbduulUFCDhkB48IRYvoV4ml4et_vGIv_VkGbz5EoCBEXC-C5jkZYrEfOi6gA3QPWCMYycE3D0EkaXKzY"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMAG8o0UbfQHwpg0jMG37Lz-iqW0IlodS2FuJn_CZnKMpZP745hi9ZlDmLU2yUrDwHkGQW6Zh12Q2p7Z6IhBX1O1dfj8Y4oAcDYZsSDnzajF2xvg6hIMuwdqdhuC1Y6_sKFu8RyJeVRpQ4TnS2TsonJ83SSWNfsvYU6M8adVl6LfeMDjdOzlOlijEov_5m_Hzjdl4QVrByuB9K5_M="
+   },
+   {
+    "t": "bet365.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGal-U2YnaHCMn6mNdre5AGtFx2c07197ty_u4UQrW4Yc58bCxgBEBnsCkbBpQEz7bx0wdiMNQg0n57DZvRHS_H_P15_noCQy34LjVRJ7IoaBTV613yY6ZkKR28zWtdVOR8SdUoFC8rJn2CEW60qpZ-9iUOrP3k7eY1FiAYLjQli8B1PThHIVjWLA5caxlE7J6KdGPXpBoyg1P9cz-lWQkrLxqqDsEMfOSJokc9ElB-kSkgRWE8dbdLOuWM"
+   },
+   {
+    "t": "ilrestodelcarlino.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjY1E3sQOoOxx75BuKa_Yu5bXk5CBFB5iJtTf6rI_VKtibpg2Y-RoaxCnnj3TxLPx7daDmUeWHf3m7TPDdIdsRpjelnIJ8z3UwL8cXuFy7Hgpot9HPCbGBkkI-XX4bmupAsppYz98cCkSFZ7x9OF6D8wYF_5yskGDCVcMXGD-13GA5_dn6u4wWWgCEC-U="
+   }
+  ],
+  "p3": [
+   0.3,
+   0.29,
+   0.41
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 03:41 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "和",
+   "view": "值博",
+   "why": "阿斯科利近5場3度言和，防守黏度高，配合摩德納多名主力傷停影響進攻組織，和局賠率達3.55具不俗防守分流價值。",
+   "m": "勝負",
+   "o": 3.55,
+   "ev": 0.0183,
+   "ps": 0.2868
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.56
+  },
+  "flags": [
+   {
+    "fact": "摩德納中場 Gastón Brugman 停賽，Caso、Sersanti、Stenio 等人因傷缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.15 至 -0.3 球",
+    "src": "DAZN",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "阿斯科利前鋒 Gabriele Gori 及後防 Manuel Alagna 傷缺",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "DAZN",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 03:41 HKT",
+   "odds": []
   }
  }
 }
