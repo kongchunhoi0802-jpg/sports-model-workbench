@@ -41081,528 +41081,6 @@
    "odds": []
   }
  },
- "football|2026-12-18T17:30:00Z|Nurnberg|Osnabruck": {
-  "summary": "紐倫堡近4場不勝但位列第5，面對近5場不勝且深陷降班區的奧斯納貝克仍佔上風。兩隊各有前場傷兵（紐倫堡缺Zoma、客隊缺Kyereh），盤口與模型差距極微，並無明顯取勝邊界。",
-  "risk": "兩隊近期防線均有失球漏洞但近況皆處於低潮，紐倫堡主場能否順利把握機會破密集存在變數。",
-  "src": [
-   {
-    "t": "bulinews.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDJKnnECfjMXhmOWoGKO7yv-JAHZnQjB399CAplJpQIfCk4M6coLUYtJhiLtGL79uwrTseARUtzyzPKLROcfSqNAXDW2IfC903LaUcr9iOit5q0917bESKUiBiGDruTiKp6bNjz-sguxoe0lcPrAKrAWPsYdK4ag=="
-   },
-   {
-    "t": "news.de",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFniUxhp-nAj_6Ln8M8abanLbV2W_8oYjCXs-hc5Cijk-_GZh5gPJvAPyOY7e5eQvXbKB2luPlbzloyQVjWKuLmDxIi4Jo4c8gEf50DcBuIUFGDDOzwX4Jp1VxMJ-9nU__HGgPfifEgpJt_tyIlaGZYHgB7BHUFgkT1_GQu7wTNzUXZQ9pepsfoclC78oZwfg2EpmZpHBL-bXgolqLSRow-w8mrLQ0Jpiv-Ovez"
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP4C7-Lxh1HwIk9oqNHb7U_BUtdGaXPKVcEwL1ZuwK6BHfBb0HPJQPPmLRZ5jWKjusFkt-riKNMf4Mp8M8PWXMH7OAMn6g3cgip1fbs4Q0R1Ue7pJF2qF7jLkYIOjN3Iwe65BUjxHF_jjTl1e7N1ihad6l5Zcg6b20FQqERifDQ33XJsITp-2E2yJerIhgOEAJy8B8MjmecSIcpJ9BUCpB8rk="
-   },
-   {
-    "t": "sofascore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzfEqZvRN-tGqZFd2hcuZPvzfBw1VBW9A0omTW9sA2XviGb_Vuv-UqUhDrHrzk0PleUGRSm8Cq5HOQVdFDB_uiUQyQcqCj507s3o7RAPHBiR_h5Xl05o4xqlqmTrRTbdtLA5ewIu7NRN3hoE23OQcBtfwd9fLJxqFuSFNoBf3dVc8="
-   }
-  ],
-  "p3": [
-   0.505,
-   0.255,
-   0.24
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-18 22:06 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "奧斯納貝克近5場不勝且排在聯賽榜末，加上進攻端有Kyereh傷缺，對賽往績亦處下風，受讓及客勝賠率未見足夠補償。",
-   "m": "勝負",
-   "o": 3.95,
-   "ev": -0.059,
-   "ps": 0.2382
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.62
-  },
-  "flags": [
-   {
-    "fact": "紐倫堡前鋒 Mohamed Ali Zoma 因肩傷繼續缺陣",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.15 球",
-    "src": "Bulinews",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "奧斯納貝克球員 Daniel-Kofi Kyereh 因腳踝受傷缺陣",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "src": "Bulinews",
-    "date": "2026-12-18",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-18 22:06 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-18 08:04 HKT",
-   "lean": [],
-   "p3": [
-    0.52,
-    0.25,
-    0.23
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.6
-   }
-  },
-  "first": {
-   "asof": "2026-12-18 01:42 HKT",
-   "lean": [],
-   "p3": [
-    0.52,
-    0.25,
-    0.23
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.6
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.48,
-     0.29,
-     0.23
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低至中",
-      "o": 3.85
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低至中",
-      "o": 2.3
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "值博",
-     "why": "兩隊近期入球及整體狀態偏弱，主隊亦有傷兵及疑問，和波估計 29% 高於 3.85 賠率約 26% 的保本率；但樣本及首發仍未完全確認。",
-     "m": "勝負",
-     "o": 3.85,
-     "ev": 0.0126,
-     "ps": 0.263
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.52
-    },
-    "summary": "紐倫堡有 Zoma、Grimaldi 缺陣，Otto 出戰成疑，但 Kalogeropoulos 及 Fernández 刑滿復出；奧斯納貝克只有 Wagner 確定缺陣，Fabinski 復出。兩隊近期攻力偏弱，尤其奧斯納貝克近 6 場僅入 1 球，因此我估大 2.5 只有 52%，明顯低於 1.588 所需約 63%，支持小球。主勝估 48%，低於 1.87 所需約 53.5%，而和波估 29%，較 3.85 所需約 26%，所以冷門方向較偏向和波而非客勝。",
-    "flags": [
-     {
-      "fact": "紐倫堡 Zoma 肩傷、Grimaldi 長期傷患缺陣，Otto 出戰成疑；預計首發名單亦未列 Otto，正式首發仍未公布。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.15 至 -0.35 球",
-      "src": "Wett Tipps heute／BuLi-Tipphilfe",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "紐倫堡 Kalogeropoulos 及 Fernández 刑滿復出，兩人均列入 2026-12-16 的預計首發。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.05 至 +0.15 球",
-      "src": "Wett Tipps heute／BuLi-Tipphilfe",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "奧斯納貝克 Wagner 因膝傷缺陣，Fabinski 刑滿復出並列入預計首發。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.10 至 -0.25 球",
-      "src": "Wett Tipps heute／BuLi-Tipphilfe",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "奧斯納貝克最近 5 場為 2 和 3 負，排名第 16；另報道指球隊近 6 場僅入 1 球。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.20 至 -0.40 球",
-      "src": "TuFutbolero",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "紐倫堡最近 5 場為 1 勝 1 和 3 負，並且近 4 場不勝。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.10 至 -0.25 球",
-      "src": "TuFutbolero",
-      "date": "2026-12-17",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.5,
-     0.28,
-     0.22
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.3
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "奧斯納貝克近 6 場只入 1 球，雖然紐倫堡近況不穩，但客隊進攻數據不足以支持 3.85 的客勝投注價值。",
-     "m": "勝負",
-     "o": 3.85,
-     "ev": -0.0693,
-     "ps": 0.2417
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.54
-    },
-    "summary": "紐倫堡有 Zoma、Grimaldi 缺陣，Otto 出戰成疑；預計首發未見 Otto，但正式首發仍未公布，主隊進攻完整度有輕微下調。奧斯納貝克近 6 場只入 1 球，令客隊取勝能力偏弱，但紐倫堡近況亦差，故我估和波 28%，較市場約 24.6% 高約 3.4 個百分點。總入球估計大 2.5 為 54%、小 2.5 為 46%，小球略高於 2.5、2.30 的約 43.5% 保本率，但整體信心偏低。",
-    "flags": [
-     {
-      "fact": "紐倫堡 Zoma 肩傷、Grimaldi 長期傷患缺陣，Otto 出戰成疑；預計首發未列 Otto，而 Kalogeropoulos 及 Fernández 刑滿復出。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "Wett Tipps heute；BuLi-Tipphilfe",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "奧斯納貝克 Wagner 膝傷缺陣，Fabinski 停賽期滿復出。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.1 至 -0.2 球",
-      "src": "Wett Tipps heute",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "奧斯納貝克近 6 場只入 1 球，最近 5 場為 2 和 3 負，現排第 16 位。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.2 至 -0.5 球",
-      "src": "TuFutbolero",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "紐倫堡最近 5 場為 1 勝 1 和 3 負，並且近 4 場不勝。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "TuFutbolero",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "紐倫堡對奧斯納貝克近 11 次交手保持不敗。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.1 至 +0.2 球",
-      "src": "Wettbasis",
-      "date": "2026-12-17",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-18 08:04 HKT"
- },
- "football|2026-12-18T17:30:00Z|Cottbus|Holstein Kiel": {
-  "summary": "基爾易帥由 Mitch Kniat 執教後強勢打出各項賽事 4 連勝，客場作客氣勢正盛；高特布斯受防線等多名傷兵困擾，近 10 戰僅 1 勝且剛遭大敗，盤口客讓半球合理反映基爾優勢。",
-  "risk": "兩隊近十年未曾交手缺乏直接對賽數據，且臨近年底封關戰可能出現戰意波動。",
-  "src": [
-   {
-    "t": "bulinews.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1rwXpTAIazSe1Xfx2vWZ9GUcidRq4JGh8AJdNGy5kMwSxBVk89Ch9bZDow3-jFs7I9eqilNBVh97zixNTNqPlu0kbCeur3RTjUPuGmIws_JaAJ26Sd7qy2cMZatA3SfY7zjZPgsaGvDPQlPEoGgnGgnyy4_bBaO2YWXD_UA=="
-   }
-  ],
-  "p3": [
-   0.21,
-   0.23,
-   0.56
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-18 22:06 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "高特布斯近 10 戰僅 1 勝且防線有多名主力傷缺，面對換帥後迎來 4 連勝的基爾，爆冷本錢不足。",
-   "m": "勝負",
-   "o": 4.1,
-   "ev": -0.1205,
-   "ps": 0.2145
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.65
-  },
-  "flags": [
-   {
-    "fact": "基爾由 Mitch Kniat 接任主教練後，近期於各項賽事錄得 4 連勝（包括德國盃晉級）。",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 +0.1 至 +0.2 球",
-    "src": "Bulinews",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "高特布斯傷兵名單包括 John Tolkin、Ivan Nekic 等，近期 10 戰僅 1 勝且剛大敗予特雷斯登。",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "Bulinews",
-    "date": "2026-12-18",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-18 22:06 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-18 08:07 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "conf": "低至中",
-     "o": 1.952
-    }
-   ],
-   "p3": [
-    0.24,
-    0.245,
-    0.515
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.65
-   }
-  },
-  "first": {
-   "asof": "2026-12-18 01:43 HKT",
-   "lean": [],
-   "p3": [
-    0.245,
-    0.245,
-    0.51
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.64
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.25,
-     0.23,
-     0.52
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低",
-      "o": 1.952
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "不值博",
-     "why": "主勝估 25%，低於 3.50 嘅 28.6% 保本線，科特布斯前後場都有缺員。和局估 23%，亦低於 3.90 嘅 25.6% 保本線。",
-     "m": "勝負",
-     "o": 3.9,
-     "ev": -0.0243,
-     "ps": 0.2502
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.6
-    },
-    "summary": "Bild Sportwetten 12 月 16 日報道科特布斯兩名後衛確認缺陣，主力前鋒 Engelhardt 仍然長期傷缺，而 Tipstop 報道科特布斯近五場只贏一場，基爾各項賽事四連勝。我估基爾客勝 52%，僅略高於 1.952 賠率嘅 51.2% 保本線，而科特布斯後防缺員同前線人腳受限，令我估主勝 25%、主隊 +0.5 為 48%，分別低過相應保本線約 3.6 同 5.5 個百分點。我估大 2.5 為 60%，低過 1.50 賠率嘅保本線 6.7 個百分點，因為基爾上輪入四球只係單場結果，而科特布斯缺少主力射手令主隊入球預期下調。基爾名單仍屬預計首發，科特布斯未有首發資料，Cigerci 會否落選仍然未定。",
-    "flags": [
-     {
-      "fact": "Bild Sportwetten 於 12 月 16 日報道，科特布斯後衛 Luca Erlein 同 Leon Guwara 確認缺陣。",
-      "side": "主",
-      "impact": "中",
-      "rng": "客 +0.0 至 +0.3 預期入球",
-      "src": "Bild Sportwetten",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "LR Online 於 12 月 17 日報道，科特布斯主帥 Wollitz 賽前暗示會調整陣容，Tolcay Cigerci 面臨失去首發位置。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.2 至 0.0 預期入球，視乎 Cigerci 有冇首發",
-      "src": "LR Online",
-      "date": "2026-12-17",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.2,
-     0.22,
-     0.58
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低至中",
-      "o": 1.952
-     },
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "低至中",
-      "o": 1.833
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "主勝賠率 3.5 所需機率約 28.6%，但科特布斯有兩名後衛及主力前鋒 Engelhardt 缺陣，主帥又暗示調整陣容，近期只得 1 勝 1 和 3 負。",
-     "m": "勝負",
-     "o": 3.5,
-     "ev": -0.0947,
-     "ps": 0.2587
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.61
-    },
-    "summary": "科特布斯有 Erlein、Guwara 及長期傷缺的 Engelhardt 缺陣，主帥亦暗示調整陣容及可能棄用 Cigerci；基爾則有連勝近況，並已有一套預計首發。我的客勝機率為 58%，較主盤客勝約 51.2% 高約 6.8 個百分點，主要由科特布斯人腳及陣容不穩、基爾近況較佳所支持。大 2.5 估計 61%，低於 1.5 賠率所需的 66.7%，科特布斯前鋒缺陣令入球上限有下調風險。",
-    "flags": [
-     {
-      "fact": "科特布斯後衛 Luca Erlein、Leon Guwara 確認缺陣，主力前鋒 Erik Engelhardt 長期傷缺。",
-      "side": "主",
-      "impact": "大",
-      "rng": "主隊淨預期入球差 -0.2 至 -0.4 球",
-      "src": "Bild Sportwetten",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "科特布斯主帥 Wollitz 賽前暗示調整陣容，升班功臣 Tolcay Cigerci 面臨棄用。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期入球 -0.1 至 -0.25 球",
-      "src": "LR Online",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "基爾預計以 4-1-4-1 出場，名單包括 Weiner、Rosenboom、Sekine、Madsen、Parduzi、Meffert、Regt、Davidsen、Balzi、Therkelsen 及 Harres；資料未顯示為正式已公布首發。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客隊預期入球 0 至 +0.2 球",
-      "src": "Bild Sportwetten",
-      "date": "2026-12-16",
-      "ok": true
-     },
-     {
-      "fact": "科特布斯最近 5 場為 1 勝 1 和 3 負，上輪 0:3 不敵特雷斯登戴拿模；基爾各項賽事取得 4 連勝，上輪 4:0 擊敗漢諾威 96。",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "科特布斯預期入球 -0.1 至 -0.25 球，基爾預期入球 +0.1 至 +0",
-      "src": "Tipstop",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "科特布斯主帥 Wollitz 記者會批評球員心態受金錢腐化，並透露球隊已決定於冬歇期重組及清洗陣容。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期入球 -0.05 至 -0.15 球",
-      "src": "TAG24",
-      "date": "2026-12-17",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-18 08:07 HKT"
- },
  "football|2026-12-18T19:00:00Z|Telstar|Willem II": {
   "summary": "今場為荷甲榜尾六分護級戰，第16位的特斯達迎戰包尾的威廉二世。特斯達雖有神射手Tyrone Owusu因傷缺陣，但威廉二世聯賽作客已連續8場不勝且有主力門將缺陣。莊家與模型普遍偏向主隊小勝，但鑑於特斯達攻力受損且近5場不勝，盤口主勝水位略偏熱。",
   "risk": "特斯達首席射手Tyrone Owusu缺陣可能嚴重削弱把握力，令主隊即使主導比賽亦難以轉化為入球。",
@@ -42851,5 +42329,536 @@
    }
   },
   "arena_asof": "2026-12-18 08:01 HKT"
+ },
+ "football|2026-12-18T17:30:00Z|Nurnberg|Osnabruck": {
+  "summary": "紐倫堡近 4 場不勝跌至第 5 位，前鋒 Mohamed Ali Zoma 因肩傷缺陣；奧斯納貝克則有中場主力 Kyereh 傷缺。雖然紐倫堡近況稍有回落，但對賽往績保持 11 場不敗，各項盤口與模型差距極小，賠率已充分反映實力差距。",
+  "risk": "紐倫堡近 4 場聯賽未嘗一勝，鋒線入球轉化效率成疑，主場攻堅可能受阻。",
+  "src": [
+   {
+    "t": "bulinews.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5e7kHDwHoLN6GkVYjzVp10arWF2Pdtcke1iEZ-WQJK8RR45kjaAC6B4kt9D8D_AphmivFGGQehE8J3IMmpnoD7BtU36-Ak-DSJVv_7aO36dVgIndG7cZyEyyzBuUD8ng9K7yqYUHMJR_knvbI3Eq0fRH7nfEr6Q=="
+   },
+   {
+    "t": "bundesliga.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5Qid-QS6u0iHwh4VUyeTcTjoOHAwxlbmU-CGXE9MwSKF93xiSs2n2GT9KU8rc5ahpoxpHg9mt02zAVog5huDO037rUjupXcNhrnk1wbAKO6jZOus6CtBEiWBESzmTQpc-IEY-gNKcuz4UwsuUoYzq5zB9U91juk-M5E16z8IMfchy_FLS1Epi6Z9uDsPEoJ-EiqmGNFrkbui5vQWa2HLo"
+   }
+  ],
+  "p3": [
+   0.505,
+   0.255,
+   0.24
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 00:23 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "奧斯納貝克對賽連續 11 場不勝，加上主力中場 Kyereh 缺陣，作客受讓缺乏足夠爆冷基本面支撐。",
+   "m": "勝負",
+   "o": 3.95,
+   "ev": -0.059,
+   "ps": 0.2382
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.615
+  },
+  "flags": [
+   {
+    "fact": "紐倫堡前鋒 Mohamed Ali Zoma 因肩傷缺陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Bulinews",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "奧斯納貝克中場 Daniel-Kofi Kyereh 因腳踝受傷缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Bulinews",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "紐倫堡在各項正式賽事對奧斯納貝克保持連續 11 場不敗",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 +0.1 至 +0.2 球",
+    "src": "Bundesliga",
+    "date": "2026-12-14",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 00:23 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-18 22:06 HKT",
+   "lean": [],
+   "p3": [
+    0.505,
+    0.255,
+    0.24
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.62
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 01:42 HKT",
+   "lean": [],
+   "p3": [
+    0.52,
+    0.25,
+    0.23
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.6
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.48,
+     0.29,
+     0.23
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低至中",
+      "o": 3.85
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 2.3
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "兩隊近期入球及整體狀態偏弱，主隊亦有傷兵及疑問，和波估計 29% 高於 3.85 賠率約 26% 的保本率；但樣本及首發仍未完全確認。",
+     "m": "勝負",
+     "o": 3.85,
+     "ev": 0.0126,
+     "ps": 0.263
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "紐倫堡有 Zoma、Grimaldi 缺陣，Otto 出戰成疑，但 Kalogeropoulos 及 Fernández 刑滿復出；奧斯納貝克只有 Wagner 確定缺陣，Fabinski 復出。兩隊近期攻力偏弱，尤其奧斯納貝克近 6 場僅入 1 球，因此我估大 2.5 只有 52%，明顯低於 1.588 所需約 63%，支持小球。主勝估 48%，低於 1.87 所需約 53.5%，而和波估 29%，較 3.85 所需約 26%，所以冷門方向較偏向和波而非客勝。",
+    "flags": [
+     {
+      "fact": "紐倫堡 Zoma 肩傷、Grimaldi 長期傷患缺陣，Otto 出戰成疑；預計首發名單亦未列 Otto，正式首發仍未公布。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.15 至 -0.35 球",
+      "src": "Wett Tipps heute／BuLi-Tipphilfe",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "紐倫堡 Kalogeropoulos 及 Fernández 刑滿復出，兩人均列入 2026-12-16 的預計首發。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.05 至 +0.15 球",
+      "src": "Wett Tipps heute／BuLi-Tipphilfe",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "奧斯納貝克 Wagner 因膝傷缺陣，Fabinski 刑滿復出並列入預計首發。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.10 至 -0.25 球",
+      "src": "Wett Tipps heute／BuLi-Tipphilfe",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "奧斯納貝克最近 5 場為 2 和 3 負，排名第 16；另報道指球隊近 6 場僅入 1 球。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.20 至 -0.40 球",
+      "src": "TuFutbolero",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "紐倫堡最近 5 場為 1 勝 1 和 3 負，並且近 4 場不勝。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.10 至 -0.25 球",
+      "src": "TuFutbolero",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.5,
+     0.28,
+     0.22
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.3
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "奧斯納貝克近 6 場只入 1 球，雖然紐倫堡近況不穩，但客隊進攻數據不足以支持 3.85 的客勝投注價值。",
+     "m": "勝負",
+     "o": 3.85,
+     "ev": -0.0693,
+     "ps": 0.2417
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.54
+    },
+    "summary": "紐倫堡有 Zoma、Grimaldi 缺陣，Otto 出戰成疑；預計首發未見 Otto，但正式首發仍未公布，主隊進攻完整度有輕微下調。奧斯納貝克近 6 場只入 1 球，令客隊取勝能力偏弱，但紐倫堡近況亦差，故我估和波 28%，較市場約 24.6% 高約 3.4 個百分點。總入球估計大 2.5 為 54%、小 2.5 為 46%，小球略高於 2.5、2.30 的約 43.5% 保本率，但整體信心偏低。",
+    "flags": [
+     {
+      "fact": "紐倫堡 Zoma 肩傷、Grimaldi 長期傷患缺陣，Otto 出戰成疑；預計首發未列 Otto，而 Kalogeropoulos 及 Fernández 刑滿復出。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "Wett Tipps heute；BuLi-Tipphilfe",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "奧斯納貝克 Wagner 膝傷缺陣，Fabinski 停賽期滿復出。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.1 至 -0.2 球",
+      "src": "Wett Tipps heute",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "奧斯納貝克近 6 場只入 1 球，最近 5 場為 2 和 3 負，現排第 16 位。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.5 球",
+      "src": "TuFutbolero",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "紐倫堡最近 5 場為 1 勝 1 和 3 負，並且近 4 場不勝。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "TuFutbolero",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "紐倫堡對奧斯納貝克近 11 次交手保持不敗。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.1 至 +0.2 球",
+      "src": "Wettbasis",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-18 08:04 HKT"
+ },
+ "football|2026-12-18T17:30:00Z|Cottbus|Holstein Kiel": {
+  "summary": "基爾在換帥後表現強勢，新帥Kniat領軍5戰奪4勝且處於4連勝走勢，陣中雖有Tolkin及Nekic傷缺但整體主力齊整。主隊科特布斯近5場輸4場且有Copado、Guttau等多名常規球員缺陣，攻守狀態低迷，盤口開出客讓半球/半一合理反映兩隊實力與狀態差距。",
+  "risk": "基爾作客出戰且剛打入德國盃八強，需提防體能消耗及防線偶有失誤導致失分。",
+  "src": [
+   {
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuMjHTE1-OD4FwBUUj98-ThXG9KmjCf2v2bj-RxIXe4WBf98sFwnoTmhO5QPQdYENv0Ijw9yt-vrhG3JFy5VV0BlGlfOWacvwmBZdfPOQjwvPLX5VFAlFNMpauhLjU8wVRbwvjVgVBUtedSn8j6z4nr3bLsKnZ7Jce7w8YB8xPGhfrWRwz9LAVxeBnYMyLphCkVPA="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhBtPvAeH_4tYOT0WBXQ6nfJAOUmAuOASGMIRcTOPrGz21WDqkYYtUZISVz29ko_ipPvsSZhGNlAEinOjeC5_re3ERTLxau3-bq5rqj36wuouatJRf2RJa0xQBNbvRnv7gj1mFuVUb5fl29hf3wnVRmMb-VZYXPUL2C2Gae-JtSZj_oqhuI-IUWBz2gxBwDmA0y5AFvAqkSlvRWsPpAreJSDFI0fv3qQ7F_FyTpg=="
+   },
+   {
+    "t": "tvevents.org",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWrjg1hWJ8pIQB8qpNRdH6yIhOf3WNVDx9iUJGqzMup_CJnddSgkILZKe4Y7KGVx3x2v7W7a3PrVbuXa9RcSc-2If6bxUudL1bFAxl9PrpmN7FacY_fZO6URT6rwJ5GjfyfhD-lq1ESjnqEIHyfXl_FRO39HwDJ0I="
+   }
+  ],
+  "p3": [
+   0.21,
+   0.23,
+   0.56
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低至中",
+    "o": 1.69
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-19 00:23 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "科特布斯傷兵較多且近5場吞4敗，面對近況4連勝的基爾難有反彈本錢。",
+   "m": "勝負",
+   "o": 4.1,
+   "ev": -0.1205,
+   "ps": 0.2145
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.65
+  },
+  "flags": [
+   {
+    "fact": "基爾早前易帥由Mitch Kniat接任，上任後首5場取得4勝，球隊整體反彈勢頭強勁",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 +0.2 至 +0.4 球",
+    "src": "OneFootball",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "科特布斯多名球員因傷缺陣，包括Copado、Guttau、Engelhardt及Erlein",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.2 至 -0.3 球",
+    "src": "OneFootball",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 00:23 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-18 22:06 HKT",
+   "lean": [],
+   "p3": [
+    0.21,
+    0.23,
+    0.56
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.65
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 01:43 HKT",
+   "lean": [],
+   "p3": [
+    0.245,
+    0.245,
+    0.51
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.64
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.25,
+     0.23,
+     0.52
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 1.952
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "主勝估 25%，低於 3.50 嘅 28.6% 保本線，科特布斯前後場都有缺員。和局估 23%，亦低於 3.90 嘅 25.6% 保本線。",
+     "m": "勝負",
+     "o": 3.9,
+     "ev": -0.0243,
+     "ps": 0.2502
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.6
+    },
+    "summary": "Bild Sportwetten 12 月 16 日報道科特布斯兩名後衛確認缺陣，主力前鋒 Engelhardt 仍然長期傷缺，而 Tipstop 報道科特布斯近五場只贏一場，基爾各項賽事四連勝。我估基爾客勝 52%，僅略高於 1.952 賠率嘅 51.2% 保本線，而科特布斯後防缺員同前線人腳受限，令我估主勝 25%、主隊 +0.5 為 48%，分別低過相應保本線約 3.6 同 5.5 個百分點。我估大 2.5 為 60%，低過 1.50 賠率嘅保本線 6.7 個百分點，因為基爾上輪入四球只係單場結果，而科特布斯缺少主力射手令主隊入球預期下調。基爾名單仍屬預計首發，科特布斯未有首發資料，Cigerci 會否落選仍然未定。",
+    "flags": [
+     {
+      "fact": "Bild Sportwetten 於 12 月 16 日報道，科特布斯後衛 Luca Erlein 同 Leon Guwara 確認缺陣。",
+      "side": "主",
+      "impact": "中",
+      "rng": "客 +0.0 至 +0.3 預期入球",
+      "src": "Bild Sportwetten",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "LR Online 於 12 月 17 日報道，科特布斯主帥 Wollitz 賽前暗示會調整陣容，Tolcay Cigerci 面臨失去首發位置。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.2 至 0.0 預期入球，視乎 Cigerci 有冇首發",
+      "src": "LR Online",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.2,
+     0.22,
+     0.58
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中",
+      "o": 1.952
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低至中",
+      "o": 1.833
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主勝賠率 3.5 所需機率約 28.6%，但科特布斯有兩名後衛及主力前鋒 Engelhardt 缺陣，主帥又暗示調整陣容，近期只得 1 勝 1 和 3 負。",
+     "m": "勝負",
+     "o": 3.5,
+     "ev": -0.0947,
+     "ps": 0.2587
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.61
+    },
+    "summary": "科特布斯有 Erlein、Guwara 及長期傷缺的 Engelhardt 缺陣，主帥亦暗示調整陣容及可能棄用 Cigerci；基爾則有連勝近況，並已有一套預計首發。我的客勝機率為 58%，較主盤客勝約 51.2% 高約 6.8 個百分點，主要由科特布斯人腳及陣容不穩、基爾近況較佳所支持。大 2.5 估計 61%，低於 1.5 賠率所需的 66.7%，科特布斯前鋒缺陣令入球上限有下調風險。",
+    "flags": [
+     {
+      "fact": "科特布斯後衛 Luca Erlein、Leon Guwara 確認缺陣，主力前鋒 Erik Engelhardt 長期傷缺。",
+      "side": "主",
+      "impact": "大",
+      "rng": "主隊淨預期入球差 -0.2 至 -0.4 球",
+      "src": "Bild Sportwetten",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "科特布斯主帥 Wollitz 賽前暗示調整陣容，升班功臣 Tolcay Cigerci 面臨棄用。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期入球 -0.1 至 -0.25 球",
+      "src": "LR Online",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "基爾預計以 4-1-4-1 出場，名單包括 Weiner、Rosenboom、Sekine、Madsen、Parduzi、Meffert、Regt、Davidsen、Balzi、Therkelsen 及 Harres；資料未顯示為正式已公布首發。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客隊預期入球 0 至 +0.2 球",
+      "src": "Bild Sportwetten",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "科特布斯最近 5 場為 1 勝 1 和 3 負，上輪 0:3 不敵特雷斯登戴拿模；基爾各項賽事取得 4 連勝，上輪 4:0 擊敗漢諾威 96。",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "科特布斯預期入球 -0.1 至 -0.25 球，基爾預期入球 +0.1 至 +0",
+      "src": "Tipstop",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "科特布斯主帥 Wollitz 記者會批評球員心態受金錢腐化，並透露球隊已決定於冬歇期重組及清洗陣容。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期入球 -0.05 至 -0.15 球",
+      "src": "TAG24",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-18 08:07 HKT"
  }
 }
