@@ -39622,289 +39622,6 @@
    "odds": []
   }
  },
- "football|2026-12-18T17:30:00Z|Frosinone|Lazio": {
-  "summary": "榜首拉素開季15場不敗作客近3場攻入10球的費辛隆尼。費辛隆尼主力後衛蒙特利斯停賽且比爾利熱亞傷缺，拉素則有蘇達路傷缺及中場輪換預期；市場盤口深度看好大入球（主流盤已開至 3.5 球），與融合模型預期吻合但邊緣優勢極微。",
-  "risk": "拉素隊長薩卡尼出戰成疑（有傷停報導但亦列入預計首發），若缺陣將削弱客隊側翼威脅。",
-  "src": [
-   {
-    "t": "samsports.io",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH00opUkQpxI-lqULLmbhVdA7UeU89udzFlRHXMmynHhnZlRHMSdtSc6BWlYCO93hHmb5atdZTu51YFqBo5Q-1VhlHSdCJHgnIz_ZJbyx465Awu0jkHd_k6OWP4FkJl9nm7-MxH2jmrfkdpyR1zXSBVJEkJX6MIRbNjspKRMXiajC52pDqghdxJDoBb2JRDXUkRPurqHbE="
-   },
-   {
-    "t": "tips.gg",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHkbbmDwOxK2Z05IPmlTAl1rpCiAFPbIaR8sk7IB-JlS2f0oZ7Cm58cX2dq1IUf38vOEIab6oHlQIv1ctX9cpLYFq6binuSu1O4g1bZmnvgp2PDPZJ4pB7HhGcahyIUjsHXJ4j0VndN03PLGBbcSVNra_pwe0QdEZOdqsaUXy03RE="
-   },
-   {
-    "t": "goal.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFay4FvILfQlwWVjIZhOuLONZYKT1e5TVCCbyq0HXdJ7FDM_TdR64CYk3LfYYbsf3xNuGg4wOd-sCbc-jp6HpQdlHz4FP8PXZXxPgUCe47zaGnOnntbWiGrHMcrlZZUgxu7Eco9E15rQ1qF81BBp-OuyeBawhompkiZF7b2r-9EoZMyf8_3ZhWvWr7r2igY1SjKtnIZi75GW5l8_xso3Uc="
-   },
-   {
-    "t": "newsnow.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbVwo-RMFvvAbwfZ9W9fopC3RvZkNrQNOwxmDNkdgMzM3ODEG8b-xn3YPlTscZd-x1zMLgyaogYUYfJlYSEF4r9SYPE7k_f6E49dE2VgGjgd95olkxpr9XA8TkM3mvalYgBQja"
-   }
-  ],
-  "p3": [
-   0.295,
-   0.245,
-   0.46
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-18 08:03 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "費辛隆尼主力守將蒙特利斯停賽對防線打擊大，面對15場不敗的榜首拉素難以爆冷全取三分。",
-   "m": "勝負",
-   "o": 3.0,
-   "ev": -0.1161,
-   "ps": 0.2946
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.722
-  },
-  "flags": [
-   {
-    "fact": "費辛隆尼主力後衛蒙特利斯（I. Monterisi）累積黃牌停賽，前鋒比爾利熱亞受傷缺陣",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "SamSports",
-    "date": "2026-12-17",
-    "ok": true
-   },
-   {
-    "fact": "拉素後衛蘇達路（J. Šutalo）傷缺，且主帥加度素暗示中場將進行輪換",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "src": "Tips.GG",
-    "date": "2026-12-17",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-18 08:03 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-18 01:42 HKT",
-   "lean": [],
-   "p3": [
-    0.3,
-    0.24,
-    0.46
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.71
-   }
-  },
-  "first": {
-   "asof": "2026-12-18 01:42 HKT",
-   "lean": [],
-   "p3": [
-    0.3,
-    0.24,
-    0.46
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.71
-   }
-  },
-  "stage": "late",
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.34,
-     0.22,
-     0.44
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 3.0
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低",
-      "o": 1.741
-     },
-     {
-      "m": "大小",
-      "s": "大",
-      "conf": "低",
-      "o": 1.36
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "費辛隆尼近3場不敗並攻入10球，主勝估計34%，略高於3.0賠率的33.3%保本率；但差距很小，且拉素開季不敗，信心偏低。",
-     "m": "勝負",
-     "o": 3.0,
-     "ev": -0.1161,
-     "ps": 0.2946
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.69
-    },
-    "summary": "費辛隆尼近5場2勝1和2負，近3場不敗並入10球，暫列第6；拉素近5場3勝2和，開季15場不敗、39分居榜首，近況與主場因素令主勝及和局機會高於賠率暗示。估計拉素勝率約44%，低於客勝賠率2.05的保本率48.8%，但差距不足以支持客勝；主勝估計34%，高於3.0賠率所需的33.3%。拉素預計首發列有缺陣的薩卡尼，資料互相矛盾，暫不按確定缺陣大幅調整；市場總入球盤為3.5，所給大小盤為2.5，線位不同，不能直接比較。",
-    "flags": [
-     {
-      "fact": "費辛隆尼前鋒比爾利熱亞膕繩肌受傷、克韋爾納澤缺陣，蒙特利斯累積黃牌停賽；料削弱主隊前場選擇及防線輪換。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.4 球",
-      "src": "SamSports",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "拉素薩卡尼被報道缺陣，但同日預計首發把他列入前場；傷缺與預計首發互相矛盾，無法確認狀態。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.4 球",
-      "src": "SamSports、Goal.com",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "拉素主教練加度素暗示中場人選將輪換，可能改變中場配置。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.0 至 -0.2 球",
-      "src": "The Laziali",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "費辛隆尼近3場不敗並攻入10球，最近5場為2勝1和2負，暫列第6。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 +0.1 至 +0.4 球",
-      "src": "Sofascore",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "拉素最近5場3勝2和，開季15場不敗並以39分居榜首。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 +0.1 至 +0.4 球",
-      "src": "Sofascore",
-      "date": "2026-12-17",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.18,
-     0.22,
-     0.6
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低至中",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "估計主勝機率約 18%，低於 3.0 賠率所需的 33.3%；現有資料沒有足以支持主隊被市場低估的具體事實。",
-     "m": "勝負",
-     "o": 3.0,
-     "ev": -0.1161,
-     "ps": 0.2946
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.62
-    },
-    "summary": "拉素近況明顯較佳，但客勝約 60% 的估計高於市場約 46% 至 49% 的隱含機會率；主要依據是拉素所報 15 場不敗及榜首戰績，惟傷停與預計陣容資料有矛盾，故信心有限。費辛隆尼有兩名球員缺陣及蒙特利斯停賽，拉素則有薩卡尼缺陣；預計首發卻仍列薩卡尼，不能當作已確認陣容。大 2.5 的估計機率約 62%，低於 1.36 賠率所需的 73.5%，不建議追大；兩隊進攻近況雖好，傷停及首發不確定令入球估計更保守。",
-    "flags": [
-     {
-      "fact": "SamSports 於 2026-12-17 報道，費辛隆尼的 Daniel Bîrligea 因膕繩肌受傷缺陣。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期入球 -0.1 至 -0.3 球",
-      "src": "SamSports",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "SamSports 於 2026-12-17 報道，費辛隆尼的 G. Kvernadze 缺陣；報道未說明原因。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主隊預期入球 -0.0 至 -0.2 球",
-      "src": "SamSports",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "SamSports 於 2026-12-17 報道，費辛隆尼的 I. Monterisi 因累積黃牌停賽。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期失球 +0.1 至 +0.3 球",
-      "src": "SamSports",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "SamSports 於 2026-12-17 報道，拉素的 M. Zaccagni 缺陣；同日 Goal.com 預計首發卻列有 Zaccagni，兩則資料互相矛盾。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客隊預期入球 -0.1 至 -0.4 球",
-      "src": "SamSports；Goal.com",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "Tips.GG 於 2026-12-17 報道，拉素的 Alessio Furlanetto 及 Josip Šutalo 因傷缺陣。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客隊預期失球 +0.0 至 +0.2 球",
-      "src": "Tips.GG",
-      "date": "2026-12-17",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-18 08:03 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-18（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：意甲　主隊 Frosinone 對 客隊 Lazio，開賽 UTC 2026-12-18T17:30:00Z\n本地模型預期入球：主 1.61　客 1.89\n- 勝負 主勝 ：賠率 3.0，莊家隱含 30.9%，融合模型 29.5%\n- 勝負 和 ：賠率 3.9，莊家隱含 23.8%，融合模型 24.6%\n- 勝負 客勝 ：賠率 2.05，莊家隱含 45.3%，融合模型 46.0%\n- 大小 大 2.5：賠率 1.36，莊家隱含 70.2%，融合模型 72.2%\n- 大小 小 2.5：賠率 3.2，莊家隱含 29.8%，融合模型 27.8%\n- 讓球 主 0.5：賠率 1.741，莊家隱含 53.5%，融合模型 52.6%\n- 讓球 客 -0.5：賠率 2.0，莊家隱含 46.5%，融合模型 47.4%\n本系統過往實盤（模型推介）：大小 實盤 86 注、回報 +5.6%；勝負 實盤 50 注、回報 -12.3%；讓球 實盤 32 注、回報 -18.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。\n莊家 DraftKings：ml [3.0, 3.9, 2.05]；sp [0.5, 1.7407407407407407, 2.0]；tot [3.5, 1.8, 2.0]\n莊家 Coolbet：ml [2.9, 3.95, 2.23]；tot [3.5, 1.89, 1.92]\n莊家 Unibet (FR)：ml [2.75, 3.7, 2.1]\n莊家 Codere (IT)：ml [2.9, 3.8, 2.23]；tot [3.5, 1.82, 1.85]\n莊家 Winamax (DE)：ml [2.6, 3.85, 2.0]\n莊家 Winamax (FR)：ml [2.6, 3.8, 2.0]\n莊家 Betclic (FR)：ml [2.82, 3.85, 2.15]\n莊家 Pinnacle：ml [3.02, 3.98, 2.23]；tot [3.5, 1.92, 1.97]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more\nESPN 新聞標題：Roma coach Gasperini gets 2-match ban after red card in Lazio loss\nESPN 新聞標題：Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵及停賽**\n* [2026-12-17｜SamSports] 費辛隆尼：比爾利熱亞（Daniel Bîrligea）膕繩肌受傷、克韋爾納澤（G. Kvernadze）缺陣；蒙特利斯（I. Monterisi）累積黃牌停賽。拉素：薩卡尼（M. Zaccagni）缺陣。\n* [2026-12-17｜Tips.GG] 拉素：富蘭尼圖（Alessio Furlanetto）、蘇達路（Josip Šutalo）因傷缺陣。\n\n**已公佈或預計首發**\n* [2026-12-17｜Goal.com] \n  * 費辛隆尼預計（4-3-3）：彭美辛尼；奧約諾、捷達甸尼、卡雲尼、巴卡利亞；馬仙尼、卡路、基迪積美斯；舒密特、施賓、博錫克。\n  * 拉素預計（4-2-3-1）：曼達斯；墨索里尼、利特、普羅夫斯加德、泰華利斯；費達斯、貝拉希恩；泰勒、伊薩臣、諾斯連、薩卡尼。\n\n**換教練或輪換**\n* [2026-12-17｜The Laziali] 無換帥；主教練加度素表示作客艱難，並暗示中場人選將作輪換。\n\n**最近 5 場成績同狀態**\n* [2026-12-17｜Sofascore] \n  * 費辛隆尼：2勝1和2負（近3場不敗攻入10球，暫列第6位）。\n  * 拉素：3勝2和（開季15場不敗積39分高踞榜首）。\n\n**其他重要新聞**\n搵唔到\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」18 次，中 6 次（33%），每注平均回報 -7%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 23 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 26 場嘅勝負機會率比市場差（平均 log loss 差 +0.004，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
- },
  "football|2026-12-18T19:30:00Z|Bayern Munich|Werder Bremen": {
   "summary": "拜仁慕尼黑雖有首席射手哈利卡尼因腳踝受傷缺陣，且近況有所起伏，但不萊梅同樣遭遇嚴重傷停打擊，隊長費度停賽加上韋沙及史達治缺陣。拜仁在一週充分休整下主場優勢依然穩固，盤口深開符合兩隊實力差距。",
   "risk": "哈利卡尼缺陣令拜仁攻力轉化率存在變數，若破密集不順可能出現贏波輸盤情況。",
@@ -42860,5 +42577,294 @@
    }
   },
   "arena_asof": "2026-12-18 08:07 HKT"
+ },
+ "football|2026-12-18T17:30:00Z|Frosinone|Lazio": {
+  "summary": "拉素聯賽近15場不敗走勢強勁，雖然下週有意超盃備戰，但公佈嘅正式首發中薩卡尼、泰華利斯及迪利巴舒魯等主力悉數在陣。主隊費辛隆尼後防主力文迪利斯停賽兼鋒線有傷兵，整體實力處於下風，盤口偏向支持客軍取勝。",
+  "risk": "拉素主帥下週需兼顧意超盃對國米，若比賽中段領先或提早換走主力留力，可能影響擴大比數能力。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1fcaQ5D3cPTsx26KTM4yWHe9UotHYzTEB2v4a2iiMWPNi7l_UOGB8o33yC2ER8_rc_PMhNJzej8qZdAiW698GPW_QjYDX8TAUYtIMTny8sD8yDLW-wlix2D8NJqPTwY54L9-lxPkznP_ZRmB-FSFWNKoS-AE8WVo3ICg5ls5npKtWsttDLl78K69jlzGzEaGa5yOTQI-yQPUW32HeavHKnvFuhrwklxYO2rOm-g=="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8E3E-CTV5lQt-asJwfs5kxjxbiw5eRtJUCz3c9DilczTCuAztln6aPAGmCXAecqx329VYqBneag1pZ8Lmv1ZT_Dw6bYXzZ7mrx7xEXz6f5hEzK0TvB1AF2qSa0R_sYuZNV6vx_owOPv1RifIBZXjcVvL0uHYLfTg9d0E_Q_aezvNnpdrZQVK1cWkuYtGzm8Y9crMnaFYmugPfhCSyiGgr"
+   },
+   {
+    "t": "goal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpuIfo4QqdEmfWSnVyZeQKZXitcQOEV3KUsnD43clZQq1r0M-I2Js2UEkyxLM_6fFMR-g7lnx1qHB8UHUYTd00Zq2zYdeDaOYCkKeUxINMcjTgcOqMts4eDh815AYXE_22A2pHf1_Hyz2FoEUuqk0-Dghg9UyRHi2XiTc8o75CEHZDHkc-GREpPaScNZ6LXGZZPtuXSoiuRYwColu-pCE="
+   },
+   {
+    "t": "livescore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeIt3JfkZX5rXmpO1kE0u3PeZET1J_-zQU3Iipi_tOB5saCKSacR3Yla6-eOXGKVXzWB7gov841vHk-8nlFdJwkKmdSIA2VSazOowdYvEO0Bki2cfjFclVplD3PagN8Vw2M4JES12nL9Orr4zt0JOqxMuxhcj7zBnBVJfqUgFFF9SuHhGo-gkSE1hHSM08iJKikZEfLsp4UFIbuThpOqo1Id_sOFc5XTtZX8CMN6lCYO023C0ipinmqOkbcOAVXz4Tp16SMKkWLbVZ5Is5gFvnNCuTEdo="
+   }
+  ],
+  "p3": [
+   0.28,
+   0.25,
+   0.47
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低",
+    "o": 2.2
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-19 00:52 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "費辛隆尼後防有文迪利斯停賽打擊防守穩定性，面對榜首且陣容齊整嘅拉素難以爆冷。",
+   "m": "勝負",
+   "o": 2.8,
+   "ev": -0.2093,
+   "ps": 0.2824
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.7
+  },
+  "flags": [
+   {
+    "fact": "費辛隆尼後衛文迪利斯停賽，前鋒比歷基亞傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "WhoScored",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "拉素正選名單顯示薩卡尼、泰華利斯及迪利巴舒魯均正選出戰，主力輪休幅度低於預期",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.0 至 +0.1 球",
+    "src": "ESPN",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 00:52 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-18 08:03 HKT",
+   "lean": [],
+   "p3": [
+    0.295,
+    0.245,
+    0.46
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.722
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 01:42 HKT",
+   "lean": [],
+   "p3": [
+    0.3,
+    0.24,
+    0.46
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.71
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.34,
+     0.22,
+     0.44
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 3.0
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 1.741
+     },
+     {
+      "m": "大小",
+      "s": "大",
+      "conf": "低",
+      "o": 1.36
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "費辛隆尼近3場不敗並攻入10球，主勝估計34%，略高於3.0賠率的33.3%保本率；但差距很小，且拉素開季不敗，信心偏低。",
+     "m": "勝負",
+     "o": 3.0,
+     "ev": -0.1161,
+     "ps": 0.2946
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.69
+    },
+    "summary": "費辛隆尼近5場2勝1和2負，近3場不敗並入10球，暫列第6；拉素近5場3勝2和，開季15場不敗、39分居榜首，近況與主場因素令主勝及和局機會高於賠率暗示。估計拉素勝率約44%，低於客勝賠率2.05的保本率48.8%，但差距不足以支持客勝；主勝估計34%，高於3.0賠率所需的33.3%。拉素預計首發列有缺陣的薩卡尼，資料互相矛盾，暫不按確定缺陣大幅調整；市場總入球盤為3.5，所給大小盤為2.5，線位不同，不能直接比較。",
+    "flags": [
+     {
+      "fact": "費辛隆尼前鋒比爾利熱亞膕繩肌受傷、克韋爾納澤缺陣，蒙特利斯累積黃牌停賽；料削弱主隊前場選擇及防線輪換。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.4 球",
+      "src": "SamSports",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "拉素薩卡尼被報道缺陣，但同日預計首發把他列入前場；傷缺與預計首發互相矛盾，無法確認狀態。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.4 球",
+      "src": "SamSports、Goal.com",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "拉素主教練加度素暗示中場人選將輪換，可能改變中場配置。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.0 至 -0.2 球",
+      "src": "The Laziali",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "費辛隆尼近3場不敗並攻入10球，最近5場為2勝1和2負，暫列第6。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.4 球",
+      "src": "Sofascore",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "拉素最近5場3勝2和，開季15場不敗並以39分居榜首。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 +0.1 至 +0.4 球",
+      "src": "Sofascore",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.18,
+     0.22,
+     0.6
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "估計主勝機率約 18%，低於 3.0 賠率所需的 33.3%；現有資料沒有足以支持主隊被市場低估的具體事實。",
+     "m": "勝負",
+     "o": 3.0,
+     "ev": -0.1161,
+     "ps": 0.2946
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.62
+    },
+    "summary": "拉素近況明顯較佳，但客勝約 60% 的估計高於市場約 46% 至 49% 的隱含機會率；主要依據是拉素所報 15 場不敗及榜首戰績，惟傷停與預計陣容資料有矛盾，故信心有限。費辛隆尼有兩名球員缺陣及蒙特利斯停賽，拉素則有薩卡尼缺陣；預計首發卻仍列薩卡尼，不能當作已確認陣容。大 2.5 的估計機率約 62%，低於 1.36 賠率所需的 73.5%，不建議追大；兩隊進攻近況雖好，傷停及首發不確定令入球估計更保守。",
+    "flags": [
+     {
+      "fact": "SamSports 於 2026-12-17 報道，費辛隆尼的 Daniel Bîrligea 因膕繩肌受傷缺陣。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期入球 -0.1 至 -0.3 球",
+      "src": "SamSports",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "SamSports 於 2026-12-17 報道，費辛隆尼的 G. Kvernadze 缺陣；報道未說明原因。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球 -0.0 至 -0.2 球",
+      "src": "SamSports",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "SamSports 於 2026-12-17 報道，費辛隆尼的 I. Monterisi 因累積黃牌停賽。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期失球 +0.1 至 +0.3 球",
+      "src": "SamSports",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "SamSports 於 2026-12-17 報道，拉素的 M. Zaccagni 缺陣；同日 Goal.com 預計首發卻列有 Zaccagni，兩則資料互相矛盾。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客隊預期入球 -0.1 至 -0.4 球",
+      "src": "SamSports；Goal.com",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "Tips.GG 於 2026-12-17 報道，拉素的 Alessio Furlanetto 及 Josip Šutalo 因傷缺陣。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客隊預期失球 +0.0 至 +0.2 球",
+      "src": "Tips.GG",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-18 08:03 HKT"
  }
 }
