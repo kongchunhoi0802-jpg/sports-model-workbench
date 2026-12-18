@@ -23,8 +23,8 @@
   "s": "客勝",
   "line": null,
   "o": 1.42,
-  "ev": 0.038,
-  "ps": 0.731,
+  "ev": 0.0463,
+  "ps": 0.7368,
   "t": "2026-12-18T00:16Z"
  },
  "nba|2026-12-19T00:30:00Z|Detroit Pistons|Cleveland Cavaliers": {
@@ -70,8 +70,8 @@
   "s": "客勝",
   "line": null,
   "o": 1.67,
-  "ev": 0.0715,
-  "ps": 0.6416,
+  "ev": 0.0718,
+  "ps": 0.6418,
   "t": "2026-12-18T02:39Z"
  },
  "nba|2026-12-19T01:00:00Z|Minnesota Timberwolves|Los Angeles Lakers": {
