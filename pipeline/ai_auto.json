@@ -41937,5 +41937,78 @@
   },
   "arena_asof": "2026-12-18 15:14 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-18（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：荷甲　主隊 Telstar 對 客隊 Willem II，開賽 UTC 2026-12-18T19:00:00Z\n本地模型預期入球：主 1.97　客 1.02\n- 勝負 主勝 ：賠率 1.741，莊家隱含 54.5%，融合模型 55.2%\n- 勝負 和 ：賠率 3.95，莊家隱含 24.0%，融合模型 25.1%\n- 勝負 客勝 ：賠率 4.4，莊家隱含 21.5%，融合模型 19.7%\n- 大小 大 2.5：賠率 1.667，莊家隱含 55.8%，融合模型 56.5%\n- 大小 小 2.5：賠率 2.1，莊家隱含 44.2%，融合模型 43.5%\n- 讓球 主 -0.5：賠率 1.69，莊家隱含 54.8%，融合模型 53.8%\n- 讓球 客 0.5：賠率 2.05，莊家隱含 45.2%，融合模型 46.2%\n本系統過往實盤（模型推介）：大小 實盤 86 注、回報 +5.6%；勝負 實盤 50 注、回報 -12.3%；讓球 實盤 32 注、回報 -18.4%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。 / 下次要留意控球同角球佔優唔等於有實質威脅，評估受讓方時要更加着重攻門質量同射正數據。\n莊家 DraftKings：ml [1.7407407407407407, 3.95, 4.4]；sp [-0.5, 1.6896551724137931, 2.05]；tot [2.5, 1.6666666666666665, 2.1]\n莊家 Betsson：ml [1.76, 3.81, 4.19]；tot [2.5, 1.64, 2.14]\n莊家 1xBet：ml [1.79, 4.03, 4.28]；tot [2.5, 1.65, 2.3]\n莊家 Marathon Bet：ml [1.73, 3.9, 4.15]；tot [3.5, 2.5, 1.49]\n莊家 Betclic (FR)：ml [1.67, 3.7, 3.98]\n莊家 888sport：ml [1.75, 3.7, 4.0]\n莊家 Unibet (FR)：ml [1.63, 3.7, 4.0]\n莊家 LeoVegas (SE)：ml [1.66, 3.65, 4.1]；tot [2.5, 1.55, 2.25]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：PSV make improved bid for Kevin De Bruyne, Napoli star open to move - sources\nESPN 新聞標題：Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December\nESPN 新聞標題：Soccer's best 2026-27 kits: The most stylish jerseys you probably missed\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**\n* [日期不明｜Flashscore.com] Telstar 首席射手 Tyrone Owusu、Emirhan Demircan、Gabi Caschili、Jelani Seedorf 因傷出戰成疑。Willem II 門將 Maxime Delanghe 因傷缺陣，Uriel van Aalst（肩傷）同 Finn Stam（腿傷）出戰成疑。停賽名單：搵唔到。\n\n**預計首發**\n* [2026-12-18｜Sportsgambler] \nTelstar（3-2-4-1）：Ronald Koeman；Sem Valk、Abdelnor Soualhia、Marvin Peersman；Gerald Alders、Jeff Hardeveld；Arjany Martha、Isaiah Ahmed、Nils Rossen、Patrick Brouwer；Rui Mendes。\nWillem II（4-2-3-1）：Karst de Leeuw；Hidde ter Avest、Mats Lemmens、Maxim Dekker、Nathan Tjoe-A-On；Calvin Twigt、Kasper Boogaard；Eser Gurbuz、Tonny Vilhena、Vito van Crooij；Devin Haen。\n\n**換教練或輪換**\n* 搵唔到\n\n**最近 5 場成績同狀態**\n* [日期不明｜Flashscore.com] Telstar 近 5 場 2 和 3 負（剛以 1:4 負 PSV），位列第 16 位；Willem II 近 5 場 1 勝 3 和 1 負（上仗 0:0 和海牙），聯賽客場至今 8 戰不勝，排第 18 位榜尾。\n\n**其他重要新聞**\n* [2026-12-15｜Flashscore.com] 這是兩隊 2026 年最後一場荷甲聯賽，Telstar 總監 Leon Annokkée 賽前呼籲球隊以務實態度面對護級戰。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」18 次，中 6 次（33%），每注平均回報 -7%。 你信心「低」嘅傾向 19 注，平均回報 -15%。 你信心「低至中」嘅傾向 23 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 26 場嘅勝負機會率比市場差（平均 log loss 差 +0.004，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
+ },
+ "football|2026-12-19T10:30:00Z|Konyaspor|Eyupspor": {
+  "summary": "根亞後防線雖有 Arif Boşluk 停賽及 Demirbağ、Awaziem 缺陣，但艾伊昂普前線多名攻擊主力（Abdullahi、Michalak、Ndoye）同樣傷缺。艾伊昂普聯賽近 10 戰 9 負且上輪大敗 0:4，狀態極度低迷，主隊勝算甚高，盤口深開合情合理。",
+  "risk": "根亞防線多名中堅傷停或成疑，若後防磨合出錯可能意外失球影響讓球盤走勢。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5o2asrg8yQWR_-D3XY_DBYai3YOOPniKL0tP2SrxPP3paQqBN2EHCLg250mkzXPjKTYAWcpKggvf4vwA33W8F_axOTwJdKgHgP4_RmMfm5vsDMxx2pYyVyXPY9mcGS4Kk2itNE6_ZuPP6oqK3cQDpGpxUA3dSQ6926UUYo-KNXUAI8QQbnZAK9eDbBGDjhXF_aFgA6Q=="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWmiqxtDhkXKfZtvXCwe0iP0KUSjzod7PkeEYnaZs8rEoPTB9chBkJGLzerx2xNzOP5h2qwQj3j_swzjnasVPGaQ7gqqiTDOnVD2fcjlGHWrScoAM4t7AN8B7bhK-zXmuL-WcydC-r9aTXyoQcu_dZJ5zkb3OBFdNG78XSBjoSz82ljdCxX5CsM1r6-5NrVUWWutEGbukGYCmS--Aab9EiW3VRy1Gu2Si-X4QzeDuMKwMbK1JdxFv-vbE="
+   },
+   {
+    "t": "aiscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3lcRiWGV4k8BhRqNBB2Z9NhCApMJGE6q9mhdL6GWAvwrWX5qU2zVe0Lb-pYzzs_buwxkQkC1I4Ul2cUp6IN6g5xV_ll-CN_yWp8qBcGqS8vO0DydKHM67FnGWuPq8FX9iGqfoxLV8siKOL368MXr3XJqgFMw="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbnV1iEdo6vKUpDVcuVikmtxdqy5PNVwAZqNrQ0YndSyBNdG1PF6nLgfxdD8PylSalRspVxmH7kTKbr_JSa6t9qLNJ-eDRqAKcP9ShkC8HpzT-jQR5wlhEMiw8qf35iTzLsPKTZR8MdzILNgRIIvdJbCpf-yVql9ckZcIBJ8genUZiUgnOy7CgpVPlTOk-H_of_OZJ5Xu26gmzYVO0R6Kh65fc"
+   }
+  ],
+  "p3": [
+   0.73,
+   0.18,
+   0.09
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 18:32 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "艾伊昂普近 10 場聯賽狂輸 9 場深陷榜尾，加上多名前鋒傷缺，攻力嚴重受損，難以在客場爆冷。",
+   "m": "勝負",
+   "o": 9.5,
+   "ev": -0.2274,
+   "ps": 0.0813
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  },
+  "flags": [
+   {
+    "fact": "艾伊昂普前鋒 Abdullahi 及 Michalak 傷缺，Ndoye 亦未能列陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "Forebet",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "根亞 Arif Boşluk 紅牌停賽，Demirbağ 及 Awaziem 因傷缺陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "WhoScored.com",
+    "date": "2026-12-16",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-18 18:32 HKT",
+   "odds": []
+  }
  }
 }
