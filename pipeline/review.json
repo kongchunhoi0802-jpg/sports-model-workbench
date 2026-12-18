@@ -28974,5 +28974,127 @@
   ],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-18T20:00:00Z|West Brom|Sheffield United": {
+  "sp": "football",
+  "utc": "2026-12-18T20:00:00Z",
+  "lg": "英冠",
+  "home": "West Brom",
+  "away": "Sheffield United",
+  "res": [
+   2,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.05,
+    "ps": 0.4363,
+    "pnl": 1.0499999999999998,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 0，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.3,
+    "ps": 0.2979,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 0。打和本身就難估。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.85,
+    "ps": 0.2658,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 0 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.25,
+    "ps": 0.4432,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 7 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.625,
+    "ps": 0.5568,
+    "pnl": 0.625,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.0,
+    "ps": 0.4471,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 0，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.714,
+    "ps": 0.5529,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 0 比 7，對手表現好啲，模型高估咗呢邊。模型估呢注有 55% 會中，即係本身都有 45% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "17",
+    "shotsOnTarget": "7",
+    "wonCorners": "7",
+    "possessionPct": "65",
+    "saves": "0",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "3",
+    "shotsOnTarget": "0",
+    "wonCorners": "1",
+    "possessionPct": "35",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "6'",
+    "Goal - Header",
+    "Goal! West Bromwich Albion 1, Sheffield United 0. Harry Whitwell (West Bromwich Albion) header from very close"
+   ],
+   [
+    "52'",
+    "Goal",
+    "Goal! West Bromwich Albion 2, Sheffield United 0. Rabby Nzingoula (West Bromwich Albion) left footed shot from"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
