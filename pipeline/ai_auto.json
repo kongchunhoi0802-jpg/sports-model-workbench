@@ -43303,5 +43303,87 @@
    "asof": "2026-12-19 04:11 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-19T12:00:00Z|Karlsruhe|Dresden": {
+  "summary": "卡斯魯爾近5場聯賽1和4負敬陪榜末，主教練帥位面臨極大下台壓力，加上前鋒Ben Farhat及Moritz Broschinski缺陣，進攻受限。特雷斯登近況3勝2和較穩，但亦有多名後防及中場主力傷缺。盤口客隊微让平手／半球，雙方攻守皆有隱憂，戰局膠着。",
+  "risk": "特雷斯登後防多名球員缺陣（Rossipal、Bünning等），若防線配合不順可能被卡斯魯爾主場反撲破門。",
+  "src": [
+   {
+    "t": "bild.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHolRxvtdooXCJKPHan2GAz7EQ1MNdS9hL9FStUOsp5lkyv8GQfc-0RHSe0MxtnGuQtdz0xTbkPlKgqq53ZtUi6KARAdifwtSuAjeWzJ42DhPTdF9u9ryVPbmYwtcfPSqslsB-oR31UttFwRAPbUHrQfWT3IxJG6C_D3rXSiVLkxNSFOdx13iI4"
+   },
+   {
+    "t": "bundesliga.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9s1w0fPSr_zMLXp3wnhQS4NP6zIQoOWOLXXpF2e-kGPhgrktMrGLcRexW992rZu-6P126WOWXVWjPMKAn810UXbxUEbLPfJFlSfvP-H6qD4yfANaZ_b7kbpN__S4L87I_7Xw3luzK2Gxlnntq8VBl2d-6yoAppoYSMqZWs6agMypRvlK8c7RB6c-OeG29HP9Rmv0Nch9Jv1CeE6S7f5w="
+   },
+   {
+    "t": "bild.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHolRxvtdooXCJKPHan2GAz7EQ1MNdS9hL9FStUOsp5lkyv8GQfc-0RHSe0MxtnGuQtdz0xTbkPlKgqq53ZtUi6KARAdifwtSuAjeWzJ42DhPTdF9u9ryVPbmYwtcfPSqslsB-oR31UttFwRAPbUHrQfWT3IxJG6C_D3rXSiVLkxNSFOdx13iI4"
+   },
+   {
+    "t": "die-neue-welle.de",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfF3dJspjM1kvwUAvLQK5BWrE1y0yOgEb-rolj_lpweVal5j0vbV5M3x3_ZbVyJNvMVxiwE3pS6ceSxL6j0qLQnncc0CQSyzHKCHqk7Rk-FUjN2PEpypL24YEHB0v9Ov9We0Q23NfSiQewZJtWb3K2OyPwqRAWOZk__zmK25zx7W0e3YFeHqf6EsjdeIU="
+   }
+  ],
+  "p3": [
+   0.355,
+   0.275,
+   0.37
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 04:26 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "雖然卡斯魯爾主場有逾2.8萬球迷謝幕支持及主帥保衛戰，但近5場不勝兼有前鋒傷患，面對客隊防守反擊並無明顯把握。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.002,
+   "ps": 0.3629
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  },
+  "flags": [
+   {
+    "fact": "卡斯魯爾前鋒Ben Farhat及Moritz Broschinski因傷缺陣",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "SportSight",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "特雷斯登後防及中場Schmidt、Bünning、Rossipal、Ezeh、Luca Herrmann多達5人傷缺",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "SportSight",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "卡斯魯爾主教練Max Senft帥位危急，僅獲保證留任至本場賽事",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球",
+    "src": "die neue welle",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 04:26 HKT",
+   "odds": []
+  }
  }
 }
