@@ -42979,5 +42979,69 @@
    }
   },
   "arena_asof": "2026-12-18 15:14 HKT"
+ },
+ "football|2026-12-19T18:00:00Z|Alverca|Gil Vicente": {
+  "summary": "阿維卡主力射手卡馬拉狀態良好，陣容相對完整；基維辛迪近兩輪聯賽全敗且一球不入，今仗更有主力右閘艾斯佳奧停賽及後防傷兵問題。各家莊家對客勝與主勝分歧較大，盤口傾向緊湊少交收局面。",
+  "risk": "兩隊近7次交手主場一方未贏過，阿維卡主場往績欠缺壓倒性優勢，提防雙方悶局賽和。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa4grooQYZ2Wt-67WbJrPNtfakrXcVsLlKHzKQZR3xnLzyBgSZmyJL1CzHoniAiQTy3HKsqbUyES5cCNjNcrXQYx3xv4Pb1g5PVz5o3v3ZmVd8sRP8Il1xBaa6WMKrWjMKwBjo3IzKegs0weACNu3PVcaOwYD9wELffZsvILtLUEBqxQVLPoUCq2MRHnqw8EEKxPlkNekZgJo-4ZJqHSPXPX4OHjKjKlDnqHQ="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa4grooQYZ2Wt-67WbJrPNtfakrXcVsLlKHzKQZR3xnLzyBgSZmyJL1CzHoniAiQTy3HKsqbUyES5cCNjNcrXQYx3xv4Pb1g5PVz5o3v3ZmVd8sRP8Il1xBaa6WMKrWjMKwBjo3IzKegs0weACNu3PVcaOwYD9wELffZsvILtLUEBqxQVLPoUCq2MRHnqw8EEKxPlkNekZgJo-4ZJqHSPXPX4OHjKjKlDnqHQ="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa4grooQYZ2Wt-67WbJrPNtfakrXcVsLlKHzKQZR3xnLzyBgSZmyJL1CzHoniAiQTy3HKsqbUyES5cCNjNcrXQYx3xv4Pb1g5PVz5o3v3ZmVd8sRP8Il1xBaa6WMKrWjMKwBjo3IzKegs0weACNu3PVcaOwYD9wELffZsvILtLUEBqxQVLPoUCq2MRHnqw8EEKxPlkNekZgJo-4ZJqHSPXPX4OHjKjKlDnqHQ="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkhvhNMdU3Ak2-huGeZlsYKFDOxfjL5YkwecSconXMtT7U6sxq8XkI05kt6oZRzW7WiKqbNdsZGsRWRvL-6o7a6MasScSIQyP_Lx9z2OmzyKKk1ezmNlyVZMzVo-Kov21q3JuBe-O6HWyjHq5ckw41I8XzQCBvchYxSV0gDk9ATbC3UJipNYkJiQ3p8tZbWhVy5T-svMBxkiYqkDHDtIgfRzRIcY-uvAOAnSM="
+   }
+  ],
+  "p3": [
+   0.36,
+   0.31,
+   0.33
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 02:10 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "基維辛迪進攻端連續兩場食白果陷入低潮，加上正選右閘艾斯佳奧停賽削弱邊路防守，作客要全取三分難度不低。",
+   "m": "勝負",
+   "o": 3.0,
+   "ev": 0.0328,
+   "ps": 0.3443
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.44
+  },
+  "flags": [
+   {
+    "fact": "基維辛迪主力右閘 Ricardo Esgaio 累積黃牌停賽，後防 Tchaptchet 及 Elimbi 因傷缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Sports Mole",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 02:10 HKT",
+   "odds": []
+  }
  }
 }
