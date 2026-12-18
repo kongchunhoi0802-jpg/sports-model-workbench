@@ -42302,5 +42302,84 @@
    "asof": "2026-12-18 22:09 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-19T12:30:00Z|Birmingham|West Ham": {
+  "summary": "韋斯咸多名主力包括隊長 Jarrod Bowen、Edson Álvarez 及 Alphonse Areola 繼續傷缺，上輪更有 Edvin Austbø 受傷，作客戰力受削；伯明翰位列英冠第 5 表現穩健，但亦有中場岩田智輝傷勢成疑。盤口微偏向韋斯咸，但傷兵困擾下客勝承托力有限，整體形勢膠着。",
+  "risk": "韋斯咸前鋒 Pablo Felipe 等輪換球員或有超水準發揮，加上英冠賽事變數大，伯明翰防線傷員或受壓。",
+  "src": [
+   {
+    "t": "whufc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYOluAaaHgjX_lfA6aqM90LI5aqW3mAKMXzy6SD5CO7GYnFrxxVelFmJ5S1-VYGzyyb20qMpm3hoa__AyM5E35UCFaNJNko7kNrF3sz5FT-rcU4VxX3wmP6GKcl6iDmo3KYbcVAHjIIbwSkWI4SLLRltFACunO32tZrIn0k7Lz_5lRx7h5NdQ="
+   },
+   {
+    "t": "whufc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJslY8joE51-OU9GslNRzDl0TJfd0iJ3GFfxltezuI2a299Ftr71IWmLzamo8_emSK1X8ynQHLRw2quecS0TeivFJa3rELDL7ju9FCdjl_TfJcT1_MX2pg9PVqI6Li8-W_DED9wX0kxZGH1YVpi6yotTjixi1GM4J04uBENf9-D1QlnxOJ9G-6Y-HFaQ=="
+   },
+   {
+    "t": "whufc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJslY8joE51-OU9GslNRzDl0TJfd0iJ3GFfxltezuI2a299Ftr71IWmLzamo8_emSK1X8ynQHLRw2quecS0TeivFJa3rELDL7ju9FCdjl_TfJcT1_MX2pg9PVqI6Li8-W_DED9wX0kxZGH1YVpi6yotTjixi1GM4J04uBENf9-D1QlnxOJ9G-6Y-HFaQ=="
+   },
+   {
+    "t": "youtube.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFxSK7asEvoPuJLdcOqStRGJ26N1NViXMJ5NNsMLOlaq9fkCGAlVkAuA3mecr-R3whJ105jL6TwTi7_QRFmgZKiSX14L_2l3ohDu-ztGsah-5AXCcE8ySBygJ7xlF03Ai4"
+   }
+  ],
+  "p3": [
+   0.335,
+   0.28,
+   0.385
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-18 22:36 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "伯明翰主場迎戰傷兵滿營的韋斯咸受讓有一定防守力，但自身亦有主力中場岩田智輝成疑，取勝把握未算充足。",
+   "m": "勝負",
+   "o": 2.8,
+   "ev": -0.1237,
+   "ps": 0.313
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.525
+  },
+  "flags": [
+   {
+    "fact": "韋斯咸隊長 Jarrod Bowen、Edson Álvarez、Kyle Walker-Peters、Alphonse Areola、Keiber Lamadrid 傷缺，Edvin Austbø 上輪受傷預計缺陣",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.15 至 -0.3 球",
+    "src": "West Ham United FC",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "伯明翰後衛 Ethan Laird 膝傷缺陣，中場主力岩田智輝上仗傷出成疑",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "West Ham United FC",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "why": "模型客勝概率（41.0%）高於莊家（38.4%），但韋斯咸包括隊長 Bowen 在內多達 6 名主力傷缺，市場對客隊作客信心保守有具體事實支撐。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-18 22:36 HKT",
+   "odds": []
+  }
  }
 }
