@@ -40798,205 +40798,6 @@
    "odds": []
   }
  },
- "football|2026-12-18T19:00:00Z|Telstar|Willem II": {
-  "summary": "今場為荷甲榜尾六分護級戰，第16位的特斯達迎戰包尾的威廉二世。特斯達雖有神射手Tyrone Owusu因傷缺陣，但威廉二世聯賽作客已連續8場不勝且有主力門將缺陣。莊家與模型普遍偏向主隊小勝，但鑑於特斯達攻力受損且近5場不勝，盤口主勝水位略偏熱。",
-  "risk": "特斯達首席射手Tyrone Owusu缺陣可能嚴重削弱把握力，令主隊即使主導比賽亦難以轉化為入球。",
-  "src": [
-   {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAPgs4_a1tC36iD6-ocwOvqbWRf5nFIMd-HJmFGFSqdlEIl_DQquZtAecDr8_k-r8ZEifpASaBInDv1ddLE4C_fMZ6gDd9uc2WFSmXXq_90KTMvFgUkhNbNx5RjX47Gpx_AXcf0q0PijcL9ncE79IonIDeQ_ginzTjBiCZ-_Zw4zJBnek="
-   },
-   {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKTtL72VAfup7no7fBys160lzd45H2zyEHNM-bwM98Aua567NlmljCAMUnDJceNgDbpIi9Gjv9vxxrTGxiFw2rqXzTLaX4LCtzW59NNK5K7q7XpU8gQHnbIdu4OIIEJKjSGgYcaYHGU2uL9s19Vfqk4t0WcYosxYUNGAuqJu8DGVA1pLLzoMGG0JGpP3hwXY55k1wBS9UmvXxeJZiLpEuxzecazeobgEyB5lpSgO4ZjXdYYSdxEYdH2Q=="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg3S5FkOwXer5jiFWy6VmQ2ws7UGZwjMdbzttsFIv08CfoiALwIpqWebwUUqw5i9XFMnc4qMdgYNA_JQnNJy3DufIz6TJ5bpse-Ev9neGiaSrz_d3tuGgbteCJTA04LVdlj848AUN--PUEtMMPb7BjbVSSkdONtd4zxE7sbKPuC76MVBYDdSlAdc7ylqeOX_t_LF3AUtN-6meRG2GurCuUFtzrEdE="
-   }
-  ],
-  "p3": [
-   0.565,
-   0.245,
-   0.19
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-18 22:07 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "威廉二世聯賽作客連續8場不勝且主力門將傷缺，客戰攻守表現疲弱，4.8倍缺乏足夠勝出說服力。",
-   "m": "勝負",
-   "o": 4.8,
-   "ev": -0.179,
-   "ps": 0.171
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.56
-  },
-  "flags": [
-   {
-    "fact": "特斯達神射手Tyrone Owusu及Gabi Caschili因傷缺陣",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.15 至 -0.3 球",
-    "src": "Flashscore",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "威廉二世主力門將Maxime Delanghe傷缺",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 +0.1 至 +0.25 失球",
-    "src": "Flashscore",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "威廉二世今季聯賽客場連續8場不勝",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "src": "Flashscore",
-    "date": "2026-12-18",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-18 22:07 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-18 15:14 HKT",
-   "lean": [],
-   "p3": [
-    0.55,
-    0.25,
-    0.2
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "first": {
-   "asof": "2026-12-18 03:13 HKT",
-   "lean": [],
-   "p3": [
-    0.52,
-    0.26,
-    0.22
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.57
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.54,
-     0.25,
-     0.21
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客隊近 5 場只輸 1 場，但聯賽客場已 8 戰不勝；目前資料不足以支持其客勝機率高於 4.4 賠率所需的 22.7%。",
-     "m": "勝負",
-     "o": 4.4,
-     "ev": -0.1321,
-     "ps": 0.1973
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.58
-    },
-    "summary": "獨立估計主勝 54%、和局 25%、客勝 21%，與市場去水後約 55%、24%、21% 大致接近；主隊近況差，但客隊聯賽客場 8 戰不勝，抵銷部分主場優勢。預計首發列出多名傷疑球員以外的人選，但首發未確認，亦無可核實的主力名單作比較。大 2.5 估計 58%，低於 1.667 賠率所需的 60%，不列入 lean。現有資料不足以支持有優勢的投注選項。",
-    "flags": [
-     {
-      "fact": "Flashscore 報道兩隊 2026 年最後一場荷甲聯賽；Telstar 總監 Leon Annokkée 賽前呼籲球隊以務實態度面對護級戰。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主隊預期入球 0 至 -0.2 球",
-      "src": "Flashscore.com",
-      "date": "2026-12-15",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": null,
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 3.95
-     },
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "低",
-      "o": 2.05
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "估計客勝率約 22%，略低於 4.4 倍賠率的保本率約 22.7%；客隊受讓則包括和局，估計機會率較高。",
-     "m": "勝負",
-     "o": 4.4,
-     "ev": -0.1321,
-     "ps": 0.1973
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.56
-    },
-    "summary": "我估主勝 49%、和局 29%、客勝 22%；主勝低於市場約 5 個百分點，主要因 Telstar 近況資料雖然偏差，但無日期可核實，而 Willem II 近況同樣缺少日期，不能據此大幅拉高主勝。Sportsgambler 於 12 月 18 日列出預計首發，並非已確認首發；傷停資料無日期，無法確認名單或判斷主力缺陣。和局及客隊受讓有輕微價值，大小球則未達賠率保本門檻。",
-    "flags": [
-     {
-      "fact": "Telstar 總監 Leon Annokkée 賽前呼籲球隊以務實態度面對護級戰；這可能令比賽節奏較保守。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主隊預期入球 -0.0 至 -0.2 球",
-      "src": "Flashscore.com",
-      "date": "2026-12-15",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": true,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-18 15:14 HKT"
- },
  "football|2026-12-19T12:30:00Z|Brentford|Newcastle": {
   "summary": "賓福特近5場3勝2和保持不敗且防線迎回艾查，狀態穩定；紐卡素雖有迪迪治解禁及伊蘭加復操，但主力右閘利夫拿文度腿筋傷缺影響防守平衡。盤口開出主讓半球，模型與莊家預期極為吻合，各方水位並未出現顯著錯價。",
   "risk": "紐卡素上輪作客3:0大勝展現高把握力，若伊蘭加復出提升反擊速度，隨時能在均勢中偷得分數。",
@@ -42988,5 +42789,195 @@
     ]
    }
   }
+ },
+ "football|2026-12-18T19:00:00Z|Telstar|Willem II": {
+  "summary": "Telstar 近期走勢疲弱（近 5 場 2 和 3 負），但 Willem II 作客已連續 8 場不勝且防線遭遇嚴重傷兵潮，兩名主要門將及主力中堅缺陣。盤口普遍開出主讓半球至半一球，市場傾向支持主隊止跌反彈，但兩隊傷兵均多，入球預期需謹慎評估。",
+  "risk": "Telstar 近 5 場未嘗一勝且鋒線亦有傷缺，讓步至半球/半一可能存在破門乏力導致賽和的風險。",
+  "src": [
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhnBgZB9kAhhw-ehjFHi2QvOXi_dJ04hHov11tqUPg0IeQgwRVDpV2TRN4cXAn4m77-MehRS9KGW2HnMab8geCvi5Z-5hTQeFs4SRQZMeC4xkmfdKgZc0gL57S35r35qI-B4MPFU6bWU4vycpWIfk="
+   },
+   {
+    "t": "footybets.io",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbl2i7A5m6SbH-uTpbQLggPH0Ju4FDfLP3JRb2Gd60F9aKQJqWSCvoC2kmMN1gwu3N1_OCRe63-NdN3cs8yVOwaLWn1blNrWJQpbPT30vVbiyYl-tIbeLw4HpBARYeiid4muswe2QkF19uaTMsZGweNiKatcho1XhZRt_hdS6A"
+   },
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGcGQhoBaavfHEeDFbK0JSa23cxFUJyp1jZDPbmaE0L0GOzua-lTEUKx_qYdOgKHvO8X7W1RZGvaFA8fVXBysA7N1D7Ih3kDb-LmgVPmGL9DN2cUwQs-vnHzwUubPdw-QIAENIZlYipgBJVKoy-FLtNxzAGRQ8jBwEhrlK37l3M5aM7w=="
+   }
+  ],
+  "p3": [
+   0.57,
+   0.24,
+   0.19
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 01:54 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Willem II 門將 Maxime Delanghe 及 Thomas Didillon-Hödl 同時缺陣，後防亦有 Justin Hoogma 等傷缺，加上客場 8 場不勝，客勝爆冷條件不足。",
+   "m": "勝負",
+   "o": 4.8,
+   "ev": -0.179,
+   "ps": 0.171
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.56
+  },
+  "flags": [
+   {
+    "fact": "Willem II 後防與門將嚴重減員，Maxime Delanghe、Thomas Didillon-Hödl、Finn Stam 及 Justin Hoogma 因傷缺陣，預計由青年門將 Karst de Leeuw 把關",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "FotMob",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "Telstar 有 Tyrone Owusu、Gabi Caschili、Emirhan Demircan、Jelani Seedorf 及 Nökkvi Thorisson 共 5 名球員因傷缺陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "FotMob",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 01:54 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-18 22:07 HKT",
+   "lean": [],
+   "p3": [
+    0.565,
+    0.245,
+    0.19
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.56
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 03:13 HKT",
+   "lean": [],
+   "p3": [
+    0.52,
+    0.26,
+    0.22
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.57
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.54,
+     0.25,
+     0.21
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客隊近 5 場只輸 1 場，但聯賽客場已 8 戰不勝；目前資料不足以支持其客勝機率高於 4.4 賠率所需的 22.7%。",
+     "m": "勝負",
+     "o": 4.4,
+     "ev": -0.1321,
+     "ps": 0.1973
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    },
+    "summary": "獨立估計主勝 54%、和局 25%、客勝 21%，與市場去水後約 55%、24%、21% 大致接近；主隊近況差，但客隊聯賽客場 8 戰不勝，抵銷部分主場優勢。預計首發列出多名傷疑球員以外的人選，但首發未確認，亦無可核實的主力名單作比較。大 2.5 估計 58%，低於 1.667 賠率所需的 60%，不列入 lean。現有資料不足以支持有優勢的投注選項。",
+    "flags": [
+     {
+      "fact": "Flashscore 報道兩隊 2026 年最後一場荷甲聯賽；Telstar 總監 Leon Annokkée 賽前呼籲球隊以務實態度面對護級戰。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球 0 至 -0.2 球",
+      "src": "Flashscore.com",
+      "date": "2026-12-15",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": null,
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.95
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 2.05
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "估計客勝率約 22%，略低於 4.4 倍賠率的保本率約 22.7%；客隊受讓則包括和局，估計機會率較高。",
+     "m": "勝負",
+     "o": 4.4,
+     "ev": -0.1321,
+     "ps": 0.1973
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "summary": "我估主勝 49%、和局 29%、客勝 22%；主勝低於市場約 5 個百分點，主要因 Telstar 近況資料雖然偏差，但無日期可核實，而 Willem II 近況同樣缺少日期，不能據此大幅拉高主勝。Sportsgambler 於 12 月 18 日列出預計首發，並非已確認首發；傷停資料無日期，無法確認名單或判斷主力缺陣。和局及客隊受讓有輕微價值，大小球則未達賠率保本門檻。",
+    "flags": [
+     {
+      "fact": "Telstar 總監 Leon Annokkée 賽前呼籲球隊以務實態度面對護級戰；這可能令比賽節奏較保守。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球 -0.0 至 -0.2 球",
+      "src": "Flashscore.com",
+      "date": "2026-12-15",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": true,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-18 15:14 HKT"
  }
 }
