@@ -48081,5 +48081,85 @@
    "asof": "2026-12-19 23:27 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-20T15:30:00Z|Nacional|Moreirense": {
+  "summary": "葡超中游對決，國民隊與摩里倫斯積分僅差 1 分，但兩隊近期防線均不穩，主隊近 7 場主場場均失 2 球、客隊近 7 場客場場均失 1.86 球。國民隊近 5 場 3 勝 2 負略佔上風，摩里倫斯則僅 1 勝 1 和 3 負；傷兵與預計首發未見重大矛盾，惟最新消息多缺明確發布日期。盤口方面，融合模型微傾客勝（33.9% 對莊家隱含 32.1%）與大分（40.8%），但整體優勢有限，宜審慎控制注碼。",
+  "risk": "最新傷兵與首發消息缺少發布日期，且兩隊實際入球門檻未必如模型般容易突破 2.5 球。",
+  "src": [
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk6k06YgBRu4kRvhYCXJjPAyfGw2flW_VJVyDjO-106-8hGK6k4j4lHOmye_KIpg4uxYKtDmh6SdBuHGV5z53PpRH97wJqg-z7_lYZTFhsyuHHu5HN7ZNqqu3w4vaGeHLFZT34pdyruh_-vjj1xDMjdA=="
+   },
+   {
+    "t": "oddspedia.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs9VzqIUsrpPh6DdLw9gC5cf8qBYus_HEGkd5lfx4Bk1BZ0tMmCs4xCAJMHoMtGxlPQgYO7ew-VPpUscfhQzZuLkr4mnp2bVdRspnLG5VCRcnkAoB9lJ4iJrk0PBiaExlbNilzqMF7whvbReSG7w9C"
+   },
+   {
+    "t": "aiscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqe7Jg1em8GYGPA1_7a5c5ZtN__8KaLzRA9bAcu1u6wbG-I6jWvKdSTH_zUfc5ExXTegobIXSrSMNu5H2iAvtWK-1ge4XtN6yYfchn1BiTb1tovmkWliKN-kSLRXMcI5gNcd916-R4SFoTch6Rzua7z3VFXgI4EQsWt1-twDpEMA=="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnomBb7cvinKmCmRiphu10xf2lDp97VEHoaANb9l14U8uXGNWZ7Y3zaI3q5gnz0uS3UL_PHUXi4cfq2LuUNwqf-oNEkpBMdPKOgWeHsoQud2bKJSz2dKhiWr2PBZSFebpKgobwqVUmLjpSvPn-acKX1R3b-H3njqrauiNmufC9eo69897wpIPufWT6MwLB6JEk0TsC9dFh_b4VLYbIG-7orPhw7A=="
+   }
+  ],
+  "p3": [
+   0.351,
+   0.31,
+   0.339
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低",
+    "o": 2.35
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-19 23:38 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "賠率 2.95 屬冷門區間，融合模型略高於莊家隱含 1.8 個百分點，但客隊近 5 場僅 1 勝且欠缺明確近期傷停日期佐證，優勢未夠紮實。",
+   "m": "勝負",
+   "o": 2.95,
+   "ev": 0.0003,
+   "ps": 0.3391
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.408
+  },
+  "flags": [
+   {
+    "fact": "國民隊傷兵包括 Filipe Soares、Léo Santos；摩里倫斯傷兵包括 Kiko、Kiko Bondoso（停賽未見）",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球，客 -0.1 至 -0.2 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "兩隊積分僅差 1 分，國民隊近 7 場主場場均失 2 球，摩里倫斯近 7 場客場場均失 1.86 球",
+    "side": "兩隊",
+    "impact": "中",
+    "rng": "兩隊合計 +0.1 至 +0.3 球",
+    "src": "OddAlerts",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 23:38 HKT",
+   "odds": []
+  }
  }
 }
