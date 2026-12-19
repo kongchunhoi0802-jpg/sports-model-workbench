@@ -19,7 +19,7 @@ P=[('RELAY_ANY','relay','gemini'),
    ('OPENAI_API_KEY','https://api.openai.com/v1/chat/completions','gpt-4o-search-preview'),
    ('GEMINI_API_KEY','https://generativelanguage.googleapis.com/v1beta/openai/chat/completions','gemini-2.5-flash'),
    ('DEEPSEEK_API_KEY','https://api.deepseek.com/chat/completions','deepseek-v4-pro')]
-NOSEARCH={'DEEPSEEK_API_KEY'}
+NOSEARCH={'DEEPSEEK_API_KEY','RELAY2_API_KEY'}  # RELAY2 只喺後備（唔上網 deepseek）時用作 prov
 prov=next(((k,u,m) for k,u,m in P if os.environ.get(k)),None)
 D=json.load(open('data.json'));M=D['markets']
 cache=json.load(open('ai_auto.json')) if os.path.exists('ai_auto.json') else {}
@@ -263,15 +263,18 @@ def call(sp,m):
     if prov[0]=='RELAY_ANY':
         try: return call_relay(sp,m)
         except Exception as e:
-            if not os.environ.get('DEEPSEEK_API_KEY'): raise
+            if not (os.environ.get('RELAY2_API_KEY') or os.environ.get('DEEPSEEK_API_KEY')): raise
             print('AI relay fail, fallback DeepSeek',repr(e)[:150])
             return call_ds(sp,m)
     return call_ds(sp,m)
 def call_ds(sp,m):
     global prov
     if prov[0]=='RELAY_ANY':
-        old=prov;prov=('DEEPSEEK_API_KEY','https://api.deepseek.com/chat/completions','deepseek-v4-pro')
-        try: v=call_inner(sp,m);v['_by']='deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）';return v
+        old=prov
+        # 12/19 起：後備改用詞元流墟（RELAY2）嘅 deepseek-v4-pro；DeepSeek 官方戶口冇餘額（402），只喺冇 RELAY2 時先用
+        prov=(('RELAY2_API_KEY',(os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com').rstrip('/')+'/v1/chat/completions','deepseek-v4-pro') if os.environ.get('RELAY2_API_KEY')
+              else ('DEEPSEEK_API_KEY','https://api.deepseek.com/chat/completions','deepseek-v4-pro'))
+        try: v=call_inner(sp,m);v['_by']='deepseek-v4-pro（%s，無上網，只用系統數據；主 AI 搜尋失敗）' % ('經詞元流墟' if prov[0]=='RELAY2_API_KEY' else 'DeepSeek 官方');USED['deepseek-v4-pro']=USED.get('deepseek-v4-pro',0)+1;return v
         finally: prov=old
     return call_inner(sp,m)
 def call_inner(sp,m):
