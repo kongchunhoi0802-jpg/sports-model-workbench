@@ -39180,7 +39180,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-19T19:45:00Z|Lommel SK|RAAL La Louviere": {
   "sp": "football",
@@ -39592,7 +39592,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-19T20:00:00Z|Utrecht|Heerenveen": {
   "sp": "football",
@@ -39704,7 +39704,7 @@
   "ev": [],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-19T20:00:00Z|Almeria|Valladolid": {
   "sp": "football",
@@ -39833,6 +39833,129 @@
     "78'",
     "Penalty - Scored",
     "Sergio Arribas (Almería) Penalty - Scored at 78'"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 2
+ },
+ "football|2026-12-19T20:30:00Z|Arouca|Casa Pia": {
+  "sp": "football",
+  "utc": "2026-12-19T20:30:00Z",
+  "lg": "葡超",
+  "home": "Arouca",
+  "away": "Casa Pia",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.25,
+    "ps": 0.4861,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 5，雙方表現接近，細節決定勝負。模型估呢注有 49% 會中，即係本身都有 51% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.3,
+    "ps": 0.294,
+    "pnl": 2.3,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 4，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.25,
+    "ps": 0.2198,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 4，雙方表現接近，細節決定勝負。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.909,
+    "ps": 0.4643,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共射門 35 次、射正 9 次，兩個門將救咗 7 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 46% 會中，即係本身都有 54% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.833,
+    "ps": 0.5357,
+    "pnl": 0.833,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 9 次，但入咗 2 球。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.1,
+    "ps": 0.4098,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 5，雙方表現接近，細節決定勝負。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.645,
+    "ps": 0.5902,
+    "pnl": 0.645,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 4，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "22",
+    "shotsOnTarget": "4",
+    "wonCorners": "9",
+    "possessionPct": "70.5",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "13",
+    "shotsOnTarget": "5",
+    "wonCorners": "3",
+    "possessionPct": "29.5",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "4'",
+    "Penalty - Scored",
+    "Goal! Arouca 0, Casa Pia 1. Jérémy Livolant (Casa Pia) converts the penalty with a right footed shot to the ce"
+   ],
+   [
+    "14'",
+    "Penalty - Scored",
+    "Goal! Arouca 1, Casa Pia 1. Barbero (Arouca) converts the penalty with a right footed shot to the bottom left "
    ]
   ],
   "v": 2,
