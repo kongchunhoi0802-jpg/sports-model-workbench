@@ -1,89 +1,4 @@
 {
- "nba|2026-12-19T00:00:00Z|Charlotte Hornets|Oklahoma City Thunder": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.67,
-  "ev": 0.1054,
-  "ps": 0.6619,
-  "t": "2026-12-18T00:16Z"
- },
- "nba|2026-12-19T00:00:00Z|Washington Wizards|New York Knicks": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.42,
-  "ev": 0.1421,
-  "ps": 0.8043,
-  "t": "2026-12-18T22:28Z"
- },
- "nba|2026-12-19T00:30:00Z|Detroit Pistons|Cleveland Cavaliers": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 2.06,
-  "ev": 0.1007,
-  "ps": 0.5343,
-  "t": "2026-12-18T00:35Z"
- },
- "nba|2026-12-19T00:30:00Z|Brooklyn Nets|Orlando Magic": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.69,
-  "ev": 0.1139,
-  "ps": 0.6591,
-  "t": "2026-12-18T13:50Z"
- },
- "nba|2026-12-19T00:30:00Z|Boston Celtics|Utah Jazz": {
-  "m": "勝負",
-  "s": "主勝",
-  "line": null,
-  "o": 1.16,
-  "ev": 0.0017,
-  "ps": 0.8635,
-  "t": "2026-12-18T00:35Z",
-  "out": "2026-12-18T00:51Z"
- },
- "nba|2026-12-19T00:00:00Z|Toronto Raptors|Golden State Warriors": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.98,
-  "ev": 0.0096,
-  "ps": 0.5099,
-  "t": "2026-12-18T00:51Z",
-  "out": "2026-12-18T01:06Z"
- },
- "nba|2026-12-19T01:00:00Z|Memphis Grizzlies|Houston Rockets": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.67,
-  "ev": 0.1677,
-  "ps": 0.6992,
-  "t": "2026-12-18T02:39Z"
- },
- "nba|2026-12-19T01:00:00Z|Minnesota Timberwolves|Los Angeles Lakers": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 2.11,
-  "ev": 0.109,
-  "ps": 0.5256,
-  "t": "2026-12-18T20:56Z",
-  "out": "2026-12-18T22:28Z"
- },
- "nba|2026-12-19T01:00:00Z|Milwaukee Bucks|Phoenix Suns": {
-  "m": "大小",
-  "s": "大",
-  "line": 226.5,
-  "o": 1.943,
-  "ev": 0.0456,
-  "ps": 0.538,
-  "t": "2026-12-18T03:39Z",
-  "out": "2026-12-18T06:28Z"
- },
  "football|2026-12-19T17:30:00Z|Liverpool|Tottenham": {
   "m": "大小",
   "s": "大",
@@ -92,5 +7,50 @@
   "ev": 0.05,
   "ps": 0.6213,
   "t": "2026-12-18T19:10Z"
+ },
+ "football|2026-12-19T15:00:00Z|Leyton Orient|Notts County": {
+  "m": "大小",
+  "s": "大",
+  "line": 2.5,
+  "o": 1.96,
+  "ev": 0.039,
+  "ps": 0.5301,
+  "t": "2026-12-19T00:28Z"
+ },
+ "football|2026-12-19T15:00:00Z|Middlesbrough|Portsmouth": {
+  "m": "大小",
+  "s": "大",
+  "line": 2.5,
+  "o": 1.8,
+  "ev": 0.0352,
+  "ps": 0.5751,
+  "t": "2026-12-19T00:28Z"
+ },
+ "football|2026-12-19T10:30:00Z|Konyaspor|Eyupspor": {
+  "m": "大小",
+  "s": "大",
+  "line": 2.5,
+  "o": 1.84,
+  "ev": 0.0324,
+  "ps": 0.5611,
+  "t": "2026-12-19T00:28Z"
+ },
+ "football|2026-12-19T15:00:00Z|AFC Wimbledon|Oxford": {
+  "m": "大小",
+  "s": "大",
+  "line": 2.5,
+  "o": 1.87,
+  "ev": 0.0286,
+  "ps": 0.5552,
+  "t": "2026-12-19T00:28Z"
+ },
+ "football|2026-12-19T15:00:00Z|Leeds|Fulham": {
+  "m": "大小",
+  "s": "大",
+  "line": 2.5,
+  "o": 2.08,
+  "ev": 0.0264,
+  "ps": 0.5066,
+  "t": "2026-12-19T00:28Z"
  }
 }
