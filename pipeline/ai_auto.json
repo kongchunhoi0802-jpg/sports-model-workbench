@@ -46210,5 +46210,45 @@
   "nd": true,
   "veto": [],
   "xp": null
+ },
+ "football|2026-12-19T14:00:00Z|Vicenza|Sudtirol": {
+  "summary": "Vicenza 同 Sudtirol 嘅模型預期入球接近（1.20 對 1.27），勝負盤口冇明顯分野；融合模型只係略為睇好主勝（36.9%），但同市場隱含差距細，而且多家莊家主勝賠率分散。由於未有最近兩星期、有日期嘅傷停或輪換事實可核實，本場屬資料不足，系統唔會採用呢場嘅概率同否決。",
+  "risk": "主要風險係冇近期有日期嘅實質傷停或輪換事實，而且模型與市場差距太細，任何一方都冇明確值博 edge。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 16:12 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "主勝賠率 2.75 屬冷門，融合模型 36.9% 略高於莊家隱含 34.2%，但差距只有約 2.7 個百分點，加上其他莊家主勝賠率更低，市場並無一致低估主勝。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": 0.0149,
+   "ps": 0.3691
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.449
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null
  }
 }
