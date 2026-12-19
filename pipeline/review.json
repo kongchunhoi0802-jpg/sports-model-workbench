@@ -39052,6 +39052,413 @@
   ],
   "v": 2,
   "ai": null,
+  "ait": 2
+ },
+ "football|2026-12-19T19:45:00Z|Roma|Juventus": {
+  "sp": "football",
+  "utc": "2026-12-19T19:45:00Z",
+  "lg": "意甲",
+  "home": "Roma",
+  "away": "Juventus",
+  "res": [
+   0,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.1,
+    "ps": 0.4775,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 5 比 10，對手表現好啲，模型高估咗呢邊。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.2,
+    "ps": 0.2788,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 10。打和本身就難估。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.45,
+    "ps": 0.2437,
+    "pnl": 2.45,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 10 比 5，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.741,
+    "ps": 0.5611,
+    "pnl": 0.741,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 15 次，入咗 3 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.05,
+    "ps": 0.4389,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 15 次，比賽好開放，模型低估咗入球。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.05,
+    "ps": 0.4222,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 5 比 10，對手表現好啲，模型高估咗呢邊。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.69,
+    "ps": 0.5778,
+    "pnl": 0.69,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 10 比 5，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "5",
+    "wonCorners": "8",
+    "possessionPct": "65.3",
+    "saves": "7",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "16",
+    "shotsOnTarget": "10",
+    "wonCorners": "3",
+    "possessionPct": "34.7",
+    "saves": "6",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "18'",
+    "Goal",
+    "Goal! Roma 0, Juventus 1. Randal Kolo Muani (Juventus) right footed shot from the centre of the box to the bot"
+   ],
+   [
+    "42'",
+    "Penalty - Scored",
+    "Goal! Roma 0, Juventus 2. Nick Woltemade (Juventus) converts the penalty with a right footed shot to the botto"
+   ],
+   [
+    "79'",
+    "Goal",
+    "Goal! Roma 0, Juventus 3. Francisco Conceição (Juventus) right footed shot from the right side of the six yard"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
   "ait": 1
+ },
+ "football|2026-12-19T19:45:00Z|Lommel SK|RAAL La Louviere": {
+  "sp": "football",
+  "utc": "2026-12-19T19:45:00Z",
+  "lg": "比甲",
+  "home": "Lommel SK",
+  "away": "RAAL La Louviere",
+  "res": [
+   3,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.5,
+    "ps": 0.3779,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 5，雙方表現接近，細節決定勝負。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.45,
+    "ps": 0.2839,
+    "pnl": 2.45,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 5 比 7，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.7,
+    "ps": 0.3381,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 7，雙方表現接近，細節決定勝負。模型估呢注有 34% 會中，即係本身都有 66% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.534,
+    "pnl": 0.769,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 12 次，入咗 6 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.466,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 12 次，比賽好開放，模型低估咗入球。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.35,
+    "ps": 0.3635,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 5，雙方表現接近，細節決定勝負。模型估呢注有 36% 會中，即係本身都有 64% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.513,
+    "ps": 0.6365,
+    "pnl": 0.513,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 5 比 7，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "16",
+    "shotsOnTarget": "7",
+    "wonCorners": "5",
+    "possessionPct": "66.6",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "5",
+    "wonCorners": "0",
+    "possessionPct": "33.4",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "39'",
+    "Goal",
+    "Don-Angelo Konadu (Lommel SK) Goal at 39'"
+   ],
+   [
+    "45'+1'",
+    "Goal",
+    "Zsombor Gruber (RAAL La Louvière) Goal at 45'+1'"
+   ],
+   [
+    "48'",
+    "Goal",
+    "Lucas Schoofs (Lommel SK) Goal at 48'"
+   ],
+   [
+    "80'",
+    "Goal",
+    "Elias Filet (RAAL La Louvière) Goal at 80'"
+   ],
+   [
+    "88'",
+    "Goal",
+    "Elias Filet (RAAL La Louvière) Goal at 88'"
+   ],
+   [
+    "90'+6'",
+    "Goal",
+    "Ralf Seuntjens (Lommel SK) Goal at 90'+6'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-19T19:45:00Z|Charleroi|Genk": {
+  "sp": "football",
+  "utc": "2026-12-19T19:45:00Z",
+  "lg": "比甲",
+  "home": "Charleroi",
+  "away": "Genk",
+  "res": [
+   2,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.5,
+    "ps": 0.3975,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 7，雙方表現接近，細節決定勝負。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.55,
+    "ps": 0.2672,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 7。打和本身就難估。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.65,
+    "ps": 0.3353,
+    "pnl": 1.65,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 7，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.69,
+    "ps": 0.5753,
+    "pnl": 0.69,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 14 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.1,
+    "ps": 0.4247,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 14 次，比賽好開放，模型低估咗入球。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.35,
+    "ps": 0.3726,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 7，雙方表現接近，細節決定勝負。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.526,
+    "ps": 0.6274,
+    "pnl": 0.526,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 7，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "17",
+    "shotsOnTarget": "7",
+    "wonCorners": "4",
+    "possessionPct": "55.8",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "11",
+    "shotsOnTarget": "7",
+    "wonCorners": "7",
+    "possessionPct": "44.2",
+    "saves": "5",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "34'",
+    "Goal",
+    "Kevin Amaro (Racing Genk) Goal at 34'"
+   ],
+   [
+    "41'",
+    "Goal",
+    "Jakob Romsaas (Royal Charleroi SC) Goal at 41'"
+   ],
+   [
+    "47'",
+    "Goal",
+    "Bryan Heynen (Racing Genk) Goal at 47'"
+   ],
+   [
+    "56'",
+    "Goal",
+    "Aaron Bibout (Racing Genk) Goal at 56'"
+   ],
+   [
+    "90'",
+    "Goal",
+    "Adama Bojang (Royal Charleroi SC) Goal at 90'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
