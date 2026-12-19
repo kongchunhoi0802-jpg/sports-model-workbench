@@ -37731,7 +37731,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-19T17:30:00Z|Osasuna|Villarreal": {
   "sp": "football",
@@ -37869,7 +37869,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-19T17:30:00Z|RB Leipzig|Dortmund": {
   "sp": "football",
@@ -38002,7 +38002,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-19T17:30:00Z|Burgos|Girona": {
   "sp": "football",
@@ -38537,6 +38537,251 @@
     "78'",
     "Goal",
     "Goal! Fortuna Sittard 1, Sparta Rotterdam 2. Shunsuke Mito (Sparta Rotterdam) left footed shot from the centre"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 2
+ },
+ "football|2026-12-19T18:00:00Z|Alverca|Gil Vicente": {
+  "sp": "football",
+  "utc": "2026-12-19T18:00:00Z",
+  "lg": "葡超",
+  "home": "Alverca",
+  "away": "Gil Vicente",
+  "res": [
+   0,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.4,
+    "ps": 0.3514,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。模型估呢注有 35% 會中，即係本身都有 65% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.1,
+    "ps": 0.304,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4。打和本身就難估。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.15,
+    "ps": 0.3447,
+    "pnl": 2.15,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.2,
+    "ps": 0.4453,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 7 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 45% 會中，即係本身都有 55% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.625,
+    "ps": 0.5547,
+    "pnl": 0.625,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 1 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.3,
+    "ps": 0.385,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.556,
+    "ps": 0.615,
+    "pnl": 0.556,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "15",
+    "shotsOnTarget": "3",
+    "wonCorners": "5",
+    "possessionPct": "43.5",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "10",
+    "shotsOnTarget": "4",
+    "wonCorners": "6",
+    "possessionPct": "56.5",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "90'+2'",
+    "Goal - Header",
+    "Goal! Alverca 0, Gil Vicente 1. Andreas Lausen (Gil Vicente) header from the right side of the six yard box to"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-19T18:00:00Z|Kifisia|Atromitos": {
+  "sp": "football",
+  "utc": "2026-12-19T18:00:00Z",
+  "lg": "希超",
+  "home": "Kifisia",
+  "away": "Atromitos",
+  "res": [
+   2,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.0,
+    "ps": 0.4097,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 1，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.4,
+    "ps": 0.2906,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 1。打和本身就難估。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.8,
+    "ps": 0.2997,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 5，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.0,
+    "ps": 0.4486,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 6 次，但入咗 3 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.5514,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 6 次，但入咗 3 球，入波效率異常地高。模型估呢注有 55% 會中，即係本身都有 45% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.909,
+    "ps": 0.4602,
+    "pnl": 0.909,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 1，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.769,
+    "ps": 0.5398,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 1 比 5，對手表現好啲，模型高估咗呢邊。模型估呢注有 54% 會中，即係本身都有 46% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "14",
+    "shotsOnTarget": "5",
+    "wonCorners": "3",
+    "possessionPct": "51.7",
+    "saves": "0",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "17",
+    "shotsOnTarget": "1",
+    "wonCorners": "7",
+    "possessionPct": "48.3",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "36'",
+    "Goal",
+    "Kelvin Ofori (Atromitos) Goal at 36'"
+   ],
+   [
+    "46'",
+    "Goal",
+    "Ángelo Sagal (Kifisia) Goal at 46'"
+   ],
+   [
+    "85'",
+    "Goal",
+    "Ángelo Sagal (Kifisia) Goal at 85'"
    ]
   ],
   "v": 2,

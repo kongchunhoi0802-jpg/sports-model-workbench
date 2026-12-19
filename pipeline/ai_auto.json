@@ -48574,5 +48574,154 @@
    "asof": "2026-12-20 03:58 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-20T15:00:00Z|Olympiakos|Panetolikos": {
+  "summary": "奧林比亞高斯近5場聯賽4勝1和排第3（32分），並已於賽前公佈大軍名單；彭尼杜列高斯近5場1勝4負排第9（15分）。目前未有雙方傷兵、停賽、換帥或輪換嘅具體資料，預期兩隊實力差距明顯。市場對大2.5球開出1.44（隱含65.2%），略低於融合模型嘅70.5%，主要需留意客隊近期攻力及埋門轉化率偏弱嘅情況，但缺乏具體傷停事實支持否決。",
+  "risk": "缺乏雙方傷兵、停賽及確實首發名單，若主隊有主力輪換或收起進攻核心，實際入球數及大勝空間將受影響。",
+  "src": [
+   {
+    "t": "ground.news",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf-pfakV90bzZm0KytU9SWc1UF07ddVzf_K4sESpxOCwfX8GRxHNN8RrZ4FLIV5_hrfs625YE5ABypw0-cTqA2tSw-bxLDmqES1YsGuaRrVnuSfn1O8CpCDfDFpWamjjQPPk8uoVs4ZqK893rdDchmkI8UUQxgLczzm0kaRNQm1-mWXfofzTSI6FMtKfH6fA=="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyOZS6UJtVaIOf4uGPwr_1Giy6TLAA2lpeJXnNGz86d7zx3GXbcQ8FjM83H6wG8QO1PA8SUmEdqErEhWQkIqBOoz-6uh3aLRpsHjRg8XZUKp9l-tmteQWXCIyX3xlQoP70vRab6erLoj2bJi_YQPubSKB8Ih-ynRk_rUv3rkSy__2zcw=="
+   },
+   {
+    "t": "365scores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaR8OkwPLd2IJInJ3iKY_58WfwaqTDclF0SaS1RHDaRsGKsNjuKnTydNOxtoGS6hHzUoGoqY4F_Jnu2cxnFpQaAb9tJdP2XOMjob788CRxEm--sIcT6V5fKw8TKirSt_X5S_yQeADevAvMcp1adez4TUfXY0EGetwM-qOgB_-w9ur-Sq-2yLsfYvMDJzUeUkoWoDo="
+   }
+  ],
+  "p3": [
+   0.88,
+   0.085,
+   0.035
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 04:13 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "小 2.5",
+   "view": "不確定",
+   "why": "賠率2.7（隱含34.8%）雖高於模型29.5%，且參考過往教訓需防範弱隊低轉化率及主隊未開盡火力，但缺乏雙方具體傷停與首發情報，暫難斷定值博。"
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.68
+  },
+  "flags": [],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 04:13 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.44
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "奧林比亞高斯已公佈迎戰彭尼杜列高斯嘅大軍名單",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "in.gr",
+      "date": "2026-12-19",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
+ },
+ "football|2026-12-20T16:30:00Z|Arsenal|Man United": {
+  "summary": "阿仙奴榜首主場迎戰排第19位、由普捷天奴執教嘅曼聯，但主隊主力沙卡因大腿傷缺陣，對右路進攻創造力構成一定打擊；曼聯則有多名中後場球員缺陣，防線嚴重殘缺。融合模型預測主勝 71.1%（高於莊家隱含 69.0%）及大 2.5 球 68.0%（高於莊家隱含 65.6%），惟考慮到沙卡缺陣，主隊預期入球或略低於模型估算，盤口分歧唔大。",
+  "risk": "沙卡缺陣令阿仙奴前場突破及轉化率下跌，或令賽事比預期膠著。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Arsenal%20vs%20Man%20United"
+   }
+  ],
+  "p3": [
+   0.7,
+   0.18,
+   0.12
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 04:13 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "雖然阿仙奴有沙卡缺陣，但曼聯傷兵滿營且防線不穩，近 5 場輸咗 3 場，排第 19 位，客場爆冷本錢不足。",
+   "m": "勝負",
+   "o": 7.0,
+   "ev": -0.1823,
+   "ps": 0.1168
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.66
+  },
+  "flags": [
+   {
+    "fact": "阿仙奴主力翼鋒沙卡因大腿傷缺陣",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.3 球",
+    "src": "Sports Mole",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "曼聯中後場多人缺陣（施斯高、約路、巴利巴、烏加迪），利辛度馬天尼斯、根夏、迪歷特上陣成疑",
+    "side": "客",
+    "impact": "中",
+    "rng": "客失球 +0.2 至 +0.4 球",
+    "src": "Sports Mole",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "普捷天奴確認夏芬（Ayden Heaven）無腦震盪可候命",
+    "side": "客",
+    "impact": "小",
+    "rng": "客失球 0 至 -0.1 球",
+    "src": "Last Word on Sports",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "阿仙奴主力沙卡（大腿）缺陣，削弱進攻創造力與入球效率，市場未必完全同意模型給出 68.0% 嘅大球機率。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-20 04:13 HKT",
+   "odds": []
+  }
  }
 }
