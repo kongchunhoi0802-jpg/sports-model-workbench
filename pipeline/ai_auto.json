@@ -46348,108 +46348,6 @@
   "veto": [],
   "xp": null
  },
- "football|2026-12-19T12:00:00Z|Wolfsburg|Bielefeld": {
-  "summary": "本場未有最近兩星期有日期嘅傷兵、停賽或陣容消息，因此模型可能只係跟賠率同入球數字。模型預期總入球2.96，大2.5概率56.1%略高過市場53.5%；主勝概率51.7%亦高過市場47.0%。不過讓球主-0.5模型得45.4%，同主勝概率存在內部矛盾，令主隊方向可信度下降。由於缺乏具體事實，未能解釋市場分歧，亦不宜否決或強推。",
-  "risk": "勝負主勝模型51.7%同讓球主-0.5模型45.4%有內部矛盾，令主隊方向可信度下降。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-19 19:15 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "模型客勝概率22.7%低過市場隱含26.1%，冇具體事實支持冷門被低估。",
-   "m": "勝負",
-   "o": 3.6,
-   "ev": -0.1834,
-   "ps": 0.2268
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.548
-  },
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": null
- },
- "football|2026-12-19T12:30:00Z|Swansea|Preston": {
-  "summary": "模型與莊家對主勝同大 2.5 都係溫和熱門，差距不足兩個百分點；客勝冷門未有具體事實支持被低估。讓球主 -1.5 模型只有 38.6%，反映主隊要贏兩球唔算有明確優勢。今次資料入面冇近兩星期有日期嘅具體傷停或輪換事實，因此機率主要沿用市場與融合模型。",
-  "risk": "主要風險係主隊預期入球偏高但讓球主 -1.5 過盤率僅約 38.6%，若攻勢轉化不足，可能贏波輸盤兼大 2.5 受壓。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-19 19:16 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
-  "dog": {
-   "s": "和",
-   "view": "不確定",
-   "why": "和局屬冷門，融合模型 22.1% 略高於莊家隱含 20.9%，但差距細，冇具體事實支持進一步上調。",
-   "m": "勝負",
-   "o": 4.6,
-   "ev": 0.0188,
-   "ps": 0.2215
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.575
-  },
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": null,
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-19 18:13 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.568
-   }
-  },
-  "first": {
-   "asof": "2026-12-19 18:13 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.568
-   }
-  },
-  "stage": "late"
- },
  "football|2026-12-19T12:30:00Z|Watford|Bolton": {
   "summary": "未有提供近兩星期有日期嘅傷兵、停賽或輪換資料，因此無法以具體事實調整模型。融合模型與莊家盤口最大分歧係主勝（模型42.0% vs 市場38.3%）同客勝（模型30.4% vs 市場34.8%），但差距未構成明確值博。大小盤同讓球盤模型與市場接近，冇清晰方向。",
   "risk": "模型預期入球（主1.33/客1.79）同融合模型勝負概率有矛盾，且缺乏近期具體事實，任何方向嘅信心都受限制。",
@@ -46530,6 +46428,173 @@
   },
   "flags": [],
   "conflict": "",
+  "veto": [],
+  "xp": null
+ },
+ "football|2026-12-19T12:00:00Z|Wolfsburg|Bielefeld": {
+  "summary": "今場可供查證嘅資訊有限，主要只有莊家賠率同模型，並無最近14日內有日期嘅具體傷兵、輪換、教練或天氣等事實。多莊家主勝賠率分歧明顯：DraftKings開2.05，但Bet365、Paddy、Sky等低至1.73-1.80；若以DraftKings計主勝隱含約45.9%，但多莊平均約50.6%，與融合模型51.7%接近，因此「模型明顯睇好主勝」主要係DraftKings盤口異常，而非實質資訊分歧。入球模型預期約2.96球，大小盤只係微熱。",
+  "risk": "主要風險係資料不足，且多莊主勝盤口分歧大，單看DraftKings會高估主勝價值。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 19:30 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "冷門客勝模型約22.7%，低於多莊平均約24.0%，亦無具體事實支持客隊被低估；和局同小2.5亦見模型低於市場平均。",
+   "m": "勝負",
+   "o": 3.45,
+   "ev": -0.2174,
+   "ps": 0.2268
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.553
+  },
+  "flags": [],
+  "conflict": "['主勝賠率莊家分歧大：DraftKings 2.05（隱含約45.9%），但Bet365 1.80、Betfred 1.73、Paddy Power 1.75、Sky Bet 1.75等，多莊平均主勝隱含約50.6%，較接近融合模型51.7%。']",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 19:15 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.548
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 19:15 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.548
+   }
+  },
+  "stage": "late"
+ },
+ "football|2026-12-19T12:30:00Z|Swansea|Preston": {
+  "summary": "模型同莊家盤口大致同步，主勝概率約 62.8%，大 2.5 概率約 57.5%。系統資料未見有日期嘅具體傷兵／輪換／停賽事實，無從以場外因素調整。冷門客勝賠率高但模型與莊家隱含接近，未見被低估。",
+  "risk": "主勝及大球方向已充分定價，若主隊未能把控球或射門轉化成入球，讓球 -1.5 與大 2.5 會較易受壓。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": [
+   0.628,
+   0.215,
+   0.157
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 19:31 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客勝融合模型約 15.3%，莊家隱含約 16.0%，兩者接近，未見到明顯冷門錯價。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.084,
+   "ps": 0.1527
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.575
+  },
+  "flags": [],
+  "conflict": "",
+  "veto": [],
+  "xp": null,
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-19 19:16 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.575
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 18:13 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.568
+   }
+  },
+  "stage": "late"
+ },
+ "football|2026-12-19T15:00:00Z|Reading|Leicester": {
+  "summary": "系統未提供最近14日內有日期嘅傷兵、停賽或輪換事實，無法作場外調整。多莊家賠率與融合模型差距不大，勝負模型客勝略高於主勝，而主隊預期入球較高。大小盤大2.5模型約63.8%，只略高於市場約61.1%，未算明確優勢。",
+  "risk": "缺乏近期有日期嘅場外事實，若臨場有主力缺陣或大輪換，勝負與大小機率可能明顯改變。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 19:33 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "融合模型客勝38.2%略高於莊家隱含35.6%，但差距小，且無具體事實支持被低估，不視為明確值博。",
+   "m": "勝負",
+   "o": 2.65,
+   "ev": 0.0114,
+   "ps": 0.3817
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.638
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
   "veto": [],
   "xp": null
  }
