@@ -48295,8 +48295,8 @@
   }
  },
  "football|2026-12-19T19:30:00Z|Bochum|Magdeburg": {
-  "summary": "波琴近5場4勝1負且主場售罄，傷兵有Drakas、Holtmann及Tom Meyer；馬格德堡近5場4勝1和保持7場不敗，傷兵為Musonda、Nadjombe及Müsel，無人停賽。融合模型與莊家對勝負盤口分歧極微（主勝約40.4%、客勝約33.1%-33.3%），但模型對大2.5球看好度（60.4%）顯著高於DraftKings隱含機率（55.4%）。不過由於缺乏兩隊明確嘅主力新傷停或大輪換以解釋市場唔同意，而過往檢討亦提醒唔好只睇預期入球過半就盲目睇好大球，整體維持審慎。",
-  "risk": "兩隊防線輪換或門將表現超預期，導致實際入球數低於預期入球模型。",
+  "summary": "馬格德堡排第2兼近7場不敗，但今場僅有客勝2.85（莊家隱含33.3%），相對波琴近5場4勝1負（排第6），兩隊近況均不俗。傷兵方面只有日付不明的FotMob及Flashscore報告指出波琴Babis Drakas及馬格德堡Lubambo Musonda、Torben Musel缺陣，暫無換教練或大輪換消息。模型對大2.5（60.4% vs 市場55.4%）顯著樂觀，但考慮到過往大球推介回報偏負（-3.7%）且缺乏最新確定核心缺陣證據解釋盤口分歧，維持審慎不作盲目推介。",
+  "risk": "模型對大2.5過分樂觀，若兩隊今場進攻轉化率下滑或戰術偏向保守，將面臨較大失手風險。",
   "src": [
    {
     "t": "Google 搜尋（中轉站冇畀連結）",
@@ -48311,14 +48311,14 @@
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-20 01:56 HKT",
+  "asof": "2026-12-20 02:27 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不確定",
-   "why": "馬格德堡排第2且7場不敗、無人停賽，賠率2.85但融合模型僅給33.1%，與莊家隱含33.3%幾乎一致，未見明確盤口價值。",
+   "why": "馬格德堡聯賽排名第2兼近7場不敗，表面上客勝2.85具一定吸引力，但兩隊皆近況火熱且傷停與首發情報未有決定性優勢，難以斷言客隊被嚴重低估。",
    "m": "勝負",
    "o": 2.85,
    "ev": -0.0558,
@@ -48330,37 +48330,46 @@
   },
   "flags": [
    {
-    "fact": "波琴 Drakas、Holtmann、Tom Meyer 傷缺（2026-12-18 官網公佈）",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "vfl-bochum.de",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "馬格德堡 Musonda、Nadjombe、Müsel 傷缺，Iyoha 存疑（2026-12-17 官網公佈）",
+    "fact": "馬格德堡後衛 Herbert Bockhorn 倒戈前東家波琴（曾效力兩季上陣42場）",
     "side": "客",
     "impact": "小",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "1.fc-magdeburg.de",
-    "date": "2026-12-17",
-    "ok": true
+    "rng": "客 -0.0 至 +0.0 球",
+    "src": "Flashscore",
+    "date": "不明",
+    "ok": false
    },
    {
-    "fact": "波琴中堅 Karademir 近期取代 Mets 輪換（2026-12-19 報道）",
+    "fact": "波琴前鋒/球員 Babis Drakas 受傷缺陣",
     "side": "主",
     "impact": "小",
-    "rng": "主防守 -0.05 至 -0.15 球",
-    "src": "magdeburg-fussball.de",
-    "date": "2026-12-19",
-    "ok": true
+    "rng": "主 -0.0 至 -0.1 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "馬格德堡球員 Lubambo Musonda 受傷缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.0 至 -0.1 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "馬格德堡球員 Torben Musel 因阿基里斯腱傷缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.0 至 -0.1 球",
+    "src": "Flashscore",
+    "date": "不明",
+    "ok": false
    }
   ],
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-20 01:56 HKT",
+   "asof": "2026-12-20 02:27 HKT",
    "odds": [
     {
      "m": "大小",
@@ -48372,40 +48381,40 @@
    "news": {
     "flags": [
      {
-      "fact": "波琴：Drakas、Holtmann、Tom Meyer 傷缺",
+      "fact": "波琴 Babis Drakas 受傷缺陣",
       "side": "主",
-      "impact": "中",
+      "impact": "小",
       "rng": "",
-      "src": "vfl-bochum.de",
-      "date": "2026-12-18",
-      "ok": true
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
      },
      {
-      "fact": "馬格德堡：Musonda、Nadjombe、Müsel 傷缺，Iyoha 存疑",
+      "fact": "馬格德堡 Lubambo Musonda 受傷缺陣",
       "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "1.fc-magdeburg.de",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "波琴中堅 Karademir 近期取代 Mets 輪換",
-      "side": "主",
       "impact": "小",
       "rng": "",
-      "src": "magdeburg-fussball.de",
-      "date": "2026-12-19",
-      "ok": true
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
      },
      {
-      "fact": "2026 壓軸戰，22,500 張門票售罄（含 2,685 名客隊球迷）",
-      "side": "兩隊",
+      "fact": "馬格德堡 Torben Musel 因阿基里斯腱傷缺陣",
+      "side": "客",
       "impact": "小",
       "rng": "",
-      "src": "1.fc-magdeburg.de",
-      "date": "2026-12-18",
-      "ok": true
+      "src": "Flashscore",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "馬格德堡後衛 Herbert Bockhorn 倒戈戰（曾效力波琴兩季上陣42場）",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "src": "Flashscore",
+      "date": "不明",
+      "ok": false
      }
     ],
     "veto": [],
@@ -48416,6 +48425,36 @@
     "veto": [],
     "p3": null
    }
-  }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-20 01:56 HKT",
+   "lean": [],
+   "p3": [
+    0.404,
+    0.265,
+    0.331
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.58
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 01:56 HKT",
+   "lean": [],
+   "p3": [
+    0.404,
+    0.265,
+    0.331
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.58
+   }
+  },
+  "stage": "late"
  }
 }
