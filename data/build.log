@@ -3,7 +3,7 @@
 0       Market  33077  0.5172   0.9874  0.5890
 1      Poisson  33077  0.4963   1.0144  0.6072
 2       Elo-LR  33077  0.4971   1.0117  0.6056
-3  Features-LR  33077  0.5056   1.0024  0.5992
+3  Features-LR  33077  0.5054   1.0024  0.5992
 4      XGBoost  33077  0.5047   1.0025  0.5993
          model     n     acc  logloss   brier
 0    Elo (raw)  6558  0.6490   0.6339  0.2211
@@ -15,7 +15,7 @@
 0       Market  2542  0.516    0.986
 1      Poisson  2542  0.493    1.010
 2       Elo-LR  2542  0.500    1.010
-3  Features-LR  2542  0.503    1.001
+3  Features-LR  2542  0.502    1.001
 4      XGBoost  2542  0.506    0.998
          model    n    acc  logloss
 0    Elo (raw)  411  0.635    0.666
@@ -29,7 +29,7 @@ extra 2324 rho -0.0418 bp c 0.018
 extra 2425 rho -0.0445 bp c 0.021
 extra 2526 rho -0.0429 bp c 0.024
 extra 2627 rho -0.0439 bp c 0.028
-auto compare {'ml': {'Market': 0.9927037675421612, 'Blend': 0.9917415543297345, 'Blend-Plus': 0.9919758183618914, 'Auto': 0.9918367208653996}, 'ou': {'Market': 0.6740609003721928, 'Blend': 0.673597404322855, 'Blend-Plus': 0.6736698827932511, 'Auto': 0.6736022649618757}, 'ah': {'Market': 0.6917398382232272, 'Blend': 0.691840654522729, 'Blend-Plus': 0.691851608654799, 'Auto': 0.6917953656620011}} primary {'ml': 'Blend', 'ou': 'Blend', 'ah': 'Blend'}
+auto compare {'ml': {'Market': 0.9927037675421612, 'Blend': 0.9917415543297345, 'Blend-Plus': 0.9919758183618914, 'Auto': 0.991836743484692}, 'ou': {'Market': 0.6740609003721928, 'Blend': 0.673597404322855, 'Blend-Plus': 0.6736698827932511, 'Auto': 0.6736022649618757}, 'ah': {'Market': 0.6917398382232272, 'Blend': 0.691840654522729, 'Blend-Plus': 0.691851608654799, 'Auto': 0.6917953656620011}} primary {'ml': 'Blend', 'ou': 'Blend', 'ah': 'Blend'}
 wf {'season': '23-24', 'good': ['土超'], 'n_good': 41, 'roi_good': 0.04829268292682926, 'n_rest': 912, 'roi_rest': -0.008267543859649123, 'roi_all': -0.0058342077649527774}
 wf {'season': '24-25', 'good': ['土超', '蘇超', '西甲'], 'n_good': 185, 'roi_good': -0.06372972972972975, 'n_rest': 815, 'roi_rest': 0.05225766871165645, 'roi_all': 0.030799999999999994}
 wf {'season': '25-26', 'good': ['土超', '德乙', '意甲', '西乙'], 'n_good': 113, 'roi_good': 0.07309734513274337, 'n_rest': 457, 'roi_rest': 0.0373304157549234, 'roi_all': 0.044421052631578944}
@@ -45,11 +45,11 @@ filter 勝率 70–100% 且 EV>0 901 0.779 -0.002 ± 0.018 3/6
 filter 勝率≥50%、EV>0、賠率 1.01–1.5 966 0.767 -0.0105 ± 0.018 3/6
 filter 勝率≥50%、EV>0、賠率 1.5–2 605 0.613 0.017 ± 0.033 3/6
 filter 勝率≥50%、EV>0、賠率 2–3 39 0.462 -0.0692 ± 0.161 2/6
-filter 融合＋XGBoost＋特徵LR 三個都 EV>0 199 0.633 -0.061 ± 0.052 3/6
+filter 融合＋XGBoost＋特徵LR 三個都 EV>0 199 0.633 -0.0609 ± 0.052 3/6
 filter 勝率≥70% 全買（追求命中率） 3528 0.791 -0.0042 ± 0.009 2/6
 filter 冷門：賠率≥2.5 且 EV>0 7370 0.281 0.0008 ± 0.019 3/6
 filter 冷門：賠率≥2.5 且 EV>5% 839 0.253 0.0356 ± 0.067 3/6
-filter 冷門：賠率≥2.5，融合＋XGBoost＋特徵LR 都 EV>0 1746 0.238 -0.0732 ± 0.041 2/6
+filter 冷門：賠率≥2.5，融合＋XGBoost＋特徵LR 都 EV>0 1747 0.24 -0.066 ± 0.041 2/6
 filter 開盤價：勝率≥50% 且 EV>0 2106 0.697 -0.0122 ± 0.015 1/6
 filter 開盤價：EV>3%（不限勝率） 2635 0.289 0.0341 ± 0.035 4/6
 league 土超 優質 1851 edge 0.004 vig 0.075 1x2 48 0.178 0.202 ou 126 0.065 all 174 0.096 score 0.0162
@@ -78,7 +78,7 @@ football ml
 Market 0.5172 0.9874 []
 Poisson 0.4963 1.0144 [(0, 33240, 0.294, -0.123), (0.03, 28424, 0.285, -0.127), (0.05, 25540, 0.279, -0.131), (0.1, 19577, 0.262, -0.142)]
 Elo-LR 0.4971 1.0117 [(0, 35331, 0.268, -0.12), (0.03, 29861, 0.258, -0.127), (0.05, 26741, 0.25, -0.136), (0.1, 20343, 0.235, -0.14)]
-Features-LR 0.5056 1.0024 [(0, 31268, 0.295, -0.107), (0.03, 24428, 0.284, -0.107), (0.05, 20811, 0.274, -0.116), (0.1, 13851, 0.252, -0.121)]
+Features-LR 0.5054 1.0024 [(0, 31237, 0.295, -0.107), (0.03, 24417, 0.284, -0.107), (0.05, 20828, 0.275, -0.114), (0.1, 13840, 0.252, -0.118)]
 XGBoost 0.5047 1.0025 [(0, 33465, 0.297, -0.098), (0.03, 26358, 0.285, -0.106), (0.05, 22308, 0.275, -0.111), (0.1, 14827, 0.253, -0.122)]
 Blend 0.5177 0.9864 [(0, 9276, 0.36, 0.003), (0.03, 2248, 0.281, -0.002), (0.05, 865, 0.262, 0.035), (0.1, 157, 0.21, 0.15)]
 Dixon-Coles 0.4957 1.014 [(0, 34302, 0.29, -0.123), (0.03, 28889, 0.28, -0.13), (0.05, 25823, 0.275, -0.131), (0.1, 19334, 0.259, -0.138)]
@@ -110,9 +110,9 @@ Auto 33077 0.5188 0.693 [(0, 10988, 0.497, -0.02), (0.03, 3539, 0.493, -0.027), 
 NBA 缺陣數據配對 11065 / 11135
 NBA 效率節奏配對 11065 / 11135
 NBA odds matched 5321 of 11135 by season {2018: 0, 2019: 0, 2020: 0, 2021: 0, 2022: 0, 2023: 1230, 2024: 1229, 2025: 1228, 2026: 1223, 2027: 411}
-blend coefs [0.84648275 0.03380056] 0.5675836944536028 [ 1.13213664 -0.21107776] 18.94517640101722
+blend coefs [0.84648275 0.03380056] 0.5675836944536015 [ 1.13213664 -0.21107776] 18.94517640101722
 sd {2023: 13.00700364675755, 2024: 12.952036954312955, 2025: 13.088160685718401, 2026: 13.194192857820218, 2027: 13.321037345830925} {2023: 18.274676209749483, 2024: 18.33588811233139, 2025: 18.311474391449337, 2026: 18.29716985115737, 2027: 18.368620406518012}
-nba auto {'Market': 0.5772752761854318, 'Blend': 0.5767136271272297, 'Auto': 0.5772772277540591} Blend {'Market': 0.9949, 'Elo-LR': 0.0001, 'Features-LR': 0.0001, 'XGBoost': 0.0001, 'LightGBM': 0.0001, 'Margin-Ridge': 0.0002, 'Blend': 0.0045}
+nba auto {'Market': 0.5772752761854318, 'Blend': 0.5767136271272297, 'Auto': 0.5772772279617245} Blend {'Market': 0.995, 'Elo-LR': 0.0001, 'Features-LR': 0.0001, 'XGBoost': 0.0001, 'LightGBM': 0.0001, 'Margin-Ridge': 0.0002, 'Blend': 0.0045}
 NBA ml
 Market 4091 {'acc': 0.6923, 'logloss': 0.5776} []
 Elo (raw) 4091 {'acc': 0.6549, 'logloss': 0.623} [(0, 3367, 0.446, -0.099), (0.03, 2920, 0.415, -0.114), (0.05, 2645, 0.397, -0.123), (0.1, 2122, 0.364, -0.139)]
@@ -135,14 +135,14 @@ Ridge 4091 {'mae': 14.7126, 'acc': 0.4861} [(0, 3237, 0.484, -0.077), (0.03, 270
 XGBoost 4091 {'mae': 14.8199, 'acc': 0.482} [(0, 3315, 0.487, -0.071), (0.03, 2875, 0.485, -0.076), (0.05, 2587, 0.484, -0.078), (0.1, 1899, 0.492, -0.063)]
 Avg 4091 {'mae': 14.7325, 'acc': 0.4901} [(0, 3253, 0.485, -0.075), (0.03, 2759, 0.486, -0.074), (0.05, 2469, 0.488, -0.071), (0.1, 1725, 0.484, -0.078)]
 Blend 4091 {'mae': 14.2142, 'acc': 0.5055} [(0, 1068, 0.51, -0.021), (0.03, 215, 0.463, -0.112), (0.05, 60, 0.417, -0.203), (0.1, 5, 0.0, -1.0)]
-final sd 13.357033537122616 18.363867864454242 13.379732032172702 17.882646614442887
+final sd 13.357033537122616 18.363867864454242 13.379732032172702 17.88264661444289
 bt_rows 231535 24546 cur matches 2542 411
 espn football events 331 mapped 329 fixtures 260 with odds 135
 espn nba events 86 with odds 4
 injury teams 30
 football-data books for 140 matches
 odds api events 149
-優質賽事 19 其中優質聯賽 4 冷門值博 22
+優質賽事 20 其中優質聯賽 4 冷門值博 23
 rec football 260 nba 71 with odds nba 5
 {"sport": "nba", "utc": "2026-12-19T23:00:00Z", "date": "2026-12-19", "home": "Charlotte Hornets", "away": "Portland Trail Blazers", "pred": {"margin": -1.3, "total": 214.1}, "ex": {"h2h": [{"d": "2026-03-10", "home": "Portland Trail Blazers", "hp": 101, "ap": 103, "away": "Charlotte Hornets"}, {"d": "2026-02-28", "home": "Charlotte Hornets", "hp": 109, "ap": 93, "away": "Portland Trail Blazers"}], "load": {"home": {"g4": 2, "g7": 4, "b2b": true, "rest": 1, "smin": 29.1}, "away": {"g4": 2, "g7": 3, "b2b": false, "rest": 2, "smin": 33.3}}}, "mc": {"n": 10000, "win": 0.4565, "m": [-18, -2, 16], "t": [191, 214, 237], "hp": 106.4, "ap": 107.8, "cov": 0.5855, "ov": 0.5383}, "src": "Draft Kings", "inj": {"home": [{"n": "Kon Knueppel", "st": "Out", "d": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com rep", "dt": "2026-12-10"}, {"n": "Brandon Miller", "st": "Day-To-Day", "d": "Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like sym", "dt": "2026-12-19"}], "away": [{"n": "Yang Hansen", "st": "Out", "d": "Hansen (ankle) is questionable for Saturday's game against Charlotte.", "dt": "2026-12-18"}, {"n": "Jrue Holiday", "st": "Out", "d": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.", "dt": "2026-12-18"}, {"n": "Damian Lillard", "st": "Out", "d": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of ", "dt": "2026-12-15"}, {"n": "Vit Krejci", "st": "Out", "d": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in", "dt": "2026-11-11"}, {"n": "Shaedon Sharpe", "st": "Out", "d": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams ", "dt": "2026-08-24"}]}, "avail": {"adj": -0
-{"sport": "football", "utc": "2026-12-19T10:30:00Z", "lg": "土超", "home": "Konyaspor", "away": "Eyupspor", "xg": [1.71, 0.57], "sc": {"top": [[1, 0, 0.1707], [2, 0, 0.1491], [0, 0, 0.1067], [1, 1, 0.1043]], "o3": 0.398}, "src": "DraftKings", "espn": ["tur.1", "401888217"], "mkts": [{"m": "勝負", "s": "主勝", "line": null, "o": 1.278, "pm": 0.7355, "p": {"Poisson": 0.6501, "Elo-LR": 0.5864, "Features-LR": 0.6148, "XGBoost": 0.6079, "Blend": 0.7424, "Dixon-Coles": 0.6459, "Bivariate-Poisson": 0.6507, "Shots-xG": 0.5678, "Pi-LR": 0.5474, "LightGBM": 0.6283, "Blend-Plus": 0.7429, "Auto": 0.74}, "pp": 0.0, "ps": 0.7424, "pb": "Blend", "ev": -0.0513, "ag": 0, "n": 12, "fo": 1.332, "ob": 1.35, "bb": "GTbets", "evb": 0.0022}, {"m": "勝負", "s": "和", "line": null, "o": 5.25, "pm": 0.179, "p": {"Poisson": 0.2299, "Elo-LR": 0.2439, "Features-LR": 0.2424, "XGBoost": 0.2329, "Blend": 0.1722, "Dixon-Coles": 0.2382, "Bivariate-Poisson": 0.2312, "Shots-xG": 0.2423, "Pi-LR": 0.2567, "LightGBM": 0.208, "Blend-Plus": 0.172, "Auto": 0.1734}, "pp": 0.0, "ps": 0.1722, "pb": "Blend", "ev": -0.0957, "ag": 9, "n": 12, "fo": 5.874, "ob": 6.2, "bb": "Betfair", "evb": 0.0229}, {"m": "勝負", "s": "客勝", "line": null, "o": 11.0, "pm": 0.0854, "p": {"Poisson": 0.1201, "Elo-LR": 0.1697, "Features-LR": 0.1428, "XGBoost": 0.1592, "Blend": 0.0853, "Dixon-Coles": 0.1159, "Bivariate-Poisson": 0.1181, "Shots-xG": 0.1899, "Pi-LR": 0.1958, "LightGBM": 0.1637, "Blend-Plus": 0.0851, "Auto": 0.0866}, "pp": 0.0, "ps": 0.0853, "pb": "Blend", "ev": -0.0614, "ag": 9, "n": 12, "fo": 12.678, "ob": 13.0, "bb": "Matchbook", "evb": 0.0884}, {"m": "大小", "s": "大", "line": 2.5, "o": 1.8, "pm": 0.5147, "p": {"Poisson": 0.398, "Dixon-Coles": 0.398, "Bivariate-Poisson": 0.3976, "Shots-xG": 0.4609, "Goals-LR": 0.4664, "Blend": 0.5611, "B
+{"sport": "football", "utc": "2026-12-19T10:30:00Z", "lg": "土超", "home": "Konyaspor", "away": "Eyupspor", "xg": [1.71, 0.57], "sc": {"top": [[1, 0, 0.1707], [2, 0, 0.1491], [0, 0, 0.1067], [1, 1, 0.1043]], "o3": 0.398}, "src": "DraftKings", "espn": ["tur.1", "401888217"], "mkts": [{"m": "勝負", "s": "主勝", "line": null, "o": 1.278, "pm": 0.7355, "p": {"Poisson": 0.6501, "Elo-LR": 0.5864, "Features-LR": 0.6157, "XGBoost": 0.6079, "Blend": 0.7424, "Dixon-Coles": 0.6459, "Bivariate-Poisson": 0.6507, "Shots-xG": 0.5678, "Pi-LR": 0.5474, "LightGBM": 0.6283, "Blend-Plus": 0.7429, "Auto": 0.74}, "pp": 0.0, "ps": 0.7424, "pb": "Blend", "ev": -0.0513, "ag": 0, "n": 12, "fo": 1.332, "ob": 1.35, "bb": "GTbets", "evb": 0.0022}, {"m": "勝負", "s": "和", "line": null, "o": 5.25, "pm": 0.179, "p": {"Poisson": 0.2299, "Elo-LR": 0.2439, "Features-LR": 0.2434, "XGBoost": 0.2329, "Blend": 0.1722, "Dixon-Coles": 0.2382, "Bivariate-Poisson": 0.2312, "Shots-xG": 0.2423, "Pi-LR": 0.2567, "LightGBM": 0.208, "Blend-Plus": 0.172, "Auto": 0.1734}, "pp": 0.0, "ps": 0.1722, "pb": "Blend", "ev": -0.0957, "ag": 9, "n": 12, "fo": 5.874, "ob": 6.2, "bb": "Betfair", "evb": 0.0229}, {"m": "勝負", "s": "客勝", "line": null, "o": 11.0, "pm": 0.0854, "p": {"Poisson": 0.1201, "Elo-LR": 0.1697, "Features-LR": 0.1409, "XGBoost": 0.1592, "Blend": 0.0853, "Dixon-Coles": 0.1159, "Bivariate-Poisson": 0.1181, "Shots-xG": 0.1899, "Pi-LR": 0.1958, "LightGBM": 0.1637, "Blend-Plus": 0.0851, "Auto": 0.0866}, "pp": 0.0, "ps": 0.0853, "pb": "Blend", "ev": -0.0614, "ag": 9, "n": 12, "fo": 12.678, "ob": 13.0, "bb": "Matchbook", "evb": 0.0884}, {"m": "大小", "s": "大", "line": 2.5, "o": 1.8, "pm": 0.5147, "p": {"Poisson": 0.398, "Dixon-Coles": 0.398, "Bivariate-Poisson": 0.3976, "Shots-xG": 0.4609, "Goals-LR": 0.4664, "Blend": 0.5611, "B

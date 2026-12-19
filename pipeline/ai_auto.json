@@ -46250,5 +46250,45 @@
   "nd": true,
   "veto": [],
   "xp": null
+ },
+ "football|2026-12-19T17:15:00Z|Cercle Brugge|Waregem": {
+  "summary": "本場缺乏近兩星期內、有日期嘅具體傷停或首發輪換資料，因此 nd=true。融合模型預期入球主1.82、客1.59，總入球約3.41，大小盤大2.5機率53.3%同市場大致同步。讓球盤模型稍傾向客+0.5，但勝負賠率上客勝模型低過市場，差距未足以構成明確值博。主勝模型略高過少數冷門莊，但多家莊家熱門側。",
+  "risk": "最大風險係缺乏具體陣容資料，若臨場有主力缺陣或輪換，會令中前場入球預期同盤口偏離。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 16:28 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "模型客勝概率33.1%，低於多莊隱含約36%，且冇具體事實顯示客隊被低估。",
+   "m": "勝負",
+   "o": 2.6,
+   "ev": -0.1394,
+   "ps": 0.331
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.533
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null
  }
 }
