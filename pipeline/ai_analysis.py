@@ -10,7 +10,7 @@ def _late(): return time.time()-_T0>float(os.environ.get('AI_BUDGET_MIN',24))*60
 NAMES_ZH={}
 # 中轉站（按次序試）：RELAY2 = 詞元流墟（按 token 收費，平啲）；RELAY = zly168（按次收費）
 RELAYS=[(k,b.rstrip('/'),[x for x in ms.split(',') if x]) for k,b,ms in [
-    ('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com',os.environ.get('RELAY2_MODELS') or 'gemini-3.8-flash,gemini-4-hydrogen'),
+    ('RELAY2_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com',os.environ.get('RELAY2_MODELS') or 'gemini-3.8-flash,gemini-3.5-flash-lite,gemini-4-hydrogen'),
     ('RELAY3_API_KEY',os.environ.get('RELAY2_BASE') or 'https://api.tiantoken.com',os.environ.get('RELAY3_MODELS') or 'gemini-3.8-flash'),  # 詞元流墟「優質」令牌（官方 Gemini，2.4x）做後備
     ('RELAY_API_KEY',os.environ.get('RELAY_BASE') or 'https://sapi.zly168.cn',os.environ.get('RELAY_MODELS') or 'gemini-3.1-pro,gemini-3.5-flash,gemini-3.8-flash')] if os.environ.get(k) and (k!='RELAY_API_KEY' or os.environ.get('USE_ZLY'))]  # 全部用詞元流墟；zly168 只喺設定 USE_ZLY 先用
 if RELAYS: os.environ.setdefault('RELAY_ANY','1')
@@ -126,7 +126,11 @@ def call_relay(sp,m):
        "列出：雙方傷兵同停賽、已公佈或預計首發、換教練或輪換、最近 5 場成績同狀態、其他重要新聞。只用最近兩星期內嘅資料，搵唔到就寫「搵唔到」。每條資料前面要寫 [發布日期 YYYY-MM-DD｜網站名]，搵唔到日期就寫 [日期不明｜網站名]。用香港繁體中文，300 字內，唔好估。")
     def s1(rl,mdl):
         txt,ch=_gem(rl,mdl,q,True)
-        if not ch: raise ValueError('no search results')
+        if not ch:
+            # 12/19：中轉站常常有搜尋但唔交 groundingMetadata；只要內文有 ≥2 條最近 14 日嘅日期資料就當有效
+            ds=[x for x in re.findall(r'\[(20\d\d-\d\d-\d\d)',txt) if abs((dt.date.fromisoformat(x)-(now+dt.timedelta(hours=8)).date()).days)<=14]
+            if len(ds)<2: raise ValueError('no search results')
+            ch=[{'title':'Google 搜尋（中轉站冇畀連結）','uri':'https://www.google.com/search?q='+requests.utils.quote(f"{m['home']} vs {m['away']}")}]
         return txt,ch
     m1,(news,ch)=_try(s1)
     p=prompt(sp,m).replace('請先用搜尋查最新','以下附上剛剛用 Google 搜尋到的最新')
