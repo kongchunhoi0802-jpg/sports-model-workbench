@@ -40483,70 +40483,6 @@
    "odds": []
   }
  },
- "football|2026-12-19T15:00:00Z|Southampton|Blackburn": {
-  "summary": "修咸頓本季主場表現十分強勢（聯賽主場10戰8勝2和未逢敗績），雖然近期各項賽事防線失球偏多，但地頭出擊仍具足夠破門能力。客隊布力般流浪目前僅由看守領隊達米安·莊遜帶隊作客，戰術及陣容磨合存在隱憂，盤口深開主隊讓步合理反映雙方主客戰力差距。",
-  "risk": "修咸頓近期防守不穩，近5場比賽中有2場失掉4球，若防線持續犯錯易失分。",
-  "src": [
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_g2OkLBnvoz2NfLTnSsFr5yNFztDaczKdhlTpi3nxtjO-VMlBXqlZNzTe1-LgmF8fVMVv4Y3lkyAsa9YJoiTt66SmqRCYkpZd3BBQtnH7NvqkLYpmt3iM96z0mMUu79jhY1DQc_s3zf2yfq4uUVwc98ySOwchkG1cfh4oGEPDDRqsUuAnBJdyYk72o-QtsG8YVxPRkJ_l4FVIy3g="
-   },
-   {
-    "t": "dailyecho.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGapBtbzAeDAxpGL7o7HKOYLI3B8wftMitF_237SpMtlDYEotRzy2uL95R15lzQpWJgYkzl5BRktk4Ivt3xpOtF5WyjXGVwU_wcmS2cGEYnMc0p63-Td54MYamLZKUkEB5lGPj4c3--SxlIMHMvJmZ62bRBxPyQJbddVtgY-P7JwXHFMUiQo9l6aERP3J5XdB42WQ=="
-   },
-   {
-    "t": "dailyecho.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAPZlK-FcQwuY_ui0W8HS89G2lJ3Q1B-fvQ0APRhkn3nSLZBC7jAknYm7VEogqGQSBSMy0WyUCd4931w8bDyQ-yN17jRJjjFJ6QDEcKhLsaU5zvHmRoLckbBa4aEXLlW4ph2k7tuRo2Kgwh5EXJmQ1yCDo3vUCgPer3T7FDw1IPw-xfKoWG8WNZ49YIFcQ_8tQPw=="
-   },
-   {
-    "t": "telefootball.net",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzfy0XglKU7Ry4T-999Ez10In_IR9g3XXQaI5ZeKCHghoKlhn2qjOg0EpO6I07dJ3Hv8aeAFId3jqwovX4KCKfV7v0YXbdbipW-m4FUY_IAE5SxpkE1C23Y9MazHHIyOqOMJslGDS7OUjg4wu_GIddcX21VtjUuvlLmFJvEyqtepm725Oq8WVSqQ=="
-   }
-  ],
-  "p3": [
-   0.585,
-   0.23,
-   0.185
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-18 23:07 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "修咸頓聯賽主場至今不敗勝率達八成，布力般流浪由看守領隊臨時領軍作客，欠缺足夠造冷理據。",
-   "m": "勝負",
-   "o": 4.8,
-   "ev": -0.1387,
-   "ps": 0.1794
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.61
-  },
-  "flags": [
-   {
-    "fact": "布力般流浪目前由看守領隊達米安·莊遜（Damian Johnson）領軍作客",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.1 至 +0.1 球",
-    "src": "Daily Echo",
-    "date": "2026-12-18",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-18 23:07 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-19T15:00:00Z|Wrexham|QPR": {
   "summary": "雷克斯漢姆進攻線受傷病困擾，奧夏亞及雲達斯缺陣，主力中鋒基化摩亞更陷入連續10場入球荒；QPR同樣面臨防線殘缺，鄧恩與奇勒索特等守將傷缺。雙方近期火力與防線各有隱患，盤口開出主讓平半至半球屬合理區間，與模型預期高度吻合。",
   "risk": "兩隊防線與鋒線皆有傷兵被動輪換，若早段出現失誤導致失球，比賽節奏或會偏離低比分預期。",
@@ -40617,79 +40553,6 @@
   "veto": [],
   "xp": {
    "asof": "2026-12-18 23:07 HKT",
-   "odds": []
-  }
- },
- "football|2026-12-19T15:00:00Z|Dundee United|Kilmarnock": {
-  "summary": "登地聯中場萊爾卡梅倫受腿筋傷勢困擾缺陣，球隊上輪亦以0:2不敵聖美倫；客隊基爾馬諾克換帥後狀態顯著回升，新帥大衛格雷領軍首戰告捷且近4場斬獲3勝。盤口主讓半球偏向主隊，但客隊受讓具抗衡力。",
-  "risk": "登地聯中後場傷兵較多，防線穩定度存疑；若基爾馬諾克門將史特積克因傷缺陣，可能加劇失球風險。",
-  "src": [
-   {
-    "t": "thecourier.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBLblmUgNhQmn_x6BSqIe4Sx3_ucM4TYxNq436ErSqxveYezZAh_d3-3qQ9wWygW8kH5asMy2mgAevMkhVx8-NTwbOhklOwXiT9yE4XMPbyzpXDtzjURStKjhOfVzo263di_B-KJqM4ALNDT7Ifa_vdZzI00OOhj_D9TinP7lIXqX7ADKpXTiBN14b0gUUAAcU7uSIwt3lZk_hZbzEkud-hKWXnoxNqDWH04-dY1MF30A="
-   },
-   {
-    "t": "thecourier.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWRYZMPlZBQdVhHzt-doLpROzgdIqFnk43vPgEK3tYzihIgf6mZfwUa149I8ozFpbfbfXQWz3W9c-rqUGrQSIbWAi6NHjWgzNEncH7a0LsWXmC7cSrK68KDj63cTx-JZFVMeE2JdkBySFOugTeayL7vfilxF45nT3r9x4ZMWL-YtMPwEzFCenpDdm5rlYQEyvFTVt-h8YBf02OnBgduGdnVnNvE4RXhuMOG9uYqw=="
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfKLla4AFELbK12CxTn5m27W0qqqUybUw-TsR9toPKHxaV9Yu8GdRSPGjcJimMmhliiKOwf0hXpYvX5yVBc0iirMbJrs2SvYX6nFuiyYzNEUgCBY03mNnA_P4EN6p_oPqaI1RJ9qEFFrignLP4EPLGnksp_NtTn8RuBzuSHnCny0OOh4EpeoEn8eUCSNAvQzHUFDCSiLJXG80b0_6Q-jg="
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKJMzmkvHJPxhamZD1lZfLILA5KxSlhx785XIHCNLF9Mk26Ht9y6rQJvz6RlNhIN8O-g0eRvEOZaDCRh-ekGulb8r4SxKt-FtCU0xh1oEwXnN2Q-zDCQavTvg-WHHIq7ZfiOvzPjTC1kAv6bhTqXEiTt1uRpT4UNVSJkY_1WB8Rg3XZCidLrIDCEFQQrsfuRyrsAWkQHIWsf2VpZg9Tg=="
-   }
-  ],
-  "p3": [
-   0.47,
-   0.25,
-   0.28
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-18 23:10 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "基爾馬諾克換帥後近4戰3勝走勢回勇，但作客勝率依然偏低，3.3倍賠率與模型估算基本相符，未見顯著超額價值。",
-   "m": "勝負",
-   "o": 3.3,
-   "ev": -0.1118,
-   "ps": 0.2692
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.67
-  },
-  "flags": [
-   {
-    "fact": "登地聯中場萊爾卡梅倫因腿筋受傷證實缺陣，艾基爾亦上陣成疑",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "The Courier",
-    "date": "2026-12-16",
-    "ok": true
-   },
-   {
-    "fact": "基爾馬諾克由新帥大衛格雷接掌後首戰取勝，近期聯賽取得4戰3勝",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 +0.1 至 +0.3 球",
-    "src": "WhoScored.com",
-    "date": "2026-12-17",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-18 23:10 HKT",
    "odds": []
   }
  },
@@ -43909,517 +43772,6 @@
   "arena_asof": "2026-12-19 08:23 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-19（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英甲　主隊 AFC Wimbledon 對 客隊 Oxford，開賽 UTC 2026-12-19T15:00:00Z\n本地模型預期入球：主 0.88　客 1.63\n- 勝負 主勝 ：賠率 3.75，莊家隱含 25.3%，融合模型 24.2%\n- 勝負 和 ：賠率 3.65，莊家隱含 26.0%，融合模型 26.1%\n- 勝負 客勝 ：賠率 1.952，莊家隱含 48.6%，融合模型 49.8%\n- 大小 大 2.5：賠率 1.741，莊家隱含 53.5%，融合模型 55.5%\n- 大小 小 2.5：賠率 2.0，莊家隱含 46.5%，融合模型 44.5%\n- 讓球 主 0.5：賠率 1.833，莊家隱含 50.5%，融合模型 50.1%\n- 讓球 客 -0.5：賠率 1.87，莊家隱含 49.5%，融合模型 49.9%\n本系統過往實盤（模型推介）：大小 實盤 88 注、回報 +5.1%；勝負 實盤 54 注、回報 -15.5%；讓球 實盤 34 注、回報 -17.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次要檢視模型係咪過度高估入球數字，慎防喺攻力平平嘅對局盲目開大。 / 下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。\n莊家 DraftKings：ml [3.75, 3.65, 1.9523809523809523]；sp [0.5, 1.8333333333333335, 1.8695652173913042]；tot [2.5, 1.7407407407407407, 2.0]\n莊家 Bet365：ml [3.75, 3.6, 1.9]；tot [2.5, 1.73, 2.08]；sp [0.5, 1.93, 1.93]\n莊家 Bet&Win：ml [3.7, 3.6, 1.9]\n莊家 BetVictor：ml [3.6, 3.5, 1.87]\n莊家 Betfred：ml [3.75, 3.5, 1.9]\n莊家 Paddy Power：ml [3.8, 3.6, 1.91]\n莊家 Sky Bet：ml [3.6, 3.5, 1.91]\n莊家 Betfair 交易所：ml [3.9, 3.7, 1.97]；tot [2.5, 1.79, 2.08]；sp [0.5, 1.94, 1.97]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Tiger attack victim to be honoured by the football club he supported\nESPN 新聞標題：EFL confirms manager challenge system, potential VAR alternative, trial in cup\nESPN 新聞標題：Goalkeeper stretchered off with suspected fractured cheekbone in EFL\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**\n* [2026-12-17｜Footboom] 牛津聯：Frankie Kent 膝十字韌帶受傷缺陣，Cameron Brannagan 停賽，Jack Currie、Siriki Dembele、Michal Helik 等出戰成疑；AFC Wimbledon：Alistair Smith 上陣成疑。\n* [日期不明｜FA Cup Finals] 另載 AFC Wimbledon 無新增傷停問題。\n\n**已公佈或預計首發**\n* [2026-12-18｜WhoScored.com] 正式首發未公佈，預計陣式為 AFC Wimbledon 3-5-2、牛津聯 4-2-3-1。\n\n**換教練或輪換**\n* 搵唔到。\n\n**最近 5 場成績同狀態**\n* [2026-12-18｜WhoScored.com] 完整最近 5 場詳細戰績搵唔到。AFC Wimbledon 各項賽事近 14 場僅 2 勝，上仗作客 1-2 負於巴拉福特；牛津聯週中 0-1 不敵唐卡士打，終結 8 場不敗走勢，目前居英甲次席。\n\n**其他重要新聞**\n* 搵唔到。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」19 次，中 7 次（37%），每注平均回報 +14%。 你信心「低」嘅傾向 20 注，平均回報 -8%。 你信心「低至中」嘅傾向 25 注，平均回報 -1%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 34 場嘅勝負機會率比市場準（平均 log loss 差 -0.002，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
  },
- "football|2026-12-19T15:00:00Z|Bromley|Bradford": {
-  "summary": "賓福特城位列聯賽前列爭取升班，週中盃賽對曼城時提早收起主力留力聯賽；主隊布羅姆利深陷降班區且近4場不勝，加上主力佐治·沙維利累積黃牌停賽，攻守更受打擊。盤口客讓半球低水配合模型看好客隊，作客全取三分機會高。",
-  "risk": "賓福特城亦有薩斯域停賽及佩恩頓等數名傷兵，作客若未能及早打破僵局恐被主隊死守逼和。",
-  "src": [
-   {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8FV2I7MElZGzpe85LMydp_Mwmd7wRXwf7XQrlF9bLP6k6I_20UWB_SadOzUFJ4VDnWwpLtDBCNwPnBMqDbPzrFdEvhwTwx5JEakpBVNReOw25jJQk9cSl7HxcaAlfrqOKOEGkstJkNmSVlkxG__eN3meOZXrV7dkAgMfLmqXhyqYQD_rIK67d"
-   },
-   {
-    "t": "yorkshirepost.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJaYcK_XBQ0LoG3vHjMT0JSJP4WkoTBQlZqPCp5cvCNnWVloRn7TiPr8wedfXGvoXhulU6BmZ7gx9GI9U6rhrZxgIDRtLLaIM9ET-fbbeVzP1G2VY_br78n1EvQ4qgLL8RnyZXpl0WlgbwibrL0tSW8PumFY5-tOqWIjFL0xqMHtk8bkMGBKO2-eg6Ad6CkQh6zm53pX-7ij0kTtiSjm6TgOhvQmIStjbmkPvD2gqIBTKKaF80LHSIAb-GRGzx0AHpKOKUBKA-1g=="
-   },
-   {
-    "t": "oddslot.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfKgMPSOejWPHPZyqe57Q_e1cVYIOQLdnbDHyA8Ve0VQeGX8fVL8fMdBu0VcsZeCwdosU_c5KqA2nqlq_nAER82h_rWbR5G1_wl8fsHRzVPHhpqMTqBxdE6gQh-u_16CgEpONC2PgVlW-MXqFX1ZUGpe-XWGJHu_G62boFr7zGfDo="
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExTWa7zzxJIYXLh_U4zoMjE9oQI8y7_5VRRmsyb48PlLkMJ9GLMAhGdybUIfgs11-xr7hR21ZlMdTf3VigPKXbvOhZLJyYObgvOhniG7s06S0PJMCTFSIv21n8LjfEK2EHVDtYRjfkqgZLgk7CRtSFyp0FiEUwex3dxuzU_tuBVqX1sWzcIpKg44ND6hdz9lRISQ=="
-   }
-  ],
-  "p3": [
-   0.18,
-   0.24,
-   0.58
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "客",
-    "conf": "低至中",
-    "o": 1.625
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-19 08:24 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "布羅姆利攻力疲弱且近況持續低迷，佐治·沙維利停賽進一步削弱中場戰力，面對實力高一籌且留力的賓福特城難有爆冷本錢。",
-   "m": "勝負",
-   "o": 4.9,
-   "ev": -0.1261,
-   "ps": 0.1784
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.52
-  },
-  "flags": [
-   {
-    "fact": "布羅姆利主力佐治·沙維利（George Saville）累積黃牌停賽缺陣",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "Flashscore.com",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "賓福特城主力中場安東尼·沙斯域（Antoni Sarcevic）停賽，佩恩頓等數人傷缺，但立斯利刑滿復出",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "Yorkshire Post",
-    "date": "2026-12-18",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-19 08:24 HKT",
-   "odds": []
-  },
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.16,
-     0.23,
-     0.61
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低至中",
-      "o": 1.667
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低至中",
-      "o": 1.909
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "主勝估計機率約 16%，低於 4.9 倍賠率所需的約 20.4%；Saville 停賽、布羅姆利近況及排名均不利，未有足夠具體資料支持冷門反彈。",
-     "m": "勝負",
-     "o": 4.9,
-     "ev": -0.1261,
-     "ps": 0.1784
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.45
-    },
-    "summary": "布羅姆利近況疲弱，George Saville 累積黃牌停賽，主隊攻力及中場控制力受損；Bradford 排名第 5，近 5 場各項賽事 3 勝 1 和 1 負，但有 Sarcevic 停賽及數名傷兵，令客勝優勢未至於壓倒性。未有正式首發名單，Stephen Humphrys 只屬預計正選，故無法確認其他主力是否輪換。我的大小球估計偏向小 2.5，約 45% 大球，較市場約 55.6% 的保本機率低逾 10 個百分點，原因是布羅姆利近期攻力疲弱及兩隊都有可削弱進攻穩定性的缺陣。",
-    "flags": [
-     {
-      "fact": "布羅姆利中場 George Saville 因累積黃牌停賽，未能參賽。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "Flashscore.com",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "Bradford 的 Antoni Sarcevic 停賽；Bobby Pointon 膝傷、Kieran Morgan 及 Tyreik Wright 受傷，Reece Welch 上陣成疑；George Lapslie 刑滿復出。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "Yorkshire Post",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "Bradford 前鋒 Stephen Humphrys 預計極大機會正選，但截至 12 月 18 日尚未公佈正式首發名單。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 0 至 +0.2 球",
-      "src": "Yorkshire Post",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "Bradford 領隊 Michael Duff 於週中盃賽對曼城落後時提早換下 Baldwin 等主力，為本場備戰留力，反映部分球員可能有賽程管理因素。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 0 至 +0.2 球；對入球總數影響約 -0.1 至 +0.1 球",
-      "src": "Yorkshire Post",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "布羅姆利近 5 場 1 勝 3 和 1 負，近 4 場不勝，資料描述其攻力疲弱。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "ODDSLOT",
-      "date": "2026-12-18",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.16,
-     0.25,
-     0.59
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低至中",
-      "o": 1.909
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "4.9 的保本率約 20.4%，但布羅姆利近 4 場不勝、攻力疲弱，George Saville 又停賽；現有資料不足以證明主隊被市場明顯低估。",
-     "m": "勝負",
-     "o": 4.9,
-     "ev": -0.1261,
-     "ps": 0.1784
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.46
-    },
-    "summary": "布羅姆利近況為 1 勝 3 和 1 負且近 4 場不勝，George Saville 停賽；客隊有數名傷兵，但 Bradford 仍排第 5，且 Stephen Humphrys 預計正選，整體實力仍較佳。我估客勝 59%，只略低於 1.667 的保本率 60%，所以未列入 lean；主勝 16% 比市場未扣水約 19.3% 低超過 3 個百分點，原因是主隊攻力疲弱及主力停賽。大 2.5 只估 46%，比 1.8 的保本率 55.6% 低約 9.6 個百分點，較支持小球；不過 Yorkshire Post、WhoScored 及 Flashscore 的客隊中文名稱寫成「賓福特城」而非 Bradford，存在資料身份衝突。",
-    "flags": [
-     {
-      "fact": "George Saville 累積黃牌停賽，布羅姆利中場主力缺陣。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "Flashscore.com",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "布羅姆利近 5 場 1 勝 3 和 1 負，近 4 場不勝，報道指攻力疲弱。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "ODDSLOT",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "客隊 Antoni Sarcevic 停賽；Bobby Pointon、Kieran Morgan 及 Tyreik Wright 受傷，Reece Welch 上陣成疑；George Lapslie 刑滿復出。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.4 球",
-      "src": "Yorkshire Post",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "客隊前鋒 Stephen Humphrys 預計極大機會正選，但正式首發尚未公布，因此未能核對其他搜尋到的主力是否落選。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 0 至 +0.2 球",
-      "src": "Yorkshire Post",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "客隊領隊 Michael Duff 於週中對曼城的盃賽落後時提早換下 Baldwin 等主力，為本場備戰留力。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 +0.1 至 +0.3 球",
-      "src": "Yorkshire Post",
-      "date": "2026-12-18",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-19 08:24 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-19（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英甲　主隊 Bromley 對 客隊 Bradford，開賽 UTC 2026-12-19T15:00:00Z\n本地模型預期入球：主 0.87　客 1.45\n- 勝負 主勝 ：賠率 4.9，莊家隱含 19.3%，融合模型 17.8%\n- 勝負 和 ：賠率 3.95，莊家隱含 23.9%，融合模型 23.6%\n- 勝負 客勝 ：賠率 1.667，莊家隱含 56.8%，融合模型 58.5%\n- 大小 大 2.5：賠率 1.8，莊家隱含 51.5%，融合模型 54.0%\n- 大小 小 2.5：賠率 1.909，莊家隱含 48.5%，融合模型 46.0%\n- 讓球 主 0.5：賠率 2.15，莊家隱含 43.0%，融合模型 41.1%\n- 讓球 客 -0.5：賠率 1.625，莊家隱含 57.0%，融合模型 58.9%\n本系統過往實盤（模型推介）：大小 實盤 88 注、回報 +5.1%；勝負 實盤 54 注、回報 -15.5%；讓球 實盤 34 注、回報 -17.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次要檢視模型係咪過度高估入球數字，慎防喺攻力平平嘅對局盲目開大。 / 下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。\n莊家 DraftKings：ml [4.9, 3.95, 1.6666666666666665]；sp [0.5, 2.15, 1.625]；tot [2.5, 1.8, 1.9090909090909092]\n莊家 Bet365：ml [5.0, 3.7, 1.65]；tot [2.5, 1.8, 2.0]；sp [0.75, 1.98, 1.88]\n莊家 Bet&Win：ml [4.75, 3.9, 1.66]\n莊家 BetVictor：ml [4.6, 3.6, 1.65]\n莊家 Betfred：ml [4.6, 3.75, 1.67]\n莊家 Paddy Power：ml [4.75, 3.8, 1.67]\n莊家 Sky Bet：ml [4.5, 3.75, 1.67]\n莊家 Betfair 交易所：ml [5.0, 3.9, 1.75]；tot [2.5, 1.84, 2.02]；sp [0.75, 1.94, 1.95]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Tiger attack victim to be honoured by the football club he supported\nESPN 新聞標題：EFL confirms manager challenge system, potential VAR alternative, trial in cup\nESPN 新聞標題：Goalkeeper stretchered off with suspected fractured cheekbone in EFL\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵與停賽**\n* [2026-12-18｜Flashscore.com] 布羅姆利：George Saville 累積黃牌停賽。\n* [2026-12-18｜Yorkshire Post] 賓福特城：Antoni Sarcevic 停賽；Bobby Pointon（膝傷）、Kieran Morgan 及 Tyreik Wright 受傷；Reece Welch 上陣成疑；George Lapslie 刑滿復出。\n\n**已公佈或預計首發**\n* [2026-12-18｜Yorkshire Post] 尚未公佈正式名單；賓福特城前鋒 Stephen Humphrys 預計極大機會正選登場。\n\n**換教練或輪換**\n* [2026-12-18｜Yorkshire Post] 賓福特城領隊 Michael Duff 於週中盃賽落後曼城時，提早換下 Baldwin 等主力留力備戰。換教練消息「搵唔到」。\n\n**近 5 場成績與狀態**\n* [2026-12-18｜ODDSLOT] 布羅姆利：1 勝 3 和 1 負，近 4 場不勝，攻力疲弱。\n* [2026-12-18｜WhoScored.com] 賓福特城：各項賽事 3 勝 1 和 1 負（週中聯賽盃 0:5 負曼城）。\n\n**其他重要新聞**\n* [2026-12-18｜Flashscore.com] 賓福特城積 31 分排第 5 位爭升班；布羅姆利僅得 15 分深陷降班區排第 22 位。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」19 次，中 7 次（37%），每注平均回報 +14%。 你信心「低」嘅傾向 20 注，平均回報 -8%。 你信心「低至中」嘅傾向 25 注，平均回報 -1%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 34 場嘅勝負機會率比市場準（平均 log loss 差 -0.002，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
- },
- "football|2026-12-19T15:00:00Z|Leyton Orient|Notts County": {
-  "summary": "奧連特主場聯賽取得4連勝，但各項賽事近7場均有失球防線不穩。諾士郡上仗作客4:1大勝彼德堡，惟今仗有正選中場芬尼蘭累積黃牌停賽及翼鋒卡林羅拔斯傷缺，客場作戰受損。盤口主隊微讓，各項數據勢均力敵。",
-  "risk": "奧連特防線持續失球，若諾士郡替補中場順利頂上，客隊反擊火力隨時打穿主隊。",
-  "src": [
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ2SxBDn7-Rb-rcodTwZOYRCHukln9DkmV6AzMK4ei4eQKVZFVmmpXap5GrVeftcDvI2pTKGfxlEeznKdoZXUCjdEzZhRh2Vyi6VEC7G-pUJ1c_t7iTwI0_5Z6zPSIwHpf2f95vAm82gujkLZ4Nxx94xSxheXYJr1UVjuGNnS4UFiMhVaY0y7q9SQnd3TdMdc5owFDzp5qnuKaYZ8="
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM5OMowhIBsFPCNjTUXrXyCitSDpDCAPb8d674T-TICIq3Tg7zirUxfrntGtReh3IbE1gMUHqgMzdn-WPNDdndA6dc3ShA5Y6Ng1tUn0NyYkv6OL7n8jUhX8Nw2wMVG-aK_YDMo8s2OCMrFKkDCUL3r8BUwFSByNzJfAmV1Asxo9loLK9yI0dLtWxmjNe4Vzz3wUpVdYSaqcvYALo="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrcdOuO8vQzDrLSoJLDn8y2_NaMKp5W114l-sspyPeGXSUKWnwfRizcv0LXWWCpV9WsZaZptuu29qJbLvHkpmJpfTLS_KvnUnk10DSIS3g0BRp2v38QbMT_RQshJwrBSEeOCYDCtD_IUrlnpecSYClFRMnxG7tGtoEaC1YvUWYH1AfvUGZZ65KHAFl0yxepLog2gPguoIbA7ZBID94DXmJrd6AcNG5UPJOiBChhOwY0x7H2r02r6xFoQ=="
-   },
-   {
-    "t": "betimate.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA06kvvccYiq7_lnkNf6bUP6Qe34-k-mBbjq71qKUqfVAW2WKJl8jPcv2PE4G93PCRclqjxsIjucqamMn2igG0or2RhGXzWrBIdD2fOZ_CCe9WQi9Z0xXlneV1FFWyOQTa6glIkRHBvJdT5vnEGK_iLlFw_co9h27KJ94_debs8t5NYykpwd1NQt3Jf2ARR7EPRwHkds-HwT9sI_Ms5i6K8rFahucTbA=="
-   }
-  ],
-  "p3": [
-   0.36,
-   0.29,
-   0.35
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-19 08:26 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "諾士郡雖有客場大勝走勢，但中場主力芬尼蘭停賽打擊中場屏障，面對主場4連勝嘅奧連特缺乏足夠勝算價值。",
-   "m": "勝負",
-   "o": 2.85,
-   "ev": 0.0293,
-   "ps": 0.3612
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.51
-  },
-  "flags": [
-   {
-    "fact": "諾士郡中場芬尼蘭累積滿5張黃牌停賽一場，預計由梅斯達化頂替",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "WhoScored",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "諾士郡翼鋒卡林羅拔斯受傷缺陣",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "src": "Sports Mole",
-    "date": "2026-12-17",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-19 08:26 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-18 23:09 HKT",
-   "lean": [],
-   "p3": [
-    0.37,
-    0.29,
-    0.34
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.52
-   }
-  },
-  "first": {
-   "asof": "2026-12-18 23:09 HKT",
-   "lean": [],
-   "p3": [
-    0.37,
-    0.29,
-    0.34
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.52
-   }
-  },
-  "stage": "late",
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.405,
-     0.275,
-     0.32
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "諾士郡近況及上一輪大勝提供客隊競爭力，但芬尼蘭停賽、卡林羅拔斯傷缺，而且客勝估計機會率約32%，低於2.85賠率所需的35.1%。",
-     "m": "勝負",
-     "o": 2.85,
-     "ev": 0.0293,
-     "ps": 0.3612
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.5
-    },
-    "summary": "奧連特主場聯賽四連勝，但上仗作客負哈特斯菲爾德，且近七場各項賽事未有保持清白之身；諾士郡近五場聯賽為2勝2和1負，上一輪更作客4:1擊敗彼德堡。諾士郡有芬尼蘭停賽及卡林羅拔斯傷缺，奧連特則只有奧奴禾傷癒後或列後備，現時未有官方首發，主隊主場優勢仍令勝負較接近市場，但不足以支持主勝或讓球主隊。入球數字資料未顯示足夠攻力支持大 2.5，故估計小球略佔優，與市場接近。",
-    "flags": [
-     {
-      "fact": "諾士郡中場Rory Finneran因累積五張黃牌停賽一場，預計由Hindolo Mustapha頂替。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "WhoScored",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "諾士郡翼鋒Callum Roberts受傷缺陣。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "Sports Mole",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "Leyton Orient後衛Joseph Olowu傷癒復出，但只被列為可列後備，未確認會正選上陣。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 0 至 +0.1 球",
-      "src": "WhoScored",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "官方首發截至2026-12-18仍未公布，諾士郡預計由Hindolo Mustapha取代停賽的Rory Finneran。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "兩隊合計預期入球 -0.1 至 +0.1 球",
-      "src": "WhoScored",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "Leyton Orient考慮輪換召回Will Forrester及Yusuf Akhamrich。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.1 至 +0.1 球",
-      "src": "WhoScored",
-      "date": "2026-12-18",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.39,
-     0.28,
-     0.33
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "諾士郡上輪作客大勝，近五場聯賽亦有2勝2和；但芬尼蘭停賽及卡林羅拔斯受傷削弱客隊中場和翼線，估計客勝率仍低於2.85賠率所需的35.1%。",
-     "m": "勝負",
-     "o": 2.85,
-     "ev": 0.0293,
-     "ps": 0.3612
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.49
-    },
-    "summary": "奧連特主場聯賽四連勝，但上仗作客落敗，而且近七場各項賽事均未能保持清白；諾士郡近五場聯賽為2勝2和1負，上一輪更作客4:1取勝。諾士郡有芬尼蘭停賽及卡林羅拔斯受傷，令客隊中場與翼線有實質削弱；奧連特方面奧奴禾只能列後備，預計首發仍未正式公布。我估大2.5球49%、小2.5球51%，較兩邊賠率保本線約低4至3.5個百分點，主因兩隊都有攻守不穩因素但未足以支持明顯偏大。",
-    "flags": [
-     {
-      "fact": "諾士郡中場Rory Finneran因累積五張黃牌停賽一場，預計由Hindolo Mustapha頂替。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.2 球",
-      "src": "WhoScored",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "諾士郡翼鋒Callum Roberts受傷缺陣。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.2 球",
-      "src": "Sports Mole",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "奧連特後衛Joseph Olowu傷癒復出，但目前只可列後備。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.0 至 +0.1 球",
-      "src": "WhoScored",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "奧連特早前聯賽四連勝告終，上仗作客以0:1不敵哈特斯菲爾德，但主場聯賽錄得四連勝。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 +0.1 球",
-      "src": "Sports Mole",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "奧連特各項賽事近七場均未能保持清白之身。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主對手 +0.1 至 +0.3 球",
-      "src": "Sports Mole",
-      "date": "2026-12-17",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-19 08:26 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-19（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英甲　主隊 Leyton Orient 對 客隊 Notts County，開賽 UTC 2026-12-19T15:00:00Z\n本地模型預期入球：主 1.3　客 0.95\n- 勝負 主勝 ：賠率 2.4，莊家隱含 39.2%，融合模型 34.9%\n- 勝負 和 ：賠率 3.4，莊家隱含 27.7%，融合模型 28.9%\n- 勝負 客勝 ：賠率 2.85，莊家隱含 33.1%，融合模型 36.1%\n- 大小 大 2.5：賠率 1.87，莊家隱含 49.5%，融合模型 53.0%\n- 大小 小 2.5：賠率 1.833，莊家隱含 50.5%，融合模型 47.0%\n- 讓球 主 -0.5：賠率 2.3，莊家隱含 40.4%，融合模型 38.4%\n- 讓球 客 0.5：賠率 1.556，莊家隱含 59.7%，融合模型 61.6%\n本系統過往實盤（模型推介）：大小 實盤 88 注、回報 +5.1%；勝負 實盤 54 注、回報 -15.5%；讓球 實盤 34 注、回報 -17.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次要檢視模型係咪過度高估入球數字，慎防喺攻力平平嘅對局盲目開大。 / 下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。\n莊家 DraftKings：ml [2.4, 3.4, 2.85]；sp [-0.5, 2.3, 1.5555555555555556]；tot [2.5, 1.8695652173913042, 1.8333333333333335]\n莊家 Bet365：ml [2.55, 3.3, 2.63]；tot [2.5, 1.85, 1.95]；sp [0.0, 1.88, 1.98]\n莊家 Bet&Win：ml [2.5, 3.4, 2.65]\n莊家 BetVictor：ml [2.45, 3.3, 2.6]\n莊家 Betfred：ml [2.5, 3.25, 2.63]\n莊家 Paddy Power：ml [2.5, 3.3, 2.7]\n莊家 Sky Bet：ml [2.45, 3.25, 2.63]\n莊家 Betfair 交易所：ml [2.58, 3.55, 2.84]；tot [2.5, 1.96, 1.92]；sp [0.0, 1.87, 2.09]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Tiger attack victim to be honoured by the football club he supported\nESPN 新聞標題：EFL confirms manager challenge system, potential VAR alternative, trial in cup\nESPN 新聞標題：Goalkeeper stretchered off with suspected fractured cheekbone in EFL\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽：**\n* [2026-12-18｜WhoScored] 奧連特後衛奧奴禾（Joseph Olowu）傷癒復出可列後備；諾士郡中場芬尼蘭（Rory Finneran）累積滿5張黃牌停賽一場。\n* [2026-12-17｜Sports Mole] 諾士郡翼鋒卡林羅拔斯（Callum Roberts）受傷缺陣。\n\n**已公佈或預計首發：**\n* [2026-12-18｜WhoScored] 官方首發未公佈。預計諾士郡或派梅斯達化（Hindolo Mustapha）頂替停賽嘅芬尼蘭。\n* [2026-12-17｜Betimate] 奧連特預計首發包括基斯（Alfie Gilchrist）、史提芬斯（Fin Stevens）、米素尼（Idris El Mizouni）等。\n\n**換教練或輪換：**\n* [2026-12-18｜WhoScored] 雙方冇換教練（奧連特韋倫斯、諾士郡柏達臣執教）；奧連特考慮輪換召回科士打（Will Forrester）及阿卡姆歷芝（Yusuf Akhamrich）。\n\n**最近 5 場成績同狀態：**\n* [2026-12-17｜Goal.com] 諾士郡近 5 場聯賽 2 勝 2 和 1 負。\n* [2026-12-17｜Sports Mole] 奧連特早前聯賽 4 連勝走勢告終，上仗作客 0:1 負哈特斯菲爾德，但主場聯賽豪取 4 連勝。\n\n**其他重要新聞：**\n* [2026-12-17｜Sports Mole] 諾士郡上輪聯賽作客 4:1 大勝彼德堡；奧連特各項賽事近 7 場均未能保持清白之身。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」19 次，中 7 次（37%），每注平均回報 +14%。 你信心「低」嘅傾向 20 注，平均回報 -8%。 你信心「低至中」嘅傾向 25 注，平均回報 -1%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 34 場嘅勝負機會率比市場準（平均 log loss 差 -0.002，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
- },
  "football|2026-12-19T15:00:00Z|Wigan|Peterboro": {
   "summary": "韋根近期聯賽保持 7 場不敗走勢穩定，惟中場有 Trevitt 傷缺及 Weir 停賽；彼德堡近 5 戰不勝且剛以 1-4 慘敗，領隊預計大輪換 4 人兼變陣 4-3-3。客隊防線不穩但主隊中場組織力稍損，盤口主讓半球合理反映兩隊形勢差距。",
   "risk": "韋根兩名中場主力同時缺陣可能拖累進攻節奏，若彼德堡變陣後加強中場絞殺，比賽可能陷入膠著。",
@@ -46589,46 +45941,6 @@
   },
   "stage": "late"
  },
- "football|2026-12-19T15:00:00Z|Beveren|Mechelen": {
-  "summary": "現有資料只有模型預期入球（主 1.79、客 1.03）及莊家盤口，未有近期傷病、停賽或正選輪換等具體消息。主勝模型與市場隱含大致一致（約 48%-50%），冷門客勝未被明顯低估。大 2.5 模型略高於市場（59.0% 對 56.3%），但差距細，未足以構成明確優勢。",
-  "risk": "主隊數據上略佔優但不足五成，和局或客勝冷門仍有一定機會。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-19 20:49 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "模型客勝 26.2% 與莊家隱含 25.7% 只差約 0.5 個百分點，未有具體事實顯示被低估。",
-   "m": "勝負",
-   "o": 3.7,
-   "ev": -0.0291,
-   "ps": 0.2624
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.577
-  },
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": null
- },
  "football|2026-12-19T14:00:00Z|Padova|Cesena": {
   "summary": "近期未有兩星期內有日期嘅具體傷停、輪換或換帥資料，模型與市場盤口差距細。總入球模型 2.46，令大小盤 2.5 接近中性；客勝市場稍為熱，但多間莊家對主勝定價分歧大。冷門主勝未見明顯被低估。",
   "risk": "缺乏近兩週具體傷停或輪換資料，且多家莊家對主勝定價分歧大，不宜用單一莊家隱含率判斷值博。",
@@ -46753,6 +46065,691 @@
    "ou": {
     "line": 2.5,
     "over": 0.515
+   }
+  },
+  "stage": "late"
+ },
+ "football|2026-12-19T15:00:00Z|Southampton|Blackburn": {
+  "summary": "未有兩星期內有日期嘅具體傷兵／輪換資料，無法以模型外事實作調整。以融合模型與莊家隱含概率為基礎，主勝約六成、和局約兩成二、客勝約一成八。客勝冷門未見明顯被低估；大2.5模型略高於市場，但缺具體事實支持，故不設明確lean或veto。",
+  "risk": "缺少近期具體傷兵或輪換資料，主勝及大球機率存在未量化變數。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": [
+   0.603,
+   0.217,
+   0.18
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 21:49 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝市場隱含約18.1%，融合模型約17.9%，兩者接近，未見冷門被低估。",
+   "m": "勝負",
+   "o": 5.25,
+   "ev": -0.0595,
+   "ps": 0.1791
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.615
+  },
+  "flags": [],
+  "conflict": "",
+  "veto": [],
+  "xp": null,
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-18 23:07 HKT",
+   "lean": [],
+   "p3": [
+    0.585,
+    0.23,
+    0.185
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.61
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 23:07 HKT",
+   "lean": [],
+   "p3": [
+    0.585,
+    0.23,
+    0.185
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.61
+   }
+  },
+  "stage": "late"
+ },
+ "football|2026-12-19T15:00:00Z|Bromley|Bradford": {
+  "summary": "系統資料未顯示最近兩週內有日期之具體傷停或輪換事實；模型與莊家均傾向客隊，但大球及客勝模型略高於市場。讓球客-0.5接近模型，但差異不大。因欠缺具體可驗證事實，維持融合模型機率，不作否決。",
+  "risk": "缺乏近期具體事實，若有臨場主力缺陣或天氣突變，可能令盤口偏離。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 21:50 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "模型主勝17.8%低於市場20.5%，客隊預期入球明顯佔優，無具體事實顯示冷門被低估。",
+   "m": "勝負",
+   "o": 4.6,
+   "ev": -0.1793,
+   "ps": 0.1784
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.54
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 08:24 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低至中",
+     "o": 1.625
+    }
+   ],
+   "p3": [
+    0.18,
+    0.24,
+    0.58
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.52
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 08:24 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低至中",
+     "o": 1.625
+    }
+   ],
+   "p3": [
+    0.18,
+    0.24,
+    0.58
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.52
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.16,
+     0.23,
+     0.61
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中",
+      "o": 1.667
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 1.909
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主勝估計機率約 16%，低於 4.9 倍賠率所需的約 20.4%；Saville 停賽、布羅姆利近況及排名均不利，未有足夠具體資料支持冷門反彈。",
+     "m": "勝負",
+     "o": 4.9,
+     "ev": -0.1261,
+     "ps": 0.1784
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.45
+    },
+    "summary": "布羅姆利近況疲弱，George Saville 累積黃牌停賽，主隊攻力及中場控制力受損；Bradford 排名第 5，近 5 場各項賽事 3 勝 1 和 1 負，但有 Sarcevic 停賽及數名傷兵，令客勝優勢未至於壓倒性。未有正式首發名單，Stephen Humphrys 只屬預計正選，故無法確認其他主力是否輪換。我的大小球估計偏向小 2.5，約 45% 大球，較市場約 55.6% 的保本機率低逾 10 個百分點，原因是布羅姆利近期攻力疲弱及兩隊都有可削弱進攻穩定性的缺陣。",
+    "flags": [
+     {
+      "fact": "布羅姆利中場 George Saville 因累積黃牌停賽，未能參賽。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "Flashscore.com",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "Bradford 的 Antoni Sarcevic 停賽；Bobby Pointon 膝傷、Kieran Morgan 及 Tyreik Wright 受傷，Reece Welch 上陣成疑；George Lapslie 刑滿復出。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "Yorkshire Post",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "Bradford 前鋒 Stephen Humphrys 預計極大機會正選，但截至 12 月 18 日尚未公佈正式首發名單。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 0 至 +0.2 球",
+      "src": "Yorkshire Post",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "Bradford 領隊 Michael Duff 於週中盃賽對曼城落後時提早換下 Baldwin 等主力，為本場備戰留力，反映部分球員可能有賽程管理因素。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 0 至 +0.2 球；對入球總數影響約 -0.1 至 +0.1 球",
+      "src": "Yorkshire Post",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "布羅姆利近 5 場 1 勝 3 和 1 負，近 4 場不勝，資料描述其攻力疲弱。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "ODDSLOT",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.16,
+     0.25,
+     0.59
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低至中",
+      "o": 1.909
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "4.9 的保本率約 20.4%，但布羅姆利近 4 場不勝、攻力疲弱，George Saville 又停賽；現有資料不足以證明主隊被市場明顯低估。",
+     "m": "勝負",
+     "o": 4.9,
+     "ev": -0.1261,
+     "ps": 0.1784
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "summary": "布羅姆利近況為 1 勝 3 和 1 負且近 4 場不勝，George Saville 停賽；客隊有數名傷兵，但 Bradford 仍排第 5，且 Stephen Humphrys 預計正選，整體實力仍較佳。我估客勝 59%，只略低於 1.667 的保本率 60%，所以未列入 lean；主勝 16% 比市場未扣水約 19.3% 低超過 3 個百分點，原因是主隊攻力疲弱及主力停賽。大 2.5 只估 46%，比 1.8 的保本率 55.6% 低約 9.6 個百分點，較支持小球；不過 Yorkshire Post、WhoScored 及 Flashscore 的客隊中文名稱寫成「賓福特城」而非 Bradford，存在資料身份衝突。",
+    "flags": [
+     {
+      "fact": "George Saville 累積黃牌停賽，布羅姆利中場主力缺陣。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "Flashscore.com",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "布羅姆利近 5 場 1 勝 3 和 1 負，近 4 場不勝，報道指攻力疲弱。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "ODDSLOT",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "客隊 Antoni Sarcevic 停賽；Bobby Pointon、Kieran Morgan 及 Tyreik Wright 受傷，Reece Welch 上陣成疑；George Lapslie 刑滿復出。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.4 球",
+      "src": "Yorkshire Post",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "客隊前鋒 Stephen Humphrys 預計極大機會正選，但正式首發尚未公布，因此未能核對其他搜尋到的主力是否落選。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 0 至 +0.2 球",
+      "src": "Yorkshire Post",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "客隊領隊 Michael Duff 於週中對曼城的盃賽落後時提早換下 Baldwin 等主力，為本場備戰留力。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 +0.1 至 +0.3 球",
+      "src": "Yorkshire Post",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-19 08:24 HKT"
+ },
+ "football|2026-12-19T15:00:00Z|Leyton Orient|Notts County": {
+  "summary": "最近兩星期內未有可查證嘅傷兵或主力缺陣資料，nd=true。勝負盤上模型僅稍為睇好客勝，同市場差距唔大；模型預期總入球 2.25，低過大小盤 2.5，但大小模型大 2.5 機率 53.0%，存在內部矛盾。因此大小盤傾向審慎，唔完全跟模型開大。",
+  "risk": "冇近期傷兵、陣容同射門轉化率資料，無法排除模型高估入球；勝負盤亦因資料不足而不宜高信心。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 21:52 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "系統莊家隱含客勝 33.7%，模型 36.1%，差距只有約 2.4 個百分點，客勝賠率 2.8 下未見明顯值博。",
+   "m": "勝負",
+   "o": 2.8,
+   "ev": 0.0117,
+   "ps": 0.3613
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.48
+  },
+  "flags": [],
+  "conflict": "['本地模型預期總入球主 1.3、客 0.95（合共 2.25）低於 2.5 盤口，但大小模型大 2.5 機率為 53.0%，兩者唔一致。']",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-19 08:26 HKT",
+   "lean": [],
+   "p3": [
+    0.36,
+    0.29,
+    0.35
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.51
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 23:09 HKT",
+   "lean": [],
+   "p3": [
+    0.37,
+    0.29,
+    0.34
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.52
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.405,
+     0.275,
+     0.32
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "諾士郡近況及上一輪大勝提供客隊競爭力，但芬尼蘭停賽、卡林羅拔斯傷缺，而且客勝估計機會率約32%，低於2.85賠率所需的35.1%。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": 0.0293,
+     "ps": 0.3612
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    },
+    "summary": "奧連特主場聯賽四連勝，但上仗作客負哈特斯菲爾德，且近七場各項賽事未有保持清白之身；諾士郡近五場聯賽為2勝2和1負，上一輪更作客4:1擊敗彼德堡。諾士郡有芬尼蘭停賽及卡林羅拔斯傷缺，奧連特則只有奧奴禾傷癒後或列後備，現時未有官方首發，主隊主場優勢仍令勝負較接近市場，但不足以支持主勝或讓球主隊。入球數字資料未顯示足夠攻力支持大 2.5，故估計小球略佔優，與市場接近。",
+    "flags": [
+     {
+      "fact": "諾士郡中場Rory Finneran因累積五張黃牌停賽一場，預計由Hindolo Mustapha頂替。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "WhoScored",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "諾士郡翼鋒Callum Roberts受傷缺陣。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "Sports Mole",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "Leyton Orient後衛Joseph Olowu傷癒復出，但只被列為可列後備，未確認會正選上陣。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 0 至 +0.1 球",
+      "src": "WhoScored",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "官方首發截至2026-12-18仍未公布，諾士郡預計由Hindolo Mustapha取代停賽的Rory Finneran。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "兩隊合計預期入球 -0.1 至 +0.1 球",
+      "src": "WhoScored",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "Leyton Orient考慮輪換召回Will Forrester及Yusuf Akhamrich。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 +0.1 球",
+      "src": "WhoScored",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.39,
+     0.28,
+     0.33
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "諾士郡上輪作客大勝，近五場聯賽亦有2勝2和；但芬尼蘭停賽及卡林羅拔斯受傷削弱客隊中場和翼線，估計客勝率仍低於2.85賠率所需的35.1%。",
+     "m": "勝負",
+     "o": 2.85,
+     "ev": 0.0293,
+     "ps": 0.3612
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "summary": "奧連特主場聯賽四連勝，但上仗作客落敗，而且近七場各項賽事均未能保持清白；諾士郡近五場聯賽為2勝2和1負，上一輪更作客4:1取勝。諾士郡有芬尼蘭停賽及卡林羅拔斯受傷，令客隊中場與翼線有實質削弱；奧連特方面奧奴禾只能列後備，預計首發仍未正式公布。我估大2.5球49%、小2.5球51%，較兩邊賠率保本線約低4至3.5個百分點，主因兩隊都有攻守不穩因素但未足以支持明顯偏大。",
+    "flags": [
+     {
+      "fact": "諾士郡中場Rory Finneran因累積五張黃牌停賽一場，預計由Hindolo Mustapha頂替。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.2 球",
+      "src": "WhoScored",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "諾士郡翼鋒Callum Roberts受傷缺陣。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.2 球",
+      "src": "Sports Mole",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "奧連特後衛Joseph Olowu傷癒復出，但目前只可列後備。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.0 至 +0.1 球",
+      "src": "WhoScored",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "奧連特早前聯賽四連勝告終，上仗作客以0:1不敵哈特斯菲爾德，但主場聯賽錄得四連勝。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 +0.1 球",
+      "src": "Sports Mole",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "奧連特各項賽事近七場均未能保持清白之身。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主對手 +0.1 至 +0.3 球",
+      "src": "Sports Mole",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-19 08:26 HKT"
+ },
+ "football|2026-12-19T15:00:00Z|Dundee United|Kilmarnock": {
+  "summary": "本場只據博彩賠率及模型概率，無近兩週有日期之傷停/陣容消息。模型稍看好主勝（48.5%）及大2.5（68%），與市場隱含差距約2-3個百分點；客勝市場高於模型，未見明顯值博。",
+  "risk": "缺乏近期傷停/陣容等具體事實，臨場輪換或射門轉化率變化可令主勝及大2.5明顯偏離。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 21:54 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率3.1屬冷門；莊家隱含30.3%高於融合模型26.8%，無近期事實顯示被低估。",
+   "m": "勝負",
+   "o": 3.1,
+   "ev": -0.168,
+   "ps": 0.2684
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.668
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-18 23:10 HKT",
+   "lean": [],
+   "p3": [
+    0.47,
+    0.25,
+    0.28
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.67
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 23:10 HKT",
+   "lean": [],
+   "p3": [
+    0.47,
+    0.25,
+    0.28
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.67
+   }
+  },
+  "stage": "late"
+ },
+ "football|2026-12-19T15:00:00Z|Beveren|Mechelen": {
+  "summary": "本場未有最近兩星期內、有日期嘅具體傷病或輪換消息；模型同市場對主勝、和、客勝嘅機率大致吻合。大 2.5 模型 59.0% 略高於市場 56.3%，但差距細且無具體事實支持，唔足以列為明確優勢。讓球主 -0.5 同客 +0.5 兩個盤口接近五五，缺乏邊際。",
+  "risk": "缺乏近期具體陣容或傷病資料，若主力臨時缺陣會令主勝及大盤估值明顯偏差。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 21:55 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝同和局嘅模型機率只係略高過市場，冇具體傷停、輪換或盤口分歧支持冷門被低估。",
+   "m": "勝負",
+   "o": 3.7,
+   "ev": -0.0291,
+   "ps": 0.2624
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.58
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 20:49 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.577
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 20:49 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.577
    }
   },
   "stage": "late"
