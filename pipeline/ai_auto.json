@@ -48531,5 +48531,48 @@
    "asof": "2026-12-20 03:27 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-20T12:30:00Z|Darmstadt|Greuther Furth": {
+  "summary": "搜尋資料中完全缺乏最近兩星期內、有明確日期嘅傷兵、停賽、首發陣容或近況數據（僅得一條日期不明嘅改期消息指賽事由12月19日改至20日）。由於資料不足，唔對概率作人為調整，亦唔提供任何傾向或否決，維持融合模型基礎（主勝40.2%、和27.8%、客勝32.0%；大2.5球54.9%）。",
+  "risk": "雙方傷兵、停賽同首發名單完全不明，賽前60分鐘公佈正式陣容後盤口可能出現重大變動。",
+  "src": [
+   {
+    "t": "stubhub.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT60lXzDKQipk4jRYEy1hlvhMUs5l03tzwXeWqBcXtk8gmKlc-GHz20K6yUNFk6vk68UBJZd1C6oB5S_0ugnrtIz_19eS5EMJn_z14J9_c3Uoyp_L1z-u36C2pXw_kAf7g4TZ3PMHxijKyhLGF6kNfD5XioQAc7SSahFfhZQYQPizxa3qYts5v"
+   },
+   {
+    "t": "bundesliga.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh_tTEl-mDgZMUM3mFM_wXz4fj-6yUb3qIE85IW0mi8ZjQSMd44JKDpSOBZS4PPiAUlpcwHtM2mPB4SFbQ3EccN_VxS6B3M53p4eSDJJqmGxqsFfWhoRnq-_vvfxqqsTIyt5lX8uZ4NqGYskYa5nYDPAb3JK7tSsJ3s1oV47jPPsRnQagydCsfaE2itg4dQ9Z74zY08p32CLwBGuUon3PQ_XzLj6Y="
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 03:58 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率3.0，融合模型（32.0%）略高於莊家隱含機率（31.6%），但因缺乏雙方陣容同傷停資料，無法確認有否實際價值。",
+   "m": "勝負",
+   "o": 3.0,
+   "ev": -0.0398,
+   "ps": 0.3201
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.549
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 03:58 HKT",
+   "odds": []
+  }
  }
 }
