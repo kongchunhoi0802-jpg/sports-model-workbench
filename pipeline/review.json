@@ -37461,6 +37461,148 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
+ },
+ "football|2026-12-19T17:15:00Z|Cercle Brugge|Waregem": {
+  "sp": "football",
+  "utc": "2026-12-19T17:15:00Z",
+  "lg": "比甲",
+  "home": "Cercle Brugge",
+  "away": "Waregem",
+  "res": [
+   3,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.6,
+    "ps": 0.3958,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 13，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.6,
+    "ps": 0.2735,
+    "pnl": 2.6,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 13 比 7，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.55,
+    "ps": 0.3308,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 13 比 7，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.667,
+    "ps": 0.5327,
+    "pnl": 0.667,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 20 次，入咗 6 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.15,
+    "ps": 0.4673,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 20 次，比賽好開放，模型低估咗入球。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.5,
+    "ps": 0.6109,
+    "pnl": 0.5,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 7 比 13，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.4,
+    "ps": 0.3891,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 13 比 7，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "11",
+    "shotsOnTarget": "7",
+    "wonCorners": "6",
+    "possessionPct": "60.9",
+    "saves": "10",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "18",
+    "shotsOnTarget": "13",
+    "wonCorners": "2",
+    "possessionPct": "39.1",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "32'",
+    "Goal",
+    "Abdoul Ouattara (Cercle Brugge KSV) Goal at 32'"
+   ],
+   [
+    "45'",
+    "Goal",
+    "Marley Aké (Zulte-Waregem) Goal at 45'"
+   ],
+   [
+    "48'",
+    "Goal",
+    "Babatunde Akinsola (Cercle Brugge KSV) Goal at 48'"
+   ],
+   [
+    "54'",
+    "Goal",
+    "Tobias Hedl (Zulte-Waregem) Goal at 54'"
+   ],
+   [
+    "56'",
+    "Goal",
+    "Tobias Hedl (Zulte-Waregem) Goal at 56'"
+   ],
+   [
+    "90'+3'",
+    "Goal",
+    "Emmanuel Kakou (Cercle Brugge KSV) Goal at 90'+3'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }

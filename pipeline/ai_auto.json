@@ -48369,8 +48369,8 @@
   "bed": 1
  },
  "football|2026-12-19T20:30:00Z|Arouca|Casa Pia": {
-  "summary": "Arouca 有 Miguel Puche（長期膝傷）及 Pedro Santos（身體不適）缺陣，無停賽；Casa Pia 則有 André Gomes 傷缺（來源未註明日期）。市場主流莊家（如 Bet365、Betfair）普遍睇好主隊 Arouca（主勝 1.81 至 1.95），DraftKings 開出 2.1 屬高水，並一致預期入球偏少（小 2.5 賠率約 1.70 至 1.74）。由於缺乏兩隊近五場狀態與換帥資訊，且模型預期入球總和僅 2.23，整體維持審慎微調。",
-  "risk": "缺乏兩隊近五場狀態與實際射正效率數據，且 Casa Pia 傷情來源未標明日期，增加評估不確定性。",
+  "summary": "葡超 Arouca 主場迎戰 Casa Pia，兩隊近期聯賽同樣未嘗勝果，但 Arouca 近 3 場主場全數保持不失球。市場盤口方面，Bet365、Betfair 交易所等主勝賠率約 1.80-1.95，遠低於 DraftKings 的 2.20，顯示 DraftKings 主勝賠率屬明顯離群高水，融合模型 48.6% 主勝機率相較多數莊家隱含勝率並無嚴重分歧。傷兵上 Arouca 有 Pedro Santos、Miguel Puche 缺陣及 Gozalbez、Djouahra 成疑；Casa Pia 則有門將 André Gomes 傷缺，但中堅 David Sousa 停賽期滿復出。",
+  "risk": "Casa Pia 近 6 次對賽保持不敗且中堅復出，加上 Arouca 兩名進攻球員成疑，若主隊久攻不下可能悶和收場。",
   "src": [
    {
     "t": "Google 搜尋（中轉站冇畀連結）",
@@ -48378,24 +48378,31 @@
    }
   ],
   "p3": [
-   0.475,
-   0.295,
+   0.48,
+   0.29,
    0.23
   ],
   "ml": null,
-  "lean": [],
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低至中",
+    "o": 1.741
+   }
+  ],
   "auto": true,
-  "asof": "2026-12-20 03:13 HKT",
+  "asof": "2026-12-20 03:27 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
-   "view": "不確定",
-   "why": "雖然主隊有 Pedro Santos 缺陣，但主流市場及交易所均明顯看好 Arouca（Betfair 客勝達 4.7），加上缺乏雙方近況數據，難確認冷門是否被低估。",
+   "view": "不值博",
+   "why": "雖然雙方近 6 次對賽 Casa Pia 5勝1和不敗，但 Arouca 近 3 場主場保持清白身，且多數莊家（如 Bet365 4.33、Betfair 4.7）已大幅看淡客勝，DraftKings 客勝 3.35 明顯偏低欠值博率。",
    "m": "勝負",
-   "o": 3.6,
-   "ev": -0.2086,
+   "o": 3.35,
+   "ev": -0.2635,
    "ps": 0.2198
   },
   "ou": {
@@ -48404,45 +48411,47 @@
   },
   "flags": [
    {
-    "fact": "Arouca 的 Pedro Santos 因身體不適確定缺陣（WhoScored 於 2026-12-18 報道）",
+    "fact": "Arouca 進攻球員 Pablo Gozalbez 及 Nais Djouahra 上仗有傷本場成疑（若 Djouahra 缺陣預計由 Rukavina 頂替）。",
     "side": "主",
     "impact": "小",
     "rng": "主 -0.05 至 -0.15 球",
-    "src": "WhoScored",
-    "date": "2026-12-18",
+    "src": "Sports Mole",
+    "date": "2026-12-17",
     "ok": true
    },
    {
-    "fact": "Arouca 的 Miguel Puche 因膝傷長期缺陣（WhoScored 於 2026-12-18 報道）",
+    "fact": "Casa Pia 門將 André Gomes 傷缺，但中堅 David Sousa 停賽期滿復出。",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "src": "Sports Mole",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "Arouca 近 3 場主場全數保持不失球。",
     "side": "主",
     "impact": "小",
-    "rng": "主 -0.05 至 -0.1 球",
-    "src": "WhoScored",
-    "date": "2026-12-18",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Sportsgambler",
+    "date": "2026-12-19",
     "ok": true
    }
   ],
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-20 03:13 HKT",
+   "asof": "2026-12-20 03:27 HKT",
    "odds": []
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-19 23:11 HKT",
-   "lean": [
-    {
-     "m": "讓球",
-     "s": "客",
-     "conf": "低至中",
-     "o": 1.714
-    }
-   ],
+   "asof": "2026-12-20 03:13 HKT",
+   "lean": [],
    "p3": [
-    0.466,
-    0.294,
-    0.24
+    0.475,
+    0.295,
+    0.23
    ],
    "ml": null,
    "ou": {
@@ -48466,5 +48475,61 @@
   },
   "stage": "late",
   "bed": 1
+ },
+ "football|2026-12-20T10:30:00Z|Genclerbirligi|Corum": {
+  "summary": "今場為土超第11位 Corum FK（16分）作客對第12位 Genclerbirligi（15分）的中下游接近戰。雙方傷兵同停賽名單目前未有公佈，亦無近期換帥消息；但近況方面 Corum FK 處於跨賽事5連敗且上場0-4慘負，Genclerbirligi 亦剛以1-2落敗。盤口方面，融合模型明顯睇好客勝（38.7% 對市場隱含 35.7%），但市場如 Betfair 及其他莊家對主客勝開出非常接近甚至偏平衡的賠率，反映市場可能顧忌客隊連敗低迷狀態。大小球 2.5 球方面模型與市場幾乎一致（50.7% 對 50.5%），參考過往教訓，在未有射正及轉化率優勢支持下不宜盲目追大。",
+  "risk": "雙方均無確切傷兵、停賽及正式首發名單流出，加上兩隊近況低迷，臨場陣容或戰術變化可能令賽果高度隨機。",
+  "src": [
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0VIt0oIBkEpRNEJJAIBhH2GV4Ns-pF_FbMdvleWM1QEL_kKHMezz7PD2wDhAJ-4llZbdc665zutDIvbxqrKvahzC-PN4NT0WjsgDRVWiT8T0xwbk_5xIL2syWXRz3d78ReuOrK6ehBfQ56Wu3hJqPw8AXLman61LcMLU-Xrj1wle3THF36RJO1eHl0HOG"
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDK0L9Q6VUJGatWWgeKtkWYzBh2wsp2hG3vYov1a77uvPs0MUKe9cyJ1ImPn3RTQUjuLDU2n8vxwtZXyT1q7ALcHQktIBgfN48I4nWU8nKY7cvy72kwH4VWMpzEuOA5rLgHJXw3ihbwrNp-vEOjkIcMTGI4d_QUF4MuLIAi1L5yLPTDQzVEnIL7aYETPyzSwuL6Ernxt7av9QsN3cZJ4_g6SbO7ZA="
+   }
+  ],
+  "p3": [
+   0.34,
+   0.28,
+   0.38
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 03:27 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "雖然融合模型給出客勝 38.7% 高於 DraftKings 隱含的 35.7%（賠率 2.65），但 Corum FK 正吞下跨賽事 5 連敗且上仗 0-4 慘負，加上雙方未有確切傷停資料，不宜單憑模型分歧認定冷門值博。",
+   "m": "勝負",
+   "o": 2.65,
+   "ev": 0.025,
+   "ps": 0.3868
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.505
+  },
+  "flags": [
+   {
+    "fact": "Corum FK 正經歷跨賽事 5 連敗，上一場以 0-4 慘負阿梅德體育（Amedspor）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "Xscores",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 03:27 HKT",
+   "odds": []
+  }
  }
 }
