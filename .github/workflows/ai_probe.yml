@@ -1,0 +1,18 @@
+name: AI 搜尋測試（一次性）
+on:
+  workflow_dispatch: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - env:
+          RELAY2_API_KEY: ${{ secrets.RELAY2_API_KEY }}
+          RELAY3_API_KEY: ${{ secrets.RELAY3_API_KEY }}
+          RELAY4_API_KEY: ${{ secrets.RELAY4_API_KEY }}
+        run: python pipeline/ai_probe.py
