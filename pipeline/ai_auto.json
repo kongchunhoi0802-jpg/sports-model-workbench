@@ -47335,79 +47335,6 @@
   "stage": "bed",
   "bed": 1
  },
- "football|2026-12-19T20:00:00Z|Almeria|Valladolid": {
-  "summary": "艾美利亞聯賽主場保持不敗，力爭直接升班席位，防線雖有羅德里高伊利傷缺，但整體戰力完整；華拉度列受中後場停賽及傷兵問題困擾，作客表現一向疲弱。盤口主讓半球低水，與雙方實力及陣容完整度吻合。",
-  "risk": "艾美利亞近期各項賽事3場不勝，鋒線把握力有波動風險。",
-  "src": [
-   {
-    "t": "footballpredictions.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGJXp43aNOxB0yk2Bs7hR8n05yiaeqF_ah1bS8QdrSxVg5KbTVLzPTpkrL2PvHuief45sS7_ALsHgmXGQEfKA_PeO9SY3CYAXSfLa7EkIftcgtFemp9o9fAOUJPGaN_0apuDOoH8XlLOLAYDCSCqbqadpOcLaoVlQU5qffL03lVf_81I8h2Htzd-k_YMv-_N049hjoR3kuAhFnD1nPGs-5MHllCoVkI_SdFBNzHLk7AWNf9WCXHLHB7g=="
-   },
-   {
-    "t": "betfair.es",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaPMoKQFVPqJhyffHlBQT65HQ0PLwbY44eULPQXNF5V7pClQdZWzc-l0JTYggYzianitt5O-GQRctlMV0PUtPoQqyEblHZpDTkeo9SxOHYrRQFRhbS2qeYvtMSCRFkUpSoIurrFSv0n65_ATzg0hrgKdZJ6LBrhYROqsNgQkk1sbZJ2QMjiQstPNl5lLZvaJJ-RfAtoEFFc27Jk-GFko5EgUpfxreoj984tVWzPVhSei4n4clkbly57a4J5nRxLxGX0OgyBvR1BXy3RN6RGx8="
-   },
-   {
-    "t": "noticiasdealmeria.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj47Tc7c3lqbKlMoFqsXUcbS03TkC6evr0a8VrPvbqFvviOyLsWiF3HnCHk4N1lIqnDhm3lXT3pnNJIENEaBdOmqv4uMcAExx6vJU8kzwx3cZCXaYyP8goFjtY1wKH-yy7FRkVKbDbO-_vv6fLD42Uz0-hU7U72ogl0BA7SmMgE6b2kpqYauUFEDDFHx7BenfIM5e5-E1Sq-NSdOVEMr8QTM4="
-   },
-   {
-    "t": "cadenaser.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9tTSZwW_ObDdA8tEk64ggyPgQ0PZTGSbYgDwC4jPzlsu1Xh9Z1YWEns4bQgqx5fM1SPkDvpl4HQ8vdq6HnEvM49Mnw0A9VZKQ7YVW_VNSc5us5mpaDe-suD_F5lDGKSu4fiisrukgr-TN_Ykl5I-ow36B7VAIR99k9a_yjE33_aTo--HauSRp5jcp9V04uUYZ6ZtQT-oScX0u9a_a8w=="
-   }
-  ],
-  "p3": [
-   0.52,
-   0.26,
-   0.22
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-19 04:11 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "華拉度列中後場有簡洛斯卡歷及龐素停賽受罰，戰力受損，加上球隊作客往績欠佳，受讓亦難以樂觀。",
-   "m": "勝負",
-   "o": 4.2,
-   "ev": -0.0344,
-   "ps": 0.2299
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.56
-  },
-  "flags": [
-   {
-    "fact": "華拉度列球員 Carlos Clerc 及 Julien Ponceau 停賽受罰缺陣",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "Noticias de Almeria",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "艾美利亞後衛 Rodrigo Ely 因傷缺陣",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.15 球",
-    "src": "FootballPredictions",
-    "date": "2026-12-17",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-19 04:11 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-19T20:30:00Z|Arouca|Casa Pia": {
   "summary": "阿洛卡與卡薩比亞近況同樣低迷，前者近 5 場 2 和 3 負未嘗一勝且後衛荷西方坦累積黃牌停賽，後者近 6 場不勝但門將安達高美斯傷缺、中堅戴維蘇沙復出。融合模型預期入球主 1.62 對客 0.61，主勝 48.6% 略高於 DraftKings 隱含 45.1%，但 Bet365 等多間莊家主勝賠率已降至 1.80-1.95 區間。考量主隊停賽與雙方攻力有限，讓球客 +0.5 隱含 53.8% 與模型 56.5% 均具防守緩衝，大細盤維持偏小。",
   "risk": "主隊缺陣影響被市場提前消化，若多間莊家主勝下調反映基本面優勢，阿洛卡仍有機會靠主場破蛋。",
@@ -47733,6 +47660,426 @@
      0.255
     ]
    }
+  }
+ },
+ "football|2026-12-19T15:30:00Z|Excelsior|AZ Alkmaar": {
+  "summary": "精英隊近期聯賽取得3連勝狀態出色且陣容完整；艾克馬亞雖然前鋒霍恩甘普與奧夫基爾傷缺、聯賽3場不勝，但史廷斯與哥斯等核心悉數正選，實力仍佔上風。各主流歐盤客勝普遍壓至1.75-1.80，市場整體仍傾向實力較佳的客隊。",
+  "risk": "艾克馬亞聯賽近3場不勝且進攻端有傷兵困擾，作客若未能及早打破僵局容易陷入拉鋸。",
+  "src": [
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfZTanHiwaqiQWiRb37GTQRHmL69kFtFifsBJ0tEwr20rwuG_AE77jT4wsKugzzu8d9mHdEHwE6BOKcQjKbqaGp7XR7TRCsm6Qx0qxNS1LxKCurq-aAujJuU4Sd7WSyXm1lN1t-5V5lxVg4fjjdZfb90-48E0uv96i3uNqCJRpbvzpKImxXw=="
+   },
+   {
+    "t": "tipsterplus.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWHukzgoczyzrtgCgALEVqdZYrw1CcSgHDAJB7nRGTYo76UqOZrGh06AUc-C_P7hI5ZL-k6NG0jlZBZVzF0IPAyYa31I0oNVZaAaDS7NEwAmlGeeFYfV0Y7wvdoy1NzAoxtGt_jvtrnHQ6Ky0FpSexTpHdB8pixGigUxlfaNQhgFvxm550zCM="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-uMnQBQjDKTfU1lwKcTKDMP9O-RuGAUlb-_YvBJGVNAqDHlRwpy_R1kX7Qw967RPCXEH7yF3Q_IukAJhBiKbU9Ahd3WtlGrpFo7eEKOWJCEyMKeOfjlFPd8fSL2YnmTa8fO2MM7A9x-ZicdMyTopg2NQVwpwEuO9RyHbviVkZnWeof-FaxzZgR2ARvdHmbpY_rrC56p8-tR7VfvG8dlvupT_faic="
+   },
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfZTanHiwaqiQWiRb37GTQRHmL69kFtFifsBJ0tEwr20rwuG_AE77jT4wsKugzzu8d9mHdEHwE6BOKcQjKbqaGp7XR7TRCsm6Qx0qxNS1LxKCurq-aAujJuU4Sd7WSyXm1lN1t-5V5lxVg4fjjdZfb90-48E0uv96i3uNqCJRpbvzpKImxXw=="
+   }
+  ],
+  "p3": [
+   0.23,
+   0.25,
+   0.52
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 23:24 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "精英隊雖處3連勝，但整體攻防質素與AZ仍有明確級數差距，且AZ正選陣容主力完整，主勝值博率偏低。",
+   "m": "勝負",
+   "o": 3.7,
+   "ev": -0.2318,
+   "ps": 0.2076
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.61
+  },
+  "flags": [
+   {
+    "fact": "艾克馬亞前鋒 Jizz Hornkamp（腿筋傷）及 Ayoub Oufkir（腳趾骨折）確定缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Flashscore",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 23:23 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 1.952
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "Ayoub Oufkir 腳趾骨折缺陣、Jizz Hornkamp 腿筋傷缺陣、Weslley Patati 傷勢存疑；精英隊未有列出傷停球員",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Flashscore",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "精英隊近 5 場聯賽 3 勝 2 負且 3 連勝；艾克馬亞近 5 場 2 勝 1 和 2 負，聯賽連續 3 場不勝（荷蘭盃 3:1 勝 Hoek）",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "Flashscore",
+      "date": "2026-12-19",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.208,
+     0.238,
+     0.554
+    ]
+   }
+  }
+ },
+ "football|2026-12-19T20:00:00Z|Almeria|Valladolid": {
+  "summary": "阿爾梅里亞主場迎戰華拉度列，融合模型主勝（50.6%）略低於莊家隱含（54.1%），但大小盤模型（56.8%）高於市場（53.5%）。雙方近5場同為2勝1和2負，惟華拉度列今仗有 Carlos Clerc、Julien Ponceau 停賽及 Trilli、Kaj de Rooij 傷缺，人腳完整度較遜色；阿爾梅里亞則有 Rodrigo Ely 傷缺。整體盤口已反映主隊優勢，大盤雖有微弱模型邊際但需防轉化率波動。",
+  "risk": "正式首發尚未公佈，若雙方防線輪換或射門轉化率偏低，預期入球可能低於模型估算。",
+  "src": [
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJNHmNBXHrBWXYIuEouSwlpl_Qy5y9dhnQdVCGYIdVgwfsWOadilzOYXLzN7G0W9P08Upi2sYGcCsydEw0ufqDx-o-iPzcCT-HqGk3XttSQm63WKA633n0o6D6Tg76D9RyVkCa3WIexekfDdbb_f5zA1b_xzc="
+   },
+   {
+    "t": "flashscore.pe",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp5Szl4EwnP-gJKTK5iLzVETZ8tJwXWW5xA43Z2G0RBHUuf_00Uwsf-37wP9f4Fc-xrzAJoJ78RmitC-jji5eFExB8ytcWvhsldE1HTSN8vLvSC_rbA4TJU0TkabiaBpUa4MTcJvX6pnsM0p91zWiZPJKQoGnq6xZfG5aM_RtA3A31q4RwZGss1nBl3Q=="
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrfdPhdg_wMjgon9HvhCxWNii8dF4KitnitDFrrc9G6IwtyVSjlHodDRfXI-UpFdZyXfD-ZNwmS7WY921dp3sadtkk3J9x3heFpEmAFj55hRGiumYOycR6cmMNuA3UQN3pUrTo4sqdUBs2oUH41gMy-_zcCLZQ"
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrfdPhdg_wMjgon9HvhCxWNii8dF4KitnitDFrrc9G6IwtyVSjlHodDRfXI-UpFdZyXfD-ZNwmS7WY921dp3sadtkk3J9x3heFpEmAFj55hRGiumYOycR6cmMNuA3UQN3pUrTo4sqdUBs2oUH41gMy-_zcCLZQ"
+   }
+  ],
+  "p3": [
+   0.525,
+   0.258,
+   0.217
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低",
+    "o": 1.741
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-19 23:24 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "華拉度列同時缺少兩名停賽球員及兩名傷兵，作客搶分難度上升，即使賠率達 4.4 亦缺乏足夠值博空間。",
+   "m": "勝負",
+   "o": 4.4,
+   "ev": 0.01,
+   "ps": 0.2295
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  },
+  "flags": [
+   {
+    "fact": "阿爾梅里亞後衛 Rodrigo Ely 傷缺（2026-12-19 公佈）",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "FotMob",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "華拉度列 Carlos Clerc、Julien Ponceau 停賽，Trilli、Kaj de Rooij 傷缺（2026-12-19 公佈）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "FotMob",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 23:24 HKT",
+   "odds": []
+  },
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-19 04:11 HKT",
+   "lean": [],
+   "p3": [
+    0.52,
+    0.26,
+    0.22
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.56
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 04:11 HKT",
+   "lean": [],
+   "p3": [
+    0.52,
+    0.26,
+    0.22
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.56
+   }
+  },
+  "stage": "bed",
+  "bed": 1
+ },
+ "football|2026-12-20T15:15:00Z|Celta|Ath Madrid": {
+  "summary": "切爾達與馬德里體育會雙雙面臨嚴重傷兵問題。切爾達有靈魂人物艾斯巴斯及保查等人傷缺、費巴斯停賽；馬體會前線同樣受創，艾華利斯與索洛夫等核心進攻球員缺陣，削弱客隊攻力，亦令市場對馬體會客勝抱持審慎態度。",
+  "risk": "馬體會近5戰失球達11球且多名正前鋒缺陣，客場進攻把握力存疑。",
+  "src": [
+   {
+    "t": "rccelta.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFH6cpK1T7LMzJ0KVK_qsmIXPn-CdgQvpV_3bcsoyGukcenqJFO4AKMV-5lQz8bF2V-V8KtWqZGa1xPovjnm0DBGUyQ-9xOO2A_PTRnsucyPooRpg8j2fQzHxzCUk14c8r7K1_yzyNphPXHqvJyzGMAEcMXRGKYokulJeBr6DHWEBxzFg9HpEKDFl4tsWOS_LCxxGd8dWgSkaD-zKGGxCMpY3fwYn5TwJo="
+   },
+   {
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8O7H5GhYZQeS8mec3Q1xQufn_TykaJj-Kl3bGp_SLKAr_dQPVVOLJJhZ6YvaBzzrayvh7mH36QvefhrvkK_8T_zKSawIfCxEMabvQVKu8g945zIU-a-LPmm8BdYwKUuAaKC4PCstB3wrdBq_a4DoTniOpzDmdd62hPljJQ-mDdIOIi2kzW6NtKadLZnF_fVDCzSubp1Se4ISd9982KfHFKJtf7PXq5w=="
+   },
+   {
+    "t": "as.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhNskdcIoGYqHwm1W8OYvdl8nwN5gXCEyRH7VuFmCUfzs1yOiEA-bAxu7CjlF1OVNvVCo0Efu1brXd09P4G-FdP3uNtIlV_HM_cAv4vfsCEUQMEDgWxdyL5WZ06Lo_ar15bXMQTPFfBacs9jo2wvvMKfIRF2IFTWJF9wzourjCQ1AV1dv1uQjXLvknAreymUDrgRJFcpwJ2Z-0ozc47w=="
+   },
+   {
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsjYNmo9vjom6GMm_-YtFZxPUebkiEsz0qvB9lo-s_AcQeJi1DlTt3krhRCccf2EJw4lMEk8WZbpnBb_ejz_UlsdmrGu8VAzi0J33rk6NIEgfDjj71oxWv5XSF6m2h8EM5Z9elqwWHX7LVZeeAkPZP7syrPI1t_Mh9bsC1tLS7VQyGtWyGfy4rT2aet9IMaFaWaH-fuiDdJ5t1lnzCoDoK4g=="
+   }
+  ],
+  "p3": [
+   0.25,
+   0.28,
+   0.47
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 23:26 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "切爾達近5場2和3負未嘗一勝，加上隊長兼首席射手艾斯巴斯傷缺，面對馬體會難有爆冷勝算。",
+   "m": "勝負",
+   "o": 3.65,
+   "ev": -0.1873,
+   "ps": 0.2227
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.46
+  },
+  "flags": [
+   {
+    "fact": "馬體會前鋒艾華利斯、索洛夫、盧卡文及巴爾拿等多名攻擊主力傷缺",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "OneFootball",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "切爾達前鋒艾斯巴斯、保查等主力傷缺，費巴斯停賽",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.2 至 -0.3 球",
+    "src": "RC Celta官網",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "why": "根據 OneFootball 2026-12-19 報導，馬體會前線艾華利斯及索洛夫等主力射手傷缺，大幅削弱攻力，解釋了市場為何未如模型般看好客勝。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-19 23:26 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 2.05
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "馬體會：艾華利斯、索洛夫、盧卡文、巴爾拿及休文特傷缺",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "src": "OneFootball",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "切爾達：艾斯巴斯、保查、卡些利斯、紐尼斯傷缺；費巴斯停賽",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "src": "RC Celta官網",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "馬體會基莫度及主力盃賽輪休後復任正選",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "OneFootball",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "why": "馬體會前線及主力陣容大受打擊，艾華利斯、索洛夫、盧卡文、巴爾拿及休文特多名核心球員傷缺，嚴重影響球隊進攻火力與取勝能力，對客勝推介極為不利。"
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.24,
+     0.27,
+     0.49
+    ]
+   }
+  }
+ },
+ "football|2026-12-20T15:15:00Z|Tenerife|Oviedo": {
+  "summary": "奧維多正面臨嚴重傷停危機，包含 2 名主力後衛停賽在內多達 7 人缺陣，防線被迫由 B 隊小將頂上。特內里費雖近 5 戰僅 1 勝，但主場迎戰殘陣客軍具備較大牌面優勢。主流歐洲莊家普遍已將主勝大幅壓低至 2.15 至 2.20，客隊後防隱憂極大。",
+  "risk": "特內里費近況攻力偏弱（近 5 戰僅 1 勝），若奧維多殘陣全軍退守，存在久攻不下悶和的風險。",
+  "src": [
+   {
+    "t": "lavozdeasturias.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdwwB7MNJ8mikJ3lk4syDwgdjPIXRzOgc2LD2RhSyj_BOdKBgQ3AdVVdDJ4-5ZGfuP46sn_ReG-0-9g2FbbK4TWkS3R2s3C11K3JF4WTLrZQKboJ0VunjZlLQvd_rl9vGtoQB6A6itGrRhW_Nwxfv2H_NdU6UMKydyDsD0HRisf6smV7sXqwN0ZbXU_8Rm1WFKnoOGZ20HE47JsRmvTv5dEga4MZaPfabBzEtHrisvDtXyE3B-1tbnfvArXPOGLk99ySaJlFO4SDok1ZWzki6bCrw8WF8="
+   },
+   {
+    "t": "infobae.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyyBNRn08gsX9gK_WdbhMP2Nl61WVD7xb-M7fi8zfmEaz1SycKjP4zCX1G8Xv2Sc1p1ZSq9-4fq2SR3AsZkxIsPDlTU_dhAhH4YE4m4jYEiuILYDmZ8jmT-bas_tsKL7uJweViEun9BRydoQEv3GizEcHYItca98nue9ZeKSfxo4nvjHmrLB--VTs5RoYMy3JfB9Lu5rBL1MajyDX1pOF46LUCXRPB23-c0MQKb5ZGUF5Xx9k="
+   },
+   {
+    "t": "realoviedo.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpPdFdXmAKEzEoaVpTbeY87SVxLFzkuLnR1fNg8FMd-IU1UMOQzXSKevw3ukizy6bwai4oNLG5Fz_shtVdtdnQ4jN5KT-8p1XI7ixIY-RhV3odcEBN_2OPSJ4zVvYjcf7orVqNEH8Jk3YaFWEexEDg5F1mBwldnF3cEM_gw4k7McCAAlbiPCq4uCy90U1Cqsj605Pmj50uFM7niftqb10gK2s="
+   },
+   {
+    "t": "sportytrader.es",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK_on2UKXxIU0kEeEaSDuYWJXhxcIWc4NwLKi4ZBvHcDyMY-iWZusbDt8Pr8GKVM3bszMtqc4gtdPxY67ppiZ56NByjFIR5X1xnfovd5H71EFek7UOwOdnWV2xub7dSeT_TsrktJVrK6YZj3nSxWIg4l2jX3Ab8Z-dTg=="
+   }
+  ],
+  "p3": [
+   0.42,
+   0.31,
+   0.27
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低至中",
+    "o": 2.75
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-19 23:27 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "奧維多後防因停賽與傷患折損多名正選，合共 7 人缺陣，作客戰力嚴重受損。",
+   "m": "勝負",
+   "o": 2.8,
+   "ev": -0.2335,
+   "ps": 0.2737
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.41
+  },
+  "flags": [
+   {
+    "fact": "奧維多 7 人缺陣：Chris Ramos、Dani Calvo、Aisar Ahmed、Estanis Pedrola 傷缺，Carlos Domínguez 與 David Jiménez 停賽，Morales 因事告假，後防需從 B 隊徵召小將 Adri Fernández 補充。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "La Voz de Asturias",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 23:27 HKT",
+   "odds": []
   }
  }
 }
