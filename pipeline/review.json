@@ -36948,5 +36948,142 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-20"
+ },
+ "football|2026-12-19T15:30:00Z|Excelsior|AZ Alkmaar": {
+  "sp": "football",
+  "utc": "2026-12-19T15:30:00Z",
+  "lg": "荷甲",
+  "home": "Excelsior",
+  "away": "AZ Alkmaar",
+  "res": [
+   1,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.7,
+    "ps": 0.2076,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 3，雙方表現接近，細節決定勝負。模型估呢注有 21% 會中，即係本身都有 79% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.65,
+    "ps": 0.2381,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 3。打和本身就難估。模型估呢注有 24% 會中，即係本身都有 76% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.952,
+    "ps": 0.5543,
+    "pnl": 0.952,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 3 比 3，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.588,
+    "ps": 0.6228,
+    "pnl": 0.588,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 6 次，但入咗 4 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.3,
+    "ps": 0.3772,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 6 次，但入咗 4 球，入波效率異常地高。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.833,
+    "ps": 0.489,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 3，雙方表現接近，細節決定勝負。模型估呢注有 49% 會中，即係本身都有 51% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.87,
+    "ps": 0.511,
+    "pnl": 0.87,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 3 比 3，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "10",
+    "shotsOnTarget": "3",
+    "wonCorners": "6",
+    "possessionPct": "43",
+    "saves": "0",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "3",
+    "wonCorners": "5",
+    "possessionPct": "57",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "3'",
+    "Goal",
+    "Goal! Excelsior 1, AZ 0. Irakli Yegoian (Excelsior) right footed shot from a difficult angle on the right to t"
+   ],
+   [
+    "33'",
+    "Goal - Header",
+    "Goal! Excelsior 1, AZ 1. Bendegúz Kovács (AZ) header from very close range to the bottom left corner."
+   ],
+   [
+    "69'",
+    "Goal",
+    "Goal! Excelsior 1, AZ 2. Mees de Wit (AZ) left footed shot from the centre of the box to the centre of the goa"
+   ],
+   [
+    "85'",
+    "Goal",
+    "Goal! Excelsior 1, AZ 3. Mexx Meerdink (AZ) left footed shot from very close range to the centre of the goal. "
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "AZ開波3分鐘就先失一球，但之後憑57%控球率同12次起腳慢慢搶返主導權。雖然兩隊射正次數同為3次，不過AZ三個入波全部喺禁區中路同門前近距離把握到，加上主隊門將0次撲救而AZ門將有2次撲救，攻守轉化率明顯高一截。賽前模型睇好AZ客勝55%算合理，反勝贏波既有質素支持，亦少許靠門前把握力幫手。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-20"
  }
 }

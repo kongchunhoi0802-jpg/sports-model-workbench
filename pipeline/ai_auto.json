@@ -47968,24 +47968,12 @@
   "bed": 1
  },
  "football|2026-12-19T18:30:00Z|Ascoli|Modena": {
-  "summary": "艾斯哥利排意乙第4且主場不敗，但近期陷入聯賽3連和，今仗前鋒 Gori 傷缺；摩德納排第2，上輪小勝卡坦薩羅，雖有多名中前場傷停（Brugman 停賽，Caso、Sersanti 等傷缺），但 Bianco 刑滿復出及預計由 Belotti 擔正。盤口方面，融合模型預期總入球 2.23 球卻給出大 2.5 高達 57.4% 機率，與市場隱含的 50.0% 出現明顯分歧；考慮到雙方多名進攻／中場球員缺陣且摩德納作客實力不俗，市場對大分明顯較保守。",
-  "risk": "摩德納前鋒 Belotti 輪換擔正後若能迅速進入狀態，客隊效率可能高於模型預期，同時雙方中前場缺陣亦增加小分與和局風險。",
+  "summary": "主隊 Ascoli 有 Alagna 及 Gori 缺陣，並可能輪換 Corradini 與 Silipo；客隊 Modena 則有中場 Brugman 停賽，加上 Sersanti、Manquant、Stenio 及 Caso 傷缺，但好消息是 Nieling 與 Bianco 已經復出，球隊今仗亦力爭升上榜首。盤口方面，融合模型預計客勝 41.7% 低於 DraftKings 的隱含機率 44.7%，而大 2.5 球模型開出 57.4% 亦明顯高於市場的 51.0%。考慮到 Modena 多名中前場主力缺陣兼可能改打較保守的三中場陣式，模型對大波的預期可能過於樂觀。",
+  "risk": "缺乏兩隊近 5 場實際入球與射正數據，難以完全驗證雙方近期攻守轉化率。",
   "src": [
    {
-    "t": "picenotime.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt1iIq12aUBd8ZIs8AbU_9sX0F2D3-x854LvH312lO1kU3SnZt-h4rovVy38TrrYpduCYC3_AkG1f9GpnSpnL65NcZbw79QU9Mbsp1Lvi9uzMQZthoK4LdNZiCuNK8IbVXnJoOE8Yvnwvkxh-hbSty48IU22l6clZ3eaWVkdym3XEmIleC1EEL2yyLuQV3abXM2_hMPgsEKi6t-Bsfu-XYtj1H1-i1g-dJScQNWTXI8tUFIHDM_HTpcsGVV6OTXSZmix4Dm35WK9A="
-   },
-   {
-    "t": "parlandodisport.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxRpVk0i6NJYLf5swEztGSCvinUbepr2QGh1Pxq4snBd5lfM8HA6cfvwGlTA-S9aQ5ylb5y3nYhwC--V2cztXV84U-1ko_VTA02HFJ58cuTUYU1Hq0gJntNGIpVJPmrVRttQBx-xUo3OE1npGwnbNOeT4bfea5Jy28-yZJJ1OboXcgaPgPf1z-UnGsMwgW4LxSIqYruGe6sb6w0acOBSf7f_zU_2Ktqd5j1Mbj1CWDaelHkWix7UVBWvHsctxf8bELHQmxWsVGImg="
-   },
-   {
-    "t": "cronachepicene.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-whKS5ww29548gr3c5VYB7Xz0Lpc8FTLXRGRI6bGhs7SWUe3aThpQQvGMnufn1VqxjkKnIcdINDXibV_CBkSZq2oZy4QOQ7bkJLBLZDfxZPc5c1sBab_F-5bzju8vFSclLAn3dj3sHew7fo8ya18-6BTN8B_nXhRbE97IOPyVuHyCe8zv0ct6B633OdezCQtyNLM9ZlGRiFtxwURLWKcJ2eEWCEykf1WqWN0DSUkFa_8Pq1dSPg60ywfsY8uUcOr7lif4YQGh"
-   },
-   {
-    "t": "tuttoascolicalcio.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYS5R8f8OjtAoKB8gh_0bLZ54PjzjShkZot5GzngojvYqU84hfTZCg2ZCIJzxCweSiLD0n0ROYSf2d4rYWOXGiTLYyQ4HoPVwR2xU2r2NROEXgtFVmLiO9Y_vI5-Z2T2UOzLdcM4FkOAphSJdsQRhvgAJlpAiH-1UpRAJ0SvkSxFAxi_frn2BCIyA_7nYJd5rPH1zsS85VeL7VUkylfqZ-Upb8Zb6Q7odWq3_9N4GK05c="
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Ascoli%20vs%20Modena"
    }
   ],
   "p3": [
@@ -47996,48 +47984,57 @@
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-20 01:26 HKT",
+  "asof": "2026-12-20 01:40 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "主勝",
    "view": "不確定",
-   "why": "艾斯哥利主場不敗兼有悼念前會長的戰意加成，加上摩德納中前場多名主力傷停，賠率 3.3 有一定吸引力；但艾斯哥利近期 3 連和欠缺致勝能力，且缺前鋒 Gori，勝率優勢不明顯。",
+   "why": "客隊 Modena 雖然近況及戰意較強（力爭榜首），但 Brugman 停賽及多名攻擊球員缺陣削弱攻力，主隊 Ascoli 在 DraftKings 3.5 倍（其他莊家多開 2.88 至 3.25）略顯偏高，惟因缺乏雙方近 5 場數據支撐，暫難確認具備明確值博率。",
    "m": "勝負",
-   "o": 3.3,
-   "ev": -0.0229,
+   "o": 3.5,
+   "ev": 0.0363,
    "ps": 0.2961
   },
   "ou": {
    "line": 2.5,
-   "over": 0.51
+   "over": 0.525
   },
   "flags": [
    {
-    "fact": "艾斯哥利前鋒 Gori 因傷缺陣，削弱主隊鋒線選擇",
+    "fact": "Modena 中場 Brugman 停賽，另 Sersanti、Manquant、Stenio 及 Caso 缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.15 至 -0.35 球",
+    "src": "DAZN",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "Ascoli 有 Alagna 及 Gori 缺陣，無人停賽",
     "side": "主",
     "impact": "小",
     "rng": "主 -0.05 至 -0.15 球",
-    "src": "Picenotime",
-    "date": "2026-12-18",
+    "src": "DAZN",
+    "date": "2026-12-17",
     "ok": true
    },
    {
-    "fact": "摩德納中場 Brugman 停賽，Caso、Sersanti、Zanetti、Marquant 傷缺，但 Bianco 刑滿復出",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.25 球",
-    "src": "Picenotime",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "摩德納前鋒 Belotti 預計輪換擔正頂替 Montevago",
+    "fact": "Modena 球員 Nieling 及 Bianco 已復出可供差遣",
     "side": "客",
     "impact": "小",
-    "rng": "客 -0.05 至 +0.1 球",
-    "src": "Picenotime",
+    "rng": "客 +0.05 至 +0.15 球",
+    "src": "Bottadiculo.it",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "Modena 因 Brugman 停賽或改打三中場，由 Acquah 取代 Bozhanaj；Ascoli 或輪換 Corradini 與 Silipo",
+    "side": "兩隊",
+    "impact": "中",
+    "rng": "兩隊總入球 -0.15 至 -0.30 球",
+    "src": "PianetaSerieB",
     "date": "2026-12-18",
     "ok": true
    }
@@ -48047,63 +48044,63 @@
    {
     "m": "大小",
     "s": "大",
-    "why": "雙方均有進攻或中場傷停（主隊 Gori 傷缺；客隊 Brugman 停賽及 Caso、Sersanti 等傷缺），削弱中前場創造力與入球能力，且本地模型預期總入球僅 2.23 球（主 1.01、客 1.22），不支持融合模型給出高達 57.4% 的大 2.5 機率，故否決大分選項。"
+    "why": "Modena 有 Brugman 停賽及 Sersanti、Manquant、Stenio、Caso 缺陣，預計改打較重視防守平衡的三中場（Acquah 頂替 Bozhanaj）；同時 Ascoli 亦有 Alagna、Gori 缺陣並可能輪換中前場 Corradini 與 Silipo，雙方陣容變動皆削弱進攻創造力，解釋了為何市場不認同模型對大 2.5 球高達 57.4% 的樂觀評估。"
    }
   ],
   "xp": {
-   "asof": "2026-12-20 01:25 HKT",
+   "asof": "2026-12-20 01:40 HKT",
    "odds": [
     {
      "m": "大小",
      "s": "大",
      "line": 2.5,
-     "o": 1.87
+     "o": 1.833
     }
    ],
    "news": {
     "flags": [
      {
-      "fact": "艾斯哥利前鋒 Gori 因傷缺陣",
+      "fact": "Ascoli 的 Alagna、Gori 缺陣",
       "side": "主",
       "impact": "中",
       "rng": "",
-      "src": "Picenotime",
-      "date": "2026-12-18",
+      "src": "DAZN",
+      "date": "2026-12-17",
       "ok": true
      },
      {
-      "fact": "摩德納中場 Brugman 停賽，Caso、Sersanti、Zanetti、Marquant 傷缺，Bianco 刑滿復出",
+      "fact": "Modena 的 Brugman 停賽；Sersanti、Manquant、Stenio、Caso 缺陣",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "src": "DAZN",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "Modena 的 Nieling 同 Bianco 已復出可供差遣",
       "side": "客",
       "impact": "中",
       "rng": "",
-      "src": "Picenotime",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "摩德納前鋒 Belotti 預計輪換擔正頂替 Montevago，艾斯哥利 Acampora 傷癒候命",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "",
-      "src": "Picenotime",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "艾斯哥利剛迎來聯賽3連和（上場1:1和比薩），摩德納上輪1:0贏卡坦薩羅",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "",
-      "src": "Tuttoascolicalcio",
+      "src": "Bottadiculo.it",
       "date": "2026-12-19",
       "ok": true
      },
      {
-      "fact": "艾斯哥利今仗穿紅襪作賽，悼念前傳奇會長 Rozzi 逝世 32 週年",
+      "fact": "Ascoli 或輪換 Corradini、Silipo，由 Acampora/Milanese 及 De Pieri 頂上",
       "side": "主",
       "impact": "小",
       "rng": "",
-      "src": "Picenotime",
+      "src": "PianetaSerieB",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "Modena 因 Brugman 停賽或改打三中場，Acquah 取代 Bozhanaj",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "PianetaSerieB",
       "date": "2026-12-18",
       "ok": true
      }
@@ -48114,33 +48111,22 @@
    "data": {
     "flags": [],
     "veto": [],
-    "p3": [
-     0.29,
-     0.29,
-     0.42
-    ]
+    "p3": null
    }
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-19 23:09 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "大",
-     "conf": "低",
-     "o": 1.833
-    }
-   ],
+   "asof": "2026-12-20 01:26 HKT",
+   "lean": [],
    "p3": [
-    0.296,
-    0.287,
-    0.417
+    0.29,
+    0.29,
+    0.42
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.545
+    "over": 0.51
    }
   },
   "first": {
@@ -48159,5 +48145,153 @@
   },
   "stage": "late",
   "bed": 1
+ },
+ "football|2026-12-20T14:00:00Z|Venezia|Monza": {
+  "summary": "目前未能查獲兩隊最新傷兵及停賽名單，預計威尼斯將以 3-5-2 迎戰蒙沙的 3-4-2-1 陣式。盤口與融合模型相當接近：主勝賠率 2.25（莊家隱含 41.3%，模型 43.1%），大小盤 2.5 球大球賠率 1.87（莊家 50.5%，模型 53.3%）。值得留意本地模型預期入球（主 1.02、客 1.45）偏向客隊，與市場睇好主隊出現輕微分歧；加上過往系統對大波及低信心推介回報欠佳，今仗宜保持審慎。",
+  "risk": "兩隊賽前傷兵及停賽資料從缺，加上正式首發未公佈，臨場主力缺陣或輪換可能大幅改變賽果。",
+  "src": [
+   {
+    "t": "mylineups.app",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkZDHkKuuLjBRcwTx-U3_ssykwl0BTQZYqnrwTGPi8icvNTwuB7OHZ_Iq9zlv1Ex3pmkyZod82yxPtzNH1klAXr7vL6H-mepTB02LJr6CObG8xklVPRZDQYxsvJ256UkrG2ohyBnUDfZ8NaO0lk7UXagqykbDaaQ=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlIJpUdyM2_O-upbd70eionAl-uBtTseW0XKmGDUdk6OnA3iKIiJe04MyocZoxaJgvelBsVxVKud3wsrrWEEkcHy-t83KYhc27HjNF445EM0Mv9z2GsdygTlcAhMTvyekEHxol5Hh-enOsevgedDT8EXMJ7erVpjqZzURSCmLWIQ0Y03DATggHSE_O8p8jCLiwK7---hi9Lv_T8Lwrcge8mFfP0A=="
+   },
+   {
+    "t": "thestatszone.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt95xeaSeo0ZKl49zGglSPu_t_ZW_K3MTETvdy4EWAoSiayS8W4N5KuZcwP5aKUMILzVYRh9hmNjyXcnvkD6rqF6cl6FgTDPHr4I--yaj9T9JKsM1BhckHq76Qlxg7Yb2ccKMuJj__DNV-8T-6rc4UO2Ls4ftBmQoVwj6aHBg9zn94UX7wkg=="
+   }
+  ],
+  "p3": [
+   0.425,
+   0.285,
+   0.29
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 01:40 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率 3.05（隱含 30.5%）略高於融合模型（28.2%），雖然本地模型預期入球客隊較佳且蒙沙近期擊敗祖雲達斯，但缺乏最新傷停及確定正選資訊，難以確認冷門是否被明顯低估。",
+   "m": "勝負",
+   "o": 3.05,
+   "ev": -0.1383,
+   "ps": 0.2825
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.515
+  },
+  "flags": [
+   {
+    "fact": "威尼斯賽前處於降班區域，若今仗取勝有力擺脫尾三位置，搶分戰意明確。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.0 至 +0.1 球",
+    "src": "Sports Mole",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "威尼斯於 10 月中旬起由迪維利奧（Davide Nicola）接任主教練（已超過兩星期，供參考）。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.0 至 +0.1 球",
+    "src": "Sports Mole",
+    "date": "2026-10-18",
+    "ok": false
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 01:40 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-20T17:30:00Z|Getafe|Levante": {
+  "summary": "兩隊賽前同得13分處於護級邊緣，但雙方傷停均相當嚴重：Getafe有Uche、Juanmi、Carvajal、Djené、Orel Mangala缺陣及Davinchi停賽，加上週中踢完歐協聯料需輪換鋒線（Enes Ünal替換Borja Mayoral）；Levante則缺Oriol Rey、Manu Sánchez、Jeremy Toljan及停賽的Dani Requena、Hugo Sotelo。盤口上DraftKings主勝2.5（隱含38.3%），融合模型睇40.8%，本地模型預期入球主0.81對客1.19與市場傾向輕微相反，反映雙方主力缺陣下戰情混亂。",
+  "risk": "兩隊傷停眾多且Getafe近8場各項賽事有5場出現紅牌，臨場紀律與陣容變動極可能打亂預期。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Getafe%20vs%20Levante"
+   }
+  ],
+  "p3": [
+   0.39,
+   0.31,
+   0.3
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 01:41 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "雖然客勝賠率3.1高過本地模型預期，但Levante同樣有多達5名球員傷停（包括Oriol Rey、Manu Sánchez、Jeremy Toljan及兩名停賽中場），加上近況0勝2和3負，暫未見足夠數據支持客勝值博。",
+   "m": "勝負",
+   "o": 3.1,
+   "ev": -0.1138,
+   "ps": 0.2859
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.42
+  },
+  "flags": [
+   {
+    "fact": "Getafe有多名球員缺陣（Uche、Juanmi長期膝傷；Carvajal、Djené、Orel Mangala缺陣；Ramón Terrats存疑），另Davinchi紅牌停賽。",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.2 至 -0.4 球",
+    "src": "WhoScored / FootballPredictions",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "Getafe週中（12-17）踢完歐協聯客勝阿積士，領隊Bordalás預計輪換鋒線，以Enes Ünal代替Borja Mayoral擔正。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "WhoScored",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "Levante有Oriol Rey、Manu Sánchez、Jeremy Toljan受傷，以及Dani Requena和Hugo Sotelo黃牌停賽。",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "FootballWhispers",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "Getafe近8場各項賽事有5場出現紅牌，紀律問題嚴重。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "FootballWhispers",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 01:41 HKT",
+   "odds": []
+  }
  }
 }
