@@ -37339,5 +37339,128 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-20"
+ },
+ "football|2026-12-19T17:00:00Z|Milan|Como": {
+  "sp": "football",
+  "utc": "2026-12-19T17:00:00Z",
+  "lg": "意甲",
+  "home": "Milan",
+  "away": "Como",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.6,
+    "ps": 0.3629,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。模型估呢注有 36% 會中，即係本身都有 64% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.25,
+    "ps": 0.2743,
+    "pnl": 2.25,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.55,
+    "ps": 0.3628,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。模型估呢注有 36% 會中，即係本身都有 64% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.714,
+    "ps": 0.5522,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "運氣",
+    "why": "兩隊合共射門 30 次、射正 7 次，兩個門將救咗 5 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 55% 會中，即係本身都有 45% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.1,
+    "ps": 0.4478,
+    "pnl": 1.1,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.488,
+    "ps": 0.6191,
+    "pnl": 0.488,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.45,
+    "ps": 0.3809,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "17",
+    "shotsOnTarget": "4",
+    "wonCorners": "7",
+    "possessionPct": "50.8",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "13",
+    "shotsOnTarget": "3",
+    "wonCorners": "5",
+    "possessionPct": "49.2",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "40'",
+    "Goal",
+    "Goal! AC Milan 1, Como 0. Christian Pulisic (AC Milan) left footed shot from the centre of the box to the bott"
+   ],
+   [
+    "62'",
+    "Goal",
+    "Goal! AC Milan 1, Como 1. Nico Paz (Como) left footed shot from very close range to the bottom left corner."
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
  }
 }
