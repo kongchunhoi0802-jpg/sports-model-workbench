@@ -48723,5 +48723,92 @@
    "asof": "2026-12-20 04:13 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-20T20:00:00Z|Castellon|Granada": {
+  "summary": "此役為西乙前列大戰，由榜首卡斯特倫（Castellón）主場迎戰排第 3 位嘅格蘭納達（Granada）。卡斯特倫近 5 場聯賽 4 勝 1 和狀態極佳；格蘭納達聯賽平穩，但剛於國王盃大敗，且雙方近期賽程頻密或有適度輪換。由於缺乏官方傷兵同停賽細節，加上賽後檢討提醒避免對低轉化率或輪換賽事過度樂觀睇大波，整體維持保守評估，建議觀望。",
+  "risk": "官方首發名單及具體傷停資料未明，加上兩隊剛戰畢國王盃，輪換幅度將直接影響攻守表現與入球數。",
+  "src": [
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGjqwkE_QKeY_OrhxtNO5QqWguNeF6NlWigcNy03MLrGxw5AKW89WjBznbMjcM_Dv_Cpx5Mfsm1CyMvUcY5v9svFbIxSPjoRAMbcYWdkBjgt4HhCK1qPZGTi7Uh8H0o1HNWmIT_mYZEpPbZQkanivzIFuZwkqi1saLTY4md05nHDi-mDWUjblBzUos8zslpjLvVJ4qfg7K_CfS2zXG_WQggg=="
+   },
+   {
+    "t": "soccerway.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR7nDXtymiVXawsXuvxXSyLn23RPI4j7DMTyusbegTH_x4VzWNbVQvVdih7tj5V7-2kgCr7ae0vvWM-HiH9atC1rhLpTXaw8a_jZr03q0sOXKtRVNT8s9DXVjA-AqjbPD4XVWZTUlZe1VEiAnZWkjiDXzX0JlffIQvZkE="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu_JPk19I4Eu7M3qt_FsPCCoNvYkKw-opxhTOt--dH3ThTEgCeFEalImC21DFqoBXVYZQqoTUGtmRGikfQYLUbAe92YCoiuf9McjbiIVvMFdAwgD2i9x-BngLn6fAhyf2Dlznb35Iy2tIqCoFOThSXc09CHQhXqqZnDI-hig=="
+   }
+  ],
+  "p3": [
+   0.665,
+   0.201,
+   0.134
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 04:44 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "格蘭納達排聯賽第 3 位有一定實力，且兩隊賽程頻密或有輪換變數；惟佢哋日前國王盃大敗，加上主隊近況大勇，資料不足以支持客勝值博。",
+   "m": "勝負",
+   "o": 7.0,
+   "ev": -0.1159,
+   "ps": 0.1263
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.56
+  },
+  "flags": [
+   {
+    "fact": "兩隊近期兼顧聯賽及國王盃賽程頻密，預計會作出適度輪換，影響進攻流暢度及防守穩定性。",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球，客 -0.1 至 +0.1 球",
+    "src": "Forebet",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 04:44 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.69
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "兩隊近期賽程頻密（兼顧聯賽及國王盃），料會作出適度輪換。",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "Forebet",
+      "date": "2026-12-19",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
