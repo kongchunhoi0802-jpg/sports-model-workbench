@@ -46600,46 +46600,6 @@
   "veto": [],
   "xp": null
  },
- "football|2026-12-19T14:00:00Z|Padova|Cesena": {
-  "summary": "兩隊模型預期入球同為1.23，總入球接近2.5；勝負盤口上Cesena稍熱，但模型顯示Padova主勝隱含值略高於莊家。惟近期傷病、停賽及輪換等具體事實完全缺乏，未能確認任何模型未計嘅變數。大小與讓球接近五五，未見可證實嘅明確值博。",
-  "risk": "最大風險係缺乏近期意乙陣容同傷停資訊，若有主力缺陣，客勝熱門同大小盤口都可能被扭曲。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-19 20:03 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
-  "dog": {
-   "s": "主勝",
-   "view": "不確定",
-   "why": "模型主勝30.1%高過莊家隱含27.4%，但差距只有約2.7個百分點，且缺少近期事實支持，不足以確認被低估。",
-   "m": "勝負",
-   "o": 3.45,
-   "ev": 0.0385,
-   "ps": 0.301
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.509
-  },
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": null
- },
  "football|2026-12-19T12:30:00Z|Millwall|Charlton": {
   "summary": "本場冇最近兩週內有日期嘅具體傷停／首發／輪換事實，只能按融合模型與莊家隱含勝率平均作基準。模型略看好主勝及大 2.5，但總預期入球得 2.46，過往檢討亦提醒慎防高估入球；市場同模型分歧未能有事實解釋。",
   "risk": "主要風險係缺乏具日期事實核實，大 2.5 可能如過往檢討般被高估。",
@@ -46701,5 +46661,107 @@
    }
   },
   "stage": "late"
+ },
+ "football|2026-12-19T14:00:00Z|Padova|Cesena": {
+  "summary": "本場意乙缺乏最近兩週有日期嘅傷停、首發或戰意事實，只能以賠率同模型合成。多莊家對主勝分歧較大（約 2.75 至 3.45），客勝相對集中；Betfair 交易所去水後與融合模型接近。整體接近均勢，無明顯資訊可修正模型。",
+  "risk": "缺少近兩週具體傷停／首發／戰意資料，主勝盤口跨莊家分歧大，冷門訊號不足以構成明確投注優勢。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 20:47 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "主勝屬冷門（DraftKings 3.45），融合模型 30.1% 略高過莊家隱含 27.4%，但分歧細；多莊家平均後並無明確值博優勢。",
+   "m": "勝負",
+   "o": 3.45,
+   "ev": 0.0385,
+   "ps": 0.301
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.505
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 20:03 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.509
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 20:03 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.509
+   }
+  },
+  "stage": "late"
+ },
+ "football|2026-12-19T15:00:00Z|Beveren|Mechelen": {
+  "summary": "現有資料只有模型預期入球（主 1.79、客 1.03）及莊家盤口，未有近期傷病、停賽或正選輪換等具體消息。主勝模型與市場隱含大致一致（約 48%-50%），冷門客勝未被明顯低估。大 2.5 模型略高於市場（59.0% 對 56.3%），但差距細，未足以構成明確優勢。",
+  "risk": "主隊數據上略佔優但不足五成，和局或客勝冷門仍有一定機會。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 20:49 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "模型客勝 26.2% 與莊家隱含 25.7% 只差約 0.5 個百分點，未有具體事實顯示被低估。",
+   "m": "勝負",
+   "o": 3.7,
+   "ev": -0.0291,
+   "ps": 0.2624
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.577
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null
  }
 }
