@@ -46307,5 +46307,45 @@
   "nd": true,
   "veto": [],
   "xp": null
+ },
+ "football|2026-12-19T17:45:00Z|For Sittard|Sparta Rotterdam": {
+  "summary": "系統未提供最近14日有日期嘅傷兵或正選輪換資料，因此缺少可驗證嘅具體事實。模型預期總入球約3.12，大2.5機率59.8%高過莊家隱含53.1%，但冇具體因素解釋市場分歧。勝負盤口接近，客勝稍熱，主勝為冷門但未見明確低估。",
+  "risk": "缺少最近14日具體傷停或正選資料，任何主力缺陣都可能顯著改變盤口；目前只按模型與莊家隱含機率評估。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 17:43 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "主勝賠率屬冷門，但模型與莊家隱含機率一致，未見明顯被低估；客勝亦僅略熱，缺少具體傷停事實下不作傾斜。",
+   "m": "勝負",
+   "o": 2.7,
+   "ev": -0.0652,
+   "ps": 0.3462
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.598
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null
  }
 }
