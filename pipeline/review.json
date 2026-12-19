@@ -33210,5 +33210,548 @@
   ],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-19T14:30:00Z|Elversberg|Hamburg": {
+  "sp": "football",
+  "utc": "2026-12-19T14:30:00Z",
+  "lg": "德甲",
+  "home": "Elversberg",
+  "away": "Hamburg",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.645,
+    "ps": 0.5386,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 7 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 54% 會中，即係本身都有 46% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.0,
+    "ps": 0.2409,
+    "pnl": 3.0,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 7，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 4.5,
+    "ps": 0.2205,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.53,
+    "ps": 0.6285,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共射門 24 次、射正 10 次，兩個門將救咗 7 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 63% 會中，即係本身都有 37% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.5,
+    "ps": 0.3715,
+    "pnl": 1.5,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 10 次，但入咗 2 球。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.625,
+    "ps": 0.5572,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 7 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 56% 會中，即係本身都有 44% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 2.15,
+    "ps": 0.4428,
+    "pnl": 1.15,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 7，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "19",
+    "shotsOnTarget": "7",
+    "wonCorners": "7",
+    "possessionPct": "62.9",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "5",
+    "shotsOnTarget": "3",
+    "wonCorners": "5",
+    "possessionPct": "37.1",
+    "saves": "5",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "49'",
+    "Goal",
+    "Goal! Elversberg 0, Hamburger SV 1. Albert Grønbæk (Hamburger SV) left footed shot from the centre of the box "
+   ],
+   [
+    "52'",
+    "Goal",
+    "Goal! Elversberg 1, Hamburger SV 1. Francis Onyeka (Elversberg) right footed shot from very close range to the"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-19T14:30:00Z|Mainz|FC Koln": {
+  "sp": "football",
+  "utc": "2026-12-19T14:30:00Z",
+  "lg": "德甲",
+  "home": "Mainz",
+  "away": "FC Koln",
+  "res": [
+   2,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.15,
+    "ps": 0.4815,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 4，雙方表現接近，細節決定勝負。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.65,
+    "ps": 0.2604,
+    "pnl": 2.65,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 6，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.95,
+    "ps": 0.2581,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 6，雙方表現接近，細節決定勝負。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.57,
+    "ps": 0.6137,
+    "pnl": 0.57,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 10 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.38,
+    "ps": 0.3863,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 10 次，入咗 4 球，屬於正常波動。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.1,
+    "ps": 0.4247,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 4，雙方表現接近，細節決定勝負。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.645,
+    "ps": 0.5753,
+    "pnl": 0.645,
+    "rec": 1,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 6，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "19",
+    "shotsOnTarget": "6",
+    "wonCorners": "10",
+    "possessionPct": "49",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "10",
+    "shotsOnTarget": "4",
+    "wonCorners": "4",
+    "possessionPct": "51",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "4'",
+    "Goal",
+    "Goal! Mainz 1, FC Cologne 0. Phillip Tietz (Mainz) left footed shot from the centre of the box to the bottom r"
+   ],
+   [
+    "11'",
+    "Goal",
+    "Goal! Mainz 2, FC Cologne 0. Stefan Posch (Mainz) right footed shot from the centre of the box to the bottom l"
+   ],
+   [
+    "21'",
+    "Goal",
+    "Goal! Mainz 2, FC Cologne 1. Saïd El Mala (FC Cologne) right footed shot from the left side of the box to the "
+   ],
+   [
+    "65'",
+    "Goal",
+    "Goal! Mainz 2, FC Cologne 2. Sebastian Sebulonsen (FC Cologne) right footed shot from the right side of the bo"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "客隊 FC Cologne 雖然喺 11 分鐘就落後兩球，但之後連追兩球迫和 2-2，令讓球客 +0.5 順利收米。不過從數據睇，主隊 Mainz 其實佔盡攻勢，全場射門 19 比 10、射正 6 比 4、角球 10 比 4，兼且早期已經領先，客隊能夠喺受壓下保住和波算係有啲運氣。唔係賽前判斷完全錯，但賽前對客隊承受主隊攻勢嘅能力可能估得樂觀咗少少。",
+   "lesson": "下次睇讓球客 +0.5 時，除咗模型勝率之外，要再核對主隊主場攻門同角球壓制力，避免低估受讓方守唔住嘅風險。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-20"
+ },
+ "football|2026-12-19T14:30:00Z|Augsburg|Paderborn": {
+  "sp": "football",
+  "utc": "2026-12-19T14:30:00Z",
+  "lg": "德甲",
+  "home": "Augsburg",
+  "away": "Paderborn",
+  "res": [
+   3,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.488,
+    "ps": 0.5845,
+    "pnl": 0.488,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 6 比 7，對手其實唔差。另外有紅牌（85'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.6,
+    "ps": 0.2176,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 7。打和本身就難估。另外有紅牌（85'），打亂咗比賽。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 5.25,
+    "ps": 0.1979,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 6，雙方表現接近，細節決定勝負。另外有紅牌（85'），打亂咗比賽。模型估呢注有 20% 會中，即係本身都有 80% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.36,
+    "ps": 0.7105,
+    "pnl": 0.36,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 13 次，入咗 5 球，同模型估計一致。另外有紅牌（85'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 3.2,
+    "ps": 0.2895,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 13 次，比賽好開放，模型低估咗入球。另外有紅牌（85'），打亂咗比賽。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 2.15,
+    "ps": 0.4093,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 7，雙方表現接近，細節決定勝負。另外有紅牌（85'），打亂咗比賽。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.606,
+    "ps": 0.5907,
+    "pnl": 0.606,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 6，表現佔優。另外有紅牌（85'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "17",
+    "shotsOnTarget": "6",
+    "wonCorners": "6",
+    "possessionPct": "47.9",
+    "saves": "5",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "9",
+    "shotsOnTarget": "7",
+    "wonCorners": "0",
+    "possessionPct": "52.1",
+    "saves": "6",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "20'",
+    "Goal",
+    "Goal! Augsburg 0, Paderborn 1. Steffen Tigges (Paderborn) left footed shot from outside the box to the top lef"
+   ],
+   [
+    "62'",
+    "Goal - Header",
+    "Goal! Augsburg 1, Paderborn 1. Michael Gregoritsch (Augsburg) header from the right side of the six yard box t"
+   ],
+   [
+    "71'",
+    "Own Goal",
+    "Own Goal by Jano ter Horst, Paderborn. Augsburg 2, Paderborn 1."
+   ],
+   [
+    "75'",
+    "Goal",
+    "Goal! Augsburg 3, Paderborn 1. Alexis Claude-Maurice (Augsburg) right footed shot from the centre of the box t"
+   ],
+   [
+    "82'",
+    "Goal",
+    "Goal! Augsburg 3, Paderborn 2. Marvin Pieringer (Paderborn) right footed shot from the centre of the box to th"
+   ],
+   [
+    "85'",
+    "Red Card",
+    "Second yellow card to Stefano Marino (Paderborn)."
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-19T14:30:00Z|Leverkusen|Ein Frankfurt": {
+  "sp": "football",
+  "utc": "2026-12-19T14:30:00Z",
+  "lg": "德甲",
+  "home": "Leverkusen",
+  "away": "Ein Frankfurt",
+  "res": [
+   4,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.4,
+    "ps": 0.6679,
+    "pnl": 0.3999999999999999,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 3，表現佔優。另外有紅牌（63'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 5.25,
+    "ps": 0.173,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 3。打和本身就難估。另外有紅牌（63'），打亂咗比賽。模型估呢注有 17% 會中，即係本身都有 83% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 5.75,
+    "ps": 0.1591,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。另外有紅牌（63'），打亂咗比賽。模型估呢注有 16% 會中，即係本身都有 84% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.22,
+    "ps": 0.7935,
+    "pnl": 0.22,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 10 次，入咗 5 球，同模型估計一致。另外有紅牌（63'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 4.33,
+    "ps": 0.2065,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 10 次，入咗 5 球，屬於正常波動。另外有紅牌（63'），打亂咗比賽。模型估呢注有 21% 會中，即係本身都有 79% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 1.87,
+    "ps": 0.488,
+    "pnl": 0.87,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 3，表現佔優。另外有紅牌（63'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.833,
+    "ps": 0.512,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 3 比 7，對手表現好啲，模型高估咗呢邊。另外有紅牌（63'），打亂咗比賽。模型估呢注有 51% 會中，即係本身都有 49% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "15",
+    "shotsOnTarget": "7",
+    "wonCorners": "7",
+    "possessionPct": "49.5",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "16",
+    "shotsOnTarget": "3",
+    "wonCorners": "5",
+    "possessionPct": "50.5",
+    "saves": "3",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "11'",
+    "Goal",
+    "Goal! Bayer 04 Leverkusen 1, Eintracht Frankfurt 0. Afonso Moreira (Bayer 04 Leverkusen) left footed shot from"
+   ],
+   [
+    "63'",
+    "Red Card",
+    "Elias Baum (Eintracht Frankfurt) is shown the red card."
+   ],
+   [
+    "83'",
+    "Penalty - Scored",
+    "Goal! Bayer 04 Leverkusen 2, Eintracht Frankfurt 0. Patrik Schick (Bayer 04 Leverkusen) converts the penalty w"
+   ],
+   [
+    "88'",
+    "Goal",
+    "Goal! Bayer 04 Leverkusen 3, Eintracht Frankfurt 0. Afonso Moreira (Bayer 04 Leverkusen) right footed shot fro"
+   ],
+   [
+    "90'",
+    "Goal",
+    "Goal! Bayer 04 Leverkusen 3, Eintracht Frankfurt 1. Malik Pimpong (Eintracht Frankfurt) right footed shot from"
+   ],
+   [
+    "90'+2'",
+    "Goal",
+    "Goal! Bayer 04 Leverkusen 4, Eintracht Frankfurt 1. Nathan Tella (Bayer 04 Leverkusen) right footed shot from "
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
