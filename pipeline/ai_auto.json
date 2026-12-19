@@ -46601,68 +46601,6 @@
   "veto": [],
   "xp": null
  },
- "football|2026-12-19T12:30:00Z|Millwall|Charlton": {
-  "summary": "沒有近兩星期內、有日期嘅傷兵或輪換具體資料，未能識別模型漏計嘅場外因素。融合模型主勝 52.9%，比去 vig 後莊家隱含 50.0% 只高約 2.9 個百分點；和局及客勝模型與市場大致接近。大小盤模型 55.2% 與市場 53.7% 差距亦細，讓球盤近乎打和，因此無明確優勢。",
-  "risk": "資料不足，無近期陣容或傷病消息可核實；主勝賠率在各莊家之間有分歧，模型僅略高於去 vig 共識。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-19 20:01 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "融合模型客勝 21.0%，低於莊家隱含 24.2%；賠率 3.95 未見模型支持。",
-   "m": "勝負",
-   "o": 3.95,
-   "ev": -0.1695,
-   "ps": 0.2103
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.552
-  },
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": null,
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-19 19:50 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.544
-   }
-  },
-  "first": {
-   "asof": "2026-12-19 19:50 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.544
-   }
-  },
-  "stage": "late"
- },
  "football|2026-12-19T14:00:00Z|Padova|Cesena": {
   "summary": "兩隊模型預期入球同為1.23，總入球接近2.5；勝負盤口上Cesena稍熱，但模型顯示Padova主勝隱含值略高於莊家。惟近期傷病、停賽及輪換等具體事實完全缺乏，未能確認任何模型未計嘅變數。大小與讓球接近五五，未見可證實嘅明確值博。",
   "risk": "最大風險係缺乏近期意乙陣容同傷停資訊，若有主力缺陣，客勝熱門同大小盤口都可能被扭曲。",
@@ -46702,5 +46640,67 @@
   "nd": true,
   "veto": [],
   "xp": null
+ },
+ "football|2026-12-19T12:30:00Z|Millwall|Charlton": {
+  "summary": "本場冇最近兩週內有日期嘅具體傷停／首發／輪換事實，只能按融合模型與莊家隱含勝率平均作基準。模型略看好主勝及大 2.5，但總預期入球得 2.46，過往檢討亦提醒慎防高估入球；市場同模型分歧未能有事實解釋。",
+  "risk": "主要風險係缺乏具日期事實核實，大 2.5 可能如過往檢討般被高估。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 20:16 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率約 3.9 屬冷門，市場隱含 24.5% 高於模型 21.0%；缺乏傷停或輪換事實，未見被低估證據。",
+   "m": "勝負",
+   "o": 3.9,
+   "ev": -0.18,
+   "ps": 0.2103
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.523
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-19 20:01 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.552
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 19:50 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.544
+   }
+  },
+  "stage": "late"
  }
 }
