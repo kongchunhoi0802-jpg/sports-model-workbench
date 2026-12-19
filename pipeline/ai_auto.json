@@ -48293,5 +48293,129 @@
    "asof": "2026-12-20 01:41 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-19T19:30:00Z|Bochum|Magdeburg": {
+  "summary": "波琴近5場4勝1負且主場售罄，傷兵有Drakas、Holtmann及Tom Meyer；馬格德堡近5場4勝1和保持7場不敗，傷兵為Musonda、Nadjombe及Müsel，無人停賽。融合模型與莊家對勝負盤口分歧極微（主勝約40.4%、客勝約33.1%-33.3%），但模型對大2.5球看好度（60.4%）顯著高於DraftKings隱含機率（55.4%）。不過由於缺乏兩隊明確嘅主力新傷停或大輪換以解釋市場唔同意，而過往檢討亦提醒唔好只睇預期入球過半就盲目睇好大球，整體維持審慎。",
+  "risk": "兩隊防線輪換或門將表現超預期，導致實際入球數低於預期入球模型。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Bochum%20vs%20Magdeburg"
+   }
+  ],
+  "p3": [
+   0.404,
+   0.265,
+   0.331
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 01:56 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "馬格德堡排第2且7場不敗、無人停賽，賠率2.85但融合模型僅給33.1%，與莊家隱含33.3%幾乎一致，未見明確盤口價值。",
+   "m": "勝負",
+   "o": 2.85,
+   "ev": -0.0558,
+   "ps": 0.3313
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.58
+  },
+  "flags": [
+   {
+    "fact": "波琴 Drakas、Holtmann、Tom Meyer 傷缺（2026-12-18 官網公佈）",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "vfl-bochum.de",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "馬格德堡 Musonda、Nadjombe、Müsel 傷缺，Iyoha 存疑（2026-12-17 官網公佈）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "1.fc-magdeburg.de",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "波琴中堅 Karademir 近期取代 Mets 輪換（2026-12-19 報道）",
+    "side": "主",
+    "impact": "小",
+    "rng": "主防守 -0.05 至 -0.15 球",
+    "src": "magdeburg-fussball.de",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 01:56 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.69
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "波琴：Drakas、Holtmann、Tom Meyer 傷缺",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "vfl-bochum.de",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "馬格德堡：Musonda、Nadjombe、Müsel 傷缺，Iyoha 存疑",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "1.fc-magdeburg.de",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "波琴中堅 Karademir 近期取代 Mets 輪換",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "magdeburg-fussball.de",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "2026 壓軸戰，22,500 張門票售罄（含 2,685 名客隊球迷）",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "1.fc-magdeburg.de",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
