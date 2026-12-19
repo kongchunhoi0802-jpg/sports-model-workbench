@@ -46582,102 +46582,6 @@
   "veto": [],
   "xp": null
  },
- "football|2026-12-19T19:45:00Z|Roma|Juventus": {
-  "summary": "羅馬隊長柏歷堅尼及文仙尼缺陣，主帥加斯柏連尼更停賽無法場邊督師，球隊近況吞聯賽兩連敗；祖雲達斯亦受中場主力盧卡迪利及杜林缺陣困擾，耶迪斯染病成疑。雙方均有核心缺陣且近況起伏，羅馬藉主場強大氣勢稍佔優勢，但贏波阻力不小。",
-  "risk": "羅馬主帥加斯柏連尼停賽及後防大將文仙尼缺陣，臨場調配及防守穩定性成最大隱憂。",
-  "src": [
-   {
-    "t": "dazn.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgP_KWUdFmvC-05TveRSlx-Z66Le9Qnr_vW8jI48nrdAM1GjXl7aDVtR4Q5DGt7rAOh7gmt9yBsuPHwxNfb7dq6mp6mRD21SXEz39NdghbOXW3I1L2U-tebpm7vrsKda4FS7GwS9Pq6GGSVxYTqcObAX8QSh9OG-CNb5_tkCyUzss_GGc3KeZyqa31qAXrp-TMMCG2hAzNxdLcnqDuzfCAHW7Bc-m-iNc4HGTWOWTX8e8opkzybrZ74-sj7FpWYjP_nKHDqAcZ-wpH7A=="
-   },
-   {
-    "t": "foot-africa.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8tjqB1eYlMuCulvg7ikEtI-RQvmZuQ29YpHlVrV-P_IXQkUUvOjBp1kENV-eRNhpJ5V2eSGvYjkjgus3Cc4Rk6ddsc69ZHQa8sm_35Cyvxfo2C4XVyGB0P5P6mIXHKe-rFgI1v7-NxbiPttLvZ0M0vWzq4_V15yR7kLjAhvKlfISqyQbnIZEAQQ=="
-   },
-   {
-    "t": "ground.news",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe31fArwindUKjaTxhX-gRVslkwToJeXfRj4OEfb2478rXky6iaClLfX4AApnQCOIjDXiznu9HbCKx9rZayVjXFWSzBp9m46JtXAKDAD_imEnCFphPQs75cLghLEXioaebfNPVXwbPwUMbbiqKBM4shXOOFrapjbfu2GfvZ8dMqFQDUA=="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUA-RHbVZywhPAdRG8qGiDs70PJyCHGIVZccLfDCfg3nV7mga4IFUE5iLvEQpMTTdvo0HwvITG6MCsOhH98G9G46mc4Hb5OSwkBmAfGhNj2bUkIQk3n4j69XGGU-fsk6R9MeRj7gLv7hn-ewGj1jsyDF0gO4FdF03HlFhgyrJXmiFFbLDdlsuj4eL8EsmJnZcgukywm92hocK9miUGog=="
-   }
-  ],
-  "p3": [
-   0.46,
-   0.28,
-   0.26
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-19 23:10 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "祖雲達斯中場核心盧卡迪利與杜林齊缺，客場作戰組織力打折，面對羅馬主場強勢難有甜頭。",
-   "m": "勝負",
-   "o": 3.3,
-   "ev": -0.1957,
-   "ps": 0.2437
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.54
-  },
-  "flags": [
-   {
-    "fact": "羅馬隊長柏歷堅尼、中堅文仙尼因傷缺陣，主帥加斯柏連尼停賽兩場",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.15 至 -0.3 球",
-    "src": "DAZN",
-    "date": "2026-12-17",
-    "ok": true
-   },
-   {
-    "fact": "祖雲達斯中場盧卡迪利、杜林傷缺，耶迪斯流感出戰成疑",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.15 至 -0.3 球",
-    "src": "DAZN",
-    "date": "2026-12-17",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-19 23:10 HKT",
-   "odds": []
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-19 12:45 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.561
-   }
-  },
-  "first": {
-   "asof": "2026-12-19 12:45 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.561
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
  "football|2026-12-19T20:00:00Z|Utrecht|Heerenveen": {
   "summary": "海倫芬各項賽事10連勝、荷甲8連勝且升上第2，客勝賠率較融合模型略低但主流莊家（Bet365 2.15、Betfair 2.24）更看好客隊；烏德勒支由臨時主帥 Mark Otten 領軍，剛錄得今季首場不失球但防線整體仍不穩。大2.5球模型達 65.2% 高於市場 58.4%，但 Bet365（1.48）及 Betfair（1.51）已大幅壓低大球賠率，反映市場分歧主要來自 DraftKings 與歐洲莊家之間。海倫芬 Ringo Meerveld 傷缺但仍列預計首發，存在名單矛盾需留意。",
   "risk": "海倫芬連勝後防線或客場節奏放緩，加上 Ringo Meerveld 傷缺與預計首發矛盾可能影響前場串聯。",
@@ -48295,30 +48199,38 @@
   }
  },
  "football|2026-12-19T19:30:00Z|Bochum|Magdeburg": {
-  "summary": "馬格德堡排第2兼近7場不敗，但今場僅有客勝2.85（莊家隱含33.3%），相對波琴近5場4勝1負（排第6），兩隊近況均不俗。傷兵方面只有日付不明的FotMob及Flashscore報告指出波琴Babis Drakas及馬格德堡Lubambo Musonda、Torben Musel缺陣，暫無換教練或大輪換消息。模型對大2.5（60.4% vs 市場55.4%）顯著樂觀，但考慮到過往大球推介回報偏負（-3.7%）且缺乏最新確定核心缺陣證據解釋盤口分歧，維持審慎不作盲目推介。",
-  "risk": "模型對大2.5過分樂觀，若兩隊今場進攻轉化率下滑或戰術偏向保守，將面臨較大失手風險。",
+  "summary": "波琴近6場聯賽贏5場兼取三連勝（上仗4比2贏海登咸），馬德堡則連續7場聯賽不敗並高居第2位，雙方狀態同樣出色。由於暫未搜尋到雙方最新傷兵、停賽、首發名單或換帥消息，缺乏明確嘅情報優勢。盤口方面，融合模型睇好大2.5球（60.4%），與DraftKings（55.4%）有明顯分歧，但Bet365與Betfair交易所大2.5球賠率僅1.60，顯示市場對入球預期並非一面倒睇細。",
+  "risk": "未有最新傷兵、停賽及正式首發名單，臨場陣容變動可能明顯影響賽果及入球數。",
   "src": [
    {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Bochum%20vs%20Magdeburg"
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMMRusp8-velCxmjwhsXVI1mYWkSDkHnheoYVxNQi3atGmuqrJOZnQRnxn0I7vS7EWFkylxge-yrZ6TH1mPXrffwmDA8SDCNAWO9NYorAq6duYq__vcpkfYh8a-CqACJo8EUuY_bWe9sbzD3hgO0qsjbJBWKaolDZiM5Sz5I-nG-e77yYha-kFtnbAuP6hJHNLKsLAN9Ec5WI="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFy_4dJBPK1dU0TpGdC5zwKrB1hOzQe5fK_PKZqRwLJLazscec7oZFSTWvVbjvUcNd_6t5VZvqgNy7tRaX0uj5YQGqOVr3LFs59rnCGzDTK7L8P_4f9VEVW8xqXaA0Rk3b4xvQf7c3PsNpxbtdYz4XTZx2_i1bv07akupdeK7zfqVz5Ok8eEQHyxEktE4Hop5tmi79yI35Dlf2MOTcsDm18dQ=="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFb4nGaaYdn-i8cpdBvfbY5MeAQPGI0d-VXARqUo0DaIgIQ_xM-3VU1h_PM6w9eJ63wzFcY_CG9cyVTX_gHWEsK8T0QREXzW14AriBS8HeRAkalvVsAdctgMPVkqctGe0nThNoBVI1d0JnPjlldU-w0NZBY_t6y4BgQQ=="
    }
   ],
   "p3": [
-   0.404,
-   0.265,
-   0.331
+   0.4,
+   0.27,
+   0.33
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-20 02:27 HKT",
+  "asof": "2026-12-20 02:42 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不確定",
-   "why": "馬格德堡聯賽排名第2兼近7場不敗，表面上客勝2.85具一定吸引力，但兩隊皆近況火熱且傷停與首發情報未有決定性優勢，難以斷言客隊被嚴重低估。",
+   "why": "馬德堡聯賽7場不敗兼排第2位，但波琴近6場贏5場且主場前鋒菲臘荷夫曼入球能力強，加上缺乏雙方傷兵及首發資訊，未有足夠把握判斷客勝值博。",
    "m": "勝負",
    "o": 2.85,
    "ev": -0.0558,
@@ -48326,50 +48238,13 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.58
+   "over": 0.59
   },
-  "flags": [
-   {
-    "fact": "馬格德堡後衛 Herbert Bockhorn 倒戈前東家波琴（曾效力兩季上陣42場）",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.0 至 +0.0 球",
-    "src": "Flashscore",
-    "date": "不明",
-    "ok": false
-   },
-   {
-    "fact": "波琴前鋒/球員 Babis Drakas 受傷缺陣",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.0 至 -0.1 球",
-    "src": "FotMob",
-    "date": "不明",
-    "ok": false
-   },
-   {
-    "fact": "馬格德堡球員 Lubambo Musonda 受傷缺陣",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.0 至 -0.1 球",
-    "src": "FotMob",
-    "date": "不明",
-    "ok": false
-   },
-   {
-    "fact": "馬格德堡球員 Torben Musel 因阿基里斯腱傷缺陣",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.0 至 -0.1 球",
-    "src": "Flashscore",
-    "date": "不明",
-    "ok": false
-   }
-  ],
+  "flags": [],
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-20 02:27 HKT",
+   "asof": "2026-12-20 02:42 HKT",
    "odds": [
     {
      "m": "大小",
@@ -48381,40 +48256,22 @@
    "news": {
     "flags": [
      {
-      "fact": "波琴 Babis Drakas 受傷缺陣",
-      "side": "主",
-      "impact": "小",
+      "fact": "波琴近6場聯賽贏5場狀況大勇，上仗聯賽以4比2擊敗海登咸取得三連勝；馬德堡則在聯賽保持連續7場不敗，上輪賽和紐倫堡1比1，現時高居聯賽榜第2位。",
+      "side": "兩隊",
+      "impact": "中",
       "rng": "",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
+      "src": "OneFootball",
+      "date": "2026-12-18",
+      "ok": true
      },
      {
-      "fact": "馬格德堡 Lubambo Musonda 受傷缺陣",
-      "side": "客",
-      "impact": "小",
+      "fact": "這是德乙煞科日前夕的焦點對決（Topspiel），雙方均希望以良好走勢完結本曆年。波琴前鋒菲臘荷夫曼主場入球能力極強。",
+      "side": "兩隊",
+      "impact": "中",
       "rng": "",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "馬格德堡 Torben Musel 因阿基里斯腱傷缺陣",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "src": "Flashscore",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "馬格德堡後衛 Herbert Bockhorn 倒戈戰（曾效力波琴兩季上陣42場）",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "src": "Flashscore",
-      "date": "不明",
-      "ok": false
+      "src": "OneFootball",
+      "date": "2026-12-18",
+      "ok": true
      }
     ],
     "veto": [],
@@ -48426,9 +48283,9 @@
     "p3": null
    }
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-20 01:56 HKT",
+   "asof": "2026-12-20 02:27 HKT",
    "lean": [],
    "p3": [
     0.404,
@@ -48456,5 +48313,108 @@
    }
   },
   "stage": "late"
+ },
+ "football|2026-12-19T19:45:00Z|Roma|Juventus": {
+  "summary": "羅馬雖然排第 4 且力保 2026 年主場聯賽不敗，但今仗主帥 Gasperini 停賽，且後防與中場核心 Mancini、Pellegrini、Bah、Molina、Wesley 缺陣，被迫由 Ghilardi、Lulli 客串翼衛重組防線。祖雲達斯同樣欠缺 Thuram、Locatelli、Yildiz 等主力，不過 Kolo Muani 停賽期滿復出，而且近 6 次交手保持不敗（2 勝 4 和）。相比融合模型（主勝 47.8%、客勝 24.4%），莊家（如 Bet365、Betfair）將主勝賠率壓低至 1.91-2.00，但 DraftKings 仍開 2.05，反映市場對羅馬殘陣主場仍有一定顧慮，預期入球亦應略為下調。",
+  "risk": "雙方同受嚴重傷兵及停賽影響，臨場客串翼衛及輪換陣容的防守默契與把握力變數極大。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Roma%20vs%20Juventus"
+   }
+  ],
+  "p3": [
+   0.46,
+   0.28,
+   0.26
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 02:42 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "雖然羅馬主帥停賽兼防線重組，而且祖雲達斯近 6 次交手不敗，但祖記本身亦欠缺 Thuram、Locatelli、Yildiz 等主力，作客表現不穩（曾負科木 0-3 及蒙沙 1-2），未必足以支持冷門客勝值博。",
+   "m": "勝負",
+   "o": 3.45,
+   "ev": -0.1591,
+   "ps": 0.2437
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  },
+  "flags": [
+   {
+    "fact": "羅馬主帥 Gasperini 停賽（2026-12-19 公佈）",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "Yardbarker",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "羅馬傷兵 Mancini、Pellegrini、Bah、Molina、Wesley 缺陣，防線被迫重組由 Ghilardi、Lulli 客串翼衛（2026-12-19 公佈）",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.2 至 -0.4 球；客 +0.1 至 +0.25 球",
+    "src": "WhoScored",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "祖雲達斯中場主力 Thuram、Locatelli 傷缺，續用輪換陣容；Yildiz 缺陣但 Kolo Muani 停賽期滿復出（2026-12-19 公佈）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "WhoScored / Yardbarker",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "why": "融合模型比 DraftKings 隱含機率高出 2.5 個百分點（47.8% vs 45.3%），但模型未必完全反映羅馬主帥 Gasperini 停賽以及 Mancini、Pellegrini、Wesley 等多名主力缺陣導致防線重組的影響。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-20 02:42 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 23:10 HKT",
+   "lean": [],
+   "p3": [
+    0.46,
+    0.28,
+    0.26
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.54
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 12:45 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.561
+   }
+  },
+  "stage": "late",
+  "bed": 1
  }
 }
