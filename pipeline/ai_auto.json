@@ -45344,46 +45344,6 @@
   "veto": [],
   "xp": null
  },
- "football|2026-12-19T17:30:00Z|RB Leipzig|Dortmund": {
-  "summary": "系統提供嘅資料未包含近兩星期內有日期嘅具體傷兵或輪換情報；模型同市場對主勝、和同客勝差距細，只有大球模型較市場高約 3.5 個百分點。讓球盤幾乎平手，冇明顯值博。大球賠率偏熱，參考過往檢討不宜盲目開大。",
-  "risk": "缺乏近期具體球隊消息，若臨場有主力輪換或傷停，會令模型同市場都出現偏差；大球偏熱，避免高追。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-19 12:08 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "客勝賠率 3.2，但融合模型 27.7% 低過市場隱含 28.9%，未見被低估；和同小亦無明顯值博。",
-   "m": "勝負",
-   "o": 3.2,
-   "ev": -0.1142,
-   "ps": 0.2768
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.754
-  },
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": null
- },
  "football|2026-12-19T18:00:00Z|Kifisia|Atromitos": {
   "summary": "近期無有日期嘅傷患或輪換資料，無法確認臨場陣容變化；融合模型與莊家隱含勝率差距細，主勝略被市場睇高，客勝及和局模型稍高但未算明顯值博。",
   "risk": "臨場傷停或輪換資料不足，模型可能未反映陣容變動，任何方向都不宜重注。",
@@ -45423,5 +45383,67 @@
   "nd": true,
   "veto": [],
   "xp": null
+ },
+ "football|2026-12-19T17:30:00Z|RB Leipzig|Dortmund": {
+  "summary": "本場未有近14日內具日期嘅傷兵、輪換或停賽事實，只能以融合模型及莊家盤口為基礎。勝負模型與莊家差距不大，主勝模型略低於市場，客勝/和略高；大 2.5 模型較市場更睇大，但盤口水喉偏熱。",
+  "risk": "大 2.5 市場水喉偏熱，若預期入球被高估，開細風險存在；但模型預期合共 3.09 球仍偏大。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 12:22 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝模型 27.7% 只比莊家隱含高約 1.9 個百分點，和亦僅高約 1.6，分歧未足以確認值博，且無具體事實支持。",
+   "m": "勝負",
+   "o": 3.6,
+   "ev": -0.0035,
+   "ps": 0.2768
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.754
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 12:08 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.754
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 12:08 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.754
+   }
+  },
+  "stage": "late"
  }
 }
