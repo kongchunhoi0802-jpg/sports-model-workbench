@@ -48810,5 +48810,78 @@
     "p3": null
    }
   }
+ },
+ "football|2026-12-20T14:00:00Z|Brighton|Ipswich": {
+  "summary": "白禮頓目前受傷停困擾，三笘薰、李維士鄧克及艾雲費格遜等多名骨幹缺陣，且週中出戰歐協聯面臨體能消耗與輪換。不過客隊葉士域治近況低迷苦吞聯賽 3 連敗深陷降班區，即使主隊陣容不整，客隊反撲能力仍存疑，盤口開出主讓 1.5 球反映雙方實力仍有明顯差距。",
+  "risk": "白禮頓缺少三笘薰及鄧克等攻防核心兼有歐協聯雙線作戰疲勞，若埋門轉化效率下滑，贏波可能難以淨勝 2 球以上。",
+  "src": [
+   {
+    "t": "squawka.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGv_lnpWZKmj2rr_gKzg5EYLmUUh_fK6VQ-YbT0McnjYtFV-qKJolxNN8efN4_Cp2JBQFxRh6uLMXT2VQS1p58PA9tD_GQImRhBYHoesLXS6xXFg-tf5573YmPYk013vmX0gpmTNCMvh8tEdLMa1FU0YnbMkm8ajIJlBvRNeXWZhOKp9vmzsw2u1aprMiPL-zEyvn8BXxvrvjHQn0iJtIUB-2rn"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3-CSdREVXslIHhkehA7IEGpWX9rKw_cKFMlW4Qfkesv8Hejnb-77XKu8Gz48QU_LkokjdwjoR1_uRLSiBvpi-81smQZ_eSsBNGXgCtKhha4E_tMAkRhulFVKBp2tbzmbJUPP9A-mscbf3KgMuSffZj4BU8pr2Sb0mF0GW_Jax_CspSViL7GGNssh0rEKF_87VCDssoUpuhEjl"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV-0a4xNDNfCNBDNspkqUdN3v4YYeRADrKFI02VrACETM43QWkn01XUIGp905TFkpiV1Wcnd8u7SI2i8n7Gxn8lhrol1MlyirbwS7z2UWt9JOG9C24dgtkkqIGfp8dULLLL4oTJffT5BJW5FlRcOZaBF3xVdSIA2J6OsXQWHqnCpJtcZVaJGE9JR5bQpWiO0YQtT5fzvv_IA=="
+   },
+   {
+    "t": "og.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQP_PaVOUFTB8ns5aemdh9khCLAA-e_kHk-YAE5fJEufa0j7u-vV3T8rzAxF2fy3GdJrthOsKKvL4_f6xYeKtwDqG0z18qX4vsJXgym3A-fZaIoNvHrz9-zHd7Z0du9v3ZaeFkuWP1Vg=="
+   }
+  ],
+  "p3": [
+   0.73,
+   0.18,
+   0.09
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 07:31 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "葉士域治近 5 場聯賽僅得 1 和 4 負且錄得 3 連敗，攻守表現疲弱，即使白禮頓有主力缺陣亦難以偷雞。",
+   "m": "勝負",
+   "o": 9.0,
+   "ev": -0.189,
+   "ps": 0.0901
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.62
+  },
+  "flags": [
+   {
+    "fact": "白禮頓傷兵包括三笘薰（膕繩肌）、艾雲費格遜（腳踝）、李維士鄧克（鼠蹊）及耶古比，車馬安達斯停賽",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.2 至 -0.4 球",
+    "src": "Squawka",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "白禮頓因週中剛踢完歐協聯有輪換需求",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Racing Post",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 07:31 HKT",
+   "odds": []
+  }
  }
 }
