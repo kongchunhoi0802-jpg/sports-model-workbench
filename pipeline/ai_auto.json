@@ -46077,90 +46077,126 @@
   "arena_asof": "2026-12-19 08:23 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-19（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英甲　主隊 AFC Wimbledon 對 客隊 Oxford，開賽 UTC 2026-12-19T15:00:00Z\n本地模型預期入球：主 0.88　客 1.63\n- 勝負 主勝 ：賠率 3.75，莊家隱含 25.3%，融合模型 24.2%\n- 勝負 和 ：賠率 3.65，莊家隱含 26.0%，融合模型 26.1%\n- 勝負 客勝 ：賠率 1.952，莊家隱含 48.6%，融合模型 49.8%\n- 大小 大 2.5：賠率 1.741，莊家隱含 53.5%，融合模型 55.5%\n- 大小 小 2.5：賠率 2.0，莊家隱含 46.5%，融合模型 44.5%\n- 讓球 主 0.5：賠率 1.833，莊家隱含 50.5%，融合模型 50.1%\n- 讓球 客 -0.5：賠率 1.87，莊家隱含 49.5%，融合模型 49.9%\n本系統過往實盤（模型推介）：大小 實盤 88 注、回報 +5.1%；勝負 實盤 54 注、回報 -15.5%；讓球 實盤 34 注、回報 -17.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次要檢視模型係咪過度高估入球數字，慎防喺攻力平平嘅對局盲目開大。 / 下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。\n莊家 DraftKings：ml [3.75, 3.65, 1.9523809523809523]；sp [0.5, 1.8333333333333335, 1.8695652173913042]；tot [2.5, 1.7407407407407407, 2.0]\n莊家 Bet365：ml [3.75, 3.6, 1.9]；tot [2.5, 1.73, 2.08]；sp [0.5, 1.93, 1.93]\n莊家 Bet&Win：ml [3.7, 3.6, 1.9]\n莊家 BetVictor：ml [3.6, 3.5, 1.87]\n莊家 Betfred：ml [3.75, 3.5, 1.9]\n莊家 Paddy Power：ml [3.8, 3.6, 1.91]\n莊家 Sky Bet：ml [3.6, 3.5, 1.91]\n莊家 Betfair 交易所：ml [3.9, 3.7, 1.97]；tot [2.5, 1.79, 2.08]；sp [0.5, 1.94, 1.97]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Tiger attack victim to be honoured by the football club he supported\nESPN 新聞標題：EFL confirms manager challenge system, potential VAR alternative, trial in cup\nESPN 新聞標題：Goalkeeper stretchered off with suspected fractured cheekbone in EFL\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**\n* [2026-12-17｜Footboom] 牛津聯：Frankie Kent 膝十字韌帶受傷缺陣，Cameron Brannagan 停賽，Jack Currie、Siriki Dembele、Michal Helik 等出戰成疑；AFC Wimbledon：Alistair Smith 上陣成疑。\n* [日期不明｜FA Cup Finals] 另載 AFC Wimbledon 無新增傷停問題。\n\n**已公佈或預計首發**\n* [2026-12-18｜WhoScored.com] 正式首發未公佈，預計陣式為 AFC Wimbledon 3-5-2、牛津聯 4-2-3-1。\n\n**換教練或輪換**\n* 搵唔到。\n\n**最近 5 場成績同狀態**\n* [2026-12-18｜WhoScored.com] 完整最近 5 場詳細戰績搵唔到。AFC Wimbledon 各項賽事近 14 場僅 2 勝，上仗作客 1-2 負於巴拉福特；牛津聯週中 0-1 不敵唐卡士打，終結 8 場不敗走勢，目前居英甲次席。\n\n**其他重要新聞**\n* 搵唔到。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」19 次，中 7 次（37%），每注平均回報 +14%。 你信心「低」嘅傾向 20 注，平均回報 -8%。 你信心「低至中」嘅傾向 25 注，平均回報 -1%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 34 場嘅勝負機會率比市場準（平均 log loss 差 -0.002，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
  },
- "football|2026-12-19T17:30:00Z|RB Leipzig|Dortmund": {
-  "summary": "萊比錫攻強守弱且近期聯賽連敗，加上 Guiu、Ouédraogo、Seiwald 傷缺及 Lukeba 成疑，防線與中場深度受考驗；多蒙特近 3 場全勝兼穩坐榜首，贏波即可鎖定冬歇期榜首，但中場主力 Felix Nmecha 停賽及 Can 傷缺削弱中場控制。整體賠率顯示多蒙特客勝與受讓盤口相對具備吸引力，而大小球 2.5 大盤赔率偏低（1.33），市場已高度預期入球不少。",
-  "risk": "多蒙特中場 Felix Nmecha 停賽及 Can 傷缺，令中路攔截與推進在面對萊比錫高節奏進攻時存有變數。",
+ "football|2026-12-19T19:45:00Z|Lommel SK|RAAL La Louviere": {
+  "summary": "今場未有最近兩星期內、有日期嘅傷兵或輪換資料，未能核實任何模型漏咗嘅具體事實。模型預期總入球 2.65，稍高於 2.5 大細線；1X2 上莊家與融合模型接近，主勝模型略高於市場但差距細。讓球客 -0.5 融合模型與勝負客勝模型不一致，宜審慎。",
+  "risk": "缺乏近期傷停或輪換資訊，模型與莊家差距小，未達明確值博優勢。",
   "src": [
    {
-    "t": "bundesliga.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsADR33Z2oJvyjuMctrGFaHpsFpbPl3HzM7ORyG5UNRvs5NmB9lpxPJ2fuYWixm9_utUs1PBSvDDSul4Z6u2czIvTO6hXKLVq85pIjcVj62I9WEAO2RSrWJ1FU_6X27_2_GqL3pUGl1M9EhQJ8CPyIFTmkBVu8kMGk3S0WBEmOvImgNrHl1wC2U3nFQzHbs4w2ElgR6QSznp8HDtA="
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
    },
    {
-    "t": "bundesliga.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn3doD9cXP_AOJz7Q7q0esYtiFO-YVapb1S8a-KDs-RmuvdjJrTH04T8sdDaYscy_aEvtIHmOeFYpvmZywuv4PGt5UzUgPTSVQxpTTOmWr0_BemKU54cJ8k42M1_bTZwChQ01pHfZ0AB3LmzNkJoWUW7ALBb3bT3LX_HW8YVHr1_xeW_jEbqWioV4atgNg_gW5OXGyRJIqNcpI2yU="
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 15:59 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "主勝賠率 2.65 屬冷門區間；模型僅比市場高約 2 個百分點，且無近期事實支持被低估。",
+   "m": "勝負",
+   "o": 2.65,
+   "ev": 0.0027,
+   "ps": 0.3784
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  },
+  "flags": [],
+  "conflict": "['讓球客 -0.5 融合模型 39.3% 與勝負客勝融合模型 33.8% 不一致']",
+  "nd": true,
+  "veto": [],
+  "xp": null
+ },
+ "football|2026-12-19T15:00:00Z|Volos NFC|Levadeiakos": {
+  "summary": "禾洛斯近9場1和8負兼因扣分墊底，另與中場 Cabella 協議解約，且有多名球員缺陣或停賽，但 Gonzalez 復出並已公佈正選；利華戴亞高斯同樣陷護級戰及近5場不勝，惟 Popescu 與 Kosti 停賽、Sut 及 Bauza 缺陣。融合模型看好客勝（38.9% vs DraftKings 隱含 34.3%），但 Bet365 等多間莊家客勝已降至 2.30-2.52 區間，顯示市場對客隊支持度較 DraftKings 高。",
+  "risk": "兩隊近期同樣不勝且同處護級壓力，缺陣名單影響攻守平衡，低入球或和局風險不低。",
+  "src": [
+   {
+    "t": "taxydromos.gr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeNBn22y9KYuUpXtX0T83pU8iuzo4q2NZ6NwRzCZMCCliGpgDCINsLduB5eynNLEQzu8Ioa5bhqsv_5ZKL2xq95AdEhabdIoD1C8rxCQbBxG4jWZ0JFoPSNz6LjSbwgBjovwwjJmlAyB3gkzh03JPiN3_opYZvpazX5jEfFDBHBt36C5gGq_YYuZY9VfiVFJIg"
    },
    {
-    "t": "bundesliga.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGghSOUhKVwzilTsCANrCbG8xKkoNSATWrPSkYXXSJ7US4p4L-U5OZ8kiEt93M7d9H7GDNi00_BTkZCbO-HnVu30AklfWJZvKcr837cRSYLvKUrF79t8-jBXD9Vx2ObPIQ9RmTG3_K-qiMa1rXd9oo6MODtW4cY1Bp-Vesb5Ri6gsLCVjr30uCiExjaT4CPodKuQtQoTCeOSNiYDA=="
+    "t": "agones.gr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHsNMatngEDdAE0rE_zjcUMgAXiPegGvd68RgjTsv_cMq64363A8ZVsxW6ntPYqyQcH-N3iX3ONgZV5FwZHGV_FlXhDBowukEhxCY1bjZfmW5FmM3p67Qw22GwP1EIkPhXpWocoKqOSEeG0Gnr3ukMsG3LUw50SEWiNXlKsUUVm7Zqty_WyehLUI1SXq0SA3tyTfcsg5gY9A=="
    },
    {
-    "t": "bundesliga.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuzEoFLu6BaWWPFyFaptMOWQjlXlYWtuhbpA5XZAmt94ZhHZrXAXRFJvjGL27ScVtKTi_6MXOd3qt-r4J7_xzZvdQbTnV_0Scqr60iXKMHCFR0VZ1T4NnAiRmbR_fsdOI-OL-iliwlYRjhAi5gYGOdVhjFiCp5ia8eG-YOzp16g2I8pkGSVm5HO6TsvitMDdxgKMNQd9t6crOPybEFfPO4kSm8B2MYZZRDy9qVS11SGQoXtHlrq3jzx0bzDm0="
+    "t": "alphanews.live",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9WjKCbJxe0aVDMUawADYrBbFA9PwfSR8YKywO5ghjPv2ZuwS2aV9yVnwLElCGBuc4ou3vvQAiSM2Vl1jEz__VMFUmnVo3aOF0cM8BvFNhMPS7SVpYFsjxqBwIiLjMbjnsH0sD-wQ5sC21PA_QYiXq4PPBqTDvE2PI2IxuAV78xGLzMXZzea9HiVqi5U4_FFX7sQ=="
+   },
+   {
+    "t": "sport-fm.gr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn9tmauy8qi0CKKlCHmYMY_Ykw5uy1ZDN8xs8KtliLLPqNY47W5qRwEGPOMFNpMTJOYx8jakZqNQZoFLZk-nW1PHGgF8Yqib6TUC_gqQADTGbDH-dK1mHXM6kJ9X64xveCxw79FyQVOdAThmTdBvo1I23MceTLUoJ_5ZtOWhx3HjoggAdVRsI-2tgYZFilFcndgO4IdtEHhw8vT_iWdsXrIEc5pO-dAtpvWJsy60aktBsY56lSuB7f0fbvJMYV"
    }
   ],
   "p3": [
-   0.46,
-   0.23,
-   0.31
+   0.311,
+   0.299,
+   0.389
   ],
   "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "conf": "低至中",
-    "o": 3.75
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "conf": "低至中",
-    "o": 2.05
-   }
-  ],
+  "lean": [],
   "auto": true,
-  "asof": "2026-12-19 12:41 HKT",
-  "lu": false,
+  "asof": "2026-12-19 22:38 HKT",
+  "lu": true,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
-   "view": "值博",
-   "why": "多蒙特近期 3 連勝且有鎖定冬歇期榜首戰意，雖然 Nmecha 停賽與 Can 傷缺影響中場，但整體狀態與客勝 3.75 賠率相比具一定價值。",
+   "view": "不確定",
+   "why": "融合模型與多數歐洲莊家（如 Bet365 2.40、Betfair 交易所 2.52）較 DraftKings 2.75 更看好客隊，但客隊亦有多人缺陣及近5場不勝，未見足夠明確優勢。",
    "m": "勝負",
-   "o": 3.75,
-   "ev": 0.038,
-   "ps": 0.2768
+   "o": 2.75,
+   "ev": 0.0709,
+   "ps": 0.3894
   },
   "ou": {
    "line": 2.5,
-   "over": 0.74
+   "over": 0.433
   },
   "flags": [
    {
-    "fact": "多蒙特中場 Felix Nmecha 停賽、Can 傷缺，需調整中場配置（2026-12-18 公佈）",
+    "fact": "禾洛斯 Katsikas 傷缺、Es Saoubi 停賽，Koselev、Kargas、Mendyl、Lykourinos 及 Bare 缺陣，Gonzalez 復出",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "Taxydromos / Agones",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "禾洛斯與中場 Cabella 協議解約",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "Sport24",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "利華戴亞高斯 Popescu（紅牌）及 Kosti（黃牌）停賽，另有4將（Tsiliggiris、Gyomber、Tsaras、Rodriguez）重返大軍",
     "side": "客",
     "impact": "中",
     "rng": "客 -0.1 至 -0.25 球",
-    "src": "Bundesliga",
-    "date": "2026-12-18",
+    "src": "AlphaNews / Sport FM",
+    "date": "2026-12-19",
     "ok": true
    },
    {
-    "fact": "萊比錫 Guiu、Ouédraogo、Seiwald 傷缺，Lukeba 出戰成疑（2026-12-18 公佈）",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.25 球",
-    "src": "Bundesliga",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "多蒙特只要取勝即鎖定冬歇期榜首，戰意明確，且已續約中堅 Anton 至 2030 年穩定後防（2026-12-18 公佈）",
+    "fact": "利華戴亞高斯 Sut、Bauza 缺陣",
     "side": "客",
     "impact": "小",
-    "rng": "客 +0.05 至 +0.15 球",
-    "src": "Bundesliga",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "Sport FM",
     "date": "2026-12-18",
     "ok": true
    }
@@ -46168,7 +46204,120 @@
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-19 12:41 HKT",
+   "asof": "2026-12-19 22:38 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-19T17:30:00Z|RB Leipzig|Dortmund": {
+  "summary": "萊比錫防線告急兼主帥迪米捷利斯受壓，近5場失14球兼聯賽2連敗，盧基巴更列成疑卻現身預計首發；多蒙特則3連勝且贏波即保榜首過冬歇，但尼美查停賽加上高貝爾、簡恩等傷缺削弱攻守。DraftKings 主勝 1.769 與模型 49.2% 有分歧，但 Bet365（1.95）及 Betfair 交易所（2.06）等市場較冷靜，反映主勝未必如 DraftKings 般穩陣。",
+  "risk": "萊比錫近5場失14球，若防線未能止血，大球雖受支持但冷門或主隊反彈均具波動。",
+  "src": [
+   {
+    "t": "sofascore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgS8KLXJRLrs0s7TdNdLhfZvhkAv2iyhj3uQSBHOZif5LTCFOjHUbK6pkZoJq65Kf0gPowiaiv7SUsr-hjuEXLOSwXoh1Mo0t7ix6EI5aWX9WhY1dV5OgJIbFPyNX15njJDlI1Ct_JvY6qjtHLTRd-gB5j3JLQBWjx_BSXKlI6fzzNgJO2wzhqsAeZu98ONoaDGxpTlUnTey-L6cjvNsJRcHtCJW-HU2ayA7phv45c2w=="
+   },
+   {
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQJugfH0N9kzwYYSom_6FGeXSBu7cIIoZMxLtMqn2Yyac9iZm-gvxPGKWh9tEiKbBx5x_Z4Ps57wAM1YeY4k7RYbwKEJPwdSw_hncY5_BomyPZ3LUcg6c3c1vKi-MjUYIE_mE13NzPRPKr7bbw2CBPDSY5b5QayTlZe-LjYgSzigEE-CZqbXLSGShk0v98_tBNHquNmxHGvT8bsm_9X43l0OIFw3RFkQKKTtXNUQ=="
+   },
+   {
+    "t": "bolavip.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjBLhVuP1WsKRbtkKSCt7NI0R_2GO-IhW2hnzX9ub4psTZrufEhwqBG1IHQ3TeOas4GvKoo9dyzbD1cvOKXsQUjMveEciMFXaP4msDycewAFvRzaSStafTKrRaeKOZBMLySuPccne6WB13XqqBTE11ReeKm-7uueBQP9B_lz1kr5va2zJKtwKie-mFRoIu5difOgdugODlbq_q6_nkXfbvYg=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1H_kb7XG1ktbVvhHg4JlI1DCjifD4slaQf9a1YJORKpgIHZVqsW91bsfPw2eIST0n6zD_bRUxwLT7YnFEBrFPoWvJZ26HLpEGYtXDhNFXl_I7AhaVJmWVS8vyNbed9VU2dl13jO62gTW65rbrtXRFI8_qKyhuneDxqGAzxR9o1N6r-i6FmCINt68NYPv1OG5y4IMhwvIy"
+   }
+  ],
+  "p3": [
+   0.46,
+   0.24,
+   0.3
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低至中",
+    "o": 1.33
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-19 22:39 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "多蒙特3連勝且戰意足，但尼美查停賽及高貝爾、簡恩等主力傷缺，客勝 3.55 未必有足夠優勢。",
+   "m": "勝負",
+   "o": 3.55,
+   "ev": -0.0182,
+   "ps": 0.2766
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.754
+  },
+  "flags": [
+   {
+    "fact": "萊比錫奧達奧高、基奧、施華特傷缺，盧基巴與艾斯迪維成疑，且近5場失14球、聯賽2連敗",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.1 至 -0.3 球，對手 +0.2 至 +0.5 球",
+    "src": "Sofascore / bet365",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "多蒙特尼美查停賽，高貝爾、簡恩、干斯坦迪利亞斯、拿馬、列基安尼、伊拿斯奧傷缺，史雲遜成疑",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球，主隊 +0.1 至 +0.3 球",
+    "src": "Sofascore",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "沙比薩、卡列沙斯復出，人員回流幅度待確認",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "兩隊 -0.1 至 +0.1 球",
+    "src": "OneFootball",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "多蒙特贏波即保榜首過冬歇，戰意明確",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.05 至 +0.2 球",
+    "src": "LiveScore",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "萊比錫主帥迪米捷利斯受壓，傳納高士文或接任",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球",
+    "src": "Goal.com",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "why": "融合模型 49.2% 仍高於部分市場隱含水平，且 DraftKings 1.769 明顯低於 Bet365（1.95）與 Betfair 交易所（2.06）；結合萊比錫近5場失14球、防線傷疑及帥位受壓，主勝不宜盲目追捧。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-19 22:39 HKT",
    "odds": [
     {
      "m": "大小",
@@ -46180,38 +46329,47 @@
    "news": {
     "flags": [
      {
-      "fact": "萊比錫：Guiu（大腿後肌）、Ouédraogo（肩傷）、Seiwald（小腿）傷缺；Lukeba 出戰成疑；多蒙特：中場 Felix Nmecha 停賽，Can 傷缺",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "",
-      "src": "Bundesliga",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "多蒙特因 Nmecha 停賽須輪換中場",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "Bundesliga",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "萊比錫近5場1勝2和2負，聯賽連負科隆 1-4 與緬恩斯 1-3，攻力冠絕德甲但防線不穩",
+      "fact": "萊比錫：奧達奧高、基奧、施華特傷缺；盧基巴、艾斯迪維成疑",
       "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "Sofascore",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "多蒙特：尼美查停賽；高貝爾、簡恩、干斯坦迪利亞斯、拿馬、列基安尼、伊拿斯奧傷缺；史雲遜成疑",
+      "side": "客",
       "impact": "大",
       "rng": "",
       "src": "Sofascore",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "ok": true
      },
      {
-      "fact": "多蒙特近3場全勝，積30分穩坐榜首，只要贏波即鎖定冬歇期榜首",
-      "side": "客",
+      "fact": "沙比薩、卡列沙斯復出",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "OneFootball",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "萊比錫聯賽2連敗（近5場失14球）；多蒙特3連勝",
+      "side": "兩隊",
+      "impact": "大",
+      "rng": "",
+      "src": "bet365",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "萊比錫主帥迪米捷利斯受壓，傳納高士文或接任",
+      "side": "主",
       "impact": "中",
       "rng": "",
-      "src": "Bundesliga",
+      "src": "Goal.com",
       "date": "2026-12-18",
       "ok": true
      }
@@ -46220,34 +46378,41 @@
     "p3": null
    },
    "data": {
-    "flags": [
-     {
-      "fact": "Dortmund 門將 Gregor Kobel 傷缺、Felix Nmecha 停賽（2026-12-19 德甲第 14 輪前夕報導）",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 +0.0 至 +0.2 失球預期／客 -0.1 至 -0.2 球",
-      "src": "Eurosport",
-      "date": "2026-12-18",
-      "ok": true
-     }
-    ],
+    "flags": [],
     "veto": [],
     "p3": [
-     0.491,
+     0.492,
      0.232,
-     0.277
+     0.276
     ]
    }
   },
   "lp": 2,
   "prev": {
-   "asof": "2026-12-19 12:22 HKT",
-   "lean": [],
-   "p3": null,
+   "asof": "2026-12-19 12:41 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "低至中",
+     "o": 3.75
+    },
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低至中",
+     "o": 2.05
+    }
+   ],
+   "p3": [
+    0.46,
+    0.23,
+    0.31
+   ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.754
+    "over": 0.74
    }
   },
   "first": {
@@ -46260,7 +46425,8 @@
     "over": 0.754
    }
   },
-  "stage": "late",
+  "stage": "bed",
+  "bed": 1,
   "arena": {
    "GPT": {
     "p3": [
@@ -46418,88 +46584,307 @@
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-19 12:41 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-19（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：德甲　主隊 RB Leipzig 對 客隊 Dortmund，開賽 UTC 2026-12-19T17:30:00Z\n本地模型預期入球：主 1.52　客 1.57\n- 勝負 主勝 ：賠率 1.714，莊家隱含 53.9%，融合模型 49.1%\n- 勝負 和 ：賠率 4.3，莊家隱含 21.5%，融合模型 23.2%\n- 勝負 客勝 ：賠率 3.75，莊家隱含 24.6%，融合模型 27.7%\n- 大小 大 2.5：賠率 1.33，莊家隱含 71.9%，融合模型 75.4%\n- 大小 小 2.5：賠率 3.4，莊家隱含 28.1%，融合模型 24.6%\n- 讓球 主 -0.5：賠率 1.69，莊家隱含 54.8%，融合模型 55.8%\n- 讓球 客 0.5：賠率 2.05，莊家隱含 45.2%，融合模型 44.2%\n本系統過往實盤（模型推介）：大小 實盤 88 注、回報 +5.1%；勝負 實盤 55 注、回報 -14.8%；讓球 實盤 34 注、回報 -17.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次要檢視模型係咪過度高估入球數字，慎防喺攻力平平嘅對局盲目開大。 / 下次見到射門多但入唔到，要記住呢啲係隨機波動，唔好因為單場輸就改模型，長期先見真章。 / 下次記住七成機會唔係必勝，長線跟模型就唔使因為一場波動改策略。 / 下次面對主隊讓得深且大波水喉偏熱嘅賽事，要審慎評估主隊創造實質攻勢嘅能力，唔好盲信名氣。\n莊家 DraftKings：ml [1.7142857142857144, 4.3, 3.75]；sp [-0.5, 1.6896551724137931, 2.05]；tot [3.5, 1.7407407407407407, 2.1]\n莊家 Bet365：ml [1.95, 4.1, 3.3]；tot [2.5, 1.33, 3.4]；sp [-0.5, 2.0, 1.85]\n莊家 Bet&Win：ml [2.0, 4.2, 3.1]\n莊家 BetVictor：ml [1.93, 4.0, 3.0]\n莊家 Betfred：ml [2.0, 4.2, 3.2]\n莊家 Paddy Power：ml [1.95, 4.0, 3.2]\n莊家 Sky Bet：ml [1.95, 4.0, 3.2]\n莊家 Betfair 交易所：ml [2.06, 4.4, 3.35]；tot [2.5, 1.34, 3.75]；sp [-0.5, 2.07, 1.91]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Bayern overcome 'difficult times' to end 'outstanding' year with latest record\nESPN 新聞標題：Will Nusa end up at Arsenal or PSG?\nESPN 新聞標題：Díaz helps Bayern get back on track with win over Bremen\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**  \n* [2026-12-18｜Bundesliga] 萊比錫：Guiu（大腿後肌）、Ouédraogo（肩傷）、Seiwald（小腿）傷缺；Lukeba 出戰成疑。多蒙特：中場 Felix Nmecha 停賽，Can 傷缺。  \n\n**預計首發**（已公佈首發：搵唔到 / 賽前 60 分鐘公佈）  \n* [2026-12-18｜Bundesliga] 萊比錫：Vandevoordt；Baku, Orbán, Estève, Raum；El Aynaoui, Banzuzi；Gruda, Baumgartner, Nusa；Rômulo。  \n* [2026-12-18｜Bundesliga] 多蒙特：Meyer；Gadou, Anton, Schlotterbeck；Ryerson, Bellingham, Veerman, Sabitzer, Svensson；Silva, Guirassy。  \n\n**換教練或輪換**  \n* [2026-12-17｜Bundesliga] 萊比錫由迪米捷利斯（Martín Demichelis）領軍；多蒙特由高華（Niko Kovač）執教，今仗因 Nmecha 停賽須輪換中場。  \n\n**近 5 場成績及狀態**  \n* [2026-12-18｜Sofascore] 萊比錫（1勝2和2負）：聯賽連負科隆 1-4 與緬恩斯 1-3，攻力冠絕德甲但防線不穩。  \n* [2026-12-18｜Sofascore] 多蒙特（3勝0和2負）：近 3 場全勝（挫奧格斯堡、國米、史浩克），積 30 分穩坐榜首。  \n\n**其他重要新聞**  \n* [2026-12-18｜Bundesliga] 多蒙特中堅 Anton 續約至 2030 年；多蒙特只要贏波即鎖定冬歇期榜首。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」19 次，中 7 次（37%），每注平均回報 +14%。 你信心「低」嘅傾向 21 注，平均回報 -13%。 你信心「低至中」嘅傾向 25 注，平均回報 -1%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 35 場嘅勝負機會率比市場準（平均 log loss 差 -0.002，負數代表好過市場）。你否決過 2 注精選，其中 0 注其實贏咗，如果照買 -2.0 注（負數代表你嘅否決幫到手）。"
+  "arena_asof": "2026-12-19 12:41 HKT"
  },
  "football|2026-12-19T17:45:00Z|For Sittard|Sparta Rotterdam": {
-  "summary": "系統未提供最近14日有日期嘅傷兵或正選輪換資料，因此缺少可驗證嘅具體事實。模型預期總入球約3.12，大2.5機率59.8%高過莊家隱含53.1%，但冇具體因素解釋市場分歧。勝負盤口接近，客勝稍熱，主勝為冷門但未見明確低估。",
-  "risk": "缺少最近14日具體傷停或正選資料，任何主力缺陣都可能顯著改變盤口；目前只按模型與莊家隱含機率評估。",
+  "summary": "Fortuna Sittard 缺停賽的 't Zand 與多名傷兵，且 Dahlhaus 料不冒險正選，但已篤定至少第 7 名入冬歇、戰意壓力較輕；Sparta Rotterdam 近 4 場不勝且 15 場失 39 球，防守漏洞明顯。模型預期入球主 1.98、客 1.14，推高大 2.5 至 59.8%，但 DraftKings 僅開 1.769（53.1%），而 Bet365（1.60）與 Betfair（1.69）則更偏向大球，盤口分歧顯著。",
+  "risk": "主隊缺陣影響前場與中場串聯，若 Sparta 採取保守低位守勢，可能拉低實際入球轉化率。",
   "src": [
    {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
+    "t": "theyscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1Ih_JF_z0pQYg94MJOK_S5WARHJH1haer80zFf53x2TcvkzEOKc_o5Z7vixot8Bo9kakKyudxCET8yYRMOJo5ECXu-flctx-U3MDh7N6-JU7Hoo4xGhNxSLorCdcpMUcBSMuR_aAWYTVuPcoOrVXq_rjdbA8V73_bfQvrp0bsKdmMTtw4z4dpPAYnHC9YuPmxDCVYsLnZf3Iwi9eTVWmF0OT6t15_Tjyssp5o9m3igGh0_K3LHH-FOmR2YNWnoF7Usw=="
    },
    {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdm7jcQtf-6C0r7ZKJMWbswi1jWfpWbe-3yGAgjeFZ24ahjEoVPMSpDX0SBpfmzGV0WDme4z7JlBdjeKB94zFau7rqd3oYWcHeXzPly5ERngsGt0K5TWoXzFTQbOU_MjxNvnIG0IwV-BRo5FTWsXfmvNZFNI05JPvu0In1UEWn_bL4GesWw0d5UsgGu8yaPh4a70xdokIg6a3C3eDUrONRIalE7Fg9ifeVfYNgaNg="
+   },
+   {
+    "t": "vi.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIGXsm_w6eptuZxwJY-fkKIis7-W_W67m5HALFowCFAPXhAnZS0qGfOTDBOUD6T2WQCbE9-Ic1EpSrMk9HgMK9Su3QoRNCBOBUdXyTXS2B2-167aohcMY8rUe5tQE0lYoCNATQJ8tYvWrv0ShYMb6waf62ZvG8_Aw="
+   },
+   {
+    "t": "fortuna-online.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpJ4kWGhgud_cgiFiI5c1Q2GvZILqH7RCJ0Fs3TCaLW2VhYlUHKFxG2TeacmUVDX7PF-eU6d6sQ22BYRVBgXJNKPgVazvB8MekcMxOji_IlfVQ0EQ_0a5DkKWjM8BXmyZlBuOhAV8OZqysoK08tE0="
    }
   ],
-  "p3": null,
+  "p3": [
+   0.34,
+   0.265,
+   0.395
+  ],
   "ml": null,
-  "lean": [],
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低至中",
+    "o": 1.769
+   }
+  ],
   "auto": true,
-  "asof": "2026-12-19 17:43 HKT",
+  "asof": "2026-12-19 22:40 HKT",
   "lu": false,
   "pv": "dcf33c",
-  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "主勝",
    "view": "不確定",
-   "why": "主勝賠率屬冷門，但模型與莊家隱含機率一致，未見明顯被低估；客勝亦僅略熱，缺少具體傷停事實下不作傾斜。",
+   "why": "主隊有多名缺陣且已鎖定前 7 入冬歇，但客隊防線失球極多，冷門值博度未算突出。",
    "m": "勝負",
-   "o": 2.7,
-   "ev": -0.0652,
-   "ps": 0.3462
+   "o": 2.65,
+   "ev": -0.084,
+   "ps": 0.3457
   },
   "ou": {
    "line": 2.5,
-   "over": 0.598
+   "over": 0.585
   },
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": null
- },
- "football|2026-12-19T18:00:00Z|Kifisia|Atromitos": {
-  "summary": "近期無有日期嘅傷患或輪換資料，無法確認臨場陣容變化；融合模型與莊家隱含勝率差距細，主勝略被市場睇高，客勝及和局模型稍高但未算明顯值博。",
-  "risk": "臨場傷停或輪換資料不足，模型可能未反映陣容變動，任何方向都不宜重注。",
-  "src": [
+  "flags": [
    {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
+    "fact": "Fortuna Sittard 缺 't Zand（停賽）、Romeny（腳踝）、Brittijn（腳）、Hubner（肌肉）及 Bayram（膝）",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.35 球",
+    "src": "TheyScored",
+    "date": "2026-12-18",
+    "ok": true
    },
    {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
+    "fact": "Fortuna Sittard 帶傷的 Dahlhaus 料不冒險正選",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "Fortuna Online",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "Sparta Rotterdam 缺 Brouwer（腳踝）及 Quintero（大腿）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "TheyScored",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "Sparta Rotterdam 15 場失 39 球且近 4 場不勝，冬窗擬補強門將及中場",
+    "side": "客",
+    "impact": "大",
+    "rng": "主 +0.10 至 +0.30 球",
+    "src": "Voetbal International",
+    "date": "2026-12-17",
+    "ok": true
    }
   ],
-  "p3": null,
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-19 22:40 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.769
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "Fortuna 缺 't Zand（停賽）、Romeny（腳踝）、Brittijn（腳）、Hubner（肌肉）及 Bayram（膝）",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "src": "TheyScored",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "Sparta 缺 Brouwer（腳踝）及 Quintero（大腿）",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "TheyScored",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "帶傷的 Dahlhaus 料不冒險正選",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "Fortuna Online",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "Fortuna 篤定至少第 7 名入冬歇（重返荷甲後最佳）",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "Fortunasittard.nl",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "Sparta 遭球迷抗議後，冬窗擬補強門將及中場",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Voetbal International",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.346,
+     0.263,
+     0.391
+    ]
+   }
+  },
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-19 17:43 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.598
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 17:43 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.598
+   }
+  },
+  "stage": "bed",
+  "bed": 1
+ },
+ "football|2026-12-19T18:00:00Z|Kifisia|Atromitos": {
+  "summary": "希超主隊基菲西亞排第 7 且近 4 場不敗，僅安東尼塞傷缺；客隊艾杜美圖斯排第 13、聯賽 4 連敗且週三刚踢補賽體能受壓，但中堅史達夫羅普洛斯復出及對賽往績佔優。融合模型主勝 41.0% 低於莊家隱含 45.3%，客勝 30.0% 高於市場 26.8%，大小盤口則偏向 2.5 球以下。綜合體能與對賽分歧，整體偏向小 2.5 與審慎看待客隊冷門。",
+  "risk": "客隊對賽往績極佳且中堅復出，若主隊未能把握體能優勢可能陷入膠著甚至失分。",
+  "src": [
+   {
+    "t": "sport24.gr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPvpjgXO8NkFsj4w55HD0D4f7JcTZ3z5QHr2QZruoV2_GmvsjZiEME_43zVgOoGZMMijjNcbpCNhF3qNbvsvs_AbNJEYcrWdksIk3lLolgWtdxyTr_OI5RSSNu9qSg0sUqVHFCz2HR8XqvFY2bxDyZrcUiCu62VBfD-hfdX0EMYbg_G9aT76eMr6I_gYDU6T683ezKHZ30Mc_i2nl4pqBH-0-_zE38gJPEs56NTBT3Wc16AvHWIr0dah3ksA0Fnv6d4w=="
+   },
+   {
+    "t": "novibet.gr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_dcSK1T_jLhd-waiNuJUG5A9D7ChjIl0sZulj3-cICtUf2xxP4U1HQQrqEb3VgAbqGFLwPStzU-o82QyrraEHor1WmQ_Zj1uvzBcK6XcCHNUFldiuPBqjXcv4Q_9NVWCoKGkjKgffdAKnBsHpQ35TnfYAV8rBndADBTEzYmm7ImFpV8Z2CeJiq7n6sjECPFxoLFpXzDLxwDT8pc1Gmvj7vX3qQpl81Wq1ZA=="
+   },
+   {
+    "t": "sport-fm.gr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI0eY9z6Gn6Jk0XidvLnLMN5YwpRCA3CFOysWMBPGtkzYCnkesmPQY6vK8s4ukiQGqUIHGlxLtXLCCFT8DhjBrXwKBksg_KniZQr4LxTB8PppYAhczU-nVS9xZkFdLNmXE5pEXyYz1pXhOh_rSNauTEIV8ZJTbz_L9H5fAyJexu4FG38CgR1vKnlAxrRuno3YANYd_wb_sLdy20hzFgbWnw05Ok3P2KF2le7c="
+   },
+   {
+    "t": "sport-fm.gr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMiPJHuKA9Y9zzddLoX5cr_-XnUIMKoi1DbNsGIb7XHkl7Kzsk8zaJeGVEDRGyJtbW4utwcCzo3e5z5ei1k_9dO5giyDewp9JApOUP0TKzYDodSmmIMVDwee_M8kq5QzwYaaTJ9OTXfZXpuqApuL3WQnp3Zjaju9aeFKaBykeRxOuHEY4oleq3jhJmm-F3rhiLGCbunETYWQV8785geX35XKpWqBWZ7nVTkw=="
+   }
+  ],
+  "p3": [
+   0.42,
+   0.29,
+   0.29
+  ],
   "ml": null,
-  "lean": [],
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低至中",
+    "o": 1.769
+   }
+  ],
   "auto": true,
-  "asof": "2026-12-19 12:09 HKT",
+  "asof": "2026-12-19 22:42 HKT",
   "lu": false,
   "pv": "dcf33c",
-  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不確定",
-   "why": "客勝賠率屬冷門，融合模型概率29.9%略高於莊家隱含28.1%，但差距細，且無具體事實支持下唔算值博。",
+   "why": "客隊近 6 次交手 5 勝 1 和且賠率達 3.55，但聯賽 4 連敗、作客未開齋兼週三剛踢補賽，上下限極端。",
    "m": "勝負",
-   "o": 3.35,
-   "ev": 0.0027,
-   "ps": 0.2993
+   "o": 3.55,
+   "ev": 0.064,
+   "ps": 0.2997
   },
   "ou": {
    "line": 2.5,
-   "over": 0.449
+   "over": 0.44
   },
-  "flags": [],
+  "flags": [
+   {
+    "fact": "客軍艾杜美圖斯中堅史達夫羅普洛斯停賽期滿復出，防線人員回升",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "Novibet",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "客軍週三剛踢完補賽，體能消耗較大，且未公佈大軍名單",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.10 至 -0.25 球",
+    "src": "Sport FM",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "主軍基菲西亞僅安東尼塞傷缺，主力陣容完整度較高",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 0.00 至 +0.10 球",
+    "src": "SPORT24",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
   "conflict": "",
-  "nd": true,
   "veto": [],
-  "xp": null
+  "xp": {
+   "asof": "2026-12-19 22:42 HKT",
+   "odds": []
+  },
+  "lp": 0,
+  "prev": {
+   "asof": "2026-12-19 12:09 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.449
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 12:09 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.449
+   }
+  },
+  "stage": "bed",
+  "bed": 1
  },
  "football|2026-12-19T18:30:00Z|Ascoli|Modena": {
   "summary": "阿斯科利近期錄得三連和，主場維持穩定戰力且預計有逾萬三球迷助威；客隊摩德納雖列聯賽次席，但主力中場布魯格曼（Brugman）停賽兼卡索（Caso）等多名球員傷缺。盤口摩德納作客讓平半至半球，但客勝隱含機率偏高，需提防主隊主場搶分。",
@@ -46610,46 +46995,6 @@
   },
   "flags": [],
   "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": null
- },
- "football|2026-12-19T19:45:00Z|Lommel SK|RAAL La Louviere": {
-  "summary": "今場未有最近兩星期內、有日期嘅傷兵或輪換資料，未能核實任何模型漏咗嘅具體事實。模型預期總入球 2.65，稍高於 2.5 大細線；1X2 上莊家與融合模型接近，主勝模型略高於市場但差距細。讓球客 -0.5 融合模型與勝負客勝模型不一致，宜審慎。",
-  "risk": "缺乏近期傷停或輪換資訊，模型與莊家差距小，未達明確值博優勢。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-19 15:59 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
-  "dog": {
-   "s": "主勝",
-   "view": "不確定",
-   "why": "主勝賠率 2.65 屬冷門區間；模型僅比市場高約 2 個百分點，且無近期事實支持被低估。",
-   "m": "勝負",
-   "o": 2.65,
-   "ev": 0.0027,
-   "ps": 0.3784
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.53
-  },
-  "flags": [],
-  "conflict": "['讓球客 -0.5 融合模型 39.3% 與勝負客勝融合模型 33.8% 不一致']",
   "nd": true,
   "veto": [],
   "xp": null
