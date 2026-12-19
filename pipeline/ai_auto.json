@@ -46730,118 +46730,6 @@
   "stage": "bed",
   "bed": 1
  },
- "football|2026-12-19T18:00:00Z|Kifisia|Atromitos": {
-  "summary": "希超主隊基菲西亞排第 7 且近 4 場不敗，僅安東尼塞傷缺；客隊艾杜美圖斯排第 13、聯賽 4 連敗且週三刚踢補賽體能受壓，但中堅史達夫羅普洛斯復出及對賽往績佔優。融合模型主勝 41.0% 低於莊家隱含 45.3%，客勝 30.0% 高於市場 26.8%，大小盤口則偏向 2.5 球以下。綜合體能與對賽分歧，整體偏向小 2.5 與審慎看待客隊冷門。",
-  "risk": "客隊對賽往績極佳且中堅復出，若主隊未能把握體能優勢可能陷入膠著甚至失分。",
-  "src": [
-   {
-    "t": "sport24.gr",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPvpjgXO8NkFsj4w55HD0D4f7JcTZ3z5QHr2QZruoV2_GmvsjZiEME_43zVgOoGZMMijjNcbpCNhF3qNbvsvs_AbNJEYcrWdksIk3lLolgWtdxyTr_OI5RSSNu9qSg0sUqVHFCz2HR8XqvFY2bxDyZrcUiCu62VBfD-hfdX0EMYbg_G9aT76eMr6I_gYDU6T683ezKHZ30Mc_i2nl4pqBH-0-_zE38gJPEs56NTBT3Wc16AvHWIr0dah3ksA0Fnv6d4w=="
-   },
-   {
-    "t": "novibet.gr",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_dcSK1T_jLhd-waiNuJUG5A9D7ChjIl0sZulj3-cICtUf2xxP4U1HQQrqEb3VgAbqGFLwPStzU-o82QyrraEHor1WmQ_Zj1uvzBcK6XcCHNUFldiuPBqjXcv4Q_9NVWCoKGkjKgffdAKnBsHpQ35TnfYAV8rBndADBTEzYmm7ImFpV8Z2CeJiq7n6sjECPFxoLFpXzDLxwDT8pc1Gmvj7vX3qQpl81Wq1ZA=="
-   },
-   {
-    "t": "sport-fm.gr",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI0eY9z6Gn6Jk0XidvLnLMN5YwpRCA3CFOysWMBPGtkzYCnkesmPQY6vK8s4ukiQGqUIHGlxLtXLCCFT8DhjBrXwKBksg_KniZQr4LxTB8PppYAhczU-nVS9xZkFdLNmXE5pEXyYz1pXhOh_rSNauTEIV8ZJTbz_L9H5fAyJexu4FG38CgR1vKnlAxrRuno3YANYd_wb_sLdy20hzFgbWnw05Ok3P2KF2le7c="
-   },
-   {
-    "t": "sport-fm.gr",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMiPJHuKA9Y9zzddLoX5cr_-XnUIMKoi1DbNsGIb7XHkl7Kzsk8zaJeGVEDRGyJtbW4utwcCzo3e5z5ei1k_9dO5giyDewp9JApOUP0TKzYDodSmmIMVDwee_M8kq5QzwYaaTJ9OTXfZXpuqApuL3WQnp3Zjaju9aeFKaBykeRxOuHEY4oleq3jhJmm-F3rhiLGCbunETYWQV8785geX35XKpWqBWZ7nVTkw=="
-   }
-  ],
-  "p3": [
-   0.42,
-   0.29,
-   0.29
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "小",
-    "conf": "低至中",
-    "o": 1.769
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-19 22:42 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "客隊近 6 次交手 5 勝 1 和且賠率達 3.55，但聯賽 4 連敗、作客未開齋兼週三剛踢補賽，上下限極端。",
-   "m": "勝負",
-   "o": 3.55,
-   "ev": 0.064,
-   "ps": 0.2997
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.44
-  },
-  "flags": [
-   {
-    "fact": "客軍艾杜美圖斯中堅史達夫羅普洛斯停賽期滿復出，防線人員回升",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "src": "Novibet",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "客軍週三剛踢完補賽，體能消耗較大，且未公佈大軍名單",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.10 至 -0.25 球",
-    "src": "Sport FM",
-    "date": "2026-12-19",
-    "ok": true
-   },
-   {
-    "fact": "主軍基菲西亞僅安東尼塞傷缺，主力陣容完整度較高",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 0.00 至 +0.10 球",
-    "src": "SPORT24",
-    "date": "2026-12-18",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-19 22:42 HKT",
-   "odds": []
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-19 12:09 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.449
-   }
-  },
-  "first": {
-   "asof": "2026-12-19 12:09 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.449
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
  "football|2026-12-19T15:00:00Z|Wycombe|Doncaster": {
   "summary": "系統未有提供最近兩星期內具日期嘅傷病、停賽或輪換資料，因此未能以具體事實調整。融合模型對主勝（51.5%）同大 2.5（60.0%）稍為高於部分莊家隱含，但大 2.5 喺 Bet365 同 Betfair 隱含已接近 60%，分歧唔算大。客勝賠率雖然偏冷，但模型並未睇好客隊被低估。",
   "risk": "缺乏近期陣容與傷病資訊，若臨場有主力缺陣或輪換，主勝/大分機會可能被高估。",
@@ -48161,5 +48049,99 @@
    "asof": "2026-12-19 23:38 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-19T18:00:00Z|Kifisia|Atromitos": {
+  "summary": "基菲薩近5場取得2勝2和1負走勢平穩，但陣中有安東尼斯等3名傷兵缺陣；阿特羅米托斯雖無傷兵但聯賽慘遭4連敗，狀態極為低迷。盤口開出主讓半球高水或平半低水，市場對主勝信心一般，但客隊近況差難以給予完全信任。",
+  "risk": "阿特羅米托斯若在連敗後變陣採取極端守勢，容易誘發悶局和波。",
+  "src": [
+   {
+    "t": "kickoffscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSLX65_OB45s634O3VwrDUy57DahVQTbGT2Fz2vwVMtoi8tAIyYfHIfjFva3XsbQZGC_5T2F56cAZlck1pJbwvxanIcvDiP5BUO4_xcYsKFG_1jUa3azCS2YXzrEfnDPd-brGVAloddjk_mP_T1iEEEw=="
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEowOGjbm1Ub0tpex9Hl9m3CzKDyxoYL5MhsSCmYlpdHMX0miZ2NMsfnxkRGcVEIzmPwlVa-wX5dMMCVg9ToRj-PkndDCNDVv53Z67q5RHAjGMaTc-oFBUGEfSiPyat_du4nO2sjhB6MgzfrjkZd2ZyLvw9ctE="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxDeeqzfb_TEPqbIQmdXXTwp73RWxXg6IW808L2NPcSinCF8t7WdQaGQGMoJeCkRWMdw6Hbpy5Z3vGJr5O4usv0L5pI3jcc-YNcLxGF3r9nZEjzAlFQ_u4kETi0n3M_08p1R-P-UjJj9gavhFvRHeSPPzUrqTqcUAHfvVLvs03cXZ864x6I-NlAVNCT1TQYSNkNKlKXdm5ipkuHxVNyNLstw=="
+   }
+  ],
+  "p3": [
+   0.415,
+   0.295,
+   0.29
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 00:55 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "阿特羅米托斯聯賽4連敗且攻力疲弱，即使陣容整齊亦缺乏足夠反彈數據支持作客全取3分。",
+   "m": "勝負",
+   "o": 3.35,
+   "ev": 0.0041,
+   "ps": 0.2997
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.44
+  },
+  "flags": [
+   {
+    "fact": "基菲薩球員 Jeremy Antonisse、I. Kousoulos 及 Jon De Luis 因傷缺陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "KickoffScore",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 00:55 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 22:42 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低至中",
+     "o": 1.769
+    }
+   ],
+   "p3": [
+    0.42,
+    0.29,
+    0.29
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.44
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 12:09 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.449
+   }
+  },
+  "stage": "late",
+  "bed": 1
  }
 }
