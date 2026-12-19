@@ -37461,7 +37461,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-19T17:15:00Z|Cercle Brugge|Waregem": {
   "sp": "football",
@@ -37600,6 +37600,816 @@
     "90'+3'",
     "Goal",
     "Emmanuel Kakou (Cercle Brugge KSV) Goal at 90'+3'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-19T17:30:00Z|Liverpool|Tottenham": {
+  "sp": "football",
+  "utc": "2026-12-19T17:30:00Z",
+  "lg": "英超",
+  "home": "Liverpool",
+  "away": "Tottenham",
+  "res": [
+   2,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.833,
+    "ps": 0.5118,
+    "pnl": 0.833,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 7，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.95,
+    "ps": 0.2602,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 7。打和本身就難估。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 4.1,
+    "ps": 0.228,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 7，雙方表現接近，細節決定勝負。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.62,
+    "ps": 0.6213,
+    "pnl": 0.62,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 14 次，入咗 3 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.3,
+    "ps": 0.3787,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 14 次，比賽好開放，模型低估咗入球。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.741,
+    "ps": 0.5234,
+    "pnl": 0.741,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 7，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.952,
+    "ps": 0.4766,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 7，雙方表現接近，細節決定勝負。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "21",
+    "shotsOnTarget": "7",
+    "wonCorners": "7",
+    "possessionPct": "47",
+    "saves": "6",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "18",
+    "shotsOnTarget": "7",
+    "wonCorners": "5",
+    "possessionPct": "53",
+    "saves": "5",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "37'",
+    "Goal",
+    "Goal! Liverpool 1, Tottenham Hotspur 0. Cody Gakpo (Liverpool) right footed shot from the centre of the box to"
+   ],
+   [
+    "55'",
+    "Goal",
+    "Goal! Liverpool 1, Tottenham Hotspur 1. James Maddison (Tottenham Hotspur) right footed shot from the right si"
+   ],
+   [
+    "83'",
+    "Goal - Header",
+    "Goal! Liverpool 2, Tottenham Hotspur 1. Cody Gakpo (Liverpool) header from the centre of the box to the top le"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
+ },
+ "football|2026-12-19T17:30:00Z|Osasuna|Villarreal": {
+  "sp": "football",
+  "utc": "2026-12-19T17:30:00Z",
+  "lg": "西甲",
+  "home": "Osasuna",
+  "away": "Villarreal",
+  "res": [
+   1,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.3,
+    "ps": 0.3005,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 6，雙方表現接近，細節決定勝負。另外有紅牌（45'+5'），打亂咗比賽。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.6,
+    "ps": 0.2718,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 6。打和本身就難估。另外有紅牌（45'+5'），打亂咗比賽。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.15,
+    "ps": 0.4277,
+    "pnl": 1.15,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 6，表現佔優。另外有紅牌（45'+5'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.667,
+    "ps": 0.5541,
+    "pnl": 0.667,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 12 次，入咗 4 球，同模型估計一致。另外有紅牌（45'+5'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.2,
+    "ps": 0.4459,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 12 次，比賽好開放，模型低估咗入球。另外有紅牌（45'+5'），打亂咗比賽。模型估呢注有 45% 會中，即係本身都有 55% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.714,
+    "ps": 0.536,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 6，雙方表現接近，細節決定勝負。另外有紅牌（45'+5'），打亂咗比賽。模型估呢注有 54% 會中，即係本身都有 46% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.0,
+    "ps": 0.464,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 6，表現佔優。另外有紅牌（45'+5'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "15",
+    "shotsOnTarget": "6",
+    "wonCorners": "3",
+    "possessionPct": "35.3",
+    "saves": "3",
+    "redCards": "1"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "6",
+    "wonCorners": "5",
+    "possessionPct": "64.7",
+    "saves": "5",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "5'",
+    "Goal",
+    "Goal! Osasuna 1, Villarreal 0. Aimar Oroz (Osasuna) right footed shot from very close range to the bottom left"
+   ],
+   [
+    "8'",
+    "Goal",
+    "Goal! Osasuna 1, Villarreal 1. Carlos Romero (Villarreal) left footed shot from outside the box to the bottom "
+   ],
+   [
+    "31'",
+    "Goal",
+    "Goal! Osasuna 1, Villarreal 2. Georges Mikautadze (Villarreal) left footed shot from the centre of the box to "
+   ],
+   [
+    "35'",
+    "Goal",
+    "Goal! Osasuna 1, Villarreal 3. Georges Mikautadze (Villarreal) right footed shot from the centre of the box to"
+   ],
+   [
+    "45'+5'",
+    "Red Card",
+    "Enzo Boyomo (Osasuna) is shown the red card."
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
+ },
+ "football|2026-12-19T17:30:00Z|RB Leipzig|Dortmund": {
+  "sp": "football",
+  "utc": "2026-12-19T17:30:00Z",
+  "lg": "德甲",
+  "home": "RB Leipzig",
+  "away": "Dortmund",
+  "res": [
+   2,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.8,
+    "ps": 0.4918,
+    "pnl": 0.8,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 0，表現佔優。另外有紅牌（36'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.2,
+    "ps": 0.2316,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 8 比 0。打和本身就難估。另外有紅牌（36'），打亂咗比賽。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.45,
+    "ps": 0.2766,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 0 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。另外有紅牌（36'），打亂咗比賽。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.33,
+    "ps": 0.7538,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "運氣",
+    "why": "兩隊合共射門 32 次、射正 8 次，兩個門將救咗 6 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。另外有紅牌（36'），打亂咗比賽。模型估呢注有 75% 會中，即係本身都有 25% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 3.4,
+    "ps": 0.2462,
+    "pnl": 2.4,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 8 次，入咗 2 球，同模型估計一致。另外有紅牌（36'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.769,
+    "ps": 0.5309,
+    "pnl": 0.769,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 0，表現佔優。另外有紅牌（36'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.952,
+    "ps": 0.4691,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 0 比 8，對手表現好啲，模型高估咗呢邊。另外有紅牌（36'），打亂咗比賽。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "25",
+    "shotsOnTarget": "8",
+    "wonCorners": "7",
+    "possessionPct": "65",
+    "saves": "0",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "7",
+    "shotsOnTarget": "0",
+    "wonCorners": "3",
+    "possessionPct": "35",
+    "saves": "6",
+    "redCards": "2"
+   }
+  },
+  "ev": [
+   [
+    "10'",
+    "Goal",
+    "Goal! RB Leipzig 1, Borussia Dortmund 0. Christopher Nkunku (RB Leipzig) left footed shot from the centre of t"
+   ],
+   [
+    "36'",
+    "Red Card",
+    "Waldemar Anton (Borussia Dortmund) is shown the red card for violent conduct."
+   ],
+   [
+    "79'",
+    "Red Card",
+    "Second yellow card to Julian Ryerson (Borussia Dortmund) for handball."
+   ],
+   [
+    "81'",
+    "Goal",
+    "Goal! RB Leipzig 2, Borussia Dortmund 0. Christopher Nkunku (RB Leipzig) right footed shot from the left side "
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
+ },
+ "football|2026-12-19T17:30:00Z|Burgos|Girona": {
+  "sp": "football",
+  "utc": "2026-12-19T17:30:00Z",
+  "lg": "西乙",
+  "home": "Burgos",
+  "away": "Girona",
+  "res": [
+   3,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.95,
+    "ps": 0.3292,
+    "pnl": 1.9500000000000002,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。另外有紅牌（40'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.1,
+    "ps": 0.3015,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3。打和本身就難估。另外有紅牌（40'），打亂咗比賽。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.55,
+    "ps": 0.3693,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。另外有紅牌（40'），打亂咗比賽。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.2,
+    "ps": 0.4701,
+    "pnl": 1.2,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 4 球。另外有紅牌（40'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.625,
+    "ps": 0.5299,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 4 球，入波效率異常地高。另外有紅牌（40'），打亂咗比賽。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.5,
+    "ps": 0.6225,
+    "pnl": 0.5,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。另外有紅牌（40'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.45,
+    "ps": 0.3775,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。另外有紅牌（40'），打亂咗比賽。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "14",
+    "shotsOnTarget": "4",
+    "wonCorners": "1",
+    "possessionPct": "53.1",
+    "saves": "2",
+    "redCards": "1"
+   },
+   "a": {
+    "totalShots": "8",
+    "shotsOnTarget": "3",
+    "wonCorners": "3",
+    "possessionPct": "46.9",
+    "saves": "1",
+    "redCards": "2"
+   }
+  },
+  "ev": [
+   [
+    "35'",
+    "Goal",
+    "Yáser Asprilla (Girona) Goal at 35'"
+   ],
+   [
+    "40'",
+    "Red Card",
+    "Álex Lizancos (Burgos) Red Card at 40'"
+   ],
+   [
+    "44'",
+    "Red Card",
+    "Fran Beltrán (Girona) Red Card at 44'"
+   ],
+   [
+    "61'",
+    "Goal",
+    "Javi Llabrés (Burgos) Goal at 61'"
+   ],
+   [
+    "61'",
+    "Red Card",
+    "Paulo Gazzaniga (Girona) Red Card at 61'"
+   ],
+   [
+    "66'",
+    "Goal",
+    "Curro (Burgos) Goal at 66'"
+   ],
+   [
+    "83'",
+    "Goal",
+    "Santiago Lencina (Burgos) Goal at 83'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-19T17:30:00Z|Sociedad B|Cordoba": {
+  "sp": "football",
+  "utc": "2026-12-19T17:30:00Z",
+  "lg": "西乙",
+  "home": "Sociedad B",
+  "away": "Cordoba",
+  "res": [
+   2,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.7,
+    "ps": 0.3257,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 6，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。另外有紅牌（60'），打亂咗比賽。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.8,
+    "ps": 0.2581,
+    "pnl": 2.8,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 3，表現佔優。另外有紅牌（60'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.35,
+    "ps": 0.4162,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 6 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。另外有紅牌（60'），打亂咗比賽。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.5,
+    "ps": 0.6349,
+    "pnl": 0.5,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 9 次，入咗 4 球，同模型估計一致。另外有紅牌（60'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.5,
+    "ps": 0.3651,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 9 次，入咗 4 球，屬於正常波動。另外有紅牌（60'），打亂咗比賽。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.571,
+    "ps": 0.5972,
+    "pnl": 0.571,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 6，對手其實唔差。另外有紅牌（60'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.25,
+    "ps": 0.4028,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 6 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。另外有紅牌（60'），打亂咗比賽。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "6",
+    "shotsOnTarget": "3",
+    "wonCorners": "1",
+    "possessionPct": "36.1",
+    "saves": "4",
+    "redCards": "1"
+   },
+   "a": {
+    "totalShots": "13",
+    "shotsOnTarget": "6",
+    "wonCorners": "7",
+    "possessionPct": "63.9",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "7'",
+    "Goal",
+    "Alex Marchal (Real Sociedad II) Goal at 7'"
+   ],
+   [
+    "22'",
+    "Goal",
+    "Eder García (Córdoba) Goal at 22'"
+   ],
+   [
+    "39'",
+    "Goal",
+    "Percan (Córdoba) Goal at 39'"
+   ],
+   [
+    "60'",
+    "Red Card",
+    "Aitor Fraga (Real Sociedad II) Red Card at 60'"
+   ],
+   [
+    "82'",
+    "Goal",
+    "Arkaitz Mariezkurrena (Real Sociedad II) Goal at 82'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-19T17:30:00Z|Asteras Tripolis|PAOK": {
+  "sp": "football",
+  "utc": "2026-12-19T17:30:00Z",
+  "lg": "希超",
+  "home": "Asteras Tripolis",
+  "away": "PAOK",
+  "res": [
+   1,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 5.25,
+    "ps": 0.1598,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 16% 會中，即係本身都有 84% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.0,
+    "ps": 0.2262,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 5。打和本身就難估。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.606,
+    "ps": 0.614,
+    "pnl": 0.6060000000000001,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 3，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.741,
+    "ps": 0.5043,
+    "pnl": 0.741,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 8 次，但入咗 3 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.05,
+    "ps": 0.4957,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 8 次，入咗 3 球，屬於正常波動。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 2.25,
+    "ps": 0.401,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.571,
+    "ps": 0.599,
+    "pnl": 0.571,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 3，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "11",
+    "shotsOnTarget": "3",
+    "wonCorners": "7",
+    "possessionPct": "46.2",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "14",
+    "shotsOnTarget": "5",
+    "wonCorners": "4",
+    "possessionPct": "53.8",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "43'",
+    "Goal",
+    "Baptiste Santamaria (PAOK) Goal at 43'"
+   ],
+   [
+    "79'",
+    "Goal",
+    "Andrija Zivkovic (PAOK) Goal at 79'"
+   ],
+   [
+    "89'",
+    "Goal",
+    "Benjamin Mgunga-Kimpioka (Asteras Tripoli) Goal at 89'"
    ]
   ],
   "v": 2,
