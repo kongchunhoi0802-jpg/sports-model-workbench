@@ -40483,79 +40483,6 @@
    "odds": []
   }
  },
- "football|2026-12-19T14:00:00Z|Sassuolo|Parma": {
-  "summary": "薩斯索羅剛作客小勝萊切止跌，前鋒波維停賽期滿復出，貝拉迪與羅連安特領銜鋒線，但中場有波洛卡及高尼等傷缺。帕爾馬剛爆冷擊敗費倫天拿終止四連敗，兩隊位列降班邊緣僅差1分。市場與模型對主讓半球共識極高，賠率合理反映形勢。",
-  "risk": "兩隊身處護級泥沼且均剛以 1:0 小勝止跌，踢法可能轉向極端保守，和局風險較高。",
-  "src": [
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8JDK9N8ZmjNEP0LmcsgvYWs7Tsg-x_Mp8B0Dhug-4_GMbUfvf25ZvxBvcZbz9zcYJ_jSepz--BZv9IRUysKW1mO2MZVk-QQSDtwJQEGm2KK39qxSbB74USFytF95CtOSG5IhCW3UqGIrHC_slIrlZFFegYms7BW7tw_IpuEssfVklcX4igHbh6NB3ynOGxY9Mvfn5qIQQQm1LAEQGq4y0nEeW05GW"
-   },
-   {
-    "t": "365scores.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP9I0CMQxe4XR9y6d6zN7jkcE3zMbUf3GQW6tsZSzTfQgL4wYQY5EjFtfZk9lTySP4CowScPmF7J_2fRLh1ITD1VtkqzltCDhpgZ2OFUPeYyqUrd1JIcDWJR2Jp9oZ4FuUsEesbB07ekZ4eY2YWRLwDDvrMEUYJvFn1z9gHRZIcoQP"
-   },
-   {
-    "t": "mylineups.app",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH13EypLEhoeQUiw1YWhHVDvTOTAq9yGwBhB9Ku-QmYzIky2U-7M2KcZCQKbYnYIjYlEFm4AXFVCoa5PpdjSA3rQMJLFp94GOfqr_bb1AFXT5NsB769NS29BdpGXSUlzUHmGCR_ToDWK6o6kxzeLA3HHuAQH3yHbu8="
-   },
-   {
-    "t": "sportytrader.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3SKSVG1v7AbCdNbQ0BV8-BnrLPSFPN2om6xd2v7gHNC3ltZDrwKYqrSuEXh6DiPZbWc0LOtcWrzaYSrMG2141j5U5vkXdjAPdwjZmPj6E15rTNNGwb1Fcq9dZGKT3ruWii7SzAP-cxRhN_gMegf5nnAlf"
-   }
-  ],
-  "p3": [
-   0.495,
-   0.265,
-   0.24
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-18 22:08 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "帕爾馬作客進攻把握力較弱，且具體傷停資訊不足，上仗贏波受惠於對手輪換，面對主場進攻主力齊整的薩斯索羅難以全取三分。",
-   "m": "勝負",
-   "o": 3.8,
-   "ev": -0.1538,
-   "ps": 0.2227
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.515
-  },
-  "flags": [
-   {
-    "fact": "薩斯索羅中場波洛卡（Boloca）及高尼（Ismael Kone）因傷缺陣，中場攔截力受損",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "Sports Mole",
-    "date": "2026-12-17",
-    "ok": true
-   },
-   {
-    "fact": "薩斯索羅前鋒波維（Kieron Bowie）停賽期滿復出，增強鋒線替補深度",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 +0.05 至 +0.1 球",
-    "src": "Sports Mole",
-    "date": "2026-12-17",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-18 22:08 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-19T15:00:00Z|Southampton|Blackburn": {
   "summary": "修咸頓本季主場表現十分強勢（聯賽主場10戰8勝2和未逢敗績），雖然近期各項賽事防線失球偏多，但地頭出擊仍具足夠破門能力。客隊布力般流浪目前僅由看守領隊達米安·莊遜帶隊作客，戰術及陣容磨合存在隱憂，盤口深開主隊讓步合理反映雙方主客戰力差距。",
   "risk": "修咸頓近期防守不穩，近5場比賽中有2場失掉4球，若防線持續犯錯易失分。",
@@ -46760,6 +46687,76 @@
    "ou": {
     "line": 2.5,
     "over": 0.509
+   }
+  },
+  "stage": "late"
+ },
+ "football|2026-12-19T14:00:00Z|Sassuolo|Parma": {
+  "summary": "今場只有系統提供嘅融合模型及多間莊家盤口，缺乏最近兩星期內、有日期嘅傷兵或陣容消息，因此只以隱含機率同融合模型機率作基礎。主勝市場略為看好，但模型對主勝睇法稍低；客勝模型則略高於市場。大細盤模型過半數睇大，但預期總入球僅2.34，未見具體攻力支持，不宜盲目跟大。",
+  "risk": "缺乏最近兩星期嘅傷兵、停賽或輪換消息，盤口差距細，若臨場陣容有變，賽果容易偏離模型。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-19 21:15 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（無上網，只用系統數據；中轉站暫時唔用得）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝模型機率(22.3%)略高於莊家隱含(20.1%)，但差距僅約2.2個百分點，且無具體缺陣或盤口分歧支持，不宜斷言冷門被低估。",
+   "m": "勝負",
+   "o": 4.6,
+   "ev": 0.0239,
+   "ps": 0.2226
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.518
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-18 22:08 HKT",
+   "lean": [],
+   "p3": [
+    0.495,
+    0.265,
+    0.24
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.515
+   }
+  },
+  "first": {
+   "asof": "2026-12-18 22:08 HKT",
+   "lean": [],
+   "p3": [
+    0.495,
+    0.265,
+    0.24
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.515
    }
   },
   "stage": "late"
