@@ -46542,194 +46542,6 @@
   },
   "arena_asof": "2026-12-19 12:41 HKT"
  },
- "football|2026-12-19T17:45:00Z|For Sittard|Sparta Rotterdam": {
-  "summary": "Fortuna Sittard 缺停賽的 't Zand 與多名傷兵，且 Dahlhaus 料不冒險正選，但已篤定至少第 7 名入冬歇、戰意壓力較輕；Sparta Rotterdam 近 4 場不勝且 15 場失 39 球，防守漏洞明顯。模型預期入球主 1.98、客 1.14，推高大 2.5 至 59.8%，但 DraftKings 僅開 1.769（53.1%），而 Bet365（1.60）與 Betfair（1.69）則更偏向大球，盤口分歧顯著。",
-  "risk": "主隊缺陣影響前場與中場串聯，若 Sparta 採取保守低位守勢，可能拉低實際入球轉化率。",
-  "src": [
-   {
-    "t": "theyscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1Ih_JF_z0pQYg94MJOK_S5WARHJH1haer80zFf53x2TcvkzEOKc_o5Z7vixot8Bo9kakKyudxCET8yYRMOJo5ECXu-flctx-U3MDh7N6-JU7Hoo4xGhNxSLorCdcpMUcBSMuR_aAWYTVuPcoOrVXq_rjdbA8V73_bfQvrp0bsKdmMTtw4z4dpPAYnHC9YuPmxDCVYsLnZf3Iwi9eTVWmF0OT6t15_Tjyssp5o9m3igGh0_K3LHH-FOmR2YNWnoF7Usw=="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdm7jcQtf-6C0r7ZKJMWbswi1jWfpWbe-3yGAgjeFZ24ahjEoVPMSpDX0SBpfmzGV0WDme4z7JlBdjeKB94zFau7rqd3oYWcHeXzPly5ERngsGt0K5TWoXzFTQbOU_MjxNvnIG0IwV-BRo5FTWsXfmvNZFNI05JPvu0In1UEWn_bL4GesWw0d5UsgGu8yaPh4a70xdokIg6a3C3eDUrONRIalE7Fg9ifeVfYNgaNg="
-   },
-   {
-    "t": "vi.nl",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIGXsm_w6eptuZxwJY-fkKIis7-W_W67m5HALFowCFAPXhAnZS0qGfOTDBOUD6T2WQCbE9-Ic1EpSrMk9HgMK9Su3QoRNCBOBUdXyTXS2B2-167aohcMY8rUe5tQE0lYoCNATQJ8tYvWrv0ShYMb6waf62ZvG8_Aw="
-   },
-   {
-    "t": "fortuna-online.nl",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpJ4kWGhgud_cgiFiI5c1Q2GvZILqH7RCJ0Fs3TCaLW2VhYlUHKFxG2TeacmUVDX7PF-eU6d6sQ22BYRVBgXJNKPgVazvB8MekcMxOji_IlfVQ0EQ_0a5DkKWjM8BXmyZlBuOhAV8OZqysoK08tE0="
-   }
-  ],
-  "p3": [
-   0.34,
-   0.265,
-   0.395
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "大",
-    "conf": "低至中",
-    "o": 1.769
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-19 22:40 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不確定",
-   "why": "主隊有多名缺陣且已鎖定前 7 入冬歇，但客隊防線失球極多，冷門值博度未算突出。",
-   "m": "勝負",
-   "o": 2.65,
-   "ev": -0.084,
-   "ps": 0.3457
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.585
-  },
-  "flags": [
-   {
-    "fact": "Fortuna Sittard 缺 't Zand（停賽）、Romeny（腳踝）、Brittijn（腳）、Hubner（肌肉）及 Bayram（膝）",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.15 至 -0.35 球",
-    "src": "TheyScored",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "Fortuna Sittard 帶傷的 Dahlhaus 料不冒險正選",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.15 球",
-    "src": "Fortuna Online",
-    "date": "2026-12-19",
-    "ok": true
-   },
-   {
-    "fact": "Sparta Rotterdam 缺 Brouwer（腳踝）及 Quintero（大腿）",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "src": "TheyScored",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "Sparta Rotterdam 15 場失 39 球且近 4 場不勝，冬窗擬補強門將及中場",
-    "side": "客",
-    "impact": "大",
-    "rng": "主 +0.10 至 +0.30 球",
-    "src": "Voetbal International",
-    "date": "2026-12-17",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-19 22:40 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 1.769
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "Fortuna 缺 't Zand（停賽）、Romeny（腳踝）、Brittijn（腳）、Hubner（肌肉）及 Bayram（膝）",
-      "side": "主",
-      "impact": "大",
-      "rng": "",
-      "src": "TheyScored",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "Sparta 缺 Brouwer（腳踝）及 Quintero（大腿）",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "TheyScored",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "帶傷的 Dahlhaus 料不冒險正選",
-      "side": "主",
-      "impact": "小",
-      "rng": "",
-      "src": "Fortuna Online",
-      "date": "2026-12-19",
-      "ok": true
-     },
-     {
-      "fact": "Fortuna 篤定至少第 7 名入冬歇（重返荷甲後最佳）",
-      "side": "主",
-      "impact": "小",
-      "rng": "",
-      "src": "Fortunasittard.nl",
-      "date": "2026-12-19",
-      "ok": true
-     },
-     {
-      "fact": "Sparta 遭球迷抗議後，冬窗擬補強門將及中場",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "Voetbal International",
-      "date": "2026-12-17",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": [
-     0.346,
-     0.263,
-     0.391
-    ]
-   }
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-19 17:43 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.598
-   }
-  },
-  "first": {
-   "asof": "2026-12-19 17:43 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.598
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
  "football|2026-12-19T15:00:00Z|Wycombe|Doncaster": {
   "summary": "系統未有提供最近兩星期內具日期嘅傷病、停賽或輪換資料，因此未能以具體事實調整。融合模型對主勝（51.5%）同大 2.5（60.0%）稍為高於部分莊家隱含，但大 2.5 喺 Bet365 同 Betfair 隱含已接近 60%，分歧唔算大。客勝賠率雖然偏冷，但模型並未睇好客隊被低估。",
   "risk": "缺乏近期陣容與傷病資訊，若臨場有主力缺陣或輪換，主勝/大分機會可能被高估。",
@@ -46769,185 +46581,6 @@
   "nd": true,
   "veto": [],
   "xp": null
- },
- "football|2026-12-19T18:30:00Z|Ascoli|Modena": {
-  "summary": "意乙第 18 輪前列大戰，主場不敗排第 4 的阿斯科利迎戰第 2 的摩德納。雙方均有缺陣，摩德納中場 Gastón Brugman 停賽且 4 人傷缺，但 Alessandro Bianco 傷癒歸隊；阿斯科利則少 Gabriele Gori 與 Manuel Alagna。融合模型看好大 2.5（57.4%）高於市場隱含（51.0%），但考量前列對碰與雙方近期攻力偏克制，大分邊際優勢有限。",
-  "risk": "摩德納停賽兼多傷可能拖慢節奏，令大 2.5 難以突破；同時 1X2 盤口與模型接近，缺乏明顯期望值。",
-  "src": [
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElBLf-4XYCtc-HGI9c09Eue3veNLhJIYVnU667Vk56zCHkh5HImSY8DYWa93KrjdRGSpOKftmP8Vn7aHP1weUmJZjKhZccOcKsVps8hiHYP7Q6ETN2KMv_DKyAUnRCw84v46wTvARV8Fa51okqswbLAiifNj4buCpfl1sLyqJ72KfM2vyRl2xCPL9ALWxd09rKRbbkMt1Bvrli1Q=="
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZGAmeNTK6pejLlWzn7V5ffk9UYbYrOOL1f2b-SL7RHGvPB1Yc4RlKunhj4_ODILZREQesX6dOmsYbVjZYw02j7LifZ9bzcdiRB9EPycVkjvFX0Xps6OTMAckOd7wwlOuFbOdnUBrHRgZ2yr-456hEonqwSvtBG3-Ig0kpiKN-33SmLCsXpr7OAJ_k1N-vGSZmcqrj4_-SgQHx9U0="
-   },
-   {
-    "t": "scoutingstats.ai",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbL8f9IBsJM3FFwTFW56Z1FYMIW8bijI_CwrT-QPeI2nLW1rBIt9d57FaL_AfiMDRUq6iYqV_H_zRhPILpB7omMlRQXSA6nmrOOTb5aD4TkPFOUqO6SIxOyb1HHbf4l2ANMrAuOu6JM0_wjlmbhBc="
-   },
-   {
-    "t": "tuttomercatoweb.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE40KZRAWVzb9sdwfd80ODOXUs7BEn4ys8L46rffr_ESxzZQhDejn-ytpx4nUK7whl5hpm9FNEfZBiLbUVYWDYk9dBfONfZU0UaAWNNysfDd3QpmRX0-FqVyBmqP-gCSLHFDxxqYeyL4oVJFO77uziEwJ5FXdZGjZl17keTdzJtE4bYPB49js6o4ac4wOYbMFcbGvV8ZI3m28uT9aKHjQ=="
-   }
-  ],
-  "p3": [
-   0.296,
-   0.287,
-   0.417
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "大",
-    "conf": "低",
-    "o": 1.833
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-19 23:09 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不確定",
-   "why": "阿斯科利主場不敗且賠率 3.3 具一定防守支撐，但對上第 2 的摩德納近期 3 連和、取勝能力未見明顯優勢，暫難確認值博。",
-   "m": "勝負",
-   "o": 3.3,
-   "ev": -0.0229,
-   "ps": 0.2961
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.545
-  },
-  "flags": [
-   {
-    "fact": "摩德納中場 Gastón Brugman 停賽，另有 Caso、Sersanti、Manquant 及 Stênio 共 4 人傷缺（2026-12-17 公佈）",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.15 至 -0.35 球",
-    "src": "WhoScored",
-    "date": "2026-12-17",
-    "ok": true
-   },
-   {
-    "fact": "摩德納中場 Alessandro Bianco 傷癒重返大名單並預計首發（2026-12-19 消息）",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 0.0 至 +0.15 球",
-    "src": "Diretta / 體育新聞",
-    "date": "2026-12-19",
-    "ok": true
-   },
-   {
-    "fact": "阿斯科利前鋒 Gabriele Gori（小腿傷）及 Manuel Alagna 傷缺（2026-12-17 公佈）",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 -0.25 球",
-    "src": "WhoScored",
-    "date": "2026-12-17",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-19 23:09 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 1.833
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "阿斯科利前鋒 Gabriele Gori（小腿受傷）及 Manuel Alagna 傷缺",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "src": "WhoScored",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "摩德納中場 Gastón Brugman 停賽，Caso、Sersanti、Manquant 及 Stênio 4 人因傷缺陣",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "WhoScored",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "摩德納中場 Alessandro Bianco 傷癒重新入選大名單",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "src": "Diretta / 體育新聞",
-      "date": "2026-12-19",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [
-     {
-      "fact": "意乙第18輪賽事於 Stadio Cino e Lillo Del Duca 舉行，球證為 Francesco Fourneau、VAR 為 Manuel Volpi，屬前列對決（第4對第2）。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "主 -0.1 至 +0.1 球",
-      "src": "Virgilio Sport",
-      "date": "2026-12-19",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": [
-     0.296,
-     0.287,
-     0.417
-    ]
-   }
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-19 03:41 HKT",
-   "lean": [],
-   "p3": [
-    0.3,
-    0.29,
-    0.41
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "first": {
-   "asof": "2026-12-19 03:41 HKT",
-   "lean": [],
-   "p3": [
-    0.3,
-    0.29,
-    0.41
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "stage": "bed",
-  "bed": 1
  },
  "football|2026-12-19T19:45:00Z|Roma|Juventus": {
   "summary": "羅馬隊長柏歷堅尼及文仙尼缺陣，主帥加斯柏連尼更停賽無法場邊督師，球隊近況吞聯賽兩連敗；祖雲達斯亦受中場主力盧卡迪利及杜林缺陣困擾，耶迪斯染病成疑。雙方均有核心缺陣且近況起伏，羅馬藉主場強大氣勢稍佔優勢，但贏波阻力不小。",
@@ -48183,5 +47816,348 @@
    "asof": "2026-12-20 01:11 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-19T17:45:00Z|For Sittard|Sparta Rotterdam": {
+  "summary": "主隊幸運薛達（Fortuna Sittard）與客隊鹿特丹斯巴達（Sparta Rotterdam）近況同樣低迷，分別近 3 場及 4 場不勝且上輪皆捧蛋。陣容方面，主隊有 Romeny、Bayram 受傷及 Shiloh 't Zand 停賽，但 Ihattaren、Peterson 等攻擊主力悉數首發；客隊則有門將 Brouwer 傷缺及 Quintero 存疑，今場排出 5-4-1（或 3-2-4-1）偏防守陣式。盤口上，融合模型預計主勝（34.6%）及大 2.5 球（59.8%）均高於 DraftKings 莊家隱含機率（主勝 33.0%、大 2.5 球 54.5%），然而結合客隊偏保守排陣及兩隊上輪齊齊食白果，市場對大球有所保留。",
+  "risk": "鹿特丹斯巴達排出 5-4-1 偏防守陣式，加上兩隊近期進攻效率偏低（上輪均未能入球），可能導致入球數不如模型預期多。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=For%20Sittard%20vs%20Sparta%20Rotterdam"
+   }
+  ],
+  "p3": [
+   0.34,
+   0.27,
+   0.39
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 01:25 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "雖然 DraftKings 開出主勝 2.85 高於模型估計，且客隊門將 Brouwer 傷缺兼近 4 場不勝，但主隊本身有 Shiloh 't Zand 停賽等傷停問題，加上對賽往績近 9 次不勝斯巴達，缺乏足夠把握博冷。",
+   "m": "勝負",
+   "o": 2.85,
+   "ev": -0.0149,
+   "ps": 0.3457
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.56
+  },
+  "flags": [
+   {
+    "fact": "幸運薛達有 Romeny、Bayram 受傷，以及 Shiloh 't Zand 停賽，均缺席今場首發（2026-12-18 報道）",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "WhoScored",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "鹿特丹斯巴達對幸運薛達保持近 9 次對賽不敗，且今場排出 5-4-1／五後衛偏防守陣式（2026-12-19 報道）",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Sportsgambler",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "兩隊近期進攻端表現低迷（上輪分別 0-1 及 0-3 落敗且未有入球），加上客隊今場排出 5-4-1 五後衛偏防守陣式，且主隊有 Romeny 等前場球員傷停，模型未有充分反映雙方創造力及防守陣式對入球數的壓制。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-20 01:25 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.714
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "幸運薛達有 Romeny、Bayram 受傷及 Shiloh 't Zand 停賽；鹿特丹斯巴達有 Quintero 上陣成疑",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "WhoScored",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "幸運薛達另報 Brittijn 受傷；斯巴達門將 Brouwer 傷缺",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "斯巴達近 9 次對幸運薛達保持不敗",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "src": "Sportsgambler",
+      "date": "2026-12-19",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.35,
+     0.27,
+     0.38
+    ]
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 22:40 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "低至中",
+     "o": 1.769
+    }
+   ],
+   "p3": [
+    0.34,
+    0.265,
+    0.395
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.585
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 17:43 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.598
+   }
+  },
+  "stage": "late",
+  "bed": 1
+ },
+ "football|2026-12-19T18:30:00Z|Ascoli|Modena": {
+  "summary": "艾斯哥利排意乙第4且主場不敗，但近期陷入聯賽3連和，今仗前鋒 Gori 傷缺；摩德納排第2，上輪小勝卡坦薩羅，雖有多名中前場傷停（Brugman 停賽，Caso、Sersanti 等傷缺），但 Bianco 刑滿復出及預計由 Belotti 擔正。盤口方面，融合模型預期總入球 2.23 球卻給出大 2.5 高達 57.4% 機率，與市場隱含的 50.0% 出現明顯分歧；考慮到雙方多名進攻／中場球員缺陣且摩德納作客實力不俗，市場對大分明顯較保守。",
+  "risk": "摩德納前鋒 Belotti 輪換擔正後若能迅速進入狀態，客隊效率可能高於模型預期，同時雙方中前場缺陣亦增加小分與和局風險。",
+  "src": [
+   {
+    "t": "picenotime.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt1iIq12aUBd8ZIs8AbU_9sX0F2D3-x854LvH312lO1kU3SnZt-h4rovVy38TrrYpduCYC3_AkG1f9GpnSpnL65NcZbw79QU9Mbsp1Lvi9uzMQZthoK4LdNZiCuNK8IbVXnJoOE8Yvnwvkxh-hbSty48IU22l6clZ3eaWVkdym3XEmIleC1EEL2yyLuQV3abXM2_hMPgsEKi6t-Bsfu-XYtj1H1-i1g-dJScQNWTXI8tUFIHDM_HTpcsGVV6OTXSZmix4Dm35WK9A="
+   },
+   {
+    "t": "parlandodisport.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxRpVk0i6NJYLf5swEztGSCvinUbepr2QGh1Pxq4snBd5lfM8HA6cfvwGlTA-S9aQ5ylb5y3nYhwC--V2cztXV84U-1ko_VTA02HFJ58cuTUYU1Hq0gJntNGIpVJPmrVRttQBx-xUo3OE1npGwnbNOeT4bfea5Jy28-yZJJ1OboXcgaPgPf1z-UnGsMwgW4LxSIqYruGe6sb6w0acOBSf7f_zU_2Ktqd5j1Mbj1CWDaelHkWix7UVBWvHsctxf8bELHQmxWsVGImg="
+   },
+   {
+    "t": "cronachepicene.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-whKS5ww29548gr3c5VYB7Xz0Lpc8FTLXRGRI6bGhs7SWUe3aThpQQvGMnufn1VqxjkKnIcdINDXibV_CBkSZq2oZy4QOQ7bkJLBLZDfxZPc5c1sBab_F-5bzju8vFSclLAn3dj3sHew7fo8ya18-6BTN8B_nXhRbE97IOPyVuHyCe8zv0ct6B633OdezCQtyNLM9ZlGRiFtxwURLWKcJ2eEWCEykf1WqWN0DSUkFa_8Pq1dSPg60ywfsY8uUcOr7lif4YQGh"
+   },
+   {
+    "t": "tuttoascolicalcio.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYS5R8f8OjtAoKB8gh_0bLZ54PjzjShkZot5GzngojvYqU84hfTZCg2ZCIJzxCweSiLD0n0ROYSf2d4rYWOXGiTLYyQ4HoPVwR2xU2r2NROEXgtFVmLiO9Y_vI5-Z2T2UOzLdcM4FkOAphSJdsQRhvgAJlpAiH-1UpRAJ0SvkSxFAxi_frn2BCIyA_7nYJd5rPH1zsS85VeL7VUkylfqZ-Upb8Zb6Q7odWq3_9N4GK05c="
+   }
+  ],
+  "p3": [
+   0.29,
+   0.29,
+   0.42
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 01:26 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "艾斯哥利主場不敗兼有悼念前會長的戰意加成，加上摩德納中前場多名主力傷停，賠率 3.3 有一定吸引力；但艾斯哥利近期 3 連和欠缺致勝能力，且缺前鋒 Gori，勝率優勢不明顯。",
+   "m": "勝負",
+   "o": 3.3,
+   "ev": -0.0229,
+   "ps": 0.2961
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  },
+  "flags": [
+   {
+    "fact": "艾斯哥利前鋒 Gori 因傷缺陣，削弱主隊鋒線選擇",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "Picenotime",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "摩德納中場 Brugman 停賽，Caso、Sersanti、Zanetti、Marquant 傷缺，但 Bianco 刑滿復出",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "Picenotime",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "摩德納前鋒 Belotti 預計輪換擔正頂替 Montevago",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 +0.1 球",
+    "src": "Picenotime",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "雙方均有進攻或中場傷停（主隊 Gori 傷缺；客隊 Brugman 停賽及 Caso、Sersanti 等傷缺），削弱中前場創造力與入球能力，且本地模型預期總入球僅 2.23 球（主 1.01、客 1.22），不支持融合模型給出高達 57.4% 的大 2.5 機率，故否決大分選項。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-20 01:25 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.87
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "艾斯哥利前鋒 Gori 因傷缺陣",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "Picenotime",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "摩德納中場 Brugman 停賽，Caso、Sersanti、Zanetti、Marquant 傷缺，Bianco 刑滿復出",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Picenotime",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "摩德納前鋒 Belotti 預計輪換擔正頂替 Montevago，艾斯哥利 Acampora 傷癒候命",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "Picenotime",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "艾斯哥利剛迎來聯賽3連和（上場1:1和比薩），摩德納上輪1:0贏卡坦薩羅",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "Tuttoascolicalcio",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "艾斯哥利今仗穿紅襪作賽，悼念前傳奇會長 Rozzi 逝世 32 週年",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "Picenotime",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.29,
+     0.29,
+     0.42
+    ]
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 23:09 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "低",
+     "o": 1.833
+    }
+   ],
+   "p3": [
+    0.296,
+    0.287,
+    0.417
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.545
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 03:41 HKT",
+   "lean": [],
+   "p3": [
+    0.3,
+    0.29,
+    0.41
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.56
+   }
+  },
+  "stage": "late",
+  "bed": 1
  }
 }
