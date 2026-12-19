@@ -46582,184 +46582,6 @@
   "veto": [],
   "xp": null
  },
- "football|2026-12-19T20:00:00Z|Utrecht|Heerenveen": {
-  "summary": "海倫芬各項賽事10連勝、荷甲8連勝且升上第2，客勝賠率較融合模型略低但主流莊家（Bet365 2.15、Betfair 2.24）更看好客隊；烏德勒支由臨時主帥 Mark Otten 領軍，剛錄得今季首場不失球但防線整體仍不穩。大2.5球模型達 65.2% 高於市場 58.4%，但 Bet365（1.48）及 Betfair（1.51）已大幅壓低大球賠率，反映市場分歧主要來自 DraftKings 與歐洲莊家之間。海倫芬 Ringo Meerveld 傷缺但仍列預計首發，存在名單矛盾需留意。",
-  "risk": "海倫芬連勝後防線或客場節奏放緩，加上 Ringo Meerveld 傷缺與預計首發矛盾可能影響前場串聯。",
-  "src": [
-   {
-    "t": "scoutingstats.ai",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdx3-Hlfnk7zy_y74B-k92ETGilmdmWcoLh8wGMg8fSU2v_REx1a2PCmRYzW8q2nohsoQt2Q5DoX4G67yt9zm9jht6VN9BZivjQYFke_Ea_AyR48A4G5OJq2wPH6l-2zvhybJdexqimnqzOrbZIceAIEs0c4I7kz-_7t4hlw=="
-   },
-   {
-    "t": "headliner.nl",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8Hn2-bi2qICorLQs2B_pZH7XnCXoTeGDac-V1XIQoPepPSmS9ON8D3wWNkLJCVO738rJITWapw_9eWpPrKW2AOgDUw3fZmQ37ONSmsGxZt1GsE7D67zZaOUT1siRdZsKftepHQ0wxfgqnFvllYhgnw9oMq4E6GvKarrh_AKl_-Ihz7ZRiBFYCmJCls88KZTfB1dYcM93dzKfv6HHAvgvdncoaJQYUfRs="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9QnCz71C5W_1YjAC1qupucuikzw12Qqb9fr3NQhZM227no3CppkZOQNI73ixv_MnLEnHsCM4jhRdFU_gwO8E09lu_lUVSrBjoqhVl1mvjeoNFV9Y05APwIswQDBlAEMsCt5tCd1XCq8HSCv6r3Wp-9lUOrf0tm244HRFtzw=="
-   },
-   {
-    "t": "statz.ai",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg_L3UmsevBimmNv5azwDTOnIQYzwM-E4YDvtkP_8NPVbddEVD0NqLcQLezIgOTqUU7bwOLh7bzWkWrc88WJ9KWUTXm0EpWgycIkZHQQQy8chvagOxzLxswi7_YgAHq2Pf_FBa-6Ed"
-   }
-  ],
-  "p3": [
-   0.3,
-   0.25,
-   0.45
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "conf": "低至中",
-    "o": 2.35
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-19 23:11 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "烏德勒支換上臨時主帥且防線偏弱，面對10連勝海倫芬的主勝 2.8 賠率缺乏足夠值博空間。",
-   "m": "勝負",
-   "o": 2.8,
-   "ev": -0.1042,
-   "ps": 0.3199
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.63
-  },
-  "flags": [
-   {
-    "fact": "烏德勒支由臨時主帥 Mark Otten 執教，並啟用 Sem van Duijn 正選及 Medic 首次正選",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 +0.1 球",
-    "src": "Voetbalzone",
-    "date": "2026-12-12",
-    "ok": true
-   },
-   {
-    "fact": "烏德勒支 Jensen、Ohio、Jonathans 傷缺，Engwanda 剛傷癒復出",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.2 至 -0.4 球",
-    "src": "ScoutingStats.AI",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "海倫芬 Ringo Meerveld 受傷（另見於預計首發名單，存在矛盾）及 Maas Willemsen 因病缺陣",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "Sportsgambler",
-    "date": "2026-12-17",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-19 23:10 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 1.606
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "烏德勒支前鋒/球員 Jensen、Ohio、Jonathans 因傷缺陣，Engwanda 剛傷癒復出",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "src": "ScoutingStats.AI",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "海倫芬 Ringo Meerveld 受傷、Maas Willemsen 因病缺陣",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "src": "Sportsgambler",
-      "date": "2026-12-17",
-      "ok": true
-     },
-     {
-      "fact": "烏德勒支由臨時主帥 Mark Otten 執教，近仗改由 Sem van Duijn 擔任正選箭頭、Medic 首次正選上陣",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "src": "Voetbalzone",
-      "date": "2026-12-12",
-      "ok": true
-     },
-     {
-      "fact": "烏德勒支本季防線失球偏多；海倫芬狀態極佳豪取各項賽事 10 連勝、荷甲 8 連勝且上輪 3-0 大勝",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "",
-      "src": "Sports Mole",
-      "date": "2026-12-18",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": [
-     0.33,
-     0.26,
-     0.41
-    ]
-   }
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-19 19:20 HKT",
-   "lean": [],
-   "p3": [
-    0.325,
-    0.259,
-    0.416
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.64
-   }
-  },
-  "first": {
-   "asof": "2026-12-19 19:20 HKT",
-   "lean": [],
-   "p3": [
-    0.325,
-    0.259,
-    0.416
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.64
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
  "football|2026-12-19T20:30:00Z|Arouca|Casa Pia": {
   "summary": "阿洛卡與卡薩比亞近況同樣低迷，前者近 5 場 2 和 3 負未嘗一勝且後衛荷西方坦累積黃牌停賽，後者近 6 場不勝但門將安達高美斯傷缺、中堅戴維蘇沙復出。融合模型預期入球主 1.62 對客 0.61，主勝 48.6% 略高於 DraftKings 隱含 45.1%，但 Bet365 等多間莊家主勝賠率已降至 1.80-1.95 區間。考量主隊停賽與雙方攻力有限，讓球客 +0.5 隱含 53.8% 與模型 56.5% 均具防守緩衝，大細盤維持偏小。",
   "risk": "主隊缺陣影響被市場提前消化，若多間莊家主勝下調反映基本面優勢，阿洛卡仍有機會靠主場破蛋。",
@@ -47190,117 +47012,6 @@
     ]
    }
   }
- },
- "football|2026-12-19T20:00:00Z|Almeria|Valladolid": {
-  "summary": "阿爾梅里亞主場迎戰華拉度列，融合模型主勝（50.6%）略低於莊家隱含（54.1%），但大小盤模型（56.8%）高於市場（53.5%）。雙方近5場同為2勝1和2負，惟華拉度列今仗有 Carlos Clerc、Julien Ponceau 停賽及 Trilli、Kaj de Rooij 傷缺，人腳完整度較遜色；阿爾梅里亞則有 Rodrigo Ely 傷缺。整體盤口已反映主隊優勢，大盤雖有微弱模型邊際但需防轉化率波動。",
-  "risk": "正式首發尚未公佈，若雙方防線輪換或射門轉化率偏低，預期入球可能低於模型估算。",
-  "src": [
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJNHmNBXHrBWXYIuEouSwlpl_Qy5y9dhnQdVCGYIdVgwfsWOadilzOYXLzN7G0W9P08Upi2sYGcCsydEw0ufqDx-o-iPzcCT-HqGk3XttSQm63WKA633n0o6D6Tg76D9RyVkCa3WIexekfDdbb_f5zA1b_xzc="
-   },
-   {
-    "t": "flashscore.pe",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp5Szl4EwnP-gJKTK5iLzVETZ8tJwXWW5xA43Z2G0RBHUuf_00Uwsf-37wP9f4Fc-xrzAJoJ78RmitC-jji5eFExB8ytcWvhsldE1HTSN8vLvSC_rbA4TJU0TkabiaBpUa4MTcJvX6pnsM0p91zWiZPJKQoGnq6xZfG5aM_RtA3A31q4RwZGss1nBl3Q=="
-   },
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrfdPhdg_wMjgon9HvhCxWNii8dF4KitnitDFrrc9G6IwtyVSjlHodDRfXI-UpFdZyXfD-ZNwmS7WY921dp3sadtkk3J9x3heFpEmAFj55hRGiumYOycR6cmMNuA3UQN3pUrTo4sqdUBs2oUH41gMy-_zcCLZQ"
-   },
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrfdPhdg_wMjgon9HvhCxWNii8dF4KitnitDFrrc9G6IwtyVSjlHodDRfXI-UpFdZyXfD-ZNwmS7WY921dp3sadtkk3J9x3heFpEmAFj55hRGiumYOycR6cmMNuA3UQN3pUrTo4sqdUBs2oUH41gMy-_zcCLZQ"
-   }
-  ],
-  "p3": [
-   0.525,
-   0.258,
-   0.217
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "大",
-    "conf": "低",
-    "o": 1.741
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-19 23:24 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "華拉度列同時缺少兩名停賽球員及兩名傷兵，作客搶分難度上升，即使賠率達 4.4 亦缺乏足夠值博空間。",
-   "m": "勝負",
-   "o": 4.4,
-   "ev": 0.01,
-   "ps": 0.2295
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.55
-  },
-  "flags": [
-   {
-    "fact": "阿爾梅里亞後衛 Rodrigo Ely 傷缺（2026-12-19 公佈）",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.15 球",
-    "src": "FotMob",
-    "date": "2026-12-19",
-    "ok": true
-   },
-   {
-    "fact": "華拉度列 Carlos Clerc、Julien Ponceau 停賽，Trilli、Kaj de Rooij 傷缺（2026-12-19 公佈）",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "src": "FotMob",
-    "date": "2026-12-19",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-19 23:24 HKT",
-   "odds": []
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-19 04:11 HKT",
-   "lean": [],
-   "p3": [
-    0.52,
-    0.26,
-    0.22
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "first": {
-   "asof": "2026-12-19 04:11 HKT",
-   "lean": [],
-   "p3": [
-    0.52,
-    0.26,
-    0.22
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "stage": "bed",
-  "bed": 1
  },
  "football|2026-12-20T15:15:00Z|Celta|Ath Madrid": {
   "summary": "切爾達與馬德里體育會雙雙面臨嚴重傷兵問題。切爾達有靈魂人物艾斯巴斯及保查等人傷缺、費巴斯停賽；馬體會前線同樣受創，艾華利斯與索洛夫等核心進攻球員缺陣，削弱客隊攻力，亦令市場對馬體會客勝抱持審慎態度。",
@@ -48315,8 +48026,8 @@
   "stage": "late"
  },
  "football|2026-12-19T19:45:00Z|Roma|Juventus": {
-  "summary": "羅馬雖然排第 4 且力保 2026 年主場聯賽不敗，但今仗主帥 Gasperini 停賽，且後防與中場核心 Mancini、Pellegrini、Bah、Molina、Wesley 缺陣，被迫由 Ghilardi、Lulli 客串翼衛重組防線。祖雲達斯同樣欠缺 Thuram、Locatelli、Yildiz 等主力，不過 Kolo Muani 停賽期滿復出，而且近 6 次交手保持不敗（2 勝 4 和）。相比融合模型（主勝 47.8%、客勝 24.4%），莊家（如 Bet365、Betfair）將主勝賠率壓低至 1.91-2.00，但 DraftKings 仍開 2.05，反映市場對羅馬殘陣主場仍有一定顧慮，預期入球亦應略為下調。",
-  "risk": "雙方同受嚴重傷兵及停賽影響，臨場客串翼衛及輪換陣容的防守默契與把握力變數極大。",
+  "summary": "Roma雖然今場只要不敗即可完成2026年聯賽主場全年不敗，但近期3場不勝，兼逢後防與中場傷兵滿營（Mancini、Pellegrini、Bah、Molina、Wesley傷缺），主帥Gasperini亦要場邊停賽，預計需由Ghilardi客串右翼衛。Juventus同樣面對Thuram、Locatelli傷缺及Yıldız抱恙缺陣，但前鋒Kolo Muani停賽期滿復出。模型給予主勝47.8%（高於DraftKings隱含45.3%），但考慮到主隊傷停與臨場指揮受損，盤口亦見分歧（Bet365主勝1.91 vs DraftKings 2.05），未見足夠優勢盲目追主隊或大波。",
+  "risk": "兩隊中後場均有重要主力缺陣導致體系變形，且Juventus新陣磨合與Roma主帥停賽令臨場變數大增。",
   "src": [
    {
     "t": "Google 搜尋（中轉站冇畀連結）",
@@ -48324,21 +48035,21 @@
    }
   ],
   "p3": [
-   0.46,
-   0.28,
+   0.455,
+   0.285,
    0.26
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-20 02:42 HKT",
+  "asof": "2026-12-20 02:57 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不確定",
-   "why": "雖然羅馬主帥停賽兼防線重組，而且祖雲達斯近 6 次交手不敗，但祖記本身亦欠缺 Thuram、Locatelli、Yildiz 等主力，作客表現不穩（曾負科木 0-3 及蒙沙 1-2），未必足以支持冷門客勝值博。",
+   "why": "Juventus雖有Kolo Muani復出，但中場雙主力Thuram及Locatelli傷缺兼Yıldız抱恙，加上上輪爆冷負Monza、創1998/99以來最差開局之一，難以斷定客勝3.45（DraftKings）至4.2（Betfair）具備明顯值博率。",
    "m": "勝負",
    "o": 3.45,
    "ev": -0.1591,
@@ -48350,29 +48061,38 @@
   },
   "flags": [
    {
-    "fact": "羅馬主帥 Gasperini 停賽（2026-12-19 公佈）",
+    "fact": "Roma教練Gasperini開始兩場場邊停賽（2026-12-19公佈）",
     "side": "主",
     "impact": "中",
     "rng": "主 -0.1 至 -0.25 球",
-    "src": "Yardbarker",
+    "src": "OneFootball",
     "date": "2026-12-19",
     "ok": true
    },
    {
-    "fact": "羅馬傷兵 Mancini、Pellegrini、Bah、Molina、Wesley 缺陣，防線被迫重組由 Ghilardi、Lulli 客串翼衛（2026-12-19 公佈）",
+    "fact": "Roma多名主力及後衛傷缺（Mancini、Pellegrini、Bah、Molina、Wesley），Rensch存疑，預計Ghilardi罕有客串右翼衛",
     "side": "主",
-    "impact": "大",
-    "rng": "主 -0.2 至 -0.4 球；客 +0.1 至 +0.25 球",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.35 球",
     "src": "WhoScored",
     "date": "2026-12-19",
     "ok": true
    },
    {
-    "fact": "祖雲達斯中場主力 Thuram、Locatelli 傷缺，續用輪換陣容；Yildiz 缺陣但 Kolo Muani 停賽期滿復出（2026-12-19 公佈）",
+    "fact": "Juventus中場Locatelli、Thuram及後衛Cabal、門將Grabara傷缺，Yıldız抱恙缺陣，Spalletti需改排雙中場及輪換Conceição",
     "side": "客",
     "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "src": "WhoScored / Yardbarker",
+    "rng": "客 -0.15 至 -0.3 球",
+    "src": "WhoScored / OneFootball",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "Juventus前鋒Kolo Muani停賽期滿復出並預計首發",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.1 至 +0.2 球",
+    "src": "OneFootball",
     "date": "2026-12-19",
     "ok": true
    }
@@ -48382,16 +48102,16 @@
    {
     "m": "勝負",
     "s": "主勝",
-    "why": "融合模型比 DraftKings 隱含機率高出 2.5 個百分點（47.8% vs 45.3%），但模型未必完全反映羅馬主帥 Gasperini 停賽以及 Mancini、Pellegrini、Wesley 等多名主力缺陣導致防線重組的影響。"
+    "why": "模型給予主勝47.8%（高於DraftKings隱含45.3%），但模型未計及Roma主帥Gasperini場邊停賽、後防傷兵導致Ghilardi客串右翼衛及Pellegrini缺陣的影響，加上過往實盤勝負回報-14.8%，不宜輕信模型對主隊的偏高預期。"
    }
   ],
   "xp": {
-   "asof": "2026-12-20 02:42 HKT",
+   "asof": "2026-12-20 02:57 HKT",
    "odds": []
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-19 23:10 HKT",
+   "asof": "2026-12-20 02:42 HKT",
    "lean": [],
    "p3": [
     0.46,
@@ -48401,7 +48121,7 @@
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.54
+    "over": 0.53
    }
   },
   "first": {
@@ -48416,5 +48136,457 @@
   },
   "stage": "late",
   "bed": 1
+ },
+ "football|2026-12-19T20:00:00Z|Utrecht|Heerenveen": {
+  "summary": "Utrecht 前鋒 Noah Ohio 及翼鋒 Miliano Jonathans、中場 Victor Jensen 繼續因長期傷患缺陣，防守端近 6 場有 5 場失 3 球或以上；Heerenveen 則挾聯賽 8 連勝及近 5 場每場入超過 1.5 球嘅強勢作客，僅 Maas Willemsen 同 Ringo Meerveld 缺陣。主流莊家（如 Bet365、Betfair）對客勝及大 2.5 球嘅賠率明顯低於 DraftKings，顯示市場實際上更傾向支持客勝及大球，與模型方向一致。",
+  "risk": "双方近 6 次交手 Utrecht 保持不敗，且 Utrecht 上輪 1-0 贏波或令其採取較保守防守策略，拖慢入球節奏。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Utrecht%20vs%20Heerenveen"
+   }
+  ],
+  "p3": [
+   0.31,
+   0.25,
+   0.44
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "中",
+    "o": 1.571
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中",
+    "o": 2.4
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-20 02:57 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "Utrecht 鋒線多名主力傷缺且近期失球極多，面對聯賽 8 連勝、排第 3 嘅 Heerenveen，即使有對賽往績支持亦難言有足夠贏波本錢，市場多數莊家主勝已升至 2.90 以上。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.1202,
+   "ps": 0.3199
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.65
+  },
+  "flags": [
+   {
+    "fact": "Utrecht 確認 Victor Jensen、Miliano Jonathans（膝傷長期缺陣）及前鋒 Noah Ohio（十字韌帶傷康復中，預計明年初復出）繼續缺陣。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.35 球",
+    "src": "WhoScored",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "Heerenveen 傷兵名單包括 Maas Willemsen 及 Ringo Meerveld，但新聞發布日期不明。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 02:57 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.571
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "Utrecht 前鋒 Noah Ohio 十字韌帶傷康復中（預計明年初復出），Victor Jensen 及 Miliano Jonathans 膝傷長期缺陣",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "WhoScored",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "Heerenveen 球員 Maas Willemsen 及 Ringo Meerveld 受傷",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "Utrecht 近 6 場有 5 場失 3 球或以上，防守不穩（上輪 1-0 贏 Fortuna Sittard）",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "src": "Sports Gambler",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "Heerenveen 聯賽 8 連勝，近 5 場每場攻入超過 1.5 球，上輪 3-0 贏 Go Ahead Eagles",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "src": "WhoScored",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "双方近 6 次交手 Utrecht 不敗，上季主場贏 3-2",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "ZeroZero",
+      "date": "2026-12-17",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 23:11 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "低至中",
+     "o": 2.35
+    }
+   ],
+   "p3": [
+    0.3,
+    0.25,
+    0.45
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.63
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 19:20 HKT",
+   "lean": [],
+   "p3": [
+    0.325,
+    0.259,
+    0.416
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.64
+   }
+  },
+  "stage": "late",
+  "bed": 1
+ },
+ "football|2026-12-19T20:00:00Z|Almeria|Valladolid": {
+  "summary": "艾美利亞主場 9 場不敗且排西乙第 2 位，今仗僅 Rodrigo Ely 缺陣；華拉度列作客近 15 場輸 10 場，加上有 Carlos Clerc、Julien Ponceau 停賽及 Trilli 受傷，後防同中場均受損。模型與莊家對主勝及讓球盤看法一致（主勝約 50.6%-51.6%），但大小盤上模型明顯更睇好大 2.5（56.8% vs 52.0%）；留意 Bet365 大 2.5 賠率低至 1.67，Betfair 亦有 1.78，部分莊家其實與模型傾向相近。",
+  "risk": "艾美利亞上仗主場踢成 3-3，防守端表現唔穩，加上過往系統大球實盤表現偏弱，若華拉度列缺人下採取死守策略，可能影響大球及主勝預期。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Almeria%20vs%20Valladolid"
+   }
+  ],
+  "p3": [
+   0.51,
+   0.26,
+   0.23
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 02:58 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "華拉度列作客近 15 場輸 10 場，且今仗有 Clerc、Ponceau 停賽及 Trilli 傷缺，對陣主場 9 場不敗嘅聯賽第 2 位欠缺明顯冷門價值。",
+   "m": "勝負",
+   "o": 4.2,
+   "ev": -0.0359,
+   "ps": 0.2295
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  },
+  "flags": [
+   {
+    "fact": "艾美利亞後衛 Rodrigo Ely 受傷缺陣（發布日期不明，FotMob 列出）。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主失球 +0.05 至 +0.15 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "華拉度列球員 Carlos Clerc 及 Julien Ponceau 停賽，Trilli 受傷缺陣（發布日期不明，FotMob 列出）。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球，客失球 +0.1 至 +0.25 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 02:57 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.8
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "艾美利亞：Rodrigo Ely 受傷缺陣。",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "華拉度列：Carlos Clerc、Julien Ponceau 停賽；Trilli 受傷缺陣。",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "艾美利亞上仗聯賽 3-3 和 Albacete，近 5 場 2勝1和2負。",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "Statz.ai / FotMob",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "華拉度列最近一場主場 2-1 勝 Tenerife，近 5 場 2勝1和2負。",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "艾美利亞主場已 9 場不敗；華拉度列作客近 15 場輸 10 場。",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "Sports Gambler",
+      "date": "2026-12-19",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-19 23:24 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "低",
+     "o": 1.741
+    }
+   ],
+   "p3": [
+    0.525,
+    0.258,
+    0.217
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.55
+   }
+  },
+  "first": {
+   "asof": "2026-12-19 04:11 HKT",
+   "lean": [],
+   "p3": [
+    0.52,
+    0.26,
+    0.22
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.56
+   }
+  },
+  "stage": "late",
+  "bed": 1
+ },
+ "football|2026-12-20T18:00:00Z|Estrela|Maritimo": {
+  "summary": "Estrela 方面 Jeremy Arevalo 長期傷缺，Abraham Marcus、Max Scholze 及 Jefferson Encada 存疑，但雙箭頭 Antonetti 及 Stoica（各入 5 球）預計首發。Maritimo 有中場 Rodrigo Andrade 累積黃牌停賽，Yellu Santiago 及 Ibrahim Alani 傷缺，客場連續 5 場不勝；前鋒 Adrian Butzke 雖在週中盃賽戴帽，但聯賽 13 場僅入 1 球。融合模型與莊家隱含勝率非常接近（主勝 45.5% 對 46.1%），惟模型預期總入球達 3.9 球卻給出小 2.5 較高機率（54.9%），存在明顯分歧。",
+  "risk": "Maritimo 週中盃賽大勝或帶來短暫士氣反彈，加上 Estrela 亦有數名球員因傷病存疑，影響輪換深度。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Estrela%20vs%20Maritimo"
+   }
+  ],
+  "p3": [
+   0.46,
+   0.28,
+   0.26
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 02:58 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Maritimo 聯賽排第 17 且客場 5 場不勝，今仗更有 Rodrigo Andrade 停賽及兩名傷兵，進攻端過於依賴聯賽入球效率極低的 Butzke。",
+   "m": "勝負",
+   "o": 3.55,
+   "ev": -0.0608,
+   "ps": 0.2646
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.46
+  },
+  "flags": [
+   {
+    "fact": "Estrela 球員 Jeremy Arevalo 長期傷缺；Abraham Marcus、Max Scholze 及 Jefferson Encada 因體能或傷病問題連續缺陣，今仗存疑（2026-12-18 公佈）。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "Sports Mole",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "Maritimo 中場 Rodrigo Andrade 累積五張黃牌停賽，Yellu Santiago 及 Ibrahim Alani 傷缺（2026-12-18 公佈）。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "Sports Mole",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "Maritimo 前鋒 Adrian Butzke 週中盃賽對 Lusitania 連中三元，但聯賽 13 場僅入 1 球（2026-12-18 公佈）。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 0 至 +0.1 球",
+    "src": "Sports Mole",
+    "date": "2026-12-18",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 02:58 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "小",
+     "line": 2.5,
+     "o": 1.833
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "Estrela 的 Jeremy Arevalo 長期傷缺，Abraham Marcus、Max Scholze 及 Jefferson Encada 因體能或傷病問題連續缺陣，今仗上陣存疑。",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "Sports Mole",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "Maritimo 的 Rodrigo Andrade 累積五張黃牌停賽，Yellu Santiago 及 Ibrahim Alani 傷缺。",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Sports Mole",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "Maritimo 前鋒 Adrian Butzke 週中盃賽連中三元（但聯賽 13 場僅入 1 球）；Estrela 的 Antonetti 及 Stoica 聯賽各入 5 球並列隊內射手王。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "Sports Mole",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
