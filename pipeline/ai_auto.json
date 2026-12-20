@@ -54152,146 +54152,6 @@
    "odds": []
   }
  },
- "football|2026-12-20T18:30:00Z|Schalke 04|M'gladbach": {
-  "summary": "德甲護級大戰（第 16 對第 18），兩隊皆有傷兵但未見大輪換，史浩克04 主場仍未開齋且近況 LDLLW，慕遜加柏亦陷 LDLLD 低潮。盤口方面 Bet365／Betfair 等主流莊家已將主勝壓至 2.05–2.26，比 DraftKings 2.35 更貼近模型 44.7% 的主勝評估。",
-  "risk": "史浩克04 主場未開齋兼缺中場 Schallenberg 與翼衛 Ebimbe，若防守轉化率低易被反擊。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Schalke%2004%20vs%20M%27gladbach"
-   }
-  ],
-  "p3": [
-   0.447,
-   0.261,
-   0.292
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "大",
-    "conf": "低至中",
-    "o": 1.667
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-21 00:54 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "慕遜加柏近 5 場 LDLLD 且聯賽失球偏多，防線不穩下 2.75 賠率未見明顯折讓。",
-   "m": "勝負",
-   "o": 2.75,
-   "ev": -0.1969,
-   "ps": 0.292
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.59
-  },
-  "flags": [
-   {
-    "fact": "史浩克04 中場 Ron Schallenberg（腿傷）及 Junior Dina Ebimbe（大腿傷）缺陣，另報 Max Wöber 傷缺、Bryan Lasme 成疑",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.3 球",
-    "src": "WhoScored / Oddschecker",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "慕遜加柏 Daiki Hashioka、Enzo Leopold、Fritz Fleck 傷缺，且聯賽失球多",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球，兩隊總入球 +0.0 至 +0.2 球",
-    "src": "Oddschecker / Football Whispers",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "2026 年德甲煞科護級戰（第 16 對第 18），主隊主場未開齋但雙方近況皆差",
-    "side": "兩隊",
-    "impact": "小",
-    "rng": "主 -0.1 至 +0.1 球，客 -0.1 至 +0.1 球",
-    "src": "BuliNews / Football Whispers",
-    "date": "2026-12-19",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-21 00:54 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 1.667
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "史浩克04 Ron Schallenberg（腿傷）、Junior Dina Ebimbe（大腿傷）缺陣；另報 Max Wöber 傷缺、Bryan Lasme 成疑",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "src": "WhoScored / Oddschecker",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "慕遜加柏 Daiki Hashioka、Enzo Leopold、Fritz Fleck 傷缺",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "Oddschecker",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "史浩克04 主帥 Miron Muslić 擬沿用上輪贏波班底；慕遜加柏主帥 Alexander Blessin 料以 Uno 與 Neuhaus 雙防中應戰",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "",
-      "src": "BuliNews / Football Whispers",
-      "date": "2026-12-19",
-      "ok": true
-     },
-     {
-      "fact": "史浩克04 各項賽事 LDLLW（主場未開齋）、慕遜加柏 LDLLD（聯賽失球多）",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "",
-      "src": "Football Whispers",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "2026 年德甲煞科護級大戰，史浩克04 排第 16、慕遜加柏第 18",
-      "side": "兩隊",
-      "impact": "大",
-      "rng": "",
-      "src": "BuliNews",
-      "date": "2026-12-19",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  }
- },
  "football|2026-12-20T18:00:00Z|Estrela|Maritimo": {
   "summary": "葡超第 15 輪 Estrela 主場對 Marítimo，ESPN 已公佈雙方 4-2-3-1 首發；主隊有 Jefferson Encada 等 4 人傷缺，但客隊近況極差，錄得 6 連敗及 11 場不勝。融合模型與莊家隱含勝率均略偏主隊，惟 DraftKings 主勝 2.25 明顯高於 Bet365（1.90）與多間歐莊（1.95–2.08），市場對主隊分歧大。整體入球預期偏保守，小 2.5 獲模型與盤口雙重支持。",
   "risk": "主隊缺陣名單缺乏日期標註且客隊止跌反彈時，DraftKings 主勝高賠率或存在盤口修正風險。",
@@ -54548,5 +54408,195 @@
     ]
    }
   }
+ },
+ "football|2026-12-20T18:30:00Z|Schalke 04|M'gladbach": {
+  "summary": "德甲護級大戰（史浩克04對慕遜加柏），兩隊均面臨人腳與防線隱憂，但史浩克主場未開齋且聯賽入球最少（9球），慕遜加柏作客失球偏高（34球）但對賽近4仗不敗（2勝）。傷兵與首發消息存在矛盾（如 Schallenberg、Becker 及 Gosens 的出戰狀態），令模型主勝（44.7%）與大球（61.4%）相對市場偏樂觀。",
+  "risk": "主客雙方皆有傷疑與流感風險，臨場首發與紅牌/死球方差容易放大。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Schalke%2004%20vs%20M%27gladbach"
+   }
+  ],
+  "p3": [
+   0.42,
+   0.27,
+   0.31
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低",
+    "o": 2.2
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-21 01:24 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "慕遜加柏對賽佔優且作客失球極多，但聯賽排名墊底兼客場勝率低，未見足夠明確值博邊際。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.1969,
+   "ps": 0.292
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.58
+  },
+  "flags": [
+   {
+    "fact": "史浩克04聯賽入球最少（9球）且主場未開齋（0勝3和3負），同時 Dina Ebimbe、Wöber 傷缺及 Becker/Gosens 傳有缺陣風險",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.35 球",
+    "src": "Football Whispers / Oddschecker / Ground",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "慕遜加柏作客僅1勝1和5負、聯賽失球最多（34球），Leopold 等缺陣下以 Uno 配 Neuhaus 雙防中",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "Football Whispers / Oddschecker",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "傷兵與首發矛盾（conflict）：Schallenberg 於 2026-12-15 曾報復操但 2026-12-20 仍列傷缺；Becker 與 Gosens 傳有缺陣風險卻同時出現在預計首發",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球",
+    "src": "Schalke 04 / Oddschecker / Ground News /",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "why": "史浩克主場未開齋且聯賽入球僅9球，加上 Becker/Gosens 缺陣風險與對賽近4仗不敗劣勢，支持市場較保守的定價。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-21 01:24 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.667
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "史浩克04有 Dina Ebimbe、Wöber、Schallenberg 傷缺，Lasme 成疑",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "Oddschecker",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "慕遜加柏有 Hashioka、Leopold、Fleck 缺陣，Leszczyński、Ullrich 成疑",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Oddschecker",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "Vitalie Becker（流感）同 Gosens 賽前傳有缺陣風險",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "Ground News",
+      "date": "2026-12-21",
+      "ok": false
+     },
+     {
+      "fact": "慕遜加柏主帥 Blessin 在 Leopold 缺陣下料以 Uno 配 Neuhaus 雙防中",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "src": "Football Whispers",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "史浩克主帥 Muslic 面對人腳危機",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "Ground News",
+      "date": "2026-12-21",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-21 00:54 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "低至中",
+     "o": 1.667
+    }
+   ],
+   "p3": [
+    0.447,
+    0.261,
+    0.292
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.59
+   }
+  },
+  "first": {
+   "asof": "2026-12-21 00:54 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "低至中",
+     "o": 1.667
+    }
+   ],
+   "p3": [
+    0.447,
+    0.261,
+    0.292
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.59
+   }
+  },
+  "stage": "late"
  }
 }
