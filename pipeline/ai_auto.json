@@ -54020,77 +54020,6 @@
   "stage": "late",
   "bed": 1
  },
- "football|2026-12-20T19:00:00Z|PSV Eindhoven|Zwolle": {
-  "summary": "PSV Eindhoven 主場對 Zwolle 盤口極度一面倒，融合模型主勝 86.8%、大 2.5 球 81.8%，與莊家隱含勝率相近。不過 PSV 缺陣名單頗長（包括 Schouten、Perisic、Mauro Junior 等），且冬歇前最後一輪只需 1 分即鎖定半程冠軍，令大勝穿 -2.5 盤存有輪換或留力變數。",
-  "risk": "PSV 傷兵多兼已接近半程冠軍目標，若提早拉開比數或下半場換人留力，大球及讓球盤可能放慢節奏。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=PSV%20Eindhoven%20vs%20Zwolle"
-   }
-  ],
-  "p3": [
-   0.85,
-   0.1,
-   0.05
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-21 00:39 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "賠率 20.0 隱含勝率不足 5%，即使 PSV 有多名傷兵且只需 1 分鎖定半程冠軍，主客實力與預期入球（3.5 對 0.74）差距仍太大。",
-   "m": "勝負",
-   "o": 20.0,
-   "ev": -0.0278,
-   "ps": 0.0486
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.79
-  },
-  "flags": [
-   {
-    "fact": "PSV 公布多名球員缺陣，包括 Mijnans、Perisic、Mauro Junior、Plea、Schouten、Nagalo 及 Ouaissa",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.15 至 -0.35 球",
-    "src": "WhoScored",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "荷甲冬歇前最後一輪，PSV 只需 1 分即鎖定半程冠軍",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 -0.25 球",
-    "src": "Sports Mole",
-    "date": "2026-12-19",
-    "ok": true
-   },
-   {
-    "fact": "Zwolle 中場 Fichtinger 因膝傷缺陣，van der Wal 傷情未明但列於預計首發",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "src": "Flashscore",
-    "date": "2026-12-20",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-21 00:39 HKT",
-   "odds": []
-  },
-  "bed": 1
- },
  "football|2026-12-20T17:00:00Z|Genoa|Udinese": {
   "summary": "熱拿亞主場對烏甸尼斯（意甲第16輪，2026-12-21 01:00 HKT 開波），雙方已公佈首發且大致吻合主力框架，但 Colombo 十字韌帶長傷由 Osmajic 頂上、Zanoli 肌肉問題缺陣。融合模型與莊家隱含勝率差距不大，主勝賠率 2.2 屬合理偏緊，客勝 3.65 隱含僅約 25.5% 但模型看高至 27.4%。考慮到烏甸尼斯榜尾及缺陣、熱拿亞近4場聯賽未贏，整體優勢未算突出。",
   "risk": "熱拿亞近4場聯賽未贏且進攻轉化率有限，若主隊久攻不下易被尾段反擊或定位球改寫賽果。",
@@ -54678,6 +54607,111 @@
   "xp": {
    "asof": "2026-12-21 01:39 HKT",
    "odds": []
-  }
+  },
+  "bed": 1
+ },
+ "football|2026-12-20T19:00:00Z|PSV Eindhoven|Zwolle": {
+  "summary": "PSV 在阿積士失分後已提早鎖定荷甲冬季半程冠軍，主教練 Peter Bosz 結束輪換派出常規主力出擊。客隊 Zwolle 近 3 場不勝兼有後防傷員，面對主場火力強大的 PSV 難有招架之力。盤口開出主讓 2.5 球及 2.5 大球極低水，兩者與模型評估高度一致，暫無明顯定價分歧。",
+  "risk": "PSV 已提早鎖定半程冠軍，若領先兩球後放慢進攻節奏換入年輕球員，可能無法打穿 -2.5 深盤。",
+  "src": [
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPLDCztupTALbimfk9EkmFYdc07fm0DYystRptpUzseeSZXfzqJhnHP0_GSPgB2vVO_frgGNS2BltZmDXbWdHlHSADWRtAiJJHZHGB0XHuNV3qazwuI-ftPmdkI7nDPnIkyIer3B_rxbaN4l2QaCVSaqrm__BC2Ybn_QpnyQ=="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFssrIAvou8aiKJ5YRCnJvQiJHg-ZAzVtowuj4SsBoPbF2KTOcuyWlLIDYSF789bEQCw_OSP-EEQxIHIQVO6uFj9uv_8WkSMlxNYfWkQNRPo55OkSNUME3ouFuGRqyEoO5Y-GpYcphWE2mwOW6bThx0ShCNtM4OuKwvP4NUWANDKnLY"
+   },
+   {
+    "t": "vi.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ifoC__YuVKVOH0RSMCMBoojBuFErVsmmYjze1WKWOXIOzwgt0utpQ2PITYwy9gs4DDCpa8jUCdnFQzcTvWWu-q5v5wfFBq0dPg8dzWbEjrcw7zU-_jCtNYPe3XTMlHjTcqxMXCKZReMaI1-oESMEEQ9UMAKwNdV-aCd578wnjseLlt4AxWDxse4="
+   },
+   {
+    "t": "voetbalzone.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8VLEBB945AK5C8klyrkMmSS16c0YwpsqCcA_bj_aLgHULDIFLYokxBFbyEPJQUr2b9E0eYS-5uTEU1dFZ0Uu75zKq0q2IzPKzVuvngppVBmA8E3aX1LYImGw8h6Ag3IlJS1M463M4Eyq31rbsMT7zuySG1cmb6JbmvA1weRq4g9aR3yymbrhVuggkJ69vUPsEXWPjYVHgVYrzqYVKpa0JMYVgowZqy5QVIqm2"
+   }
+  ],
+  "p3": [
+   0.87,
+   0.082,
+   0.048
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-21 01:55 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "PSV 主場火力強大且主教練復用常規主力，Zwolle 近況低迷且實力差距懸殊，受讓 2.5 球依然難以抵擋主隊強攻。",
+   "m": "勝負",
+   "o": 20.0,
+   "ev": -0.0278,
+   "ps": 0.0486
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.81
+  },
+  "flags": [
+   {
+    "fact": "PSV 提早鎖定荷甲冬季半程冠軍，但主帥 Peter Bosz 決定結束輪換派常規主力陣容出戰",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 +0.1 至 +0.3 球",
+    "src": "Voetbalzone",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "PSV 前場 Sven Mijnans 及 Alassane Pléa 傷缺，後衛 Armando Obispo 重返正選",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Flashscore",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 01:55 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-21 00:39 HKT",
+   "lean": [],
+   "p3": [
+    0.85,
+    0.1,
+    0.05
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.79
+   }
+  },
+  "first": {
+   "asof": "2026-12-21 00:39 HKT",
+   "lean": [],
+   "p3": [
+    0.85,
+    0.1,
+    0.05
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.79
+   }
+  },
+  "stage": "late",
+  "bed": 1
  }
 }
