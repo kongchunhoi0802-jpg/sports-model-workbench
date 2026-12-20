@@ -52100,5 +52100,112 @@
     ]
    }
   }
+ },
+ "football|2026-12-20T17:30:00Z|Aris|AEK": {
+  "summary": "阿里斯近期表現有起色上輪以2:1贏波，但面臨M. Thiam及U. Račić等多名球員傷缺。AEK目前狀態大勇錄得5連勝且作客火力充足，即使有Zubkov等人受傷仍具明顯實力優勢，市場盤口客勝穩定在1.80水平左右。模型偏向大球（53.2%），但希臘超賽事作客防守緊逼，莊家盤口明顯看好小球。",
+  "risk": "阿里斯主場防守可能頑抗，若成功拖慢節奏可能令比賽陷入僵局。",
+  "src": [
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGcAcLc1LKmjg2p1wjpBeXolYAakIFtfotOT5MoLM5JFEEpTEjvNYjW7PV8-msLNUnDc62ck0h2A8GpoeUhXikxXcIrrXH81HPMGW_PSXqSESJW8OFW0JIHNtfSgrsSZyQ2XfdwUc03c07P3ZmxFi_mxTyMSDPEOhFAPA="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8xlsfUgPBsbZIrrtAPdpcW10P531PdJpnGr8fYLricOZw0gEyOUKdZrRVc4pSDKgMO_HRfqLWgpSx9hoSjZT8U1CCTXg6xSV34xuS_nkphFoHN1g01JRmtGv35Sr1zc9BpIGK7PcX4wWy07trProGT2X4ADCJkhexr5Qfu83zIhfLlkubkh7hBPSSOQcVo_Y8axoGfi8zfIQ="
+   }
+  ],
+  "p3": [
+   0.22,
+   0.27,
+   0.51
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 11:43 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "阿里斯傷兵名單較長，面對處於5連勝強勢的AEK，主勝勝率被合理壓低，並無明顯價值。",
+   "m": "勝負",
+   "o": 4.3,
+   "ev": 0.0187,
+   "ps": 0.2369
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.47
+  },
+  "flags": [
+   {
+    "fact": "阿里斯傷兵包括 M. Thiam、U. Račić、A. Dele-Bashiru、O. Richards 同 F. Jensen",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "Forebet",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "AEK傷兵有 O. Zubkov、K. Arriaga 同 B. Varga",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Forebet",
+    "date": "2026-12-17",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "阿里斯多名中前場及防守球員受傷（包括Thiam、Račić等），進攻威脅受削弱，加上AEK作客往往以穩健控制為主，莊家對小分防範甚深（小分低水約1.74），模型高估了大波機會。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-20 11:42 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 2.05
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "阿里斯傷兵包括 M. Thiam、U. Račić、A. Dele-Bashiru、O. Richards 同 F. Jensen；AEK 傷兵有 O. Zubkov、K. Arriaga 同 B. Varga",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "Forebet",
+      "date": "2026-12-17",
+      "ok": true
+     },
+     {
+      "fact": "AEK 錄得 5 連勝（包括作客 3:0 勝阿德羅米圖斯）；阿里斯上輪作客 2:1 勝伊拿克里斯",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "Sportsgambler",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
