@@ -53207,110 +53207,6 @@
    "odds": []
   }
  },
- "football|2026-12-20T14:00:00Z|Torino|Cagliari": {
-  "summary": "拖連奴隊長 Duván Zapata 腿筋拉傷缺陣，主隊前線火力受損，令融合模型對主勝（47.8%）同讓球主 -0.5（44.5%）略為偏高；卡利亞里方面 Paul Mendy 停賽、三將傷缺兼 Yerry Mina 成疑，但 Alessandro Deiola 復出且往績對賽佔優（近5次3勝）。賠率市場對客勝（3.7–4.4）及受讓 0.5 較有戒心，整體盤口偏向低入球及主客拉鋸。",
-  "risk": "拖連奴若由 Simeone 與 Adams 拍檔成功補上 Zapata 缺陣，主場施壓仍可能打穿受讓盤。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Torino%20vs%20Cagliari"
-   }
-  ],
-  "p3": [
-   0.44,
-   0.31,
-   0.25
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "客",
-    "conf": "低至中",
-    "o": 1.714
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-20 20:50 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "卡利亞里近兩次對賽全勝且防線有中場 Deiola 復出，但受限於多項缺陣及作客賠率分歧，僅宜以受讓方向作低至中信心部署。",
-   "m": "勝負",
-   "o": 3.7,
-   "ev": -0.1655,
-   "ps": 0.2255
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.43
-  },
-  "flags": [
-   {
-    "fact": "拖連奴隊長 Duván Zapata 腿筋拉傷缺陣，Alessio Cacciamani 復出",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.15 至 -0.35 球",
-    "src": "OneFootball",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "卡利亞里 Paul Mendy 停賽、Raphael Kofler／Joseph Liteta／Mattia Felici 傷缺，Yerry Mina 成疑，Alessandro Deiola 停賽期滿復出",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.15 至 -0.30 球，兩隊總入球 -0.1 至 -0.2 球",
-    "src": "Sports Mole",
-    "date": "2026-12-18",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "why": "拖連奴隊長 Duván Zapata 腿筋拉傷缺陣削弱主隊把握力，模型 47.8% 未充分扣減主隊攻力，市場主流莊家（如 Bet365 2.0、Betfred 2.0、Paddy Power 1.91）亦較保守。"
-   }
-  ],
-  "xp": {
-   "asof": "2026-12-20 20:50 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-20 13:44 HKT",
-   "lean": [],
-   "p3": [
-    0.46,
-    0.3,
-    0.24
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.44
-   }
-  },
-  "first": {
-   "asof": "2026-12-20 13:44 HKT",
-   "lean": [],
-   "p3": [
-    0.46,
-    0.3,
-    0.24
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.44
-   }
-  },
-  "stage": "late"
- },
  "football|2026-12-20T14:00:00Z|Venezia|Monza": {
   "summary": "威尼斯與蒙沙均缺乏最近兩星期內且有明確日期的傷兵停賽名單，僅有 2026-12-20 預計首發與換教練背景（Davide Nicola 領軍威尼斯、Ivan Jurić 帶隊蒙沙）。融合模型看高主勝（43.1% vs 市場隱含 39.5%）且略看低客勝（28.2% vs 32.0%），但 Bet365、Betfair 等多家莊家客勝賠率升至 2.9–3.25，市場分歧明顯。大小盤方面，系統過往大球與勝負實盤回報偏弱，且缺乏射正與轉化率驗證，不宜盲目追捧。",
   "risk": "傷兵與停賽消息日期不明，未能確認實際缺陣對兩隊預期入球的精確影響。",
@@ -53603,5 +53499,94 @@
    }
   },
   "arena_asof": "2026-12-20 08:12 HKT"
+ },
+ "football|2026-12-20T14:00:00Z|Torino|Cagliari": {
+  "summary": "意甲第 16 輪拖連奴主場對卡利亞里，融合模型（47.8% / 29.6% / 22.6%）與主勝 2.05 賠率略偏向主隊，但市場整體對客勝與受讓盤口保持一定防範（Betfair 交易所主勝 2.06、客勝 4.4）。目前僅有卡利亞里 4 名缺陣資訊，拖連奴傷兵與兩隊近況均未提供，資料完整度有限，宜控制注碼。",
+  "risk": "拖連奴傷兵停賽與兩隊近況均缺紀錄，模型預期入球（主 1.54、客 0.97）或未能反映臨場攻守效率。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Torino%20vs%20Cagliari"
+   }
+  ],
+  "p3": [
+   0.478,
+   0.296,
+   0.226
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 21:06 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率 3.7 屬冷門且融合模型僅 22.6%，雖然卡利亞里有傷停，但缺乏拖連奴缺陣與近況數據，難確認冷門是否被低估。",
+   "m": "勝負",
+   "o": 3.7,
+   "ev": -0.1655,
+   "ps": 0.2255
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.451
+  },
+  "flags": [
+   {
+    "fact": "卡利亞里 Joseph Liteta、Mattia Felici、Raphael Kofler 傷缺，Paul Mendy 停賽",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.05 至 -0.20 球",
+    "src": "oddschecker",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 21:06 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-20 20:50 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低至中",
+     "o": 1.714
+    }
+   ],
+   "p3": [
+    0.44,
+    0.31,
+    0.25
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.43
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 13:44 HKT",
+   "lean": [],
+   "p3": [
+    0.46,
+    0.3,
+    0.24
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.44
+   }
+  },
+  "stage": "late"
  }
 }
