@@ -52404,5 +52404,143 @@
    "asof": "2026-12-20 17:48 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-20T14:30:00Z|Rangers|Hearts": {
+  "summary": "蘇超榜首大戰於晏殊球場上演，Rangers 聯賽近 5 場全勝兼休息一週，Hearts 則聯賽 5 連勝兼剛踢完週四歐協聯。傷停名單涉及 Chermiti、Penrice（停賽）、Halkett 與 Milne 等人，但未見官方正選，主力影響仍待確認。融合模型主勝 61.6% 與莊家隱含 60.9% 接近，但主 -1.5 盤口（2.35）及大小 2.5 盤口均需提防低轉化率與體能消耗。",
+  "risk": "Hearts 聯賽 5 連勝且攻力不弱（本地預期入球 1.67），若 Rangers 埋門效率下滑或 VAR／判決爭議影響節奏，主勝與大球皆有失分風險。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Rangers%20vs%20Hearts"
+   }
+  ],
+  "p3": [
+   0.616,
+   0.226,
+   0.158
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低至中",
+    "o": 1.556
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-20 18:18 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "賠率 5.25 雖高於 2.5，但融合模型客勝僅 15.8% 且剛踢完歐協聯，未見足夠證據支持冷門被低估。",
+   "m": "勝負",
+   "o": 5.25,
+   "ev": -0.1687,
+   "ps": 0.1583
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.61
+  },
+  "flags": [
+   {
+    "fact": "Hearts 週四歐協聯對 Pafos 後作輪換備戰，Rangers 則休息一週",
+    "side": "兩隊",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "bet365",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "傷停及疑慮名單包括 Chermiti、Penrice（停賽）、Devlin、Yokota、McCrorie、Miller、Milne 及 Halkett（未見官方正選）",
+    "side": "兩隊",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球，客 -0.1 至 -0.2 球",
+    "src": "WhoScored / The Scotsman",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 18:18 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-20T16:00:00Z|Besiktas|Rizespor": {
+  "summary": "比錫達斯近5場4勝1和排第4，里澤斯堡近5場4勝1負排第9，兩隊近期入球能力不俗，但比錫達斯有Trossard、Agbadou及Ndidi等傷兵，且賽後迎來冬歇。融合模型與莊家隱含勝率高度貼近（主勝約71-72%，大2.5約70-72%），主讓-1.5盤口亦與模型相若，暫無明顯價值可挖。",
+  "risk": "主隊若受Trossard、Agbadou及Ndidi缺陣影響攻守流暢度，或冬歇前留力，可能無法穿-1.5讓球盤。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Besiktas%20vs%20Rizespor"
+   }
+  ],
+  "p3": [
+   0.715,
+   0.168,
+   0.117
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 18:18 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "里澤斯堡賠率7.5且隱含僅約12.5%，雖有冬歇前變數及主隊傷兵，但客場爆冷空間有限，缺乏足夠數據支持冷門值博。",
+   "m": "勝負",
+   "o": 7.5,
+   "ev": -0.134,
+   "ps": 0.1155
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.712
+  },
+  "flags": [
+   {
+    "fact": "比錫達斯 Trossard、Agbadou 傷缺；Topçu、Murillo、Özcan 處於黃牌邊緣",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "Memurlar.Net",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "土超第16輪後迎來12/22至1/14冬歇，比錫達斯取勝可拉近榜首差距",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球",
+    "src": "Hürriyet",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "里澤斯堡 Sagnan、Mocsi 肌肉傷成疑；比錫達斯 Ndidi 傷缺",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "主 -0.1 球，客 -0.1 至 -0.2 球",
+    "src": "Flashscore",
+    "date": "不明",
+    "ok": false
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 18:18 HKT",
+   "odds": []
+  }
  }
 }
