@@ -41529,7 +41529,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-20T13:00:00Z|Samsunspor|Gaziantep": {
   "sp": "football",
@@ -41715,6 +41715,275 @@
     "87'",
     "Penalty - Scored",
     "Agus Medina (Albacete) Penalty - Scored at 87'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-20T13:30:00Z|Feyenoord|Twente": {
+  "sp": "football",
+  "utc": "2026-12-20T13:30:00Z",
+  "lg": "荷甲",
+  "home": "Feyenoord",
+  "away": "Twente",
+  "res": [
+   1,
+   4
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.952,
+    "ps": 0.4555,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 3 比 7，對手表現好啲，模型高估咗呢邊。另外有紅牌（48'），打亂咗比賽。模型估呢注有 46% 會中，即係本身都有 54% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.9,
+    "ps": 0.2478,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 7。打和本身就難估。另外有紅牌（48'），打亂咗比賽。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.4,
+    "ps": 0.2967,
+    "pnl": 2.4,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 3，表現佔優。另外有紅牌（48'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.4,
+    "ps": 0.6835,
+    "pnl": 0.4,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 10 次，入咗 5 球，同模型估計一致。另外有紅牌（48'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.88,
+    "ps": 0.3165,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 10 次，入咗 5 球，屬於正常波動。另外有紅牌（48'），打亂咗比賽。模型估呢注有 32% 會中，即係本身都有 68% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.909,
+    "ps": 0.4846,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 3 比 7，對手表現好啲，模型高估咗呢邊。另外有紅牌（48'），打亂咗比賽。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.8,
+    "ps": 0.5154,
+    "pnl": 0.8,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 3，表現佔優。另外有紅牌（48'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "10",
+    "shotsOnTarget": "3",
+    "wonCorners": "4",
+    "possessionPct": "47.4",
+    "saves": "3",
+    "redCards": "1"
+   },
+   "a": {
+    "totalShots": "17",
+    "shotsOnTarget": "7",
+    "wonCorners": "1",
+    "possessionPct": "52.6",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "9'",
+    "Goal",
+    "Goal! Feyenoord 1, Twente 0. Gjivai Zechiël (Feyenoord) left footed shot from outside the box to the bottom le"
+   ],
+   [
+    "48'",
+    "Red Card",
+    "Second yellow card to Shaqueel van Persie (Feyenoord) for a bad foul."
+   ],
+   [
+    "55'",
+    "Goal",
+    "Goal! Feyenoord 1, Twente 1. Daouda Weidmann (Twente) right footed shot from outside the box to the bottom lef"
+   ],
+   [
+    "65'",
+    "Goal",
+    "Goal! Feyenoord 1, Twente 2. Daouda Weidmann (Twente) right footed shot from the left side of the box to the h"
+   ],
+   [
+    "71'",
+    "Goal",
+    "Goal! Feyenoord 1, Twente 3. Younes Taha (Twente) right footed shot from the centre of the box to the bottom r"
+   ],
+   [
+    "77'",
+    "Goal",
+    "Goal! Feyenoord 1, Twente 4. Kristian Hlynsson (Twente) right footed shot from the centre of the box to the bo"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-20T13:30:00Z|Cambuur|Groningen": {
+  "sp": "football",
+  "utc": "2026-12-20T13:30:00Z",
+  "lg": "荷甲",
+  "home": "Cambuur",
+  "away": "Groningen",
+  "res": [
+   1,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.6,
+    "ps": 0.3608,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 3，雙方表現接近，細節決定勝負。模型估呢注有 36% 會中，即係本身都有 64% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.85,
+    "ps": 0.2539,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 3。打和本身就難估。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.4,
+    "ps": 0.3853,
+    "pnl": 1.4,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 3 比 3，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.4,
+    "ps": 0.661,
+    "pnl": 0.4,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 6 次，但入咗 3 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.88,
+    "ps": 0.339,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 6 次，但入咗 3 球，入波效率異常地高。模型估呢注有 34% 會中，即係本身都有 66% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.556,
+    "ps": 0.5949,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 3，雙方表現接近，細節決定勝負。模型估呢注有 59% 會中，即係本身都有 41% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.3,
+    "ps": 0.4051,
+    "pnl": 1.3,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 3 比 3，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "8",
+    "shotsOnTarget": "3",
+    "wonCorners": "6",
+    "possessionPct": "53.1",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "3",
+    "wonCorners": "7",
+    "possessionPct": "46.9",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "51'",
+    "Goal",
+    "Goal! Cambuur 1, Groningen 0. Sami Bouhoudane (Cambuur) right footed shot from very close range to the centre "
+   ],
+   [
+    "59'",
+    "Goal",
+    "Goal! Cambuur 1, Groningen 1. Tika de Jonge (Groningen) left footed shot from the left side of the six yard bo"
+   ],
+   [
+    "81'",
+    "Goal - Header",
+    "Goal! Cambuur 1, Groningen 2. Thom van Bergen (Groningen) header from the centre of the box to the top left co"
    ]
   ],
   "v": 2,

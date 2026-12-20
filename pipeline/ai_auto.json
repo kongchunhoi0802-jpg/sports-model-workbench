@@ -53927,30 +53927,42 @@
   "arena_asof": "2026-12-20 08:54 HKT"
  },
  "football|2026-12-20T16:30:00Z|OFI Crete|Kalamata": {
-  "summary": "希超 OFI Crete 主場對陣 Kalamata，兩隊近兩星期均無公開具體傷兵或停賽名單，預計首發亦屬正常配置。OFI 近 5 場各項賽事入 8 失 9（包括歐霸盃作客 1-6 負賓菲加），而 Kalamata 近 5 場入 9 失 7 且近 7 場未能零封，雙方近期攻強守弱。融合模型預計大 2.5 球機率為 52.1%，高於 DraftKings 隱含的 45.9%，但 Bet365（1.85）及 Betfair 交易所（1.81）對大 2.5 球的賠率明顯低於 DraftKings，顯示市場並無一面倒睇細。",
-  "risk": "兩隊近期雖多入球及失球，但希超聯賽本身節奏有時偏慢，若雙方轉化率回落仍有機會出現細波。",
+  "summary": "OFI 克里特目前排第 6（7 勝 4 和 3 負）並保持主場不敗，但今場有 Lorenzo Dickmann、Borja González 及 Fotis Koutsoupias 缺陣。卡拉馬達排第 8，傷停情況更嚴重，有 Erik Hamza、Ilias Chatzitheodoridis 停賽，以及 Arnór Sigurðsson 等多名傷兵。融合模型對主勝（53.9%）與 DraftKings 隱含勝率（53.3%）基本一致，但大小球分歧較大，模型睇好大 2.5（52.1%）高於 DraftKings（45.9%），不過 Bet365（1.85）及 Betfair（1.81）大球賠率已明顯低於 DraftKings。",
+  "risk": "主隊缺陣多名主力加上客隊傷停嚴重，可能令雙方進攻組織與轉化效率下降，導致入球數低於預期。",
   "src": [
    {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=OFI%20Crete%20vs%20Kalamata"
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjXEDUV5Cda1hNUtMLj2JMaHsHDfdBpZTAKVO3MCyXz9LIJk8YxL20hwoqk2Hq63nRwfm-wBkuSX2Qd931HeSO7xPWhP1PKzQaIckT03VIf9C_hCmFB8CZEONKjlU-cmATQyPf0Qm9JKDlUOugUJlc"
+   },
+   {
+    "t": "stoiximan.gr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhJ1f1NR87zveI94pJA1heFVXgzE8SmLjm7iAVHAFMikGixfvKrsrw4oNlDuiULARoggy1b3Xis8JdaiuR0c1X7n4MDARAiKdEOoduI1R_9ZJgs-FSqHn-93he3Bs="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTOmDiWlBot8c9CJNjJhs9p-2YHCjbBKS2EGUtbNzvAfs_IlS0-6CRPj0lPkjtF4p9GE3e_Hay1UUSsmiS_V5_bjzGtoTyKtUUs1_zoGKtvcNldkOiG_rfMUvhNOrMjZnGK3BJ8piUF17COoZzDVWRQGQC_R8zO78Bf2wZ"
+   },
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0F388xCw5Pxn8M2UkhfJ8eB_nJGVv14yVKzWmljKcQExDDiCrbNTBYZiPUAo8mQWl45PKDSvq9A4D2hVNEocnlJyyytVNL6jVoLQGblLufP2DHOF2k16uw1aGCs9mApMf-oFo5Q=="
    }
   ],
   "p3": [
-   0.53,
+   0.54,
    0.26,
-   0.21
+   0.2
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-20 23:23 HKT",
+  "asof": "2026-12-20 23:37 HKT",
   "lu": false,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
-   "view": "不確定",
-   "why": "客隊近 5 場只輸 1 場兼有一定入球能力，但主隊整體排名較高（第 6 對第 8）且無主力確定缺陣，冷門客勝賠率雖高但未見明確被低估的具體因素。",
+   "view": "不值博",
+   "why": "卡拉馬達除排第 8 實力較遜外，更有 Erik Hamza、Ilias Chatzitheodoridis 停賽及 Arnór Sigurðsson 等多名傷兵，作客面對主場不敗嘅 OFI 克里特缺乏冷門條件。",
    "m": "勝負",
    "o": 4.7,
    "ev": -0.0494,
@@ -53958,23 +53970,38 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.52
+   "over": 0.5
   },
   "flags": [
    {
-    "fact": "OFI Crete 於 2026-12-10 歐霸盃作客 1-6 大敗俾賓菲加",
+    "fact": "OFI 克里特有 Lorenzo Dickmann、Borja González 及 Fotis Koutsoupias 傷缺避戰（Stoiximan Nation 2026-12-17 報道）。",
     "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 +0.1 球",
-    "src": "Flashscore",
-    "date": "2026-12-10",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "Stoiximan Nation",
+    "date": "2026-12-17",
+    "ok": true
+   },
+   {
+    "fact": "卡拉馬達有 Erik Hamza、Ilias Chatzitheodoridis 停賽，以及 Arnór Sigurðsson 等多名傷兵缺陣（Stoiximan Nation 2026-12-17 報道）。",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.5 球",
+    "src": "Stoiximan Nation",
+    "date": "2026-12-17",
     "ok": true
    }
   ],
   "conflict": "",
-  "veto": [],
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "雙方各有重要傷停，尤其卡拉馬達有 Arnór Sigurðsson 等多名傷兵及兩人停賽，OFI 亦缺三名球員，模型未完全計入進攻創造力受損嘅影響，故不盲目追捧大 2.5。"
+   }
+  ],
   "xp": {
-   "asof": "2026-12-20 23:22 HKT",
+   "asof": "2026-12-20 23:37 HKT",
    "odds": [
     {
      "m": "大小",
@@ -53986,39 +54013,48 @@
    "news": {
     "flags": [
      {
-      "fact": "OFI Crete 近 5 場各項賽事 3 勝 1 和 1 負（入 8 失 9）",
+      "fact": "OFI克里特有Lorenzo Dickmann、Borja González及Fotis Koutsoupias避戰",
       "side": "主",
       "impact": "中",
       "rng": "",
-      "src": "SoccerVital",
-      "date": "2026-12-20",
+      "src": "Stoiximan Nation",
+      "date": "2026-12-17",
       "ok": true
      },
      {
-      "fact": "Kalamata 近 5 場 2 勝 2 和 1 負（入 9 失 7），近 7 場無零封",
+      "fact": "卡拉馬達有Erik Hamza、Ilias Chatzitheodoridis停賽，以及Arnór Sigurðsson等多名傷兵",
       "side": "客",
-      "impact": "中",
+      "impact": "大",
       "rng": "",
-      "src": "SoccerVital",
-      "date": "2026-12-20",
+      "src": "Stoiximan Nation",
+      "date": "2026-12-17",
       "ok": true
      },
      {
-      "fact": "OFI Crete 喺歐霸盃作客 1-6 大敗俾賓菲加",
+      "fact": "OFI克里特排3-4-2-1陣式，由Nikos Christogeorgos把守最後一關，配合球員包括Christos Sielis、Dimitrios Nikolaou及Krešimir Krizmanić等",
       "side": "主",
       "impact": "小",
       "rng": "",
-      "src": "Flashscore",
-      "date": "2026-12-10",
-      "ok": true
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
      },
      {
-      "fact": "希超積分榜 OFI 排第 6（24 分），Kalamata 排第 8（19 分）",
-      "side": "兩隊",
-      "impact": "小",
+      "fact": "OFI克里特由Christos Kontis領軍，近期陣容有進行傷病後嘅人員調整",
+      "side": "主",
+      "impact": "中",
       "rng": "",
-      "src": "SoccerVital",
-      "date": "2026-12-20",
+      "src": "Stoiximan Nation",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "OFI克里特聯賽排名第6（7勝3負4和），正保持主場不敗氣勢爭奪前四；卡拉馬達則排第8",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "Stoiximan Nation",
+      "date": "2026-12-19",
       "ok": true
      }
     ],
@@ -54026,69 +54062,24 @@
     "p3": null
    },
    "data": {
-    "flags": [
-     {
-      "fact": "Kalamata 兩名球員停賽：Erik Hamza（紅牌，中場）及 Ilias Chatzitheodoridis（黃牌累積，後衛）確認缺陣今場對 OFI 賽事。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.2 至 -0.4 球",
-      "src": "Flashscore / FotMob",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "Kalamata 多名進攻及中場球員傷缺，包括 Kenneth Vargas、Arnór Sigurðsson 及 Marcelino Carreazo。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "Betzona / FotMob",
-      "date": "2026-12-19",
-      "ok": true
-     },
-     {
-      "fact": "OFI Crete 正選後衛 Lorenzo Dickmann 繼續因傷缺陣，但中場 Andreas Bouchalakis 與後衛 Borja González 已回歸大軍名單。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.0 至 -0.1 球",
-      "src": "Betzona",
-      "date": "2026-12-19",
-      "ok": true
-     }
-    ],
-    "veto": [
-     {
-      "m": "大小",
-      "s": "大",
-      "why": "Kalamata 停賽及傷缺多名進攻球員（Hamza 紅牌停賽，Vargas、Sigurðsson 等傷缺），客隊入球能力受損，配合 OFI 近 5 場主場/聯賽多次開小 2.5，模型預期大 2.5 達 52.1% 略嫌樂觀。"
-     }
-    ],
-    "p3": [
-     0.545,
-     0.255,
-     0.2
-    ]
+    "flags": [],
+    "veto": [],
+    "p3": null
    }
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-20 22:09 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "主勝",
-     "conf": "低至中",
-     "o": 1.8
-    }
-   ],
+   "asof": "2026-12-20 23:23 HKT",
+   "lean": [],
    "p3": [
-    0.554,
-    0.254,
-    0.192
+    0.53,
+    0.26,
+    0.21
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.506
+    "over": 0.52
    }
   },
   "first": {
