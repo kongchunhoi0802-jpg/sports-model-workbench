@@ -54727,5 +54727,164 @@
   "nd": true,
   "veto": [],
   "xp": null
+ },
+ "football|2026-12-21T20:00:00Z|Chelsea|Aston Villa": {
+  "summary": "車路士防線受傷兵困擾，James 及 Hato 缺陣，前線 Joao Pedro 復操有望候命；維拉近期 5 場不敗且火力極旺，但中後場有 Goretzka、Onana 及 Lindelöf 傷缺。雙方防線皆非完整且對攻意圖強烈，主隊讓半球平水受制於客隊近期強勢進攻。",
+  "risk": "維拉近期賽事大開大合且失球偏多，車路士若提高前線把握力有機會早段拉開比分，令客隊受讓或爆冷空間受壓。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Chelsea%20vs%20Aston%20Villa"
+   }
+  ],
+  "p3": [
+   0.47,
+   0.26,
+   0.27
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-21 04:05 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "維拉近況火力充沛，但客勝賠率 3.3 對應莊家隱含勝率高於模型估算，加上 Goretzka 及 Onana 缺陣削弱中場攔截，價值未算突出。",
+   "m": "勝負",
+   "o": 3.3,
+   "ev": -0.1453,
+   "ps": 0.259
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  },
+  "flags": [
+   {
+    "fact": "維拉中場主力 Goretzka（傷缺3-4週）及 Lindelöf 傷缺，加上 Onana 長期缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "Premier League",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "車路士 James、Hato、Emegha、Anselmino 傷缺，防線人手調配受限",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "The Standard",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 04:05 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-21T20:00:00Z|Ath Bilbao|Betis": {
+  "summary": "畢爾包近5場3勝2和不敗且僅失2球，防線穩健；貝迪斯同樣近5場3勝2和但攻強守弱，且有多名主力傷缺（安東尼、施巴路斯、羅素素等），好在費普復出。融合模型與莊家隱含勝率接近，主勝約五成，讓球主 -0.5 與大2.5均屬微弱優勢但缺乏明顯超值邊際。",
+  "risk": "貝迪斯進攻端仍有高波幅比賽紀錄（如6-5對馬體會），若早段互轟或主隊轉化率下滑將影響盤路。",
+  "src": [
+   {
+    "t": "obnews.co",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIkb8yyMKTQD1MvRagRbahvYE9cMzJTdtbOmDFAnrva3n0SIvKawlMdcX9hhvQyR1a4ftR36TKtDUDvYQaUlSJt8J4HBonp6wWIx40eC2JNqod_-Z4_OFVMsEGtykGat7bHGW0FzaWB0ALwsnJ0L4dEqRF8QQPF_8_9Kc2GaflraoruCKHAdRodLPxM1fnrheOFBcqQaeuFDFalqRtn-SbXyQWVKmBJvoBs230Puf9tOKq6tDYlwqa4Xhx8BWSBgmwKhnOM7PIW9D-1qoi8u1mRYCVN1tvGVIpstfSm8Do_BWiOESvv0GcRifKveJO"
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIC62nXjSFE6bmi-UAA1Ho2eMY4LUHbEcIiUD8gaRHVqlHZUFxYH2jY-V4lyrlBZrONef84E7jE7m2bR3AHi1qXScZ-058uaTmhAtGimEQ89ioWYLI1Stn7TaUgU3ZFi3-Nwqb-zip2qHqR7Oil43UeQVOnmEmjNGiARldpD1bUq67DCVx124q6VWIeGtmdWPyy6BexlxTqby1VnPMqIIt34M8aGZ9vLI4jDJRprijs9ZIvx0BuaXB_WNkaog="
+   },
+   {
+    "t": "sofascore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzgtfyorS2c7heP_ep2FIuN9KBYfebJy9UyGWBsuMsPVfOUDR5X7D3ymL5S87tn6lSdfXx0FBe0quQu2p_45bUR1kFdvzTwDWosFwXYe-J5UfHkYcaA45fTXeI0wyMvKxzI-a4eIIYBRneO2MoTO-ae1TC0RJ9r-17M2Htg4ue"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrvvWZ7r6SCPfvnNCX_MHjv71P6upgqMgnecGRypO3Nu47B9AdtMJIdA6P0ofwI6WBUQtmfcU0pFJ6gxzwl4NKPNVD8qkU9RSFxHr2ogPAJpqQbTlkCBbB61EL6mv_ZGpqFUW5aZUbnlpFqVKJDK0H0sJ_Leha9E4wR_SogaBu7abGsAN6WNyRW1D7cLCWfef8mpxfe3M082XIxOvXFM2SbWlWzK4_5GgkcwlgCKH-gxsSwJpB6aw_eaKtgmjdYrqoCblIfjjS8-9p7ujpsg=="
+   }
+  ],
+  "p3": [
+   0.52,
+   0.25,
+   0.23
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低至中",
+    "o": 1.909
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-21 04:06 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "貝迪斯傷兵名單較長且欠缺明確盤口折讓，客勝隱含與模型支持度皆偏低。",
+   "m": "勝負",
+   "o": 3.75,
+   "ev": -0.1193,
+   "ps": 0.2349
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.56
+  },
+  "flags": [
+   {
+    "fact": "貝迪斯安東尼、施巴路斯、羅素素、科瑙斯及華倫天高美斯傷缺（2026-12-20 公佈）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.15 至 -0.35 球",
+    "src": "Tezzbuzz",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "貝迪斯費普傷癒復出（2026-12-20 公佈）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.05 至 +0.15 球",
+    "src": "Tezzbuzz",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "畢爾包古路薩達、艾基盧斯、耶利艾華利斯因傷缺陣（2026-12-20 公佈）",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.20 球",
+    "src": "Tezzbuzz",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "貝迪斯因塞維利亞打吡違規事件遭反暴力委員會提議重罰並關閉主場一個月（2026-12-16 公佈）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 0.00 至 -0.10 球",
+    "src": "WhoScored",
+    "date": "2026-12-16",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 04:06 HKT",
+   "odds": []
+  }
  }
 }
