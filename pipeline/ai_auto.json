@@ -47911,49 +47911,6 @@
   "stage": "late",
   "bed": 1
  },
- "football|2026-12-20T12:30:00Z|Darmstadt|Greuther Furth": {
-  "summary": "搜尋資料中完全缺乏最近兩星期內、有明確日期嘅傷兵、停賽、首發陣容或近況數據（僅得一條日期不明嘅改期消息指賽事由12月19日改至20日）。由於資料不足，唔對概率作人為調整，亦唔提供任何傾向或否決，維持融合模型基礎（主勝40.2%、和27.8%、客勝32.0%；大2.5球54.9%）。",
-  "risk": "雙方傷兵、停賽同首發名單完全不明，賽前60分鐘公佈正式陣容後盤口可能出現重大變動。",
-  "src": [
-   {
-    "t": "stubhub.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT60lXzDKQipk4jRYEy1hlvhMUs5l03tzwXeWqBcXtk8gmKlc-GHz20K6yUNFk6vk68UBJZd1C6oB5S_0ugnrtIz_19eS5EMJn_z14J9_c3Uoyp_L1z-u36C2pXw_kAf7g4TZ3PMHxijKyhLGF6kNfD5XioQAc7SSahFfhZQYQPizxa3qYts5v"
-   },
-   {
-    "t": "bundesliga.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh_tTEl-mDgZMUM3mFM_wXz4fj-6yUb3qIE85IW0mi8ZjQSMd44JKDpSOBZS4PPiAUlpcwHtM2mPB4SFbQ3EccN_VxS6B3M53p4eSDJJqmGxqsFfWhoRnq-_vvfxqqsTIyt5lX8uZ4NqGYskYa5nYDPAb3JK7tSsJ3s1oV47jPPsRnQagydCsfaE2itg4dQ9Z74zY08p32CLwBGuUon3PQ_XzLj6Y="
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-20 03:58 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "客勝賠率3.0，融合模型（32.0%）略高於莊家隱含機率（31.6%），但因缺乏雙方陣容同傷停資料，無法確認有否實際價值。",
-   "m": "勝負",
-   "o": 3.0,
-   "ev": -0.0398,
-   "ps": 0.3201
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.549
-  },
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-20 03:58 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-20T16:30:00Z|Arsenal|Man United": {
   "summary": "阿仙奴榜首主場迎戰排第19位、由普捷天奴執教嘅曼聯，但主隊主力沙卡因大腿傷缺陣，對右路進攻創造力構成一定打擊；曼聯則有多名中後場球員缺陣，防線嚴重殘缺。融合模型預測主勝 71.1%（高於莊家隱含 69.0%）及大 2.5 球 68.0%（高於莊家隱含 65.6%），惟考慮到沙卡缺陣，主隊預期入球或略低於模型估算，盤口分歧唔大。",
   "risk": "沙卡缺陣令阿仙奴前場突破及轉化率下跌，或令賽事比預期膠著。",
@@ -52649,5 +52606,216 @@
    }
   },
   "arena_asof": "2026-12-20 08:28 HKT"
+ },
+ "football|2026-12-20T12:30:00Z|Darmstadt|Greuther Furth": {
+  "summary": "達斯泰特（第 15 位、16 分，主場近 6 場不敗）對菲爾特（第 17 位、13 分，作客近 6 場未贏），雙方均有傷兵困擾。菲爾特缺陣人數較多（Maxim Dal、Shinta Appelkamp、Sacha Banse，Hendry Blank 成疑但仍列於預計首發），達斯泰特則有 Verkooijen、Marseiler 及倦勤的 Duijvestijn、Brunst。融合模型與莊家賠率分歧有限，大球 2.5 雖有 54.9% 融合概率，但考量歷史回報與低轉化率風險後未見明顯優勢。",
+  "risk": "菲爾特多名主力缺陣或成疑若最終未上，客軍攻守可能進一步下滑，同時兩隊轉化率若偏低會拖累 2.5 大球。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Darmstadt%20vs%20Greuther%20Furth"
+   }
+  ],
+  "p3": [
+   0.415,
+   0.276,
+   0.309
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 19:19 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客隊賠率 3.15 且作客近 6 場未贏、傷兵較多，雖融合模型略高於隱含勝率，但缺乏足夠低估證據支持冷門值博。",
+   "m": "勝負",
+   "o": 3.15,
+   "ev": 0.0082,
+   "ps": 0.3201
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.525
+  },
+  "flags": [
+   {
+    "fact": "菲爾特 Maxim Dal、Shinta Appelkamp、Sacha Banse 缺陣，Hendry Blank 成疑但仍出現在 FotMob 預計首發（存在矛盾）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "Flashscore / FotMob",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "達斯泰特 Lance Duijvestijn（膝）、Alexander Brunst（髖）倦勤，另報 Nicolas Verkooijen、Luca Marseiler 傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "Flashscore / FotMob",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "菲爾特主帥 Heiko Vogel 受 4 人缺陣影響需調整陣容",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "src": "FootballPredictions",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 19:19 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.833
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "達斯泰特缺陣：Nicolas Verkooijen、Luca Marseiler（均傷）；菲爾特缺陣：Maxim Dal（傷）",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "達斯泰特 Lance Duijvestijn（膝）、Alexander Brunst（髖）倦勤；菲爾特 Hendry Blank 成疑，Shinta Appelkamp、Sacha Banse 缺陣",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "Flashscore",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "菲爾特主帥 Heiko Vogel 受 4 人缺陣影響調動",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "FootballPredictions",
+      "date": "2026-12-20",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.402,
+     0.278,
+     0.32
+    ]
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-20 03:58 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.549
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 03:58 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.549
+   }
+  },
+  "stage": "late"
+ },
+ "football|2026-12-20T17:30:00Z|St. Gilloise|Club Brugge": {
+  "summary": "比甲第15輪榜首大戰，主隊 St. Gilloise（14輪38分第1）主場迎戰 Club Brugge（14輪34分第2）。傷兵方面主隊有 Chambaere、Biondic、Mac Allister（日期不明），客隊則有 Ordóñez 缺陣，兩隊均無確認停賽。融合模型與莊家隱含勝率相近，主勝 2.25 屬輕微熱門，客勝 2.85 屬冷門；考慮兩隊防線皆有缺陣及榜首戰緊湊度，微調概率後未見明顯高期望值單邊優勢。",
+  "risk": "兩隊防線均有傷兵且大球盤口偏低水（1.53），若榜首戰踢得保守或埋門效率偏低，大 2.5 容易失手。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=St.%20Gilloise%20vs%20Club%20Brugge"
+   }
+  ],
+  "p3": [
+   0.415,
+   0.255,
+   0.33
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 19:19 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "Club Brugge 聯賽僅 2 負且排第 2，客勝 2.85 具一定防守韌性，但 Ordóñez 缺陣及客場對榜首缺乏足夠證據支持明確值博。",
+   "m": "勝負",
+   "o": 2.85,
+   "ev": -0.0517,
+   "ps": 0.3328
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.615
+  },
+  "flags": [
+   {
+    "fact": "Club Brugge 傷兵為 Ordóñez，防線人手受影響（日期不明，未見停賽）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "St. Gilloise 傷兵包括 Chambaere、Biondic、Mac Allister，預計首發未見官方確認",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "St. Gilloise 上輪（12/13 對 Mechelen）正選含 Sykes、Kričfaluši、Schoofs，與預計首發大致重疊",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 0.05 球",
+    "src": "Starting11",
+    "date": "2026-12-14",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 19:19 HKT",
+   "odds": []
+  }
  }
 }
