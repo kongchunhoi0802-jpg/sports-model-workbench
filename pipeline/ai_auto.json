@@ -54598,5 +54598,86 @@
    }
   },
   "stage": "late"
+ },
+ "football|2026-12-20T20:00:00Z|La Coruna|Real Madrid": {
+  "summary": "皇家馬德里作客拉科魯尼亞，融合模型與盤口均明顯偏向客勝及大球，但皇馬中後場有多名傷兵（Raúl Asencio、Dean Huijsen、Rodrygo 缺陣），加上拉科魯尼亞近 4 場不敗但場場失球，防守端存在變數。主勝賠率偏高（10–13 倍），在客隊防線受創下屬冷門觀察對象，惟整體實力與交鋒紀錄差距仍大。",
+  "risk": "皇馬防線缺人（Asencio、Huijsen 缺陣）或令拉科魯尼亞取得破蛋甚至反擊機會，影響零封與讓球盤。",
+  "src": [
+   {
+    "t": "365scores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYu7zypUCKTEydTgMhybdpBaFV_umw1Om0pVlp2ADem1wmrAL5ayi6fZFXGRdFUd-zh1mO8_0dJKdr-hVam8SB1WRGjZL8w6RHqX79ZiHAMQBAWD-zLCzJ8FvVPT0RhAeLOs5VbL1AwGxNG3wOwRBdTvA_oHkrtK1QDwclyL4="
+   },
+   {
+    "t": "youtube.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5OpcebMFqlqNc3nHXT98GfdlKu7y0NreHQ3X2DxzRxblDC7ctjvghs7AL_ErcmzRWeZyanby51TYd9hKrVOf0M51A6IDUvJK1nm2TgiXQ7Auq8x6nOlpgFRHKtnX26DME"
+   },
+   {
+    "t": "sofascore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrlx0pMnNFTOhk8F49hCgcajHmw32czbPxMEQnSM0d9n-O_CzqjV0SlBhyV8lktTfhObltK1-AM9BVmyYisaUGNQMJx3hkOcAJOaHUOPmO9VlN7Zs7jUGLZLQZAMu6XLG9IvG3WCDa7K7T80845vuGeutxCYNa5yBTJdirwchPJLXqNPSsYiTHMA=="
+   }
+  ],
+  "p3": [
+   0.08,
+   0.14,
+   0.78
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低至中",
+    "o": 1.33
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-21 01:39 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "雖然皇馬有多名後防與鋒線傷兵，但拉科魯尼亞近 5 場場場失球且對賽劣勢明顯，10 倍以上主勝期望值仍偏低。"
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.739
+  },
+  "flags": [
+   {
+    "fact": "皇馬後衛 Raúl Asencio 斷腿及 Dean Huijsen 膝傷缺陣，Rodrygo 亦因膝傷缺席",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球，主 +0.1 至 +0.25 球",
+    "src": "Sports Mole / Flashscore",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "拉科魯尼亞 Jose Gimenez 停賽、Bright Ede 腿筋傷缺，Yeremay Hernandez 與 Zakaria Eddahchouri 成疑",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "Sports Mole / Oddschecker",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "拉科魯尼亞近 5 場場場有失球，而皇馬近 5 場攻入 15 球",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "總入球 +0.1 至 +0.3 球",
+    "src": "Sofascore",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 01:39 HKT",
+   "odds": []
+  }
  }
 }

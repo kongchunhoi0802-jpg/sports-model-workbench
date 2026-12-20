@@ -43424,5 +43424,259 @@
   "ev": [],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-20T15:30:00Z|Nacional|Moreirense": {
+  "sp": "football",
+  "utc": "2026-12-20T15:30:00Z",
+  "lg": "葡超",
+  "home": "Nacional",
+  "away": "Moreirense",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.45,
+    "ps": 0.3513,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。模型估呢注有 35% 會中，即係本身都有 65% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.0,
+    "ps": 0.3096,
+    "pnl": 2.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.15,
+    "ps": 0.3391,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。模型估呢注有 34% 會中，即係本身都有 66% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.35,
+    "ps": 0.4079,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共射門 29 次、射正 7 次，兩個門將救咗 5 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.541,
+    "ps": 0.5921,
+    "pnl": 0.541,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.3,
+    "ps": 0.3868,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.541,
+    "ps": 0.6132,
+    "pnl": 0.541,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "19",
+    "shotsOnTarget": "3",
+    "wonCorners": "6",
+    "possessionPct": "67",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "10",
+    "shotsOnTarget": "4",
+    "wonCorners": "2",
+    "possessionPct": "33",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "2'",
+    "Goal",
+    "Goal! CD Nacional 0, Moreirense 1. Leonardo Vonic (Moreirense) left footed shot from the centre of the box to "
+   ],
+   [
+    "71'",
+    "Goal",
+    "Goal! CD Nacional 1, Moreirense 1. Allen Obando (CD Nacional) right footed shot from the centre of the box to "
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-20T15:30:00Z|Panathinaikos|Iraklis": {
+  "sp": "football",
+  "utc": "2026-12-20T15:30:00Z",
+  "lg": "希超",
+  "home": "Panathinaikos",
+  "away": "Iraklis",
+  "res": [
+   3,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.143,
+    "ps": 0.8373,
+    "pnl": 0.14300000000000002,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 9 比 2，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 8.5,
+    "ps": 0.1087,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 9 比 2。打和本身就難估。模型估呢注有 11% 會中，即係本身都有 89% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 16.0,
+    "ps": 0.054,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 9，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 5% 會中，即係本身都有 95% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.44,
+    "ps": 0.6734,
+    "pnl": 0.44,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.7,
+    "ps": 0.3266,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -2.5,
+    "o": 2.15,
+    "ps": 0.4187,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 9 比 2，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 2.5,
+    "o": 1.606,
+    "ps": 0.5813,
+    "pnl": 0.606,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 2 比 9，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "19",
+    "shotsOnTarget": "9",
+    "wonCorners": "8",
+    "possessionPct": "68.9",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "4",
+    "shotsOnTarget": "2",
+    "wonCorners": "2",
+    "possessionPct": "31.1",
+    "saves": "6",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "48'",
+    "Goal",
+    "Cyriel Dessers (Panathinaikos) Goal at 48'"
+   ],
+   [
+    "56'",
+    "Goal",
+    "Andrews Tetteh (Panathinaikos) Goal at 56'"
+   ],
+   [
+    "80'",
+    "Goal",
+    "Vicente Taborda (Panathinaikos) Goal at 80'"
+   ],
+   [
+    "90'+2'",
+    "Goal",
+    "Pedro Marques (Iraklis) Goal at 90'+2'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
