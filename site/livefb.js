@@ -179,7 +179,7 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
 
   <details class="fold small"><summary>紙上測試 ${esc(T.ver||'v2')}：${r.n} 個計成績（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}`:''}）</summary>
   <p class="mut">${esc(T.ver||'v8')} 由 12 月 18 日晚開始計（頭 30 分鐘唔出、模型只佔兩成意見、其餘跟市場），同舊版本分開，唔會加埋。夠 100 注已結算先下結論。</p>
-  <ul class="tt-sum"><li><b>三重確認</b>：${one(T.tri_rec)}</li>${sum('雙重確認（冇市場郁動）',T.duo2_rec)}${sum('單方法',T.single)}${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}${sum('跟市場',bs['跟市場'])}${T.by_side?sum('大',T.by_side['大'])+sum('細',T.by_side['細']):''}${T.by_ss?Object.entries(T.by_ss).filter(([k,v])=>v.n).map(([k,v])=>`<li class="mut">${esc(k)}：${one(v)}</li>`).join(''):''}
+  <ul class="tt-sum"><li><b>三重確認</b>：${one(T.tri_rec)}</li>${sum('雙重確認（冇市場郁動）',T.duo2_rec)}${sum('單方法',T.single)}${T.filt_rec?sum('篩選版（只雙重確認、賠率 '+T.filt_odds[0]+'–'+T.filt_odds[1]+'、避開尾段同可疑訊號）',T.filt_rec):''}${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}${sum('跟市場',bs['跟市場'])}${T.by_side?sum('大',T.by_side['大'])+sum('細',T.by_side['細']):''}${T.by_ss?Object.entries(T.by_ss).filter(([k,v])=>v.n).map(([k,v])=>`<li class="mut">${esc(k)}：${one(v)}</li>`).join(''):''}
   ${skTxt}
   ${(T.prev||[]).filter(p=>p.rec&&p.rec.n).map(p=>{const x=ssTxt(p.ss);return `<li class="mut"><b>${esc(p.ver)}（${esc(p.note)}）</b>：${one(p.rec)}${x?`（${x}）`:''}</li>`;}).join('')}</ul>
   ${T.wl?`<p class="mut"><b>聯賽白名單</b>：${T.wl.map(esc).join('、')}。青年、後備、女子、友誼賽一律唔做。</p>`:''}

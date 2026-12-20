@@ -447,8 +447,15 @@ def verdict(o):
 
 def one(o): return (f"市場跟咗 {o['clv_up']}/{o['clv_n']} 次（3 分鐘後平均 {o['clv']*100:+.1f}%）；" if o['clv_n'] else '') + f"{o['settled']} 注已結算，中 {o['win']}，回報 {(o['roi'] or 0)*100:+.1f}%"
 
+FILT_ODDS = (1.75, 2.50)   # 篩選版賠率範圍（起始值，未經足夠樣本驗證，之後按結果調整）
+FILT_BAD = ('已停用', '尾段', '利記', '青年後備', '冇技術統計', '賽前盤用其他莊家', '疑似延遲', '時間差作廢', '同場重複')
+def filt_ok(r):
+    """篩選版（只係另一個統計組，唔影響記錄同推送）：只要雙重確認、賠率喺範圍、避開尾段同可疑／低質素訊號"""
+    t = (r['tags'] or '').split(',')
+    return '雙重確認' in t and not any(b in t for b in FILT_BAD) and r.get('odds') is not None and FILT_ODDS[0] <= r['odds'] <= FILT_ODDS[1]
+
 def groups():
-    cols = ['ts', 'res', 'pnl', 'p', 'src', 'side', 'tags', 'clv', 'g3', 'cnt', 'ver']
+    cols = ['ts', 'res', 'pnl', 'p', 'src', 'side', 'tags', 'clv', 'g3', 'cnt', 'ver', 'odds', 'minute']
     T = [dict(zip(cols, r)) for r in db.execute('SELECT %s FROM tt_tips' % ','.join(cols)).fetchall()]
     V = [r for r in T if r['ver'] == VER and r['cnt']]
     G = {'全部': V}
@@ -456,6 +463,7 @@ def groups():
     for s_ in ('大', '細'): G[s_] = [r for r in V if (r['side'] or '大') == s_]
     for t in TAGS: G[t] = [r for r in V if t in (r['tags'] or '').split(',')]
     G['單方法'] = [r for r in V if '雙重確認' not in (r['tags'] or '').split(',')]
+    G['篩選版'] = [r for r in V if filt_ok(r)]
     return T, G
 
 def miles():
@@ -568,7 +576,7 @@ def summary(c):
                 duo=[dict(ts=r['ts'], tid=r['tid'], match=r['match'], lg=r['lg'], line=r['line'], odds=r['odds'], minute=r['minute'], sc=[r['gh'], r['ga']], side=r['side'] or '大',
                           fin=[r['fh'], r['fa']] if r['fh'] is not None else None, res=r['res'], pnl=r['pnl'], src=r['src'], book=r['book'], me=r['me'], ae=r['ae'], tg=r['tg'], cnt=r['cnt'],
                           g3=r['g3'], clv=r['clv'], ver=r['ver'], da10=r['da10']) for r in T if '雙重確認' in r['tg'] and time.time() - r['ts'] < 4 * 3600][:12],
-                wl=WL, wsh=S.get('wsh'), t_min=T_MIN, lag=S.get('lag'), lag_max=LAG_MAX, quiet=QUIET, single=_rec([r for r in V2c if '雙重確認' not in r['tg']]),
+                wl=WL, wsh=S.get('wsh'), t_min=T_MIN, lag=S.get('lag'), lag_max=LAG_MAX, quiet=QUIET, single=_rec([r for r in V2c if '雙重確認' not in r['tg']]), filt_rec=_rec(groups()[1]['篩選版']), filt_odds=FILT_ODDS,
                 tri_rec=_rec([r for r in V2c if '三重確認' in r['tg']]), duo2_rec=_rec([r for r in V2c if '雙重確認' in r['tg'] and '三重確認' not in r['tg']]),
                 duo_rec=_rec([r for r in T if '雙重確認' in r['tg'] and r['cnt'] and r['ver'] == VER]),
                 kg=round(kg, 3), glb_min=GLB_MIN, kg0=KG0, st_n=3180, st_live=sum(1 for v in S.get('st', {}).values() if v[1]), cb_min=CB_MIN,
