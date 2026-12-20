@@ -144,6 +144,17 @@ for k, v in OH.items():
         if r: v['o_now'] = best(r)[0]; v['ai_now'] = ai_chk(MM[k][1], r)
 OH = {k: v for k, v in OH.items() if ts(v) > now - dt.timedelta(days=120)}
 json.dump(OH, open(OF, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+# 已開波嘅精選（12/21 起）：開波後 4 個鐘內、未有結果，網站會按時間自動收走
+PL = []
+for src_, Hx in (('one', OH), ('pk', H)):
+    for k, v in Hx.items():
+        st0 = ts(v)
+        if not (now - dt.timedelta(hours=4) < st0 <= now + dt.timedelta(minutes=20)): continue
+        if ((TM.get(k) or {}).get('res')) or any(z['k'] == k for z in PL): continue
+        sp_, _, hm, aw = k.split('|', 3)
+        PL.append({'k': k, 'sp': sp_, 'utc': v['utc'], 'home': hm, 'away': aw, 'lg': (MM.get(k, (0, {}))[1] or {}).get('lg') or v.get('lg'),
+                   'm': v['m'], 's': v['s'], 'line': v.get('line'), 'o': v['o'], 'ps': v.get('ps'), 'one': src_ == 'one'})
+D['pk_live'] = sorted(PL, key=lambda z: z['utc'])
 S1 = [v for v in OH.values() if v.get('pnl') is not None]
 D['one'] = {'rule': ONE, 'from': '2026-12-20', 'now': sorted([dict(v, k=k) for k, v in OH.items() if v.get('pnl') is None and ts(v) > now], key=lambda v: v['utc']),
             'rec': {'n': len(S1), 'win': sum(1 for v in S1 if v['pnl'] > 0), 'push': sum(1 for v in S1 if v['pnl'] == 0), 'pnl': round(sum(v['pnl'] for v in S1), 2)},
