@@ -51980,5 +51980,125 @@
   },
   "arena_asof": "2026-12-20 08:59 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-20（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：西乙　主隊 Castellon 對 客隊 Granada，開賽 UTC 2026-12-20T20:00:00Z\n本地模型預期入球：主 1.85　客 0.5\n- 勝負 主勝 ：賠率 1.426，莊家隱含 66.4%，融合模型 67.5%\n- 勝負 和 ：賠率 4.7，莊家隱含 20.1%，融合模型 19.8%\n- 勝負 客勝 ：賠率 7.0，莊家隱含 13.5%，融合模型 12.6%\n- 大小 大 2.5：賠率 1.69，莊家隱含 55.4%，融合模型 60.8%\n- 大小 小 2.5：賠率 2.1，莊家隱含 44.6%，融合模型 39.2%\n- 讓球 主 -1.5：賠率 2.1，莊家隱含 43.9%，融合模型 42.6%\n- 讓球 客 1.5：賠率 1.645，莊家隱含 56.1%，融合模型 57.4%\n本系統過往實盤（模型推介）：大小 實盤 120 注、回報 -3.2%；勝負 實盤 67 注、回報 -14.3%；讓球 實盤 48 注、回報 -1.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次評估大球嗰陣要多加防範低轉化率球隊嘅攻力，避免過度樂觀推介大波。 / 下次要留意對面門將撲救率同埋高賠率／低水盤口嘅期望值，唔好淨睇射門量就當穩食。 / 下次要留意兩隊進攻創造力偏低嘅情況，評估大小波時唔好盲目過分樂觀。 / 下次揀大小盤唔好只睇估計機率過 50%，要再對照兩隊實際射正同埋埋門效率。\n【模型比市場睇好得多嘅選項（最需要你查證點解市場唔同意）】大小 大 2.5：模型 60.8% vs 市場 55.4%\n莊家 DraftKings：ml [1.425531914893617, 4.7, 7.0]；sp [-1.5, 2.1, 1.6451612903225805]；tot [2.5, 1.6896551724137931, 2.1]\n莊家 Bet365：ml [1.39, 4.5, 7.5]；tot [2.5, 1.67, 2.15]；sp [-1.25, 1.9, 1.9]\n莊家 Bet&Win：ml [1.4, 4.6, 6.25]\n莊家 BetVictor：ml [1.36, 4.6, 7.0]\n莊家 Betfred：ml [1.36, 4.5, 7.0]\n莊家 Paddy Power：ml [1.33, 4.75, 6.5]\n莊家 Sky Bet：ml [1.33, 4.5, 6.25]\n莊家 Betfair 交易所：ml [1.41, 5.0, 7.8]；tot [2.5, 1.66, 2.28]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Gerard Piqué criticised for questioning ban length after Spanish player's death\nESPN 新聞標題：Tenerife pay tribute to Jesús de Miguel in first match since his death\nESPN 新聞標題：Goalkeeper banned 12 games for collision that led to Spanish player's death\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n* **傷兵及停賽**  \n[2026-12-18｜FotMob] 卡斯迪隆：Iñigo Córdoba 停賽；Rodrigo Rêgo 與 Fabrizio Brignani 因傷缺陣。格蘭納達：Gerard Gumbau 停賽；Sergio Rodelas 及 Pau Casadesús 傷缺。\n\n* **預計首發**  \n[2026-12-18｜KickoffScore] 卡斯迪隆（4-4-2）：Matthys；Sienra、Jiménez、Kostis、Mellot；Perez、Barri、Martín、Nieto；Jakobsen、Camara。格蘭納達（4-3-3）：Flores；Jimenez、Lama、Gimber、López；Rodriguez、Alcaraz、Alemañ；Bamba、Pascual、Onouha。\n\n* **換教練或輪換**  \n搵唔到\n\n* **最近 5 場成績同狀態**  \n[2026-12-18｜KickoffScore] 卡斯迪隆聯賽近 5 場 4 勝 1 和（位列榜首），攻入 10 球僅失 1 球；格蘭納達近 5 場 1 勝 3 和 1 負，入 4 球失 4 球。\n\n* **其他重要新聞**  \n[2026-12-18｜Prediction Preview] 格蘭納達日前於西班牙盃主場 0:6 慘敗予畢爾包；卡斯迪隆則於盃賽 3:1 擊敗阿爾巴塞特。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」19 次，中 7 次（37%），每注平均回報 +14%。 你信心「低」嘅傾向 22 注，平均回報 -17%。 你信心「低至中」嘅傾向 30 注，平均回報 -1%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 59 場嘅勝負機會率比市場準（平均 log loss 差 -0.001，負數代表好過市場）。你否決過 4 注精選，其中 1 注其實贏咗，如果照買 -2.2 注（負數代表你嘅否決幫到手）。"
+ },
+ "football|2026-12-20T16:30:00Z|OFI Crete|Kalamata": {
+  "summary": "OFI Crete 後防有迪克曼傷缺，但客隊 Kalamata 陣容受損更為嚴重，有哈姆扎及查捷菲奧杜列迪斯停賽，另有卡列亞索、施古臣等三人傷缺。雖然 Kalamata 近期取得聯賽兩連勝，但作客多名主力缺陣下戰力大打折扣，莊家普遍偏向主隊小勝。",
+  "risk": "OFI Crete 防線有傷兵且上輪失兩球，面對連勝勢頭的客隊若未能及早打破僵局或會陷入膠著。",
+  "src": [
+   {
+    "t": "gazzetta.gr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZkXpxvLoyEVlqDQLKge9INxbwxqLRbwASexSCCmWVqbBscOPBH_O7fRz7vEvNXJeXF32SRY45dXz1SMRbcKjpJCTsfKX0CcADKAHioDsPLCMpZJmUdHBMjMsx22HC3iXBrYC0LKwlpc3umrG8E1_5okQk45mi4ZMFApu24ZcDL0gNMnlQHkt7e6rhm5m2VPn9Wp8zaZU95axjr4I="
+   },
+   {
+    "t": "gazzetta.gr",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWzhqXxgm-sUX68fALT5nXTgOcpxRxGavYxzrYpG3rmH6fTtoU1QMD8ahU-AkP6_m6-IEuC6U65wGjpySI9o1GT1Dn9eFrxNjpk7pHx8Ra89ft-xv6HQnUPPE8xBUeHKQbHs6iVNObS7H_fP82xzfyrTHC16qC8R7o6WtW8iGFLUHBgwJ8Ls3VSm2FyOTwJd-IURM="
+   },
+   {
+    "t": "betimate.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9bRD2Ivy-JXZbonQpwqnl0ety4GPt-vczH1ELeeLTT7tmq-fRwGYPvkjCQDTgzeMagrGNWk34iUFEblfu4Fd-mvUc2wm3NicV1r8x2kLn2iNpaDx4eZX-9Ce8W29glBiZNC1gL8stBkvNiDu05TP-UG8sraehXaafw4gAE4ueT6dR-kTHCOS1CZUBW07qcCRVN3cEnHBVI7_ZcCbROU8="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDkHKpQF4kIc-tTpxXfir3Xntc257XDKxPJGRWM9EH5wLgly4sGhqpP1GTD1q8okPUttvb_J48-jftMbKmV_MRq01IfIj5ARfmHsdIwmaLO0UUSPDIy4bLOipPhk2ZTxKdvy40iI9t7h2BzsgT5yNOeB80W_hleZAEA0WRmHew4W8UXVZGy315JXxvpXYa74qS1EjCAyOlWwJVImbK"
+   }
+  ],
+  "p3": [
+   0.54,
+   0.26,
+   0.2
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低至中",
+    "o": 1.833
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-20 11:27 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Kalamata 雖具近況兩連勝，但今仗多達兩名球員停賽及三名主力傷缺，作客陣容殘缺難以偷雞。",
+   "m": "勝負",
+   "o": 4.4,
+   "ev": -0.1101,
+   "ps": 0.2023
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.49
+  },
+  "flags": [
+   {
+    "fact": "Kalamata 兩名球員停賽（Hamza、Chatzitheodoridis）及三名主力傷缺（Careasó、Sigurdsson、Vargas）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "Gazzetta",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "OFI Crete 後衛 Lorenzo Dickmann 因傷缺陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Gazzetta",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 11:27 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 2.0
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "OFI後衛迪克曼因傷缺陣；卡拉馬達方面哈姆扎與查捷菲奧杜列迪斯停賽，卡列亞索、施古臣及華加斯因傷缺陣",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "Gazzetta",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "OFI上輪聯賽作客2:2逼和基菲薩；卡拉馬達上輪聯賽2:1擊敗彭尼杜列高斯取得兩連勝",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "Sportsgambler",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.53,
+     0.26,
+     0.21
+    ]
+   }
+  }
  }
 }
