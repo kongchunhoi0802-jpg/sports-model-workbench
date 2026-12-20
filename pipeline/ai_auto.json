@@ -47796,82 +47796,6 @@
   "stage": "late",
   "bed": 1
  },
- "football|2026-12-20T16:30:00Z|Arsenal|Man United": {
-  "summary": "阿仙奴榜首主場迎戰排第19位、由普捷天奴執教嘅曼聯，但主隊主力沙卡因大腿傷缺陣，對右路進攻創造力構成一定打擊；曼聯則有多名中後場球員缺陣，防線嚴重殘缺。融合模型預測主勝 71.1%（高於莊家隱含 69.0%）及大 2.5 球 68.0%（高於莊家隱含 65.6%），惟考慮到沙卡缺陣，主隊預期入球或略低於模型估算，盤口分歧唔大。",
-  "risk": "沙卡缺陣令阿仙奴前場突破及轉化率下跌，或令賽事比預期膠著。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Arsenal%20vs%20Man%20United"
-   }
-  ],
-  "p3": [
-   0.7,
-   0.18,
-   0.12
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-20 04:13 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "雖然阿仙奴有沙卡缺陣，但曼聯傷兵滿營且防線不穩，近 5 場輸咗 3 場，排第 19 位，客場爆冷本錢不足。",
-   "m": "勝負",
-   "o": 7.0,
-   "ev": -0.1823,
-   "ps": 0.1168
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.66
-  },
-  "flags": [
-   {
-    "fact": "阿仙奴主力翼鋒沙卡因大腿傷缺陣",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.15 至 -0.3 球",
-    "src": "Sports Mole",
-    "date": "2026-12-19",
-    "ok": true
-   },
-   {
-    "fact": "曼聯中後場多人缺陣（施斯高、約路、巴利巴、烏加迪），利辛度馬天尼斯、根夏、迪歷特上陣成疑",
-    "side": "客",
-    "impact": "中",
-    "rng": "客失球 +0.2 至 +0.4 球",
-    "src": "Sports Mole",
-    "date": "2026-12-19",
-    "ok": true
-   },
-   {
-    "fact": "普捷天奴確認夏芬（Ayden Heaven）無腦震盪可候命",
-    "side": "客",
-    "impact": "小",
-    "rng": "客失球 0 至 -0.1 球",
-    "src": "Last Word on Sports",
-    "date": "2026-12-19",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [
-   {
-    "m": "大小",
-    "s": "大",
-    "why": "阿仙奴主力沙卡（大腿）缺陣，削弱進攻創造力與入球效率，市場未必完全同意模型給出 68.0% 嘅大球機率。"
-   }
-  ],
-  "xp": {
-   "asof": "2026-12-20 04:13 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-20T14:00:00Z|Brighton|Ipswich": {
   "summary": "白禮頓目前受傷停困擾，三笘薰、李維士鄧克及艾雲費格遜等多名骨幹缺陣，且週中出戰歐協聯面臨體能消耗與輪換。不過客隊葉士域治近況低迷苦吞聯賽 3 連敗深陷降班區，即使主隊陣容不整，客隊反撲能力仍存疑，盤口開出主讓 1.5 球反映雙方實力仍有明顯差距。",
   "risk": "白禮頓缺少三笘薰及鄧克等攻防核心兼有歐協聯雙線作戰疲勞，若埋門轉化效率下滑，贏波可能難以淨勝 2 球以上。",
@@ -54105,5 +54029,111 @@
   },
   "stage": "late",
   "bed": 1
+ },
+ "football|2026-12-20T16:30:00Z|Arsenal|Man United": {
+  "summary": "榜首 Arsenal 主場迎戰排第 19 位且作客未嘗一勝嘅 Man Utd，但 Arsenal 今仗有明顯輪換（Saliba、Timber、Calafiori、Zubimendi 先列後備，加上 Saka 傷缺），而近 5 場英超僅錄 1 勝 4 和；Man Utd 則有 Ugarte、Šeško、Baleba、Yoro 等傷缺。融合模型睇好主勝（71.1%）及大 2.5 球（68.0%），惟考慮到 Arsenal 前線主力缺陣及防守端輪換，實際贏面及入球期望或略低於模型估算。",
+  "risk": "Arsenal 大輪換防線加上 Saka 缺陣，或令進攻效率下降及給予 Man Utd 反擊機會。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Arsenal%20vs%20Man%20United"
+   }
+  ],
+  "p3": [
+   0.69,
+   0.19,
+   0.12
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-21 00:08 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Man Utd 今季作客未嘗一勝且近 5 場輸 4 場，中後場亦有 Ugarte、Yoro 等傷缺，即使 Arsenal 輪換仍難有爆冷本錢。",
+   "m": "勝負",
+   "o": 7.0,
+   "ev": -0.1823,
+   "ps": 0.1168
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.65
+  },
+  "flags": [
+   {
+    "fact": "Arsenal 主力翼鋒 Saka 因傷缺陣",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.35 球",
+    "src": "Oddschecker",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "Arsenal 已公佈首發進行輪換，Saliba、Timber、Calafiori 及 Zubimendi 放後備，Havertz 壓過 Gyökeres 打箭頭",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球，客 +0.05 至 +0.15 球",
+    "src": "FC Arsenal",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "Man Utd 有 Ugarte、Šeško、Baleba、Yoro 傷缺，Martínez、De Ligt、Cunha 存疑",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.15 至 -0.35 球",
+    "src": "Oddschecker",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "模型估計大 2.5 球達 68.0%，但未計 Arsenal 主力 Saka 傷缺及前線輪換（Havertz 代替 Gyökeres），加上近 5 場聯賽 4 和，轉化率偏低風險下不宜盲目追大。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-21 00:08 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-20 04:13 HKT",
+   "lean": [],
+   "p3": [
+    0.7,
+    0.18,
+    0.12
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.66
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 04:13 HKT",
+   "lean": [],
+   "p3": [
+    0.7,
+    0.18,
+    0.12
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.66
+   }
+  },
+  "stage": "late"
  }
 }

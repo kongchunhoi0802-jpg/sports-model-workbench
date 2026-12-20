@@ -41988,5 +41988,645 @@
   ],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-20T14:00:00Z|Nott'm Forest|Everton": {
+  "sp": "football",
+  "utc": "2026-12-20T14:00:00Z",
+  "lg": "英超",
+  "home": "Nott'm Forest",
+  "away": "Everton",
+  "res": [
+   2,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.45,
+    "ps": 0.4347,
+    "pnl": 1.4500000000000002,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.15,
+    "ps": 0.2914,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 3。打和本身就難估。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.15,
+    "ps": 0.2739,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.1,
+    "ps": 0.4712,
+    "pnl": 1.1,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 8 次，但入咗 3 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.714,
+    "ps": 0.5288,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 8 次，入咗 3 球，屬於正常波動。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.3,
+    "ps": 0.3825,
+    "pnl": 1.3,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 3，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.556,
+    "ps": 0.6175,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 62% 會中，即係本身都有 38% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "18",
+    "shotsOnTarget": "5",
+    "wonCorners": "4",
+    "possessionPct": "47",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "8",
+    "shotsOnTarget": "3",
+    "wonCorners": "3",
+    "possessionPct": "53",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "42'",
+    "Goal",
+    "Goal! Nottingham Forest 1, Everton 0. Dan Ndoye (Nottingham Forest) right footed shot from the centre of the b"
+   ],
+   [
+    "60'",
+    "Goal",
+    "Goal! Nottingham Forest 2, Everton 0. Liam Delap (Nottingham Forest) right footed shot from the right side of "
+   ],
+   [
+    "75'",
+    "Goal - Header",
+    "Goal! Nottingham Forest 2, Everton 1. Harrison Armstrong (Everton) header from very close range to the bottom "
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-20T14:00:00Z|Sunderland|Crystal Palace": {
+  "sp": "football",
+  "utc": "2026-12-20T14:00:00Z",
+  "lg": "英超",
+  "home": "Sunderland",
+  "away": "Crystal Palace",
+  "res": [
+   2,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.65,
+    "ps": 0.399,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 4，雙方表現接近，細節決定勝負。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.1,
+    "ps": 0.2977,
+    "pnl": 2.1,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 5，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.9,
+    "ps": 0.3032,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 5，雙方表現接近，細節決定勝負。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.3,
+    "ps": 0.4792,
+    "pnl": 1.3,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 9 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.625,
+    "ps": 0.5208,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 9 次，入咗 4 球，屬於正常波動。模型估呢注有 52% 會中，即係本身都有 48% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.5,
+    "ps": 0.3419,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 4，雙方表現接近，細節決定勝負。模型估呢注有 34% 會中，即係本身都有 66% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.465,
+    "ps": 0.6581,
+    "pnl": 0.465,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 5，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "16",
+    "shotsOnTarget": "5",
+    "wonCorners": "7",
+    "possessionPct": "52.9",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "7",
+    "shotsOnTarget": "4",
+    "wonCorners": "2",
+    "possessionPct": "47.1",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "18'",
+    "Goal - Header",
+    "Goal! Sunderland 0, Crystal Palace 1. Darío Osorio (Crystal Palace) header from very close range to the bottom"
+   ],
+   [
+    "45'+3'",
+    "Goal",
+    "Goal! Sunderland 0, Crystal Palace 2. Darío Osorio (Crystal Palace) right footed shot from the centre of the b"
+   ],
+   [
+    "54'",
+    "Goal - Header",
+    "Goal! Sunderland 1, Crystal Palace 2. Nordi Mukiele (Sunderland) header from the centre of the box to the bott"
+   ],
+   [
+    "90'+5'",
+    "Goal - Header",
+    "Goal! Sunderland 2, Crystal Palace 2. Kevin Danso (Sunderland) header from very close range to the bottom righ"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-20T14:00:00Z|Torino|Cagliari": {
+  "sp": "football",
+  "utc": "2026-12-20T14:00:00Z",
+  "lg": "意甲",
+  "home": "Torino",
+  "away": "Cagliari",
+  "res": [
+   1,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.05,
+    "ps": 0.478,
+    "pnl": 1.0499999999999998,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 5，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.1,
+    "ps": 0.2965,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 5。打和本身就難估。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.75,
+    "ps": 0.2255,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 5，雙方表現接近，細節決定勝負。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.15,
+    "ps": 0.4505,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共射門 25 次、射正 10 次，兩個門將救咗 9 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 45% 會中，即係本身都有 55% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.69,
+    "ps": 0.5495,
+    "pnl": 0.69,
+    "rec": 1,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 10 次，但入咗 1 球。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.0,
+    "ps": 0.4499,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 5，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.741,
+    "ps": 0.5501,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 5 比 5，雙方表現接近，細節決定勝負。模型估呢注有 55% 會中，即係本身都有 45% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "5",
+    "wonCorners": "6",
+    "possessionPct": "51.6",
+    "saves": "5",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "5",
+    "wonCorners": "6",
+    "possessionPct": "48.4",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "31'",
+    "Penalty - Scored",
+    "Goal! Torino 1, Cagliari 0. Rolando Mandragora (Torino) converts the penalty with a left footed shot to the ce"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "大小盤中「小 2.5」其實唔算純粹靠運氣，因為兩隊射門 13 比 12、射正 5 比 5、角球 6 比 6，全場唯一入球仲要係 31 分鐘十二碼，整體攻勢算受控，只係系統講「中得有啲運氣」係指入球數偏少。至於讓球「客 +0.5」輸波就偏向正常波動，雙方控球、射正同角球幾乎打和，賽前 55% 勝算本身就留有 45% 輸波空間，未見明顯係賽前判斷出事。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-21"
+ },
+ "football|2026-12-20T14:00:00Z|Venezia|Monza": {
+  "sp": "football",
+  "utc": "2026-12-20T14:00:00Z",
+  "lg": "意甲",
+  "home": "Venezia",
+  "away": "Monza",
+  "res": [
+   1,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.45,
+    "ps": 0.4309,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.1,
+    "ps": 0.2866,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4。打和本身就難估。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.85,
+    "ps": 0.2825,
+    "pnl": 1.85,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.5335,
+    "pnl": 0.87,
+    "rec": 1,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 3 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.909,
+    "ps": 0.4665,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 3 球，入波效率異常地高。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.35,
+    "ps": 0.3892,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.526,
+    "ps": 0.6108,
+    "pnl": 0.526,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "6",
+    "shotsOnTarget": "3",
+    "wonCorners": "2",
+    "possessionPct": "52.8",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "17",
+    "shotsOnTarget": "4",
+    "wonCorners": "3",
+    "possessionPct": "47.2",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "21'",
+    "Goal",
+    "Goal! Venezia 1, Monza 0. Akor Adams (Venezia) right footed shot from the left side of the box to the bottom r"
+   ],
+   [
+    "28'",
+    "Goal",
+    "Goal! Venezia 1, Monza 1. Ebenezer Akinsanmiro (Monza) right footed shot from the centre of the box to the top"
+   ],
+   [
+    "63'",
+    "Goal",
+    "Goal! Venezia 1, Monza 2. Gustavo Varela (Monza) right footed shot from the centre of the box to the bottom ri"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "大 2.5 雖然贏咗，但的確有唔少運氣成分，兩隊加埋得 7 次射正就入咗 3 球，轉化率算高，而且 Monza 射門總數有 17 次但得 4 次中龍，其實唔算係狂攻入波嗰種節奏。不過賽前判斷又唔係完全盲撞，模型本身只畀 53% 機會，代表只係微弱優勢，最終靠上下半場各段把握到機會先頂到過關。",
+   "lesson": "下次遇到模型勝率得 53% 左右嘅大細盤，唔好當成穩陣節奏盤，要睇埋射門質素同埋係咪靠高轉化率先過關。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-21"
+ },
+ "football|2026-12-20T14:00:00Z|Catanzaro|Arezzo": {
+  "sp": "football",
+  "utc": "2026-12-20T14:00:00Z",
+  "lg": "意乙",
+  "home": "Catanzaro",
+  "away": "Arezzo",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.769,
+    "ps": 0.5353,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 5 比 2，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 54% 會中，即係本身都有 46% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.5,
+    "ps": 0.2647,
+    "pnl": 2.5,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 2 比 5，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 4.7,
+    "ps": 0.2,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 5，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 20% 會中，即係本身都有 80% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.4757,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 7 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.5243,
+    "pnl": 0.87,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.714,
+    "ps": 0.527,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 5 比 2，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 2.0,
+    "ps": 0.473,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 2 比 5，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "22",
+    "shotsOnTarget": "5",
+    "wonCorners": "6",
+    "possessionPct": "64.4",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "4",
+    "shotsOnTarget": "2",
+    "wonCorners": "2",
+    "possessionPct": "35.6",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "16'",
+    "Goal",
+    "Matteo Gilli (Arezzo) Goal at 16'"
+   ],
+   [
+    "65'",
+    "Goal",
+    "Ruggero Frosinini (Catanzaro) Goal at 65'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "呢場雖然開出細盤贏咗，但唔算真正「中得穩陣」，反而帶點埋門同守門員運氣。兩隊合共 7 次射正入 2 球算貼近預期，不過主隊 Catanzaro 控球 64.4% 兼起腳 22 次，客隊 Arezzo 門將就做咗 4 次撲救，令總入球冇被扯高。",
+   "lesson": "下次唔好淨係睇最終入球數就當模型完全準，要留意強攻一方射門量高時其實暗藏走盤風險。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-21"
  }
 }
