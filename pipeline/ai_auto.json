@@ -52495,120 +52495,6 @@
   "stage": "bed",
   "bed": 1
  },
- "football|2026-12-20T16:00:00Z|Besiktas|Rizespor": {
-  "summary": "貝西克塔斯主場8場不敗兼近5場3勝1和1負，Vlahović近5場入7球，但缺陣名單有Ndidi、Taylan Bulut、Agbadou及Trossard；里澤斯堡近5場4勝1負，惟Sagnan、Görgen、Taha Şahin、Mihăilă及Bozdoğan傷缺且Mocsi成疑。融合模型與莊家隱含勝率高度一致，主勝與大2.5均獲市場定價支持，但客隊近況唔差令讓球-1.5存在變數。",
-  "risk": "主隊防線與中場有Ndidi、Agbadou及Taylan Bulut缺陣，若輪換幅度大或把握力下滑，讓球-1.5容易失分。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Besiktas%20vs%20Rizespor"
-   }
-  ],
-  "p3": [
-   0.718,
-   0.166,
-   0.116
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "conf": "低至中",
-    "o": 1.323
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "conf": "低至中",
-    "o": 1.36
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-20 22:07 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "賠率7.5屬高冷門且客隊有多名主力級傷兵，即使近5場4勝仍難撼動主隊主場不敗走勢。",
-   "m": "勝負",
-   "o": 7.5,
-   "ev": -0.134,
-   "ps": 0.1155
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.717
-  },
-  "flags": [
-   {
-    "fact": "貝西克塔斯缺陣包括Ndidi、Taylan Bulut、Agbadou及Trossard（大腿傷，已完停賽）",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.3 球",
-    "src": "WhoScored",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "里澤斯堡傷兵包括Sagnan、Görgen、Taha Şahin、Mihăilă及Bozdoğan，Mocsi肌肉傷成疑（Sagnan缺陣料由Sanuç頂上）",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "src": "FotMob / Flashscore",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "輪換提示：或召回Miretti、派吳賢揆正選，同時Vlahović近5場入7球",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 +0.2 球",
-    "src": "WhoScored / Flashscore",
-    "date": "2026-12-20",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-20 22:07 HKT",
-   "odds": []
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-20 18:18 HKT",
-   "lean": [],
-   "p3": [
-    0.715,
-    0.168,
-    0.117
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.712
-   }
-  },
-  "first": {
-   "asof": "2026-12-20 18:18 HKT",
-   "lean": [],
-   "p3": [
-    0.715,
-    0.168,
-    0.117
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.712
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
  "football|2026-12-20T16:15:00Z|Palermo|Virtus Entella": {
   "summary": "巴勒莫（榜首 38 分，近 5 場 3 勝 2 和）主場對恩特拉（第 18 名 14 分，近 5 場 1 勝 1 和 3 負），融合模型與莊家隱含勝率均明顯偏向主隊。首發輪換上 Segre 較 Gomes 佔先，但傷停與客隊缺陣歸屬未明，現階段未見足以推翻定價的重大缺陣。過往實盤回報偏弱且大球檢討提示需防範埋門效率，暫不建議強行出手。",
   "risk": "傷兵名單未區分主客且缺乏已公佈首發確認，若臨場出現主力缺陣或低轉化率拉锯，主勝與大球均受壓。",
@@ -54087,5 +53973,110 @@
    }
   },
   "arena_asof": "2026-12-20 08:59 HKT"
+ },
+ "football|2026-12-20T16:00:00Z|Besiktas|Rizespor": {
+  "summary": "土超第 16 輪，Beşiktaş 近 5 場 4W1D 且主場 8 場不敗，但缺 Agbadou、Ndidi、Trossard、Bulut；Rizespor 近 5 場 4W1L，惟缺 Sagnan、Mocsi、Mihaila 等 6 人。融合模型與莊家隱含勝率高度貼近（主約 71-72%），大 2.5 亦獲約 70-72% 支持，但系統大小盤實盤回報 -5.1%，需防範低水盤口值博度不足。",
+  "risk": "Beşiktaş 缺少 Ndidi 與 Agbadou 後中後場防守穩定度下降，若早段失球或令讓球 -1.5 走盤。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Besiktas%20vs%20Rizespor"
+   }
+  ],
+  "p3": [
+   0.71,
+   0.17,
+   0.12
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 22:52 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Rizespor 缺陣人數多達 6 人（含 Sagnan、Mihaila），且 Beşiktaş 主場 8 場不敗、賠率支持度高，冷門缺乏足夠爆冷理據。",
+   "m": "勝負",
+   "o": 7.5,
+   "ev": -0.134,
+   "ps": 0.1155
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.7
+  },
+  "flags": [
+   {
+    "fact": "Beşiktaş 缺 Agbadou（斷腳踝）、Ndidi、Trossard、Bulut；預計由 Oh Hyeon-gyu 正選、Miretti 或回巢",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "GoalPost / WhoScored",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "Rizespor 缺 Sagnan、Mocsi、Mihaila、Sahin、Bozdogan、Gorgen，預計由 Sanuç 頂替 Sagnan",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "src": "WhoScored / GoalPost",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 22:52 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-20 22:07 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "低至中",
+     "o": 1.323
+    },
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "低至中",
+     "o": 1.36
+    }
+   ],
+   "p3": [
+    0.718,
+    0.166,
+    0.116
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.717
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 18:18 HKT",
+   "lean": [],
+   "p3": [
+    0.715,
+    0.168,
+    0.117
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.712
+   }
+  },
+  "stage": "late",
+  "bed": 1
  }
 }

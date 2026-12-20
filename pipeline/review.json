@@ -40997,7 +40997,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-20T12:30:00Z|Heidenheim|Braunschweig": {
   "sp": "football",
@@ -41135,7 +41135,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-20T12:30:00Z|Hannover|Kaiserslautern": {
   "sp": "football",
@@ -41230,8 +41230,8 @@
    "h": {
     "totalShots": "10",
     "shotsOnTarget": "6",
-    "wonCorners": "1",
-    "possessionPct": "45.8",
+    "wonCorners": "2",
+    "possessionPct": "45.9",
     "saves": "1",
     "redCards": "0"
    },
@@ -41239,7 +41239,7 @@
     "totalShots": "9",
     "shotsOnTarget": "2",
     "wonCorners": "4",
-    "possessionPct": "54.2",
+    "possessionPct": "54.1",
     "saves": "3",
     "redCards": "0"
    }
@@ -41268,7 +41268,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-20T12:30:00Z|Darmstadt|Greuther Furth": {
   "sp": "football",
@@ -41391,6 +41391,6 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  }
 }
