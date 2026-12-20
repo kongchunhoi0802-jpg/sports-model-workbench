@@ -48481,368 +48481,6 @@
   },
   "arena_asof": "2026-12-20 08:02 HKT"
  },
- "football|2026-12-20T15:00:00Z|Olympiakos|Panetolikos": {
-  "summary": "奧林比亞高斯在對賽往績上佔據壓倒性優勢（近10次交手獲9勝1和），主勝期望極高。客隊彭尼杜列高斯客場實力疲弱且近況欠佳，盤口開出主讓2.5球及大球低水，符合兩隊懸殊差距。",
-  "risk": "奧林比亞高斯若提早大幅領先可能放緩進攻節奏並換下主力，影響讓球與大球能否順利穿盤。",
-  "src": [
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-bMTiNvFCV3TBs0QYCVpuDbfFXc8E5eMuqnRrJGUvvS8OHyeP42C6uIZic0shILAT42tbAz2ww-yKmliMMLqWKpe5xMLq1Y23Cwnf5YB2NOOgaD8eu4y0ADDTPceO_iOAtqNhNHWVBUc9CulqKwUK_Ifwia1b"
-   },
-   {
-    "t": "betimate.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyEpmrCopF_4o85g-UecSl6SUl93RS-pxyHsjugDLLNunLvxT40GbgzwVCqgJU8rkw7lZDRfdGGAfhKmKCjf-g0N0NpF7u0-9ljvsWvJwWZqAT6Y2L3mNEv2JsTQ2Uho7Ms025ix2_cJHhu5JlcW37PV_xhtui_vSzP4N_yKOHpnDuuWUIcnL9StCcvIPvxao9w8nP-vrKHXzYCaoX4wlx7rV4"
-   },
-   {
-    "t": "hoofoot.net",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvsTKdmOwTZivLAEl0t8vtpYzNkB9msEAARiPhQlZBtWNxy81MVKUaXuDwi2RsirUqBAHbDzqFL3L5w5-tH8rIXyxF0iFS1NFjduUqkaKgWBJHFDXJieE4sLiqprGUvBj-2veBLN-rmcaqtIY2zBrxwq6U09eqG7F-PFAkJihakQX397HkRp8XPWNp4RPuhWA-NN7x2Yk5LFdJ3xVnD834"
-   },
-   {
-    "t": "fotmob.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGODw-Bn0Tci6n3-C6CE2-PCx7JMKtRoXSxfVUv1V9iPckCiMWzjHRlSiwncxaOoLsJ3rr9Q3ZSx5UHXpmpx4LVafcEzX1uRtCgJj__TCX6OIpCU0StNK8nZXw_10MLCuDC-Ea6TPNJeEp3mad1kA=="
-   }
-  ],
-  "p3": [
-   0.88,
-   0.084,
-   0.036
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-20 08:38 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "小 2.5",
-   "view": "不值博",
-   "why": "奧林比亞高斯主場火力旺盛且客隊防守薄弱，即便小球賠率達2.7，在極端實力差距下缺乏足夠安全邊際。"
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.68
-  },
-  "flags": [],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-20 08:37 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 1.44
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "奧林比亞高斯有 Chiquinho、Gustavo Puerta、Ayoub El Kaabi 及 Yusuf Yazıcı 因傷缺陣",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "彭尼杜列高斯有 Kwadwo Opoku、Salifou Soumah 及 Konstantinos Thimianis 受傷",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-20 04:13 HKT",
-   "lean": [],
-   "p3": [
-    0.88,
-    0.085,
-    0.035
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.68
-   }
-  },
-  "first": {
-   "asof": "2026-12-20 04:13 HKT",
-   "lean": [],
-   "p3": [
-    0.88,
-    0.085,
-    0.035
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.68
-   }
-  },
-  "stage": "late",
-  "ch": "2026-12",
-  "arena": {
-   "GPT": {
-    "p3": null,
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "近10次對賽奧林比亞高斯9勝1和的資料對主隊有利，但該資料日期不明，不能當作近期證據；現有資料不足以支持客勝機率高過23.0賠率的保本率。",
-     "m": "勝負",
-     "o": 23.0,
-     "ev": -0.2496,
-     "ps": 0.0326
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.63
-    },
-    "summary": "可用資料不足：傷停同近況資料都冇發布日期，亦冇正式首發；12月18日資料只列奧林比亞高斯預計陣容，未能確認主力缺陣或輪換。按有限資訊，我估主勝91.5%、和局5.5%、客勝3.0%；主勝低於1.083賠率的保本率92.3%，所以唔列入lean。大2.5估63%，低於賠率1.44所需的69.4%；系統模型估70.5%而市場約65.2%，但現有資料冇具日期、可核實的具體事實解釋分歧。",
-    "flags": [
-     {
-      "fact": "Betimate列出奧林比亞高斯預計採4-2-3-1，包含Jota Silva、Remo Freuler及Stefan Ortega；正式名單未公佈，無法比較主力缺席情況。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主隊預期入球約 -0.1 至 +0.1 球；預計陣容未能確認",
-      "src": "Betimate",
-      "date": "2026-12-18",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": true,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": null,
-    "ml": null,
-    "lean": [
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "低至中",
-      "o": 1.87
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "Panetolikos 近 10 次對賽對奧林比亞高斯為 1 和 9 負，且近況及客場表現偏弱；0.035 的估計機率低於 23.0 賠率所需的約 0.043。",
-     "m": "勝負",
-     "o": 23.0,
-     "ev": -0.2496,
-     "ps": 0.0326
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.62
-    },
-    "summary": "奧林比亞高斯主場及對賽優勢明顯，但提供資料顯示 Ayoub El Kaabi、Chiquinho 等主隊球員傷缺，且正式首發仍未公布，因此我將主勝估為 89%，低於 1.083 的約 92.3% 保本率。大小 2.5 我估大約 62%，比 Bet365 的約 69.4% 保本率低 7.4 個百分點，原因是主隊有前鋒傷缺，現有資料亦不足以證明其攻力轉化率能支持高入球預期。Panetolikos 近況及對賽均不利，但主隊大勝幅度仍有較大不確定性，客隊受讓 2.5 球較值得考慮。",
-    "flags": [
-     {
-      "fact": "FotMob 列出奧林比亞高斯的 Chiquinho、Gustavo Puerta、Ayoub El Kaabi 及 Yusuf Yazıcı 因傷缺陣；其中 El Kaabi 屬前場重要人員，可能削弱主隊入球轉化能力。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.5 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "FotMob 列出 Panetolikos 的 Kwadwo Opoku、Salifou Soumah 及 Konstantinos Thimianis 受傷，客隊可用人手受到影響。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "Betimate 於 2026-12-18 表示正式名單尚未公布，預計奧林比亞高斯使用 4-2-3-1，預計陣容包括 Jota Silva、Remo Freuler 及 Stefan Ortega；因此未能確認是否有正式首發輪換或主要球員缺席。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.1 至 +0.2 球",
-      "src": "Betimate",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "雙方近 10 次對賽奧林比亞高斯取得 9 勝 1 和，最近 4 次交手全勝。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.1 至 +0.3 球",
-      "src": "Forebet/Sports Analyst",
-      "date": "2026-12-19",
-      "ok": true
-     },
-     {
-      "fact": "FotMob 顯示奧林比亞高斯最近 5 場為 3 勝 1 和 1 負，Panetolikos 最近 5 場為 2 勝 3 負，且客場近況疲弱；但資料未提供發布日期。",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "主 +0.1 至 +0.3 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": true,
-    "ind": 1
-   },
-   "DeepSeek Pro": {
-    "p3": [
-     0.88,
-     0.08,
-     0.04
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "小2.5",
-     "view": "不值博",
-     "why": "奧林比亞高斯主場對弱隊普遍能製造足夠攻勢，且客隊防線作客差；即便主力射手缺陣，大2.5賠率低水仍反映市場有理。"
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.65
-    },
-    "summary": "奧林比亞高斯主場迎戰積弱嘅彭尼杜列高斯，近10次對賽9勝1和兼近4次全勝，主勝盤口極熱。不過主隊有Ayoub El Kaabi等多名攻擊手傳傷缺，而彭尼杜列高斯亦有中前場傷兵，預期賽事可能比純粹對賽更難製造大量入球。考慮到主隊級數同客隊作客疲弱，仍足以控制勝局，但讓球/大盤未必有市場般穩。",
-    "flags": [
-     {
-      "fact": "奧林比亞高斯有Ayoub El Kaabi、Yusuf Yazıcı、Chiquinho、Gustavo Puerta因傷缺陣；前兩者為主力進攻/創造點。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 -0.5 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "彭尼杜列高斯有Kwadwo Opoku、Salifou Soumah、Konstantinos Thimianis受傷，中前場人手受損。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "Betimate於2026-12-18預計奧林比亞高斯採4-2-3-1，正式名單未公布；彭尼杜列高斯預計首發無法確認。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "主 0 至 -0.2 球",
-      "src": "Betimate",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "雙方近10次對賽奧林比亞高斯9勝1和，近4次全勝。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.1 至 +0.3 球",
-      "src": "Forebet/Sports Analyst",
-      "date": "2026-12-19",
-      "ok": true
-     },
-     {
-      "fact": "奧林比亞高斯近5場3勝1和1負，上仗聯賽2:1勝；彭尼杜列高斯近5場2勝3負，上仗1:2負。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "主 +0.0 至 +0.2 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.88,
-     0.09,
-     0.03
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "中",
-      "o": 1.87
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "主隊實力超班且對賽往績佔絕對優勢，客隊作客近況差，爆冷贏波機會極微。",
-     "m": "勝負",
-     "o": 23.0,
-     "ev": -0.2496,
-     "ps": 0.0326
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.62
-    },
-    "summary": "奧林比亞高斯實力遠勝對手，但目前有首席射手 Ayoub El Kaabi 及中場 Chiquinho 等多名攻擊主力因傷缺陣。彭尼杜列高斯作客表現疲弱，難以構成威脅。考慮到主隊攻力受損，大勝或開出大盤的機會較預期低。",
-    "flags": [
-     {
-      "fact": "奧林比亞高斯有前鋒 Ayoub El Kaabi 及中場 Chiquinho、Gustavo Puerta、Yusuf Yazıcı 因傷缺陣",
-      "side": "主",
-      "impact": "大",
-      "rng": "主 -0.3 至 -0.6 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "彭尼杜列高斯有 Kwadwo Opoku、Salifou Soumah 及 Konstantinos Thimianis 受傷缺陣",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   }
-  },
-  "arena_asof": "2026-12-20 08:38 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-20（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：希超　主隊 Olympiakos 對 客隊 Panetolikos，開賽 UTC 2026-12-20T15:00:00Z\n本地模型預期入球：主 2.37　客 0.4\n- 勝負 主勝 ：賠率 1.083，莊家隱含 87.3%，融合模型 88.6%\n- 勝負 和 ：賠率 11.0，莊家隱含 8.6%，融合模型 8.1%\n- 勝負 客勝 ：賠率 23.0，莊家隱含 4.1%，融合模型 3.3%\n- 大小 大 2.5：賠率 1.44，莊家隱含 65.2%，融合模型 70.5%\n- 大小 小 2.5：賠率 2.7，莊家隱含 34.8%，融合模型 29.5%\n- 讓球 主 -2.5：賠率 1.833，莊家隱含 50.5%，融合模型 51.0%\n- 讓球 客 2.5：賠率 1.87，莊家隱含 49.5%，融合模型 49.0%\n本系統過往實盤（模型推介）：大小 實盤 120 注、回報 -3.2%；勝負 實盤 67 注、回報 -14.3%；讓球 實盤 48 注、回報 -1.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次評估大球嗰陣要多加防範低轉化率球隊嘅攻力，避免過度樂觀推介大波。 / 下次要留意對面門將撲救率同埋高賠率／低水盤口嘅期望值，唔好淨睇射門量就當穩食。 / 下次要留意兩隊進攻創造力偏低嘅情況，評估大小波時唔好盲目過分樂觀。 / 下次揀大小盤唔好只睇估計機率過 50%，要再對照兩隊實際射正同埋埋門效率。\n【模型比市場睇好得多嘅選項（最需要你查證點解市場唔同意）】大小 大 2.5：模型 70.5% vs 市場 65.2%\n莊家 DraftKings：ml [1.0833333333333333, 11.0, 23.0]；sp [-2.5, 1.8333333333333335, 1.8695652173913042]；tot [3.5, 2.0, 1.7407407407407407]\n莊家 Bet365：ml [1.08, 9.0, 26.0]；tot [2.5, 1.44, 2.7]；sp [-2.5, 1.95, 1.85]\n莊家 Bet&Win：ml [1.11, 10.0, 19.5]\n莊家 BetVictor：ml [1.07, 8.5, 22.0]\n莊家 Betfred：ml [1.07, 8.0, 17.0]\n莊家 Paddy Power：ml [1.06, 10.0, 16.0]\n莊家 Sky Bet：ml [1.06, 9.5, 13.0]\n莊家 Betfair 交易所：ml [1.11, 11.5, 29.0]；tot [2.5, 1.37, 2.68]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Most exciting title races, UCL spots in Premier League, LaLiga, Scotland and more\nESPN 新聞標題：Laurens' weekend preview: Will Spurs haunt title-chasing Man City again?\nESPN 新聞標題：Ex-Liverpool manager Rafa Benítez hired by Panathinaikos\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵及停賽**\n* [日期不明｜FotMob] 傷兵：奧林比亞高斯有 Chiquinho、Gustavo Puerta、Ayoub El Kaabi 及 Yusuf Yazıcı 因傷缺陣；彭尼杜列高斯有 Kwadwo Opoku、Salifou Soumah 及 Konstantinos Thimianis 受傷。停賽：搵唔到。\n\n**已公佈或預計首發**\n* [2026-12-18｜Betimate] 正式名單未公佈。預計奧林比亞高斯採 4-2-3-1 陣式（含 Jota Silva、Remo Freuler、Stefan Ortega 等）；彭尼杜列高斯預計首發：搵唔到。\n\n**換教練或輪換**\n* 搵唔到。\n\n**最近 5 場成績同狀態**\n* [日期不明｜FotMob] 奧林比亞高斯 3 勝 1 和 1 負，上仗聯賽以 2:1 擊敗阿斯特羅米圖斯；彭尼杜列高斯 2 勝 3 負，客場近況疲弱，剛戰 1:2 不敵卡拉馬達。\n\n**其他重要新聞**\n* [2026-12-19｜Forebet/Sports Analyst] 雙方近 10 次對賽奧林比亞高斯錄得 9 勝 1 和，近 4 次交手全勝。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」19 次，中 7 次（37%），每注平均回報 +14%。 你信心「低」嘅傾向 22 注，平均回報 -17%。 你信心「低至中」嘅傾向 30 注，平均回報 -1%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 59 場嘅勝負機會率比市場準（平均 log loss 差 -0.001，負數代表好過市場）。你否決過 4 注精選，其中 1 注其實贏咗，如果照買 -2.2 注（負數代表你嘅否決幫到手）。"
- },
  "football|2026-12-20T15:15:00Z|Celta|Ath Madrid": {
   "summary": "薛達近 7 場不勝狀態低迷，且隊長兼主力射手艾斯柏斯腿筋受傷缺陣，中場費巴斯亦停賽，進攻大受打擊；馬體會雖有索洛夫、路克文等多名前鋒傷缺，但整體實力及防守體系依然佔優。盤口多間主流莊家客勝低開在 1.85-1.91，唯獨 DK 開出 2.1，整體局勢仍偏向馬體會作客立於不敗。",
   "risk": "馬體會多名前線攻擊手（索洛夫、路克文傷缺，艾華利斯成疑）未能悉數上陣，客場攻力存在隱憂或有失分和局風險。",
@@ -53726,5 +53364,399 @@
    }
   },
   "stage": "late"
+ },
+ "football|2026-12-20T15:00:00Z|Olympiakos|Panetolikos": {
+  "summary": "奧林比亞高斯近況強勁（近3連勝、聯賽近5場4勝1和），主場對彭尼杜歷高斯盤口一面倒，但前線主力 Ayoub El Kaabi 與 Chiquinho、Gustavo Puerta、Yusuf Yazıcı 缺陣，或影響入球上限。客隊彭尼杜歷高斯近5場3負2勝且有 Nikola Stajić 停賽及多名傷兵，反底空間有限。模型對大 2.5 給出 70.5% 高於市場 65.2%，惟缺乏最近兩星期有日期嘅傷兵／輪換明細，不宜盲目否決。",
+  "risk": "主隊缺少 Ayoub El Kaabi 等進攻人員，若埋門轉化率下跌，即使主勝亦未必開出大 2.5。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Olympiakos%20vs%20Panetolikos"
+   }
+  ],
+  "p3": [
+   0.886,
+   0.081,
+   0.033
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 21:52 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "賠率 26.0 反映實力與主客差距極大，且客隊近況起伏兼有停賽傷兵，缺乏低估證據。",
+   "m": "勝負",
+   "o": 26.0,
+   "ev": -0.1518,
+   "ps": 0.0326
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.67
+  },
+  "flags": [
+   {
+    "fact": "奧林比亞高斯缺陣名單包含 Chiquinho、Gustavo Puerta、Ayoub El Kaabi、Yusuf Yazıcı（日期不明）",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.4 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "彭尼杜歷高斯缺陣包括停賽嘅 Nikola Stajić 及傷兵 Opoku、Soumah、Thimianis（日期不明）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "希超第 15 輪於 2026-12-20 在卡萊斯卡基斯球場舉行，主隊近 3 連勝、聯賽近 5 場 W-W-W-D-W",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 0.0 至 +0.15 球",
+    "src": "SportsGambler / Google Sports Data",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 21:51 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.44
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "奧林比亞高斯近 3 連勝",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "SportsGambler",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "希超第 15 輪今晚 23:00（香港時間）於卡萊斯卡基斯球場開波",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "Google Sports Data",
+      "date": "2026-12-20",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [
+     {
+      "fact": "奧林比亞高斯已公布對陣帕纳托利克斯的大軍名單，惟未見具體主力缺陣或輪換細節",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 +0.1 球",
+      "src": "Ground News",
+      "date": "2026-12-19",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": [
+     0.886,
+     0.081,
+     0.033
+    ]
+   }
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-20 08:38 HKT",
+   "lean": [],
+   "p3": [
+    0.88,
+    0.084,
+    0.036
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.68
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 04:13 HKT",
+   "lean": [],
+   "p3": [
+    0.88,
+    0.085,
+    0.035
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.68
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "GPT": {
+    "p3": null,
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "近10次對賽奧林比亞高斯9勝1和的資料對主隊有利，但該資料日期不明，不能當作近期證據；現有資料不足以支持客勝機率高過23.0賠率的保本率。",
+     "m": "勝負",
+     "o": 23.0,
+     "ev": -0.2496,
+     "ps": 0.0326
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.63
+    },
+    "summary": "可用資料不足：傷停同近況資料都冇發布日期，亦冇正式首發；12月18日資料只列奧林比亞高斯預計陣容，未能確認主力缺陣或輪換。按有限資訊，我估主勝91.5%、和局5.5%、客勝3.0%；主勝低於1.083賠率的保本率92.3%，所以唔列入lean。大2.5估63%，低於賠率1.44所需的69.4%；系統模型估70.5%而市場約65.2%，但現有資料冇具日期、可核實的具體事實解釋分歧。",
+    "flags": [
+     {
+      "fact": "Betimate列出奧林比亞高斯預計採4-2-3-1，包含Jota Silva、Remo Freuler及Stefan Ortega；正式名單未公佈，無法比較主力缺席情況。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球約 -0.1 至 +0.1 球；預計陣容未能確認",
+      "src": "Betimate",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": true,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": null,
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低至中",
+      "o": 1.87
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "Panetolikos 近 10 次對賽對奧林比亞高斯為 1 和 9 負，且近況及客場表現偏弱；0.035 的估計機率低於 23.0 賠率所需的約 0.043。",
+     "m": "勝負",
+     "o": 23.0,
+     "ev": -0.2496,
+     "ps": 0.0326
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.62
+    },
+    "summary": "奧林比亞高斯主場及對賽優勢明顯，但提供資料顯示 Ayoub El Kaabi、Chiquinho 等主隊球員傷缺，且正式首發仍未公布，因此我將主勝估為 89%，低於 1.083 的約 92.3% 保本率。大小 2.5 我估大約 62%，比 Bet365 的約 69.4% 保本率低 7.4 個百分點，原因是主隊有前鋒傷缺，現有資料亦不足以證明其攻力轉化率能支持高入球預期。Panetolikos 近況及對賽均不利，但主隊大勝幅度仍有較大不確定性，客隊受讓 2.5 球較值得考慮。",
+    "flags": [
+     {
+      "fact": "FotMob 列出奧林比亞高斯的 Chiquinho、Gustavo Puerta、Ayoub El Kaabi 及 Yusuf Yazıcı 因傷缺陣；其中 El Kaabi 屬前場重要人員，可能削弱主隊入球轉化能力。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.5 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "FotMob 列出 Panetolikos 的 Kwadwo Opoku、Salifou Soumah 及 Konstantinos Thimianis 受傷，客隊可用人手受到影響。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "Betimate 於 2026-12-18 表示正式名單尚未公布，預計奧林比亞高斯使用 4-2-3-1，預計陣容包括 Jota Silva、Remo Freuler 及 Stefan Ortega；因此未能確認是否有正式首發輪換或主要球員缺席。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 +0.2 球",
+      "src": "Betimate",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "雙方近 10 次對賽奧林比亞高斯取得 9 勝 1 和，最近 4 次交手全勝。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.1 至 +0.3 球",
+      "src": "Forebet/Sports Analyst",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "FotMob 顯示奧林比亞高斯最近 5 場為 3 勝 1 和 1 負，Panetolikos 最近 5 場為 2 勝 3 負，且客場近況疲弱；但資料未提供發布日期。",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.3 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": true,
+    "ind": 1
+   },
+   "DeepSeek Pro": {
+    "p3": [
+     0.88,
+     0.08,
+     0.04
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "小2.5",
+     "view": "不值博",
+     "why": "奧林比亞高斯主場對弱隊普遍能製造足夠攻勢，且客隊防線作客差；即便主力射手缺陣，大2.5賠率低水仍反映市場有理。"
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.65
+    },
+    "summary": "奧林比亞高斯主場迎戰積弱嘅彭尼杜列高斯，近10次對賽9勝1和兼近4次全勝，主勝盤口極熱。不過主隊有Ayoub El Kaabi等多名攻擊手傳傷缺，而彭尼杜列高斯亦有中前場傷兵，預期賽事可能比純粹對賽更難製造大量入球。考慮到主隊級數同客隊作客疲弱，仍足以控制勝局，但讓球/大盤未必有市場般穩。",
+    "flags": [
+     {
+      "fact": "奧林比亞高斯有Ayoub El Kaabi、Yusuf Yazıcı、Chiquinho、Gustavo Puerta因傷缺陣；前兩者為主力進攻/創造點。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 -0.5 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "彭尼杜列高斯有Kwadwo Opoku、Salifou Soumah、Konstantinos Thimianis受傷，中前場人手受損。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "Betimate於2026-12-18預計奧林比亞高斯採4-2-3-1，正式名單未公布；彭尼杜列高斯預計首發無法確認。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "主 0 至 -0.2 球",
+      "src": "Betimate",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "雙方近10次對賽奧林比亞高斯9勝1和，近4次全勝。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.1 至 +0.3 球",
+      "src": "Forebet/Sports Analyst",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "奧林比亞高斯近5場3勝1和1負，上仗聯賽2:1勝；彭尼杜列高斯近5場2勝3負，上仗1:2負。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "主 +0.0 至 +0.2 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.88,
+     0.09,
+     0.03
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "中",
+      "o": 1.87
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "主隊實力超班且對賽往績佔絕對優勢，客隊作客近況差，爆冷贏波機會極微。",
+     "m": "勝負",
+     "o": 23.0,
+     "ev": -0.2496,
+     "ps": 0.0326
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.62
+    },
+    "summary": "奧林比亞高斯實力遠勝對手，但目前有首席射手 Ayoub El Kaabi 及中場 Chiquinho 等多名攻擊主力因傷缺陣。彭尼杜列高斯作客表現疲弱，難以構成威脅。考慮到主隊攻力受損，大勝或開出大盤的機會較預期低。",
+    "flags": [
+     {
+      "fact": "奧林比亞高斯有前鋒 Ayoub El Kaabi 及中場 Chiquinho、Gustavo Puerta、Yusuf Yazıcı 因傷缺陣",
+      "side": "主",
+      "impact": "大",
+      "rng": "主 -0.3 至 -0.6 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "彭尼杜列高斯有 Kwadwo Opoku、Salifou Soumah 及 Konstantinos Thimianis 受傷缺陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   }
+  },
+  "arena_asof": "2026-12-20 08:38 HKT"
  }
 }
