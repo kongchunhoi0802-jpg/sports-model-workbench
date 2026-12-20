@@ -78,6 +78,76 @@ for k, s in list(S.items()):
                 'in': s['t'], 'out': s['out'], 'why': why})
 out.sort(key=lambda x: x['utc'])
 D['pk_drop'] = out
+
+# ---------- 今日一場（12/20 起）：最多 2 場，要過基本條件，再睇三個方向（模型一致、市場同向、AI 冇反對）最少中 2 個 ----------
+ONE = {'ps': .55, 'omin': 1.70, 'omax': 2.50, 'need': 2, 'n': 2}
+SIDE = {'主勝': '主', '主': '主', '客勝': '客', '客': '客'}
+def settle(m, s_, line, o, hs, as_):
+    if m == '勝負':
+        w = {'主勝': hs > as_, '客勝': as_ > hs, '和': hs == as_}[s_]; return o - 1 if w else -1.
+    base = (hs - as_) if (m == '讓球' and s_ == '主') else (as_ - hs) if m == '讓球' else (hs + as_) if s_ == '大' else -(hs + as_)
+    ln = float(line) if m == '讓球' else (-float(line) if s_ == '大' else float(line))
+    q = round(ln * 4) % 2 == 1; parts = [ln - .25, ln + .25] if q else [ln]; t = 0
+    for h_ in parts:
+        d_ = base + h_; t += (o - 1 if d_ > 1e-9 else -1. if d_ < -1e-9 else 0.) / len(parts)
+    return round(t, 4)
+def ai_chk(m, r):
+    """回傳 (狀態, 文字)：'veto' 否決；'ok' 有分析冇反對；'bad' 有重要消息對我哋唔利；'none' 冇分析"""
+    a = m.get('ai') or {}
+    E = [v for v in [a] + list((a.get('arena') or {}).values()) if v and 'flags' in v and not v.get('nd')]
+    if not E: return 'none', 'AI：今次冇分析'
+    hit = lambda v: any(f.get('ok') is not False for f in (v.get('flags') or [])) and any(z.get('m') == r['m'] and z.get('s') == r['s'] for z in (v.get('veto') or []))
+    if (not a.get('nd') and hit(a)) or 2 * sum(hit(v) for v in E) >= len(E): return 'veto', 'AI 否決'
+    sd = SIDE.get(r['s'])
+    bad = [f for v in E for f in (v.get('flags') or []) if f.get('ok') and sd and f.get('side') == sd and f.get('impact') == '大']
+    if bad: return 'bad', 'AI 消息：' + (bad[0].get('fact') or '')[:40]
+    return 'ok', f'AI：{len(E)} 個分析過，冇發現對呢注唔利嘅消息'
+OF = 'one_hist.json'
+OH = json.load(open(OF, encoding='utf-8')) if os.path.exists(OF) else {}
+day = lambda utc: (dt.datetime.fromisoformat(utc.replace('Z', '+00:00')) + dt.timedelta(hours=2)).strftime('%Y-%m-%d')
+C1 = []
+for sp in ('football', 'nba'):
+    for m in (D.get('markets') or {}).get(sp) or []:
+        h = (ts(m) - now).total_seconds() / 3600
+        if not (0 < h <= 24): continue
+        k = f"{sp}|{m['utc']}|{m['home']}|{m['away']}"
+        for r in m.get('mkts') or []:
+            if r.get('pb') not in PR or not r.get('o') or (r.get('ps') or 0) < ONE['ps']: continue
+            if sp == 'nba' and r['m'] == '讓球': continue
+            o, ev = best(r)
+            if ev is None or ev <= 0 or not (ONE['omin'] <= o <= ONE['omax']): continue
+            st, at = ai_chk(m, r)
+            if st == 'veto': continue
+            ck = []
+            if r.get('ag') is not None and r.get('n'): ck.append(['模型一致', r['ag'] * 3 >= r['n'] * 2, f"單模型 {r['ag']}/{r['n']} 個睇好"])
+            else: ck.append(['模型一致', False, '冇單模型數據'])
+            o1 = r.get('o1')
+            ck.append(['市場同向', bool(o1 and r['o'] <= o1 - .01), f"開盤 {o1:.2f} → 而家 {r['o']:.2f}" if o1 else '冇開盤賠率'])
+            ck.append(['AI', st == 'ok', at])
+            sc = sum(1 for c in ck if c[1])
+            if sc >= ONE['need']: C1.append((sc, r['ps'], k, sp, m, r, o, ev, ck))
+C1.sort(key=lambda x: (-x[0], -x[1]))
+for sc, ps, k, sp, m, r, o, ev, ck in C1:
+    if k in OH: continue
+    d0 = day(m['utc'])
+    if sum(1 for v in OH.values() if v['d'] == d0) >= ONE['n']: continue
+    OH[k] = {'d': d0, 'sp': sp, 'utc': m['utc'], 'home': m['home'], 'away': m['away'], 'lg': m.get('lg'), 'm': r['m'], 's': r['s'], 'line': r.get('line'),
+             'o': o, 'ps': r['ps'], 'ev': round(ev, 4), 'sc': sc, 'ck': ck, 'fo': r.get('fo'), 'bk': r.get('bb') if o == r.get('ob') else None, 't': now.strftime('%Y-%m-%dT%H:%MZ')}
+TM = (D.get('track') or {}).get('matches') or {}
+for k, v in OH.items():
+    x = TM.get(k)
+    if v.get('pnl') is None and x and x.get('res'):
+        try: v['pnl'] = settle(v['m'], v['s'], v.get('line'), v['o'], *x['res'])
+        except Exception as e: print('one settle', k, e)
+    if k in MM and v.get('pnl') is None:  # 未開波：更新而家嘅賠率同 AI 狀態（只作顯示，唔改鎖定賠率）
+        r = next((z for z in MM[k][1].get('mkts') or [] if z['m'] == v['m'] and z['s'] == v['s'] and z.get('line') == v.get('line')), None)
+        if r: v['o_now'] = best(r)[0]; v['ai_now'] = ai_chk(MM[k][1], r)
+OH = {k: v for k, v in OH.items() if ts(v) > now - dt.timedelta(days=120)}
+json.dump(OH, open(OF, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+S1 = [v for v in OH.values() if v.get('pnl') is not None]
+D['one'] = {'rule': ONE, 'from': '2026-12-20', 'now': sorted([dict(v, k=k) for k, v in OH.items() if v.get('pnl') is None and ts(v) > now], key=lambda v: v['utc']),
+            'rec': {'n': len(S1), 'win': sum(1 for v in S1 if v['pnl'] > 0), 'push': sum(1 for v in S1 if v['pnl'] == 0), 'pnl': round(sum(v['pnl'] for v in S1), 2)},
+            'last': sorted([dict(v, k=k) for k, v in OH.items() if v.get('pnl') is not None], key=lambda v: v['utc'])[-6:]}
 json.dump(S, open(F, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 json.dump(D, open('data.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('pk_drop', len(out), 'seen', len(S))
