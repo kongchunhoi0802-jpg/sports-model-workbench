@@ -52495,187 +52495,6 @@
   "stage": "bed",
   "bed": 1
  },
- "football|2026-12-20T16:30:00Z|OFI Crete|Kalamata": {
-  "summary": "OFI Crete 主場對 Kalamata，主隊 Dickmann 傷缺、Marinakis 落選，但多名主力復出並有輪換正選；客隊 Kalamata 則有 Carreazo、Sigurdsson、Vargas 傷缺及 Hamza、Chatzitheodoridis 停賽，防守端亦連續多輪失球。融合模型看好主勝（53.9%）及大 2.5（52.1%），但 Bet365 與 Betfair 交易所大 2.5 賠率已降至 1.85 及 1.81，顯示 DraftKings 2.1 屬偏高。",
-  "risk": "主隊輪換正選及首發未正式公佈，加上過往大小盤實盤回報為負（-2.8%）。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=OFI%20Crete%20vs%20Kalamata"
-   }
-  ],
-  "p3": [
-   0.554,
-   0.254,
-   0.192
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "conf": "低至中",
-    "o": 1.8
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-20 22:09 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "Kalamata 缺少 Carreazo、Sigurdsson、Vargas 等傷兵及 Hamza、Chatzitheodoridis 停賽，客勝賠率 4.6 未見明顯被低估。",
-   "m": "勝負",
-   "o": 4.6,
-   "ev": -0.0696,
-   "ps": 0.2023
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.506
-  },
-  "flags": [
-   {
-    "fact": "OFI Dickmann 因傷缺陣，Marinakis 等落選，同時多名主力復出並有輪換正選",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 +0.1 球",
-    "src": "CRETA24 / Primesport",
-    "date": "2026-12-19",
-    "ok": true
-   },
-   {
-    "fact": "Kalamata 共有 Carreazo、Sigurdsson、Vargas 傷缺及 Hamza、Chatzitheodoridis 停賽，僅 Rodrigues 復出",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.15 至 -0.35 球",
-    "src": "Taklin.gr",
-    "date": "2026-12-20",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-20 22:08 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 2.1
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "Dickmann 因傷缺陣，Marinakis 等落選",
-      "side": "主",
-      "impact": "小",
-      "rng": "",
-      "src": "CRETA24",
-      "date": "2026-12-19",
-      "ok": true
-     },
-     {
-      "fact": "Carreazo、Sigurdsson、Vargas 傷缺；Hamza、Chatzitheodoridis 停賽；Rodrigues 停賽期滿復出",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "Taklin.gr",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "多名主力復出，門將 Lilo、Poungouras 及 Kodro 有望輪換正選",
-      "side": "主",
-      "impact": "小",
-      "rng": "",
-      "src": "Primesport",
-      "date": "2026-12-20",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [
-     {
-      "fact": "FotMob 列出 Kalamata 多名缺陣（Erik Hamza、Ilias Chatzitheodoridis 停賽，Kenneth Vargas、Marcelino Carreazo 等傷缺），Oddspedia 則報 OFI Crete 無缺陣。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.15 至 -0.35 球",
-      "src": "FotMob",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "Sportsgambler 指出兩隊近10場聯賽場均射門及射正偏低（OFI 場均 9.9 射門／3.4 射正，Kalamata 場均 9.3 射門／4.2 射正）。",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.25 球，客 -0.1 至 -0.25 球",
-      "src": "Sportsgambler",
-      "date": "2026-12-20",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": [
-     0.52,
-     0.26,
-     0.22
-    ]
-   }
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-20 11:27 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "主勝",
-     "conf": "低至中",
-     "o": 1.833
-    }
-   ],
-   "p3": [
-    0.54,
-    0.26,
-    0.2
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.49
-   }
-  },
-  "first": {
-   "asof": "2026-12-20 11:27 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "主勝",
-     "conf": "低至中",
-     "o": 1.833
-    }
-   ],
-   "p3": [
-    0.54,
-    0.26,
-    0.2
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.49
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
  "football|2026-12-20T17:30:00Z|St. Gilloise|Club Brugge": {
   "summary": "比甲第 15 輪榜首大戰，14 輪後聖吉羅斯（38 分）主場對次席布魯日（34 分）。布魯日近 3 場僅 1 勝 2 負且剛於歐冠及比盃失利，但雙方傷兵、停賽與首發名單均缺查證資料，模型與市場分歧不大。融合模型主勝 40.6% 略低於莊家隱含 43.2%，客勝 33.3% 接近 32.2%。",
   "risk": "雙方傷兵、停賽及首發名單未有可查證資料，且過往大小盤及勝負實盤回報均為負數。",
@@ -53764,8 +53583,8 @@
   "bed": 1
  },
  "football|2026-12-20T16:15:00Z|Palermo|Virtus Entella": {
-  "summary": "意乙榜首 Palermo 主場迎戰排第 18 位嘅 Virtus Entella，盤口與模型均明顯偏向主隊。Palermo 今季聯賽 17 戰攻入 38 球、主場近 10 場不敗，而 Entella 作客 4 連敗且缺陣 Bariti、Colombi。不過 Entella 近 10 場聯賽有 8 場開出 2.5 球以下，加上模型大小盤過往實盤回報為負，大球不宜過度樂觀。",
-  "risk": "Palermo 剛踢完意大利盃並於互射十二碼出局，若出現慢熱或低轉化率情況，-1.5 讓球與大 2.5 球均會受壓。",
+  "summary": "榜首 Palermo 過去 17 場聯賽 16 場不敗，主場迎戰排第 18 嘅 Virtus Entella。已公佈首發顯示 Palermo 僅 Peda 因傷缺陣，主力陣容完整，並由 Palumbo 擔綱前腰；客軍 Entella 則多名球員缺陣（包括 Del Frate、Vignali、Felippe、Bariti 及門將 Colombi），但賽前報稱上陣成疑嘅 Annoni 最終趕及正選。市場對主勝賠率 1.364（隱含 69.3%）較融合模型（64.5%）睇好得多，主要反映客軍嚴重傷兵問題；大小盤方面，Entella 近 10 場有 8 場小 2.5 球，配合模型預期主 2.42、客 0.69，大球 2.5 球唔宜過度樂觀。",
+  "risk": "Entella 近 10 場有 8 場開出總入球少於 2.5 球，若客軍今場採取極端死守戰術且 Palermo 埋門轉化率偏低，主隊可能只會小勝 1 球甚至失分。",
   "src": [
    {
     "t": "Google 搜尋（中轉站冇畀連結）",
@@ -53774,27 +53593,27 @@
   ],
   "p3": [
    0.68,
-   0.19,
-   0.13
+   0.2,
+   0.12
   ],
   "ml": null,
   "lean": [
    {
     "m": "勝負",
     "s": "主勝",
-    "conf": "中",
+    "conf": "低至中",
     "o": 1.364
    }
   ],
   "auto": true,
-  "asof": "2026-12-20 23:07 HKT",
-  "lu": false,
+  "asof": "2026-12-20 23:22 HKT",
+  "lu": true,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "Entella 聯賽排名尾三、作客 4 連敗兼有 Bariti 與 Colombi 缺陣，8.0 賠率下未見足夠爆冷條件。",
+   "why": "雖然融合模型（13.9%）略高於 DraftKings 隱含機率（11.8%），但客軍 Entella 確定缺陣多名球員且今季 17 輪僅勝 3 場，面對榜首且陣容齊整嘅 Palermo 難言有冷門價值。",
    "m": "勝負",
    "o": 8.0,
    "ev": 0.1109,
@@ -53802,62 +53621,63 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.52
+   "over": 0.54
   },
   "flags": [
    {
-    "fact": "Virtus Entella 缺陣 Bariti、Colombi，Annoni 上陣成疑",
+    "fact": "Virtus Entella 缺陣名單包括 Federico Del Frate、Luca Vignali、Lucas Felippe（Mediagol）以及 Davide Bariti、Simone Colombi（WhoScored）。",
     "side": "客",
     "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "src": "WhoScored",
-    "date": "2026-12-20",
+    "rng": "客 -0.1 至 -0.3 球，或主 +0.1 至 +0.3 球",
+    "src": "Mediagol / WhoScored",
+    "date": "2026-12-18",
     "ok": true
    },
    {
-    "fact": "Virtus Entella 近 10 場意乙有 8 場總入球少於 2.5 球",
-    "side": "兩隊",
-    "impact": "中",
-    "rng": "總預期入球 -0.2 至 -0.4 球",
-    "src": "WhoScored",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "Palermo 剛於意大利盃對 Bologna 踢至互射十二碼落敗出局",
+    "fact": "Palermo 只有 Peda 因肌肉超負荷缺陣，Strefezza 已入大軍名單可候命；正式首發由 Antonio Palumbo 出任前腰，取代原本預計人選 Hernani。",
     "side": "主",
     "impact": "小",
-    "rng": "主 -0.2 至 0.0 球",
-    "src": "settecalcio.it",
+    "rng": "主 -0.05 至 +0.05 球",
+    "src": "Mediagol",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "Virtus Entella 賽前被 WhoScored 指上陣成疑嘅 Tommaso Annoni 最終進入 ESPN 已公佈正選名單。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.0 至 +0.1 球",
+    "src": "WhoScored / ESPN",
     "date": "2026-12-20",
     "ok": true
    }
   ],
   "conflict": "",
-  "veto": [
-   {
-    "m": "大小",
-    "s": "大",
-    "why": "結合「Virtus Entella 近 10 場意乙有 8 場總入球少於 2.5 球」及系統過往大小盤實盤回報負數教訓，市場對大 2.5 球（1.714）未有明顯折讓優勢，故否決推介大球。"
-   }
-  ],
+  "veto": [],
   "xp": {
-   "asof": "2026-12-20 23:07 HKT",
+   "asof": "2026-12-20 23:22 HKT",
    "odds": []
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-20 22:07 HKT",
-   "lean": [],
+   "asof": "2026-12-20 23:07 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "中",
+     "o": 1.364
+    }
+   ],
    "p3": [
-    0.645,
-    0.216,
-    0.139
+    0.68,
+    0.19,
+    0.13
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.545
+    "over": 0.52
    }
   },
   "first": {
@@ -54105,5 +53925,194 @@
    }
   },
   "arena_asof": "2026-12-20 08:54 HKT"
+ },
+ "football|2026-12-20T16:30:00Z|OFI Crete|Kalamata": {
+  "summary": "希超 OFI Crete 主場對陣 Kalamata，兩隊近兩星期均無公開具體傷兵或停賽名單，預計首發亦屬正常配置。OFI 近 5 場各項賽事入 8 失 9（包括歐霸盃作客 1-6 負賓菲加），而 Kalamata 近 5 場入 9 失 7 且近 7 場未能零封，雙方近期攻強守弱。融合模型預計大 2.5 球機率為 52.1%，高於 DraftKings 隱含的 45.9%，但 Bet365（1.85）及 Betfair 交易所（1.81）對大 2.5 球的賠率明顯低於 DraftKings，顯示市場並無一面倒睇細。",
+  "risk": "兩隊近期雖多入球及失球，但希超聯賽本身節奏有時偏慢，若雙方轉化率回落仍有機會出現細波。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=OFI%20Crete%20vs%20Kalamata"
+   }
+  ],
+  "p3": [
+   0.53,
+   0.26,
+   0.21
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 23:23 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客隊近 5 場只輸 1 場兼有一定入球能力，但主隊整體排名較高（第 6 對第 8）且無主力確定缺陣，冷門客勝賠率雖高但未見明確被低估的具體因素。",
+   "m": "勝負",
+   "o": 4.7,
+   "ev": -0.0494,
+   "ps": 0.2023
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  },
+  "flags": [
+   {
+    "fact": "OFI Crete 於 2026-12-10 歐霸盃作客 1-6 大敗俾賓菲加",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球",
+    "src": "Flashscore",
+    "date": "2026-12-10",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 23:22 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 2.05
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "OFI Crete 近 5 場各項賽事 3 勝 1 和 1 負（入 8 失 9）",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "SoccerVital",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "Kalamata 近 5 場 2 勝 2 和 1 負（入 9 失 7），近 7 場無零封",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "SoccerVital",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "OFI Crete 喺歐霸盃作客 1-6 大敗俾賓菲加",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "Flashscore",
+      "date": "2026-12-10",
+      "ok": true
+     },
+     {
+      "fact": "希超積分榜 OFI 排第 6（24 分），Kalamata 排第 8（19 分）",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "SoccerVital",
+      "date": "2026-12-20",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [
+     {
+      "fact": "Kalamata 兩名球員停賽：Erik Hamza（紅牌，中場）及 Ilias Chatzitheodoridis（黃牌累積，後衛）確認缺陣今場對 OFI 賽事。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.4 球",
+      "src": "Flashscore / FotMob",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "Kalamata 多名進攻及中場球員傷缺，包括 Kenneth Vargas、Arnór Sigurðsson 及 Marcelino Carreazo。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "Betzona / FotMob",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "OFI Crete 正選後衛 Lorenzo Dickmann 繼續因傷缺陣，但中場 Andreas Bouchalakis 與後衛 Borja González 已回歸大軍名單。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.0 至 -0.1 球",
+      "src": "Betzona",
+      "date": "2026-12-19",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "大小",
+      "s": "大",
+      "why": "Kalamata 停賽及傷缺多名進攻球員（Hamza 紅牌停賽，Vargas、Sigurðsson 等傷缺），客隊入球能力受損，配合 OFI 近 5 場主場/聯賽多次開小 2.5，模型預期大 2.5 達 52.1% 略嫌樂觀。"
+     }
+    ],
+    "p3": [
+     0.545,
+     0.255,
+     0.2
+    ]
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-20 22:09 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "低至中",
+     "o": 1.8
+    }
+   ],
+   "p3": [
+    0.554,
+    0.254,
+    0.192
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.506
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 11:27 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "低至中",
+     "o": 1.833
+    }
+   ],
+   "p3": [
+    0.54,
+    0.26,
+    0.2
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.49
+   }
+  },
+  "stage": "late",
+  "bed": 1
  }
 }

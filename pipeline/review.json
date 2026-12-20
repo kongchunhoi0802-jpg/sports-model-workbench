@@ -41487,7 +41487,7 @@
     "totalShots": "17",
     "shotsOnTarget": "8",
     "wonCorners": "12",
-    "possessionPct": "48.7",
+    "possessionPct": "48.5",
     "saves": "2",
     "redCards": "0"
    },
@@ -41495,7 +41495,7 @@
     "totalShots": "17",
     "shotsOnTarget": "4",
     "wonCorners": "7",
-    "possessionPct": "51.3",
+    "possessionPct": "51.5",
     "saves": "6",
     "redCards": "0"
    }
@@ -41529,7 +41529,7 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "football|2026-12-20T13:00:00Z|Samsunspor|Gaziantep": {
   "sp": "football",
