@@ -52502,111 +52502,6 @@
   "stage": "bed",
   "bed": 1
  },
- "football|2026-12-20T18:00:00Z|Estrela|Maritimo": {
-  "summary": "阿馬多拉之星（第14）主場迎戰馬里迪莫（第17），主隊有 Abraham Marcus、Jefferson Encada、Jeremy Arévalo（背傷）及 Max Scholze 缺陣，客隊則缺 Ibrahim Alani。融合模型預期入球主 2.64、客 1.26，但市場對大球同主讓球較為審慎；多間莊家主勝賠率已下調至 1.90–2.08，DraftKings 主勝 2.15 相對偏高。整體攻守效率未見足以支撐高入球預期，傾向保守看待。",
-  "risk": "主隊缺陣人數較多且盤口分歧存在，若早段出現死球或反擊效率反彈，大 2.5 風險會上升。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Estrela%20vs%20Maritimo"
-   }
-  ],
-  "p3": [
-   0.46,
-   0.28,
-   0.26
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "小",
-    "conf": "低至中",
-    "o": 1.741
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-20 22:11 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "馬里迪莫近期對強隊亦有入球但防守失球偏多，且 DraftKings 客勝 3.40 略低於 Betfair 交易所 4.00；客隊僅缺 Ibrahim Alani，但客場翻盤把握仍有限。",
-   "m": "勝負",
-   "o": 3.4,
-   "ev": -0.1005,
-   "ps": 0.2646
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.43
-  },
-  "flags": [
-   {
-    "fact": "阿馬多拉之星 4 名球員缺陣（Abraham Marcus、Jefferson Encada、Jeremy Arévalo 背傷、Max Scholze）",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.15 至 -0.35 球",
-    "src": "WhoScored",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "馬里迪莫 Ibrahim Alani 缺陣",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "src": "WhoScored",
-    "date": "2026-12-20",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [
-   {
-    "m": "讓球",
-    "s": "主",
-    "why": "模型主 -0.5 隱含 40.9% 仍高於 DraftKings 隱含 44.2% 的反向分歧，且主隊有 4 人缺陣（含 Jeremy Arévalo 背傷），不支持在缺乏明確優勢下強撐主讓。"
-   }
-  ],
-  "xp": {
-   "asof": "2026-12-20 22:11 HKT",
-   "odds": []
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-20 02:58 HKT",
-   "lean": [],
-   "p3": [
-    0.46,
-    0.28,
-    0.26
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.46
-   }
-  },
-  "first": {
-   "asof": "2026-12-20 02:58 HKT",
-   "lean": [],
-   "p3": [
-    0.46,
-    0.28,
-    0.26
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.46
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
  "football|2026-12-20T20:00:00Z|Castellon|Granada": {
   "summary": "卡斯迪隆近況強勢（聯賽 4 勝 1 和、9 場不敗），但有 Brignani、Orozco、Rêgo 傷缺及 Iñigo Córdoba 停賽；格蘭納達聯賽僅 1 勝 3 和 1 負且盃賽 0:6 負畢爾包，另有 Rodelas、Casadesús 傷缺與 Gumbau 停賽。盤口與融合模型在勝負及讓球高度一致，唯獨大 2.5 球模型（60.8%）較市場（55.4%）樂觀，考慮到缺陣與過往大球回報偏弱，現價未見明顯值博空間。",
   "risk": "主隊缺少 Iñigo Córdoba 等人手下若攻門轉化率偏低，未必能輕鬆拉開比數或踢出大球。",
@@ -54193,6 +54088,323 @@
   "xp": {
    "asof": "2026-12-21 00:39 HKT",
    "odds": []
+  },
+  "bed": 1
+ },
+ "football|2026-12-20T17:00:00Z|Genoa|Udinese": {
+  "summary": "熱拿亞主場對烏甸尼斯（意甲第16輪，2026-12-21 01:00 HKT 開波），雙方已公佈首發且大致吻合主力框架，但 Colombo 十字韌帶長傷由 Osmajic 頂上、Zanoli 肌肉問題缺陣。融合模型與莊家隱含勝率差距不大，主勝賠率 2.2 屬合理偏緊，客勝 3.65 隱含僅約 25.5% 但模型看高至 27.4%。考慮到烏甸尼斯榜尾及缺陣、熱拿亞近4場聯賽未贏，整體優勢未算突出。",
+  "risk": "熱拿亞近4場聯賽未贏且進攻轉化率有限，若主隊久攻不下易被尾段反擊或定位球改寫賽果。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Genoa%20vs%20Udinese"
+   }
+  ],
+  "p3": [
+   0.415,
+   0.315,
+   0.27
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-21 00:53 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "模型略高於莊家隱含（27.4% 對 25.5%）且賠率達 3.65，但烏甸尼斯處於聯賽榜尾並有 Zanoli、Davis 缺陣，缺乏足夠證據支持值博。",
+   "m": "勝負",
+   "o": 3.65,
+   "ev": 0.0007,
+   "ps": 0.2742
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.39
+  },
+  "flags": [
+   {
+    "fact": "Genoa 前鋒 Colombo 十字韌帶長傷缺陣，由 Osmajic 頂上首發（2026-12-20 公佈）",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "src": "WhoScored",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "Udinese 缺陣 Zanoli（肌肉問題）及 Davis，首發陣容與傷兵名單一致（2026-12-21 公佈）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "src": "OneFootball",
+    "date": "2026-12-21",
+    "ok": false
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 00:53 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-20T18:00:00Z|Estrela|Maritimo": {
+  "summary": "Estrela 缺陣 Jeremy Arévalo，Marítimo 則有 Rodrigo Andrade 停賽及 Ibrahim Alani、Yellu Santiago 缺陣；客隊聯賽6連敗且11場不勝，狀態明顯偏弱。融合模型主勝 45.5% 略高於 DraftKings 隱含 42.1%，但其他主流莊家（如 Bet365 1.9、Betfair 交易所 2.08）主勝賠率較低，反映市場對主隊支持較強。大小盤方面融合模型與 DraftKings 隱含幾乎一致（小 2.5 約 55%），惟本地預期入球偏高，需防範轉化率與冷門方差。",
+  "risk": "Marítimo 射手 Butzke 週中盃賽戴帽或短暫提振客隊入球效率，令大小盤方差上升。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Estrela%20vs%20Maritimo"
+   }
+  ],
+  "p3": [
+   0.455,
+   0.281,
+   0.264
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低至中",
+    "o": 1.714
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-21 00:54 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Marítimo 聯賽6連敗、11場不勝兼作客5場不勝，且 Rodrigo Andrade 停賽，雖賠率 3.35 但缺乏基本面支持。",
+   "m": "勝負",
+   "o": 3.35,
+   "ev": -0.1137,
+   "ps": 0.2646
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.451
+  },
+  "flags": [
+   {
+    "fact": "Marítimo 中場 Rodrigo Andrade 累積5黃停賽（2026-12-19 公佈）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Sports Mole",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "Marítimo 球員 Ibrahim Alani 及 Yellu Santiago 缺陣（Yellu Santiago 長期缺陣）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "Sports Mole",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "Estrela 前鋒 Jeremy Arévalo 背傷長期缺陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "WhoScored",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 00:54 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-20 22:11 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低至中",
+     "o": 1.741
+    }
+   ],
+   "p3": [
+    0.46,
+    0.28,
+    0.26
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.43
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 02:58 HKT",
+   "lean": [],
+   "p3": [
+    0.46,
+    0.28,
+    0.26
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.46
+   }
+  },
+  "stage": "late",
+  "bed": 1
+ },
+ "football|2026-12-20T18:30:00Z|Schalke 04|M'gladbach": {
+  "summary": "德甲護級大戰（第 16 對第 18），兩隊皆有傷兵但未見大輪換，史浩克04 主場仍未開齋且近況 LDLLW，慕遜加柏亦陷 LDLLD 低潮。盤口方面 Bet365／Betfair 等主流莊家已將主勝壓至 2.05–2.26，比 DraftKings 2.35 更貼近模型 44.7% 的主勝評估。",
+  "risk": "史浩克04 主場未開齋兼缺中場 Schallenberg 與翼衛 Ebimbe，若防守轉化率低易被反擊。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Schalke%2004%20vs%20M%27gladbach"
+   }
+  ],
+  "p3": [
+   0.447,
+   0.261,
+   0.292
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "低至中",
+    "o": 1.667
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-21 00:54 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "慕遜加柏近 5 場 LDLLD 且聯賽失球偏多，防線不穩下 2.75 賠率未見明顯折讓。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.1969,
+   "ps": 0.292
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.59
+  },
+  "flags": [
+   {
+    "fact": "史浩克04 中場 Ron Schallenberg（腿傷）及 Junior Dina Ebimbe（大腿傷）缺陣，另報 Max Wöber 傷缺、Bryan Lasme 成疑",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "WhoScored / Oddschecker",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "慕遜加柏 Daiki Hashioka、Enzo Leopold、Fritz Fleck 傷缺，且聯賽失球多",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球，兩隊總入球 +0.0 至 +0.2 球",
+    "src": "Oddschecker / Football Whispers",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "2026 年德甲煞科護級戰（第 16 對第 18），主隊主場未開齋但雙方近況皆差",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球，客 -0.1 至 +0.1 球",
+    "src": "BuliNews / Football Whispers",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 00:54 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.667
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "史浩克04 Ron Schallenberg（腿傷）、Junior Dina Ebimbe（大腿傷）缺陣；另報 Max Wöber 傷缺、Bryan Lasme 成疑",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "WhoScored / Oddschecker",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "慕遜加柏 Daiki Hashioka、Enzo Leopold、Fritz Fleck 傷缺",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Oddschecker",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "史浩克04 主帥 Miron Muslić 擬沿用上輪贏波班底；慕遜加柏主帥 Alexander Blessin 料以 Uno 與 Neuhaus 雙防中應戰",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "src": "BuliNews / Football Whispers",
+      "date": "2026-12-19",
+      "ok": true
+     },
+     {
+      "fact": "史浩克04 各項賽事 LDLLW（主場未開齋）、慕遜加柏 LDLLD（聯賽失球多）",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "src": "Football Whispers",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "2026 年德甲煞科護級大戰，史浩克04 排第 16、慕遜加柏第 18",
+      "side": "兩隊",
+      "impact": "大",
+      "rng": "",
+      "src": "BuliNews",
+      "date": "2026-12-19",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
   }
  }
 }
