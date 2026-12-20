@@ -52153,8 +52153,8 @@
   }
  },
  "football|2026-12-20T11:30:00Z|Fiorentina|Bologna": {
-  "summary": "費倫天拿排第 17 且有龐格拉契奇、柏列斯傷缺，但博洛尼亞同樣傷停嚴重（波比加停賽，奧蘇連尼、費格遜、多夫比克、荷姆缺陣）。融合模型與莊家隱含勝率接近，唯 Betfair 交易所主勝升至 2.34 顯示盤口分歧。大小盤方面，模型看淡入球（小 2.5 達 51.6% vs 市場 45.9%），但需防範防線缺陣與過往大小盤回報偏弱。",
-  "risk": "博洛尼亞前場與中場多名主力缺陣，同時費倫天拿防線亦受損，令賽果與入球走勢高度受制於臨場把握力。",
+  "summary": "費倫天拿主場迎戰博洛尼亞，融合模型與市場對勝負分歧有限，但大小盤方面模型較看好小 2.5（51.6% vs 45.9%）。資料存在明顯衝突：ESPN 已公佈首發將 Viery 列入費倫天拿正選，但 missesnextmatch.com 指 Viery 缺陣；同時博洛尼亞傷兵名單龐大（Dovbyk、Orsolini、Ferguson、Holm 等）且近期換帥（Palladino 接替 Tedesco）。考慮到傷兵與換帥對進攻效率的拖累，小 2.5 雖有數據支撐，但缺乏完整近況與確切日期的傷兵核實，未構成足夠具體的否決條件。",
+  "risk": "ESPN 已公佈首發與傷兵名單存在矛盾（如 Viery），且缺乏完整近 5 場與確切傷停期限，實際臨場攻守節奏可能偏離模型。",
   "src": [
    {
     "t": "Google 搜尋（中轉站冇畀連結）",
@@ -52162,21 +52162,28 @@
    }
   ],
   "p3": [
-   0.46,
-   0.28,
+   0.45,
+   0.29,
    0.26
   ],
   "ml": null,
-  "lean": [],
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低至中",
+    "o": 2.05
+   }
+  ],
   "auto": true,
-  "asof": "2026-12-20 18:47 HKT",
-  "lu": false,
+  "asof": "2026-12-20 19:03 HKT",
+  "lu": true,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不確定",
-   "why": "博洛尼亞近 8 場 7 場不敗且排名較高，但奧蘇連尼、波比加、費格遜及多夫比克等主力齊缺，削弱反客為主把握。",
+   "why": "博洛尼亞有主勝以外的 3.5 倍賠率價值，但多名攻擊與主力傳聞傷缺（如 Orsolini、Dovbyk、Ferguson）且換帥不久，缺乏足夠正向證據支持冷門值博。",
    "m": "勝負",
    "o": 3.5,
    "ev": -0.0476,
@@ -52188,37 +52195,46 @@
   },
   "flags": [
    {
-    "fact": "博洛尼亞波比加停賽，費格遜、奧蘇連尼、多夫比克及荷姆傷缺，貝拿迪斯基成疑",
-    "side": "客",
-    "impact": "大",
-    "rng": "客 -0.2 至 -0.4 球",
-    "src": "OddsChecker",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "奧蘇連尼早前意盃後左胸挫傷留院評估",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "鳳凰網/懂球帝",
-    "date": "2026-12-16",
-    "ok": true
-   },
-   {
-    "fact": "費倫天拿龐格拉契奇大腿傷缺、柏列斯十字韌帶傷未癒",
+    "fact": "資料衝突：ESPN 已公佈首發列出 Viery 正選，但 missesnextmatch.com 報稱 Viery 缺陣（另 Valdepenas、Parisi 缺陣）",
     "side": "主",
     "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "OddsChecker",
-    "date": "2026-12-20",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "missesnextmatch.com / ESPN",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "博洛尼亞傷兵名單涉及 Dovbyk、Enem、Ferguson、Holm、Orsolini，另有 Bernardeschi 傷情",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.5 球",
+    "src": "tufutbolero.com / oddschecker.com",
+    "date": "2026-12-19",
     "ok": true
+   },
+   {
+    "fact": "博洛尼亞由 Palladino 接替 Tedesco 執教，賽前遇雙重打擊",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "OneFootball",
+    "date": "2026-12-15",
+    "ok": true
+   },
+   {
+    "fact": "費倫天拿週中意大利盃互射十二碼淘汰拿玻里晉級，體能消耗或輪換影響需留意",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Flashscore",
+    "date": "不明",
+    "ok": false
    }
   ],
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-20 18:47 HKT",
+   "asof": "2026-12-20 19:03 HKT",
    "odds": [
     {
      "m": "大小",
@@ -52230,96 +52246,77 @@
    "news": {
     "flags": [
      {
-      "fact": "費倫天拿無停賽，龐格拉契奇大腿傷缺、柏列斯十字韌帶傷未癒",
+      "fact": "費倫天拿有 Valdepenas、Parisi、Viery 缺陣",
       "side": "主",
       "impact": "中",
       "rng": "",
-      "src": "OddsChecker",
-      "date": "2026-12-20",
-      "ok": true
+      "src": "missesnextmatch.com",
+      "date": "不明",
+      "ok": false
      },
      {
-      "fact": "博洛尼亞波比加停賽，費格遜、奧蘇連尼、多夫比克、荷姆傷缺，貝拿迪斯基等成疑",
+      "fact": "博洛尼亞有 Dovbyk、Enem、Ferguson、Holm、Orsolini 等傷兵",
       "side": "客",
       "impact": "大",
       "rng": "",
-      "src": "OddsChecker",
-      "date": "2026-12-20",
+      "src": "tufutbolero.com",
+      "date": "2026-12-19",
       "ok": true
      },
      {
-      "fact": "博洛尼亞因傷停料由摩路、阿蒙達雷恩拍檔中場",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "SportsGambler",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "奧蘇連尼早前意盃後左胸挫傷留院評估",
+      "fact": "Bernardeschi 傷情",
       "side": "客",
       "impact": "小",
       "rng": "",
-      "src": "鳳凰網/懂球帝",
-      "date": "2026-12-16",
+      "src": "oddschecker.com",
+      "date": "2026-12-20",
       "ok": true
+     },
+     {
+      "fact": "博洛尼亞由 Palladino 接替 Tedesco 執教，賽前遇雙重打擊",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "OneFootball",
+      "date": "2026-12-15",
+      "ok": true
+     },
+     {
+      "fact": "費倫天拿週中意大利盃互射十二碼淘汰拿玻里晉級",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "Flashscore",
+      "date": "不明",
+      "ok": false
      }
     ],
     "veto": [],
     "p3": null
    },
    "data": {
-    "flags": [
-     {
-      "fact": "博洛尼亞多名主力傷停，包括 Tommaso Pobega 停賽及 Lewis Ferguson、Emil Holm、Martin Vitík、Riccardo Orsolini、Artem Dovbyk 傷缺。",
-      "side": "客",
-      "impact": "大",
-      "rng": "客 -0.2 至 -0.5 球",
-      "src": "Football Italia",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "費倫天拿傷缺 Marin Pongračić、Valdepeñas 及 Fabiano Parisi。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "Football Italia",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "博洛尼亞週二剛踢完意大利盃互射十二碼淘汰 Palermo，體能消耗較大。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.1 至 -0.2 球",
-      "src": "Sports Mole",
-      "date": "2026-12-18",
-      "ok": true
-     }
-    ],
+    "flags": [],
     "veto": [],
     "p3": [
-     0.44,
+     0.435,
      0.288,
-     0.272
+     0.277
     ]
    }
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-20 08:28 HKT",
+   "asof": "2026-12-20 18:47 HKT",
    "lean": [],
    "p3": [
-    0.425,
-    0.295,
-    0.28
+    0.46,
+    0.28,
+    0.26
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.475
+    "over": 0.47
    }
   },
   "first": {
