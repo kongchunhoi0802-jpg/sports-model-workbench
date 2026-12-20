@@ -54152,121 +54152,6 @@
    "odds": []
   }
  },
- "football|2026-12-20T18:00:00Z|Estrela|Maritimo": {
-  "summary": "Estrela 缺陣 Jeremy Arévalo，Marítimo 則有 Rodrigo Andrade 停賽及 Ibrahim Alani、Yellu Santiago 缺陣；客隊聯賽6連敗且11場不勝，狀態明顯偏弱。融合模型主勝 45.5% 略高於 DraftKings 隱含 42.1%，但其他主流莊家（如 Bet365 1.9、Betfair 交易所 2.08）主勝賠率較低，反映市場對主隊支持較強。大小盤方面融合模型與 DraftKings 隱含幾乎一致（小 2.5 約 55%），惟本地預期入球偏高，需防範轉化率與冷門方差。",
-  "risk": "Marítimo 射手 Butzke 週中盃賽戴帽或短暫提振客隊入球效率，令大小盤方差上升。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Estrela%20vs%20Maritimo"
-   }
-  ],
-  "p3": [
-   0.455,
-   0.281,
-   0.264
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "小",
-    "conf": "低至中",
-    "o": 1.714
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-21 00:54 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "Marítimo 聯賽6連敗、11場不勝兼作客5場不勝，且 Rodrigo Andrade 停賽，雖賠率 3.35 但缺乏基本面支持。",
-   "m": "勝負",
-   "o": 3.35,
-   "ev": -0.1137,
-   "ps": 0.2646
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.451
-  },
-  "flags": [
-   {
-    "fact": "Marítimo 中場 Rodrigo Andrade 累積5黃停賽（2026-12-19 公佈）",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "Sports Mole",
-    "date": "2026-12-19",
-    "ok": true
-   },
-   {
-    "fact": "Marítimo 球員 Ibrahim Alani 及 Yellu Santiago 缺陣（Yellu Santiago 長期缺陣）",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "src": "Sports Mole",
-    "date": "2026-12-19",
-    "ok": true
-   },
-   {
-    "fact": "Estrela 前鋒 Jeremy Arévalo 背傷長期缺陣",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.15 球",
-    "src": "WhoScored",
-    "date": "2026-12-20",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-21 00:54 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-20 22:11 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "小",
-     "conf": "低至中",
-     "o": 1.741
-    }
-   ],
-   "p3": [
-    0.46,
-    0.28,
-    0.26
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.43
-   }
-  },
-  "first": {
-   "asof": "2026-12-20 02:58 HKT",
-   "lean": [],
-   "p3": [
-    0.46,
-    0.28,
-    0.26
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.46
-   }
-  },
-  "stage": "late",
-  "bed": 1
- },
  "football|2026-12-20T18:30:00Z|Schalke 04|M'gladbach": {
   "summary": "德甲護級大戰（第 16 對第 18），兩隊皆有傷兵但未見大輪換，史浩克04 主場仍未開齋且近況 LDLLW，慕遜加柏亦陷 LDLLD 低潮。盤口方面 Bet365／Betfair 等主流莊家已將主勝壓至 2.05–2.26，比 DraftKings 2.35 更貼近模型 44.7% 的主勝評估。",
   "risk": "史浩克04 主場未開齋兼缺中場 Schallenberg 與翼衛 Ebimbe，若防守轉化率低易被反擊。",
@@ -54404,6 +54289,263 @@
     "flags": [],
     "veto": [],
     "p3": null
+   }
+  }
+ },
+ "football|2026-12-20T18:00:00Z|Estrela|Maritimo": {
+  "summary": "葡超第 15 輪 Estrela 主場對 Marítimo，ESPN 已公佈雙方 4-2-3-1 首發；主隊有 Jefferson Encada 等 4 人傷缺，但客隊近況極差，錄得 6 連敗及 11 場不勝。融合模型與莊家隱含勝率均略偏主隊，惟 DraftKings 主勝 2.25 明顯高於 Bet365（1.90）與多間歐莊（1.95–2.08），市場對主隊分歧大。整體入球預期偏保守，小 2.5 獲模型與盤口雙重支持。",
+  "risk": "主隊缺陣名單缺乏日期標註且客隊止跌反彈時，DraftKings 主勝高賠率或存在盤口修正風險。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Estrela%20vs%20Maritimo"
+   }
+  ],
+  "p3": [
+   0.455,
+   0.281,
+   0.265
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低至中",
+    "o": 1.769
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-21 01:09 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Marítimo 近 6 連敗兼 11 場不勝，即使主隊有傷兵且客勝賠率達 3.35，客軍狀態仍難支撐冷門價值。",
+   "m": "勝負",
+   "o": 3.35,
+   "ev": -0.1137,
+   "ps": 0.2646
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.451
+  },
+  "flags": [
+   {
+    "fact": "Estrela 缺陣名單包括 Jefferson Encada、Abraham Marcus、Max Scholze、Jeremy Arévalo（均傷，未見最近 14 天內發布日期）",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "Marítimo 近 6 連敗、11 場不勝（2026-12-20 更新）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "WhoScored",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 01:09 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-21 00:54 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低至中",
+     "o": 1.714
+    }
+   ],
+   "p3": [
+    0.455,
+    0.281,
+    0.264
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.451
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 02:58 HKT",
+   "lean": [],
+   "p3": [
+    0.46,
+    0.28,
+    0.26
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.46
+   }
+  },
+  "stage": "late",
+  "bed": 1
+ },
+ "football|2026-12-21T17:00:00Z|Trabzonspor|Kocaelispor": {
+  "summary": "特拉布宗體育主場迎戰高卡利體育，融合模型與莊家均明顯睇好主隊，但近期雙線作戰後連敗（12月13日負費倫巴治、12月17日負貝爾格萊德紅星），兼有法賓奴停賽及多名傷兵（法蘭古連奴、巴達哥夫、尤庫斯盧等）。高卡利體育近6場4勝2和保持不敗，防守及受讓韌性不俗，惟主帥 Selçuk İnan 停賽由助教代領。大小 2.5 方面模型（63.5%）高出市場（57.5%）6 個百分點，但兩隊均有主力缺陣及賽程密集因素，大波未算穩陣。",
+  "risk": "特拉布宗體育連敗後急需反彈，若主隊提早破門或客隊防線失誤，大球與讓球均可能被打破。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Trabzonspor%20vs%20Kocaelispor"
+   }
+  ],
+  "p3": [
+   0.64,
+   0.21,
+   0.15
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低至中",
+    "o": 1.571
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-21 01:10 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "高卡利體育近6場不敗且受讓盤口韌性強，但作客 Papara Park 面對主隊及主帥停賽，冷門勝算仍偏低。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.1802,
+   "ps": 0.1366
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.59
+  },
+  "flags": [
+   {
+    "fact": "特拉布宗體育中場法賓奴累積黃牌停賽，法蘭古連奴、巴達哥夫及尤庫斯盧傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.35 球",
+    "src": "FotMob / WhoScored",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "高卡利體育主帥 Selçuk İnan 停賽，本場由助教 Volkan Kazak 督師；夏達拉及 Show 料缺陣，Agyei 上陣成疑，賓高解禁復出",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "Son Dakika / Sports Mole",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "兩隊均處於密集賽程（特拉布宗體育 12 月 17 日踢歐戰後連敗，高卡利體育近 6 場 4 勝 2 和且短線有盃賽輪換壓力）",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "總入球 -0.15 至 -0.35 球",
+    "src": "Starting 11 / Safe Draws",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 01:09 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.625
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "法賓奴停賽；法蘭古連奴、巴達哥夫、尤庫斯盧傷缺",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "夏達拉、Show 料缺陣；阿積爾成疑；賓高解禁復出",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "Sports Mole",
+      "date": "2026-12-20",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [
+     {
+      "fact": "Trabzonspor 主力前鋒 Mohamed Salah 因左大腿拉傷及腫脹缺席歐協聯對 Red Star，對 Kocaelispor 能否上陣仍未確定。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.15 至 -0.35 球",
+      "src": "Daily News Egypt / LiveScore",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "Trabzonspor 中場 Fabinho 累積黃牌停賽（另見左髖關節輕微拉傷報告），今仗缺陣風險高。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.05 至 -0.15 球",
+      "src": "WhoScored / Daily News Egypt",
+      "date": "2026-12-16",
+      "ok": true
+     },
+     {
+      "fact": "Kocaelispor 預計缺少 Massadio Haidara 與 Show，Dan Agyei 肌肉傷患上陣成疑。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.05 至 -0.15 球",
+      "src": "Sports Mole",
+      "date": "2026-12-20",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "大小",
+      "s": "大",
+      "why": "主隊核心火力 Mohamed Salah 傷缺成疑（2026-12-16 醫療聲明及 2026-12-20 賽前更新），削弱模型原本較樂觀嘅入球假設。"
+     }
+    ],
+    "p3": [
+     0.65,
+     0.2,
+     0.15
+    ]
    }
   }
  }

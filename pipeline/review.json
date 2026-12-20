@@ -42907,5 +42907,284 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-21"
+ },
+ "football|2026-12-20T15:00:00Z|Olympiakos|Panetolikos": {
+  "sp": "football",
+  "utc": "2026-12-20T15:00:00Z",
+  "lg": "希超",
+  "home": "Olympiakos",
+  "away": "Panetolikos",
+  "res": [
+   4,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.071,
+    "ps": 0.8863,
+    "pnl": 0.07099999999999995,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 1，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 12.0,
+    "ps": 0.0811,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 11 比 1。打和本身就難估。模型估呢注有 8% 會中，即係本身都有 92% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 23.0,
+    "ps": 0.0326,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 11，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 3% 會中，即係本身都有 97% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.44,
+    "ps": 0.7051,
+    "pnl": 0.44,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 12 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.7,
+    "ps": 0.2949,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 12 次，比賽好開放，模型低估咗入球。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -2.5,
+    "o": 1.769,
+    "ps": 0.533,
+    "pnl": 0.769,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 1，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.467,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 1 比 11，對手表現好啲，模型高估咗呢邊。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "34",
+    "shotsOnTarget": "11",
+    "wonCorners": "16",
+    "possessionPct": "64",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "1",
+    "shotsOnTarget": "1",
+    "wonCorners": "3",
+    "possessionPct": "36",
+    "saves": "7",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "25'",
+    "Goal",
+    "Armando González (Olympiacos) Goal at 25'"
+   ],
+   [
+    "59'",
+    "Goal",
+    "Armando González (Olympiacos) Goal at 59'"
+   ],
+   [
+    "61'",
+    "Goal",
+    "Kostas Fortounis (Olympiacos) Goal at 61'"
+   ],
+   [
+    "89'",
+    "Goal",
+    "Marius Mouandilmadji (Olympiacos) Goal at 89'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "兩個推介都贏得合情合理，主要係賽前判斷同實際場面上風一致，而唔係靠運氣執雞。Olympiakos 全場 34 射 11 中、16 個角球同 64% 控球，Panetolikos 得 1 射 1 中，主 -2.5 同大 2.5 都有足夠攻勢支撐，只係 59 至 61 分鐘連入兩球令大波同讓球提早鎖定。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-21"
+ },
+ "football|2026-12-20T15:00:00Z|St Truiden|Kortrijk": {
+  "sp": "football",
+  "utc": "2026-12-20T15:00:00Z",
+  "lg": "比甲",
+  "home": "St Truiden",
+  "away": "Kortrijk",
+  "res": [
+   5,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.377,
+    "ps": 0.6862,
+    "pnl": 0.377,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 4，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 5.25,
+    "ps": 0.1827,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 4。打和本身就難估。模型估呢注有 18% 會中，即係本身都有 82% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 7.0,
+    "ps": 0.131,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 6，雙方表現接近，細節決定勝負。模型估呢注有 13% 會中，即係本身都有 87% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.44,
+    "ps": 0.6698,
+    "pnl": 0.44,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 10 次，入咗 6 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.7,
+    "ps": 0.3302,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 10 次，入咗 6 球，屬於正常波動。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 1.909,
+    "ps": 0.4651,
+    "pnl": 0.909,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 4，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.769,
+    "ps": 0.5349,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 6，雙方表現接近，細節決定勝負。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "16",
+    "shotsOnTarget": "6",
+    "wonCorners": "6",
+    "possessionPct": "60.6",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "7",
+    "shotsOnTarget": "4",
+    "wonCorners": "5",
+    "possessionPct": "39.4",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "21'",
+    "Goal",
+    "Samed Bazdar (Sint-Truidense) Goal at 21'"
+   ],
+   [
+    "25'",
+    "Penalty - Scored",
+    "Ilias Sebaoui (Sint-Truidense) Penalty - Scored at 25'"
+   ],
+   [
+    "52'",
+    "Own Goal",
+    "Axel Drouhin (KV Kortrijk) Own Goal at 52'"
+   ],
+   [
+    "58'",
+    "Goal",
+    "Nathanaël Mbuku (Sint-Truidense) Goal at 58'"
+   ],
+   [
+    "70'",
+    "Goal",
+    "Lenn De Smet (KV Kortrijk) Goal at 70'"
+   ],
+   [
+    "76'",
+    "Goal",
+    "Arbnor Muja (Sint-Truidense) Goal at 76'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
