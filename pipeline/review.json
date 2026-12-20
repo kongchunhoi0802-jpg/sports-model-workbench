@@ -42628,5 +42628,284 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-21"
+ },
+ "football|2026-12-20T14:30:00Z|Freiburg|Stuttgart": {
+  "sp": "football",
+  "utc": "2026-12-20T14:30:00Z",
+  "lg": "德甲",
+  "home": "Freiburg",
+  "away": "Stuttgart",
+  "res": [
+   2,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.0,
+    "ps": 0.4936,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 5，表現佔優。另外有紅牌（89'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.55,
+    "ps": 0.25,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 8 比 5。打和本身就難估。另外有紅牌（89'），打亂咗比賽。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.35,
+    "ps": 0.2564,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。另外有紅牌（89'），打亂咗比賽。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.606,
+    "ps": 0.6338,
+    "pnl": 0.606,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 13 次，入咗 3 球，同模型估計一致。另外有紅牌（89'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.3,
+    "ps": 0.3662,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 13 次，比賽好開放，模型低估咗入球。另外有紅牌（89'），打亂咗比賽。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.952,
+    "ps": 0.4525,
+    "pnl": 0.952,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 5，表現佔優。另外有紅牌（89'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.741,
+    "ps": 0.5475,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "模型估錯",
+    "why": "射正 5 比 8，對手表現好啲，模型高估咗呢邊。另外有紅牌（89'），打亂咗比賽。模型估呢注有 55% 會中，即係本身都有 45% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "20",
+    "shotsOnTarget": "8",
+    "wonCorners": "5",
+    "possessionPct": "48.5",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "14",
+    "shotsOnTarget": "5",
+    "wonCorners": "9",
+    "possessionPct": "51.5",
+    "saves": "6",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "16'",
+    "Goal",
+    "Goal! Freiburg 1, Stuttgart 0. Yuito Suzuki (Freiburg) right footed shot from the right side of the six yard b"
+   ],
+   [
+    "48'",
+    "Goal",
+    "Goal! Freiburg 1, Stuttgart 1. Maximilian Mittelstädt (Stuttgart) left footed shot from a difficult angle on t"
+   ],
+   [
+    "89'",
+    "Red Card",
+    "Second yellow card to Angelo Stiller (Stuttgart) for a bad foul."
+   ],
+   [
+    "90'+4'",
+    "Goal - Header",
+    "Goal! Freiburg 2, Stuttgart 1. Keisuke Goto (Freiburg) header from the centre of the box to the high centre of"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "大 2.5 贏係因為兩隊合共射正 13 次兼入咗 3 球，同賽前估計夾得埋，算係有數據支撐。讓球客 +0.5 輸就溝埋兩樣嘢：一方面 89 分鐘 Stiller 領紅牌打少個，補時 94 分鐘即刻失守絕殺，呢吓明顯有運氣／突發事件成分；另一方面技術統計其實係 Freiburg 射門 20 比 14、射正 8 比 5 佔優，系統句「射正 5 比 8」掉轉咗主客，賽前 55% 勝算本身亦唔算好穩。",
+   "lesson": "下次睇讓球唔好淨信系統文字總結，要親自對返主客射門同射正統計，亦要計埋尾段紅牌絕殺呢類方差。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-21"
+ },
+ "football|2026-12-20T14:30:00Z|Rangers|Hearts": {
+  "sp": "football",
+  "utc": "2026-12-20T14:30:00Z",
+  "lg": "蘇超",
+  "home": "Rangers",
+  "away": "Hearts",
+  "res": [
+   4,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.556,
+    "ps": 0.6156,
+    "pnl": 0.556,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 2，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.6,
+    "ps": 0.226,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 2。打和本身就難估。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 5.0,
+    "ps": 0.1583,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 4，雙方表現接近，細節決定勝負。模型估呢注有 16% 會中，即係本身都有 84% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.53,
+    "ps": 0.6288,
+    "pnl": 0.53,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 6 次，但入咗 5 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.5,
+    "ps": 0.3712,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 6 次，但入咗 5 球，入波效率異常地高。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 2.3,
+    "ps": 0.4031,
+    "pnl": 1.3,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 2，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.541,
+    "ps": 0.5969,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 4，雙方表現接近，細節決定勝負。模型估呢注有 60% 會中，即係本身都有 40% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "19",
+    "shotsOnTarget": "4",
+    "wonCorners": "5",
+    "possessionPct": "44.5",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "7",
+    "shotsOnTarget": "2",
+    "wonCorners": "5",
+    "possessionPct": "55.5",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "14'",
+    "Own Goal",
+    "Malachi Walcott (Heart of Midlothian) Own Goal at 14'"
+   ],
+   [
+    "19'",
+    "Goal",
+    "Nicolas Raskin (Rangers) Goal at 19'"
+   ],
+   [
+    "55'",
+    "Goal",
+    "Kim Min-Su (Rangers) Goal at 55'"
+   ],
+   [
+    "56'",
+    "Goal",
+    "Ryan Naderi (Rangers) Goal at 56'"
+   ],
+   [
+    "77'",
+    "Goal",
+    "Malachi Walcott (Heart of Midlothian) Goal at 77'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "雖然 Hearts 控球率有 55.5% 兼角球打成 5-5 平手，但 Rangers 射門 19 比 7 明顯多好多，射正亦以 4 比 2 佔優，整體攻勢同埋把握力都企喺主隊嗰邊。加上 14 分鐘 Malachi Walcott 擺烏龍早早幫 Rangers 開紀錄，之後 55、56 分鐘連入兩球鎖定勝局，所以呢鋪主勝算係有基本面支撐，唔係純靠好彩。",
+   "lesson": "就算控球輸蝕，只要射門同射正優勢夠大、早段又食到烏龍紅利，主勝都算合理；下次要留意控球高但射門少嘅客隊，唔好單睇控球就懷疑主勝。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-21"
  }
 }
