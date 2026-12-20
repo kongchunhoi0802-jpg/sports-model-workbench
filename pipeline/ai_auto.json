@@ -54611,45 +54611,41 @@
   "bed": 1
  },
  "football|2026-12-20T19:00:00Z|PSV Eindhoven|Zwolle": {
-  "summary": "PSV 在阿積士失分後已提早鎖定荷甲冬季半程冠軍，主教練 Peter Bosz 結束輪換派出常規主力出擊。客隊 Zwolle 近 3 場不勝兼有後防傷員，面對主場火力強大的 PSV 難有招架之力。盤口開出主讓 2.5 球及 2.5 大球極低水，兩者與模型評估高度一致，暫無明顯定價分歧。",
-  "risk": "PSV 已提早鎖定半程冠軍，若領先兩球後放慢進攻節奏換入年輕球員，可能無法打穿 -2.5 深盤。",
+  "summary": "PSV 雖有 Schouten、Perišić 等多名球員因傷避戰，但首發陣容中鋒列卡度·比比（上場戴帽）等前線主力悉數在陣，進攻火力依然強勁。施禾利近 3 場聯賽不勝且攻力疲弱，作客榜首 PSV 難有招架之力。盤口開出主讓 2.5 球及 2.5 大球極低水，與各家模型評估高度一致，未見顯著值博偏差。",
+  "risk": "PSV 防線受傷兵及周中盃賽消耗影響，若被施禾利偷得入球，主讓 2.5 球盤口存在輸半或輸盤風險。",
   "src": [
    {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPLDCztupTALbimfk9EkmFYdc07fm0DYystRptpUzseeSZXfzqJhnHP0_GSPgB2vVO_frgGNS2BltZmDXbWdHlHSADWRtAiJJHZHGB0XHuNV3qazwuI-ftPmdkI7nDPnIkyIer3B_rxbaN4l2QaCVSaqrm__BC2Ybn_QpnyQ=="
+    "t": "footballwhispers.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzAnlFNx9I9aTJ3hjD0vaT9PRNtLoEHzsw2WFjbtwWqIOx9PLP0EXSoxksxivPow7LV6NP69YJ7B1y6mxAeBG4ZMa1W76TIM8kZYH7xWASW2w-JPjoXEHmeJPMmLsmYfb90ycb8VIozmteTWSIHKF51izyTU9fBgQ4Tix5whJC2DQYd7glu757uIY="
    },
    {
-    "t": "forebet.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFssrIAvou8aiKJ5YRCnJvQiJHg-ZAzVtowuj4SsBoPbF2KTOcuyWlLIDYSF789bEQCw_OSP-EEQxIHIQVO6uFj9uv_8WkSMlxNYfWkQNRPo55OkSNUME3ouFuGRqyEoO5Y-GpYcphWE2mwOW6bThx0ShCNtM4OuKwvP4NUWANDKnLY"
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKZ5gdbyIB-r1IyRQ1_eB5ldXeotNIXUSkVJCgj1ITNw5VR2usPnPhUmrLGMJQLKh3Hsu2Ci0FAzj-p1IbYMp7WzC_YAa4kia2InyN3PypI8pPFxHh2I5pfXCIJfIwwn_QBOFgF_LB8oIvqUqM6t2Ief1ZSxhfAHM80ZenXs_rIHprQM6lC-LfEkIVruaWQRRDDI0Y_03pWSoezhS9mU8="
    },
    {
-    "t": "vi.nl",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ifoC__YuVKVOH0RSMCMBoojBuFErVsmmYjze1WKWOXIOzwgt0utpQ2PITYwy9gs4DDCpa8jUCdnFQzcTvWWu-q5v5wfFBq0dPg8dzWbEjrcw7zU-_jCtNYPe3XTMlHjTcqxMXCKZReMaI1-oESMEEQ9UMAKwNdV-aCd578wnjseLlt4AxWDxse4="
-   },
-   {
-    "t": "voetbalzone.nl",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8VLEBB945AK5C8klyrkMmSS16c0YwpsqCcA_bj_aLgHULDIFLYokxBFbyEPJQUr2b9E0eYS-5uTEU1dFZ0Uu75zKq0q2IzPKzVuvngppVBmA8E3aX1LYImGw8h6Ag3IlJS1M463M4Eyq31rbsMT7zuySG1cmb6JbmvA1weRq4g9aR3yymbrhVuggkJ69vUPsEXWPjYVHgVYrzqYVKpa0JMYVgowZqy5QVIqm2"
+    "t": "tufutbolero.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNr0v63tWqF-3Kek83AxRuGMKFatt814X8AVzuiB8hgXk4ONtWjpAza4I_805bRJivRVxp-mk7zPEzS8zLDd0iIQOYBiUzoFjcX5mdj85zzCGaM5GarxblKk-EWyzouSJeNX6IaWDVm1lUwDrZ5hXRSlmjZGSCKlZ24de0a38VX-JDrdNBEWEEOyvt17Y1dYkdtA=="
    }
   ],
   "p3": [
-   0.87,
-   0.082,
-   0.048
+   0.865,
+   0.085,
+   0.05
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2026-12-21 01:55 HKT",
-  "lu": false,
+  "asof": "2026-12-21 02:09 HKT",
+  "lu": true,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "PSV 主場火力強大且主教練復用常規主力，Zwolle 近況低迷且實力差距懸殊，受讓 2.5 球依然難以抵擋主隊強攻。",
+   "why": "施禾利近況持續低迷且實力差距懸殊，PSV 主場火力強大，爆冷機率極低。",
    "m": "勝負",
-   "o": 20.0,
-   "ev": -0.0278,
+   "o": 21.0,
+   "ev": 0.0208,
    "ps": 0.0486
   },
   "ou": {
@@ -54658,20 +54654,11 @@
   },
   "flags": [
    {
-    "fact": "PSV 提早鎖定荷甲冬季半程冠軍，但主帥 Peter Bosz 決定結束輪換派常規主力陣容出戰",
+    "fact": "PSV 傷情較多，包括 Jerdy Schouten、Ivan Perišić、Mauro Júnior、Alassane Pléa 等 7 人因傷避戰",
     "side": "主",
     "impact": "中",
-    "rng": "主 +0.1 至 +0.3 球",
-    "src": "Voetbalzone",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "PSV 前場 Sven Mijnans 及 Alassane Pléa 傷缺，後衛 Armando Obispo 重返正選",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "Flashscore",
+    "rng": "主 -0.1 至 -0.3 球，客 +0.1 至 +0.2 球",
+    "src": "Whispers",
     "date": "2026-12-20",
     "ok": true
    }
@@ -54679,22 +54666,22 @@
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-21 01:55 HKT",
+   "asof": "2026-12-21 02:09 HKT",
    "odds": []
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-21 00:39 HKT",
+   "asof": "2026-12-21 01:55 HKT",
    "lean": [],
    "p3": [
-    0.85,
-    0.1,
-    0.05
+    0.87,
+    0.082,
+    0.048
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.79
+    "over": 0.81
    }
   },
   "first": {
