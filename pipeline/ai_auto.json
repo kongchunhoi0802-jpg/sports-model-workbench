@@ -52207,5 +52207,87 @@
     "p3": null
    }
   }
+ },
+ "football|2026-12-20T14:00:00Z|Torino|Cagliari": {
+  "summary": "拖連奴雖上輪逼和國米但已連續7場不勝，後防主力高姆素停賽；卡利亞里近4場聯賽僅攻入1球且前鋒文迪停賽，惟隊長耶利米拿傷癒復出鞏固防線。雙方進攻把握力均存疑，市場賠率偏向低入球，主勝優勢並不明顯。",
+  "risk": "拖連奴上仗對國米攻入3球展現火力反彈，若迅速破門恐打破僵局令小分及和局風險大增。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0dtB_Q485T7yMrqwOCjxea5ZBHeJChLERYUnPBfLwblQHENm5vg9kwZQPC_6yo4z5XBPEYXH52zPJ8rZkiJG5kCfmCoKHbirUV5H2xpXSFipVuBPNL1U2QNtXj05gbf_6LqR_O21ZtU9xsEOzeraqbTug1p3I6wPRrAFuDVg5UZaBO05UWvjCEARGMnFPug=="
+   },
+   {
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvGqotK4-57IZTOqMZCgQn-hfTR7_FhSA8rR_JdhPCH7GTReHTyi503sxEFlhpsmgmQ-CU_-ZyoJjMoUaB-EZ4dWnfSimkcXQtXAH5gNHFE8nzZKsl4BWKPUblWOAwkbK0BG4Li_ocTNDIugxyJ8daFYtJo7J74E4peEiGXqqBKQukbe1Y1sxbNxmBrtU="
+   },
+   {
+    "t": "goal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1RpKppAMd3MA2sPuTCixIJ1MVeeg2afi2n3jO1Wb3_Inl6ePgL2ZqXzW-MKL1s69ao-XubQN8ls8DUEQYg1UVNncGib4DlPJqviYVsCg3FfwpVHr50Noa2O1Wnn1AYaDnEX14d4pm-ugT011Z7Sf953QeWVxy6JKgTpXzN_2VJzUAtArGzs3hNVJFZ15IHK6P7nPsA33WkgceEotIJiz7S0hYzZGNXV_aGaU="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_rnNSPciKRy8uVsI01fTaHfmm3YYmscl8QrAHLqAbNcxHJXX3ZW9FX8x5okWLYlR78vNMvw0KDe_LPMUECZdJzCmNUm0nA8JAfzDo6mC6FV1QBwwU9W5XwfFt0wSvRGWMBZYf5JgVHAMP-rhhQCPs6RGWEritA-CIcUGa6rN-t6h55Bh1D4fNYj8HUKwnp73rE58O_x969kD5_N8wVkOV"
+   }
+  ],
+  "p3": [
+   0.46,
+   0.3,
+   0.24
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 13:44 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "卡利亞里近4場僅入1球且進攻核心文迪停賽，作客取勝能力嚴重不足。",
+   "m": "勝負",
+   "o": 3.7,
+   "ev": -0.1655,
+   "ps": 0.2255
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.44
+  },
+  "flags": [
+   {
+    "fact": "拖連奴後衛高姆素停賽、貝加利傷缺",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "WhoScored",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "卡利亞里前鋒文迪停賽，球隊近4場僅入1球",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.3 球",
+    "src": "WhoScored",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "卡利亞里隊長耶利米拿傷癒復出預計正選",
+    "side": "客",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "OneFootball",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 13:44 HKT",
+   "odds": []
+  }
  }
 }
