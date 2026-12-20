@@ -514,3 +514,12 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .tt-opt{margin-top:4px;padding-left:6px;border-left:2px solid rgba(128,128,128,.35)}
 .tt-buy{margin-top:6px}.tt-buy input{width:72px;padding:4px 6px;font-size:14px}.tt-buy button{padding:4px 10px;font-size:14px}
 .tt-mine{margin:6px 0 8px;padding:6px 8px;border:1px solid rgba(120,200,140,.5);border-radius:8px}
+
+.bcards{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.bc{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--border);border-radius:var(--r);padding:8px 10px}
+.bc.bw{border-left-color:#3ecf8e}.bc.bl{border-left-color:#e5534b}.bc.bp{border-left-color:#d4a72c}
+.bc1{display:flex;justify-content:space-between;align-items:center}.bc1 .del{padding:0 8px}
+.bc2{font-size:14px;margin:2px 0}.bc3{font-size:14px}
+.bc input.eo,.bc input.lgo{width:64px}.bc input.es{width:70px}
+.bc4{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px}.bc4 .bcp{margin-left:auto;font-size:15px}
+#bf-fold>summary{padding:10px 0}
