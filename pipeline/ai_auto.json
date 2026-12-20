@@ -54087,127 +54087,6 @@
   },
   "stage": "late"
  },
- "football|2026-12-20T19:45:00Z|Atalanta|Napoli": {
-  "summary": "本地模型預期入球主1.47、客1.35，總數2.82；融合勝率主36.8%、和25.0%、客38.2%，較莊家隱含主38.5%、和26.0%、客35.5%略看高客勝。大小2.5融合大分67.5%，僅比莊家隱含65.6%高1.9個百分點；讓球客+0.5融合61.3%對市場59.7%，差距同樣輕微。系統未提供可核實傷病、停賽、輪換或場外資料，故不作額外調整或否決，亦無明確投注優勢。",
-  "risk": "主要風險是沒有可核實傷病、停賽及輪換資料，加上模型與市場差距僅約2至3個百分點，勝負歷史實盤回報為-7.7%，微幅優勢容易被佣金或陣容變動抹去。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-21 02:49 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "deepseek-v4-pro（經詞元流墟，無上網，只用系統數據；主 AI 搜尋失敗）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "融合模型客勝38.2%較莊家隱含35.5%高2.7個百分點，但主流賠率約2.5至2.6的期望值仍貼近或略低於零；Betfair 2.7亦未計佣金，未形成明確值博。",
-   "m": "勝負",
-   "o": 2.6,
-   "ev": -0.0055,
-   "ps": 0.3825
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.675
-  },
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": null
- },
- "football|2026-12-20T20:00:00Z|La Coruna|Real Madrid": {
-  "summary": "欠缺 La Coruna 與 Real Madrid 的近期傷停、正選及輪換資料，只能以系統賠率與模型為基礎。賠率顯示客勝極熱（去水後約 77%），xG 模型約 70%，融合後客勝約 73.7%。大 2.5 融合模型 73.9%，僅略高於莊家隱含 71.9%，賠率 1.33 無明顯值博空間。",
-  "risk": "缺少兩隊近期陣容/傷停資料；若皇馬輪換或主隊低位防守，客勝與大球機率可能被高估。",
-  "src": [
-   {
-    "t": "ESPN 賽程及賠率",
-    "u": "https://www.espn.com/soccer/schedule"
-   },
-   {
-    "t": "football-data.co.uk 賠率",
-    "u": "https://www.football-data.co.uk/"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-21 02:55 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "deepseek-v4-pro（經詞元流墟，無上網，只用系統數據；主 AI 搜尋失敗）",
-  "dog": {
-   "s": "主勝",
-   "view": "不確定",
-   "why": "主勝冷門在 xG 模型中略高於市場，但缺乏具體傷停或輪換利好支持，方差大，不宜視作值博。"
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.739
-  },
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": null,
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-21 01:39 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "大",
-     "conf": "低至中",
-     "o": 1.33
-    }
-   ],
-   "p3": [
-    0.08,
-    0.14,
-    0.78
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.739
-   }
-  },
-  "first": {
-   "asof": "2026-12-21 01:39 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "大",
-     "conf": "低至中",
-     "o": 1.33
-    }
-   ],
-   "p3": [
-    0.08,
-    0.14,
-    0.78
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.739
-   }
-  },
-  "stage": "late",
-  "bed": 1
- },
  "football|2026-12-20T20:00:00Z|Castellon|Granada": {
   "summary": "榜首卡斯特利翁近況強勢錄得三連勝，但正面臨一週雙賽的密集賽程，且有一人停賽及兩人傷情待定；格拉納達近況偏平淡但防守韌性尚在。莊家與模型對主勝機率看法完全一致（約 67.5%），讓球盤主讓 1.5 球承擔較高防守容錯風險。",
   "risk": "卡斯特利翁主場防守極佳且客隊攻力疲弱，若主隊領先後放慢節奏，大球及讓球盤均有卡盤風險。",
@@ -54592,5 +54471,261 @@
    }
   },
   "arena_asof": "2026-12-20 08:59 HKT"
+ },
+ "football|2026-12-20T19:45:00Z|Atalanta|Napoli": {
+  "summary": "亞特蘭大近5場3勝2和保持不敗，今仗雖有主力門將卡尼斯治及中堅希恩傷缺，但整體攻防體系運作流暢；拿玻里近況低迷僅得1勝且週中於意盃出局，加上迪布尼受傷及中堅拉文尼落選，客場作戰難佔上風。平手盤下雙方勝負幾率接近，大分賠率壓得極低但需提防防守反擊戰術下的轉化波動。",
+  "risk": "亞特蘭大更換副選門將史樸迪路把關，若後防出現嚴重失誤可能影響勝負走勢。",
+  "src": [
+   {
+    "t": "365scores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGApWhCWZXJ5aw5-2jU7DcEg-Sm9Y0iPEUHILhVcSfD-phbXNtwn74RaFKp-Y5vGGeGYU3wn0FB9zwTZ6kKUy_dC3ND155ZHldLKsMqvJbqsI2iNFgI1jegwz7HhaoHZ22GpVBgMwSIQScZ-nXyMCk="
+   },
+   {
+    "t": "atalanta.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG51bzz9Bn-CnpmXmMT7xuUM-14t_C6wEIdtkk-i82Kg2NSjP-HAJRlsLyQDRQQV1nbx2VVYGPl99_55b3pU7xBWsGeyDaKVnMoE4JNaiquwpTno-tikMwjj5DgafSfgWqN1Lob4QZcN3vP-YnHy_5EEd991647u73unq72IAY45RaiaCU9-xbd4BMdFbhmZyd_TXU="
+   },
+   {
+    "t": "ground.news",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyIa7ipBRqmILdpGvCvfQAektj9Uup582VPiqZ1Lst-gu1y4iQAh76l32QNsg5rmCymlkhNIgbJQUGQ8QDrNVDosPwCYmsbs-9VCzmH1y1m10_SMNVSjXZ_nDk3aiVEIrxZuzFFnCu1EVmeD8-ghOQrXAE1laWWy_hG9ohtO_RODllKA9wBcIwlaMnvYwEv7UEkcdVTTv-2ug2T1qoKtEnytHkJV1_PTlXvA=="
+   },
+   {
+    "t": "atalanta.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXNheBDz-mSvV5SgrFWNLnxea_Zg-kCLcq_uUZb0rqbaf3v0ROBe8D-FMldipt23GrAuWrREism3RUAO_74cCwjDv2E7ods3zi8fwR4bJ_yEeBehpzVeaqPCI2_gXJmijNf-YaOkIlN8wpy7dNl9H0OGB5_jZVv-Sc0aT4IuEr-abcRCfiLEic7UJOsQg="
+   }
+  ],
+  "p3": [
+   0.38,
+   0.26,
+   0.36
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-21 03:05 HKT",
+  "lu": true,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "拿玻里近5場聯賽僅1勝且週中盃賽遭淘汰，陣中缺少組織核心迪布尼及後防主力拉文尼，客勝2.55賠率並無足夠安全邊際。",
+   "m": "勝負",
+   "o": 2.55,
+   "ev": -0.0246,
+   "ps": 0.3825
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.66
+  },
+  "flags": [
+   {
+    "fact": "拿玻里核心迪布尼受傷缺陣，中堅拉文尼因轉會傳聞落選大名單",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "Football Italia",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "亞特蘭大正選門將卡尼斯治及後衛希恩傷缺，由史樸迪路把關",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "Atalanta 官網",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "拿玻里週中出戰意盃遭費倫天拿淘汰，體力消耗較大且士氣受挫",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "src": "Oddschecker",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 03:05 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-21 02:49 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.675
+   }
+  },
+  "first": {
+   "asof": "2026-12-21 02:49 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.675
+   }
+  },
+  "stage": "late"
+ },
+ "football|2026-12-20T20:00:00Z|La Coruna|Real Madrid": {
+  "summary": "皇馬12月進攻火力兇猛（5戰轟入17球），雖然洛迪高缺陣但麥巴比、比寧咸等主力全數正選，干拿迪亦復出穩定防線。拉科魯尼亞實力處於下風，且前鋒奧巴美揚出戰成疑，面對皇馬強大壓迫難以招架，作客的皇馬極具統治力。",
+  "risk": "皇馬作客大幅領先後可能放慢節奏留力，或者拉科全場深位退守導致入球卡在兩球。",
+  "src": [
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG5S0Frf263kGGH0Zj0wTyhXtjZrvoH1hbbeONgYwStovEpAsRpf7o3fdUyyEbjyHHKUZ4B58xAuaGRU4-F-cOL8cbmYL27SALBJuilTkSaFRNjh2svBKNIeYyDsnYPCYaPA7Z9O5zghFIu2SfeWihWY2_VveNPIQ8wxmpCXyio77IUFgKV2bdOOT59gZBVsvaAQW5sS8xdQ=="
+   },
+   {
+    "t": "bolavip.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJZokMGeq3yNMVmd4z8l_WHP-Mxe_MiiSZIh81YKXA186V3RkAlOrCHcyUE8SvIKEQfohWCvSJWG2oFlejKMelZquyeD94RDdCxQOEA1PEf6OykwZdbhiC5E3Y2HdUp0l0NqEzrX6O9AodcnQ-BE8XNhep-g7BWO-yTdyeD4Zb-C-SV1OL-S2Aa8Uff2pzP1zurtrnk7FvyEZ1avGxhlo="
+   },
+   {
+    "t": "realmadrid.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNBT2C612a4eApuKdJLv1tRc2U3ESO8DVZgzrnm2mYTpI2rV51yj8WU-Kc9_x6e1UuD0sKUXklmqWc6oLDvYpKbhTF3UwXQVaDKShp43D3GSCrsVvrq30NIOEw5VaAJdcfGF1eEkfd_r55Ig7dKUoh5kH-jJHqRMOGYMtSkrraom0AlgwO-ehwzixSxBhrHoU1ViIF0qNr-ZMJIz45JeyAicV6os1i_FNpkViZm9Xf3KXkmgNfYqHfINKXCgk8JgN-WY8a31zLHR8="
+   },
+   {
+    "t": "365scores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5igOlaGCcP48fz0v4DK1aprPC1-Rsu1E41Kyx3FEScgeCiJ7lY_9oqJhUwaPPMaqlgBfJpEGFNc20HTP09RFNJ2Bxy9l24GpzufA6JY2VuWRjEKa2NQ6QGkNYBnIgcPQAwI8aR3cVGqi6PwXjt92QRPJv0tBcc_iFXqNRFoI="
+   }
+  ],
+  "p3": [
+   0.08,
+   0.13,
+   0.79
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-21 03:06 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "小 2.5",
+   "view": "不值博",
+   "why": "皇馬近期5戰攻入17球火力全開，拉科防線難阻麥巴比等人衝擊，大球期望值高，小球高賠率不具博彩價值。"
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.73
+  },
+  "flags": [
+   {
+    "fact": "皇馬前鋒洛迪高、休臣缺陣，後衛阿辛斯奧手術缺席",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "Bolavip",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "拉科前鋒奧巴美揚身體不適出戰成疑，占美尼斯及卡里路缺陣",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "FOX Sports",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "皇馬中堅干拿迪週中国王盃輪休後今仗復出首發",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "FOX Sports",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 03:06 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-21 02:55 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.739
+   }
+  },
+  "first": {
+   "asof": "2026-12-21 01:39 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "低至中",
+     "o": 1.33
+    }
+   ],
+   "p3": [
+    0.08,
+    0.14,
+    0.78
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.739
+   }
+  },
+  "stage": "late",
+  "bed": 1
+ },
+ "football|2026-12-21T18:45:00Z|Rio Ave|Benfica": {
+  "summary": "系統未提供可查證嘅近兩星期傷停、停賽或輪換具體資料，故不作事實調整，flags 留空。本地模型預期入球主 0.67、客 3.09（總 3.76），融合模型與莊家隱含均指向客勝約 84-87%、大 2.5 約 74-76%。混合後客勝約 85.3%、和約 9.2%、主勝約 5.5%，大 2.5 約 74.8%。主要盤口賠率未見明顯正期望值，讓球盤亦接近五五，故 lean 空、冷門主勝不值博。",
+  "risk": "主要風險係欠缺近兩星期有日期嘅傷停／輪換資料，加上低賠率客勝同大球已反映模型優勢，任何突發缺陣或尾段紅牌／絕殺方差都會令回報轉差。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-21 03:12 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（經詞元流墟，無上網，只用系統數據；主 AI 搜尋失敗）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "混合後主勝約 5.5%，16 倍公平值約 18.2 倍，期望值為負；模型 5.1% 亦低於市場隱含 5.9%，冇具體事實支持爆冷。",
+   "m": "勝負",
+   "o": 16.0,
+   "ev": -0.1819,
+   "ps": 0.0511
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.748
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null
  }
 }
