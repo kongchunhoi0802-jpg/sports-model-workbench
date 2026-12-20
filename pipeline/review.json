@@ -43927,5 +43927,553 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-21"
+ },
+ "football|2026-12-20T16:30:00Z|Arsenal|Man United": {
+  "sp": "football",
+  "utc": "2026-12-20T16:30:00Z",
+  "lg": "英超",
+  "home": "Arsenal",
+  "away": "Man United",
+  "res": [
+   3,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.4,
+    "ps": 0.7113,
+    "pnl": 0.3999999999999999,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 6，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 5.25,
+    "ps": 0.1719,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 6。打和本身就難估。模型估呢注有 17% 會中，即係本身都有 83% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 7.0,
+    "ps": 0.1168,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 6，雙方表現接近，細節決定勝負。模型估呢注有 12% 會中，即係本身都有 88% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.44,
+    "ps": 0.6796,
+    "pnl": 0.44,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 12 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.75,
+    "ps": 0.3204,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 12 次，比賽好開放，模型低估咗入球。模型估呢注有 32% 會中，即係本身都有 68% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 1.952,
+    "ps": 0.4531,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 6，雙方表現接近，細節決定勝負。模型估呢注有 45% 會中，即係本身都有 55% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.741,
+    "ps": 0.5469,
+    "pnl": 0.741,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 6，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "11",
+    "shotsOnTarget": "6",
+    "wonCorners": "4",
+    "possessionPct": "49.1",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "16",
+    "shotsOnTarget": "6",
+    "wonCorners": "6",
+    "possessionPct": "50.9",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "7'",
+    "Goal",
+    "Goal! Arsenal 1, Manchester United 0. Christos Tzolis (Arsenal) right footed shot from the left side of the bo"
+   ],
+   [
+    "32'",
+    "Goal - Header",
+    "Goal! Arsenal 2, Manchester United 0. Piero Hincapié (Arsenal) header from the centre of the box to the bottom"
+   ],
+   [
+    "45'+4'",
+    "Penalty - Scored",
+    "Goal! Arsenal 2, Manchester United 1. Bruno Fernandes (Manchester United) converts the penalty with a right fo"
+   ],
+   [
+    "49'",
+    "Goal",
+    "Goal! Arsenal 3, Manchester United 1. Kai Havertz (Arsenal) left footed shot from very close range to the high"
+   ],
+   [
+    "52'",
+    "Goal - Header",
+    "Goal! Arsenal 3, Manchester United 2. Bruno Fernandes (Manchester United) header from very close range to the "
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "阿仙奴早段入兩球建立優勢，之後雖然俾曼聯靠十二碼同頭槌追近，但都守得住；兩隊射正一樣，但阿仙奴把握力好啲，所以三個推介全部贏，係賽前判斷啱而唔係靠運。",
+   "lesson": "呢場唔使改",
+   "mdl": "deepseek-v4-flash"
+  },
+  "ai_day": "2026-12-21"
+ },
+ "football|2026-12-20T16:30:00Z|Union Berlin|Hoffenheim": {
+  "sp": "football",
+  "utc": "2026-12-20T16:30:00Z",
+  "lg": "德甲",
+  "home": "Union Berlin",
+  "away": "Hoffenheim",
+  "res": [
+   1,
+   5
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 4.2,
+    "ps": 0.2315,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 11，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.2,
+    "ps": 0.2252,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 11。打和本身就難估。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.645,
+    "ps": 0.5433,
+    "pnl": 0.645,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 4，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.44,
+    "ps": 0.6742,
+    "pnl": 0.44,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 15 次，入咗 6 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.75,
+    "ps": 0.3258,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 15 次，比賽好開放，模型低估咗入球。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 2.15,
+    "ps": 0.408,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 11，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.625,
+    "ps": 0.592,
+    "pnl": 0.625,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 4，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "4",
+    "wonCorners": "5",
+    "possessionPct": "37.3",
+    "saves": "6",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "19",
+    "shotsOnTarget": "11",
+    "wonCorners": "4",
+    "possessionPct": "62.7",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "6'",
+    "Goal",
+    "Goal! Union Berlin 0, Hoffenheim 1. Adam Daghim (Hoffenheim) left footed shot from the right side of the six y"
+   ],
+   [
+    "14'",
+    "Goal",
+    "Goal! Union Berlin 0, Hoffenheim 2. Adam Hlozek (Hoffenheim) left footed shot from very close range to the cen"
+   ],
+   [
+    "43'",
+    "Goal",
+    "Goal! Union Berlin 0, Hoffenheim 3. Adam Daghim (Hoffenheim) left footed shot from outside the box to the top "
+   ],
+   [
+    "64'",
+    "Goal - Free-kick",
+    "Goal! Union Berlin 0, Hoffenheim 4. Vladimír Coufal (Hoffenheim) from a free kick with a right footed shot to "
+   ],
+   [
+    "79'",
+    "Goal - Header",
+    "Goal! Union Berlin 1, Hoffenheim 4. Leopold Querfeld (Union Berlin) header from the centre of the box to the b"
+   ],
+   [
+    "90'",
+    "Goal",
+    "Goal! Union Berlin 1, Hoffenheim 5. Valentin Lässig (Hoffenheim) left footed shot from outside the box to the "
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-20T16:30:00Z|OFI Crete|Kalamata": {
+  "sp": "football",
+  "utc": "2026-12-20T16:30:00Z",
+  "lg": "希超",
+  "home": "OFI Crete",
+  "away": "Kalamata",
+  "res": [
+   1,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.769,
+    "ps": 0.5386,
+    "pnl": 0.7689999999999999,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 2，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.6,
+    "ps": 0.2592,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 2。打和本身就難估。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 4.6,
+    "ps": 0.2023,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 6，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 20% 會中，即係本身都有 80% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.5213,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 8 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 52% 會中，即係本身都有 48% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.4787,
+    "pnl": 0.769,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 8 次，入咗 1 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.714,
+    "ps": 0.5325,
+    "pnl": 0.714,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 2，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 2.0,
+    "ps": 0.4675,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 2 比 6，對手表現好啲，模型高估咗呢邊。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "12",
+    "shotsOnTarget": "6",
+    "wonCorners": "2",
+    "possessionPct": "60.2",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "11",
+    "shotsOnTarget": "2",
+    "wonCorners": "6",
+    "possessionPct": "39.8",
+    "saves": "5",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "81'",
+    "Goal",
+    "Taxiarchis Fountas (OFI Crete) Goal at 81'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "呢場兩隊合共射正8次，屬於普通水平，雖然有23次射門，但最終得1個入波，未夠2.5球。賽前模型已經計咗呢注有48%輸面，單場輸波只係正常波動，唔代表賽前判斷有問題。",
+   "lesson": "呢場唔使改",
+   "mdl": "deepseek-v4-flash"
+  },
+  "ai_day": "2026-12-21"
+ },
+ "football|2026-12-20T16:15:00Z|Palermo|Virtus Entella": {
+  "sp": "football",
+  "utc": "2026-12-20T16:15:00Z",
+  "lg": "意乙",
+  "home": "Palermo",
+  "away": "Virtus Entella",
+  "res": [
+   5,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.364,
+    "ps": 0.6454,
+    "pnl": 0.3640000000000001,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 5.0,
+    "ps": 0.2157,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 11 比 3。打和本身就難估。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 8.0,
+    "ps": 0.1389,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 11，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 14% 會中，即係本身都有 86% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.588,
+    "ps": 0.559,
+    "pnl": 0.588,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 14 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.25,
+    "ps": 0.441,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 14 次，比賽好開放，模型低估咗入球。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 1.952,
+    "ps": 0.4548,
+    "pnl": 0.952,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 11 比 3，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.741,
+    "ps": 0.5452,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 3 比 11，對手表現好啲，模型高估咗呢邊。模型估呢注有 55% 會中，即係本身都有 45% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "19",
+    "shotsOnTarget": "11",
+    "wonCorners": "6",
+    "possessionPct": "59.5",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "13",
+    "shotsOnTarget": "3",
+    "wonCorners": "4",
+    "possessionPct": "40.5",
+    "saves": "6",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "15'",
+    "Goal",
+    "Filippo Ranocchia (Palermo) Goal at 15'"
+   ],
+   [
+    "30'",
+    "Goal",
+    "Dennis Johnsen (Palermo) Goal at 30'"
+   ],
+   [
+    "39'",
+    "Penalty - Scored",
+    "Joel Pohjanpalo (Palermo) Penalty - Scored at 39'"
+   ],
+   [
+    "74'",
+    "Goal",
+    "Hernani (Palermo) Goal at 74'"
+   ],
+   [
+    "76'",
+    "Goal",
+    "Joel Pohjanpalo (Palermo) Goal at 76'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "賽前推介大2.5，結果開5球，贏得合理。主隊全場射正11次，兩隊合共射正14次，入球數字同模型估計一致，唔係靠運氣，而係賽前判斷啱。",
+   "lesson": "呢場唔使改。",
+   "mdl": "deepseek-v4-flash"
+  },
+  "ai_day": "2026-12-21"
  }
 }

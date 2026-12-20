@@ -54338,196 +54338,6 @@
    }
   }
  },
- "football|2026-12-20T18:30:00Z|Schalke 04|M'gladbach": {
-  "summary": "德甲護級大戰（史浩克04對慕遜加柏），兩隊均面臨人腳與防線隱憂，但史浩克主場未開齋且聯賽入球最少（9球），慕遜加柏作客失球偏高（34球）但對賽近4仗不敗（2勝）。傷兵與首發消息存在矛盾（如 Schallenberg、Becker 及 Gosens 的出戰狀態），令模型主勝（44.7%）與大球（61.4%）相對市場偏樂觀。",
-  "risk": "主客雙方皆有傷疑與流感風險，臨場首發與紅牌/死球方差容易放大。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Schalke%2004%20vs%20M%27gladbach"
-   }
-  ],
-  "p3": [
-   0.42,
-   0.27,
-   0.31
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "小",
-    "conf": "低",
-    "o": 2.2
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-21 01:24 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "慕遜加柏對賽佔優且作客失球極多，但聯賽排名墊底兼客場勝率低，未見足夠明確值博邊際。",
-   "m": "勝負",
-   "o": 2.75,
-   "ev": -0.1969,
-   "ps": 0.292
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.58
-  },
-  "flags": [
-   {
-    "fact": "史浩克04聯賽入球最少（9球）且主場未開齋（0勝3和3負），同時 Dina Ebimbe、Wöber 傷缺及 Becker/Gosens 傳有缺陣風險",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.15 至 -0.35 球",
-    "src": "Football Whispers / Oddschecker / Ground",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "慕遜加柏作客僅1勝1和5負、聯賽失球最多（34球），Leopold 等缺陣下以 Uno 配 Neuhaus 雙防中",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.25 球",
-    "src": "Football Whispers / Oddschecker",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "傷兵與首發矛盾（conflict）：Schallenberg 於 2026-12-15 曾報復操但 2026-12-20 仍列傷缺；Becker 與 Gosens 傳有缺陣風險卻同時出現在預計首發",
-    "side": "兩隊",
-    "impact": "小",
-    "rng": "主 -0.1 至 +0.1 球",
-    "src": "Schalke 04 / Oddschecker / Ground News /",
-    "date": "2026-12-20",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "why": "史浩克主場未開齋且聯賽入球僅9球，加上 Becker/Gosens 缺陣風險與對賽近4仗不敗劣勢，支持市場較保守的定價。"
-   }
-  ],
-  "xp": {
-   "asof": "2026-12-21 01:24 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 1.667
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "史浩克04有 Dina Ebimbe、Wöber、Schallenberg 傷缺，Lasme 成疑",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "src": "Oddschecker",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "慕遜加柏有 Hashioka、Leopold、Fleck 缺陣，Leszczyński、Ullrich 成疑",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "Oddschecker",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "Vitalie Becker（流感）同 Gosens 賽前傳有缺陣風險",
-      "side": "主",
-      "impact": "小",
-      "rng": "",
-      "src": "Ground News",
-      "date": "2026-12-21",
-      "ok": false
-     },
-     {
-      "fact": "慕遜加柏主帥 Blessin 在 Leopold 缺陣下料以 Uno 配 Neuhaus 雙防中",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "src": "Football Whispers",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "史浩克主帥 Muslic 面對人腳危機",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "src": "Ground News",
-      "date": "2026-12-21",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-21 00:54 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "大",
-     "conf": "低至中",
-     "o": 1.667
-    }
-   ],
-   "p3": [
-    0.447,
-    0.261,
-    0.292
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.59
-   }
-  },
-  "first": {
-   "asof": "2026-12-21 00:54 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "大",
-     "conf": "低至中",
-     "o": 1.667
-    }
-   ],
-   "p3": [
-    0.447,
-    0.261,
-    0.292
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.59
-   }
-  },
-  "stage": "late"
- },
  "football|2026-12-20T20:00:00Z|La Coruna|Real Madrid": {
   "summary": "皇家馬德里作客拉科魯尼亞，融合模型與盤口均明顯偏向客勝及大球，但皇馬中後場有多名傷兵（Raúl Asencio、Dean Huijsen、Rodrygo 缺陣），加上拉科魯尼亞近 4 場不敗但場場失球，防守端存在變數。主勝賠率偏高（10–13 倍），在客隊防線受創下屬冷門觀察對象，惟整體實力與交鋒紀錄差距仍大。",
   "risk": "皇馬防線缺人（Asencio、Huijsen 缺陣）或令拉科魯尼亞取得破蛋甚至反擊機會，影響零封與讓球盤。",
@@ -54700,5 +54510,89 @@
   },
   "stage": "late",
   "bed": 1
+ },
+ "football|2026-12-20T18:30:00Z|Schalke 04|M'gladbach": {
+  "summary": "未有14日內有日期嘅傷兵、停賽或首發輪換資料，nd=true。多間莊家主勝賠率約2.05-2.15，隱含約44%，同融合模型44.7%接近；DraftKings主勝2.35屬離群，所以『模型比市場睇好主勝』主要來自單一盤口。大小盤市場過2.5約58.6%-60.0%，模型61.4%，差距唔大；過往教訓提醒低轉化率避免大波過度樂觀，但本場無具體隊內事實支持否決。",
+  "risk": "若只睇DraftKings主勝價會高估主勝值博；多莊家共識與模型差距細，缺乏近期具體傷兵或首發事實。",
+  "src": [
+   {
+    "t": "ESPN 賽程及賠率",
+    "u": "https://www.espn.com/soccer/schedule"
+   },
+   {
+    "t": "football-data.co.uk 賠率",
+    "u": "https://www.football-data.co.uk/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-21 02:32 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "deepseek-v4-pro（經詞元流墟，無上網，只用系統數據；主 AI 搜尋失敗）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客勝模型29.2%低於市場隱含33.8%（DraftKings），多莊家共識亦約31%，冷門未被低估。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.1969,
+   "ps": 0.292
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  },
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": null,
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-21 01:24 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低",
+     "o": 2.2
+    }
+   ],
+   "p3": [
+    0.42,
+    0.27,
+    0.31
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.58
+   }
+  },
+  "first": {
+   "asof": "2026-12-21 00:54 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "低至中",
+     "o": 1.667
+    }
+   ],
+   "p3": [
+    0.447,
+    0.261,
+    0.292
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.59
+   }
+  },
+  "stage": "late"
  }
 }
