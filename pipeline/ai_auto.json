@@ -53614,8 +53614,8 @@
   "arena_asof": "2026-12-20 08:17 HKT"
  },
  "football|2026-12-20T14:30:00Z|Rangers|Hearts": {
-  "summary": "Rangers 榜首 15 場不敗兼聯賽近 5 場全勝，但有 Youssef Chermiti、Dan Neil 傷缺及 James Penrice 停賽；Hearts 剛贏聯賽盃封王兼週中歐協聯出線，體能受考驗且 Calvin Miller、Harry Milne 傷缺。融合模型與莊家隱含勝率高度接近，主勝 1.556 屬合理熱門，大 2.5 需防範兩隊埋門效率與體能下滑。",
-  "risk": "Hearts 剛奪聯賽盃兼歐協聯出線後的體能消耗，以及 Rangers 缺少 Chermiti 與 Penrice 可能令主隊 -1.5 讓球穿盤受阻。",
+  "summary": "Rangers 目前榜首領先並錄得近 18 場不敗兼剛奪聯賽盃，但缺 James Penrice（停賽）及 Dan Neil（傷）；Hearts 聯賽 5 連勝兼週四歐協聯取勝，惟傷停名單多達 9 人缺陣及輪換受壓。融合模型與莊家隱含勝率高度貼近（主勝約 61%），但 Hearts 陣容殘缺且高賠率客勝未見明顯值博；大 2.5 盤口亦偏低水（1.53），需防範埋門效率與輪換風險。",
+  "risk": "Rangers 剛經歷盃賽決賽且缺停賽主力 James Penrice，若面對 Hearts 密集防守或埋門轉化率偏低，大 2.5 低水盤口回報有限。",
   "src": [
    {
     "t": "Google 搜尋（中轉站冇畀連結）",
@@ -53623,21 +53623,28 @@
    }
   ],
   "p3": [
-   0.616,
-   0.226,
-   0.158
+   0.612,
+   0.224,
+   0.164
   ],
   "ml": null,
-  "lean": [],
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低至中",
+    "o": 1.556
+   }
+  ],
   "auto": true,
-  "asof": "2026-12-20 21:20 HKT",
-  "lu": false,
+  "asof": "2026-12-20 21:35 HKT",
+  "lu": true,
   "pv": "dcf33c",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "Hearts 賠率 5.25 雖高，但週中踢完歐協聯後體能受考驗，且融合模型客勝僅 15.8% 低於莊家隱含 18.1%，未見明顯低估。",
+   "why": "賠率 5.25 雖高，但 Hearts 傷停多達 9 人且歐協聯後輪換受壓，缺乏足夠數據支持冷門被低估。",
    "m": "勝負",
    "o": 5.25,
    "ev": -0.1687,
@@ -53645,33 +53652,33 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.609
+   "over": 0.625
   },
   "flags": [
    {
-    "fact": "Hearts 週中踢完歐協聯後體能受考驗，且上週末聯賽盃決賽 3-1 擊敗 Hibernian 封王",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.15 至 -0.35 球",
-    "src": "The Football Faithful",
-    "date": "2026-12-20",
-    "ok": true
-   },
-   {
-    "fact": "Rangers 缺陣包括 Youssef Chermiti 傷缺、Dan Neil 傷缺及 James Penrice 停賽，另有數名球員成疑",
+    "fact": "Rangers 缺 James Penrice（停賽）及 Dan Neil（傷），Devlin 復出坐後備；已公佈首發與盃賽決賽相比換入 Sterling 及 Chukwuani。",
     "side": "主",
     "impact": "中",
-    "rng": "主 -0.15 至 -0.35 球",
-    "src": "WhoScored / Sports Mole",
+    "rng": "主 -0.1 至 -0.2 球",
+    "src": "rangers.co.uk",
     "date": "2026-12-20",
     "ok": true
    },
    {
-    "fact": "Hearts 有 Calvin Miller 及 Harry Milne 傷缺，另有 Ageu、Stephen Kingsley、Craig Halkett 傷疑",
+    "fact": "Hearts 傷停名單多達 9 人缺陣、3 人成疑及 1 人停賽傳聞（包括 Craig Halkett、Stephen Kingsley、Calvin Miller 等）。",
     "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.20 球",
-    "src": "WhoScored / Sports Mole",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.5 球",
+    "src": "edinburghnews.scotsman.com",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "Hearts 主帥 Wouter Vrancken 週四歐協聯對 Pafos 後輪換受壓，且 ESPN 已公佈陣容與 WhoScored 預計 4-2-3-1 存在陣型及人腳矛盾（conflict）。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "whoscored.com",
     "date": "2026-12-20",
     "ok": true
    }
@@ -53679,20 +53686,13 @@
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-20 21:20 HKT",
+   "asof": "2026-12-20 21:35 HKT",
    "odds": []
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-20 18:18 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "主勝",
-     "conf": "低至中",
-     "o": 1.556
-    }
-   ],
+   "asof": "2026-12-20 21:20 HKT",
+   "lean": [],
    "p3": [
     0.616,
     0.226,
@@ -53701,7 +53701,7 @@
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.61
+    "over": 0.609
    }
   },
   "first": {
