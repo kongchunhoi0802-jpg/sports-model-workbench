@@ -54886,5 +54886,85 @@
    "asof": "2026-12-21 04:06 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-21T20:45:00Z|Famalicao|Porto": {
+  "summary": "榜首波圖近況強勁，各項賽事3連勝且近5場每場攻入至少2球，週中盃賽輪換後主力射手森姆重返首發，攻力有充足保證。法馬利卡奧後防有范布雷門成疑及美亞缺陣，縱有新帥主場2連勝走勢，面對火力全開的波圖防線備受考驗。盤口開出波圖讓球半高水或一球/球半，考慮到模型預期入球波圖達1.71球且波圖進攻核心回歸，客勝較具說服力。",
+  "risk": "波圖客場讓至1.5球若提早領先可能放緩節奏，且法馬利卡奧在新帥上任後主場聯賽兩連勝具備一定抵抗力。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXq9_kZAoOpBglPA64QCuNgRtctxQmKrfxNHFBfmXDBfJSDfK6BMENY6fvfMuVjLztanLDvwubWVhM1oHFwAt-v612OwDQ8hnSKbsIDfOpMKCpKRv7nfEP5HwYsvkfBACj07jtHUZMQBo7Q6BDLyc0KJR6E3C1el6NM55RNIjc8uFCm_vBfAtYBnKBeMKuJ5c3Kyd25Nyn6O-pQbD3N-c8wYRlnRY="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXq9_kZAoOpBglPA64QCuNgRtctxQmKrfxNHFBfmXDBfJSDfK6BMENY6fvfMuVjLztanLDvwubWVhM1oHFwAt-v612OwDQ8hnSKbsIDfOpMKCpKRv7nfEP5HwYsvkfBACj07jtHUZMQBo7Q6BDLyc0KJR6E3C1el6NM55RNIjc8uFCm_vBfAtYBnKBeMKuJ5c3Kyd25Nyn6O-pQbD3N-c8wYRlnRY="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyB0k1-C3dol5372FcXU7-may8dt8eIW_Zy1eMP8qD1yyGlqjAKgmVOum4LR7pEd4Y31UOWLgoOMEDUU7pXbaYJxxnRtzZHM9AtfnQmu09UvPrVHfeZcKPmc3uxc6lyca7O8B0dc3-zj-rReVpu2LWvdc9Kr2q2NiswRO8Syi9aQvkR4fFYRUH-Wo2hVmnMIhM4E7-L3jzsOV1GU78YxN1xuRGPIM="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXq9_kZAoOpBglPA64QCuNgRtctxQmKrfxNHFBfmXDBfJSDfK6BMENY6fvfMuVjLztanLDvwubWVhM1oHFwAt-v612OwDQ8hnSKbsIDfOpMKCpKRv7nfEP5HwYsvkfBACj07jtHUZMQBo7Q6BDLyc0KJR6E3C1el6NM55RNIjc8uFCm_vBfAtYBnKBeMKuJ5c3Kyd25Nyn6O-pQbD3N-c8wYRlnRY="
+   }
+  ],
+  "p3": [
+   0.12,
+   0.19,
+   0.69
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中",
+    "o": 1.408
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-21 05:09 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "法馬利卡奧防線有中堅傷停隱憂，波圖主力前鋒森姆休整後復出正選且球隊近5場每場入至少2球，冷門勝率偏低難以突圍。",
+   "m": "勝負",
+   "o": 7.5,
+   "ev": -0.0883,
+   "ps": 0.1216
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  },
+  "flags": [
+   {
+    "fact": "波圖前鋒森姆週中盃賽輪換休息後，預計重返正選，近5場球隊每場入至少2球",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 +0.1 至 +0.2 球",
+    "src": "Sports Mole",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "法馬利卡奧中堅范布雷門足踝扭傷成疑、美亞大腿受傷缺陣，削弱後防穩定性",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "src": "Sports Mole",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 05:09 HKT",
+   "odds": []
+  }
  }
 }
