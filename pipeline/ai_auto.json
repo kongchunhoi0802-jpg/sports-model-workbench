@@ -52419,226 +52419,6 @@
   "stage": "bed",
   "bed": 1
  },
- "football|2026-12-20T17:30:00Z|St. Gilloise|Club Brugge": {
-  "summary": "比甲第 15 輪榜首大戰，14 輪後聖吉羅斯（38 分）主場對次席布魯日（34 分）。布魯日近 3 場僅 1 勝 2 負且剛於歐冠及比盃失利，但雙方傷兵、停賽與首發名單均缺查證資料，模型與市場分歧不大。融合模型主勝 40.6% 略低於莊家隱含 43.2%，客勝 33.3% 接近 32.2%。",
-  "risk": "雙方傷兵、停賽及首發名單未有可查證資料，且過往大小盤及勝負實盤回報均為負數。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=St.%20Gilloise%20vs%20Club%20Brugge"
-   }
-  ],
-  "p3": [
-   0.406,
-   0.261,
-   0.333
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-20 22:09 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "布魯日賠率 2.95 與融合模型 33.3% 接近，但缺乏近期傷停、輪換及聖吉羅斯近況完整數據，難確認實質優勢。",
-   "m": "勝負",
-   "o": 2.95,
-   "ev": -0.0184,
-   "ps": 0.3328
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.635
-  },
-  "flags": [
-   {
-    "fact": "布魯日近 3 場錄得 1 勝 2 負（比甲 2-1 勝韋斯特洛、歐冠 1-2 負拿玻里、比盃 1-2 負貝弗倫），多線賽程密集。",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.1 至 -0.2 球",
-    "src": "Google Sports Data",
-    "date": "2026-12-20",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-20 22:09 HKT",
-   "odds": []
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-20 19:19 HKT",
-   "lean": [],
-   "p3": [
-    0.415,
-    0.255,
-    0.33
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.615
-   }
-  },
-  "first": {
-   "asof": "2026-12-20 19:19 HKT",
-   "lean": [],
-   "p3": [
-    0.415,
-    0.255,
-    0.33
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.615
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
- "football|2026-12-20T17:30:00Z|Aris|AEK": {
-  "summary": "AEK 對 Aris 10 場不敗且近況火力較強，但兩隊均有多名傷兵，且 FotMob 傷兵與近況資料欠缺明確發布日期。融合模型看好大 2.5（53.2%），但 DraftKings 以外多數莊家（如 Bet365、Betfair）對大球開出較低賠率或較保守定價，加上過往大球實盤回報偏弱，不宜盲目追大。主勝 4.5 賠率偏高但缺乏足夠缺陣證據支持冷門值博。",
-  "risk": "兩隊傷兵名單未附明確發布日期及首發尚未公佈，若臨場復出或再添傷停將改變預期入球。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Aris%20vs%20AEK"
-   }
-  ],
-  "p3": [
-   0.237,
-   0.268,
-   0.495
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-20 22:09 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不確定",
-   "why": "Aris 有多名傷兵且對賽 10 場不勝，缺乏足夠理由判定主勝被低估；但 DraftKings 4.5 賠率高於其他莊家，仍屬高風險冷門。",
-   "m": "勝負",
-   "o": 4.5,
-   "ev": 0.0661,
-   "ps": 0.2369
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.502
-  },
-  "flags": [
-   {
-    "fact": "FotMob 列 Aris 傷兵包括 Fredrik Jensen、Omar Richards、Tom Dele-Bashiru、Uroš Račić、Matar Thiam；AEK 傷兵包括 Lovro Majer、Barnabás Varga、Kervin Arriaga、Oleksandr Zubkov",
-    "side": "兩隊",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.3 球，客 -0.1 至 -0.3 球",
-    "src": "FotMob",
-    "date": "不明",
-    "ok": false
-   },
-   {
-    "fact": "SportsDunia 列 AEK 的 B. Varga 肌肉問題自 12/12 起未定、K. Arriaga 鎖骨骨折至 2027/1/25",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.2 球",
-    "src": "不明",
-    "date": "不明",
-    "ok": false
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-20 22:09 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 2.0
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "AEK 傷兵包括 Lovro Majer、Barnabás Varga、Kervin Arriaga、Oleksandr Zubkov；Aris 傷兵包括 Fredrik Jensen、Omar Richards、Tom Dele-Bashiru、Uroš Račić、Matar Thiam。",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "",
-      "src": "FotMob",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "AEK 的 Barnabás Varga 因肌肉問題自 12/12 起未定，Kervin Arriaga 鎖骨骨折至 2027/1/25；停賽名單未確認。",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "src": "SportsDunia",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "Aris 主帥為 Michalis Grigoriou，AEK 主帥為 Marko Nikolic；換教練或輪換消息未確認。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "",
-      "src": "SportsGambler",
-      "date": "2026-12-20",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-20 11:43 HKT",
-   "lean": [],
-   "p3": [
-    0.22,
-    0.27,
-    0.51
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.47
-   }
-  },
-  "first": {
-   "asof": "2026-12-20 11:43 HKT",
-   "lean": [],
-   "p3": [
-    0.22,
-    0.27,
-    0.51
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.47
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
  "football|2026-12-20T17:30:00Z|Andorra|Cadiz": {
   "summary": "西乙第 19 輪安道爾主場對加的斯缺乏最近兩星期內嘅傷兵、停賽、換教練及首發名單，只能確認加的斯聯賽 18 戰 3 勝 6 和 9 負排第 21（近績 D-L-L-W-D）。融合模型與莊家隱含勝率大致接近，主勝約 59.6% 對 58.2%，讓球主 -0.5 亦見微幅支持。大小 2.5 方面模型看好小球（49.3% vs 市場 44.6%），但本地預期入球高達 3.53 球且缺乏防守事實支撐，不宜貿然否決或重注。",
   "risk": "缺乏最近兩星期內嘅傷兵、停賽與首發資料，且系統過往勝負及大小實盤回報均為負數。",
@@ -52717,149 +52497,6 @@
    "ou": {
     "line": 2.5,
     "over": 0.507
-   }
-  },
-  "stage": "bed",
-  "bed": 1
- },
- "football|2026-12-20T17:30:00Z|Sp Gijon|Leganes": {
-  "summary": "西乙主隊希杭對利根尼斯，雙方均有停賽與傷疑困擾。希杭聯賽6場不勝且主場逾兩月不勝，週四盃賽更踢足120分鐘，體能消耗明顯；利根尼斯亦近3場不勝，但客隊受讓+0.5在融合模型（49.0%）與市場隱含（48.5%）間相對均衡。整體盤口與模型分歧有限，主勝融合模型（47.9%）略低於莊家隱含（50.6%），不宜過度追捧主隊。",
-  "risk": "希杭盃賽120分鐘後的體能下滑若引發防線失誤，可能推高失球數並破壞小盤預期。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Sp%20Gijon%20vs%20Leganes"
-   }
-  ],
-  "p3": [
-   0.46,
-   0.3,
-   0.24
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "小",
-    "conf": "低",
-    "o": 1.714
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-20 22:10 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "利根尼斯近3場不勝且莫拉達、阿天沙停賽，進攻火力受限；雖希杭體能吃緊，但客勝賠率4.30仍缺乏足夠確定性。",
-   "m": "勝負",
-   "o": 4.3,
-   "ev": -0.0181,
-   "ps": 0.2284
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.45
-  },
-  "flags": [
-   {
-    "fact": "希杭週四盃賽踢足120分鐘且僅兩課操練，體能或影響輪換",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.3 球",
-    "src": "Betzona",
-    "date": "不明",
-    "ok": false
-   },
-   {
-    "fact": "希杭費拉里停賽，薩科、干拉特、M.洛迪古斯傷疑；哥列迪拉傷缺（日期不明）",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "CD Leganés官網",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "利根尼斯莫拉達、阿天沙停賽，R.彭拿傷缺；莫拉達大腿傷與M.利華韌帶傷日期不明",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "src": "FotMob",
-    "date": "不明",
-    "ok": false
-   },
-   {
-    "fact": "希杭主場逾兩月不勝且聯賽6場不勝，賽前改住酒店集訓；古拿迪、古拿蒙復出大軍",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 0.0 球",
-    "src": "Killer Asturias",
-    "date": "2026-12-20",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-20 22:10 HKT",
-   "odds": []
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-20 19:34 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "和",
-     "conf": "低至中",
-     "o": 3.45
-    },
-    {
-     "m": "大小",
-     "s": "小",
-     "conf": "低至中",
-     "o": 1.714
-    }
-   ],
-   "p3": [
-    0.46,
-    0.3,
-    0.24
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.43
-   }
-  },
-  "first": {
-   "asof": "2026-12-20 19:34 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "和",
-     "conf": "低至中",
-     "o": 3.45
-    },
-    {
-     "m": "大小",
-     "s": "小",
-     "conf": "低至中",
-     "o": 1.714
-    }
-   ],
-   "p3": [
-    0.46,
-    0.3,
-    0.24
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.43
    }
   },
   "stage": "bed",
@@ -54135,5 +53772,378 @@
    }
   },
   "stage": "late"
+ },
+ "football|2026-12-20T17:30:00Z|St. Gilloise|Club Brugge": {
+  "summary": "比甲榜首大戰，主隊聖基萊斯聯（38分，近5場聯賽全勝）主場迎戰排第2嘅布魯日（34分，近5場3勝1和1負）。傷兵方面，聖基萊斯聯有 Kevin Mac Allister（膝 ACL）及 Mateo Biondic（膝傷）缺陣，布魯日則未見明確傷停名單。融合模型睇好大 2.5（63.5%）但對主勝（40.6%）比莊家（43.2%）保守；考慮到主隊防線有主力長唞，盤口對主讓 -0.5（2.1）及客勝（2.95）維持審慎平衡，無明顯價值偏差。",
+  "risk": "聖基萊斯聯失去主力中堅 Kevin Mac Allister 令防線穩定性下降，面對榜眼布魯日可能出現較大失球波動。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=St.%20Gilloise%20vs%20Club%20Brugge"
+   }
+  ],
+  "p3": [
+   0.415,
+   0.255,
+   0.33
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-21 00:22 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率 2.95（隱含 32.2%）與融合模型（33.3%）相差極微；雖然主隊有後防傷兵，但聖基萊斯聯近5場聯賽全勝且主場近4次對布魯日不敗，未有足夠具體傷停利空支持布魯日值博。",
+   "m": "勝負",
+   "o": 2.95,
+   "ev": -0.0184,
+   "ps": 0.3328
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.615
+  },
+  "flags": [
+   {
+    "fact": "聖基萊斯聯 Kevin Mac Allister（膝 ACL）及 Mateo Biondic（膝傷）缺陣（2026-12-20 公佈）",
+    "side": "主",
+    "impact": "中",
+    "rng": "客 +0.1 至 +0.25 球",
+    "src": "Flashscore.com",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 00:22 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-20 22:09 HKT",
+   "lean": [],
+   "p3": [
+    0.406,
+    0.261,
+    0.333
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.635
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 19:19 HKT",
+   "lean": [],
+   "p3": [
+    0.415,
+    0.255,
+    0.33
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.615
+   }
+  },
+  "stage": "late",
+  "bed": 1
+ },
+ "football|2026-12-20T17:30:00Z|Aris|AEK": {
+  "summary": "希超第15輪阿瑞斯主場對 AEK，兩隊均有主力傷缺（阿瑞斯包括 Jensen、Richards 等；AEK 包括 Majer、Varga、Arriaga、Zubkov），但 AEK 近5場入11球且對阿瑞斯近10場不敗（7勝3和）。融合模型對客勝（49.5%）較莊家隱含（52.6%）略保守，但對大 2.5 球（53.2% vs 市場 46.9%）明顯偏樂觀。由於缺乏正式首發、輪換及停賽核實，且過往大小盤實盤回報偏弱，大 2.5 球未有足夠已核實事實支持否決，整體宜審慎控制注碼。",
+  "risk": "兩隊攻守轉化率與首發名單未明，若其中一方早段破門或出現紅牌，大小盤與勝負方向均易偏離預期。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Aris%20vs%20AEK"
+   }
+  ],
+  "p3": [
+   0.22,
+   0.27,
+   0.51
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中",
+    "o": 1.8
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-21 00:22 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "賠率 4.5 雖具冷門彈性，但阿瑞斯中場與邊路傷兵多，且近10次對 AEK 未嘗一勝，冷門值博度不足。",
+   "m": "勝負",
+   "o": 4.5,
+   "ev": 0.0661,
+   "ps": 0.2369
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.49
+  },
+  "flags": [
+   {
+    "fact": "阿瑞斯缺陣名單包含 Jensen、Richards、Dele-Bashiru、Račić、Thiam（但另有報道指 Račić 近期已恢復並列入 AEK 戰候選，存在狀態矛盾）",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.35 球",
+    "src": "FotMob",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "AEK 缺陣名單包含 Majer、Varga、Arriaga、Zubkov，削弱前場創造力與輪換深度",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.15 至 -0.35 球",
+    "src": "FotMob",
+    "date": "2026-12-20",
+    "ok": true
+   },
+   {
+    "fact": "AEK 對阿瑞斯近10場不敗（7勝3和），且近5場攻入11球，對賽與進攻火力佔優",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.05 至 +0.20 球",
+    "src": "Sports Gambler",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 00:22 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 2.0
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "阿瑞斯缺陣包括 Jensen、Richards、Dele-Bashiru、Račić、Thiam",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "src": "FotMob",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "AEK 缺陣包括 Majer、Varga、Arriaga、Zubkov",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "FotMob",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "近5場狀態：阿瑞斯入5球（W 2-1、L 0-2、W 2-0、L 0-2、W 1-0）",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "src": "FotMob",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "近5場狀態：AEK 入11球（W 4-0、D 3-3、W 1-0、W 3-2、L 0-1）",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "src": "FotMob",
+      "date": "2026-12-20",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-20 22:09 HKT",
+   "lean": [],
+   "p3": [
+    0.237,
+    0.268,
+    0.495
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.502
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 11:43 HKT",
+   "lean": [],
+   "p3": [
+    0.22,
+    0.27,
+    0.51
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.47
+   }
+  },
+  "stage": "late",
+  "bed": 1
+ },
+ "football|2026-12-20T17:30:00Z|Sp Gijon|Leganes": {
+  "summary": "希洪竞技近況低迷且有多名傷停（包括停賽的 Ferrari 及受傷的 Corredera、Gularte 等），排第 12 名近 5 場不勝（D-D-L-L-D）；相反排第 17 名的利加尼斯近 5 場取得 2 勝 2 和 1 負（D-L-D-W-W）狀態較佳，但亦有 Atienza 停賽及 Morata 等傷兵。莊家對主勝開出 1.833（隱含 51.5%），比融合模型的 47.9% 樂觀；而融合模型與客勝、和局及大球（47.3% vs 45.5%）的預期較市場稍高。兩隊皆受傷停影響且近況與排名存在反差，主勝賠率偏熱，冷門客勝及和局具一定討論空間。",
+  "risk": "利加尼斯同樣面臨 Atienza 停賽及 Morata 等傷缺，且作客莫利农球场難以保證穩定取分。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Sp%20Gijon%20vs%20Leganes"
+   }
+  ],
+  "p3": [
+   0.46,
+   0.3,
+   0.24
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低",
+    "o": 4.4
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-21 00:23 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "希洪竞技近 5 場不勝兼有多名傷停，主勝賠率 1.833 偏熱；利加尼斯近 5 場兩勝兩和狀態反彈，客勝賠率 4.4（部分莊家 3.5-4.1）隱含勝率僅 21.5%，低於融合模型的 22.8%。",
+   "m": "勝負",
+   "o": 4.4,
+   "ev": 0.0048,
+   "ps": 0.2284
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.46
+  },
+  "flags": [
+   {
+    "fact": "希洪竞技 Ferrari 停賽，Corredera、Gularte、Sarco、M. Rodríguez 傷缺，de la Fuente 上陣成疑",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "利加尼斯 Atienza 停賽，Morata、Peña、Leiva 傷缺",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "兩隊預計以 4-4-2 陣式應戰，希洪由 Yáñez、Otero、Casas 等領銜，利加尼斯由 Zidane、Millán、Kechta 等上陣",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "主 0 至 0 球",
+    "src": "Sports Gambler",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-21 00:23 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-20 22:10 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低",
+     "o": 1.714
+    }
+   ],
+   "p3": [
+    0.46,
+    0.3,
+    0.24
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.45
+   }
+  },
+  "first": {
+   "asof": "2026-12-20 19:34 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "和",
+     "conf": "低至中",
+     "o": 3.45
+    },
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低至中",
+     "o": 1.714
+    }
+   ],
+   "p3": [
+    0.46,
+    0.3,
+    0.24
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.43
+   }
+  },
+  "stage": "late",
+  "bed": 1
  }
 }
