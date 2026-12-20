@@ -52289,5 +52289,78 @@
    "asof": "2026-12-20 13:44 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-20T15:45:00Z|Go Ahead Eagles|Ajax": {
+  "summary": "阿積士周中（12-17）剛於歐協聯作客基達菲激戰落敗，相隔僅三日即需作客，陣容預計將作輪換，加上前鋒杜貝治等人缺陣，體能與攻力受考驗。伊高斯近況反覆，但近 5 次聯賽對戰阿積士多達 4 次賽和，主場抗衡力不容忽視。",
+  "risk": "阿積士周中歐戰消耗極大並預計進行輪換，客場大勝讓球盤存在破盤風險。",
+  "src": [
+   {
+    "t": "scoutingstats.ai",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA5CAFijq0BoTpZgy4KNdU3pLk-dJBvpaE5Ax4aRPoQZ192-kCAl-WbBqtlLUeFyIo_q3XDuXaqmvBpkJeaKrz_vSomm7nMoWCXaLE5AJJJiA5CqBL68NrHVBl5L0d307JlyopWaMNB6yne4NHnHLkNzD9IznbkVF5"
+   },
+   {
+    "t": "mylineups.app",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQnIu9bnG27q1bd5hUKSXZha_UO9_UTIJjkOBYUtBuZQxmTZAI6VXO9-3IPgYOKN-STuJgNJCgmP67ztM26gfe88ZK-2ufhOiczn_40Kmc5D8241jbJ7brGQzgPDO8ybp6eWgFY7TqZuUM9pxoVr1T5aF48PcTrE1DcuAruIX_p6-P"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo1jXc64CbpmyIfV7NalKyPbRAlgjyO-NVDXrQwsa1pfwXd_n0OZdRmMLipwmybmY68wQdEfRTz1NfprEA8H7NqsFQI8vkPzYurzcIJjzMztDTUzCvttqtrizqO6guVivrDyMf7mb4wghG1J7pJoNWgBUXWy647FSInuVuW4nGc_d0ChDpy-zLHSO-Za9_Mo-oqNBqOMNlBjWbG75p6ctLEOA6CsqsA5zHO3jU_FshPIr2Cvs="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERAYlbZoGEMkpdw8TjPhdoEm_EDj91QwFnkxiWiFXQXsMmWzdZC_L1b8AkAsbeGbicEKg3uKYfH-rx_CX_NogrGjwFSMsycmnGsSNHYlojAYtvYrgUlMZjvN9_KejIQ7jZYS_EdsofDs3wA2HGnlfcIxh8-X34gviSZf7ltFa_CmwNShIcfVMCFYfkf6D5n5BIP0AEPKMynGdTvt0VgJ5XG7rZ0rE="
+   }
+  ],
+  "p3": [
+   0.19,
+   0.21,
+   0.6
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-20 16:17 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "和",
+   "view": "不確定",
+   "why": "雖然雙方近 5 次交手 4 度握手言和且阿積士歐戰後體能處下風，但賠率 4.8 與融合模型 20.9% 相當接近，未見明顯超值空間。",
+   "m": "勝負",
+   "o": 4.8,
+   "ev": 0.0014,
+   "ps": 0.2086
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.7
+  },
+  "flags": [
+   {
+    "fact": "阿積士 12 月 17 日剛出戰歐協聯作客負基達菲，僅休息 3 日便轉戰聯賽，賽前消息指預計將進行陣容輪換",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "src": "Sports Mole",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "阿積士傷兵名單包括 Dolberg、Blind、Wijndal 及 Mokio",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "src": "ScoutingStats.AI",
+    "date": "2026-12-20",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-20 16:17 HKT",
+   "odds": []
+  }
  }
 }
