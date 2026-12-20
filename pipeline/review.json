@@ -45744,5 +45744,142 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-21"
+ },
+ "football|2026-12-20T19:45:00Z|Atalanta|Napoli": {
+  "sp": "football",
+  "utc": "2026-12-20T19:45:00Z",
+  "lg": "意甲",
+  "home": "Atalanta",
+  "away": "Napoli",
+  "res": [
+   2,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.45,
+    "ps": 0.3677,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 5，雙方表現接近，細節決定勝負。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.65,
+    "ps": 0.2498,
+    "pnl": 2.65,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 4，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.5,
+    "ps": 0.3825,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 4，雙方表現接近，細節決定勝負。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.44,
+    "ps": 0.6752,
+    "pnl": 0.44,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 9 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.75,
+    "ps": 0.3248,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 9 次，入咗 4 球，屬於正常波動。模型估呢注有 32% 會中，即係本身都有 68% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.5,
+    "ps": 0.6114,
+    "pnl": 0.5,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 5，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.4,
+    "ps": 0.3886,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 4，雙方表現接近，細節決定勝負。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "11",
+    "shotsOnTarget": "4",
+    "wonCorners": "1",
+    "possessionPct": "54.3",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "18",
+    "shotsOnTarget": "5",
+    "wonCorners": "7",
+    "possessionPct": "45.7",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "15'",
+    "Goal",
+    "Goal! Atalanta 0, Napoli 1. Rasmus Højlund (Napoli) left footed shot from a difficult angle on the left to the"
+   ],
+   [
+    "40'",
+    "Penalty - Scored",
+    "Goal! Atalanta 1, Napoli 1. Franck Kessie (Atalanta) converts the penalty with a right footed shot to the bott"
+   ],
+   [
+    "45'+1'",
+    "Goal - Header",
+    "Goal! Atalanta 1, Napoli 2. Scott McTominay (Napoli) header from very close range to the centre of the goal. A"
+   ],
+   [
+    "65'",
+    "Goal",
+    "Goal! Atalanta 2, Napoli 2. Nikola Krstovic (Atalanta) right footed shot from the centre of the box to the bot"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "賽前判斷好準確，兩隊全場合共起腳 29 次並有 9 次射正，進攻節奏相當活躍。上半場雙方已經合力攻入 3 球順利開出大波，整體攻勢完全符合預期，贏得非常穩陣。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-21"
  }
 }
