@@ -40476,5 +40476,138 @@
   ],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-20T11:15:00Z|Nijmegen|Den Haag": {
+  "sp": "football",
+  "utc": "2026-12-20T11:15:00Z",
+  "lg": "荷甲",
+  "home": "Nijmegen",
+  "away": "Den Haag",
+  "res": [
+   3,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.526,
+    "ps": 0.6564,
+    "pnl": 0.526,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 0，表現佔優。另外有紅牌（36'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.6,
+    "ps": 0.1947,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 0。打和本身就難估。另外有紅牌（36'），打亂咗比賽。模型估呢注有 19% 會中，即係本身都有 81% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 5.25,
+    "ps": 0.1489,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 0 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。另外有紅牌（36'），打亂咗比賽。模型估呢注有 15% 會中，即係本身都有 85% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.4,
+    "ps": 0.7169,
+    "pnl": 0.4,
+    "rec": 1,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 3 球。另外有紅牌（36'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.88,
+    "ps": 0.2831,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 3 球，入波效率異常地高。另外有紅牌（36'），打亂咗比賽。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 2.25,
+    "ps": 0.3915,
+    "pnl": 1.25,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 0，表現佔優。另外有紅牌（36'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.571,
+    "ps": 0.6085,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 0 比 7，對手表現好啲，模型高估咗呢邊。另外有紅牌（36'），打亂咗比賽。模型估呢注有 61% 會中，即係本身都有 39% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "21",
+    "shotsOnTarget": "7",
+    "wonCorners": "11",
+    "possessionPct": "68.8",
+    "saves": "0",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "6",
+    "shotsOnTarget": "0",
+    "wonCorners": "1",
+    "possessionPct": "31.2",
+    "saves": "3",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "18'",
+    "Goal",
+    "Goal! NEC 1, ADO Den Haag 0. Dusan Tadic (NEC) left footed shot from outside the box to the bottom left corner"
+   ],
+   [
+    "36'",
+    "Red Card",
+    "Juho Kilo (ADO Den Haag) is shown the red card."
+   ],
+   [
+    "73'",
+    "Goal - Free-kick",
+    "Goal! NEC 2, ADO Den Haag 0. Jamiro Monteiro (NEC) from a free kick with a right footed shot to the top right "
+   ],
+   [
+    "76'",
+    "Goal",
+    "Goal! NEC 3, ADO Den Haag 0. Bryan Linssen (NEC) left footed shot from very close range to the bottom left cor"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
  }
 }
