@@ -47206,5 +47206,157 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-22"
+ },
+ "football|2026-12-21T18:45:00Z|Rio Ave|Benfica": {
+  "sp": "football",
+  "utc": "2026-12-21T18:45:00Z",
+  "lg": "葡超",
+  "home": "Rio Ave",
+  "away": "Benfica",
+  "res": [
+   2,
+   5
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 20.0,
+    "ps": 0.0511,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 9，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 5% 會中，即係本身都有 95% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 11.0,
+    "ps": 0.0834,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 9。打和本身就難估。模型估呢注有 8% 會中，即係本身都有 92% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.091,
+    "ps": 0.8655,
+    "pnl": 0.09099999999999997,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 9 比 3，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.29,
+    "ps": 0.7586,
+    "pnl": 0.29,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 12 次，入咗 7 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 3.6,
+    "ps": 0.2414,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 12 次，比賽好開放，模型低估咗入球。模型估呢注有 24% 會中，即係本身都有 76% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 2.5,
+    "o": 2.0,
+    "ps": 0.4424,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 3 比 9，對手表現好啲，模型高估咗呢邊。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -2.5,
+    "o": 1.714,
+    "ps": 0.5576,
+    "pnl": 0.714,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 9 比 3，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "8",
+    "shotsOnTarget": "3",
+    "wonCorners": "4",
+    "possessionPct": "43.9",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "9",
+    "wonCorners": "4",
+    "possessionPct": "56.1",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "11'",
+    "Goal",
+    "Goal! Rio Ave 1, Benfica 0. Tamble Monteiro (Rio Ave) right footed shot from outside the box to the bottom rig"
+   ],
+   [
+    "19'",
+    "Goal",
+    "Goal! Rio Ave 1, Benfica 1. Alexander Bah (Benfica) right footed shot from very close range to the high centre"
+   ],
+   [
+    "32'",
+    "Penalty - Scored",
+    "Goal! Rio Ave 1, Benfica 2. Vangelis Pavlidis (Benfica) converts the penalty with a right footed shot to the b"
+   ],
+   [
+    "58'",
+    "Penalty - Scored",
+    "Goal! Rio Ave 1, Benfica 3. Vangelis Pavlidis (Benfica) converts the penalty with a right footed shot to the b"
+   ],
+   [
+    "65'",
+    "Goal",
+    "Goal! Rio Ave 1, Benfica 4. Claudio Echeverri (Benfica) right footed shot from the centre of the box to the bo"
+   ],
+   [
+    "84'",
+    "Goal",
+    "Goal! Rio Ave 2, Benfica 4. Malik Sellouki (Rio Ave) left footed shot from outside the box to the top right co"
+   ],
+   [
+    "86'",
+    "Goal",
+    "Goal! Rio Ave 2, Benfica 5. Heorhiy Sudakov (Benfica) left footed shot from the left side of the six yard box "
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "今場客隊賓菲加全場控制戰局，射正 9 比 3、控球 56.1%，攻勢明顯高一班，就算頭段失咗球禁區外世界波，最後都靠強大火力大勝 5-2 過盤。雖然期間有兩個十二碼（32' 同 58'）同埋對方 84' 追近到 2-4，但賓菲加 86' 隨即補返一球鎖定勝局，整體係憑實力贏盤，唔單止靠運。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-22"
  }
 }
