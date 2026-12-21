@@ -47358,5 +47358,82 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-22"
+ },
+ "football|2026-12-21T19:30:00Z|Celta B|Eldense": {
+  "sp": "football",
+  "utc": "2026-12-21T19:30:00Z",
+  "lg": "西乙",
+  "home": "Celta B",
+  "away": "Eldense",
+  "res": [
+   1,
+   3
+  ],
+  "picks": [
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.9,
+    "ps": 0.5119,
+    "pnl": 0.9,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 4 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.9,
+    "ps": 0.4881,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 4 球，入波效率異常地高。模型估呢注有 49% 會中，即係本身都有 51% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "3",
+    "wonCorners": "4",
+    "possessionPct": "49.7",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "4",
+    "wonCorners": "4",
+    "possessionPct": "50.3",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "26'",
+    "Goal",
+    "Alvaro Marin (RC Celta Fortuna) Goal at 26'"
+   ],
+   [
+    "38'",
+    "Goal",
+    "Roberto López (Eldense) Goal at 38'"
+   ],
+   [
+    "41'",
+    "Goal",
+    "Manuel Nieto (Eldense) Goal at 41'"
+   ],
+   [
+    "48'",
+    "Goal",
+    "Roberto López (Eldense) Goal at 48'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
