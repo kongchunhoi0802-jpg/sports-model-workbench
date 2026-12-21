@@ -50,18 +50,18 @@
   "m": "勝負",
   "s": "客勝",
   "line": null,
-  "o": 1.424,
-  "ev": 0.0194,
-  "ps": 0.7159,
+  "o": 1.383,
+  "ev": 0.0201,
+  "ps": 0.7376,
   "t": "2026-12-21T03:49Z"
  },
  "nba|2026-12-22T01:00:00Z|New Orleans Pelicans|Memphis Grizzlies": {
   "m": "勝負",
   "s": "客勝",
   "line": null,
-  "o": 1.595,
-  "ev": 0.0197,
-  "ps": 0.6393,
+  "o": 1.565,
+  "ev": 0.0208,
+  "ps": 0.6523,
   "t": "2026-12-21T04:05Z"
  },
  "nba|2026-12-22T03:30:00Z|Los Angeles Clippers|Denver Nuggets": {
