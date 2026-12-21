@@ -57015,5 +57015,85 @@
    }
   },
   "arena_asof": "2026-12-21 08:23 HKT"
+ },
+ "football|2026-12-22T19:45:00Z|Mansfield|Leyton Orient": {
+  "summary": "Mansfield 近況低迷，近 5 場不勝且近 7 場有 5 場交白卷，攻力嚴重不足；Leyton Orient 雖然近期進攻亦啞火，但作客防守穩健（8 場僅失 6 球），且雙方近 6 次交手 Orient 佔優。盤口方面，融合模型睇好大 2.5（60.9%），比莊家隱含（57.5%）高出不少，但與兩隊近期連場無入球嘅數據及主隊低效攻力有所出入。Orient 有主力門將 Oliver Dovin 傷缺，但預計由 Nathan Baxter 頂上。",
+  "risk": "Leyton Orient 若有 Idris El Mizouni 等主力最終缺陣，或會進一步削弱中場控制力及反擊威脅。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Mansfield%20vs%20Leyton%20Orient"
+   }
+  ],
+  "p3": [
+   0.45,
+   0.275,
+   0.275
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "小",
+    "conf": "低至中",
+    "o": 2.2
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低",
+    "o": 1.741
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-22 03:49 HKT",
+  "lu": false,
+  "pv": "dcf33c",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "Mansfield 近 5 場不勝兼交白卷頻密，面對作客防守穩健且往績佔優嘅 Orient 竟然讓到半球，客勝賠率 3.35 具備一定值博空間。",
+   "m": "勝負",
+   "o": 3.35,
+   "ev": -0.146,
+   "ps": 0.2549
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  },
+  "flags": [
+   {
+    "fact": "Leyton Orient 門將 Oliver Dovin 傷缺（預計由 Nathan Baxter 正選）；Idris El Mizouni、Ollie O'Neill 及 Nicholas Oyekunle 上陣成疑。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客預期入球 -0.1 至 -0.2 球；主預期入球 +0.0 至 +0.1 球",
+    "src": "SportsGambler",
+    "date": "2026-12-21",
+    "ok": true
+   },
+   {
+    "fact": "Mansfield 近 7 場有 5 場交白卷；Leyton Orient 作客 8 場僅失 6 球且近期連場無入球。",
+    "side": "兩隊",
+    "impact": "中",
+    "rng": "總預期入球 -0.2 至 -0.4 球",
+    "src": "Squawka",
+    "date": "2026-12-21",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "融合模型高估總入球預期（60.9%），忽略咗 Mansfield 近 7 場 5 場交白卷、以及 Leyton Orient 作客防守穩健（8 場僅失 6 球）且近期啞火嘅具體數據，市場亦唔認同咁容易開大。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-22 03:49 HKT",
+   "odds": []
+  }
  }
 }
