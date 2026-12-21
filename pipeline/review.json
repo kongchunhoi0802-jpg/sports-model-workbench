@@ -47567,5 +47567,157 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-22"
+ },
+ "football|2026-12-21T20:45:00Z|Famalicao|Porto": {
+  "sp": "football",
+  "utc": "2026-12-21T20:45:00Z",
+  "lg": "葡超",
+  "home": "Famalicao",
+  "away": "Porto",
+  "res": [
+   3,
+   4
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 8.0,
+    "ps": 0.1216,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 9，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 12% 會中，即係本身都有 88% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 5.25,
+    "ps": 0.1958,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 9。打和本身就難估。模型估呢注有 20% 會中，即係本身都有 80% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.345,
+    "ps": 0.6827,
+    "pnl": 0.345,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 9 比 4，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.645,
+    "ps": 0.5301,
+    "pnl": 0.645,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 13 次，入咗 7 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.15,
+    "ps": 0.4699,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 13 次，比賽好開放，模型低估咗入球。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 1.5,
+    "o": 1.741,
+    "ps": 0.5059,
+    "pnl": 0.741,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 9，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -1.5,
+    "o": 1.952,
+    "ps": 0.4941,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 9 比 4，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 49% 會中，即係本身都有 51% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "7",
+    "shotsOnTarget": "4",
+    "wonCorners": "0",
+    "possessionPct": "43.6",
+    "saves": "5",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "9",
+    "wonCorners": "12",
+    "possessionPct": "56.4",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "15'",
+    "Goal",
+    "Goal! Famalicão 0, FC Porto 1. Samu Aghehowa (FC Porto) right footed shot from the centre of the box to the bo"
+   ],
+   [
+    "26'",
+    "Goal",
+    "Goal! Famalicão 1, FC Porto 1. Óscar Aranda (Famalicão) right footed shot from outside the box to the bottom r"
+   ],
+   [
+    "30'",
+    "Goal",
+    "Goal! Famalicão 1, FC Porto 2. Samu Aghehowa (FC Porto) right footed shot from the centre of the box to the bo"
+   ],
+   [
+    "45'+2'",
+    "Goal",
+    "Goal! Famalicão 1, FC Porto 3. Borja Sainz (FC Porto) right footed shot from very close range to the bottom le"
+   ],
+   [
+    "50'",
+    "Goal - Free-kick",
+    "Goal! Famalicão 2, FC Porto 3. Óscar Aranda (Famalicão) from a free kick with a right footed shot to the botto"
+   ],
+   [
+    "60'",
+    "Goal",
+    "Goal! Famalicão 3, FC Porto 3. Óscar Aranda (Famalicão) right footed shot from the centre of the box to the bo"
+   ],
+   [
+    "66'",
+    "Goal",
+    "Goal! Famalicão 3, FC Porto 4. Pablo Rosario (FC Porto) right footed shot from outside the box to the top righ"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "波圖呢場無論係控球（56.4% 對 43.6%）、射門（15 對 7）、射正（9 對 4）定係角球（12 對 0）都全面輾壓，賽前買客勝完全合乎場上形勢，中得實至名歸。不過主隊門將救咗 5 球都仲失 4 球，加上 Óscar Aranda 把握力極高連入 3 球（包括罰球同禁區外遠射），令比數拉近到 3-4；所以大 2.5 雖然同樣靠合共 13 次射正穩陣開出，但雙方轉化率都偏高（特別係兩邊都有遠射破網），入到 7 球有少少手風順嘅成份。",
+   "lesson": "留意客隊雖然全面佔優，但面對對手個人能力強（如罰球同遠射）時防守仍然有漏洞，下次遇到類似強弱懸殊但對手有單點爆發力嘅場次可以多加提防。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-22"
  }
 }
