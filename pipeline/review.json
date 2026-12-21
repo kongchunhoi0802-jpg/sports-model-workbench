@@ -46700,7 +46700,7 @@
   "ev": [],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  },
  "nba|2026-12-21T00:00:00Z|Atlanta Hawks|Oklahoma City Thunder": {
   "sp": "nba",
@@ -46797,6 +46797,6 @@
   "ev": [],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  }
 }
