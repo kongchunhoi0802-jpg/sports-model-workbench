@@ -56948,381 +56948,6 @@
   },
   "arena_asof": "2026-12-21 08:23 HKT"
  },
- "football|2026-12-22T19:45:00Z|Mansfield|Leyton Orient": {
-  "summary": "曼斯菲爾德聯賽已連續 7 場不勝且陣中有多名傷兵，近況攻力偏軟；奧連特雖吞下聯賽兩連敗，但本場迎回中堅 Forrester 及前鋒 Kabia，防線保持一定韌性。主隊讓半球下勝率稍顯偏高，雙方近況入球產量均偏低，賽事存在膠著風險。",
-  "risk": "曼斯菲爾德主場若藉死球或早段搶攻領先，奧連特欠缺逆轉火力恐直接敗陣穿盤。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Mansfield%20vs%20Leyton%20Orient"
-   }
-  ],
-  "p3": [
-   0.45,
-   0.28,
-   0.27
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "客",
-    "conf": "低",
-    "o": 1.769
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-22 21:42 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "奧連特客場進攻把握力不足且近期同陷兩連敗，直接博客勝風險過大，受讓 +0.5 相對較合理。",
-   "m": "勝負",
-   "o": 3.55,
-   "ev": -0.0838,
-   "ps": 0.2581
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.56
-  },
-  "flags": [
-   {
-    "fact": "曼斯菲爾德確認 Hewitt、Bolton、Maris 及 Thompson 傷缺，球隊聯賽已連續 7 場不勝",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.25 球",
-    "src": "WhoScored",
-    "date": "2026-12-22",
-    "ok": true
-   },
-   {
-    "fact": "奧連特正選門將 Oliver Dovin 等人缺陣，但 Forrester 與 Kabia 預計重返正選提升防線穩定度",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.1 至 +0.1 球",
-    "src": "WhoScored",
-    "date": "2026-12-22",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-22 21:42 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-22 08:13 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "小",
-     "conf": "低至中",
-     "o": 2.2
-    }
-   ],
-   "p3": [
-    0.46,
-    0.27,
-    0.27
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "first": {
-   "asof": "2026-12-22 03:49 HKT",
-   "lean": [
-    {
-     "m": "大小",
-     "s": "小",
-     "conf": "低至中",
-     "o": 2.2
-    },
-    {
-     "m": "讓球",
-     "s": "客",
-     "conf": "低",
-     "o": 1.741
-    }
-   ],
-   "p3": [
-    0.45,
-    0.275,
-    0.275
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.53
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.42,
-     0.29,
-     0.29
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.2
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "奧連特近 5 場有 3 勝，且少賽兩場、距附加賽區 5 分；但門將 Dovin 缺陣、另有球員成疑，估計客勝率約 29%，略低於 3.35 賠率的保本率。",
-     "m": "勝負",
-     "o": 3.35,
-     "ev": -0.128,
-     "ps": 0.2603
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.54
-    },
-    "summary": "曼斯菲近 5 場聯賽 0 勝，奧連特近 5 場有 3 勝，但近兩場都以 0 比 1 落敗；曼斯菲另有 4 名傷兵，奧連特門將 Oliver Dovin 缺陣，數名球員上陣成疑。奧連特少賽兩場、距附加賽區 5 分，Wellens 預計輪換鋒線，令客勝有一定反彈空間，但未足以支持高於賠率保本線的機會率。我的估計為主勝 42%、和局 29%、客勝 29%，與市場去水後的主勝約 46%、和局約 26%、客勝約 28%相比，主勝低約 4 個百分點，原因是曼斯菲近期不勝及傷兵較多。大 2.5 球估 54%，低於市場保本線約 61%，考慮到沒有射門轉化或正式首發資料，不把主隊主場因素直接當成大球依據。",
-    "flags": [
-     {
-      "fact": "WhoScored 於 2026-12-21 報道曼斯菲有 4 名傷兵，包括 Luke Bolton 與 Liam Thompson。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期入球 -0.1 至 -0.3 球",
-      "src": "WhoScored",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "SportsGambler 於 2026-12-21 報道奧連特門將 Oliver Dovin 傷缺。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客隊預期失球 +0.1 至 +0.3 球",
-      "src": "SportsGambler",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "SportsGambler 於 2026-12-21 報道 Idris El Mizouni、Ollie O'Neill、Nicholas Oyekunle 上陣成疑；雙方無人停賽。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客隊預期入球 -0.1 至 -0.4 球",
-      "src": "SportsGambler",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "WhoScored 於 2026-12-21 預計奧連特主帥 Richie Wellens 會輪換鋒線；Will Forrester 與 Jaze Kabia 有望復出正選。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客隊預期入球 -0.2 至 +0.2 球",
-      "src": "WhoScored",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "FootballPredictions 於 2026-12-20 報道曼斯菲近 5 場聯賽 0 勝 2 和 3 負，合計 7 場不勝。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期入球 -0.1 至 -0.3 球",
-      "src": "FootballPredictions",
-      "date": "2026-12-20",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.39,
-     0.29,
-     0.32
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低",
-      "o": 3.35
-     },
-     {
-      "m": "讓球",
-      "s": "客",
-      "conf": "低至中",
-      "o": 1.741
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "值博",
-     "why": "估計客勝機率約 32%，略高於 3.35 賠率約 29.9% 的保本率。曼斯菲近期聯賽低迷支持客隊方向，但奧連特近兩場連敗且有傷停與輪換不確定性，優勢不大。",
-     "m": "勝負",
-     "o": 3.35,
-     "ev": -0.128,
-     "ps": 0.2603
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.53
-    },
-    "summary": "曼斯菲近五場聯賽不勝、合計七場不勝，奧連特排名較高且少賽兩場，故我把主勝估得低於主勝賠率的原始保本率；不過奧連特近兩場亦連敗，並有門將傷缺及鋒線輪換疑慮。估計客勝機率略高於 3.35 的保本率，客隊受讓亦有和局保障；大 2.5 的估計機率未達保本要求，亦不因主隊主場或控球預期而高估入球。未見已公布首發，以下按傷停與預計陣容評估。",
-    "flags": [
-     {
-      "fact": "曼斯菲有四名傷兵，已列出的球員包括 Luke Bolton、Liam Thompson；摘要未提供其餘傷兵姓名或個別傷勢。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期入球約 -0.1 至 -0.4 球",
-      "src": "WhoScored",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "奧連特門將 Oliver Dovin 傷缺；Idris El Mizouni、Ollie O'Neill、Nicholas Oyekunle 上陣成疑，雙方無人停賽。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客隊預期入球約 -0.1 至 -0.4 球；主隊預期入球約 +0.0 至 +0.",
-      "src": "SportsGambler",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "曼斯菲預計 3-5-2，Frazer Blake-Tracy 有望正選；奧連特預計 4-2-3-1，Will Forrester、Jaze Kabia 有望復出正選。消息屬預計陣容，並非正式首發。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "雙方預期入球各約 -0.2 至 +0.2 球",
-      "src": "WhoScored",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "曼斯菲主帥 Nigel Clough 預計微調；奧連特主帥 Richie Wellens 料會輪換鋒線，沒有換教練消息。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客隊預期入球約 -0.1 至 -0.3 球",
-      "src": "WhoScored",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "曼斯菲近五場聯賽 0 勝 2 和 3 負，並已連續七場不勝；奧連特近五場 3 勝 2 負，但近兩場聯賽均以 0-1 落敗。",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "主隊預期入球約 -0.1 至 -0.3 球；客隊預期入球約 -0.1 至 -0.",
-      "src": "FootballPredictions",
-      "date": "2026-12-20",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "DeepSeek Pro": {
-    "p3": [
-     0.44,
-     0.27,
-     0.29
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.2
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "奧連特排名較好，但門將Dovin缺陣及前鋒輪換，賠率3.35未明顯高於我估算的29%。",
-     "m": "勝負",
-     "o": 3.35,
-     "ev": -0.128,
-     "ps": 0.2603
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.52
-    },
-    "summary": "主隊曼斯菲聯賽7場不勝且近5場0勝，主勝賠率隱含約49%明顯偏高；我估主勝只有44%。奧連特排名較佳但門將Oliver Dovin缺陣、前鋒線料輪換，客勝未見明顯值博。2.5球盤口定得太高，兩隊近期都低效，奧連特近兩場聯賽都輸0-1，細波較合理。",
-    "flags": [
-     {
-      "fact": "曼斯菲有4名傷兵，包括Luke Bolton同Liam Thompson。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "WhoScored",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "奧連特門將Oliver Dovin傷缺；Idris El Mizouni、Ollie O'Neill、Nicholas Oyekunle上陣成疑。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.4 球；總入球 +0.1 至 +0.3 球",
-      "src": "SportsGambler",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "奧連特主帥Richie Wellens料會輪換鋒線。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.1 至 -0.2 球",
-      "src": "WhoScored",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "曼斯菲近5場聯賽0勝2和3負，聯賽7場不勝。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "src": "FootballPredictions",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "奧連特近兩場聯賽都輸0-1。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "src": "FootballPredictions",
-      "date": "2026-12-20",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   }
-  },
-  "arena_asof": "2026-12-22 08:13 HKT"
- },
  "football|2026-12-22T20:45:00Z|Sp Lisbon|Estoril": {
   "summary": "士砵亭主場面對聯賽包尾且作客6連敗的艾斯杜尼，對賽錄得10連勝，實力差距極大。主隊雖有主力後衛M. Araújo停賽，但攻力依然充沛；艾斯杜尼迎來中堅復出但難阻主隊壓迫，主勝極穩但主讓-2.5門檻偏高。",
   "risk": "士砵亭後防有主力停賽，若領先後放慢節奏或失球，高門檻讓球盤（-2.5）存在卡盤風險。",
@@ -58037,5 +57662,394 @@
    "asof": "2026-12-23 02:01 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-22T19:45:00Z|Mansfield|Leyton Orient": {
+  "summary": "曼斯菲聯賽已連續 7 場不勝，狀態持續低迷，且有 Hewitt 及 Maris 等傷兵缺陣；奧連特近 5 戰錄得 3 勝，但近期聯賽遭遇兩連敗且均以 0:1 遭零封。雙方近期攻力均疲弱，曼斯菲主讓半球高水缺乏足夠基本面支撐。",
+  "risk": "英甲賽事防線失誤率偏高，一旦早段失球容易打破低比分僵局，導致入球數高於預期。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI3QosyCMXNTHTiSyHDDi9ogghbMJd5nb1CzmknsdA86VNAjTC4ID3Ng87RdC3cw0kYtK_v8rU9JJXrghqA4QH7AfZNwPi5P6Z7t2_US-4Q7oGxDhiUNhQDy2o9VDZ-BS-EoHPQIT_qAcmtd39mYUQ4ULK4rEo-O-IOE5c8FNgmDj_Rrgwkj_OV9Ni1MmC9TIvCg4x4Bh7EvcuM6bdV0qZNvadlG0njNpFmcpO7S3rumzPBwg="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFly9FuitCsA1KXI0TyluvOJJ2Mq6FCqp4udMReVpmbMAI_DxrGPTrZx1YCYfqAxAeB-Ai0MXo0raxs25kQtOQVHqaGcRVeR1A0U7_D1uTX30A5IbJQ5BzIQzCA0TufMBHavtGJB5wluwlDipbhkTMk17WTsTEyb-rz9gJBt_7UQl1Xb6LNJeH-rabDGnc6z-koTJ6wShqsWaY0YbT"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs-Qx6vJ7RR2z8o5kcpDBPR9lr7XWkmrI0r4G8GnkwliBLiOnam9TUw-5EqwAWH_NKXwAoI726HIsDcvHkiEsne2A60-27_ukD5qdLmJ0zqUpT3aZDrLxHYBk3aTYdSoOa1vOHxZ-Rchm8"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwKxZgOLbgSzgCBXDdDKKzIugWsbB5EAMspS0DyCAZkCDRwrygybz7y3Lrw2AfLHhneW4MgF9IasvtWQu6C-pArJqW6jyXKbvOdllGCcQbQqoYcf2EmAstPubGanQVHaIU8twLl5cVMfUNN9Rc-QU1xJi3wCVbAYse91w0z5Az5sQ20wSfkMwgNZX6kfT5R8IMp5gyIa4="
+   }
+  ],
+  "p3": [
+   0.45,
+   0.28,
+   0.27
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-23 02:32 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "主隊曼斯菲聯賽 7 場不勝確實偏弱，但奧連特進攻線同樣受傷病困擾且近兩場聯賽皆零入球落敗，客勝勝率偏低難以穩言值博。",
+   "m": "勝負",
+   "o": 3.45,
+   "ev": -0.1096,
+   "ps": 0.2581
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.56
+  },
+  "ou_why": "奧連特近期進攻乏力且連續兩場聯賽開出 0:1，曼斯菲亦陷入長達 7 場不勝的入球荒，兩隊把握力皆差，預期入球合計僅約 2.27 球，大球盤口過熱。",
+  "flags": [
+   {
+    "fact": "曼斯菲聯賽連續 7 場不勝，同時 Elliott Hewitt、George Maris 等多名球員因傷缺陣",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.0
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "奧連特於聯賽遭遇 2 連敗且均以 0:1 見負，前鋒 Oyekunle 及中場 O'Neill 缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-22",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-23 02:32 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-22 21:42 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低",
+     "o": 1.769
+    }
+   ],
+   "p3": [
+    0.45,
+    0.28,
+    0.27
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.56
+   }
+  },
+  "first": {
+   "asof": "2026-12-22 03:49 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "小",
+     "conf": "低至中",
+     "o": 2.2
+    },
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低",
+     "o": 1.741
+    }
+   ],
+   "p3": [
+    0.45,
+    0.275,
+    0.275
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.53
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.42,
+     0.29,
+     0.29
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.2
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "奧連特近 5 場有 3 勝，且少賽兩場、距附加賽區 5 分；但門將 Dovin 缺陣、另有球員成疑，估計客勝率約 29%，略低於 3.35 賠率的保本率。",
+     "m": "勝負",
+     "o": 3.35,
+     "ev": -0.128,
+     "ps": 0.2603
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.54
+    },
+    "summary": "曼斯菲近 5 場聯賽 0 勝，奧連特近 5 場有 3 勝，但近兩場都以 0 比 1 落敗；曼斯菲另有 4 名傷兵，奧連特門將 Oliver Dovin 缺陣，數名球員上陣成疑。奧連特少賽兩場、距附加賽區 5 分，Wellens 預計輪換鋒線，令客勝有一定反彈空間，但未足以支持高於賠率保本線的機會率。我的估計為主勝 42%、和局 29%、客勝 29%，與市場去水後的主勝約 46%、和局約 26%、客勝約 28%相比，主勝低約 4 個百分點，原因是曼斯菲近期不勝及傷兵較多。大 2.5 球估 54%，低於市場保本線約 61%，考慮到沒有射門轉化或正式首發資料，不把主隊主場因素直接當成大球依據。",
+    "flags": [
+     {
+      "fact": "WhoScored 於 2026-12-21 報道曼斯菲有 4 名傷兵，包括 Luke Bolton 與 Liam Thompson。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期入球 -0.1 至 -0.3 球",
+      "src": "WhoScored",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "SportsGambler 於 2026-12-21 報道奧連特門將 Oliver Dovin 傷缺。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客隊預期失球 +0.1 至 +0.3 球",
+      "src": "SportsGambler",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "SportsGambler 於 2026-12-21 報道 Idris El Mizouni、Ollie O'Neill、Nicholas Oyekunle 上陣成疑；雙方無人停賽。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客隊預期入球 -0.1 至 -0.4 球",
+      "src": "SportsGambler",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "WhoScored 於 2026-12-21 預計奧連特主帥 Richie Wellens 會輪換鋒線；Will Forrester 與 Jaze Kabia 有望復出正選。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客隊預期入球 -0.2 至 +0.2 球",
+      "src": "WhoScored",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "FootballPredictions 於 2026-12-20 報道曼斯菲近 5 場聯賽 0 勝 2 和 3 負，合計 7 場不勝。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期入球 -0.1 至 -0.3 球",
+      "src": "FootballPredictions",
+      "date": "2026-12-20",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.39,
+     0.29,
+     0.32
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 3.35
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低至中",
+      "o": 1.741
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "估計客勝機率約 32%，略高於 3.35 賠率約 29.9% 的保本率。曼斯菲近期聯賽低迷支持客隊方向，但奧連特近兩場連敗且有傷停與輪換不確定性，優勢不大。",
+     "m": "勝負",
+     "o": 3.35,
+     "ev": -0.128,
+     "ps": 0.2603
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.53
+    },
+    "summary": "曼斯菲近五場聯賽不勝、合計七場不勝，奧連特排名較高且少賽兩場，故我把主勝估得低於主勝賠率的原始保本率；不過奧連特近兩場亦連敗，並有門將傷缺及鋒線輪換疑慮。估計客勝機率略高於 3.35 的保本率，客隊受讓亦有和局保障；大 2.5 的估計機率未達保本要求，亦不因主隊主場或控球預期而高估入球。未見已公布首發，以下按傷停與預計陣容評估。",
+    "flags": [
+     {
+      "fact": "曼斯菲有四名傷兵，已列出的球員包括 Luke Bolton、Liam Thompson；摘要未提供其餘傷兵姓名或個別傷勢。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期入球約 -0.1 至 -0.4 球",
+      "src": "WhoScored",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "奧連特門將 Oliver Dovin 傷缺；Idris El Mizouni、Ollie O'Neill、Nicholas Oyekunle 上陣成疑，雙方無人停賽。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客隊預期入球約 -0.1 至 -0.4 球；主隊預期入球約 +0.0 至 +0.",
+      "src": "SportsGambler",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "曼斯菲預計 3-5-2，Frazer Blake-Tracy 有望正選；奧連特預計 4-2-3-1，Will Forrester、Jaze Kabia 有望復出正選。消息屬預計陣容，並非正式首發。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "雙方預期入球各約 -0.2 至 +0.2 球",
+      "src": "WhoScored",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "曼斯菲主帥 Nigel Clough 預計微調；奧連特主帥 Richie Wellens 料會輪換鋒線，沒有換教練消息。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客隊預期入球約 -0.1 至 -0.3 球",
+      "src": "WhoScored",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "曼斯菲近五場聯賽 0 勝 2 和 3 負，並已連續七場不勝；奧連特近五場 3 勝 2 負，但近兩場聯賽均以 0-1 落敗。",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "主隊預期入球約 -0.1 至 -0.3 球；客隊預期入球約 -0.1 至 -0.",
+      "src": "FootballPredictions",
+      "date": "2026-12-20",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "DeepSeek Pro": {
+    "p3": [
+     0.44,
+     0.27,
+     0.29
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.2
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "奧連特排名較好，但門將Dovin缺陣及前鋒輪換，賠率3.35未明顯高於我估算的29%。",
+     "m": "勝負",
+     "o": 3.35,
+     "ev": -0.128,
+     "ps": 0.2603
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "summary": "主隊曼斯菲聯賽7場不勝且近5場0勝，主勝賠率隱含約49%明顯偏高；我估主勝只有44%。奧連特排名較佳但門將Oliver Dovin缺陣、前鋒線料輪換，客勝未見明顯值博。2.5球盤口定得太高，兩隊近期都低效，奧連特近兩場聯賽都輸0-1，細波較合理。",
+    "flags": [
+     {
+      "fact": "曼斯菲有4名傷兵，包括Luke Bolton同Liam Thompson。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "WhoScored",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "奧連特門將Oliver Dovin傷缺；Idris El Mizouni、Ollie O'Neill、Nicholas Oyekunle上陣成疑。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.4 球；總入球 +0.1 至 +0.3 球",
+      "src": "SportsGambler",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "奧連特主帥Richie Wellens料會輪換鋒線。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.1 至 -0.2 球",
+      "src": "WhoScored",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "曼斯菲近5場聯賽0勝2和3負，聯賽7場不勝。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "src": "FootballPredictions",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "奧連特近兩場聯賽都輸0-1。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "src": "FootballPredictions",
+      "date": "2026-12-20",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   }
+  },
+  "arena_asof": "2026-12-22 08:13 HKT"
  }
 }
