@@ -34,6 +34,7 @@ jobs:
           RELAY4_API_KEY: ${{ secrets.RELAY4_API_KEY }}
           AI_REQ_TOPIC: ${{ secrets.AI_REQ_TOPIC }}
           AI_MODEL: ${{ vars.AI_MODEL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: ./run.sh
       - name: 提交更新
         run: |
