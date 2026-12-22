@@ -49404,5 +49404,142 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-23"
+ },
+ "football|2026-12-22T20:45:00Z|Sp Lisbon|Estoril": {
+  "sp": "football",
+  "utc": "2026-12-22T20:45:00Z",
+  "lg": "葡超",
+  "home": "Sp Lisbon",
+  "away": "Estoril",
+  "res": [
+   3,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.182,
+    "ps": 0.8325,
+    "pnl": 0.18199999999999994,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 4，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 7.5,
+    "ps": 0.1101,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 4。打和本身就難估。模型估呢注有 11% 會中，即係本身都有 89% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 13.0,
+    "ps": 0.0574,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 6% 會中，即係本身都有 94% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.36,
+    "ps": 0.71,
+    "pnl": 0.36,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 3.1,
+    "ps": 0.29,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -2.5,
+    "o": 2.3,
+    "ps": 0.3826,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 7 比 4，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 2.5,
+    "o": 1.556,
+    "ps": 0.6174,
+    "pnl": 0.556,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 7，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "19",
+    "shotsOnTarget": "7",
+    "wonCorners": "6",
+    "possessionPct": "70.3",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "9",
+    "shotsOnTarget": "4",
+    "wonCorners": "5",
+    "possessionPct": "29.7",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "36'",
+    "Goal",
+    "Goal! Sporting Lisbon 0, Estoril 1. Yanis Begraoui (Estoril) left footed shot from the centre of the box to th"
+   ],
+   [
+    "49'",
+    "Goal",
+    "Goal! Sporting Lisbon 1, Estoril 1. Rodrigo Zalazar (Sporting Lisbon) right footed shot from the centre of the"
+   ],
+   [
+    "62'",
+    "Goal",
+    "Goal! Sporting Lisbon 2, Estoril 1. Luís Guilherme (Sporting Lisbon) left footed shot from the centre of the b"
+   ],
+   [
+    "75'",
+    "Goal - Header",
+    "Goal! Sporting Lisbon 3, Estoril 1. Fotis Ioannidis (Sporting Lisbon) header from the centre of the box to the"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "賽前判斷完全準確，主隊全場拎住超過七成控球率兼有 19 次射門，全面主導比賽。雖然上半場先落後一球，但下半場憑住持續嘅進攻壓迫連入三球逆轉，贏得合情合理。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-23"
  }
 }
