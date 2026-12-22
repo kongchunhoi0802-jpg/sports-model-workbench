@@ -56948,272 +56948,6 @@
   },
   "arena_asof": "2026-12-21 08:23 HKT"
  },
- "football|2026-12-22T20:45:00Z|Sp Lisbon|Estoril": {
-  "summary": "士砵亭主場面對聯賽包尾且作客6連敗的艾斯杜尼，對賽錄得10連勝，實力差距極大。主隊雖有主力後衛M. Araújo停賽，但攻力依然充沛；艾斯杜尼迎來中堅復出但難阻主隊壓迫，主勝極穩但主讓-2.5門檻偏高。",
-  "risk": "士砵亭後防有主力停賽，若領先後放慢節奏或失球，高門檻讓球盤（-2.5）存在卡盤風險。",
-  "src": [
-   {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Sp%20Lisbon%20vs%20Estoril"
-   }
-  ],
-  "p3": [
-   0.82,
-   0.12,
-   0.06
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-22 21:43 HKT",
-  "lu": false,
-  "pv": "dcf33c",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "艾斯杜尼聯賽作客6連敗兼排包尾，對賽更錄得10連敗，實力差距過於懸殊，爆冷空間極小。",
-   "m": "勝負",
-   "o": 13.0,
-   "ev": -0.2543,
-   "ps": 0.0574
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.71
-  },
-  "flags": [
-   {
-    "fact": "士砵亭後防主力 M. Araújo 及 Moncef Zekri 本場停賽缺陣",
-    "side": "主",
-    "impact": "小",
-    "rng": "客 +0.1 至 +0.2 球",
-    "src": "SportsGambler",
-    "date": "2026-12-22",
-    "ok": true
-   },
-   {
-    "fact": "艾斯杜尼主力中堅 Antef Tsoungui 停賽期滿復出",
-    "side": "客",
-    "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "src": "OneFootball",
-    "date": "2026-12-22",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-22 21:43 HKT",
-   "odds": []
-  },
-  "lp": 0,
-  "prev": {
-   "asof": "2026-12-22 08:18 HKT",
-   "lean": [
-    {
-     "m": "讓球",
-     "s": "客",
-     "conf": "低至中",
-     "o": 1.606
-    }
-   ],
-   "p3": [
-    0.82,
-    0.11,
-    0.07
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.69
-   }
-  },
-  "first": {
-   "asof": "2026-12-22 08:18 HKT",
-   "lean": [
-    {
-     "m": "讓球",
-     "s": "客",
-     "conf": "低至中",
-     "o": 1.606
-    }
-   ],
-   "p3": [
-    0.82,
-    0.11,
-    0.07
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.69
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.86,
-     0.09,
-     0.05
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低至中",
-      "o": 1.182
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "艾斯杜尼有Tsoungui復出可改善防守，但作客場均失2.4球，加上士砵亭剛以4:0取勝，客勝估計只有5%，低於12.0倍所需的8.3%。",
-     "m": "勝負",
-     "o": 12.0,
-     "ev": -0.2721,
-     "ps": 0.0607
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.73
-    },
-    "summary": "士砵亭近況包括主場一場4:0大勝，但Maximiliano Araújo停賽，會削弱前場選擇；艾斯杜尼則有Antef Tsoungui停賽期滿復出，可能改善防守。按主隊主場優勢、客隊作客場均失2.4球及最近大勝，我估主勝約86%，高於盤口保本率約84.6%；和局估計9%，比市場無水位約12.5%低超過3個百分點。總入球雖受艾斯杜尼防守數據支持，但考慮士砵亭把握力及Araújo缺陣，大2.5只估73%，未達1.35倍所需機率。",
-    "flags": [
-     {
-      "fact": "士砵亭前鋒兼中場Maximiliano Araújo被確認停賽缺陣，減少主隊前場可用人手及進攻選擇。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.15 至 -0.30 球",
-      "src": "FootballPredictions.com",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "艾斯杜尼後衛Antef Tsoungui停賽期滿復出，主教練João Gião預計會因此微調至少一名正選，可能改善客隊防守組合。",
-      "side": "客",
-      "impact": "中",
-      "rng": "主 -0.10 至 -0.25 球",
-      "src": "FootballPredictions.com",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "士砵亭最近一場以4:0擊敗基維辛迪，Rodrigo Zalazar連中三元，反映最近一場的進攻輸出很高。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 +0.20 至 +0.40 球",
-      "src": "FootballPredictions.com",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "艾斯杜尼作客場均失2.4球，客場防線數據偏弱。",
-      "side": "客",
-      "impact": "中",
-      "rng": "主 +0.20 至 +0.45 球",
-      "src": "FootballPredictions.com",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "資料有教練消息衝突：FootballPredictions.com稱搵唔到換教練消息；ESPN標題則指士砵亭同里昂就買斷Fonseca、取代Borges達成協議，但標題沒有發布日期，未能確認是否已生效。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.10 至 +0.20 球",
-      "src": "ESPN；FootballPredictions.com",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.81,
-     0.11,
-     0.08
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "估計客勝機會約 8%，低於 12.0 賠率所需嘅約 8.3%；士砵亭近期大勝，而艾斯杜尼作客防守資料偏弱，未見足以支持冷門嘅具體利好。",
-     "m": "勝負",
-     "o": 12.0,
-     "ev": -0.2721,
-     "ps": 0.0607
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.68
-    },
-    "summary": "士砵亭近況有利，資料指佢哋啱啱以 4:0 擊敗基維辛迪；但主力 Maximiliano Araújo 停賽，且未有正式首發，故我估主勝 81%，低於賠率約 1.182 所反映嘅市場水平約 3.6 個百分點。艾斯杜尼作客場均失 2.4 球，支持主隊攻入多球，但未有完整近五場紀錄，而且只得一場近期大勝作參考，我唔會據此推高大 2.5 至莊家保本率以上。讓球 -2.5 需要士砵亭大勝，現有資料不足以支持穿盤；艾斯杜尼受讓 2.5 亦未估到高過保本率。",
-    "flags": [
-     {
-      "fact": "FootballPredictions.com 於 2026-12-21 指士砵亭前鋒／中場 Maximiliano Araújo 停賽缺陣。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期入球 -0.1 至 -0.3 球",
-      "src": "FootballPredictions.com",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "FootballPredictions.com 於 2026-12-21 指艾斯杜尼後衛 Antef Tsoungui 停賽期滿復出，主帥 João Gião 預計會因此微調至少一名正選。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客隊預期失球 -0.1 至 -0.3 球",
-      "src": "FootballPredictions.com",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "FootballPredictions.com 於 2026-12-21 指士砵亭剛以 4:0 擊敗基維辛迪，Rodrigo Zalazar 上演帽子戲法。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主隊預期入球 +0.1 至 +0.4 球",
-      "src": "FootballPredictions.com",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "FootballPredictions.com 於 2026-12-21 指艾斯杜尼作客場均失 2.4 球；未提供計算樣本或完整近五場賽果。",
-      "side": "客",
-      "impact": "中",
-      "rng": "主隊預期入球 +0.1 至 +0.5 球",
-      "src": "FootballPredictions.com",
-      "date": "2026-12-21",
-      "ok": true
-     },
-     {
-      "fact": "FootballPredictions.com 於 2026-12-21 指雙方尚未公布正式首發，並預計士砵亭後衛 Georgios Vagiannidis 有望正選。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "預期入球影響約 -0.2 至 +0.2 球",
-      "src": "FootballPredictions.com",
-      "date": "2026-12-21",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "dcf33c",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-22 08:18 HKT"
- },
  "football|2026-12-22T18:45:00Z|Sp Braga|Academico Viseu": {
   "summary": "布拉加有多名常規後衛（巴列錫、拿加比爾基及尼亞卡迪等）因傷缺陣，後防存有隱憂，但攻擊核心加比馬天尼斯停賽期滿復出保持攻力。客隊維塞烏近4場聯賽不勝且有隊長路易斯施華停賽，實力處於劣勢，但雙方積分相同，布拉加讓步球半下穿盤阻力不小。",
   "risk": "布拉加在緊密賽程下未做大幅輪換，若體能下滑導致把握力偏低，可能出現贏波輸盤的微勝局面。",
@@ -58051,5 +57785,285 @@
    }
   },
   "arena_asof": "2026-12-22 08:13 HKT"
+ },
+ "football|2026-12-22T20:45:00Z|Sp Lisbon|Estoril": {
+  "summary": "士砵亭近期火力全開，近兩戰狂轟 11 球且對賽艾斯杜尼錄得 10 連勝，優勢極大。艾斯杜尼兩名主要前鋒續因重傷缺陣，作客攻力進一步受削。然而客隊受讓 2.5 球門檻較深，士砵亭大勝穿盤仍需極高進攻轉化率。",
+  "risk": "士砵亭若早段大幅領先可能收起主力留力，令讓球 -2.5 盤口面臨尾段被動或無法穿盤風險。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsPGzkMax1WtoOyCCm4-cEnWwN_skIbTasB64Y5usLS3hSIiOmmYj6vpDf2yIhfgJFMkFjc7Y-ua7mri12G3nxuQwiipSTg8UXJJE5TN3isV5GWGPO_Ow8cpnRMRQXc9zG-E5kcCR50nHvzRENLio9rNVU7oF86CjfAjFR5bduEujY2_lgIb10baP8saD167HNBI-PrBI0aoI5GmizGZMZ4J-cyfFLWpzx9jTlwIvL-8rK5-bV3my8"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsPGzkMax1WtoOyCCm4-cEnWwN_skIbTasB64Y5usLS3hSIiOmmYj6vpDf2yIhfgJFMkFjc7Y-ua7mri12G3nxuQwiipSTg8UXJJE5TN3isV5GWGPO_Ow8cpnRMRQXc9zG-E5kcCR50nHvzRENLio9rNVU7oF86CjfAjFR5bduEujY2_lgIb10baP8saD167HNBI-PrBI0aoI5GmizGZMZ4J-cyfFLWpzx9jTlwIvL-8rK5-bV3my8"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsPGzkMax1WtoOyCCm4-cEnWwN_skIbTasB64Y5usLS3hSIiOmmYj6vpDf2yIhfgJFMkFjc7Y-ua7mri12G3nxuQwiipSTg8UXJJE5TN3isV5GWGPO_Ow8cpnRMRQXc9zG-E5kcCR50nHvzRENLio9rNVU7oF86CjfAjFR5bduEujY2_lgIb10baP8saD167HNBI-PrBI0aoI5GmizGZMZ4J-cyfFLWpzx9jTlwIvL-8rK5-bV3my8"
+   },
+   {
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcxuTi_T4_d84tOvp9BGBKM4ZxGlX_8aDsk_sjbmKmIhEUZHeA3Y1O5bZ3RvKczM85_1FunhuAZBl58wDgrK7OSYEFQg6Gg1ei4fR91uwSoMaY1eLQIkVDJCwDKVExnRrbvT5cO0rIqn4LqbOZcmHC5bWt6TRglz4cnb9tCYiM6BR0xMBgiA=="
+   }
+  ],
+  "p3": [
+   0.83,
+   0.11,
+   0.06
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-23 03:33 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "艾斯杜尼兩名前鋒皆受 ACL 重創缺陣，且對賽士砵亭錄得 10 連敗，完全缺乏爆冷本錢。",
+   "m": "勝負",
+   "o": 13.0,
+   "ev": -0.2543,
+   "ps": 0.0574
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.7
+  },
+  "ou_why": "士砵亭近兩仗攻入 11 球腳風極順，但艾斯杜尼兩名前鋒長抖攻力極弱，入球重任幾近全壓在主隊身上，大分主要依賴主隊單天保至尊。",
+  "flags": [
+   {
+    "fact": "艾斯杜尼前鋒 Fabricio Garcia 與 Israel Salazar 均受前十字韌帶（ACL）重傷長期缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     -0.4,
+     -0.2
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-21",
+    "ok": true
+   },
+   {
+    "fact": "士砵亭後衛 Maxi Araújo 累積黃牌停賽，Nuno Santos 膝傷缺陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-21",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-23 03:33 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-22 21:43 HKT",
+   "lean": [],
+   "p3": [
+    0.82,
+    0.12,
+    0.06
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.71
+   }
+  },
+  "first": {
+   "asof": "2026-12-22 08:18 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低至中",
+     "o": 1.606
+    }
+   ],
+   "p3": [
+    0.82,
+    0.11,
+    0.07
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.69
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.86,
+     0.09,
+     0.05
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低至中",
+      "o": 1.182
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "艾斯杜尼有Tsoungui復出可改善防守，但作客場均失2.4球，加上士砵亭剛以4:0取勝，客勝估計只有5%，低於12.0倍所需的8.3%。",
+     "m": "勝負",
+     "o": 12.0,
+     "ev": -0.2721,
+     "ps": 0.0607
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.73
+    },
+    "summary": "士砵亭近況包括主場一場4:0大勝，但Maximiliano Araújo停賽，會削弱前場選擇；艾斯杜尼則有Antef Tsoungui停賽期滿復出，可能改善防守。按主隊主場優勢、客隊作客場均失2.4球及最近大勝，我估主勝約86%，高於盤口保本率約84.6%；和局估計9%，比市場無水位約12.5%低超過3個百分點。總入球雖受艾斯杜尼防守數據支持，但考慮士砵亭把握力及Araújo缺陣，大2.5只估73%，未達1.35倍所需機率。",
+    "flags": [
+     {
+      "fact": "士砵亭前鋒兼中場Maximiliano Araújo被確認停賽缺陣，減少主隊前場可用人手及進攻選擇。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.15 至 -0.30 球",
+      "src": "FootballPredictions.com",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "艾斯杜尼後衛Antef Tsoungui停賽期滿復出，主教練João Gião預計會因此微調至少一名正選，可能改善客隊防守組合。",
+      "side": "客",
+      "impact": "中",
+      "rng": "主 -0.10 至 -0.25 球",
+      "src": "FootballPredictions.com",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "士砵亭最近一場以4:0擊敗基維辛迪，Rodrigo Zalazar連中三元，反映最近一場的進攻輸出很高。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.20 至 +0.40 球",
+      "src": "FootballPredictions.com",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "艾斯杜尼作客場均失2.4球，客場防線數據偏弱。",
+      "side": "客",
+      "impact": "中",
+      "rng": "主 +0.20 至 +0.45 球",
+      "src": "FootballPredictions.com",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "資料有教練消息衝突：FootballPredictions.com稱搵唔到換教練消息；ESPN標題則指士砵亭同里昂就買斷Fonseca、取代Borges達成協議，但標題沒有發布日期，未能確認是否已生效。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.10 至 +0.20 球",
+      "src": "ESPN；FootballPredictions.com",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.81,
+     0.11,
+     0.08
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "估計客勝機會約 8%，低於 12.0 賠率所需嘅約 8.3%；士砵亭近期大勝，而艾斯杜尼作客防守資料偏弱，未見足以支持冷門嘅具體利好。",
+     "m": "勝負",
+     "o": 12.0,
+     "ev": -0.2721,
+     "ps": 0.0607
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.68
+    },
+    "summary": "士砵亭近況有利，資料指佢哋啱啱以 4:0 擊敗基維辛迪；但主力 Maximiliano Araújo 停賽，且未有正式首發，故我估主勝 81%，低於賠率約 1.182 所反映嘅市場水平約 3.6 個百分點。艾斯杜尼作客場均失 2.4 球，支持主隊攻入多球，但未有完整近五場紀錄，而且只得一場近期大勝作參考，我唔會據此推高大 2.5 至莊家保本率以上。讓球 -2.5 需要士砵亭大勝，現有資料不足以支持穿盤；艾斯杜尼受讓 2.5 亦未估到高過保本率。",
+    "flags": [
+     {
+      "fact": "FootballPredictions.com 於 2026-12-21 指士砵亭前鋒／中場 Maximiliano Araújo 停賽缺陣。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期入球 -0.1 至 -0.3 球",
+      "src": "FootballPredictions.com",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "FootballPredictions.com 於 2026-12-21 指艾斯杜尼後衛 Antef Tsoungui 停賽期滿復出，主帥 João Gião 預計會因此微調至少一名正選。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客隊預期失球 -0.1 至 -0.3 球",
+      "src": "FootballPredictions.com",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "FootballPredictions.com 於 2026-12-21 指士砵亭剛以 4:0 擊敗基維辛迪，Rodrigo Zalazar 上演帽子戲法。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主隊預期入球 +0.1 至 +0.4 球",
+      "src": "FootballPredictions.com",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "FootballPredictions.com 於 2026-12-21 指艾斯杜尼作客場均失 2.4 球；未提供計算樣本或完整近五場賽果。",
+      "side": "客",
+      "impact": "中",
+      "rng": "主隊預期入球 +0.1 至 +0.5 球",
+      "src": "FootballPredictions.com",
+      "date": "2026-12-21",
+      "ok": true
+     },
+     {
+      "fact": "FootballPredictions.com 於 2026-12-21 指雙方尚未公布正式首發，並預計士砵亭後衛 Georgios Vagiannidis 有望正選。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "預期入球影響約 -0.2 至 +0.2 球",
+      "src": "FootballPredictions.com",
+      "date": "2026-12-21",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "dcf33c",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-22 08:18 HKT"
  }
 }
