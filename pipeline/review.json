@@ -49135,5 +49135,147 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-22"
+ },
+ "football|2026-12-22T18:45:00Z|Sp Braga|Academico Viseu": {
+  "sp": "football",
+  "utc": "2026-12-22T18:45:00Z",
+  "lg": "葡超",
+  "home": "Sp Braga",
+  "away": "Academico Viseu",
+  "res": [
+   3,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.435,
+    "ps": 0.6778,
+    "pnl": 0.43500000000000005,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.8,
+    "ps": 0.1957,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 8 比 3。打和本身就難估。模型估呢注有 20% 會中，即係本身都有 80% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 6.5,
+    "ps": 0.1265,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 13% 會中，即係本身都有 87% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.65,
+    "ps": 0.5908,
+    "pnl": 0.65,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.2,
+    "ps": 0.4092,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 2.15,
+    "ps": 0.4169,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 8 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.606,
+    "ps": 0.5831,
+    "pnl": 0.606,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 8，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "23",
+    "shotsOnTarget": "8",
+    "wonCorners": "10",
+    "possessionPct": "55.5",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "7",
+    "shotsOnTarget": "3",
+    "wonCorners": "5",
+    "possessionPct": "44.5",
+    "saves": "5",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "44'",
+    "Goal",
+    "Goal! Sporting Braga 1, Académico de Viseu 0. Gabriel Silva (Sporting Braga) left footed shot from outside the"
+   ],
+   [
+    "69'",
+    "Goal",
+    "Goal! Sporting Braga 1, Académico de Viseu 1. Nils Mortimer (Académico de Viseu) left footed shot from the cen"
+   ],
+   [
+    "76'",
+    "Penalty - Scored",
+    "Goal! Sporting Braga 2, Académico de Viseu 1. Pau Víctor (Sporting Braga) converts the penalty with a right fo"
+   ],
+   [
+    "90'",
+    "Goal",
+    "Goal! Sporting Braga 2, Académico de Viseu 2. André Clóvis (Académico de Viseu) left footed shot from very clo"
+   ],
+   [
+    "90'+4'",
+    "Penalty - Scored",
+    "Goal! Sporting Braga 3, Académico de Viseu 2. Ricardo Horta (Sporting Braga) converts the penalty with a right"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "布拉加全場狂射 23 腳兼有 8 次射正，進攻數據全面壓制對手，開出主勝同大波完全合乎賽前判斷。雖然客隊把握力極高，3 次射正就入 2 球令過程要靠補時十二碼絕殺，但整體形勢完全反映到實力差距。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-23"
  }
 }
