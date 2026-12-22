@@ -1056,15 +1056,15 @@ function pkWhy(x){const {m,main:r}=x,nba=m.sport==='nba',pp=r.pp||0,oe=r.ps>0?1+
   else if(x.conf==='中等')s+=(r.ev>=0.03?'不過單一模型之間意見不一致，所以注碼要細。':'優勢細，所以注碼要細。');
   return s;}
 function pkPoints(x){const {m,main:r}=x,nba=m.sport==='nba',P=[];
-  if(!nba){if(m.q&&m.q.tier)P.push(`聯賽回測評級：${m.q.tier}`);if(m.xg)P.push(`模型預期入球：${zh(m.home)} ${m.xg[0]}，${zh(m.away)} ${m.xg[1]}`);
-    const w=m.mkts.filter(z=>z.m==='勝負'&&z.o);if(w.length===3)P.push('莊家隱含（主/和/客）：'+w.map(z=>fmtP(z.pm)).join(' / ')+'；融合模型：'+w.map(z=>fmtP(z.ps)).join(' / '));}
-  else{P.push(`模型預計 ${zh(m.home)} ${m.pred.margin>0?'贏':'輸'} ${Math.abs(m.pred.margin).toFixed(1)} 分，總分約 ${m.pred.total.toFixed(1)}`);
-    if(m.avail)P.push(`傷病調整：主隊讓分變動 ${m.avail.adj>0?'+':''}${m.avail.adj.toFixed(1)} 分`);
+  if(!nba){if(m.q&&m.q.tier)P.push(`聯賽回測評級：${m.q.tier}`);if(m.xg)P.push(r.m==='大小'?`模型預計總入球：${(m.xg[0]+m.xg[1]).toFixed(2)}`:`模型預期入球：${zh(m.home)} ${m.xg[0]}，${zh(m.away)} ${m.xg[1]}`);
+    const w=m.mkts.filter(z=>z.m==='勝負'&&z.o);if(r.m!=='大小'&&w.length===3)P.push('莊家隱含（主/和/客）：'+w.map(z=>fmtP(z.pm)).join(' / ')+'；融合模型：'+w.map(z=>fmtP(z.ps)).join(' / '));}
+  else{P.push(r.m==='大小'?`模型預計總分約 ${m.pred.total.toFixed(1)}`:`模型預計 ${zh(m.home)} ${m.pred.margin>0?'贏':'輸'} ${Math.abs(m.pred.margin).toFixed(1)} 分，總分約 ${m.pred.total.toFixed(1)}`);
+    if(m.avail&&r.m!=='大小')P.push(`傷病調整：主隊讓分變動 ${m.avail.adj>0?'+':''}${m.avail.adj.toFixed(1)} 分`);
     if(m.inj){['home','away'].forEach(sd=>{const o=(m.inj[sd]||[]).filter(i=>i.st==='Out').map(i=>i.n).slice(0,4);if(o.length)P.push(`${zh(m[sd])} 缺陣：${o.join('、')}`);});}}
   P.push(`單一模型看好數目：${r.ag}/${r.n}（只作參考，單一模型回測長期虧損）`);
   if(r.ob)P.push(`最高賠率：${r.ob.toFixed(2)}（${r.bb}），期望值 ${(r.evb>0?'+':'')+(r.evb*100).toFixed(1)}%`);
-  if(m.ai&&m.ai.summary)P.push('AI：'+m.ai.summary);
-  if(m.ai&&m.ai.dog)P.push(`AI 冷門判斷（${m.ai.dog.s}）：${m.ai.dog.view}，${m.ai.dog.why}`);
+  if(r.m!=='大小'&&m.ai&&m.ai.summary)P.push('AI：'+m.ai.summary);
+  if(r.m!=='大小'&&m.ai&&m.ai.dog)P.push(`AI 冷門判斷（${m.ai.dog.s}）：${m.ai.dog.view}，${m.ai.dog.why}`);
   return P;}
 function pkScoreTxt(m){if(m.sport==='nba'){const h=(m.pred.total+m.pred.margin)/2,a=m.pred.total-h;return `約 ${Math.round(h)}-${Math.round(a)}`;}if(m.sc&&m.sc.top)return m.sc.top.map(z=>z[0]+'-'+z[1]).join(' / ')+`（3 球或以上 ${Math.round(m.sc.o3*100)}%）`;if(!m.xg)return '—';const o=pkOU(m,{s:'大',line:2.5});return pkScores(m.xg).map(z=>z[0]).join(' / ')+`（3 球或以上 ${Math.round(o*100)}%）`;}
 const pkCC=c=>c==='中高'?'c-hi':c==='中等'?'c-mid':'c-lo';
@@ -1143,6 +1143,7 @@ function aiVeto(m,r){const a=m.ai;if(!a||!('flags' in a))return null;const Q=aiD
   return {on,none:!E.length,n:H.length,t:E.length,why:w?w.why:'',flags:F,late:a.stage==='late'||a.lu,D:Q.D,N:Q.N,C};}
 function aiShort(m,r){const X=aiVeto(m,r);
   if(X){if(X.none)return '<div class="pk-ai mut">AI：今次冇分析</div>';if(X.on)return `<div class="pk-ai"><b class="neg">AI 否決：建議唔買</b> <span class="small">${esc(X.why)}（${X.n}/${X.t} 個 AI）</span></div>`;
+    if(r.m==='大小'){const P=ouAIs(m,r).filter(x=>!x.obs).map(x=>x.p);if(P.length){const be=ouBE(r),lo=Math.min(...P),hi=Math.max(...P),y=P.filter(p=>p>be).length;return `<div class="pk-ai"><b class="${2*y>P.length?'pos':2*y<P.length?'neg':'mut'}">AI 估「${esc(recLabel(m,r))}」${fmtP(lo)}${hi-lo>.001?' 至 '+fmtP(hi):''}</b><span class="small mut">，打和要 ${fmtP(be)}</span></div>`;}}
     if(X.flags.length)return `<div class="pk-ai"><b class="amber">AI 發現：</b><span class="small">${esc(X.flags[0].fact)}</span>${X.flags.length>1?`<span class="small mut">（另有 ${X.flags.length-1} 項）</span>`:''}</div>`;
     return '<div class="pk-ai mut">AI 檢查：冇發現模型漏咗嘢</div>';}
 const v=aiVotes(m,r);if(!v)return `<div class="pk-ai mut">AI：未分析${m.sport==='nba'?'（NBA 要你撳掣先分析）':''}</div>`;const k=v.y+v.n;
@@ -1157,7 +1158,23 @@ function aiFlagSum(m,F){const R=aiFlagDedup(F).filter(f=>f.ok!==false).map(aiFla
   const lo=R.reduce((a,r)=>a+r[0],0),hi=R.reduce((a,r)=>a+r[1],0),mid=(lo+hi)/2,f=v=>(v>=0?'+':'')+(+v.toFixed(2)).toString();
   const who=Math.abs(mid)<0.05?'大致打和，冇明顯偏向':mid>0?`偏向主隊（${esc(zh(m.home))}）`:`偏向客隊（${esc(zh(m.away))}）`;
   return `<p class="small"><b>小總結：${who}</b>，以主隊淨球數計大約 ${f(lo)} 至 ${f(hi)} 球${Math.max(Math.abs(lo),Math.abs(hi))<0.2?'，影響好細':''}（${R.length} 條消息加埋）。</p>`;}
-function aiVoteHTML(m,r){const X=aiVeto(m,r);const ck=X?`<div class="pk-ai"><b class="${X.on?'neg':X.flags.length?'amber':'mut'}">${X.on?'AI 否決：建議唔買呢注':X.none?'AI：今次冇分析':X.flags.length?'AI 發現模型可能漏咗：':'AI 檢查：冇發現模型漏咗嘢'}</b>${X.on&&X.why?`<br><span class="small">${esc(X.why)}（${X.n}/${X.t} 個 AI 否決）</span>`:''}${X.flags.length?aiFlagSum(m,X.flags):''}${X.flags.length||X.C.length||X.D.length||X.N.length?`<details class="fold"><summary>AI 消息 ${aiFlagDedup(X.flags).length} 條（撳睇）</summary>`:''}${X.flags.length?'<ul class="small">'+aiFlagDedup(X.flags).map(f=>`<li>${esc(f.fact)}（${esc(f.side)}，影響${esc(f.impact)}${f.rng?'：'+esc(f.rng):''}${f.src?'，'+esc(f.src):''}${f.date&&f.date!=='不明'?'，'+esc(f.date):''}）${f.ok===false?' <span class="amber">冇日期或太舊，唔計否決</span>':''}</li>`).join('')+'</ul>':''}${X.C.length?`<div class="small amber">資料有矛盾：${X.C.map(esc).join('；')}</div>`:''}${X.D.length?`<div class="small mut">${X.D.map(([a,b])=>esc(a)+' 同 '+esc(b)).join('、')} 概率完全一樣，當一票計。</div>`:''}${X.N.length?`<div class="small mut">${X.N.map(esc).join('、')} 話資料不足，唔計票。</div>`:''}${X.flags.length||X.C.length||X.D.length||X.N.length?'</details>':''}<span class="small mut">${X.late?'開波前臨場分析（有首發）':'早段分析，未有首發，開波前 1 小時會再查'}。AI 只會叫你唔買，唔會叫你加注。</span></div>`:'';
+// 大細推介專用：只講總入球／總分，唔講主客隊邊個贏
+const ouTot=f=>Array.isArray(f.tot)&&f.tot.length===2&&f.tot.every(Number.isFinite)?f.tot:null;
+const ouF=v=>(v>=0?'+':'')+(+v.toFixed(2)).toString();
+function ouDir(lo,hi,nba){const mid=(lo+hi)/2,e=nba?.5:.05;return Math.abs(mid)<e?'冇明顯偏大或偏小':mid>0?'偏大':'偏小';}
+function ouBE(r){const pp=r.pp||0,oe=r.ps>0&&r.ev!=null?1+(r.ev+1-r.ps-pp)/r.ps:r.o;return (1-pp)/oe;}
+function ouAIs(m,r){const a=m.ai;if(!a)return [];const E=[['Gemini',a],...Object.entries(a.arena||{}).filter(([n])=>!['Qwen','Qwen Max','Claude','DeepSeek','GLM'].includes(n))].filter(([,v])=>!v.nd);
+  return E.map(([n,v])=>({n,p:aiPS(m,v,r),why:v.ou_why||'',obs:!!v.obs})).filter(x=>x.p!=null);}
+function ouFlagSum(m,F){const nba=m.sport==='nba',R=aiFlagDedup(F).filter(f=>f.ok!==false).map(ouTot).filter(Boolean);if(!R.length)return '';
+  const lo=R.reduce((a,x)=>a+x[0],0),hi=R.reduce((a,x)=>a+x[1],0);
+  return `<p class="small"><b>小總結：消息${ouDir(lo,hi,nba)}</b>，總${nba?'分':'入球'}大約 ${ouF(lo)} 至 ${ouF(hi)} ${nba?'分':'球'}（${R.length} 條消息加埋）。</p>`;}
+function ouBox(m,r){const nba=m.sport==='nba',be=ouBE(r),A=ouAIs(m,r),t=nba?(m.pred&&m.pred.total):(m.xg?m.xg[0]+m.xg[1]:null),c=p=>p>be?'pos':'neg';
+  const why=A.filter(x=>x.why),row=(n,p,x)=>`<tr><td>${n}</td><td class="mono ${c(p)}">${fmtP(p)}</td><td class="${c(p)}">${p>be?'夠':'唔夠'}${x||''}</td></tr>`;
+  return `<div class="pkm-box ou-box"><h4>大細重點</h4>${t!=null?`<p>模型預計總${nba?'分':'入球'} <b class="mono">${t.toFixed(nba?1:2)}</b>，盤口 <b class="mono">${r.line}</b></p>`:''}<p>打和要 <b class="mono amber">${fmtP(be)}</b></p>
+  <table class="mini"><thead><tr><th></th><th>估「${esc(recLabel(m,r))}」</th><th>夠唔夠打和</th></tr></thead><tbody>${row('模型',r.ps)}${A.map(x=>row(esc(x.n),x.p,x.obs?' <span class="mut">觀察中</span>':'')).join('')}</tbody></table>
+  ${why.map(x=>`<p class="small"><b>${esc(x.n)}：</b>${esc(x.why)}</p>`).join('')}${m.ai?`<p class="small mut">${aiWhen(m,m.ai.asof||DATA.markets.ai_asof,m.ai.stage)}${why.length?'':'<br>AI 大細理由要下次分析先有。'}</p>`:'<p class="small mut">AI：未分析'+(nba?'（要你喺賽程撳「要 AI 分析呢場」）':'')+'</p>'}</div>`;}
+function aiVoteHTML(m,r){const ou=r.m==='大小';const X=aiVeto(m,r);const ck=X?`<div class="pk-ai"><b class="${X.on?'neg':X.flags.length?'amber':'mut'}">${X.on?'AI 否決：建議唔買呢注':X.none?'AI：今次冇分析':X.flags.length?'AI 發現模型可能漏咗：':'AI 檢查：冇發現模型漏咗嘢'}</b>${X.on&&X.why?`<br><span class="small">${esc(X.why)}（${X.n}/${X.t} 個 AI 否決）</span>`:''}${X.flags.length?(ou?ouFlagSum(m,X.flags):aiFlagSum(m,X.flags)):''}${X.flags.length||X.C.length||X.D.length||X.N.length?`<details class="fold"><summary>AI 消息 ${aiFlagDedup(X.flags).length} 條（撳睇）</summary>`:''}${X.flags.length?'<ul class="small">'+aiFlagDedup(X.flags).map(f=>`<li>${esc(f.fact)}（${ou?(ouTot(f)?`${ouDir(...ouTot(f),m.sport==='nba')}：總${m.sport==='nba'?'分':'入球'} ${ouF(f.tot[0])} 至 ${ouF(f.tot[1])}`:'未有大細影響'):`${esc(f.side)}，影響${esc(f.impact)}${f.rng?'：'+esc(f.rng):''}`}${f.src?'，'+esc(f.src):''}${f.date&&f.date!=='不明'?'，'+esc(f.date):''}）${f.ok===false?' <span class="amber">冇日期或太舊，唔計否決</span>':''}</li>`).join('')+'</ul>':''}${X.C.length?`<div class="small amber">資料有矛盾：${X.C.map(esc).join('；')}</div>`:''}${X.D.length?`<div class="small mut">${X.D.map(([a,b])=>esc(a)+' 同 '+esc(b)).join('、')} 概率完全一樣，當一票計。</div>`:''}${X.N.length?`<div class="small mut">${X.N.map(esc).join('、')} 話資料不足，唔計票。</div>`:''}${X.flags.length||X.C.length||X.D.length||X.N.length?'</details>':''}<span class="small mut">${X.late?'開波前臨場分析（有首發）':'早段分析，未有首發，開波前 1 小時會再查'}。AI 只會叫你唔買，唔會叫你加注。</span></div>`:'';
+  if(ou)return ouBox(m,r)+ck;
   return X?ck+`<details class="fold"><summary>各 AI 估嘅勝率（只供參考，唔好跟）</summary>${aiVoteOld(m,r)}</details>`:aiVoteOld(m,r);}
 function aiVoteOld(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（足球精選同冷門會自動分析；NBA 要你喺賽程撳「要 AI 分析呢場」）</div>';
   const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';
@@ -1302,12 +1319,12 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];_PKD=[
   <h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkDropHTML()}${luSum()}`;
   $$('#pk-body .pk').forEach(c=>{const f=()=>pkDetail(L[+c.dataset.i],+c.dataset.i);c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))f();});});
   $$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkFullBind();if(window.FW)window.FW.draw();}
-function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
+function pkDetail(x,i){const {m,main:r}=x,box=$('#pk-modal'),ouOk=z=>z&&(r.m!=='大小'||z.m==='大小')?z:null,alt=ouOk(x.alt),avoid=ouOk(x.avoid);
   box.innerHTML=`<div class="pkm"><button type="button" class="pkm-x" aria-label="關閉">×</button>
    ${i==null?'':`<div class="pk-n">第 ${i+1} 場</div>`}<h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
    <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span></div>
    <div class="pk-main big"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.veto?'neg':x.stake?'pos':'mut'}">${x.veto?'AI 否決，唔好買':x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b></div></div>
-   <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>${moveHTML(r,1)}${aiVoteHTML(m,r)}${m.ai?aiBlock(m):''}
+   <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>${moveHTML(r,1)}${aiVoteHTML(m,r)}${m.ai?(r.m==='大小'?`<details class="fold"><summary>主客隊分析（同呢注冇直接關係）</summary>${aiBlock(m)}</details>`:aiBlock(m)):''}
    <div class="pkm-box"><h4>重點數據</h4><ul>${pkPoints(x).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
    ${alt?`<div class="pkm-box"><h4 class="b">次選　${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</h4><p class="small mut">融合勝率 ${fmtP(alt.ps)}，期望值 ${(alt.ev>0?'+':'')+(alt.ev*100).toFixed(1)}%。</p></div>`:''}
    ${avoid?`<div class="pkm-box"><h4 class="r">避開　${esc(pkLab(m,avoid))}${avoid.o>=2.5?' 高賠':''}</h4><p class="small mut">融合勝率 ${fmtP(avoid.ps)}，期望值 ${(avoid.ev*100).toFixed(1)}%，是本場最差的選項。${avoid.o>=2.5?'高賠不等於值博。':''}</p></div>`:''}
