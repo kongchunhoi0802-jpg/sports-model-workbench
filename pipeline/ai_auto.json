@@ -57955,5 +57955,87 @@
    }
   },
   "arena_asof": "2026-12-22 08:08 HKT"
+ },
+ "football|2026-12-23T18:00:00Z|Olympiakos|AEK": {
+  "summary": "奧林比亞高斯面臨前線主力 El Kaabi 及主力中場 Chiquinho 傷缺，進攻銳度大受影響；AEK 近 5 戰保持不敗且近 3 次對賽未逢敗績，但亦有前鋒 Zubkov 缺陣。兩隊於爭鋒關鍵戰均有攻擊核心缺陣，主勝讓半球門檻有阻力，入球數傾向受限。",
+  "risk": "奧林比亞高斯雖缺主力射手，但若後備前鋒爆發或 AEK 防線失誤，主隊仍具備主場壓迫取勝能力。",
+  "src": [
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzhXcRYvLsL3bvN4VcFI6obNG6BAOdZylCnhN5ULyWTyT4Hdi9NWEtLvDgzMl-3k4rgboL1Pij0DRLIAMoBs5UGIhx-vHXgGZAhFnYE9ZMMU8z3mZfHHyHf9KMjCdhVlUI9HQ_f0vXWbSWVd1QqXjPNiP4fArC9J2VkC_YJ-kWfpNJGNiFS4Ly1RHVyikU1dxm--6qe8TmXn-WZbZXCvo="
+   },
+   {
+    "t": "freetips.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoKMsladx99qv0mMtq7fWrRVenDk_Cv4CUe3gF2SezB3KWeJTJcTgXkpXfwHMjvqO_35wBK3Wf7YiWbTeg866SfJtNNwmgxEavO_kmfK22Kf-XO6YbaFyA6Sq5lDnGmVUL45oE4sfADRgbRQOOpTJQQVUzlUAAmfv_qCBAd5-zDoZn_RI="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyGOIe3CJIocvgBaD7A4i4JLlrl3SFUm4sWV9aBMOOVHwlNK1NYlg3WhmZAcoSflPwDXaPHWsaK8YE8FrhNCTTISjgS5YhvpLPx9yeeGWmHxgLjTqMJnjQ0WFIIZsZ2yotMsIb"
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8Dua8lJy4zM9yOqu6frkkK0FSOY7CGN0igb4Jt2ptjTUhcbG816uey1UrUZ7m5OvP7ii5R7_ZtzzAAV4D1trJqN4clBWapMbNnJqUvSrJnN36Lj9QeyXX7ViO-V68WuZue0pV"
+   }
+  ],
+  "p3": [
+   0.49,
+   0.27,
+   0.24
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-23 02:01 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "雖然 AEK 對賽近 3 場不敗且主隊攻力受損，但 AEK 本身亦有 Zubkov 等傷兵，作客取勝把握未算突出。",
+   "m": "勝負",
+   "o": 3.95,
+   "ev": -0.1459,
+   "ps": 0.2162
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.47
+  },
+  "ou_why": "主隊首席射手 El Kaabi 與策劃 Chiquinho 缺陣，加上客隊亦有邊鋒 Zubkov 傷缺，直接削弱雙方進攻轉化效率。",
+  "flags": [
+   {
+    "fact": "奧林比亞高斯主力前鋒 El Kaabi 及主力中場 Chiquinho 確定傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.2 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.2
+    ],
+    "src": "Sportsgambler",
+    "date": "2026-12-22",
+    "ok": true
+   },
+   {
+    "fact": "AEK 攻擊手 Zubkov 及 Arriaga 傷缺，中場 Kairinen 出戰成疑",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     -0.1
+    ],
+    "src": "Sportsgambler",
+    "date": "2026-12-22",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-23 02:01 HKT",
+   "odds": []
+  }
  }
 }
