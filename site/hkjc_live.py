@@ -155,15 +155,13 @@ def step():
     act = [m for m in X.get('m', []) if -300 < now - _ts(m['utc']) < 2.3 * 3600]
     try:
         H = hk_cached(now)
-        if S['ok'] is False: ntfy('馬會走地數據恢復', '已經重新讀到馬會賠率，走地提示恢復。', 3, 'white_check_mark')
         S['ok'] = True; S['fails'] = 0; S['last_ok'] = now; S['hk_n'] = len(H)
         if S['err'].startswith('馬會'): S['err'] = ''
     except Exception as e:
         S['fails'] += 1; H = []
         if S['fails'] >= 3: S['ok'] = False; S['err'] = '馬會數據停咗（連續 %d 次讀唔到：%s）' % (S['fails'], str(e)[:60])
-        if S['fails'] == 3: ntfy('馬會走地數據停咗', '連續 3 次讀唔到馬會賠率，走地提示暫停。恢復會再通知你。', 3, 'warning')
     for sl in {m['sl'] for m in act}: espn(sl)
-    out, hot = [], []
+    out = []
     for m in act:
         e = S['ev'].get(m.get('id'))
         if not e or not P: continue
@@ -187,26 +185,14 @@ def step():
                         oO, oU = float(oO), float(oU); wO, lO = ou(tot, L, True); wU, lU = ou(tot, L, False)
                         evO, evU = wO * (oO - 1) - lO, wU * (oU - 1) - lU
                         row['lines'].append(dict(line=l['cond'], L=L, oO=oO, oU=oU, pO=round(wO, 4), pU=round(wU, 4), fO=round(1 + lO / wO, 2) if wO > 0 else None, fU=round(1 + lU / wU, 2) if wU > 0 else None, evO=round(evO, 4), evU=round(evU, 4)))
-                        for side, ev, p, pl, o, f in (('大', evO, wO, lO, oO, 1 + lO / wO if wO else 0), ('細', evU, wU, lU, oU, 1 + lU / wU if wU else 0)):
-                            if ev >= EV_MIN and P_MIN <= p <= P_MAX: hot.append(dict(match=name, mkt='入球大細', side=side, line=l['cond'], L=L, odds=o, p=p, pl=pl, fair=f, ev=ev, t=st['t'], clock=st['clock'], sc=[st['gh'], st['ga']], espn=m.get('id'), sl=m['sl'], k=m['k']))
                 had = h['pools'].get('HAD') or {}
                 if same and had.get('inplay') and had.get('st') in (None, 'SELLING') and had['lines']:
                     o = had['lines'][0]['o']; row['had'] = dict(o=o, p=[round(Hp, 4), round(Dp, 4), round(Ap, 4)])
-                    for side, key, p in (('主勝', 'H', Hp), ('和', 'D', Dp), ('客勝', 'A', Ap)):
-                        if o.get(key):
-                            ev = p * float(o[key]) - 1
-                            if ev >= EV_MIN and P_MIN <= p <= P_MAX: hot.append(dict(match=name, mkt='主客和', side=side, line='', L=None, odds=float(o[key]), p=p, pl=1 - p, fair=1 / p, ev=ev, t=st['t'], clock=st['clock'], sc=[st['gh'], st['ga']], espn=m.get('id'), sl=m['sl'], k=m['k']))
                 if not hil.get('inplay') and not had.get('inplay'): row['note'] = row['note'] or '馬會呢場冇開走地'
             else: row['note'] = '馬會冇開呢場'
         out.append(row)
-    for x in hot:   # 鎖死：同一場同一盤口同一邊只記第一次；第一次出現就推通知
-        k = '|'.join([x['k'], x['mkt'], x['side'], str(x['line'])])
-        new = not db.execute('SELECT 1 FROM live_tips WHERE k=?', [k]).fetchone()
-        if new: push(x)
-        db.execute('INSERT OR IGNORE INTO live_tips(k,ts,match,espn,sl,mkt,side,line,odds,p,pl,fair,ev,minute,gh,ga) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',
-                   [k, now, x['match'], x['espn'], x['sl'], x['mkt'], x['side'], x['L'], x['odds'], x['p'], x['pl'], x['fair'], x['ev'], x['t'], x['sc'][0], x['sc'][1]])
     db.commit(); settle()
-    with LOCK: S['matches'] = out; S['now'] = sorted(hot, key=lambda x: -x['ev']); S['upd'] = now
+    with LOCK: S['matches'] = out; S['now'] = []; S['upd'] = now   # 12/22 起唔再出馬會走地提示；賠率只供走地跟進同逐場睇
     return bool(act)
 
 TOPIC_F = os.path.join(HERE, 'ntfy_topic.txt')   # 唔入 git：個 topic 名就係「密碼」
@@ -229,9 +215,6 @@ def ntfy(title, msg, pri=4, tags='soccer'):
         r = urllib.request.Request('https://ntfy.sh/', data=body, headers={'Content-Type': 'application/json'})
         urllib.request.urlopen(r, timeout=10).read()
     except Exception as e: print('ntfy fail', e, flush=True)
-def push(x):
-    h, a = (x['match'].split(' vs ') + [''])[:2]
-    ntfy('走地值得買（測試中）', f"{h} vs {a}  {x.get('clock') or ''} {x['sc'][0]}:{x['sc'][1]}\n{x['mkt']}：{x['side']} {x['line']} @ {x['odds']:.2f}\n模型 {x['p']*100:.0f}%，公平價 {x['fair']:.2f}，期望值 +{x['ev']*100:.1f}%\n落注前睇清楚馬會賠率仲係咪一樣")
 def settle():
     rows = db.execute('SELECT k,espn,sl,mkt,side,line,odds FROM live_tips WHERE res IS NULL AND ts<?', [time.time() - 1800]).fetchall()
     cal = db.execute('SELECT k,espn,sl,g0 FROM live_cal WHERE hit IS NULL AND ts<?', [time.time() - 1200]).fetchall()

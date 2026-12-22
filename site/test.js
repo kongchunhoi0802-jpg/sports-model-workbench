@@ -44,7 +44,7 @@ function calc(){
    ai:{t:h.ai_ok,st:h.enabled===false?'off':ago(h.ai_ok)<240?'ok':'warn',out:`用緊：${on.join('、')||'—'}；本月 ¥${(h.arena_mtd||0).toFixed(1)}／${h.arena_cap||100}`,to:'risk'},
    risk:{t:d.generated_at,st:'ok',out:`48 小時內正期望值 ${soon.length} 注，唔夠條件剔走 ${drop} 注`,to:'rep'},
    rep:{t:d.generated_at,st:'ok',out:`候選精選 ${cand.length} 注（足球、勝率 55%+、賠率 2.5 以下）`,to:'chief'},
-   live:{t:liveT,st:!liveT?'warn':liveAge<25?'ok':'bad',out:liveT?`${lv.runner==='github'?'GitHub':'Perplexity'} 行緊，馬會 ${lv.hk_n||0} 場，值得買 ${(lv.now||[]).length} 注`:'未連到',to:'chief'},
+   live:{t:liveT,st:!liveT?'warn':liveAge<25?'ok':'bad',out:liveT?`${lv.runner==='github'?'GitHub':'Perplexity'} 行緊，馬會 ${lv.hk_n||0} 場`:'未連到',to:'chief'},
    bt:{t:d.generated_at,st:'ok',out:`精選 CLV ${clv.n||0} 注平均 ${clv.avg!=null?(clv.avg*100).toFixed(2)+'%':'—'}；否決 ${pv.n||0} 注`,to:'chief'},
   };
   return {S,cut,ar};
