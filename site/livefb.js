@@ -210,15 +210,17 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
     <div class="tt-buy small">真係買咗：<input type="number" step="0.01" min="1.01" inputmode="decimal" class="tb-o" aria-label="賠率" placeholder="賠率" value="${(x||d).odds.toFixed(2)}"> <input type="number" min="1" inputmode="decimal" class="tb-s" aria-label="注碼" placeholder="注碼"> <button type="button" class="tb-go" data-m="${esc(d.match)}" data-p="${esc(d.side)} ${d.line}">記錄</button><span class="tb-msg mut"></span></div></details>`;
   return `<div class="lv-how hk-panel"><b>球探走地大細（測試）</b>
   ${mine(T)}${bar}${fa.length?fa.map(item).join(''):`<p class="mut small">${on&&act.length?'冇符合篩選嘅三重確認訊號。':'而家冇三重確認訊號。數量會好少；有就會推送（夜晚 11 點至朝早 8 點唔推）。'}</p>`}
-  ${Object.entries(T.off||{}).map(([k,v])=>`<p class="bad small">「${esc(k)}」已自動停用（${esc(v)}）：唔推送、唔放主畫面，照紙上記錄，轉好會自動恢復。</p>`).join('')}
+  ${Object.entries(T.off||{}).map(([k,v])=>`<p class="bad small">「${esc(k)}」已自動停用（${esc(v)}）：唔推送、唔放主畫面，照紙上記錄，轉好會自動恢復。</p>`).join('')}${Object.entries(T.offg||{}).map(([k,v])=>`<p class="bad small">「${esc(k)}」已自動停用（${esc(v)}）：唔推送、唔放主畫面，照紙上記錄。</p>`).join('')}
   ${old.length?`<details class="fold small"><summary>其他提示（只記錄，唔推送）（${fo.length}${on?' / '+old.length:''}）</summary>${fo.map(item).join('')||'<p class="mut">冇符合篩選嘅提示。</p>'}</details>`:''}${ltSum()}${T.ok===false?st:''}
 
   <details class="fold small"><summary>紙上測試 ${esc(T.ver||'v2')}：${r.n} 個計成績（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}`:''}）</summary>
-  <p class="mut">${esc(T.ver||'v8')} 由 12 月 18 日晚開始計（頭 30 分鐘唔出、模型只佔兩成意見、其餘跟市場），同舊版本分開，唔會加埋。夠 100 注已結算先下結論。</p>
+  <p class="mut">${esc(T.ver||'v8')} 由 12 月 18 日晚開始計（頭 30 分鐘唔出、模型佔 ${Math.round((T.wsh??.2)*100)}% 意見、其餘跟市場），同舊版本分開，唔會加埋。雙重確認（包括三重）已結算 ${(T.duo_rec||{}).settled||0}/300 注，夠 300 先判斷。</p>
   <ul class="tt-sum"><li><b>三重確認</b>：${one(T.tri_rec)}</li>${sum('雙重確認（冇市場郁動）',T.duo2_rec)}${sum('單方法',T.single)}${T.filt_rec?sum('篩選版（12/20 晚起新注；雙重確認、賠率 '+T.filt_odds[0]+'–'+T.filt_odds[1]+'、75 分鐘前、唔買半球盤）',T.filt_rec)+(T.filt_sm?sum('篩選版・只計細',T.filt_sm):''):''}${sum('模型',bs['模型'])}${sum('差價',bs['差價'])}${sum('跟市場',bs['跟市場'])}${T.by_side?sum('大',T.by_side['大'])+sum('細',T.by_side['細']):''}${T.by_ss?Object.entries(T.by_ss).filter(([k,v])=>v.n).map(([k,v])=>`<li class="mut">${esc(k)}：${one(v)}</li>`).join(''):''}
   ${skTxt}
   ${(T.prev||[]).filter(p=>p.rec&&p.rec.n).map(p=>{const x=ssTxt(p.ss);return `<li class="mut"><b>${esc(p.ver)}（${esc(p.note)}）</b>：${one(p.rec)}${x?`（${x}）`:''}</li>`;}).join('')}</ul>
   ${T.wl?`<p class="mut"><b>聯賽白名單</b>：${T.wl.map(esc).join('、')}。青年、後備、女子、友誼賽一律唔做。</p>`:''}
+  ${T.grp?`<p><b>分組成績</b>：每組夠 ${T.grp_n} 注，連誤差計都仲係負先停。</p>${tb(['分組','注數','回報（誤差）'],T.grp.map(([k,o])=>`<tr><td>${esc(k)}${(T.offg||{})[k]?' <b class="bad">已停</b>':''}</td><td>${o.settled}/${T.grp_n}</td><td>${o.settled?`${sg(o.roi)}${o.ci!=null?` ±${Math.round(o.ci*100)}%`:''}`:'—'}</td></tr>`))}`:''}
+  ${T.wver?`<p><b>模型比重版本</b>：每多 ${T.w_every} 注已結算模型提示先檢查，每次最多郁 ${Math.round(T.w_step*100)} 個百分點。</p>${tb(['版本','比重','開始記錄','成績'],T.wver.map(x=>`<tr><td>${esc(x.v)}</td><td>${Math.round(x.w*100)}%</td><td>${new Date(x.ts*1000).toLocaleDateString('zh-HK',{timeZone:'Asia/Hong_Kong',month:'numeric',day:'numeric'})}</td><td>${x.rec.settled?`${x.rec.settled} 注，${sg(x.rec.roi)}`:'未有'}</td></tr>`))}`:''}
   <p><b>假設驗證</b>：以下標籤照出提示，只係分開計，等樣本夠先決定要唔要剔走。</p>${tagTb||'<p class="mut">未有樣本。</p>'}
   <p class="mut">每場每種方法第一次出提示就鎖死當時賠率；同一場只計先出嗰個。3 分鐘後再睇同一間莊家，已經扣返時間影響（冇入波，「大」個價本身會升、「細」會跌）：比模型估嘅升得少＝市場跟咗我哋方向（正數）。完場自動對數，夠 150–200 個先睇得出準唔準。</p>
   ${L.map(rec).join('')}

@@ -4,7 +4,7 @@
   差價  ─ 唔靠模型：幾間莊家同一個盤去水後取中位數做公平價，搵慢咗嘅莊家
 另外：出提示 3 分鐘後再睇盤口點郁（CLV）、記角球、按聯賽自動校正。
 只係分析同紙上記錄；唔放今日精選。數據來源唔穩定，停咗會通知同喺網站顯示。"""
-import math, re, time, urllib.request
+import json, math, re, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 import hkjc_live as H
@@ -25,6 +25,7 @@ GLB_MIN, CB_MIN = 100, 50   # 整體校正夠 100 個樣本先用；角球分組
 K_LO, K_HI = 0.8, 1.35
 DUO_ME = 0.02   # v8：模型收縮之後，雙重確認嘅模型期望值門檻改為 2%
 W_LO, W_MIN_N = 0.2, 40   # 模型收縮：最少保留 20% 模型意見；夠 40 注已結算先自動校正
+W_EVERY, W_STEP = 50, 0.1   # 定死規則（12/22）：每多 50 注已結算模型提示先檢查一次，每次最多郁 0.1，每次改動出新比重版本（w1、w2…）並通知
 DUO = 0.03   # 雙重確認：模型同市場公平價都要高過 3%
 VER = 'v8'   # v8 12/18 23:xx 起：頭 30 分鐘唔出、模型向市場收縮（自動校正）、淨係模型嘅提示唔顯示、賠率變化用市場計時間影響、記近 10 分鐘危險進攻； v7 12/17 00:xx 起：主流聯賽白名單、三重確認先推送、夜晚靜音、同價莊家只計一次； 版本：v6 12/16 20:3x 起皇冠冇賽前盤就用其他莊家賽前盤中位數；v5 12/16 18:xx 起加「跟市場」方法、只推送雙重確認、每朝總結、樣本里程碑；v1 舊規則；v2 12/16 08:30 起射正／危險進攻（只揀大）；v3 16:00 起大細都揀；v4 18:00 起加明陞、6間以上標籤
 PREV = (('v7', '12/17 00:xx–12/18 23:xx，白名單、三重確認先推送'), ('v6', '12/16 20:30–00:15，冇皇冠賽前盤用其他莊家補'), ('v5', '12/16 18:30–20:30，加咗跟市場、只推雙重確認'), ('v4', '12/16 18:00–18:30，加咗明陞同 6間以上標籤'), ('v3', '12/16 16:00–18:00，大細都揀'), ('v2', '12/16 08:30–16:00，只揀大，加咗射正同危險進攻'), ('v1', '舊規則'))
@@ -53,7 +54,7 @@ db = H.db
 db.execute("""CREATE TABLE IF NOT EXISTS tt_tips(k TEXT PRIMARY KEY, ts REAL, tid TEXT, match TEXT, lg TEXT, side TEXT, line REAL, odds REAL,
   p REAL, pl REAL, fair REAL, ev REAL, minute REAL, gh INT, ga INT, l0 REAL, fh INT, fa INT, res TEXT, pnl REAL)""")
 for col, ty in (('src', 'TEXT'), ('book', 'TEXT'), ('pc', 'REAL'), ('nb', 'INT'), ('ch', 'INT'), ('ca', 'INT'), ('l3', 'REAL'), ('o3', 'REAL'), ('g3', 'INT'), ('clv', 'REAL'),
-                 ('ver', 'TEXT'), ('tags', 'TEXT'), ('cnt', 'INT'), ('ex3', 'REAL'), ('kf', 'REAL'), ('sot', 'TEXT'), ('da', 'TEXT'), ('sf', 'REAL'), ('me', 'REAL'), ('ae', 'REAL'), ('mv', 'REAL'), ('nm', 'INT'), ('da10', 'TEXT'), ('praw', 'REAL'), ('wsh', 'REAL')):
+                 ('ver', 'TEXT'), ('tags', 'TEXT'), ('cnt', 'INT'), ('ex3', 'REAL'), ('kf', 'REAL'), ('sot', 'TEXT'), ('da', 'TEXT'), ('sf', 'REAL'), ('me', 'REAL'), ('ae', 'REAL'), ('mv', 'REAL'), ('nm', 'INT'), ('da10', 'TEXT'), ('praw', 'REAL'), ('wsh', 'REAL'), ('wv', 'TEXT')):
     try: db.execute('ALTER TABLE tt_tips ADD COLUMN %s %s' % (col, ty))
     except Exception: pass
 db.execute("CREATE TABLE IF NOT EXISTS tt_cal(k TEXT PRIMARY KEY, ts REAL, tid TEXT, minute INT, p REAL, g0 INT)")
@@ -131,20 +132,31 @@ def kglob():   # 校正參數每多 100 個樣本先更新一次，唔會逐場�
     S['calb'] = bk; S['fc'] = {}; S['kg_f'] = kfit(*r, k0=KG0, K=KG_K) if r and r[0] and r[0] >= GLB_MIN else KG0; S['kg'] = S['kg_f']
     return S['kg_f']
 
+def wlog():
+    try: return json.loads(meta('w|log') or '[]')
+    except Exception: return []
+
 def wfit():
-    """模型收縮比例 w：p = 市場 + w ×（模型 − 市場）。用所有版本已結算嘅模型提示，揀 log loss 最細嘅 w（每多 20 注先重新計）"""
+    """模型收縮比例 w：p = 市場 + w ×（模型 − 市場）。規則定死：每多 W_EVERY 注已結算模型提示先檢查，揀 log loss 最細嘅 w，每次最多郁 W_STEP；有改就出新版本、記日期、通知"""
     rows = db.execute("SELECT COALESCE(praw,p),pc,side,res FROM tt_tips WHERE src='模型' AND pc IS NOT NULL AND res IN ('贏','贏半','輸','輸半')").fetchall()
-    b = len(rows) // 20
-    if S.get('wb') == b and 'wsh' in S: return S['wsh']
-    S['wb'] = b
-    if len(rows) < W_MIN_N: S['wsh'] = 0.5; return 0.5
-    def ll(w):
-        t = 0.0
-        for p, pc, sd, res in rows:
-            q = min(.98, max(.02, pc + w * (p - pc))); t -= math.log(q if res in ('贏', '贏半') else 1 - q)
-        return t
-    S['wsh'] = min((ll(w / 10), w / 10) for w in range(int(W_LO * 10), 11))[1]
-    return S['wsh']
+    n = len(rows); L = wlog(); now = time.time()
+    if not L:   # 開始版本化：沿用最近一次用緊嘅比重
+        r = db.execute('SELECT wsh FROM tt_tips WHERE wsh IS NOT NULL ORDER BY ts DESC LIMIT 1').fetchone()
+        L = [dict(v='w1', w=r[0] if r else 0.5, ts=now, n=n)]; meta('w|log', json.dumps(L)); meta('w|chk', n)
+    cur = L[-1]; chk = int(float(meta('w|chk') or cur['n']))
+    if n >= W_MIN_N and n >= chk + W_EVERY:
+        def ll(w):
+            t = 0.0
+            for p, pc, sd, res in rows:
+                q = min(.98, max(.02, pc + w * (p - pc))); t -= math.log(q if res in ('贏', '贏半') else 1 - q)
+            return t
+        best = min((ll(w / 10), w / 10) for w in range(int(W_LO * 10), 11))[1]
+        new = round(max(cur['w'] - W_STEP, min(cur['w'] + W_STEP, best)), 2); meta('w|chk', n)
+        if abs(new - cur['w']) > 1e-9:
+            old = cur; cur = dict(v='w%d' % (len(L) + 1), w=new, ts=now, n=n); L.append(cur); meta('w|log', json.dumps(L))
+            H.ntfy('球探走地：模型比重已調整（%s）' % cur['v'], f"模型佔比 {old['w']*100:.0f}% → {new*100:.0f}%，根據 {n} 注已結算模型提示。\n之後嘅提示記入 {cur['v']}，同之前分開計。", 3, 'gear')
+    S['wsh'] = cur['w']; S['wv'] = cur['v']
+    return cur['w']
 
 def mdecay(g, t, L, ov, q):
     """用市場公平價反推剩餘入球，估 3 分鐘後冇入波公平賠率會變幾多（唔用模型，避免模型自己影響自己）"""
@@ -212,6 +224,26 @@ def factor0(lg, cb, kg):
         if r and r[0] >= CB_MIN: f *= kfit(*r, k0=kg) / kg
     return max(K_LO, min(K_HI, f))
 
+# 分組（12/22 定死）：每組夠 100 注已結算，連 95% 誤差計回報都仲係負，先停；未夠樣本一律唔停
+GRP_N = 100
+BT, BE = ('30–44 分', '45–59 分', '60–74 分', '75 分後'), ('期望值 5% 以下', '期望值 5–8%', '期望值 8% 以上')
+def band_t(m): return BT[0 if m < 45 else 1 if m < 60 else 2 if m < 75 else 3]
+def band_ev(e): return BE[0 if e < .05 else 1 if e < .08 else 2]
+def rec_ci(rows):
+    """_rec 加 95% 誤差範圍 ci"""
+    o = _rec(rows); q = [r['pnl'] for r in rows if r['res'] and r['res'] != '冇結果' and not r['res'].startswith('無效')]; n = len(q)
+    if n > 1: m = sum(q) / n; o['ci'] = round(1.96 * math.sqrt(sum((x - m) ** 2 for x in q) / (n - 1) / n), 4)
+    return o
+def bands(V):
+    return [(g, [r for r in V if f(r) == g]) for G_, f in ((BT, lambda r: band_t(r['minute'] or 0)), (BE, lambda r: band_ev(r['ev'] or 0))) for g in G_]
+def grpchk(now):
+    for g, rows in bands(groups()[1]['全部']):
+        o = rec_ci(rows)
+        if o['settled'] < GRP_N or meta('offg|' + g) or o['roi'] + o.get('ci', 9) >= 0: continue
+        why = f"{o['settled']} 注已結算，回報 {o['roi']*100:+.1f}%（誤差 ±{o['ci']*100:.1f}%）"
+        meta('offg|' + g, datetime.fromtimestamp(now, HKT).strftime('%m/%d %H:%M') + '｜' + why)
+        H.ntfy('球探走地：「%s」已自動停用' % g, f"{why}\n連誤差計都仲係負，已停推送、唔放主畫面；照繼續紙上記錄。", 3, 'warning')
+
 def tags_of(x):
     t = []
     if x['t'] < 20: t.append('早段')
@@ -223,7 +255,7 @@ def tags_of(x):
         if x['src'] == '跟市場': t.insert(0, '三重確認')
     if x['src'] == '模型' and '雙重確認' not in t: t.append('只模型')
     if (x.get('nb') or 0) >= 6: t.append('6間以上')
-    if meta('off|' + x['src']): t.append('已停用')
+    if meta('off|' + x['src']) or any(meta('offg|' + g) for g in (band_t(x['t']), band_ev(x['ev']))): t.append('已停用')
     if x.get('l0o'): t.append('賽前盤用其他莊家')
     if re.search(r'U1\d|U2\d|青年|後備|預備|B隊', x['lg'] + x['match']): t.append('青年後備')
     return t
@@ -396,11 +428,11 @@ def step(P):
         if (S.get('lag') or 0) > LAG_MAX: tg.append('時間差作廢'); cnt = 0
         x['tags'] = tg; x['cnt'] = cnt
         ex3 = round(x['odds'] * x['dr'], 3) if x.get('dr') else None
-        db.execute('INSERT INTO tt_tips(k,ts,tid,match,lg,side,line,odds,p,pl,fair,ev,minute,gh,ga,l0,src,book,pc,nb,ch,ca,ver,tags,cnt,ex3,kf,sot,da,sf,me,ae,mv,nm,da10,praw,wsh) VALUES(%s)' % ','.join('?' * 37),
+        db.execute('INSERT INTO tt_tips(k,ts,tid,match,lg,side,line,odds,p,pl,fair,ev,minute,gh,ga,l0,src,book,pc,nb,ch,ca,ver,tags,cnt,ex3,kf,sot,da,sf,me,ae,mv,nm,da10,praw,wsh,wv) VALUES(%s)' % ','.join('?' * 38),
                    [k, now, x['tid'], x['match'], x['lg'], x['side'], x['line'], x['odds'], x['p'], x['pl'], x['fair'], x['ev'], x['t'], x['sc'][0], x['sc'][1], x['l0'],
-                    x['src'], x['book'], x['pc'], x['nb'], x['ch'], x['ca'], VER, ','.join(tg), cnt, ex3, x['kf'], x['sot'], x['da'], x['sf'], x['me'], x['ae'], x.get('mv'), x.get('nm'), x.get('da10'), x.get('praw'), x.get('wsh')])
+                    x['src'], x['book'], x['pc'], x['nb'], x['ch'], x['ca'], VER, ','.join(tg), cnt, ex3, x['kf'], x['sot'], x['da'], x['sf'], x['me'], x['ae'], x.get('mv'), x.get('nm'), x.get('da10'), x.get('praw'), S.get('wsh'), S.get('wv')])
         if cnt and '三重確認' in tg and '已停用' not in tg: push(x, tg, now)
-    clv(cur, now); settle(fin, now); daily(now); miles(); offchk(now); db.commit()
+    clv(cur, now); settle(fin, now); daily(now); miles(); offchk(now); grpchk(now); db.commit()
 
 OFF_SRC = ('模型', '差價', '跟市場')
 def off_now():
@@ -461,7 +493,7 @@ def filt_ok(r):
             and (r.get('minute') or 0) < 75 and not half_line(r.get('line')) and (r.get('ts') or 0) >= FILT_T0)
 
 def groups():
-    cols = ['ts', 'res', 'pnl', 'p', 'src', 'side', 'tags', 'clv', 'g3', 'cnt', 'ver', 'odds', 'minute', 'line']
+    cols = ['ts', 'res', 'pnl', 'p', 'src', 'side', 'tags', 'clv', 'g3', 'cnt', 'ver', 'odds', 'minute', 'line', 'ev']
     T = [dict(zip(cols, r)) for r in db.execute('SELECT %s FROM tt_tips' % ','.join(cols)).fetchall()]
     V = [r for r in T if r['ver'] == VER and r['cnt']]
     G = {'全部': V}
@@ -564,7 +596,7 @@ def _rec(T):
 
 TAGS = ('三重確認', '雙重確認', '只模型', '6間以上', '賽前盤用其他莊家', '早段', '尾段', '利記', '青年後備', '冇技術統計')
 def summary(c):
-    cols = ['ts', 'match', 'lg', 'line', 'odds', 'p', 'ev', 'minute', 'gh', 'ga', 'l0', 'fh', 'fa', 'res', 'pnl', 'src', 'book', 'pc', 'nb', 'ch', 'ca', 'l3', 'o3', 'g3', 'clv', 'ver', 'tags', 'cnt', 'ex3', 'kf', 'sot', 'da', 'sf', 'me', 'ae', 'side', 'mv', 'nm', 'tid', 'da10']
+    cols = ['ts', 'match', 'lg', 'line', 'odds', 'p', 'ev', 'minute', 'gh', 'ga', 'l0', 'fh', 'fa', 'res', 'pnl', 'src', 'book', 'pc', 'nb', 'ch', 'ca', 'l3', 'o3', 'g3', 'clv', 'ver', 'tags', 'cnt', 'ex3', 'kf', 'sot', 'da', 'sf', 'me', 'ae', 'side', 'mv', 'nm', 'tid', 'da10', 'wv']
     T = [dict(zip(cols, r)) for r in c.execute('SELECT %s FROM tt_tips ORDER BY ts DESC' % ','.join(cols)).fetchall()]
     for r in T: r['tg'] = [x for x in (r['tags'] or '').split(',') if x]
     V2 = [r for r in T if r['ver'] == VER]; V2c = [r for r in V2 if r['cnt']]; V1 = [r for r in T if r['ver'] == 'v1']; Vo = [r for r in T if r['ver'] == 'v2' and r['cnt']]; V3 = [r for r in T if r['ver'] == 'v3' and r['cnt']]
@@ -573,7 +605,8 @@ def summary(c):
     LG = c.execute('SELECT lg,n,sp,sh FROM tt_lg ORDER BY n DESC LIMIT 12').fetchall()
     kg = kglob()
     return dict(ok=S['ok'], err=S['err'], last_ok=S['last_ok'], upd=S['upd'], n=S['n'], live=S['live'], books=S['books'], ev_min=EV_MIN, arb_min=ARB_MIN, delay_ev=DELAY_EV, now=S['now'][:10], bs={k: v[:3] for k, v in S['bs'].items() if k in {r['match'] for r in T if r['ts'] > time.time() - 86400}},
-                ver=VER, rec=_rec(V2c), v1=_rec(V1), v2=_rec(Vo), v2_src={s: _rec([r for r in Vo if r['src'] == s]) for s in ('模型', '差價')}, by_src={s: _rec([r for r in V2c if r['src'] == s]) for s in ('模型', '差價', '跟市場')}, off=off_now(), mv_min=MV_MIN,
+                ver=VER, rec=_rec(V2c), v1=_rec(V1), v2=_rec(Vo), v2_src={s: _rec([r for r in Vo if r['src'] == s]) for s in ('模型', '差價')}, by_src={s: _rec([r for r in V2c if r['src'] == s]) for s in ('模型', '差價', '跟市場')}, off=off_now(), offg={r[0][5:]: r[1] for r in c.execute("SELECT k,v FROM tt_meta WHERE k LIKE 'offg|%'")}, grp_n=GRP_N, grp=[[g, rec_ci(q)] for g, q in bands(V2c)],
+                wver=[dict(x, rec=_rec([r for r in V2c if r['wv'] == x['v']])) for x in wlog()], w_every=W_EVERY, w_step=W_STEP, mv_min=MV_MIN,
                 by_side={s: _rec([r for r in V2c if (r['side'] or '大') == s]) for s in ('大', '細')}, by_ss={'%s%s' % (a, b): _rec([r for r in V2c if r['src'] == a and (r['side'] or '大') == b]) for a in ('模型', '差價', '跟市場') for b in ('大', '細')},
                 prev=[dict(ver=v, note=nt, rec=_rec([r for r in T if r['ver'] == v and (r['cnt'] or v == 'v1')]),
                            ss={'%s%s' % (a, b): _rec([r for r in T if r['ver'] == v and (r['cnt'] or v == 'v1') and r['src'] == a and (r['side'] or '大') == b]) for a in ('模型', '差價') for b in ('大', '細')}) for v, nt in PREV],
