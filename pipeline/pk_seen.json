@@ -1,88 +1,12 @@
 {
- "football|2026-12-21T20:00:00Z|Ath Bilbao|Betis": {
-  "m": "勝負",
-  "s": "主勝",
-  "line": null,
-  "o": 2.01,
-  "ev": 0.0289,
-  "ps": 0.5119,
-  "t": "2026-12-21T14:43Z",
-  "out": "2026-12-21T20:04Z"
- },
- "football|2026-12-21T20:00:00Z|Chelsea|Aston Villa": {
-  "m": "讓球",
-  "s": "客",
-  "line": 0.5,
-  "o": 1.9,
-  "ev": 0.0139,
-  "ps": 0.5466,
-  "t": "2026-12-20T20:06Z",
-  "out": "2026-12-21T04:35Z"
- },
- "nba|2026-12-22T00:00:00Z|Charlotte Hornets|Philadelphia 76ers": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 2.0,
-  "ev": 0.016,
-  "ps": 0.508,
-  "t": "2026-12-21T20:04Z",
-  "out": "2026-12-21T22:07Z"
- },
- "nba|2026-12-22T00:00:00Z|Cleveland Cavaliers|New York Knicks": {
-  "m": "勝負",
-  "s": "主勝",
-  "line": null,
-  "o": 1.85,
-  "ev": 0.0249,
-  "ps": 0.554,
-  "t": "2026-12-21T23:52Z"
- },
- "nba|2026-12-22T00:30:00Z|Brooklyn Nets|Portland Trail Blazers": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.44,
-  "ev": 0.1474,
-  "ps": 0.7968,
-  "t": "2026-12-21T18:48Z"
- },
- "nba|2026-12-22T01:00:00Z|New Orleans Pelicans|Memphis Grizzlies": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.58,
-  "ev": 0.0608,
-  "ps": 0.6714,
-  "t": "2026-12-21T11:10Z"
- },
- "nba|2026-12-22T03:30:00Z|Los Angeles Clippers|Denver Nuggets": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.32,
-  "ev": 0.1155,
-  "ps": 0.8451,
-  "t": "2026-12-21T04:35Z"
- },
- "nba|2026-12-22T01:00:00Z|Minnesota Timberwolves|Phoenix Suns": {
-  "m": "大小",
-  "s": "大",
-  "line": 221.5,
-  "o": 1.943,
-  "ev": 0.0443,
-  "ps": 0.5374,
-  "t": "2026-12-21T17:00Z"
- },
  "football|2026-12-22T19:45:00Z|Mansfield|Leyton Orient": {
   "m": "大小",
   "s": "大",
   "line": 2.5,
   "o": 1.67,
-  "ev": 0.0172,
-  "ps": 0.6091,
-  "t": "2026-12-21T22:51Z",
-  "out": "2026-12-21T23:52Z"
+  "ev": 0.0165,
+  "ps": 0.6087,
+  "t": "2026-12-22T00:23Z"
  },
  "football|2026-12-22T18:45:00Z|Sp Braga|Academico Viseu": {
   "m": "勝負",
