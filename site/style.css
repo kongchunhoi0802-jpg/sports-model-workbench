@@ -528,7 +528,7 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .fw-c{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:12px;margin:0 0 10px}.fw-c.go{border-color:var(--accent)}
 .fw-c header{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.fw-c header>b{font-size:15px}.fw-s{white-space:nowrap;color:var(--muted);font-size:13px}.fw-s b{color:var(--text);font-size:17px}
 .fw-v{display:flex;gap:8px;align-items:center;margin:8px 0;font-size:14px}.fw-p{padding:3px 10px;border-radius:999px;white-space:nowrap;font-size:13px;background:var(--surface2);color:var(--text)}.fw-p.go{background:var(--accent);color:#08150f}.fw-p.wait{color:var(--warn)}.fw-p.no{color:var(--loss)}
-.fw-g{display:grid;grid-template-columns:1.6fr 1fr;gap:10px}.fw-g small{display:block;color:var(--muted)}.fw-g b{font-size:16px}
+.fw-g{display:grid;grid-template-columns:1.5fr .9fr .9fr;gap:10px}.fw-g small{display:block;color:var(--muted)}.fw-g b{font-size:16px}
 .fw-i{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px}.fw-i input{width:120px;font-size:16px;min-height:40px}
 .fw-d,.fw-t{background:none;border:0;color:var(--accent);padding:10px 0 4px;cursor:pointer;font-size:14px}
 .lt-bar{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.lt-f,.lt-bar select{background:var(--surface);border:1px solid var(--border);border-radius:999px;color:var(--muted);padding:6px 12px;min-height:36px;font-size:13px;cursor:pointer}.lt-f.on{background:var(--accent-d);color:#fff}
@@ -536,3 +536,4 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .lt-d{margin:0 0 8px;display:grid;grid-template-columns:64px 1fr;gap:6px 10px}.lt-d dt{color:var(--muted);font-size:13px}.lt-d dd{margin:0;min-width:0}
 .lt-b{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}.lt-b button{flex:1 1 90px;min-height:42px;border-radius:8px;border:1px solid var(--border);background:var(--surface2);color:var(--text);cursor:pointer;font-size:15px}.lt-b button[data-y="1"]{border-color:var(--accent);color:var(--accent)}.lt-b span{flex-basis:100%}
 .lt-u{background:none;border:0;color:var(--muted);text-decoration:underline;padding:6px;cursor:pointer}.lt-y{margin:8px 0}
+.fw-g .fw-q{font-size:20px;line-height:1.2;color:var(--loss)}.fw-g .fw-q.ok{color:var(--accent)}
