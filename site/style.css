@@ -535,3 +535,5 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .lt-b{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}.lt-b button{flex:1 1 90px;min-height:42px;border-radius:8px;border:1px solid var(--border);background:var(--surface2);color:var(--text);cursor:pointer;font-size:15px}.lt-b button[data-y="1"]{border-color:var(--accent);color:var(--accent)}.lt-b span{flex-basis:100%}
 .lt-u{background:none;border:0;color:var(--muted);text-decoration:underline;padding:6px;cursor:pointer}.lt-y{margin:8px 0}
 .fw-g .fw-q{font-size:20px;line-height:1.2;color:var(--loss)}.fw-g .fw-q.ok{color:var(--accent)}
+
+.pv-bet span.neg{color:var(--neg,#ff7b7b)!important}.pv-bet span.mut{color:#9aa7b0!important;font-weight:400}
