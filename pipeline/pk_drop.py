@@ -149,11 +149,28 @@ PL = []
 for src_, Hx in (('one', OH), ('pk', H)):
     for k, v in Hx.items():
         st0 = ts(v)
-        if not (now - dt.timedelta(hours=4) < st0 <= now + dt.timedelta(minutes=20)): continue
+        if not (now - dt.timedelta(hours=4) < st0 <= now + dt.timedelta(hours=3)): continue
         if ((TM.get(k) or {}).get('res')) or any(z['k'] == k for z in PL): continue
         sp_, _, hm, aw = k.split('|', 3)
         PL.append({'k': k, 'sp': sp_, 'utc': v['utc'], 'home': hm, 'away': aw, 'lg': (MM.get(k, (0, {}))[1] or {}).get('lg') or v.get('lg'),
                    'm': v['m'], 's': v['s'], 'line': v.get('line'), 'o': v['o'], 'ps': v.get('ps'), 'one': src_ == 'one'})
+# 賽前快照（12/22 起）：開波後賠率會清走，所以開波前 3 個鐘起每次更新都留低成場分析，開波後畀走地頁睇返
+SF = 'pk_snap.json'
+SN = json.load(open(SF, encoding='utf-8')) if os.path.exists(SF) else {}
+LV = {z['k']: z for z in (D.get('fb_live') or {}).get('m') or []}
+for k, (sp, m) in MM.items():
+    h = (ts(m) - now).total_seconds() / 3600
+    if 0 < h <= 3 and any(r.get('o') for r in m.get('mkts') or []):
+        v = {a: b for a, b in m.items() if a not in ('books', 'espn', 'fair_src')}; v['sport'] = sp
+        if v.get('ai'): v['ai'] = {a: b for a, b in v['ai'].items() if a not in ('prev', 'first', 'xp')}
+        if k in LV: v['lv'] = {a: LV[k][a] for a in ('sl', 'id', 'lam')}
+        SN[k] = v
+SN = {k: v for k, v in SN.items() if ts(v) > now - dt.timedelta(hours=3)}
+json.dump(SN, open(SF, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+D['pk_full'] = {k: v for k, v in SN.items() if ts(v) <= now + dt.timedelta(minutes=20)}
+for z in PL:
+    v = (SN.get(z['k']) or {}).get('lv') or LV.get(z['k'])
+    if v: z.update({a: v[a] for a in ('sl', 'id', 'lam')})
 D['pk_live'] = sorted(PL, key=lambda z: z['utc'])
 S1 = [v for v in OH.values() if v.get('pnl') is not None]
 D['one'] = {'rule': ONE, 'from': '2026-12-20', 'now': sorted([dict(v, k=k) for k, v in OH.items() if v.get('pnl') is None and ts(v) > now], key=lambda v: v['utc']),

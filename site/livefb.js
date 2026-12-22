@@ -128,6 +128,23 @@ function mine(T){const B=(window.APPBETS||[]).filter(b=>b.status==='待定'&&b.k
       if(z[2]==='完場'){t=`<b class="${v>0?'pos':v<0?'neg':''}">${OUT[v]}</b>`;if(b.id&&!OUD.has(b.id)&&window.APPAPI){OUD.add(b.id);window.APPAPI('/api/bets/'+b.id,{method:'PATCH',body:JSON.stringify({status:OUT[v]})}).then(()=>window.APPRELOAD&&window.APPRELOAD()).catch(()=>OUD.delete(b.id));}}
       else{let k=0;if(sd==='大'){while(k<6&&ouRes(sd,L,g+k)<1)k++;t=k===0?'<b class="pos">而家計贏緊</b>':`再入 ${k} 球就贏`;}else{while(k<6&&ouRes(sd,L,g+k)>-1)k++;t=v>0?`<b class="pos">而家計贏緊</b>，再入 ${k} 球就輸`:`再入 ${k} 球就輸`;}}}
     return `<div class="hk-tip">${esc(b.match)}　<b>${z[0]}:${z[1]}</b> <span class="mut">${esc(z[2])}</span><br>${esc(b.pick)} @ ${esc(b.odds)} × $${esc(b.stake)}　${t}</div>`;}).join('')}</div>`;}
+// ---- 我會跟／唔跟（紙上，12/22 起由零開始；同真注分開）----
+const LF={an:0,pk:0,sd:'',m75:0,lg:''},LT0=1797900000;
+const pre=d=>window.FW?window.FW.pre(d):null;
+const ltLeg=b=>{try{return JSON.parse(b.legs||'{}');}catch(e){return {};}},ltKey=b=>ltLeg(b).k;
+function ltSum(){const P=window.APPPICKS||[],X=HK.d&&HK.d._db&&HK.d._db.tt_tips;if(!X)return '';const c={};X.cols.forEach((n,i)=>c[n]=i);const by={},all=[0,0,0];
+  X.rows.forEach(r=>{by[r[c.tid]+'|'+(r[c.side]||'大')+'|'+(r[c.src]||'模型')+'|'+Math.round(r[c.ts])]=r;if(r[c.ts]>=LT0&&r[c.cnt]&&r[c.res]&&String(r[c.tags]||'').includes('雙重確認')){all[0]++;if(r[c.pnl]>0)all[1]++;all[2]+=r[c.pnl];}});
+  const y=[0,0,0,0],n=[0,0,0,0];P.forEach(b=>{const l=ltLeg(b),z=l.f?y:n,r=by[l.k+'|'+Math.round(l.ts)];z[3]++;if(!r||!r[c.res])return;const q=r[c.pnl];z[0]++;if(q>0)z[1]++;z[2]+=q>0?q*(b.odds-1)/(r[c.odds]-1):q;});
+  if(!P.length&&!all[0])return '';const t=(k,z)=>`<tr><td>${k}</td><td>${z[0]}</td><td>${z[0]?Math.round(z[1]/z[0]*100)+'%':'—'}</td><td>${z[0]?`<b class="${z[2]>0?'pos':'neg'}">${sg(z[2]/z[0])}</b>`:'—'}</td></tr>`;
+  return `<details class="fold small"><summary>我嘅眼光：跟 ${y[3]}、唔跟 ${n[3]}</summary><table class="lv-q"><thead><tr><th></th><th>有結果</th><th>命中</th><th>回報</th></tr></thead><tbody>${t('你揀跟',y)}${t('你唔跟',n)}${t('全部雙重確認',all)}</tbody></table><p class="mut">「跟」要明顯好過「唔跟」先代表揀得有用，大約 100 注先睇得準。</p></details>`;}
+document.addEventListener('click',async e=>{const c=e.target.closest?e.target:null;if(!c)return;let b;
+  if(b=c.closest('.lt-f')){const k=b.dataset.f,v=k==='sd'?b.dataset.v:1;LF[k]=LF[k]===v?(k==='sd'?'':0):v;hkRender();return;}
+  if(b=c.closest('.fw-t')){window.APPLIVE.open(b.dataset.key);return;}
+  if(b=c.closest('.lt-b button')){const w=b.parentNode,z=w.dataset;w.querySelectorAll('button').forEach(q=>q.disabled=true);
+    try{await window.APPAPI('/api/bets',{method:'POST',body:JSON.stringify({date:window.APPDATE(),sport:'足球',match:z.m,pick:z.p,stake:0,odds:+z.o,status:'待定',kind:'lt',prob:null,legs:JSON.stringify({k:z.key,ts:+z.ts,f:+b.dataset.y,min:+z.n,sc:z.s,at:Math.round(Date.now()/1000)})})});await window.APPLOADBETS();hkRender();}
+    catch(err){w.querySelector('span').textContent='記錄唔到，請再試';w.querySelectorAll('button').forEach(q=>q.disabled=false);}return;}
+  if(b=c.closest('.lt-u')){b.disabled=true;try{await window.APPAPI('/api/bets/'+b.dataset.id,{method:'DELETE'});await window.APPLOADBETS();hkRender();}catch(err){b.disabled=false;}}});
+document.addEventListener('change',e=>{if(e.target.classList&&e.target.classList.contains('lt-lg')){LF.lg=e.target.value;hkRender();}});
 function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec||{n:0},c=T.cal||{n:0,by:[]},bs=T.by_src||{},L=T.last||[];
   const st=T.ok===false?`<p class="bad small"><b>${esc(T.err||'球探數據停咗')}</b>（最後成功：${hm(T.last_ok)}）。期間唔會有提示，亦唔會記錄。</p>`:`<p class="small mut">球探數據正常，最後讀取 ${hm(T.upd)}，今日 ${T.n} 場、進行緊 ${T.live} 場、讀到 ${T.books||0} 間莊家。${T.err?'<span class="bad">'+esc(T.err)+'</span>':''}</p>`;
   const cnr=x=>(x.cn?`　角球 ${x.cn[0]}:${x.cn[1]}`:(x.ch!=null?`　角球 ${x.ch}:${x.ca}`:''))+(x.sot?`　射正 ${x.sot}　危險進攻 ${x.da}${x.sf&&Math.abs(x.sf-1)>.005?`（入球 ×${x.sf.toFixed(2)}）`:''}`:'');
@@ -169,13 +186,32 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
   const MB=new Set((window.APPBETS||[]).map(b=>b.match));
   const ok3=i=>(i.d.tg||[]).includes('三重確認')&&!(i.d.tg||[]).includes('已停用')&&win(i.d)&&!i.d.res&&!MB.has(i.d.match)&&!['同場重複',...Object.keys(RISK)].some(k=>(i.d.tg||[]).includes(k));
   const ok4=items.filter(ok3).sort((p,q)=>(q.d.ae||0)-(p.d.ae||0)),act=ok4.slice(0,3),old=items.filter(i=>!act.includes(i)&&!MB.has(i.d.match)&&!(i.d.src==='模型'&&!(i.d.tg||[]).includes('雙重確認')));
-  const item=({d,x})=>`<div class="hk-tip"><b>${esc(d.match)}</b> <span class="mut small">${esc(d.lg)}</span><br><span class="mut small">${hm(d.ts)} 出提示（${Math.round(d.minute)}' ${d.sc[0]}:${d.sc[1]}）${x?`　而家 ${x.t}' ${x.sc[0]}:${x.sc[1]}`:''}</span><br>
-    <span class="tt-src ${d.src==='差價'?'arb':d.src==='跟市場'?'mv':''}">${esc(d.src)}</span> ${esc(d.side)} <b>${d.line}</b> @ <b>${d.odds.toFixed(2)}</b>（${esc(d.book)}）${duo(x||d)}${d.da10?`<br><span class="mut small">近 10 分鐘危險進攻 ${esc(d.da10)}（只作參考）</span>`:''}<br>${advice(d,x)}
-    <div class="tt-buy small">我買咗：<input type="number" step="0.01" min="1.01" inputmode="decimal" class="tb-o" placeholder="賠率" value="${(x||d).odds.toFixed(2)}"> <input type="number" min="1" inputmode="decimal" class="tb-s" placeholder="注碼"> <button type="button" class="tb-go" data-m="${esc(d.match)}" data-p="${esc(d.side)} ${d.line}">記錄</button><span class="tb-msg mut"></span></div></div>`;
+  const fit=i=>{const f=LF,p=f.an||f.pk?pre(i.d):null;return !(f.an&&!p)&&!(f.pk&&!(p&&p.pick))&&!(f.sd&&i.d.side!==f.sd)&&!(f.m75&&i.d.minute>=75)&&!(f.lg&&i.d.lg!==f.lg);};
+  const lgs=[...new Set(act.concat(old).map(i=>i.d.lg))].sort(),fa=act.filter(fit),fo=old.filter(fit),on=LF.an||LF.pk||LF.sd||LF.m75||LF.lg;
+  const ch=(k,v,t)=>`<button type="button" class="lt-f${LF[k]===v?' on':''}" data-f="${k}" data-v="${v}" aria-pressed="${LF[k]===v}">${t}</button>`;
+  const bar=act.length+old.length||on?`<div class="lt-bar">${ch('an',1,'有賽前分析')}${ch('pk',1,'今日精選')}${ch('sd','大','大')}${ch('sd','細','細')}${ch('m75',1,'75 分鐘前')}<select class="lt-lg" aria-label="聯賽"><option value="">全部聯賽</option>${[...new Set(lgs.concat(LF.lg||[]))].map(l=>`<option${LF.lg===l?' selected':''}>${esc(l)}</option>`).join('')}</select></div>`:'';
+  const body=(d,x)=>{const z=x||L.find(q=>q.match===d.match&&q.side===d.side&&q.src===d.src&&Math.abs(q.ts-d.ts)<2)||d,cn=z.cn||(z.ch!=null?[z.ch,z.ca]:null),bs=T.bs&&T.bs[d.match],P=pre(d),W=win(d)&&!d.res;
+    const sc=x?`${x.t}' ${x.sc[0]}:${x.sc[1]}`:bs?`${esc(bs[2])} ${bs[0]}:${bs[1]}`:`${Math.round(d.minute)}' ${d.sc[0]}:${d.sc[1]}`;
+    const ev=Math.min(d.me??d.ev,d.ae??d.ev),need=Math.min(d.odds,d.odds/(1+Math.max(ev,0))*1.02),g=d.sc[0]+d.sc[1];
+    const good=[],risk=[];if(d.me!=null&&d.ae!=null&&ev>0)good.push(`模型同市場都計到有著數（${sg(d.me)}、${sg(d.ae)}）`);
+    let info='<span class="mut">冇賽前分析（唔喺我哋分析範圍）</span>';
+    if(P){const m=P.m,b=window.APPLIVE.best(m),a=m.ai||{},fl=(a.flags||[]).filter(f=>f.ok!==false).slice(0,2),tot=m.xg?m.xg[0]+m.xg[1]:null;
+      if(tot!=null&&g<=1){const over=tot>d.line;(over===(d.side==='大')?good:risk).push(`賽前預期全場 ${tot.toFixed(1)} 球，同「${esc(d.side)} ${d.line}」${over===(d.side==='大')?'同':'唔同'}方向`);}
+      const cut=t=>t.length>60?t.slice(0,60)+'…':t;
+      info=`${b?`睇好 ${esc(window.APPLIVE.lab({home:m.home,away:m.away,sp:'football',m:b.m,s:b.s,line:b.line}))}（勝率 ${Math.round(b.ps*100)}%）`:'賽前冇推介'}${tot!=null?`；預期入球 ${m.xg[0].toFixed(1)} 對 ${m.xg[1].toFixed(1)}`:''}${fl.length?fl.map(f=>`<br>${esc(cut(f.fact||''))}`).join(''):a.summary?`<br>${esc(cut(a.summary))}`:'<br><span class="mut">冇 AI 傷兵消息</span>'}<br><button type="button" class="fw-t" data-key="${esc(P.k)}">睇完整賽前分析 ›</button>`;}
+    let k=0;if(d.side==='大'){while(k<6&&ouRes('大',d.line,g+k)<1)k++;risk.push(`出提示嗰陣計，要再入 ${k} 球先贏`);}else{while(k<6&&ouRes('細',d.line,g+k)>-1)k++;risk.push(`出提示嗰陣計，再入 ${k} 球就輸`);}
+    (d.tg||[]).filter(t=>RISK[t]).slice(0,1).forEach(t=>risk.unshift(RISK[t]));
+    const pk=(window.APPPICKS||[]).find(b=>ltKey(b)===key(d)),f=pk&&ltLeg(pk).f;
+    return `<dl class="lt-d"><dt>而家場面</dt><dd>${sc}${z.sot?`<br>射正 ${esc(z.sot)}　危險進攻 ${esc(z.da)}`:''}${cn?`　角球 ${cn[0]}:${cn[1]}`:''}${!x&&z.sot?'<span class="mut">（出提示時）</span>':''}</dd>
+     <dt>賽前資料</dt><dd>${info}</dd><dt>賠率</dt><dd>出提示時 ${d.odds.toFixed(2)}（${esc(d.book)}）；最低可接受 <b>${need.toFixed(2)}</b></dd>
+     ${good.length?`<dt>好處</dt><dd>${good.slice(0,2).join('<br>')}</dd>`:''}<dt>風險</dt><dd>${risk.slice(0,2).join('<br>')}</dd></dl>
+     ${pk?`<p class="lt-y">你揀咗：<b>${f?'跟':'唔跟'}</b> @ ${(+pk.odds).toFixed(2)}${W?` <button type="button" class="lt-u" data-id="${esc(pk.id)}">取消</button>`:''}</p>`:W?`<div class="lt-b" data-key="${esc(key(d))}" data-m="${esc(d.match)}" data-p="${esc(d.side)} ${d.line}" data-o="${(x||d).odds}" data-n="${Math.round(d.minute)}" data-s="${d.sc.join(':')}" data-ts="${d.ts}"><button type="button" data-y="1">我會跟</button><button type="button" data-y="0">唔跟</button><span class="mut small">紙上記錄，唔計入真注</span></div>`:'<p class="small mut">已過咗揀嘅時間（出提示後 5 分鐘）</p>'}`;};
+  const item=({d,x})=>`<details class="lt" data-k="${esc(key(d)+'|'+d.ts)}"><summary><b>${esc(d.match)}</b> <span class="mut small">${esc(d.lg)}　${hm(d.ts)}（${Math.round(d.minute)}' ${d.sc[0]}:${d.sc[1]}）</span><br>${esc(d.side)} <b>${d.line}</b> @ <b>${d.odds.toFixed(2)}</b>　<span class="small">${advice(d,x).split('<br>')[0]}</span></summary>${body(d,x)}
+    <div class="tt-buy small">真係買咗：<input type="number" step="0.01" min="1.01" inputmode="decimal" class="tb-o" aria-label="賠率" placeholder="賠率" value="${(x||d).odds.toFixed(2)}"> <input type="number" min="1" inputmode="decimal" class="tb-s" aria-label="注碼" placeholder="注碼"> <button type="button" class="tb-go" data-m="${esc(d.match)}" data-p="${esc(d.side)} ${d.line}">記錄</button><span class="tb-msg mut"></span></div></details>`;
   return `<div class="lv-how hk-panel"><b>球探走地大細（測試）</b>
-  ${mine(T)}${act.length?act.map(item).join(''):'<p class="mut small">而家冇三重確認訊號。數量會好少；有就會推送（夜晚 11 點至朝早 8 點唔推）。</p>'}
+  ${mine(T)}${bar}${fa.length?fa.map(item).join(''):`<p class="mut small">${on&&act.length?'冇符合篩選嘅三重確認訊號。':'而家冇三重確認訊號。數量會好少；有就會推送（夜晚 11 點至朝早 8 點唔推）。'}</p>`}
   ${Object.entries(T.off||{}).map(([k,v])=>`<p class="bad small">「${esc(k)}」已自動停用（${esc(v)}）：唔推送、唔放主畫面，照紙上記錄，轉好會自動恢復。</p>`).join('')}
-  ${old.length?`<details class="fold small"><summary>其他提示（只記錄，唔推送）（${old.length}）</summary>${old.map(item).join('')}</details>`:''}${T.ok===false?st:''}
+  ${old.length?`<details class="fold small"><summary>其他提示（只記錄，唔推送）（${fo.length}${on?' / '+old.length:''}）</summary>${fo.map(item).join('')||'<p class="mut">冇符合篩選嘅提示。</p>'}</details>`:''}${ltSum()}${T.ok===false?st:''}
 
   <details class="fold small"><summary>紙上測試 ${esc(T.ver||'v2')}：${r.n} 個計成績（已結算 ${r.settled||0}${r.settled?`，中 ${r.win}，回報 ${sg(r.roi)}`:''}）</summary>
   <p class="mut">${esc(T.ver||'v8')} 由 12 月 18 日晚開始計（頭 30 分鐘唔出、模型只佔兩成意見、其餘跟市場），同舊版本分開，唔會加埋。夠 100 注已結算先下結論。</p>
@@ -196,8 +232,11 @@ function ttHTML(T){if(!T)return '';const now=T.ok!==false?(T.now||[]):[],r=T.rec
   ${tb(['聯賽','樣本','模型估','實際','調整'],(T.lg||[]).map(b=>`<tr><td>${esc(b[0])}</td><td>${b[1]}</td><td>${pc(b[2])}</td><td>${pc(b[3])}</td><td>${b[4]!=null?'×'+b[4].toFixed(2):'<span class="mut">未夠</span>'}</td></tr>`))}
   </details></div>`;}
 function hkRender(){{const ae=document.activeElement,bx=document.getElementById('hk-box');if(ae&&bx&&bx.contains(ae)&&ae.tagName==='INPUT'){setTimeout(hkRender,5000);return;}}const d=HK.d;const box=$('#hk-box'),al=$('#hk-alert');const now=(d&&d.ok!==false&&d.now)||[];
+  const dk=q=>q.dataset.k||q.querySelector('summary').textContent.split(/[（：]/)[0],op=box?new Set([...box.querySelectorAll('details[open]')].map(dk)):null;  // 重畫之後保持打開
   if(box)box.innerHTML=`<div class="lv-how hk-panel"><b>馬會走地（自動）</b>　${now.length?`而家有 <b class="pos">${now.length}</b> 個值得買：`:'而家冇值得買嘅走地盤口。'}
     ${now.map(tipLine).join('')}${hkStat(d)}<p class="small mut">條件：期望值 ${d?Math.round(d.ev_min*100):5}% 以上、模型勝率 8%–92%、馬會同 ESPN 比分一致。只計模型有預測嘅聯賽。馬會走地有延遲同暫停，落注前睇清楚賠率仲係咪一樣。</p>${d&&d.rec?hkRec(d):''}</div>${d?ttHTML(d.tt):''}`;
+  if(op)box.querySelectorAll('details').forEach(q=>{if(op.has(dk(q)))q.open=true;});
+  if(window.FW)window.FW.draw();
   if(al)al.innerHTML=now.length?`<div class="pk-verdict go hk-alert"><b>走地有 ${now.length} 個值得買（測試中）</b>${now.slice(0,3).map(tipLine).join('')}<button type="button" class="more" id="hk-go">去走地睇詳細</button></div>`:(d&&d.ok===false?`<p class="bad small">${esc(d.err||'馬會走地數據停咗')}，走地提示暫停。</p>`:'');
   const g=$('#hk-go');if(g)g.onclick=()=>{const b=document.querySelector('#tabs button[data-tab="live"]');if(b)b.click();};
   const x=F.sel&&rows().find(r=>r.m.id===F.sel);if(x)hkDetail(x);}
@@ -208,7 +247,7 @@ function hkDetail(x){const el=$('#fb-detail');if(!el||!HK.d)return;const r=(HK.d
 async function hkLoad(){if(document.hidden)return;try{let base='';try{base=API;}catch(e){}if(!base&&/github\.io$/.test(location.hostname))base='https://gcdlnuluzfrusxjdfybt.supabase.co/functions/v1/api';const r=await fetch(base+'/api/live_value',{cache:'no-store'});if(!r.ok)throw 0;HK.d=await r.json();HK.t=Date.now();}catch(e){if(!HK.d)HK.d={ok:false,err:'走地伺服器暫時連唔到',now:[],matches:[]};}hkRender();}
 document.addEventListener('DOMContentLoaded',()=>{setTimeout(hkLoad,1500);HK.timer=setInterval(hkLoad,40000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-HK.t>30000)hkLoad();});});
 const _render=render;render=function(){_render();if(HK.d)hkRender();};
-window.__FBLIVE__={F,probs,ouFair,mu,W,betNow,myBets,HK};
+window.__FBLIVE__={F,probs,ouFair,mu,W,betNow,myBets,HK,state,hkRender:()=>hkRender()};
 })();
 
 document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('.tb-go');if(!b)return;const w=b.parentNode,o=parseFloat(w.querySelector('.tb-o').value),st=parseFloat(w.querySelector('.tb-s').value),msg=w.querySelector('.tb-msg');

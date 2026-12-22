@@ -291,7 +291,7 @@ async function wireSync(){const el=$('#acct');if(!el||!apiOk)return;let me={};tr
     $('#acct-msg').textContent='處理緊…';try{const r=await api(path,{method:'POST',body:JSON.stringify({name:n,pw})});if(!r.ok){$('#acct-msg').textContent=r.err||'失敗，請再試。';return;}renderLog();}catch(e){$('#acct-msg').textContent='連線失敗，請再試。';}};
   $('#acct-in').onclick=()=>go('/api/login');
   $('#acct-p').onkeydown=e=>{if(e.key==='Enter')go('/api/login');};}
-async function loadBets(){try{BETS=await api('/api/bets');window.APPBETS=BETS;apiOk=true;}catch(e){apiOk=false;}}
+async function loadBets(){try{const all=await api('/api/bets');BETS=all.filter(b=>b.kind!=='lt');window.APPPICKS=all.filter(b=>b.kind==='lt');window.APPBETS=BETS;apiOk=true;}catch(e){apiOk=false;}}
 window.APPAPI=(p,o)=>api(p,o);window.APPDATE=()=>hkDate(new Date());window.APPRELOAD=async()=>{await loadBets();try{renderLog();}catch(e){}};
 window.APPLOADBETS=loadBets;
 const effOdds=b=>b.kind==='parlay'?b.legsArr.filter(l=>l.status!=='走盤').reduce((a,l)=>a*l.odds,1):b.odds;
@@ -1238,8 +1238,12 @@ function oneHTML(){const O=DATA.one;if(!O)return '';const N=O.now||[],R=O.rec||{
   const rec=R.n?`至今 ${R.n} 注，中 ${R.win}${R.push?`、走 ${R.push}`:''}，${R.pnl>=0?'賺':'蝕'} ${Math.abs(R.pnl).toFixed(1)} 注本金（回報 ${sgn(R.pnl/R.n)}）`:'12/20 開始記錄，未有結果';
   return `<div class="pk-verdict go pk-short"><h2>${N.length?`今日一場：${N.length} 注`:'今日一場：冇'}</h2>${N.length?N.map(row).join(''):'<p>今日冇一場夠晒條件，唔落都得。</p>'}<p class="small mut">勝率 55%+、賠率 1.70–2.50、AI 冇否決，再要模型一致、市場同向、AI 冇反對三樣中兩樣。${rec}。</p></div>`;}
 // 已開波嘅精選：開波後到大約完場（足球 115 分鐘、NBA 150 分鐘）
-function pkLiveHTML(){const now=Date.now(),L=((DATA||{}).pk_live||[]).filter(v=>{const t=+hk(v.utc),e=t+(v.sp==='nba'?150:115)*60e3;return now>=t&&now<e;});if(!L.length)return '';
-  return `<details class="pk-safe fold" open><summary><h3>已開波嘅精選　${L.length} 場</h3></summary>${L.map(v=>{const mn=Math.floor((now-+hk(v.utc))/60e3);return `<div class="pv-row"><div><b>${esc(zh(v.home))} vs ${esc(zh(v.away))}</b><span>已開波 ${mn} 分鐘　${v.sp==='nba'?'NBA':esc(v.lg||'')}${v.one?'　<b class="pos">今日一場</b>':''}</span></div><div class="pv-bet"><b>${esc(v.m)}：${esc(pkLab({home:v.home,away:v.away,sport:v.sp},v))}</b><span class="small">賽前揀嘅賠率 ${v.o.toFixed(2)}${v.ps?`　勝率 ${Math.round(v.ps*100)}%`:''}</span></div></div>`;}).join('')}<p class="small mut">走地賠率同形勢會變，只適合開波頭幾分鐘、比分未變時參考：走地賠率唔好低過賽前價。</p></details>`;}
+function pkLiveHTML(){return '<div class="fw-box"></div>';}  // 走地跟進卡由 follow.js 畫
+// 開波後都搵得返賽前分析：先搵而家資料，冇賠率就用開波前快照
+function pkSnap(k){const [sp,utc,home,away]=k.split('|');const m=pkFindM({sp,utc,home,away});if(m&&m.mkts.some(r=>r.o))return m;const f=((DATA||{}).pk_full||{})[k];if(f){f.sport=sp;return f;}return null;}
+window.APPLIVE={zh,lab:v=>pkLab({home:v.home,away:v.away,sport:v.sp},v),snap:pkSnap,
+  best:m=>m.mkts.filter(r=>r.o&&PRIMS.has(r.pb)&&r.ev!=null&&(r.ps||0)>=.5).map(r=>pkBest(m,r)).sort((a,b)=>b.ev-a.ev)[0]||null,
+  open:(k,p)=>{const m=pkSnap(k);if(!m)return false;const r=(p&&m.mkts.find(z=>z.o&&z.m===p.m&&z.s===p.s&&z.line===p.line))||window.APPLIVE.best(m)||m.mkts.find(z=>z.o);if(!r)return false;pkDetail(pkFullX(m,r),null);return true;}};
 function shortHTML(L){const S=L.filter(x=>shortOK(x.m,x.main)).sort((a,b)=>b.main.ps-a.main.ps).slice(0,SH.n);
   const R=Object.values((DATA.track||{}).pkday||{}).flat().filter(z=>z[0].startsWith('football')&&z[7]!=null&&z[5]>=SH.ps&&z[4]<=SH.omax&&!(z.length>11&&z[11]));
   const n=R.length,w=R.filter(z=>z[7]>0).length,p=R.reduce((a,z)=>a+z[7],0);
@@ -1275,7 +1279,7 @@ function renderSum(){const el=$('#sum-body');if(!el||!DATA)return;const T=DATA.t
   el.innerHTML=`<div class="pk-verdict ${nd?'go':'no'}"><h2>${I.length} 個測試，${nd} 個有結論</h2><p>${nd?'有結論嘅測試已經標綠色，跟住「你要做咩」做就得。':'全部都未夠數，暫時唔好理任何結論。'}12月14日擂台改版（新版 v2），所有同 AI 有關嘅測試都由嗰日重新計，舊版數據只作對照、唔加埋；舊嘅「AI 同唔同意」測試已經拎走。未有結論之前，你只需要做一樣嘢：照「今日精選」最頂「今日一場」落，每注同一個金額。</p></div>`+I.map(x=>`<div class="card sum-row${x.done?' sum-done':''}"><b>${x.q}</b>
    <div class="sum-bar"><i style="width:${Math.min(100,Math.round(x.n/x.need*100))}%"></i></div><p class="small mut">${x.done?'<b class="pos">有結論：'+esc(x.res)+'</b>':`未夠數：${x.n} / ${x.need}`}</p><p class="small">而家：${esc(x.a)}</p><p class="small">你要做咩：${esc(x.todo)}</p><p class="small mut">詳細：${esc(x.where)}</p></div>`).join('')+`<div class="card"><h3>AI 同測試詳細數據</h3>${pkAiSum()}</div>`;}
 function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];_PKD=[];const L=pkBuild();window._PK=L;
-  if(!L.length){el.innerHTML=pkLiveHTML()+`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、而且期望值正數的選項。可以把時間範圍調長。</div>`+pkFold(pkDogHTML())+pkDropHTML();$$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkFullBind();return;}
+  if(!L.length){el.innerHTML=pkLiveHTML()+`<div class="empty">未來 ${PK.win} 小時內沒有勝率 50% 或以上、而且期望值正數的選項。可以把時間範圍調長。</div>`+pkFold(pkDogHTML())+pkDropHTML();$$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkFullBind();if(window.FW)window.FW.draw();return;}
   const tot=L.reduce((a,x)=>a+x.stake,0),pos=L.filter(x=>x.main.ev>0).length;
   const rank=L.map((x,i)=>`<span>#${i+1} ${x.main.m==='大小'?esc(zh(x.m.home))+' ':''}${esc(pkLab(x.m,x.main))}</span>`).join('<i>›</i>');
   const buy=L.filter(x=>x.stake>0);
@@ -1295,7 +1299,7 @@ function renderPick(){const el=$('#pk-body');if(!el||!DATA)return;_PKA=[];_PKD=[
   
   <h3 class="pk-sub">其他選擇（撳開睇）</h3>${pkFold(pkDogHTML())}${pkDropHTML()}${luSum()}`;
   $$('#pk-body .pk').forEach(c=>{const f=()=>pkDetail(L[+c.dataset.i],+c.dataset.i);c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))f();});});
-  $$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkFullBind();}
+  $$('#pk-body .pa-log,#pk-body .pa-add').forEach(b=>b.addEventListener('click',pkAct));pkFullBind();if(window.FW)window.FW.draw();}
 function pkDetail(x,i){const {m,main:r,alt,avoid}=x,box=$('#pk-modal');
   box.innerHTML=`<div class="pkm"><button type="button" class="pkm-x" aria-label="關閉">×</button>
    ${i==null?'':`<div class="pk-n">第 ${i+1} 場</div>`}<h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
