@@ -1,31 +1,4 @@
 {
- "nba|2026-12-23T03:30:00Z|Golden State Warriors|Dallas Mavericks": {
-  "m": "大小",
-  "s": "大",
-  "line": 227.5,
-  "o": 2.35,
-  "ev": 0.4537,
-  "ps": 0.6186,
-  "t": "2026-12-22T19:33Z"
- },
- "nba|2026-12-23T00:00:00Z|Washington Wizards|Toronto Raptors": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 2.0,
-  "ev": 0.09,
-  "ps": 0.545,
-  "t": "2026-12-22T22:51Z"
- },
- "nba|2026-12-23T01:00:00Z|Oklahoma City Thunder|Detroit Pistons": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 2.18,
-  "ev": 0.1157,
-  "ps": 0.5118,
-  "t": "2026-12-22T19:17Z"
- },
  "football|2026-12-23T18:00:00Z|Olympiakos|AEK": {
   "m": "大小",
   "s": "大",
