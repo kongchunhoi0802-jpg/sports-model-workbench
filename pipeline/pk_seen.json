@@ -24,7 +24,8 @@
   "o": 1.191,
   "ev": 0.0121,
   "ps": 0.8498,
-  "t": "2026-12-23T00:36Z"
+  "t": "2026-12-23T00:36Z",
+  "out": "2026-12-23T04:09Z"
  },
  "nba|2026-12-24T01:00:00Z|Milwaukee Bucks|Minnesota Timberwolves": {
   "m": "大小",
@@ -34,5 +35,32 @@
   "ev": 0.0221,
   "ps": 0.5283,
   "t": "2026-12-23T01:07Z"
+ },
+ "nba|2026-12-24T03:00:00Z|Sacramento Kings|Dallas Mavericks": {
+  "m": "大小",
+  "s": "大",
+  "line": 223.5,
+  "o": 1.935,
+  "ev": 0.0378,
+  "ps": 0.5365,
+  "t": "2026-12-23T04:09Z"
+ },
+ "nba|2026-12-24T00:00:00Z|Washington Wizards|Cleveland Cavaliers": {
+  "m": "勝負",
+  "s": "客勝",
+  "line": null,
+  "o": 1.313,
+  "ev": 0.0213,
+  "ps": 0.7778,
+  "t": "2026-12-23T04:09Z"
+ },
+ "nba|2026-12-24T03:30:00Z|Los Angeles Clippers|Golden State Warriors": {
+  "m": "勝負",
+  "s": "客勝",
+  "line": null,
+  "o": 1.588,
+  "ev": 0.0185,
+  "ps": 0.6414,
+  "t": "2026-12-23T04:09Z"
  }
 }
