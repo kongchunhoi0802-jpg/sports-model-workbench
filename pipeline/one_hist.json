@@ -180,5 +180,64 @@ true,
 ],
 "no": "",
 "pnl": 0.7
+},
+"nba|2026-12-24T01:00:00Z|New Orleans Pelicans|Oklahoma City Thunder": {
+"v": 2,
+"d": "2026-12-24",
+"sp": "nba",
+"utc": "2026-12-24T01:00:00Z",
+"home": "New Orleans Pelicans",
+"away": "Oklahoma City Thunder",
+"lg": null,
+"m": "勝負",
+"s": "客勝",
+"line": null,
+"o": 2.02,
+"ps": 0.573,
+"ev": 0.1575,
+"sc": 2,
+"ck": [
+[
+"模型一致",
+true,
+"單模型 6/8 個睇好"
+],
+[
+"市場同向",
+true,
+"開盤 1.95 → 而家 1.75"
+],
+[
+"AI",
+false,
+"AI：今次冇分析"
+]
+],
+"fo": 2.069,
+"bk": "Unibet (SE)",
+"t": "2026-12-23T17:54Z",
+"o_now": 2.02,
+"ai_now": [
+"none",
+"AI：今次冇分析"
+],
+"ck_now": [
+[
+"模型一致",
+true,
+"單模型 6/8 個睇好"
+],
+[
+"市場同向",
+true,
+"開盤 1.95 → 而家 1.75"
+],
+[
+"AI",
+false,
+"AI：今次冇分析"
+]
+],
+"no": ""
 }
 }
