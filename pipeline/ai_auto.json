@@ -62129,5 +62129,162 @@
     "p3": null
    }
   }
+ },
+ "football|2026-12-26T20:00:00Z|Newcastle|Man City": {
+  "summary": "紐卡素主力韋沙停賽、利華文圖與Jaouen傷缺，加上曼城有夏蘭特可能受輪休影響及高華域缺陣，雙方陣容均受損。融合模型輕微睇好客勝，但曼城近期作客4場不勝且有潛在輪休變數，形勢膠着。",
+  "risk": "曼城作客表現不穩及夏蘭特輪休調動可能打亂客軍進攻節奏。",
+  "src": [
+   {
+    "t": "chroniclelive.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6qLxooIhqY8mPfcIkf_c7WdcIMckr3l3KNbj4ShW5YWti8OIjAceY2ME300sUu7yZOFP7-y9THN4K-ELIHmTGl0pjpwrFyLT7lBGv5O6I09tSLucvF_umKhJ_uZ0pEFrwkUNu89BXLCl7ObLMVRUYcEvwv2AJPu-gGf4TPvt-_f334eKhQWIUB5kqg-IjwVsMVgmc"
+   },
+   {
+    "t": "chroniclelive.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSBYJft3XpCg2tbiAwwY8csxukFQVgoinfyqnZic8m5n7K2iayv875MtKJ96LRfnK7ktL2aXymTGRjIz5jPVHlLd6-Oq0D5iimf-JsDPDLGt-gtnpTQXbcIfy4SvF15BEVYDCj9Hz3KvoUrtdnCs6W-g8lL0SQTnivhE6M3vzPyuaEFhCreo4JEn2XSirnzR_Cn5ag"
+   },
+   {
+    "t": "manchestereveningnews.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf784kfyXocFAkL2Nh-IJHy6nxtOdWnMitVWH2LWYPgIOq639Pspalg_edLtnRErt-44p6-N1Q9cQBlHsH3G-CzTubbcfvJJ10fJ5Hykn2AZfrfFEijLNLUzRUerAzFutrWDnil_VECeBKtkI52tY9nRNswJ4j4TIHxhxSdFpleXa-5UcsI-LQ0ey81toQKL1lAQvouRc="
+   },
+   {
+    "t": "livescore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQMgkqAjC-ymtlivUTjrQ6lfw2mNlsF7WnRD5iXprxMDwv31VEhEEnEbujGJEr1nCbV_522J2qHDLsmodGfjRDafb77QCIfg60b8UvD3EG_UVlWVp7wFw-xMQkOLlFkJ3JSdMcRo8Qni-tRMMVVNkR5mt6IHXgOqXfWkNy0wPYRTcrJahRkjTWeTfLUcvWIBIMWoYr4osBDlOTU3SCPciHMO0nIic2OPrNpRUiqphIugbenLdvWoX3G2fVLSGJVGT4WiVKzS3orqbeQhMn"
+   }
+  ],
+  "p3": [
+   0.223,
+   0.231,
+   0.546
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "和",
+    "conf": "低",
+    "o": 4.1
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-26 04:03 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "和",
+   "view": "不值博",
+   "why": "雙方實力接近但和局賠率未見明顯偏低或過度失衡。",
+   "m": "勝負",
+   "o": 4.1,
+   "ev": -0.052,
+   "ps": 0.2312
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.626
+  },
+  "ou_why": "兩軍近期攻擊力尚可且紐卡素防線有主力缺陣，但曼城客場攻力及輪休隱憂令入球預期受控。",
+  "flags": [
+   {
+    "fact": "紐卡素韋沙累積5黃停賽，利華文圖、Jaouen傷缺",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "Chronicle Live",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "曼城夏蘭特快車期需輪休，高華域傷缺",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.3,
+     0.0
+    ],
+    "src": "beIN SPORTS / Chronicle Live",
+    "date": "2026-12-23",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 04:02 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 1.87
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "紐卡素韋沙累積5黃停賽，利華文圖、Jaouen傷缺，般恩成疑；曼城僅高華域傷缺。",
+      "side": "兩隊",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Chronicle Live",
+      "date": "2026-12-25",
+      "ok": true
+     },
+     {
+      "fact": "曼城Cherki曾因病缺操，狀態未明。",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "LiveScore",
+      "date": "2026-12-24",
+      "ok": true
+     },
+     {
+      "fact": "馬利斯卡指夏蘭特快車期需輪休，施文尤可頂替。",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "beIN SPORTS",
+      "date": "2026-12-23",
+      "ok": true
+     },
+     {
+      "fact": "曼城作客4場不勝。",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Yardbarker",
+      "date": "2026-12-24",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "why": "曼城作客4場不勝，且馬利斯卡指夏蘭特快車期需輪休"
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.223,
+     0.231,
+     0.546
+    ]
+   }
+  }
  }
 }
