@@ -61972,5 +61972,162 @@
    "asof": "2026-12-26 03:33 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T15:00:00Z|Leicester|AFC Wimbledon": {
+  "summary": "李城主場強勢兼有Lundstram及Riis病癒復出，雖然有幾位球員傷缺及曾有病菌潮，但整體實力與近況明顯優於客隊溫布頓。溫布頓面對嚴重傷兵潮且近況低迷、作客乏力，主勝優勢相當明顯。",
+  "risk": "李城陣中有多名傷兵及曾受病菌潮影響，可能影響體能及陣容完整度。",
+  "src": [
+   {
+    "t": "leicestercitynews.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGzB_H7BUYCkcC1UJqLvoYY0RsEV9ZnCbmaqXYSc0RtD4vTaYdf9t3l3sc6JaX5C8OYK6TQGDTQ-_yc76munDwNn1rTefcjS3k2BUc1Qc8HXuknPLx-ze5hxpFJr4o"
+   },
+   {
+    "t": "leicestermercury.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEweCqHqc93vsgdv4mvUBlBxC2eOhksjFBudwcKfcj3z2tZx9qNZrug8YCZBbhiW4taAg_GfbSPaxIWyuJ5JDL1VJgC_vLbWEXrdzLvJ7nM_haeK317ZAs_DUSA7CVOOOtBvlNFDfGd-DLLAkwWRG0a59v7H3gMm2NpHFAqoUq61ngAcRNqRF86LkG5yn83V4KAqs_Q2w7P20TCNyJSwJE6yVDpxXpweec="
+   },
+   {
+    "t": "thestatszone.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhFFeBz3YS2ErEMev0bbx2HO18TTH6hLr4g1WLkkHBji0j-P30mCBtuz8cMWvbwyeDgSehqKIYL5VC2j0eAMeag6_WDjLnwXALlYbWFSiDTiIVe8UxBF7h46Hn1ydl0clmVo3xByaiMdJOnPueRrDIdSB9sF4F7jc2k_gM_3x4um8LF6jNl0NxZYJRuF9j21wr"
+   },
+   {
+    "t": "leicestercitynews.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq0Mvcewls65aDGMZ_7h9H2NZG1ITjoi3R2M4_ArmLeuzltxYoExpBmYxtspp6ps7_emaO84DtLJGgawDDaTYZh-GyV2oCG8Ee2NQuYkN6nG0kirOc0BcYM5P5WxG6btMXvvUAnOfsoV5Q1XGaaCH4AP6yGMSDXnZiCA=="
+   }
+  ],
+  "p3": [
+   0.766,
+   0.15,
+   0.084
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "中至高",
+    "o": 1.303
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-26 03:49 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "溫布頓近期遭遇嚴重傷兵潮兼連敗作客乏力，爆冷機會極微。",
+   "m": "勝負",
+   "o": 8.5,
+   "ev": -0.2865,
+   "ps": 0.0839
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.7
+  },
+  "ou_why": "主隊主場進攻火力強大，加上客隊後防受傷兵困擾且近況失球較多，預期總入球偏向大分。",
+  "flags": [
+   {
+    "fact": "李城有Nelson、Stolarczyk、McFarlane、Thomas、Smallbone傷缺，De Cordova-Reid患病，共6人缺陣。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "Foxes Beat",
+    "date": "2026-12-24",
+    "ok": true
+   },
+   {
+    "fact": "溫布頓有Stevens、Browne、Richards、Sessegnon傷缺，陣容受嚴重傷兵潮打擊。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "Sports Mole / Dons Voice",
+    "date": "2026-12-24",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 03:47 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.44
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "李城6人缺陣：Nelson、Stolarczyk、McFarlane、Thomas、Smallbone傷缺，De Cordova-Reid患病",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Foxes Beat",
+      "date": "2026-12-24",
+      "ok": true
+     },
+     {
+      "fact": "李城營內早前爆病菌潮",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Leicestershire Live",
+      "date": "2026-12-24",
+      "ok": true
+     },
+     {
+      "fact": "李城Lundstram及Riis病癒料復出",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Leicestershire Live",
+      "date": "2026-12-25",
+      "ok": true
+     },
+     {
+      "fact": "李城周中盃賽輪換後，Riis料復任正選",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Last Word On Sports",
+      "date": "2026-12-24",
+      "ok": true
+     },
+     {
+      "fact": "溫布頓遇「史無前例」傷兵潮，Stevens、Browne傷缺至一月",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Sports Mole",
+      "date": "2026-12-24",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
