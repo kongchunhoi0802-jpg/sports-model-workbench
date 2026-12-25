@@ -62464,5 +62464,94 @@
    "asof": "2026-12-26 06:04 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T15:00:00Z|Huddersfield|Blackpool": {
+  "summary": "哈特斯菲近況強勢錄得5連勝居英甲榜首，而黑池則陷入9場不勝且傷兵滿營僅剩13名健康球員。主隊攻力強勁但黑池防守人手緊絀，預期主隊有力取勝，但需留意主隊部分主力缺陣及過往轉化率問題。",
+  "risk": "主隊哈特斯菲陣中有達8人傷缺，雖實力佔優但若轉化率持續偏低，面對高讓球盤（-1.5）或有穿盤風險。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEv3PqnqFfLUDdDGt6z8kcKMG5I85lc4ywZ9umRicn7JbvaxH9bkS3P7qg65evVPOR9oKiGuIkk87camgVfoPSRKZWmQUh-7ubZZ4TRJlw57zjN2lc5M2ht1s5f0UbiYGKppD36vjiRIjAx6gHL2ueANl1m0Luy0EdtRnlRS7LlQjheyCz_wQJf2ICELns4K3_ofghWUdI5VG9"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU6IXUPreP0k7u_4aKxQ5yhY01620eQQukhnNcZurI-yAdE0GoVFJ7LREKldj3dtbXdqRkNhedRrqId_oZDWXA2CZ2R37HwSkk4iHzsAzgH50ISKvOO0A78eEV8uhm9TPQn0hRbLIu2MbEYOfjoF3k9ekbS7pAI4uT10U2WR0zImh34-cvLwB8BiHz_X-QqX0VJqSpaB7g9HSfvZ9J4WjZGgdAQrPrNyQTCFYYe7YDSNfUHBJGgk42qg=="
+   },
+   {
+    "t": "blackpoolfcnews.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESW_uS37eFRR37BbbxU_XY3Y3U-vCBFjQxrmTY5vZtio60q1roV1WcYhuzwB3QcbkgWbhHwsh7-v28lWqsvAbvXRQSyhJS78hXD1Dj9oOZHHhtnb79GGNrPP_WsPms-DzUXo5TuRbtrsjRq-29h6Fz_1wAjAErRXSU3QYuJC3mkNytNzY2gII2e5PPJF3I6Q=="
+   },
+   {
+    "t": "footboom1.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYttj0Of7kQsj0oU1yaSqF7QzbvvobLg9T2sqdnMUwrYsnYMXaGpPTKgChjpFSxFp1TTpk8-ykNnOh6saVovP0wSumWKK4quAPDwqytt_Q6NzM-BKbS0Ad7KzwCMeXrWd4p2w9GbU2f9ZezOZOM7OkYFBDjQsLISdEJw71bxg1peRXnmj8g4FoxfJi4ti14Q=="
+   }
+  ],
+  "p3": [
+   0.705,
+   0.18,
+   0.115
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "中至高",
+    "o": 1.303
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-26 07:35 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客隊黑池近況低迷且陷入嚴重傷兵及陣容不整困境，作客榜首哈特斯菲難有作為。",
+   "m": "勝負",
+   "o": 9.0,
+   "ev": 0.0167,
+   "ps": 0.113
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.63
+  },
+  "ou_why": "主隊近期進攻火力強但防線有傷兵缺陣，客隊黑池防守不穩且人手短缺，預計合演較多入球的賽事。",
+  "flags": [
+   {
+    "fact": "哈特斯菲多達8人傷缺（包括Balker須手術休戰12週），Collins存疑",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "黑池有6人傷缺且D. Charles因借將條款避戰，僅剩13名健康球員",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.3 至 -0.6 球",
+    "tot": [
+     -0.3,
+     0.2
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-25",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 07:35 HKT",
+   "odds": []
+  }
  }
 }
