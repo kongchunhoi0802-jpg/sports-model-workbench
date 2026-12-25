@@ -61652,5 +61652,94 @@
    "asof": "2026-12-25 23:29 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T16:15:00Z|Avellino|Juve Stabia": {
+  "summary": "Avellino近期排第5，主場迎戰排第17兼有客迷禁入影響嘅Juve Stabia。主隊有Favilli等人傷缺但Izzo復出，客隊Sandrucci等缺陣，實力與主場之利令主勝受捧。",
+  "risk": "主隊近期防守轉化率與射正效率偶有不穩，防範領先後遭迫和。",
+  "src": [
+   {
+    "t": "tuttoavellino.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeaqPkZZHs4pw5Tn_lz3cJtAYSE1Vsk3RXKSpa4m5Z-enme-Dof0P_jIV1dmcu1MdbGT4e1GHyMLJz9Jh0vRkQVnHhDye5QrMsrADaF9mlBVlkpy-8iE-1S7NyCtRC6DdQJrfc6SzPj3nxVeHUTnuMOhwg6VXC7AjIQO2Qil9x9Wt_ScoohC9XegpkljREote4slf2ri50upiFy-ADeAFC9snCC9FdcJSyQSe5x0fkC3kNGcYf36vtrb-0FahT-QPmRp7NNfZpc2g="
+   },
+   {
+    "t": "anteprima24.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoRHp0Fo2TtTsb7ehtj7zYew73Qhso21gNdR-Arn64VVuMbmxRRhTj-CMZoPovHb663iEuhOcMpB3sJSO9UKeCsBIZDdl_FZ358OvcGIPp-QN9cFokWojeGf4ueOBW6UWl73gC3nlkJoWZxooMJQjAhg1iOKJZmPhWVj-Fxy5sY6ZYMxTAHg=="
+   },
+   {
+    "t": "pronosticideiguerrieri.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQjxVM_3cdPwq1WuVO0Bvl9HMrr-hyHXj40PcvxXklFQGW0Nc8GMYUYHwQbDUV3jnSzOrlzvwIJ3ypY-8MIYxewmxC9AUL3xWfEAJyYF5dWMyqAGxmsreyew9McXiZRs5smrDnFwX-yO7-DAw="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7HkeW0O2Y-po1XIIUgvaq9uKYYtXpauDB_dxYn3GmQVRLhZb5A5QGtzUDJd2ZOWLEZniRSFuhnpj2yl1BqW9c_XwlMlJkxOuSN4a6OouNKeftJNB60HDlwWdGhtyf-VaJ2SOG-jJXf9ceRShcl2dr6x5WApDn-nQdLtXDnFCWezNxT6sWtrZVu9D8p3njcjiiMnk="
+   }
+  ],
+  "p3": [
+   0.5,
+   0.27,
+   0.23
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "中",
+    "o": 1.87
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-26 00:30 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客隊近況平平且有客場球迷禁入劣勢，作客難寄厚望。",
+   "m": "勝負",
+   "o": 3.95,
+   "ev": -0.1184,
+   "ps": 0.2232
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.54
+  },
+  "ou_why": "兩軍近期賽事頻現失球，主隊防線缺陣加上客隊前鋒Di Nardo狀態不俗，預期雙方對攻下總入球偏向大球。",
+  "flags": [
+   {
+    "fact": "Avellino後防陣容受損（Missori、Di Bitonto、Favilli傷缺），影響防守穩健度。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "Tutto Avellino",
+    "date": "2026-12-24",
+    "ok": true
+   },
+   {
+    "fact": "Juve Stabia作客無球迷打氣（客迷被禁入場），削弱客場氣勢。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.0
+    ],
+    "src": "TuttoB",
+    "date": "2026-12-24",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 00:30 HKT",
+   "odds": []
+  }
  }
 }
