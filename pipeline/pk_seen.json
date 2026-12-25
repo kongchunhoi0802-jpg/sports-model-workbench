@@ -16,5 +16,14 @@
   "ev": 0.0196,
   "ps": 0.5283,
   "t": "2026-12-24T23:51Z"
+ },
+ "nba|2026-12-26T01:00:00Z|Minnesota Timberwolves|Oklahoma City Thunder": {
+  "m": "勝負",
+  "s": "主勝",
+  "line": null,
+  "o": 1.55,
+  "ev": 0.0166,
+  "ps": 0.6559,
+  "t": "2026-12-25T01:07Z"
  }
 }
