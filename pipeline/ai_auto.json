@@ -61883,5 +61883,94 @@
     "p3": null
    }
   }
+ },
+ "football|2026-12-26T15:00:00Z|Milton Keynes Dons|Leyton Orient": {
+  "summary": "MK Dons主場迎戰奧連特，兩軍僅差1分並爭奪附加賽席位。主隊有射手Collins領銜（15球），但防線受停賽及傷兵困擾（Goode停賽、Gilbey等缺陣）；奧連特近期狀態平平且客場作戰。結合模型與陣容缺損，主勝有一定支持但防守隱憂令總入球預期傾向大波。",
+  "risk": "主隊防線主力缺陣可能導致意外失球，影響主勝賽果。",
+  "src": [
+   {
+    "t": "mkdonsnews.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELAVRNWGfqR4FbuY_9GE5DUWTU6-aHAZSHDatfQrhQk8-iZUafFL_Oo8owTMcCfHiwU2j7qEy4m82KmhiiWiIsAxx2FwyLH98AhqupBmNXk0lntsPlouWU8KqKeHpFSWuLd3FZ2hguFKzPIS3c96U7AAfWV82IXjUc9aW1lpbKHd0zV5lrnc0="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4Zh4mf9pr3AtJP2E2epR5RvFJ5nAVIZL7WwLFQsTvPRVoO4RI-JbTwzNVtRunOV8ya__EvKHZPxUWeWdSx6K__diiswQbNzamDp7-EtywrwyusPe4Vb9NLqrxkdbUkUgEpcmYsBOFFYlzipaOzdE-XTEf4NDSPHl1GOpkr-3M_tTv2bZrKncFHPNq9luyXh8eEqflvEYYihMTAH_F93cASPhTTjcwBYQjqsDt"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4Zh4mf9pr3AtJP2E2epR5RvFJ5nAVIZL7WwLFQsTvPRVoO4RI-JbTwzNVtRunOV8ya__EvKHZPxUWeWdSx6K__diiswQbNzamDp7-EtywrwyusPe4Vb9NLqrxkdbUkUgEpcmYsBOFFYlzipaOzdE-XTEf4NDSPHl1GOpkr-3M_tTv2bZrKncFHPNq9luyXh8eEqflvEYYihMTAH_F93cASPhTTjcwBYQjqsDt"
+   },
+   {
+    "t": "thestatszone.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsx3yVRUmEOQ_31vp09GblHXkdsaEqnnlmldJDZYn1gke_OnkmYbYQjYDumayhZ5BNOwGK6PNTLDKzL1rLA1Fd6rasNR2Tz318XMqygWXtYHhF7Q_s8ukDDHwbcqvJaevH5i9MJ-4Ruc5TGE2HW-bwEicH8bV3ZsA126MrfILIhRE7rcwWjtd3BFoWMlxw"
+   }
+  ],
+  "p3": [
+   0.51,
+   0.26,
+   0.23
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "中至高",
+    "o": 1.714
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-26 03:33 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "奧連特近況連場不勝且作客表現一般，面對戰意高昂的主隊搶分不易。",
+   "m": "勝負",
+   "o": 4.1,
+   "ev": -0.1033,
+   "ps": 0.2187
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.57
+  },
+  "ou_why": "主隊防線缺陣（如Goode停賽）削弱後防穩健度，而主隊進攻端有英甲神射手Collins支撐，雙方交手預期進球較多，偏向大球。",
+  "flags": [
+   {
+    "fact": "MK Dons守將Goode停賽，Gilbey、Barnett等傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "mkdonsnews.co.uk",
+    "date": "2026-12-23",
+    "ok": true
+   },
+   {
+    "fact": "MK Dons陣容缺MacGillivray、Wilson、Nombe，奧連特缺Dovin、Oyekunle、O'Neill",
+    "side": "兩隊",
+    "impact": "中",
+    "rng": "主 0 至 -0.1 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-25",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 03:33 HKT",
+   "odds": []
+  }
  }
 }
