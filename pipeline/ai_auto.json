@@ -61531,5 +61531,126 @@
    "asof": "2026-12-25 23:21 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T15:00:00Z|Mansfield|Barnsley": {
+  "summary": "兩隊聯賽均陷入長期不勝低潮，主隊曼斯菲聯賽 8 場不勝排第 19，近兩仗領先下均被逼和且有 4 名傷兵（Hewitt、Bolton、Maris、Thompson）；客隊班士利更聯賽 16 場不勝排榜尾，兼有 Brownlie 停賽及 6 名球員傷缺，需改由 Toure 掛帥。盤口開出主讓半球（主勝 2.0）及 2.5 球大盤低水（1.53），融合模型與市場對勝負及大小分歧不大，考慮雙方把握力及陣容不整，現價未見明顯值博空間。",
+  "risk": "聖誕快車期加上兩隊多名主力傷停及預計陣容存在輪換變數（如 Okedina 上陣成疑及曼斯菲或召回 Blake-Tracy、Hendry），臨場正選變動可能影響攻守平衡。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_MHyfaHrswEg2trKQMWvf_tbsYzr1obQw_a8N_4Slq3oQNJj9cE8vEprGRN4969fxyZVaajOx6uJahYA-cyBgSLxAAsuLsmxbIjiCq8VRolQ-DdEs5EL2kfqFm5B3VjoOLtPuGVAkUZW7-adKo5PTRDuCjqGteL3zXU9d4G8-mTE7C5xOX_xvusyFSasYIHR7UdC1Dn92XkZvp08ke5100_CbBw--tjdbWu0wvw6hxA=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_MHyfaHrswEg2trKQMWvf_tbsYzr1obQw_a8N_4Slq3oQNJj9cE8vEprGRN4969fxyZVaajOx6uJahYA-cyBgSLxAAsuLsmxbIjiCq8VRolQ-DdEs5EL2kfqFm5B3VjoOLtPuGVAkUZW7-adKo5PTRDuCjqGteL3zXU9d4G8-mTE7C5xOX_xvusyFSasYIHR7UdC1Dn92XkZvp08ke5100_CbBw--tjdbWu0wvw6hxA=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_MHyfaHrswEg2trKQMWvf_tbsYzr1obQw_a8N_4Slq3oQNJj9cE8vEprGRN4969fxyZVaajOx6uJahYA-cyBgSLxAAsuLsmxbIjiCq8VRolQ-DdEs5EL2kfqFm5B3VjoOLtPuGVAkUZW7-adKo5PTRDuCjqGteL3zXU9d4G8-mTE7C5xOX_xvusyFSasYIHR7UdC1Dn92XkZvp08ke5100_CbBw--tjdbWu0wvw6hxA=="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7eHlyp1azKCyYLiQ4W46D9keZ-Z8Fa4esI60hV98n1ddbac6ZqAAMi_G63Rea9pWky1eKtzm19oumlj2raGjXZSWutOfRRi7bdT5ZwIGtUxU6222jKqetcmjY8LIhSRZXcOx3IoEIDrp9UuWwh6DdKcf9yeEJpjbvxvfqUBk3pz37vuwORHdeHzouEWU4_59BIhcwr-Nj"
+   }
+  ],
+  "p3": [
+   0.47,
+   0.26,
+   0.27
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-25 23:29 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "雖然曼斯菲近況低迷，但班士利聯賽 16 場不勝兼有 Brownlie 停賽及 6 人傷缺，預計要由 Toure 單箭頭掛帥，3.3 賠率（融合模型僅 27.8% 勝率）欠缺值博率。",
+   "m": "勝負",
+   "o": 3.3,
+   "ev": -0.0811,
+   "ps": 0.2784
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.615
+  },
+  "ou_why": "班士利上輪以 3 比 4 落敗且後防有 Brownlie 停賽及 Okedina 輕傷存疑，曼斯菲近兩仗亦在領先下失守；不過班士利多達 7 名球員缺陣影響進攻完整度，加上兩隊聯賽長期不勝，市場 1.53 大盤已充分反映入球預期，實際偏大程度未必如模型樂觀。",
+  "flags": [
+   {
+    "fact": "班士利 Brownlie 紅牌停賽（球會於 12-24 確認不上訴，停賽 3 場），另有 Johnson、Noslin、Shepherd、Richards、Jalo、Adeyemo 缺陣，料改由 Toure 掛帥。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球（防守減弱亦或令主多入 0.1 至 0.2 球）",
+    "tot": [
+     -0.1,
+     0.2
+    ],
+    "src": "Sports Mole / Yorkshire Post",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "曼斯菲 Hewitt、Bolton、Maris、Thompson 傷缺（無停賽）。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "班士利主帥 Stendel 上場被逐後已繳罰款，今仗可如常於場邊督師。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 0.0 至 +0.1 球",
+    "tot": [
+     0.0,
+     0.0
+    ],
+    "src": "Barnsley Chronicle",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "班士利後衛 Okedina 輕傷上陣成疑（Sports Mole 預計正選仍列其名，存在出戰與否變數）。",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 0.0 至 +0.15 球",
+    "tot": [
+     0.0,
+     0.15
+    ],
+    "src": "WhoScored.com",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "曼斯菲或作出輪換，召回 Blake-Tracy 及 Hendry。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 +0.05 球",
+    "tot": [
+     0.0,
+     0.0
+    ],
+    "src": "WhoScored.com",
+    "date": "不明",
+    "ok": false
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-25 23:29 HKT",
+   "odds": []
+  }
  }
 }
