@@ -62375,5 +62375,94 @@
    "asof": "2026-12-26 04:33 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T15:00:00Z|Blackburn|Birmingham": {
+  "summary": "布力般有多名主力如Morsy刑滿復出但陣容仍受傷停困擾，近4場不勝；伯明翰雖然作客但排名較高且有逾7千球迷遠征。盤口客勝稍受支持，市場隱含客勝約45-48%。",
+  "risk": "布力般的看守領隊Johnson倒戈舊主伯明翰，戰術上可能加強防守或出現變數。",
+  "src": [
+   {
+    "t": "the72.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDSvov6wL9r7z3--ap-LBgmjzJqBOyqfN6fUk1ExakxuB8U3xqvszQgnax1Xl4Cj_8KJhlVbO84_2Io264X52JzRGP0s_2RmRjvC_lSBmNZHFpXSiRdBk_xOoHw159sHBHwpKNCQXczQNp6dWCxyJ2zm7LxkIDebSBlX5w2OVs5SYY61xwZiIn0NfzQGI="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGubQ4SHcjv3Z3xiEy0fBE5-sRtpIkpJmKt4WaDIOTGVU3vOWjlBQwNuWsRQ49IodWkjlByhzej8nW6eulcB5mMTlBB3Y0nntLkjF9iQh4pUu0Hg9wrtWwRchbxAa6mt5RHv8EBuSOv6TpUqBlPXhA4EgmK0GPltbGCjEpDXkWpgWAhBc9sl4v7bundK66I25QyFV8cZqou0VV-ygTCFEss_5GAFw=="
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsxwrC_Ffsw9rx7THLf3SIYCIXrVXhEYUp-UWgdFs8WvGu2IM-rY_UjQnR0FpeXom6XidM6l-b_t2XaTOIY6lYWXDrxvqIolTGRnAq0uz5OEJ97SQO1b_YU5YmyqsCSZfgfrl5D8K1VoXV-G0wH7xBAMrfoqm6IWTeEK9SNH0="
+   },
+   {
+    "t": "flashscore.com.ng",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKoG7c52FHj8HmI5xjfV4f86V-Zx0le7OLCk7HVGZiHkSFKkXgyYOkEiAXRJ5l58HEovVW1_LUrQk5f8BiH-QRkAdZC3mr4uIVV21oX5A084oKlecnaKXO-j8PnbSFtOrR8EJiwUZevP28uAYzdpL4f_05E-eOxYF6n4IyB11v5dP50J6ehqJUHA=="
+   }
+  ],
+  "p3": [
+   0.24,
+   0.26,
+   0.5
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中",
+    "o": 2.1
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-26 06:04 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "伯明翰聯賽排名第五且狀態及陣容相對完整，客勝賠率約2.0至2.1具備投資價值。",
+   "m": "勝負",
+   "o": 2.1,
+   "ev": 0.0165,
+   "ps": 0.484
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  },
+  "ou_why": "兩隊近期防守均未算穩固，且伯明翰作客力爭上游，預期雙方均有入球機會，總入球傾向稍偏大。",
+  "flags": [
+   {
+    "fact": "布力般Beyuku停賽及Atcheson等多名球員傷缺，但Morsy刑滿復出",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "The72",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "伯明翰Iwata傷癒候命且有超過7,000名作客球迷遠征",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.1 至 +0.2 球",
+    "tot": [
+     0.0,
+     0.2
+    ],
+    "src": "Dave.Sport",
+    "date": "2026-12-24",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 06:04 HKT",
+   "odds": []
+  }
  }
 }
