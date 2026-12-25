@@ -61741,5 +61741,147 @@
    "asof": "2026-12-26 00:30 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T17:30:00Z|Hull|Liverpool": {
+  "summary": "侯城有多達7名主力缺陣並預計排出5-3-2密集防守陣式，利物浦雖有雲迪克上陣成疑及朗奴阿拿奧祖停賽，但近況保持不敗且整體實力佔優。基於主隊防線缺員嚴重及客軍攻力，融合模型較看好客勝及大盤。",
+  "risk": "利物浦在聖誕賽程頻密期可能出現輪換，加上客場作賽面對密集防守存在破門效率變數。",
+  "src": [
+   {
+    "t": "si.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHfs43bht3YQEbWV2bCr0iuBbR-n57TJWGY71EYeEd59I9rWvaGNvXz7cRXarrrUI_nSer6h-L6_0gAA75SdA9NzBHwUxIl4a82yHf968fDdLW8NPWk7E-p5sOBhl-SWTsooPeBCioh9T9Ay3A0MDios8eiACAlYs0nAE1n-q0gUJAXH8PDs_sKGXDt4bfsrSIj4QZGe2abJD95OqVZmJJYw=="
+   },
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6p2s-N36jhF4HYZmE0HZB978f51_Opucb5ULgMKFJYXo9OcVvS3wz1TmcsA8r-TsPGPeUvqA6L9CwEaUdormkN9cpBwHlrXmkLQ-UhqtIWVrN-srG2-XxqllQ0FI7nTqxU8YeiFTfCP9OdyNB09Eqdu8byZt7odVedXR6J4Vua6g-YGbGaQ=="
+   },
+   {
+    "t": "liverpoolfc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9ZV6-KjrfLqKFSo61keg0MIqXo7Q_H2V_jaDFBE1zQl9lpBSfp9Zz_wn26AmG-8xiG2Ff__ypvKb0PaJFLdLQgz4JtpxUVQkAw9DJun9hc8uKDbsDoXI6KcifgeOrdb9AjALHAHhx5v5GSyJ7iVlwHcXYPIIX9x3j7S8gFpG3hU2-K7PGZw1YAo8KUAF5ggSjhW0Wa2o_Ybg="
+   },
+   {
+    "t": "thisisanfield.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu6qdvT1Ct4mh9sgvHabtPnoXHN00PKWEk66Y8YVqgnzzlCliSc-9q54iLNggzLUi92RHa5Yd5HGRmCuaN15QK5h9jztKbxB3-v-bBHzkvuYpMCPoH-bpo2PuHyVh2uOZv97cop79HMenVYVVM5Wr9cS1syUhaiVWon2xWNs1VqeYP0U5H_i9BNWXXvjtOzbnF3phqyA=="
+   }
+  ],
+  "p3": [
+   0.14,
+   0.19,
+   0.67
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-26 01:46 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客勝賠率已處於低位（1.51），市場與模型已充分反映實力差距，缺乏分拆價值。",
+   "m": "勝負",
+   "o": 1.513,
+   "ev": 0.0125,
+   "ps": 0.6693
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.63
+  },
+  "ou_why": "客隊具備一定進攻侵略性，而主隊防線受多名主力缺陣影響，預料失球風險較高，推動總入球傾向大。",
+  "flags": [
+   {
+    "fact": "侯城有奧利麥貝尼等約7名主力缺陣",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.3 至 -0.5 球",
+    "tot": [
+     -0.4,
+     0.2
+    ],
+    "src": "Premier League",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "利物浦防線朗奴阿拿奧祖停賽且雲迪克上陣成疑",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     0.2,
+     0.6
+    ],
+    "src": "Premier League",
+    "date": "2026-12-25",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 01:44 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 1.513
+    },
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.57
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "侯城有奧利麥貝尼等約7名主力缺陣",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Premier League",
+      "date": "2026-12-25",
+      "ok": true
+     },
+     {
+      "fact": "利物浦有雲迪克上陣成疑，朗奴阿拿奧祖停賽",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Premier League",
+      "date": "2026-12-25",
+      "ok": true
+     },
+     {
+      "fact": "正值聖誕賽程頻密期，雙方皆需進行陣容輪換",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "This Is Anfield",
+      "date": "2026-12-25",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "why": "利物浦有朗奴阿拿奧祖停賽及雲迪克上陣成疑（Premier League，2026-12-25），且因聖誕賽程頻密需進行陣容輪換（This Is Anfield，2026-12-25），對客勝不利。"
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
