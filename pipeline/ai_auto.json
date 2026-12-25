@@ -62286,5 +62286,94 @@
     ]
    }
   }
+ },
+ "football|2026-12-26T15:00:00Z|Everton|Sunderland": {
+  "summary": "愛華頓近況平平且有多人缺陣（Garner停賽、Norgaard傷缺），但主場迎戰嚴重傷兵滿營的新特蘭（Brobbey、Xhaka等缺陣）。融合模型微幅睇好主勝，但基於客隊防線殘缺及兩隊近期賽程頻密，入球可能偏向開放。",
+  "risk": "愛華頓近期聯賽勝率低且射正效率偏低，主勝熱門未必能順利大勝。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9hTAza7UIgzIvZZditD9lcx4YQqEoswvllcYF8NXKTC7JDp_t_NCYmJ_4i2Nf8M1C8BL88kutmXCVSBQIN246u6U1AyppJxwEFZcDJuq_XCmDXbLox1Sb9JXEd2MSIXhkju0jsbAeg5YCfOzZqWy_sBER8SFT-rZv9dzb4GJ5v3U33m78GGsv_3qhgQgSj92IA3ws071RCR8VcuRFk9Rm6f_Z_7kHcdUv8iR1kM4Z9MpDnRC9L0L6BeCw4cyfV0Nj"
+   },
+   {
+    "t": "liverpoolecho.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGByCVxxtVVfQLxeujnxBj5xSnLOT4jLS3HHsL5nJ0DGwhJL0O5hNlU5qZqYTvtLD5jOE5cJtJi5xfGxSz09yuEHXlLLsu-1tgytd7Ua44N2-1D-52bw0mjeZdtY85MHSAY9eX6YmMsHozYVI6cJi7efS-_tbtBvqo8wkkjEVLVGZwWMorAVkY-nVMd6aDGpvyfHtUnk53Kz43jrkHvQ=="
+   },
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExzxOWTcaUMatdbnbLEYBT9694l7U1fqsl8OmfXRwfi-h9q1e1ZijRtK0xY_mlc3xIosvS1Bp2CEnGwd8fMXY0STRxy-WXQYhoWF-fbw-MtmplVmt1F1Q5PWLUjQbkJedKLUk7uaGaW4b-2JZF_MpWuPfjHLMwYZyzMbmW"
+   },
+   {
+    "t": "premierleague.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb8GKwxLXA2UxfxEdVQzqERsQ2fm904xpwX1ahGpxeqXG_Anp1wyMOO0F-mmlnmfPYcmQ5G1gqO7sUbrO1Nu2FJmM23LPKNv_MxTjeKR7_TgfZhhcq50Ui5mnxGhuM_0mLrR2GmROppUuhGqbXzsuKbJlFZk-vDQ=="
+   }
+  ],
+  "p3": [
+   0.51,
+   0.28,
+   0.21
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低至中",
+    "o": 1.909
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-26 04:33 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客隊陣容嚴重殘缺且作客作戰，難敵主場出擊的愛華頓。",
+   "m": "勝負",
+   "o": 4.3,
+   "ev": -0.1432,
+   "ps": 0.1993
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.46
+  },
+  "ou_why": "兩隊近期防線均有隱憂兼傷兵多，加上聖誕賽程體能消耗大，客隊後防不整有助提升總入球機會。",
+  "flags": [
+   {
+    "fact": "愛華頓中場Garner停賽、Norgaard傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     0.0,
+     0.2
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "新特蘭多名主力如Brobbey、Xhaka等傷缺，陣容嚴重不整",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     0.2,
+     0.4
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-25",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 04:33 HKT",
+   "odds": []
+  }
  }
 }
