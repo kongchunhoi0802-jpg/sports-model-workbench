@@ -69054,5 +69054,126 @@
     "p3": null
    }
   }
+ },
+ "football|2026-12-27T17:30:00Z|Gent|Antwerp": {
+  "summary": "根特近4輪聯賽不勝兼有 Burgess、Balikwisha 等傷缺，Delorge 亦病後待輪換，主帥 De Mil 更指聯賽第4及歐戰出線已達目標；安特衛普則有 Vermeeren、Schelfhout 停賽及 Somers、Hamdaoui 傷缺，新援 Zinchenko 未達狀態，看守領隊 Coen 今仗後亦料讓位。雙方均有不少骨幹缺陣，主流莊家及融合模型對根特主勝評估約 55% 至 58%，現時盤口與基本面大致吻合，未見明顯錯價。",
+  "risk": "賽前仍未公佈正式正選名單，若根特上陣成疑球員（Van der Heyden、Goore）趕及復出或臨場出現意外輪換，將改變比賽攻守平衡。",
+  "src": [
+   {
+    "t": "voetbalnieuws.be",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXA62rkrVJ9kOn59p_cFbK5v2zHdy0rPgbfektDFB3xYVaPgXFti-1okJOdSUj2fhRk9xyPDlIzx3Mv7RbpK3xOKyEuaIMOScqnWA8ztVzzWvBKCfKE4EZCEW6c1t72-vA7TIsSUSe5XxDZHiFrSzAbSO12XbQbZ9rom4jfaMAPPefhMcDKHS5jeFRI4Na"
+   },
+   {
+    "t": "circusdaily.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXXDG8ueCgUoZjTSHPJVoT6FJq4ihXqAEPBo5z7wV9uOjvEvOzE5pR69iVuJA4xUSRz7Q4-4YfTIGxOI-6BijQngYj2cjYCgFy2YQBWk-roLc1JY0czC9zRA-dRBQq-g5_JIEm5g_E7GP7eVVsHK4XBkWupCGNcJzLE4mUzT1QCsLQiTidPyDYxcLZRSNMXVZtAuetjWAjCFTcz3gnAqq4JuQwgL_j"
+   },
+   {
+    "t": "mightytips.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTPzkqaCD4d7rBUyPKPGAfcO8R3wEKLU4YeRESb_yw8jCF1gBdljlbsTuaVauWecG28vvtEVQCtfI23v0qmkS-WiLLW8vLyOjDELdgf_eNr09QoiTyIIoP68CFIe4UiHnfwueVluzJo2Rx9biDJM7m8T9uX3dwZE6mG52Tic0LfSQPBo3RMp1WwnnPAcXgfbVd-w=="
+   },
+   {
+    "t": "beste-bookmakers.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs9g3oHWATqcqhPfzq12SoHNgbE_MFqbQr1dFzwwJh_q4Le6E4qE3EcWzsrbCNiblrtsNr3o0FDFi01_FmO6JhvTTCUztYg2mD2fxjiQkKW1CVXQf2uMrl7i83PnD0UMXs8VdGG3bFpdHjVKfnCwLQQgv8kVgOx95a03-bO397wtDqReyQQNTu"
+   }
+  ],
+  "p3": [
+   0.54,
+   0.26,
+   0.2
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 01:42 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "根特雖近4輪聯賽不勝且有傷病問題，但安特衛普同樣缺失 Vermeeren、Schelfhout、Somers 等主力，加上處於看守領隊交接過渡期，5.0 倍客勝未算值博。",
+   "m": "勝負",
+   "o": 5.0,
+   "ev": -0.057,
+   "ps": 0.1886
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  },
+  "ou_why": "主隊欠缺 Balikwisha 及可能輪換病癒的 Delorge，客隊亦失去主力中場 Vermeeren 與傷缺的 Somers，加上安特衛普易帥後近兩輪聯賽趨向務實取分，雙方中前場創造力受損令總入球預期略為偏細。",
+  "flags": [
+   {
+    "fact": "根特球員 Burgess、Ngom、De Vlieger、Balikwisha 傷缺，Van der Heyden 及 Goore 上陣成疑（12月25日報導）。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "VoetbalNieuws.be",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "根特中場 Delorge 病後狀態不足，預計由 Kadri 輪換頂替（12月25日報導）。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "tot": [
+     -0.1,
+     0.0
+    ],
+    "src": "Footybets.io",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "根特主帥 De Mil 表示聯賽排第4及歐戰出線已達季內目標（12月25日報導）。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 0 至 -0.1 球",
+    "tot": [
+     -0.1,
+     0.0
+    ],
+    "src": "VoetbalNieuws.be",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "安特衛普主力 Vermeeren 停賽，新簽入的 Zinchenko 久疏戰陣未達作賽狀態（12月25日報導）。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "tot": [
+     -0.25,
+     0.05
+    ],
+    "src": "Circus Daily",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "安特衛普球員 Schelfhout 停賽，Somers 傷缺（12月25日報導）。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.05
+    ],
+    "src": "MightyTips",
+    "date": "2026-12-25",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 01:42 HKT",
+   "odds": []
+  }
  }
 }
