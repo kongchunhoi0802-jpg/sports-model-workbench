@@ -68446,5 +68446,113 @@
    "asof": "2026-12-26 23:18 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-27T15:30:00Z|Santa Clara|Estrela": {
+  "summary": "主隊 Santa Clara 聯賽近5場僅1勝2和2負（近3場不勝），並有 L. Soares、G. Paciência 及（日期不明資料指）MT 傷缺；客隊 Estrela 近5場2勝2和1負，上輪1-1和馬里迪莫，但面對 A. Marcus、M. Scholze、J. Arévalo 傷缺及 E. Doué 停賽。兩隊領隊續任且官方正選未公佈，融合模型（主勝 46.5%、和 28.9%、客勝 24.7%）與市場隱含勝率（主勝 49.6%、和 26.7%、客勝 23.7%）差距細微，暫未見足夠值博空間。",
+  "risk": "兩隊官方正選尚未公佈，若臨場出現額外輪換（如客隊 Bénito 輪換正選或主隊 Rafa Soares 復任正選）或傷兵意外復出，將影響實際戰力平衡。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDjMci9FfSGufLJ_emxa0m3MIDjFX_rmrF6mNbuWgB_BIAa1Y25KhtQyd5yrPyg560aqQWw9vHW65V59ythhERMKjgJNiuKLTTc-JiBjbT1FWEQf_3kHNdFVln8RRDuZgjGmVeUHuUGjKW6nR13ur783gDT93PKUnvetC2v1IVGwlGqLHjrwQ_tNnGs1iH9Wf29rbcxOP0S8G4sKgp9pvdjF0VDfeDiOnGW1LxTd3v94oQAENKzFCj"
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTiWrrpN3pE4mGd0SnPfOOcQPiXr3af2uRugQZhO6V6GWPOaJ1q33zRtjXGAjbz3TYkkAFZ3ZvUNNklhZEib-hpjl-EFzJcK-w6wPmaCkbhrBTM0x1F8PuR-P8ZLMclunzGI6p1li_R4PJJxwwUYN8HAGOuPP2IPTPZxnbmtJ2"
+   },
+   {
+    "t": "ojogo.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ9cWLZ4_MnXPnSbmFVe0D7EyGzhRqTIHVAafLsQaeEq8ZYHYItmsVRcWGP-KXAZCKSBFPgYOB17viCsKVx4uELYkKvuR7n32oGFXQ4FTUBTJ2QQOwMHgBcee484j8EPfrpQyY7qZu2GVbeUwQ8CINPYdQqHr1hB3BReVUxCi-7LGclItqlMQANK2GLrkP2xvcGqwHeisW-3LNAD2IvXQw9K4Jeq1yli-XxPpYmjB8Ri-Z5PH3SRHFrobnWBlC"
+   },
+   {
+    "t": "record.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVF1av5rmpzRWfz-CZ5cRQiZP74wlmXzm4zMnNvmUJiB2EW2EiQjb7wZeJBccZD4VIsr9vSJ1Qgh7vT-Bxnxrna8Y7diw7cs1raxA0FceSGsJ5xGRkMA5IHUtvDODq1FDCldEiPjAMn-D4ww0jnIoDmX-QcqF_Uc1GSWdYo-KzuM5ElYSzb1Dr_Kmc52gpN4P0XSzO36N-J3wKC2VtFKlK9HVEEqD0TNwzgpQBAUtGhdM_tWt2lCvW3mCjqqWzfnGcCzzpdyHxtoB3UWkmCAW99YRFV28HPJClQZA="
+   }
+  ],
+  "p3": [
+   0.47,
+   0.29,
+   0.24
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-26 23:41 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "雖然主隊近3場不勝且有傷兵，但客隊同樣有 4 名球員傷停（包括 E. Doué 停賽），融合模型客勝 24.7% 與莊家隱含 23.7% 相若，4.0 賠率不足以覆蓋陣容不整的風險。",
+   "m": "勝負",
+   "o": 4.0,
+   "ev": -0.0133,
+   "ps": 0.2467
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.45
+  },
+  "ou_why": "雖然本地模型預期總入球達 2.93 球，但市場與融合模型（大 2.5 僅約 45.7%–46.9%）均較保守；兩隊各有傷停（主隊缺 L. Soares、G. Paciência；客隊有 3 名傷兵及 E. Doué 停賽），加上客隊簽入中堅 Rúben Vezo 及上輪僅踢成 1-1，預期總入球傾向偏細。",
+  "flags": [
+   {
+    "fact": "主隊 L. Soares 及 G. Paciência 傷缺（Sports Mole 於 2026-12-26 報道）",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "客隊 E. Doué 停賽，以及 A. Marcus、M. Scholze、J. Arévalo 傷缺（Sports Mole 於 2026-12-26 報道）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "主隊 MT 傷缺（FotMob 列出，但未有發布日期）",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "FotMob",
+    "date": "不明",
+    "ok": false
+   },
+   {
+    "fact": "客隊於 2026-12-19 簽入自由身中堅 Rúben Vezo，暫未列入預計首發（RTP 報道）",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 -0.1 至 0 球",
+    "tot": [
+     -0.1,
+     0.0
+    ],
+    "src": "RTP",
+    "date": "2026-12-19",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 23:41 HKT",
+   "odds": []
+  }
  }
 }
