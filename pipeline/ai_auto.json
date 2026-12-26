@@ -68685,5 +68685,113 @@
    }
   },
   "stage": "late"
+ },
+ "football|2026-12-27T14:00:00Z|Cremonese|Ascoli": {
+  "summary": "克雷莫納官方公佈 Vogliacco、Elia、Barbieri、Grassi、Djuric 及 Gerli 共六將缺陣，雖有 Bonazzoli 與 Collocolo 傷癒入選大軍但預計先任後備，加上近四輪意乙皆和波，攻守完整性受損；阿斯科利積 27 分高於主隊（22 分），但客軍近四輪同樣不勝兼有後衛 Rizzo 停賽及 Gori 傷缺。莊家主勝賠率約 2.00（隱含 47.4%）略高於融合模型（45.1%），對傷兵較多的主隊略嫌偏熱，而大小球 2.5 球盤口與模型分歧極微，整體未見明確投注優勢。",
+  "risk": "雙方均有多名防線及中前場球員傷停，加上半程收官戰客軍球迷大舉作客及球證首次執法主隊一隊，臨場輪換磨合與執法尺度容易擴大賽果方差。",
+  "src": [
+   {
+    "t": "uscremonese.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9nUO7cfnoXWri6J1ExRa-31AMymPS8qETUQFE5HLs5Hm8e3URqBGjKMD-ga-zaGpvmTWFzv7u8-T86LjkFt1ZClqTaVJsk6GeRXU-_4T5a5C8Lt8ZgzqZHp4KUx3M4dBZkJZh"
+   },
+   {
+    "t": "sportgrigiorosso.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwzrTHwaEE1YgYhWbRbmJo3NQfwD7QhewVhlAZUMtZqk-fCshZOC41lWh1bHsRl5Zt-KNt89KgcXBv-ZQ_Um65cqjGUq_7No9ZHmaRekwAqiWMX13UasHPAY_41AZh92zxuolLiGMnGZsNgcH-Zu18BkrIX7GaEw2nKsKO8Il8huLhk9wNkli_FJ-ucjrI0Q8r_GPMQRYsU0XVpggm0IJuVaE5KN5NdQnLzCxAVfpSBXxfu-BNzIQO9-7L8Uyntg=="
+   },
+   {
+    "t": "sportgrigiorosso.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcjnsoqH-oPBk9diHN8m1gqysHR3LIFrfg2GcSE3_ouNqedwzJHvfpAes4RHmDgIcGjevmTHR7Kgf73PpfML8rvTMoVwUaTnFk3m9ybkjzjlxkoM0uN88M08324df_FeiU9jA_CAUAaxSPo0fYYcKQ"
+   },
+   {
+    "t": "cuoregrigiorosso.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUKyxTmM-wg079MGqCmHyPdpUswH5YVCtUBq4NN1rP2udZ3XcmSeeRQ53qqEGvtxiOTAZY3F2NpjzrrilzpCIfKyYSIWtsrBzRGPEJhtVOPCCd1NwB7XdnPZLqhr_muSoypzWLfbF5P5srQkB-UhccEyHfg2e0U2lbHV7EeaU9ap4xcrpkOeNVKX8VrX6kzyv4Dvgm5TdHhoyq_Q=="
+   }
+  ],
+  "p3": [
+   0.43,
+   0.29,
+   0.28
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 00:11 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "阿斯科利聯賽積分較高且克雷莫納有六名球員缺陣，但客軍近四輪不勝兼防線主力 Rizzo 停賽，客勝賠率 3.55 未算有十足把握，和局（3.65）或受讓盤口的風險相對較低。",
+   "m": "勝負",
+   "o": 3.55,
+   "ev": -0.0271,
+   "ps": 0.2741
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.54
+  },
+  "ou_why": "主隊缺少前鋒 Djuric 及中場 Grassi、Gerli 等主力，加上近期聯賽四連和，削弱部分入球轉化預期；惟雙方均有防線球員缺陣（主隊 Vogliacco、Barbieri、Elia 傷缺，客隊 Rizzo 停賽），防守穩定度下降令總入球仍略偏向大 2.5，但與市場定價相近。",
+  "flags": [
+   {
+    "fact": "主隊官方公佈 Vogliacco、Elia、Barbieri、Grassi、Djuric 及 Gerli 共六人缺陣（2026-12-26公佈），傷癒入選大軍的 Bonazzoli 及 Collocolo 料先任後備，由 Stuckler 任單箭頭。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "tot": [
+     -0.1,
+     0.2
+    ],
+    "src": "US Cremonese官網",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "客隊後衛 Rizzo 紅牌停賽（2026-12-22公佈），預計由 Curado 配 Gattoni 或 Nicoletti 頂替。",
+    "side": "客",
+    "impact": "中",
+    "rng": "主 +0.1 至 +0.25 球",
+    "tot": [
+     0.1,
+     0.25
+    ],
+    "src": "Cuore Grigiorosso",
+    "date": "2026-12-22",
+    "ok": true
+   },
+   {
+    "fact": "客隊 Gori 傷缺（2026-12-26公佈）、Alagna 長傷（2026-12-25），同時 De Pieri 與 Nicoletti 傷癒復出。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 +0.1 球",
+    "tot": [
+     -0.05,
+     0.1
+    ],
+    "src": "TUTTOmercatoWEB",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "球證 Dario Madonia 首次執法主隊一隊賽事（2026-12-22公佈）。",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "主客各 -0.05 至 +0.05 球",
+    "tot": [
+     0.0,
+     0.0
+    ],
+    "src": "Cuore Grigiorosso",
+    "date": "2026-12-22",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 00:11 HKT",
+   "odds": []
+  }
  }
 }
