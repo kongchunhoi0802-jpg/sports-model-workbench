@@ -1,101 +1,4 @@
 {
- "nba|2026-12-12T22:00:00Z|Memphis Grizzlies|Milwaukee Bucks": {
-  "sp": "nba",
-  "utc": "2026-12-12T22:00:00Z",
-  "lg": "NBA",
-  "home": "Memphis Grizzlies",
-  "away": "Milwaukee Bucks",
-  "res": [
-   136,
-   103
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 1.307,
-    "ps": 0.7421,
-    "pnl": 0.30699999999999994,
-    "rec": 0,
-    "tag": "中咗",
-    "why": "命中率 主 56.0% / 客 44.0%，三分 主 50.0% / 客 39.0%。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 3.62,
-    "ps": 0.2579,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "運氣",
-    "why": "命中率 主 56.0% / 客 44.0%，三分 主 50.0% / 客 39.0%。主隊三分手風異常（高過 42% 或低過 28%），呢類輸法多數係手風，唔係模型錯。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": -7.5,
-    "o": 1.862,
-    "ps": 0.5389,
-    "pnl": 0.862,
-    "rec": 1,
-    "tag": "中咗",
-    "why": "命中率 主 56.0% / 客 44.0%，三分 主 50.0% / 客 39.0%。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": 7.5,
-    "o": 1.962,
-    "ps": 0.4611,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "運氣",
-    "why": "命中率 主 56.0% / 客 44.0%，三分 主 50.0% / 客 39.0%。主隊三分手風異常（高過 42% 或低過 28%），呢類輸法多數係手風，唔係模型錯。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 227.5,
-    "o": 1.952,
-    "ps": 0.4908,
-    "pnl": 0.952,
-    "rec": 0,
-    "tag": "中咗",
-    "why": "命中率 主 56.0% / 客 44.0%，三分 主 50.0% / 客 39.0%。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 227.5,
-    "o": 1.87,
-    "ps": 0.5092,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "運氣",
-    "why": "命中率 主 56.0% / 客 44.0%，三分 主 50.0% / 客 39.0%。主隊三分手風異常（高過 42% 或低過 28%），呢類輸法多數係手風，唔係模型錯。"
-   }
-  ],
-  "st": {
-   "h": {
-    "fieldGoalPct": "56",
-    "threePointFieldGoalPct": "50",
-    "totalRebounds": "53",
-    "turnovers": "16"
-   },
-   "a": {
-    "fieldGoalPct": "44",
-    "threePointFieldGoalPct": "39",
-    "totalRebounds": "30",
-    "turnovers": "13"
-   }
-  },
-  "ev": [],
-  "v": 2,
-  "ai": null,
-  "ait": 3
- },
  "nba|2026-12-13T00:00:00Z|Washington Wizards|Charlotte Hornets": {
   "sp": "nba",
   "utc": "2026-12-13T00:00:00Z",
@@ -42271,6 +42174,134 @@
     "90'+2'",
     "Goal",
     "Dylan Aquino (Union St.-Gilloise) Goal at 90'+2'"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 2
+ },
+ "football|2026-12-26T20:00:00Z|Newcastle|Man City": {
+  "sp": "football",
+  "utc": "2026-12-26T20:00:00Z",
+  "lg": "英超",
+  "home": "Newcastle",
+  "away": "Man City",
+  "res": [
+   1,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.8,
+    "ps": 0.2233,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 6，雙方表現接近，細節決定勝負。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.8,
+    "ps": 0.2312,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 6。打和本身就難估。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.909,
+    "ps": 0.5454,
+    "pnl": 0.909,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 5，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.571,
+    "ps": 0.6263,
+    "pnl": 0.571,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 3 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.4,
+    "ps": 0.3737,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.87,
+    "ps": 0.4747,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 6，雙方表現接近，細節決定勝負。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.833,
+    "ps": 0.5253,
+    "pnl": 0.833,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 5，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "12",
+    "shotsOnTarget": "5",
+    "wonCorners": "6",
+    "possessionPct": "50.3",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "6",
+    "wonCorners": "4",
+    "possessionPct": "49.7",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "17'",
+    "Goal",
+    "Goal! Newcastle United 0, Manchester City 1. Erling Haaland (Manchester City) left footed shot from the centre"
+   ],
+   [
+    "41'",
+    "Goal",
+    "Goal! Newcastle United 1, Manchester City 1. Jacob Murphy (Newcastle United) right footed shot from outside th"
+   ],
+   [
+    "44'",
+    "Goal",
+    "Goal! Newcastle United 1, Manchester City 2. Jérémy Doku (Manchester City) right footed shot from the left sid"
    ]
   ],
   "v": 2,

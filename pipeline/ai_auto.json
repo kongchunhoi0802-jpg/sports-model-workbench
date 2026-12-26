@@ -69398,5 +69398,113 @@
    "asof": "2026-12-27 04:28 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-27T16:15:00Z|Cesena|Pisa": {
+  "summary": "兩隊近況同樣低迷且各有傷兵隱憂，Cesena近4連敗僅入1球並缺少主力門將Klinsmann與後衛Mangraviti，僅左閘Frabotta停賽期滿復出；Pisa則錄得作客3連敗兼看守領隊Veloso隨時離任，另有Lusuardi傷缺及Tramoni、Scuffet上陣成疑。融合模型與莊家開盤高度一致，未見明顯價值偏差，宜採審慎觀望態度。",
+  "risk": "兩隊均可能起用副選門將兼近期防線不穩，一旦早段出現失誤或會徹底打破沉悶節奏。",
+  "src": [
+   {
+    "t": "pianetaserieb.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ9Ea9_FpPIeCfyaHHLHBcLsBIHdD1pYcdHbhKKDg7sfHa096I4PuS-DXySiuesh06kRDSprrqArBlkpBc7ReOSxtOQZ-O2ugawA2rUul3s3gfCN9gUDomQ4DvxXTzu0VadmUt8OaXlXLbzNn0T5Avi44ef9t1bZeS0mpEmQKgNqYgZoiVLOm5IQ=="
+   },
+   {
+    "t": "pianetaserieb.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ9Ea9_FpPIeCfyaHHLHBcLsBIHdD1pYcdHbhKKDg7sfHa096I4PuS-DXySiuesh06kRDSprrqArBlkpBc7ReOSxtOQZ-O2ugawA2rUul3s3gfCN9gUDomQ4DvxXTzu0VadmUt8OaXlXLbzNn0T5Avi44ef9t1bZeS0mpEmQKgNqYgZoiVLOm5IQ=="
+   },
+   {
+    "t": "calciomercato.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYpen5c584yJCEmgvrqN7waC0mPM1fK_1AQ54Af-bhbqV62KMwAMeVyFWEtxXaIGp3Qba22TcObZLLqCLNdjOyKzM-NtSbbRkBg5D2sET2m5K8lxVBUDDYq-FUYShweGKRykTS47jYmmubcPV-UwYQj00sJbp5ObJaZ1FrBVUHmUIKvvcwSgu5i-2zIMPpfhVtjpyKjhh7G1e-uWMilBs="
+   },
+   {
+    "t": "tuttocampo.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmUTughEkVsxvnH2_zDpy4mWFUSsW_tEi3UsEz4GcuxCxAGlR7a1nTX2vTBjY9eAUdmKuz8ZnRXETqz1KP0WwY5GHEdmk75jCbdeCiFvm4dH2Q3nED_zOKC-aA-BZFDEjNVY7SbRUPcdv9FMqdcqEpFleGEjLfZnWGkwwWgTijnYeXXnI0Mc8BaObUGIiBSUjBQC8="
+   }
+  ],
+  "p3": [
+   0.28,
+   0.29,
+   0.43
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 06:16 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "客隊Pisa正值換帥動盪兼多名主力傷疑，但主隊Cesena處於4連敗僅入1球且門將缺陣的困境，3.3倍主勝欠缺足夠把握。",
+   "m": "勝負",
+   "o": 3.3,
+   "ev": -0.0934,
+   "ps": 0.2747
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  },
+  "ou_why": "雙方皆面臨副選門將把關及後防傷兵問題（Cesena缺Klinsmann與Mangraviti，Pisa缺Lusuardi且Scuffet成疑），防守穩定性受壓；惟Cesena近4仗僅入1球而Pisa核心Tramoni亦成疑，攻力欠缺保證，總入球預期略低於市場開盤。",
+  "flags": [
+   {
+    "fact": "Cesena主力門將Klinsmann及後衛Mangraviti傷缺，預計由Siano把關（12月24日傷兵消息，26日預計正選）",
+    "side": "主",
+    "impact": "中",
+    "rng": "客 +0.1 至 +0.25 球",
+    "tot": [
+     0.1,
+     0.25
+    ],
+    "src": "PianetaSerieB / Tuttocampo",
+    "date": "2026-12-24",
+    "ok": true
+   },
+   {
+    "fact": "Cesena左閘Frabotta停賽期滿復出列陣（12月24日報道）",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "tot": [
+     -0.1,
+     0.0
+    ],
+    "src": "NerdyTips",
+    "date": "2026-12-24",
+    "ok": true
+   },
+   {
+    "fact": "Pisa後衛Lusuardi及L.Buffon傷缺，進攻主力Tramoni與門將Scuffet上陣成疑並未入預計正選，預計Confente把關（12月24日傷兵，26日預計正選）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "tot": [
+     -0.15,
+     0.1
+    ],
+    "src": "PianetaSerieB / La Nazione",
+    "date": "2026-12-24",
+    "ok": true
+   },
+   {
+    "fact": "Pisa看守領隊Veloso今仗或為最後領軍，球會正物色新帥並以Ballardini為大熱（12月26日報道）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "La Nazione",
+    "date": "2026-12-26",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 06:16 HKT",
+   "odds": []
+  }
  }
 }
