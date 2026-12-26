@@ -1,280 +1,4 @@
 {
- "football|2026-12-12T19:45:00Z|Beveren|Cercle Brugge": {
-  "sp": "football",
-  "utc": "2026-12-12T19:45:00Z",
-  "lg": "比甲",
-  "home": "Beveren",
-  "away": "Cercle Brugge",
-  "res": [
-   3,
-   0
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 2.2,
-    "ps": 0.4035,
-    "pnl": 1.2000000000000002,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 11 比 2，表現佔優。另外有紅牌（87'），打亂咗比賽。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 3.65,
-    "ps": 0.28,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 11 比 2。打和本身就難估。另外有紅牌（87'），打亂咗比賽。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 3.0,
-    "ps": 0.3165,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "模型估錯",
-    "why": "射正 2 比 11，對手表現好啲，模型高估咗呢邊。另外有紅牌（87'），打亂咗比賽。模型估呢注有 32% 會中，即係本身都有 68% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 1.606,
-    "ps": 0.5615,
-    "pnl": 0.606,
-    "rec": 1,
-    "tag": "中得穩陣",
-    "why": "兩隊合共射正 13 次，入咗 3 球，同模型估計一致。另外有紅牌（87'），打亂咗比賽。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 2.25,
-    "ps": 0.4385,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "模型估錯",
-    "why": "兩隊合共射正 13 次，比賽好開放，模型低估咗入球。另外有紅牌（87'），打亂咗比賽。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": -0.5,
-    "o": 2.1,
-    "ps": 0.4311,
-    "pnl": 1.1,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 11 比 2，表現佔優。另外有紅牌（87'），打亂咗比賽。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": 0.5,
-    "o": 1.645,
-    "ps": 0.5689,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "模型估錯",
-    "why": "射正 2 比 11，對手表現好啲，模型高估咗呢邊。另外有紅牌（87'），打亂咗比賽。模型估呢注有 57% 會中，即係本身都有 43% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "27",
-    "shotsOnTarget": "11",
-    "wonCorners": "15",
-    "possessionPct": "65.5",
-    "saves": "2",
-    "redCards": "0"
-   },
-   "a": {
-    "totalShots": "7",
-    "shotsOnTarget": "2",
-    "wonCorners": "4",
-    "possessionPct": "34.5",
-    "saves": "7",
-    "redCards": "1"
-   }
-  },
-  "ev": [
-   [
-    "43'",
-    "Goal",
-    "Chris Lokesa (Waasland-Beveren) Goal at 43'"
-   ],
-   [
-    "60'",
-    "Goal",
-    "Elohim Kaboré (Waasland-Beveren) Goal at 60'"
-   ],
-   [
-    "67'",
-    "Goal",
-    "Stephane Paul Keller (Waasland-Beveren) Goal at 67'"
-   ],
-   [
-    "87'",
-    "Red Card",
-    "Ibrahim Diakité (Cercle Brugge KSV) Red Card at 87'"
-   ]
-  ],
-  "v": 2,
-  "ai": null,
-  "ait": 3
- },
- "football|2026-12-12T19:45:00Z|Waregem|Standard": {
-  "sp": "football",
-  "utc": "2026-12-12T19:45:00Z",
-  "lg": "比甲",
-  "home": "Waregem",
-  "away": "Standard",
-  "res": [
-   4,
-   2
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 2.35,
-    "ps": 0.3672,
-    "pnl": 1.35,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 6 比 3，表現佔優。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 3.4,
-    "ps": 0.2847,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 6 比 3。打和本身就難估。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 2.9,
-    "ps": 0.3481,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "模型估錯",
-    "why": "射正 3 比 6，對手表現好啲，模型高估咗呢邊。模型估呢注有 35% 會中，即係本身都有 65% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 1.833,
-    "ps": 0.5631,
-    "pnl": 0.833,
-    "rec": 1,
-    "tag": "中得穩陣",
-    "why": "兩隊合共射正 9 次，入咗 6 球，同模型估計一致。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 1.909,
-    "ps": 0.4369,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "兩隊合共射正 9 次，入咗 6 球，屬於正常波動。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": -0.5,
-    "o": 2.25,
-    "ps": 0.4047,
-    "pnl": 1.25,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 6 比 3，表現佔優。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": 0.5,
-    "o": 1.571,
-    "ps": 0.5953,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "模型估錯",
-    "why": "射正 3 比 6，對手表現好啲，模型高估咗呢邊。模型估呢注有 60% 會中，即係本身都有 40% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "13",
-    "shotsOnTarget": "6",
-    "wonCorners": "2",
-    "possessionPct": "37.2",
-    "saves": "1",
-    "redCards": "0"
-   },
-   "a": {
-    "totalShots": "13",
-    "shotsOnTarget": "3",
-    "wonCorners": "7",
-    "possessionPct": "62.8",
-    "saves": "2",
-    "redCards": "0"
-   }
-  },
-  "ev": [
-   [
-    "5'",
-    "Goal",
-    "Ousseynou Niang (Zulte-Waregem) Goal at 5'"
-   ],
-   [
-    "10'",
-    "Goal",
-    "Thomas Claes (Zulte-Waregem) Goal at 10'"
-   ],
-   [
-    "16'",
-    "Goal",
-    "Salieu Drammeh (Standard Liege) Goal at 16'"
-   ],
-   [
-    "28'",
-    "Goal",
-    "Tobias Hedl (Zulte-Waregem) Goal at 28'"
-   ],
-   [
-    "54'",
-    "Goal",
-    "Adnane Abid (Standard Liege) Goal at 54'"
-   ],
-   [
-    "79'",
-    "Goal",
-    "Anosike Ementa (Zulte-Waregem) Goal at 79'"
-   ]
-  ],
-  "v": 2,
-  "ai": null,
-  "ait": 3
- },
  "football|2026-12-12T20:00:00Z|Zwolle|Excelsior": {
   "sp": "football",
   "utc": "2026-12-12T20:00:00Z",
@@ -593,621 +317,6 @@
     "77'",
     "Goal",
     "Goal! Gil Vicente 0, Sporting Lisbon 4. Rodrigo Zalazar (Sporting Lisbon) left footed shot from the centre of "
-   ]
-  ],
-  "v": 2,
-  "ai": null,
-  "ait": 3
- },
- "football|2026-12-12T19:45:00Z|Como|Bologna": {
-  "sp": "football",
-  "utc": "2026-12-12T19:45:00Z",
-  "lg": "意甲",
-  "home": "Como",
-  "away": "Bologna",
-  "res": [
-   2,
-   1
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 1.625,
-    "ps": 0.6143,
-    "pnl": 0.625,
-    "rec": 1,
-    "tag": "中得穩陣",
-    "why": "射正 5 比 3，表現佔優。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 3.7,
-    "ps": 0.2366,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 5 比 3。打和本身就難估。模型估呢注有 24% 會中，即係本身都有 76% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 5.25,
-    "ps": 0.1491,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 15% 會中，即係本身都有 85% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 1.8,
-    "ps": 0.5569,
-    "pnl": 0.8,
-    "rec": 1,
-    "tag": "中得有啲運氣",
-    "why": "兩隊合共只射正 8 次，但入咗 3 球。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 2.0,
-    "ps": 0.4431,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "兩隊合共射正 8 次，入咗 3 球，屬於正常波動。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": -0.5,
-    "o": 1.588,
-    "ps": 0.5811,
-    "pnl": 0.588,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 5 比 3，表現佔優。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": 0.5,
-    "o": 2.2,
-    "ps": 0.4189,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "15",
-    "shotsOnTarget": "5",
-    "wonCorners": "7",
-    "possessionPct": "67.9",
-    "saves": "2",
-    "redCards": "0"
-   },
-   "a": {
-    "totalShots": "12",
-    "shotsOnTarget": "3",
-    "wonCorners": "3",
-    "possessionPct": "32.1",
-    "saves": "2",
-    "redCards": "0"
-   }
-  },
-  "ev": [
-   [
-    "31'",
-    "Goal - Header",
-    "Goal! Como 0, Bologna 1. Lewis Ferguson (Bologna) header from the centre of the box to the bottom left corner."
-   ],
-   [
-    "70'",
-    "Goal",
-    "Goal! Como 1, Bologna 1. Jacobo Ramón (Como) right footed shot from very close range to the centre of the goal"
-   ],
-   [
-    "76'",
-    "Goal",
-    "Goal! Como 2, Bologna 1. Álex Valle (Como) left footed shot from the centre of the box to the centre of the go"
-   ]
-  ],
-  "v": 2,
-  "ai": null,
-  "ait": 3
- },
- "football|2026-12-12T19:45:00Z|Angers|Strasbourg": {
-  "sp": "football",
-  "utc": "2026-12-12T19:45:00Z",
-  "lg": "法甲",
-  "home": "Angers",
-  "away": "Strasbourg",
-  "res": [
-   1,
-   0
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 4.2,
-    "ps": 0.2371,
-    "pnl": 3.2,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "射正 2 比 5，對手其實唔差。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 3.65,
-    "ps": 0.2597,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 2 比 5。打和本身就難估。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 1.87,
-    "ps": 0.5031,
-    "pnl": -1.0,
-    "rec": 1,
-    "tag": "運氣",
-    "why": "射正 5 比 2，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 1.833,
-    "ps": 0.5763,
-    "pnl": -1.0,
-    "rec": 1,
-    "tag": "正常波動",
-    "why": "兩隊合共射正 7 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 58% 會中，即係本身都有 42% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 1.952,
-    "ps": 0.4237,
-    "pnl": 0.952,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "兩隊合共射正 7 次，入咗 1 球，同模型估計一致。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": 0.5,
-    "o": 1.909,
-    "ps": 0.4692,
-    "pnl": 0.909,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "射正 2 比 5，對手其實唔差。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": -0.5,
-    "o": 1.769,
-    "ps": 0.5308,
-    "pnl": -1.0,
-    "rec": 1,
-    "tag": "運氣",
-    "why": "射正 5 比 2，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "2",
-    "shotsOnTarget": "2",
-    "wonCorners": "5",
-    "possessionPct": "28.8",
-    "saves": "4",
-    "redCards": "0"
-   },
-   "a": {
-    "totalShots": "15",
-    "shotsOnTarget": "5",
-    "wonCorners": "9",
-    "possessionPct": "71.2",
-    "saves": "1",
-    "redCards": "0"
-   }
-  },
-  "ev": [
-   [
-    "45'+1'",
-    "Goal",
-    "Goal! Angers 1, Strasbourg 0. Amine El Ouazzani (Angers) right footed shot from a difficult angle on the right"
-   ]
-  ],
-  "v": 2,
-  "ai": null,
-  "ait": 3
- },
- "football|2026-12-12T19:45:00Z|Brest|Troyes": {
-  "sp": "football",
-  "utc": "2026-12-12T19:45:00Z",
-  "lg": "法甲",
-  "home": "Brest",
-  "away": "Troyes",
-  "res": [
-   0,
-   1
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 1.909,
-    "ps": 0.5243,
-    "pnl": -1.0,
-    "rec": 1,
-    "tag": "運氣",
-    "why": "射正 7 比 2，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 52% 會中，即係本身都有 48% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 3.75,
-    "ps": 0.2616,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 7 比 2。打和本身就難估。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 3.95,
-    "ps": 0.2141,
-    "pnl": 2.95,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "射正 2 比 7，對手其實唔差。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 1.741,
-    "ps": 0.5251,
-    "pnl": -1.0,
-    "rec": 1,
-    "tag": "正常波動",
-    "why": "兩隊合共射正 9 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 2.05,
-    "ps": 0.4749,
-    "pnl": 1.05,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "兩隊合共只射正 9 次，但入咗 1 球。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": -0.5,
-    "o": 1.8,
-    "ps": 0.4828,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "運氣",
-    "why": "射正 7 比 2，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": 0.5,
-    "o": 1.87,
-    "ps": 0.5172,
-    "pnl": 0.87,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "射正 2 比 7，對手其實唔差。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "13",
-    "shotsOnTarget": "7",
-    "wonCorners": "2",
-    "possessionPct": "49.7",
-    "saves": "1",
-    "redCards": "0"
-   },
-   "a": {
-    "totalShots": "11",
-    "shotsOnTarget": "2",
-    "wonCorners": "5",
-    "possessionPct": "50.3",
-    "saves": "7",
-    "redCards": "0"
-   }
-  },
-  "ev": [
-   [
-    "90'+10'",
-    "Penalty - Scored",
-    "Goal! Brest 0, Troyes 1. Kandet Diawara (Troyes) converts the penalty with a right footed shot to the bottom r"
-   ]
-  ],
-  "v": 2,
-  "ai": null,
-  "ait": 3
- },
- "football|2026-12-12T19:45:00Z|Le Havre|Le Mans": {
-  "sp": "football",
-  "utc": "2026-12-12T19:45:00Z",
-  "lg": "法甲",
-  "home": "Le Havre",
-  "away": "Le Mans",
-  "res": [
-   2,
-   0
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 2.75,
-    "ps": 0.3334,
-    "pnl": 1.75,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 5 比 3，表現佔優。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 3.3,
-    "ps": 0.2904,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 5 比 3。打和本身就難估。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 2.6,
-    "ps": 0.3762,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 2.0,
-    "ps": 0.5112,
-    "pnl": -1.0,
-    "rec": 1,
-    "tag": "正常波動",
-    "why": "兩隊合共射正 8 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 51% 會中，即係本身都有 49% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 1.769,
-    "ps": 0.4888,
-    "pnl": 0.769,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "兩隊合共射正 8 次，入咗 2 球，同模型估計一致。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": 0.5,
-    "o": 1.488,
-    "ps": 0.6265,
-    "pnl": 0.488,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 5 比 3，表現佔優。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": -0.5,
-    "o": 2.45,
-    "ps": 0.3735,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "10",
-    "shotsOnTarget": "5",
-    "wonCorners": "3",
-    "possessionPct": "37.1",
-    "saves": "4",
-    "redCards": "0"
-   },
-   "a": {
-    "totalShots": "14",
-    "shotsOnTarget": "3",
-    "wonCorners": "11",
-    "possessionPct": "62.9",
-    "saves": "3",
-    "redCards": "0"
-   }
-  },
-  "ev": [
-   [
-    "18'",
-    "Goal",
-    "Goal! Le Havre 1, Le Mans 0. Josh Maja (Le Havre) right footed shot from the centre of the box to the bottom l"
-   ],
-   [
-    "70'",
-    "Goal",
-    "Goal! Le Havre 2, Le Mans 0. Ismaïl Bouneb (Le Havre) right footed shot from a difficult angle on the right to"
-   ]
-  ],
-  "v": 2,
-  "ai": null,
-  "ait": 3
- },
- "football|2026-12-12T19:45:00Z|Nice|Lens": {
-  "sp": "football",
-  "utc": "2026-12-12T19:45:00Z",
-  "lg": "法甲",
-  "home": "Nice",
-  "away": "Lens",
-  "res": [
-   1,
-   2
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 2.45,
-    "ps": 0.3993,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 3.55,
-    "ps": 0.2632,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 5。打和本身就難估。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 2.75,
-    "ps": 0.3375,
-    "pnl": 1.75,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 5 比 3，表現佔優。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 1.667,
-    "ps": 0.5978,
-    "pnl": 0.667,
-    "rec": 1,
-    "tag": "中得有啲運氣",
-    "why": "兩隊合共只射正 8 次，但入咗 3 球。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 2.15,
-    "ps": 0.4022,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "兩隊合共射正 8 次，入咗 3 球，屬於正常波動。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": -0.5,
-    "o": 2.35,
-    "ps": 0.3773,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": 0.5,
-    "o": 1.541,
-    "ps": 0.6227,
-    "pnl": 0.541,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 5 比 3，表現佔優。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "16",
-    "shotsOnTarget": "3",
-    "wonCorners": "3",
-    "possessionPct": "68.6",
-    "saves": "3",
-    "redCards": "0"
-   },
-   "a": {
-    "totalShots": "14",
-    "shotsOnTarget": "5",
-    "wonCorners": "7",
-    "possessionPct": "31.4",
-    "saves": "2",
-    "redCards": "0"
-   }
-  },
-  "ev": [
-   [
-    "13'",
-    "Goal - Header",
-    "Goal! Nice 0, Lens 1. Florian Sotoca (Lens) header from the centre of the box to the bottom left corner. Assis"
-   ],
-   [
-    "53'",
-    "Goal",
-    "Goal! Nice 0, Lens 2. Samson Baidoo (Lens) right footed shot from very close range to the centre of the goal f"
-   ],
-   [
-    "64'",
-    "Goal - Volley",
-    "Goal! Nice 1, Lens 2. Jonathan Clauss (Nice) right footed shot from the centre of the box to the high centre o"
    ]
   ],
   "v": 2,
@@ -43010,7 +42119,7 @@
   "ev": [],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
  },
  "football|2026-12-26T17:30:00Z|Hull|Liverpool": {
   "sp": "football",
@@ -43129,6 +42238,144 @@
     "60'",
     "Goal - Volley",
     "Goal! Hull City 1, Liverpool 1. John Egan (Hull City) right footed shot from very close range to the top right"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 2
+ },
+ "football|2026-12-26T17:45:00Z|Kilmarnock|Rangers": {
+  "sp": "football",
+  "utc": "2026-12-26T17:45:00Z",
+  "lg": "蘇超",
+  "home": "Kilmarnock",
+  "away": "Rangers",
+  "res": [
+   1,
+   4
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 9.0,
+    "ps": 0.1004,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 10% 會中，即係本身都有 90% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 5.75,
+    "ps": 0.1434,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 7。打和本身就難估。模型估呢注有 14% 會中，即係本身都有 86% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.294,
+    "ps": 0.7562,
+    "pnl": 0.29400000000000004,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 3，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.44,
+    "ps": 0.6718,
+    "pnl": 0.44,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 10 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.75,
+    "ps": 0.3282,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 10 次，入咗 5 球，屬於正常波動。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 1.5,
+    "o": 1.909,
+    "ps": 0.4725,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 3 比 7，對手表現好啲，模型高估咗呢邊。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -1.5,
+    "o": 1.8,
+    "ps": 0.5275,
+    "pnl": 0.8,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 3，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "3",
+    "wonCorners": "7",
+    "possessionPct": "30.7",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "24",
+    "shotsOnTarget": "7",
+    "wonCorners": "13",
+    "possessionPct": "69.3",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "6'",
+    "Goal",
+    "Emmanuel Fernandez (Rangers) Goal at 6'"
+   ],
+   [
+    "32'",
+    "Goal",
+    "Ryan Naderi (Rangers) Goal at 32'"
+   ],
+   [
+    "56'",
+    "Own Goal",
+    "Cathal McCarthy (Kilmarnock) Own Goal at 56'"
+   ],
+   [
+    "70'",
+    "Goal",
+    "Kim Min-Su (Rangers) Goal at 70'"
+   ],
+   [
+    "75'",
+    "Goal",
+    "Greg Kiltie (Kilmarnock) Goal at 75'"
    ]
   ],
   "v": 2,
