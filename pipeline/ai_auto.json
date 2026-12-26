@@ -65055,51 +65055,109 @@
   }
  },
  "football|2026-12-26T12:30:00Z|Club Brugge|Charleroi": {
-  "summary": "Club Brugge 主場迎戰 Charleroi，融合模型預期主勝率達 70%，且本地預期入球達 2.81。雖然主隊近期狀況平平（近5場1勝1和3負），但客隊迪亞干因病缺陣兼傳出與教練不和，削弱客方戰力，市場主勝賠率約 1.31-1.42 屬合理反映差距。",
-  "risk": "主隊近期整體狀態欠佳（近5場僅1勝），射門轉化率偏低，高讓球盤（-1.5）存在穿盤風險。",
+  "summary": "布魯日中堅Ordóñez蹠骨骨折缺陣，翼鋒Diakhon因與主帥不和再被棄用，正選亦作出輪換由Potts及Virgili取代Spileers及Lemaréchal；客隊沙勒羅瓦則有Nzita傷缺，而Bernier傷癒復出列後備。近況方面，布魯日各項近5場僅1勝1和3負且今季對前七僅1勝，沙勒羅瓦聯賽亦4輪不勝但近仗進攻仍有入球能力。融合模型與DraftKings對主勝及大2.5球定價接近，惟Bet365及Betfair於讓球盤已更傾向客軍受讓+1.5，反映主隊防守缺陣及輪換下的穿盤隱憂。",
+  "risk": "布魯日今季聯賽主場保持不敗且急需搶分追趕榜首，若客隊沙勒羅瓦重演早前0-3負安德列治的防守崩盤，受讓+1.5及和波選項將面臨較大風險。",
   "src": [
    {
-    "t": "Google 搜尋（中轉站冇畀連結）",
-    "u": "https://www.google.com/search?q=Club%20Brugge%20vs%20Charleroi"
+    "t": "voetbalkrant.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiilTuw4Vnoek2ynOBgq0I6h9R2pMmP94NbufZuG-O8j5in7-qBtSZV2E6meLlPY3U8Ezwm4kfF1QV7Vx-_T0rFjTxl3niCOvJ0apWQ4FeHrTWvCncCMiOT9EJXRfp_VJ82ONKsUsxpJSOpz4PCAnJrJHrT3RZvy7Fnu-JiRNmDEpb1_txdfd7jNz3tM-uoOeDDzFFGoOulDj3ybM2UmjKCybibb22SNRUfG6Hb56jEfgs9ObcBnmTOUJiTDZMeoPGnoqaDD5FXvOO7zNiR2oHmYczyLOFxmhux1UmrigMtSqEHtWv0xn8Reaok6HQe7shUk3lew=="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOdinSKUovUj68ubdFub-4p_AryRA0x2yhmIyI6SnDwomBbALbZV1NyJAYcEtqk1-VfANba8RdzKo6-SaJFPy8WYlqZM-ZwAAUAwKGi96DRDx4_9EUe56J_De4mYkkh0jn46Ah3-voVI49xPnMX8YJIMnbmvGYqOB_w_7UAuMz5xB6XOL-TR_bw8DHIVR2NSzZtwXCYqNf3d9S_cAuypshTM4Ggls="
+   },
+   {
+    "t": "starting11.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbZYZop3w8Kdyxzn6uHXVrWigBGO_nCVegTDqmWn1tvdf4504K3YJQHlT6klzPh_u56kCmKAmX_rMfVtjDJy1KBuqs91CqLNCQPxt4JbV_xT44YktCFhpS"
+   },
+   {
+    "t": "voetbalnieuws.be",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEexG-TuBn_GDHXB-G8n7jqmJQDzXaSEebOt0pxT1OJ09pRX7AWFh6KjoVluEzaZAOIjRqAus3wjAsPqsLULVKhxgce6T-xr0D7V_HfHy6qVvM1NBC5NMHhVLhNp0nPsuBIifkWpzj9jwGziv2U3t9wIDB9suVuc361oLGKJLTlS5hV0KDFBr1LwOmWOj8Fjw=="
    }
   ],
   "p3": [
-   0.69,
-   0.18,
-   0.13
+   0.67,
+   0.19,
+   0.14
   ],
   "ml": null,
-  "lean": [],
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低至中",
+    "o": 1.87
+   }
+  ],
   "auto": true,
-  "asof": "2026-12-26 19:28 HKT",
+  "asof": "2026-12-26 19:43 HKT",
   "lu": false,
   "pv": "99499a",
-  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
   "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "客隊陣容受迪亞干缺陣影響，且面對主場作戰的 Club Brugge 勝算甚低，賠率雖高但不值博。",
+   "s": "和",
+   "view": "值博",
+   "why": "DraftKings開出和波5.75倍（隱含16.4%），明顯高於Bet365的4.75倍；考慮到布魯日近5場僅1勝、今季對前七僅1勝且後防有傷兵及輪換，和局具一定值博空間。",
    "m": "勝負",
-   "o": 8.0,
-   "ev": 0.0044,
-   "ps": 0.1255
+   "o": 5.75,
+   "ev": 0.0053,
+   "ps": 0.1748
   },
   "ou": {
    "line": 2.5,
-   "over": 0.698
+   "over": 0.7
   },
-  "ou_why": "主隊預期進攻火力強大，但過往對賽顯示射正效率有待觀察，綜合雙方近期失球數據，大球概率維持在近七成。",
+  "ou_why": "雙方近期比賽入球及失球數字偏高，主隊近5場各項賽事全數有失球且總入球均達3球或以上，加上中堅Ordóñez傷缺令防線受損；客隊近5場亦有4場總入球達3球或以上，防線面對強隊時較易失波，支持總入球維持大於2.5球的高預期。",
   "flags": [
    {
-    "fact": "迪亞干因病缺陣兼與主帥不和",
-    "side": "客",
+    "fact": "布魯日中堅Ordóñez因蹠骨骨折確定缺陣",
+    "side": "主",
     "impact": "中",
-    "rng": "客 -0.2 至 -0.4 球",
+    "rng": "客 +0.1 至 +0.3 球",
     "tot": [
-     -0.5,
-     0.5
+     0.1,
+     0.3
     ],
-    "src": "VoetbalPrimeur / Voetbal24",
+    "src": "Sportsgambler",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "布魯日公佈正選名單作出輪換，由Potts及Virgili取代Spileers及Lemaréchal正選上陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球",
+    "tot": [
+     0.0,
+     0.0
+    ],
+    "src": "VoetbalNieuws.be",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "布魯日翼鋒Diakhon因與主帥不和再次被棄用，未有列陣",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Voetbalkrant.com",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "沙勒羅瓦球員Nzita因肌肉傷缺陣，Bernier長傷復出列後備",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 +0.1 球",
+    "tot": [
+     0.0,
+     0.0
+    ],
+    "src": "Sportsgambler",
     "date": "2026-12-25",
     "ok": true
    }
@@ -65107,12 +65165,12 @@
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-26 19:28 HKT",
+   "asof": "2026-12-26 19:43 HKT",
    "odds": []
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-25 20:52 HKT",
+   "asof": "2026-12-26 19:28 HKT",
    "lean": [],
    "p3": [
     0.69,
@@ -65122,7 +65180,7 @@
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.7
+    "over": 0.698
    }
   },
   "first": {
