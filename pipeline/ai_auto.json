@@ -69194,5 +69194,100 @@
    }
   },
   "arena_asof": "2026-12-26 08:31 HKT"
+ },
+ "football|2026-12-27T19:00:00Z|Crystal Palace|Arsenal": {
+  "summary": "水晶宮近5場英超1勝2和2負且近3場曾半場領先，但今仗有多達8名球員傷缺（包括主力前鋒馬迪達及沙亞），加上12月屢次於90分鐘失球；阿仙奴於榜首領先6分，惟近5場聯賽僅2勝3和且各項賽事連續8場失球，加上翼鋒沙卡料缺陣並因賽程頻密需要輪換。融合模型與莊家市場的勝負及讓球賠率高度吻合（客勝隱含約69%對模型69.9%），雙方均無明顯高於市場的投注價值。",
+  "risk": "阿仙奴受頻密賽程輪換及沙卡缺陣影響，一旦面對水晶宮密集防守而射正效率不足，客隊未必能輕鬆大勝甚至存在失分風險。",
+  "src": [
+   {
+    "t": "vavel.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwZ9XRcYqyWpVZtB1gQaNlW2aKf3ZKJS8zl7pBSVEffnn8PzLXBNjDxdaSEYLzTrgscR6D2KDSxersEA_8Izw0_kQsvlNXSyRPrLREU2vvsvzKqZU_BAe26FcrQb8yVgVKLHErbmjaVkKx3qVezI7Dqp732DYFT8rK_muqsOhsOnTHIql9b40bASMXpE4Drq6qbztFjOCC9G_Ayy2vesRJuVg_6ZikZQL6JIJ7B-sfiwdhuHj2WHtCSsZ1OtCbOY3P"
+   },
+   {
+    "t": "standard.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVW__-xSZf9bO0uAzDWmJ0rv43j2wIIgnKGTOpbc4ONenJNK4NH_a_UQib1YKxX-eTpCCZ-TJ8KlkWDPdckbqWM2LTSfoOpq2oCCjhMnPY5Ado51My0w1GZT28W_KozuCduk58a4hDgUj9lyUvFwfJrYqQ2a0x5xxVfFKpV-XDGGY94MTjUYGFPqFxfHacxJNCTxAINF0Q6VT0DGKrVLiw8rQHY5iCROBJwIHpssQm2nq3vE_eFse8vJreKUjq012Uwx8PX_H94Z76p9GZPeSwxRGTtEY="
+   },
+   {
+    "t": "tntsports.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaEox95dQzhCgJ6QEmok_NT-ngZ_QoJwLzK_EbcbI9_PK3uRfAIJox_fFZb9vlN8MjhoIolJfDjsqNwtVihBcv-G0OqT9Lvecf2_zog49pUBeZFplXNUrimtdRzitsinCJ7KguTWykITm8h2TDJFMp3xqEO7bWhWfvqAYFAaU4NuHTbsrsR2WqKlXoKo6NmJVQtoDadAhQDKnSMQ=="
+   },
+   {
+    "t": "arsenal.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2dU6IToSf4G0qJUIQ9fYEYTjibklUJlgPF7p9UxBRCzpgPJmxyYKtynEUWx4JNMq4Hv-sQPPZTEuFLm5DIsiPYOS3Fq1Zf56N79CD-J5m7mWKw0LsmmK3iFMgfaDsrP_75oP8_227TNvSxHcHILn_GYWL4D1kfYptOdORusMRIZGg08z7bk9VYyo="
+   }
+  ],
+  "p3": [
+   0.12,
+   0.19,
+   0.69
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 03:14 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "雖然阿仙奴近5場聯賽和了3場且缺少沙卡，但水晶宮同時缺陣8名球員（失去馬迪達、沙亞等核心戰力）且頻頻在比賽末段失守，主勝8.0倍仍難言有足夠支撐。",
+   "m": "勝負",
+   "o": 8.0,
+   "ev": -0.0027,
+   "ps": 0.1247
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.59
+  },
+  "ou_why": "水晶宮缺少主力前鋒馬迪達與沙亞、阿仙奴缺少沙卡，或削弱兩隊前場創造與終結能力；但阿仙奴近8場各項賽事均未能保持清白之身，加上水晶宮後防減員及近期末段失球偏多，總入球仍略傾向大球但空間受限。",
+  "flags": [
+   {
+    "fact": "水晶宮多達8名球員因傷缺陣，包括主力攻擊手馬迪達、沙亞，以及捷維爾、杜哥利、拿臣、Q.添巴、阿哈諾爾與列特（2026-12-26 VAVEL 報導）",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.2 至 -0.4 球（進攻火力大減且防守人手緊絀）",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "VAVEL",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "阿仙奴主力翼鋒沙卡預計因傷缺陣（2026-12-26 VAVEL 報導）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.15 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "VAVEL",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "阿仙奴因賽程頻密預期進行陣容輪換，後衛添巴與沙利巴有望復任正選（2026-12-23 Evening Standard 報導）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客失球預期 -0.1 至 -0.2 球、輪換或令進攻配合微跌",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "Evening Standard",
+    "date": "2026-12-23",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 03:14 HKT",
+   "odds": []
+  }
  }
 }
