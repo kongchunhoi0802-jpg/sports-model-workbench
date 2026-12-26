@@ -68859,5 +68859,200 @@
    "asof": "2026-12-27 00:42 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T17:15:00Z|Oud-Heverlee Leuven|Westerlo": {
+  "summary": "主隊OHL雖獲部分歐洲莊家睇好，但前鋒Ikwuemesi近期離隊轉投紅星，加上Schrijvers、Mirisola及Verlinden等多名中前場球員傷缺，主帥Kuyt今仗亦輪換4名正選，進攻火力或受影響。客隊韋斯達路近5戰輸4場且聯賽作客3連敗，加上仍由暫代主帥Buyens領軍，不過射手Bassette上仗建功重拾狀態並正選披甲。綜合雙方攻防缺陣情況，市場對大2.5球偏保守（56.6%）有一定根據，各盤口暫未見明顯值博優勢。",
+  "risk": "韋斯達路近3場盃賽及聯賽均出現多球交易，若主隊輪換4名正選後防守磨合不足，比賽節奏仍有機會被拖快。",
+  "src": [
+   {
+    "t": "headliner.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsQjI7C7tLPa3twOyih7uEzzgCFvl3W7nZzegPyxUmSj7pZkC101860r_1A_Rg5aRKA6iW9YtDU5H1GfWasx2x1G18kPaa-hVd78HRkjuujWok78TP4Br13ERs5pFIYRn2T7gBGk4n_cQ585Ga9sKohKGoGst0sDavjxifcKtI-_chFqhwEbyWkWVLWwNXZcQq3-y6AJz41FSJf2I_0hxLEqGmhGGjzhGA7Q=="
+   },
+   {
+    "t": "kvcwesterlo.be",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7p9ffrU2lIXPnoQm43GPlcAtJaTho9fu2FLA5hoG8Kpj4spk-lBf8c2crZYXtG1gT5xqGPUdo436oJa6PHYaQc-KCYg70ZYIGhngYLmz38zUDDSNMUOQLpQU0Eb7YaFlcCfaM3kUSbyfltWRrGspjNQ=="
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH73mfv6_eP3hXaI0vpeasZluXTLW8T97rRHF48adR-1ceD2l5gKH0szpar0cWEUIAurTgrOdxTHnLw8C9CUNUNLUi1Ns3ecIwLxzC40uSMp7WPvggHpaBy0gkGl4l4wVemJOj8zIMGJsEvxownvAlSWQ=="
+   },
+   {
+    "t": "voetbalkrant.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt8A2UF31PsRwk0TN6xn8EqkUr22LQAZg0Y-TRzybyttbnmtyx5HNClREmvpqWmMUMZyWAuEIx8Fz6KCjLMVKsbgmxguDrLv9lP1-dOI2JnSaWgvx5H0EcnKTRElr8pzNfFwfxexhWhBZQHWTRzq39AMv5-hIBDTg3e_8YUhfSQWyRqeKXJ8xLU0wNstFZEaEW5EOqi-dfUP4VC6VtBaheDFw3vw0nwKkbsOc="
+   }
+  ],
+  "p3": [
+   0.47,
+   0.26,
+   0.27
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 01:14 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "韋斯達路近5場錄1勝4負且聯賽作客3連敗，加上由無UEFA Pro牌照的暫代主帥領軍，即使主隊有攻擊手缺陣，3.35倍客勝賠率仍欠缺足夠值博空間。",
+   "m": "勝負",
+   "o": 3.35,
+   "ev": -0.1339,
+   "ps": 0.2585
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.57
+  },
+  "ou_why": "OHL失去離隊前鋒Ikwuemesi及傷缺的Schrijvers、Mirisola，削弱前場創造力與入球把握力；雖然韋斯達路近3場賽事防守不穩且均開出大球，但客軍作客啞火風險亦在，整體總入球預期較模型估計保守。",
+  "flags": [
+   {
+    "fact": "OHL主力Schrijvers及Mirisola因傷缺陣，並已確認不在今仗正選名單。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Sporza",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "OHL前鋒Ikwuemesi離隊轉投貝爾格萊德紅星，削弱鋒線兵源與入球能力。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "OH Leuven官網",
+    "date": "2026-12-18",
+    "ok": true
+   },
+   {
+    "fact": "OHL另有Damjanić、Teklab、Osifo、Verlinden傷缺，但後衛Gil停賽期滿復出正選。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.05 球",
+    "tot": [
+     -0.15,
+     0.05
+    ],
+    "src": "KVC Westerlo",
+    "date": "2026-12-25",
+    "ok": true
+   },
+   {
+    "fact": "OHL主帥Kuyt較上輪輪換4個正選（Lawrence、Gil、Verstraete、Yamada），並起用U23小將Bulut列後備。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "Voetbalkrant",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "韋斯達路續由無UEFA Pro牌照的暫代主帥Buyens領軍，球會正物色新帥。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 +0.05 球",
+    "tot": [
+     -0.1,
+     0.05
+    ],
+    "src": "VoetbalPrimeur",
+    "date": "2026-12-15",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "模型預期主隊入1.87球過於樂觀，未計及OHL前鋒Ikwuemesi於2026-12-18離隊轉會，以及主力Schrijvers、Mirisola與Verlinden等於賽前確認傷缺，直接下調主隊入球預期，解釋了市場大2.5隱含機率（56.6%）低於模型（61.9%）的原因。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-27 01:12 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.645
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "OHL主力Schrijvers及Mirisola因傷缺陣",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Sporza",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "OHL另有Damjanić、Teklab、Osifo、Verlinden傷缺；Gil停賽期滿復出",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "KVC Westerlo",
+      "date": "2026-12-25",
+      "ok": true
+     },
+     {
+      "fact": "韋斯達路有Ourega傷缺",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "OHL主帥Kuyt較上輪輪換4個正選（Lawrence、Gil、Verstraete、Yamada），U23小將Bulut列後備",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Voetbalkrant",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "韋斯達路續由無UEFA Pro牌照的暫代主帥Buyens領軍，球會正物色新帥",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "VoetbalPrimeur",
+      "date": "2026-12-15",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
