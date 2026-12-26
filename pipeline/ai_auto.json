@@ -67268,408 +67268,6 @@
   },
   "arena_asof": "2026-12-26 22:54 HKT"
  },
- "football|2026-12-26T20:00:00Z|Newcastle|Man City": {
-  "summary": "紐卡素近況強勢但主力 Wissa 停賽及後防有傷患隱憂；曼城雖然迎來 Haaland 復出，但聯賽作客四場不勝，市場對其勝出有保留，模型或高估了客隊優勢。",
-  "risk": "曼城作客聯賽四場不勝的心理障礙及狀態陰霾，使其作為熱門的可靠性存疑。",
-  "src": [
-   {
-    "t": "tufutbolero.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnwIyQTQziZ7JFeo3TQYxBCzRD2kfUzWNfxRfGGFzF2tr2VpuAji2oBfZkYl-4apJu7gx6KpssfLTRgBElTZ-zEmu0Zb3VoLuoQ8Hic9yDkQn_6MsP6NlDWx_9PmBcdFvdk9gcFVkpbmqwO2AmehDUZiSW-VI4BNVgw0dqAoGJhwm6da376bXz7ofC4gjRcIvvf_coxit8"
-   },
-   {
-    "t": "standard.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsR-wzYC6GEzGd4u20ku-yYuK5HLoUVAPk2C6O0qbEDRA_srP6hwcyRSTSq7XRa0oFpUaWTz5pacRhoiDaq_V-b50HZrSF8byGheQ0GEqOQn1CpX7Sm5YurYE6GsI5hc4ax8kS8Yx6ba7qEV8Jz80Cvcw9UF3pSl95s2lte0l-DYekXPFijsL0cxR1IbvVm7WeD1X1LYQy-REQ_7KMRhsH_ujDs9VeXxz5c0GEZLC2yPZWmsVpyNpp4anxRafIuXVtPmuILVxjWYFi38EQxLHXiVqNDw=="
-   },
-   {
-    "t": "goal.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9e-GhNcNnNrbvBS8Fmq4bdGHprYyWbeit17VhJVj-zChVybnVoyR-mV2UQSaPhy2TC3hCy8HAwSKxt44t2DFdhtP6pfDWYJBnnSAEayLnmRHGULugFfDPVsqkpzsJ9PNEIrJxr7u3qdO_Tw8NCEf08eT2FCdt9PbUvBROf89rPpXXsYflwCQNT2rIlAd9VwBM15BM6BL3vFefhwbmyxqveqzrVfX_zOpFkef5P7rsbw=="
-   },
-   {
-    "t": "onefootball.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHunvinYg0hTfLUlZAkUXAqyPdDoM7zTJArKaFkKv71f2tgo7FVhZKJT5gfitqy4m_oJK6C9Ii3OejeKfDlFteZIizvSUEraGk8unITpBMaQoShqdMKVtvnNXsCdVmSzz9GA4ZElXNopDER3sBru4meMO3gih1hi1DEKmGSWlFgBqgVtzUNFIr50CEFLQ3DOmV4LeqbjDrt1xZ0pBMbJGPfizACLix1ZrvF7O6wQg9QIA=="
-   }
-  ],
-  "p3": [
-   0.28,
-   0.27,
-   0.45
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-26 23:11 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不確定",
-   "why": "雖然曼城作客不穩，但紐卡素失去主力前鋒 Wissa，取勝難度頗高，賠率雖高但風險大。",
-   "m": "勝負",
-   "o": 3.4,
-   "ev": -0.2407,
-   "ps": 0.2233
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.61
-  },
-  "ou_why": "兩隊近期都有入球能力，且紐卡素後防有多名傷兵疑慮，Haaland 復出預計會增加比賽節奏及入球機會。",
-  "flags": [
-   {
-    "fact": "紐卡素 Wissa 停賽，削弱前場攻力",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "tot": [
-     -0.2,
-     -0.1
-    ],
-    "src": "TuFutbolero",
-    "date": "2026-12-25",
-    "ok": true
-   },
-   {
-    "fact": "紐卡素後衛 Burn、Dedić 上陣成疑，後防隱憂",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 +0.1 至 +0.2 球",
-    "tot": [
-     0.1,
-     0.2
-    ],
-    "src": "TuFutbolero",
-    "date": "2026-12-25",
-    "ok": true
-   },
-   {
-    "fact": "曼城聯賽作客四場不勝",
-    "side": "客",
-    "impact": "大",
-    "rng": "客 -0.2 至 -0.3 球",
-    "tot": [
-     0.0,
-     0.0
-    ],
-    "src": "WhoScored.com",
-    "date": "2026-12-26",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "why": "模型未反映曼城近期聯賽作客四場不勝的狀態問題，導致對客勝的勝率估算過於樂觀，市場已反映此風險。"
-   }
-  ],
-  "xp": {
-   "asof": "2026-12-26 23:09 HKT",
-   "odds": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "line": null,
-     "o": 2.05
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "紐卡素：Wissa 停賽，Livramento、Jaouen 傷缺，Burn、Dedić 上陣成疑",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "TuFutbolero",
-      "date": "2026-12-25",
-      "ok": true
-     },
-     {
-      "fact": "曼城：僅 Kovačić 傷缺",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "tot": null,
-      "src": "Evening Standard",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "曼城早前盃賽輪休 Haaland，料今仗復出正選",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "OneFootball",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "紐卡素主帥 Jaissle 聖誕快車期或需輪換",
-      "side": "主",
-      "impact": "小",
-      "rng": "",
-      "tot": null,
-      "src": "Chronicle Live",
-      "date": "2026-12-25",
-      "ok": true
-     },
-     {
-      "fact": "紐卡素近 5 場 4 勝 1 負；曼城近 5 場聯賽 2 勝 3 和",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "TuFutbolero",
-      "date": "2026-12-25",
-      "ok": true
-     }
-    ],
-    "veto": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "why": "曼城聯賽作客 4 場不勝且紐卡素聯賽兩連勝勢強（WhoScored.com，2026-12-26），加上曼城近 5 場聯賽僅 2 勝 3 和而紐卡素近 5 場 4 勝 1 負（TuFutbolero，2026-12-25），對客勝明顯不利。"
-     }
-    ],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-26 08:31 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "conf": "中",
-     "o": 1.909
-    }
-   ],
-   "p3": [
-    0.22,
-    0.23,
-    0.55
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.62
-   }
-  },
-  "first": {
-   "asof": "2026-12-26 04:03 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "和",
-     "conf": "低",
-     "o": 4.1
-    }
-   ],
-   "p3": [
-    0.223,
-    0.231,
-    0.546
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.626
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.29,
-     0.25,
-     0.46
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 3.65
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低",
-      "o": 1.87
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "主勝估計29%，略高於3.65賠率所需嘅27.4%，依據係所附近期聯賽戰績及主場因素。優勢幅度細，而且傷停及戰績摘要欠缺原文核對，信心低。",
-     "m": "勝負",
-     "o": 3.65,
-     "ev": -0.1848,
-     "ps": 0.2233
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.6
-    },
-    "ou_why": "所附摘要指紐卡素後防有確定缺陣及多名傷疑，增加失球風險，但維薩停賽會削弱前場選擇。近期兩場比分摘要不足以證明持續高轉化率，大2.5只作溫和傾向，未達1.53賠率所需門檻。",
-    "summary": "所附消息有最近兩星期內嘅日期，但欠缺原文連結，以下係以摘要內容屬實為前提嘅低信心估計，預計首發亦未能當作正式名單。按紐卡素近五場聯賽四勝一負、今場主場，以及曼城近期表現有起伏嘅摘要，我估客勝為46%，較所列1.909賠率嘅保本機率52.4%低約6.4個百分點，但維薩停賽及主隊後防傷疑限制咗主勝上調幅度。大2.5估計為60%，較1.53賠率嘅保本機率65.4%低約5.4個百分點，因為前線缺席與後防傷疑影響互相抵銷，而且欠缺近期射門、射正及預期入球數據支持更高估值。現有摘要未提供足以解釋市場壓低曼城勝算、而模型又確實漏計嘅已核實事實，因此唔作否決。",
-    "flags": [
-     {
-      "fact": "所附12月25日搜狐摘要指紐卡素前鋒Yoane Wissa停賽，原文及停賽公告連結未提供，影響估算以消息屬實為前提。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.05 至 -0.25 球",
-      "tot": [
-       -0.25,
-       -0.05
-      ],
-      "src": "搜狐（用戶提供摘要）",
-      "date": "2026-12-25",
-      "ok": true
-     },
-     {
-      "fact": "所附12月25日搜狐摘要指利夫拉門托因傷缺陣，伯恩及博特曼上陣成疑，實際缺陣組合及替補安排尚未核實。",
-      "side": "主",
-      "impact": "中",
-      "rng": "客 +0.05 至 +0.35 球",
-      "tot": [
-       0.05,
-       0.35
-      ],
-      "src": "搜狐（用戶提供摘要）",
-      "date": "2026-12-25",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "[{'item': '大小盤門檻', 'detail': 'DraftKings提供嘅大小盤係3.5球，Bet365及題目分析盤係2.5球，兩者賠率不能直接比較，本次ou採用題目指定嘅2.5球。'}, {'item': '市場機率口徑', 'detail': '題目所列市場客勝50.0%與1.909賠率直接換算嘅52.",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.3,
-     0.25,
-     0.45
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 3.65
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.5
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "主勝估計機會率30%，略高於3.65賠率約27.4%的保本率。紐卡素近期聯賽成績支持冷門可能，但後防傷停及維薩停賽令信心偏低。",
-     "m": "勝負",
-     "o": 3.65,
-     "ev": -0.1848,
-     "ps": 0.2233
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.57
-    },
-    "ou_why": "紐卡素後防傷停及成疑球員可能增加曼城入球機會，但維薩停賽削弱主隊攻力；兩邊影響互相抵銷，故大2.5只估略高於均分，未足以支持強烈大球看法。",
-    "summary": "紐卡素近5場聯賽4勝1負，且上一場4-1擊敗賓福特；曼城近況較有起伏，雖然上場聯賽取勝，但提供的資料未足以確認雙方正式首發。紐卡素有維薩停賽及多名後防球員傷缺或成疑，會削弱主隊兩端；曼城亦有高華錫缺陣。我的客勝估值為45%，低於市場去水後約49%，主要因紐卡素近期表現及曼城輪換風險；主勝估值則略高於其賠率保本率。",
-    "flags": [
-     {
-      "fact": "搜狐於2026-12-25報道，紐卡素前鋒維薩停賽；這會削弱主隊可用攻力。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "tot": [
-       -0.3,
-       -0.1
-      ],
-      "src": "搜狐",
-      "date": "2026-12-25",
-      "ok": true
-     },
-     {
-      "fact": "搜狐於2026-12-25報道，紐卡素利夫拉門托及雅烏恩因傷缺陣，伯恩、博特曼及德迪奇上陣成疑；報道未提供成疑球員最終能否上陣。",
-      "side": "主",
-      "impact": "中",
-      "rng": "客 +0.1 至 +0.4 球",
-      "tot": [
-       0.1,
-       0.4
-      ],
-      "src": "搜狐",
-      "date": "2026-12-25",
-      "ok": true
-     },
-     {
-      "fact": "搜狐於2026-12-25報道，曼城高華錫繼續缺陣。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.0 至 -0.2 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "搜狐",
-      "date": "2026-12-25",
-      "ok": true
-     },
-     {
-      "fact": "搜狐於2026-12-25報道，兩隊在聖誕密集賽程下均可能按體能輪換；報道沒有確認具體輪換球員或正式首發。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "兩隊各 -0.2 至 +0.2 球",
-      "tot": [
-       -0.3,
-       0.3
-      ],
-      "src": "搜狐",
-      "date": "2026-12-25",
-      "ok": true
-     },
-     {
-      "fact": "搜狐於2026-12-25報道，紐卡素近5場聯賽4勝1負，曼城近5場賽事表現稍有起伏；此處只作近期狀態背景，未據此推定特定球員缺陣。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "主 +0.0 至 +0.2 球",
-      "tot": [
-       -0.1,
-       0.1
-      ],
-      "src": "搜狐",
-      "date": "2026-12-25",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-26 08:31 HKT"
- },
  "football|2026-12-27T14:00:00Z|Coventry|Chelsea": {
   "summary": "車路士雖有高維爾停賽及占士、夏圖等防線主力傷缺，客場表現亦較反覆，但高雲地利同樣缺少艾禾尼爾、賴特及伊高斯等前中場骨幹，近三輪不勝且或沿用偏保守的三中堅陣式。融合模型與莊家賠率非常接近（客勝 59.9% 對 57.7%，大球 2.5 為 62.3% 對 60.4%），市場已大致反映雙方傷兵因素，盤口未見明顯偏差。",
   "risk": "高維爾停賽及占士傷缺令車路士右路與中路防守重組（預計由拉確斯頂上），若防線適應不良容易出現失誤失球。",
@@ -69175,5 +68773,426 @@
    "asof": "2026-12-27 01:42 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T20:00:00Z|Newcastle|Man City": {
+  "summary": "紐卡素沿用上仗原陣且 Burn 傷癒正選，近 5 場聯賽 4 勝 1 負火力不俗，但前鋒 Wissa 停賽及 Livramento 缺陣削弱陣容深度。曼城僅 Kovacic 傷缺並輪換 2 人，Haaland、Doku 及 Semenyo 等主力悉數正選，惟聯賽作客已 4 場不勝。融合模型睇好客勝（54.5%）及大 2.5（62.6%）高於 DraftKings 盤口，但英系主流莊家客勝賠率已下調至 1.80 至 1.85，加上客隊作客走勢及主隊近況強勢，現時盤口並無足夠值博空間。",
+  "risk": "曼城雖然人腳佔優且僅 Kovacic 缺陣，但聯賽作客 4 場不勝兼近 5 場錄得 3 場和波，一旦破密集效率不足或早段先失球，客軍取分阻力將大增。",
+  "src": [
+   {
+    "t": "oddschecker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNioSdPnVnlnUk8OXK_CwYxXUMQsBaYeeT-WfB75EZCKFFufxAebD4V496vRc46RJz6gIk2T5Rndywaw2LWSUR2ZT1TrmdIm6dcHKroSW1ALsmJ6kRzoYxNC-gMWO1wpFH3n2OMveXocEW89uavcOwKa1bsq_Eg1vP5pIGb34EDwisvN8khmFm_QPc8mCvJDm5ahz5MRUnrbb-Y0ATalx9LNW1rzFwFILESWDI4QVbtVxt-5g="
+   },
+   {
+    "t": "chroniclelive.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKoHOEvGS7ffGn2eeNlf9l4C-7Ul9BswNt79hsC78dAASm-2fjaTC_2acSNENoibwn_2pVbSFbWyLjdOQ6YweQso5GWuxmah2IOqdJ9t9VNWdVuC4eUdgCK7Tf60kDud_b3fVche0s-c9j2Nn6RQHu96TYBRQPrexnEAuA2k7j-hiaWj-W_2yg1yWHh3qBDaNTzaxuXw=="
+   },
+   {
+    "t": "standard.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMx9ZRalcz6F2RTknoV4r14i7qmr49BQocSWjmZk5AFV_HH2UaWVxenD5GX7Zq83D2BIc21u48nfalndbtexsH_rbDJvm_ST6gvXFxytiV8nQM8DdmL0YLM29PXZUqG-aso0ME7EoLcNeteMpo6m18ZKk2qnTMxneaGDqRhbGrxpQps9ufO4c6QcCKqGF3IWFnP1w5IBM6tQIzWf48MN3BgG-0rQwPyuDrl1KaI4I0Az-sazyQeuz9ieA0py388-BUHEJYdUVIX3kdvChPNmgL3NI="
+   },
+   {
+    "t": "mancity.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlkgacuOh-_tP-CfGPr_AkrT8GcecyojV5eOZ5285_ybfSeTV0R8x3TnsKog_nxsInqV2ntG1Q5k0-gcKer1zlX6n5vr0Z6Xe8I8XMVnZGQtqae6YsNc4JGbaBvNvU2huIKL7XXyJpQLkTMuUp2HXxOZT-0j54C61dsvePm7l-"
+   }
+  ],
+  "p3": [
+   0.24,
+   0.24,
+   0.52
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 03:00 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "雖然曼城聯賽作客 4 場不勝且紐卡素近 5 場 4 勝 1 負，但主隊今仗缺少停賽嘅 Wissa 及傷缺或存疑嘅 Livramento，而曼城主力陣容接近完整，3.8 賠率隱含 25.2% 勝率已高於模型預期嘅 22.3%，冷門難言被低估。",
+   "m": "勝負",
+   "o": 3.8,
+   "ev": -0.1513,
+   "ps": 0.2233
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.59
+  },
+  "ou_why": "兩隊前線均具入球能力，包括 Haaland、Doku、Semenyo 及 Barnes 等主力皆正選披甲，加上兩隊近期各有 4-1 及 2-1 嘅高入球賽事支持入球節奏偏快；不過主隊缺少停賽嘅 Wissa 而後防有 Burn 傷癒復出，加上過往經驗顯示不宜過度高估大球，總入球預期略為下調至稍偏大。",
+  "flags": [
+   {
+    "fact": "紐卡素前鋒 Wissa 停賽缺陣，已公佈正選名單亦不見其名，改由 Fernandez-Pardo 領銜前線。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "tot": [
+     -0.25,
+     -0.05
+    ],
+    "src": "Oddschecker",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "紐卡素後衛 Livramento 及門將或守將 Jaouen 傷缺或存疑，二人皆未列已公佈正選名單。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主失球 +0.05 至 +0.15 球",
+    "tot": [
+     0.05,
+     0.15
+    ],
+    "src": "Oddschecker",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "紐卡素沿用上仗正選原陣，Burn 傷癒復出並正選上陣，Dedić 復出列後備，Botman 續任後備。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主失球 -0.05 至 -0.15 球",
+    "tot": [
+     -0.15,
+     0.0
+    ],
+    "src": "Chronicle Live",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "曼城僅 Kovacic 因足踝傷缺陣，其餘主力包括 Haaland、Doku、Dias 及 Donnarumma 悉數正選。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.0 至 +0.1 球",
+    "tot": [
+     0.0,
+     0.1
+    ],
+    "src": "Evening Standard",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "曼城正選陣容輪換 2 人，由 Bouaddi 及 Semenyo 復任正選，Ndiaye 及 Cherki 退居後備。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 +0.1 球",
+    "tot": [
+     -0.05,
+     0.1
+    ],
+    "src": "Manchester City FC",
+    "date": "2026-12-26",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 02:58 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 1.952
+    },
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.625
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "紐卡素 Wissa 停賽；Livramento、Jaouen 傷缺或存疑",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Oddschecker",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "紐卡素 Burn 傷癒正選，Dedić 復出列後備，沿用上仗正選原陣（Botman 續任後備）",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Chronicle Live",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "曼城僅 Kovacic 因足踝傷缺陣",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Evening Standard",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "曼城輪換 2 人，Bouaddi、Semenyo 復任正選，Ndiaye、Cherki 列後備",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Manchester City FC",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "曼城聯賽作客 4 場不勝",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "why": "2026-12-26 WhoScored 指曼城聯賽作客 4 場不勝，加上 2026-12-26 Soccerway 指曼城聯賽近 5 場僅 2 勝 3 和，而紐卡素聯賽近 5 場 4 勝 1 負，且 Burn 傷癒正選並沿用上仗原陣（2026-12-26 Chronicle Live），對客勝推介明顯不利。"
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-26 23:11 HKT",
+   "lean": [],
+   "p3": [
+    0.28,
+    0.27,
+    0.45
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.61
+   }
+  },
+  "first": {
+   "asof": "2026-12-26 04:03 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "和",
+     "conf": "低",
+     "o": 4.1
+    }
+   ],
+   "p3": [
+    0.223,
+    0.231,
+    0.546
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.626
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.29,
+     0.25,
+     0.46
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 3.65
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 1.87
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "主勝估計29%，略高於3.65賠率所需嘅27.4%，依據係所附近期聯賽戰績及主場因素。優勢幅度細，而且傷停及戰績摘要欠缺原文核對，信心低。",
+     "m": "勝負",
+     "o": 3.65,
+     "ev": -0.1848,
+     "ps": 0.2233
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.6
+    },
+    "ou_why": "所附摘要指紐卡素後防有確定缺陣及多名傷疑，增加失球風險，但維薩停賽會削弱前場選擇。近期兩場比分摘要不足以證明持續高轉化率，大2.5只作溫和傾向，未達1.53賠率所需門檻。",
+    "summary": "所附消息有最近兩星期內嘅日期，但欠缺原文連結，以下係以摘要內容屬實為前提嘅低信心估計，預計首發亦未能當作正式名單。按紐卡素近五場聯賽四勝一負、今場主場，以及曼城近期表現有起伏嘅摘要，我估客勝為46%，較所列1.909賠率嘅保本機率52.4%低約6.4個百分點，但維薩停賽及主隊後防傷疑限制咗主勝上調幅度。大2.5估計為60%，較1.53賠率嘅保本機率65.4%低約5.4個百分點，因為前線缺席與後防傷疑影響互相抵銷，而且欠缺近期射門、射正及預期入球數據支持更高估值。現有摘要未提供足以解釋市場壓低曼城勝算、而模型又確實漏計嘅已核實事實，因此唔作否決。",
+    "flags": [
+     {
+      "fact": "所附12月25日搜狐摘要指紐卡素前鋒Yoane Wissa停賽，原文及停賽公告連結未提供，影響估算以消息屬實為前提。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.05 至 -0.25 球",
+      "tot": [
+       -0.25,
+       -0.05
+      ],
+      "src": "搜狐（用戶提供摘要）",
+      "date": "2026-12-25",
+      "ok": true
+     },
+     {
+      "fact": "所附12月25日搜狐摘要指利夫拉門托因傷缺陣，伯恩及博特曼上陣成疑，實際缺陣組合及替補安排尚未核實。",
+      "side": "主",
+      "impact": "中",
+      "rng": "客 +0.05 至 +0.35 球",
+      "tot": [
+       0.05,
+       0.35
+      ],
+      "src": "搜狐（用戶提供摘要）",
+      "date": "2026-12-25",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "[{'item': '大小盤門檻', 'detail': 'DraftKings提供嘅大小盤係3.5球，Bet365及題目分析盤係2.5球，兩者賠率不能直接比較，本次ou採用題目指定嘅2.5球。'}, {'item': '市場機率口徑', 'detail': '題目所列市場客勝50.0%與1.909賠率直接換算嘅52.",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.3,
+     0.25,
+     0.45
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 3.65
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.5
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "主勝估計機會率30%，略高於3.65賠率約27.4%的保本率。紐卡素近期聯賽成績支持冷門可能，但後防傷停及維薩停賽令信心偏低。",
+     "m": "勝負",
+     "o": 3.65,
+     "ev": -0.1848,
+     "ps": 0.2233
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.57
+    },
+    "ou_why": "紐卡素後防傷停及成疑球員可能增加曼城入球機會，但維薩停賽削弱主隊攻力；兩邊影響互相抵銷，故大2.5只估略高於均分，未足以支持強烈大球看法。",
+    "summary": "紐卡素近5場聯賽4勝1負，且上一場4-1擊敗賓福特；曼城近況較有起伏，雖然上場聯賽取勝，但提供的資料未足以確認雙方正式首發。紐卡素有維薩停賽及多名後防球員傷缺或成疑，會削弱主隊兩端；曼城亦有高華錫缺陣。我的客勝估值為45%，低於市場去水後約49%，主要因紐卡素近期表現及曼城輪換風險；主勝估值則略高於其賠率保本率。",
+    "flags": [
+     {
+      "fact": "搜狐於2026-12-25報道，紐卡素前鋒維薩停賽；這會削弱主隊可用攻力。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "tot": [
+       -0.3,
+       -0.1
+      ],
+      "src": "搜狐",
+      "date": "2026-12-25",
+      "ok": true
+     },
+     {
+      "fact": "搜狐於2026-12-25報道，紐卡素利夫拉門托及雅烏恩因傷缺陣，伯恩、博特曼及德迪奇上陣成疑；報道未提供成疑球員最終能否上陣。",
+      "side": "主",
+      "impact": "中",
+      "rng": "客 +0.1 至 +0.4 球",
+      "tot": [
+       0.1,
+       0.4
+      ],
+      "src": "搜狐",
+      "date": "2026-12-25",
+      "ok": true
+     },
+     {
+      "fact": "搜狐於2026-12-25報道，曼城高華錫繼續缺陣。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.0 至 -0.2 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "搜狐",
+      "date": "2026-12-25",
+      "ok": true
+     },
+     {
+      "fact": "搜狐於2026-12-25報道，兩隊在聖誕密集賽程下均可能按體能輪換；報道沒有確認具體輪換球員或正式首發。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "兩隊各 -0.2 至 +0.2 球",
+      "tot": [
+       -0.3,
+       0.3
+      ],
+      "src": "搜狐",
+      "date": "2026-12-25",
+      "ok": true
+     },
+     {
+      "fact": "搜狐於2026-12-25報道，紐卡素近5場聯賽4勝1負，曼城近5場賽事表現稍有起伏；此處只作近期狀態背景，未據此推定特定球員缺陣。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "主 +0.0 至 +0.2 球",
+      "tot": [
+       -0.1,
+       0.1
+      ],
+      "src": "搜狐",
+      "date": "2026-12-25",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-26 08:31 HKT"
  }
 }
