@@ -2363,5 +2363,38 @@
 "ev": 0.0559,
 "ps": 0.5415,
 "t": "2026-12-26T13:12Z"
+},
+"nba|2026-12-27T03:30:00Z|Los Angeles Clippers|Memphis Grizzlies": {
+"sp": "nba",
+"utc": "2026-12-27T03:30:00Z",
+"m": "勝負",
+"s": "客勝",
+"line": null,
+"o": 1.31,
+"ev": 0.0501,
+"ps": 0.8016,
+"t": "2026-12-26T15:01Z"
+},
+"nba|2026-12-26T18:00:00Z|Washington Wizards|Portland Trail Blazers": {
+"sp": "nba",
+"utc": "2026-12-26T18:00:00Z",
+"m": "勝負",
+"s": "客勝",
+"line": null,
+"o": 1.47,
+"ev": 0.0393,
+"ps": 0.707,
+"t": "2026-12-26T15:01Z"
+},
+"football|2026-12-27T14:00:00Z|Coventry|Chelsea": {
+"sp": "football",
+"utc": "2026-12-27T14:00:00Z",
+"m": "勝負",
+"s": "客勝",
+"line": null,
+"o": 1.72,
+"ev": 0.0298,
+"ps": 0.5987,
+"t": "2026-12-26T15:01Z"
 }
 }
