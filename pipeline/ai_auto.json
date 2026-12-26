@@ -65843,5 +65843,126 @@
    "asof": "2026-12-26 20:44 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T15:00:00Z|Falkirk|Dundee United": {
+  "summary": "法爾科克雖排第 4 且主場 5 場不敗，但近 5 場各項賽事不勝（3 和 2 負）兼有多達 7 名球員傷疑，陣容深度受壓；登地聯近 3 場贏 2 場升上第 5，惟 Cameron 手術後長休約 12 週，Ferry 及 Farrugia 亦上陣成疑。盤口方面，DraftKings 開出主勝 2.5、客勝 2.55，其餘主流莊家普遍輕微傾向客勝（2.40 至 2.54），與融合模型（主 34.0%、和 26.6%、客 39.4%）相當接近，市場已大致反映基本面，未見明顯錯價。",
+  "risk": "官方正選陣容尚未公佈，法爾科克 7 名傷疑球員最終復出人數及登地聯不穩的防守表現將直接影響賽果與入球走勢。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBDObeVZuE3U1ikH2NjuQ-cxa26ysO62LAY-tlDlc6J3UGMxGr5anCi-HLq42mFi_LpND8wZsaH16LZ3XMqOBgX6w5u9pinJDcRCqotuhDDTjSNbMuxg-eDV9OsV49A1dDnvtv0mOekXh4wvRE2YTKrZbRpmIFLY5aaqDqPca37xJWdKRlZVyxvVSCm8cl69P6lDHFN4lqKvxmMKl79JGzsQ3P8TKKg0Gk8I_L5uPa"
+   },
+   {
+    "t": "thestatszone.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLOCweQhpoMwijR0htfR9crpHoi_qay9-pUa7yNkvKAw2DAj8TfL6SW-e4TEftd-JrI6M1nU_vAmog5ZIDlDBcT3zdURZItYoxrplrGY3S8_AU08k3gLp7yFuMOi6gqQ5tVGFLScrwHGIwrXKy7U59YJ0g3RpgA3ElXDtfo_iE9IImTZl8561LvMBtMLLI"
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbrv-LnT3fRvIRRUJUdRaDLlR9z1xdxLVpMY6c9gIAMdLOq0us2HkxEoiSd8tjEeCQ9x-xUvI6Dl-kpLPeAUWBCxwBNCMNEGHby6MhpwqTrbJra8qM5gWoV92xHQ8adKOkR498yAZ23PdbbzHtnkQECNWjXVJdIwJy6Q=="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEYqp2tOxMM5vkMiUFQ36gQxmKeV3AJYNJ6mTpAui0USQR16J45-BVHgPKkJVCeYLBKISh-bSgsLLuOplaMoq-ugm9lf4yLdEreCtSxAs__cv63RsNe0GzR6iAN3dnpsVFyFyVqYriDEdV6vwBnrkMGMUMxOsvMkStFKyi-r07-4D0UDpzTS74PraWNbJ49IL-BOPjzrscuGSAh0yJMUODM8yBhTgH5FkGUGsa3KkdhA=="
+   }
+  ],
+  "p3": [
+   0.33,
+   0.27,
+   0.4
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-26 20:59 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "DraftKings 客勝 2.55 較部分主流莊家（2.40 至 2.50）略高，配合法爾科克 7 人傷疑及近 5 場不勝有一定支持；但登地聯亦有 Cameron 長休及 Ferry、Farrugia 傷疑，加上近期曾大敗 2-7 及 0-3，表現波動令客勝值博率受限。",
+   "m": "勝負",
+   "o": 2.55,
+   "ev": 0.0053,
+   "ps": 0.3942
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.58
+  },
+  "ou_why": "登地聯近 5 場共失 12 球（曾單場失 7 球及 3 球），防守波動令市場將大 2.5 球壓低至 1.57；惟法爾科克近 5 場僅入 4 球兼有 7 名球員傷疑，實際入球轉化效率未必足以支撐模型 1.9 球的高預期。",
+  "flags": [
+   {
+    "fact": "法爾科克有 7 名球員列為傷疑（Spencer、Strain、Henderson、Tanser、Adams、Barbrook、McLeod），上輪門將 Bain 傷癒復出而 McCann 頂替 Tanser。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "tot": [
+     -0.3,
+     0.1
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "登地聯球員 Cameron 手術後預計休戰約 12 週，確定缺陣今仗。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "Dave.Sport",
+    "date": "2026-12-24",
+    "ok": true
+   },
+   {
+    "fact": "登地聯球員 Ferry 及 Farrugia 列為傷疑，而會方已確認 1 月簽入左閘 Matias Rale，Ferry 料將離隊。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "登地聯球員 Forbes 今仗若領黃牌，下場對登地打吡將會停賽，或影響防守攔截尺度。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 0 球",
+    "tot": [
+     0.0,
+     0.1
+    ],
+    "src": "Dave.Sport",
+    "date": "2026-12-24",
+    "ok": true
+   },
+   {
+    "fact": "登地聯上輪輪換 3 人，包括 Tait 停賽復出及 Bennie 任正選。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.05 至 +0.15 球",
+    "tot": [
+     0.0,
+     0.15
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-26",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 20:59 HKT",
+   "odds": []
+  }
  }
 }
