@@ -59711,95 +59711,6 @@
    "odds": []
   }
  },
- "football|2026-12-26T16:15:00Z|Avellino|Juve Stabia": {
-  "summary": "Avellino近期排第5，主場迎戰排第17兼有客迷禁入影響嘅Juve Stabia。主隊有Favilli等人傷缺但Izzo復出，客隊Sandrucci等缺陣，實力與主場之利令主勝受捧。",
-  "risk": "主隊近期防守轉化率與射正效率偶有不穩，防範領先後遭迫和。",
-  "src": [
-   {
-    "t": "tuttoavellino.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeaqPkZZHs4pw5Tn_lz3cJtAYSE1Vsk3RXKSpa4m5Z-enme-Dof0P_jIV1dmcu1MdbGT4e1GHyMLJz9Jh0vRkQVnHhDye5QrMsrADaF9mlBVlkpy-8iE-1S7NyCtRC6DdQJrfc6SzPj3nxVeHUTnuMOhwg6VXC7AjIQO2Qil9x9Wt_ScoohC9XegpkljREote4slf2ri50upiFy-ADeAFC9snCC9FdcJSyQSe5x0fkC3kNGcYf36vtrb-0FahT-QPmRp7NNfZpc2g="
-   },
-   {
-    "t": "anteprima24.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoRHp0Fo2TtTsb7ehtj7zYew73Qhso21gNdR-Arn64VVuMbmxRRhTj-CMZoPovHb663iEuhOcMpB3sJSO9UKeCsBIZDdl_FZ358OvcGIPp-QN9cFokWojeGf4ueOBW6UWl73gC3nlkJoWZxooMJQjAhg1iOKJZmPhWVj-Fxy5sY6ZYMxTAHg=="
-   },
-   {
-    "t": "pronosticideiguerrieri.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQjxVM_3cdPwq1WuVO0Bvl9HMrr-hyHXj40PcvxXklFQGW0Nc8GMYUYHwQbDUV3jnSzOrlzvwIJ3ypY-8MIYxewmxC9AUL3xWfEAJyYF5dWMyqAGxmsreyew9McXiZRs5smrDnFwX-yO7-DAw="
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7HkeW0O2Y-po1XIIUgvaq9uKYYtXpauDB_dxYn3GmQVRLhZb5A5QGtzUDJd2ZOWLEZniRSFuhnpj2yl1BqW9c_XwlMlJkxOuSN4a6OouNKeftJNB60HDlwWdGhtyf-VaJ2SOG-jJXf9ceRShcl2dr6x5WApDn-nQdLtXDnFCWezNxT6sWtrZVu9D8p3njcjiiMnk="
-   }
-  ],
-  "p3": [
-   0.5,
-   0.27,
-   0.23
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "conf": "中",
-    "o": 1.87
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-26 00:30 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "客隊近況平平且有客場球迷禁入劣勢，作客難寄厚望。",
-   "m": "勝負",
-   "o": 3.95,
-   "ev": -0.1184,
-   "ps": 0.2232
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.54
-  },
-  "ou_why": "兩軍近期賽事頻現失球，主隊防線缺陣加上客隊前鋒Di Nardo狀態不俗，預期雙方對攻下總入球偏向大球。",
-  "flags": [
-   {
-    "fact": "Avellino後防陣容受損（Missori、Di Bitonto、Favilli傷缺），影響防守穩健度。",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "tot": [
-     0.1,
-     0.3
-    ],
-    "src": "Tutto Avellino",
-    "date": "2026-12-24",
-    "ok": true
-   },
-   {
-    "fact": "Juve Stabia作客無球迷打氣（客迷被禁入場），削弱客場氣勢。",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球",
-    "tot": [
-     -0.1,
-     0.0
-    ],
-    "src": "TuttoB",
-    "date": "2026-12-24",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-26 00:30 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-26T15:00:00Z|Leicester|AFC Wimbledon": {
   "summary": "李城主場強勢兼有Lundstram及Riis病癒復出，雖然有幾位球員傷缺及曾有病菌潮，但整體實力與近況明顯優於客隊溫布頓。溫布頓面對嚴重傷兵潮且近況低迷、作客乏力，主勝優勢相當明顯。",
   "risk": "李城陣中有多名傷兵及曾受病菌潮影響，可能影響體能及陣容完整度。",
@@ -68554,5 +68465,225 @@
    "asof": "2026-12-26 23:41 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T16:15:00Z|Avellino|Juve Stabia": {
+  "summary": "艾維連奴排第 5 但近 5 場僅 1 勝 2 和 2 負，今仗雖有 Di Bitonto、Favilli、Fila 及 Missori 傷缺，但傷癒的 Izzo 與 Faticanti 復出任正選穩固中後場；祖雲斯塔比亞排第 17（受扣 4 分影響），近 5 場 2 勝 1 和 2 負，亦有 Douglas、Pietrangeli、Sandrucci 等缺陣。融合模型與莊家開出的主勝（約 50.6% 至 51.5%）及讓球盤（-0.5）非常接近，加上主流外圍大球賠率已降至 1.80 左右，市場與模型之間並無明顯價值落差。",
+  "risk": "艾維連奴近期贏波效率偏低且前線輪換深度受損，若未能在主場盡早打開紀錄，戰局容易陷入膠著或受尾段突發變數影響。",
+  "src": [
+   {
+    "t": "ottopagine.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDuyR4OitxUpV6FVgXIumVDyXABZb1A-O5a1Ec8hvUqNewBnV7hZiobJvtsOxXnDrmhFxqbCmGyvFbdgWu82POLlCFsphXEV9c7fB8sil8suIzFBtsoUiuJg4bftYwnEVRRK58t1k7btt_o0oIijokbHalBMWG1CjxjFGGK_4VXtE_oxiomVzIlOZaVplb2iljIJicCz_DGy6jmLIrgQHHO3tkSLiERm8ot9UYHOg="
+   },
+   {
+    "t": "tuttocampo.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGBDCHD_h9V-CP2_iXVvIs4TzKUZxis1ssqb2MmXRHihqS4sN4FZV00eGuUrH97i4bF_hq4yUNWtGGVuFoGJQcPkhyCKM6iif6cT3AfD3n9qGIkDLpmfukhPrrQ7V53b9PuwjXJKJyFyFFGi0HtZB3IHXjqMYxFcJcY7kIP9_pqGnpdHH1kg28qLZyyhZLpf-2hTbIkCAVPBn4HSKZ"
+   },
+   {
+    "t": "tuttomercatoweb.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdTI0MxO0I0fbU2hZxwnLZqFXy0u2kMcxvdv4dDYcQsAwX4qvHw9KxhS2yEzhyl0asV8A8m7sZBoaoUNKiDUk0t0ng29AfrwdiI-lRyOq7sH5ajL1XDC43AjyOxcQ7tVIUfoio5MTNbE3KQqIprv-C-s-OyWXlEZ3ULdJUc-A4xEC0MTYmYMY51v5FSQqfskiXaqibpKON4D9JJeU="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu7cZFtN2wkpd1m6DJoITL_3If83TM_E6gnigingIkRUFV2F00n3ShOwY-PYhSvf9IXFOM5vIaNyzavcBhZN5SJQhM_u7sAosWqZ7dE9JjX_FL2auaR0VEigFhy6jvVGjpS07kuU_1VxcSOl_zsA5_qBlliSKpT3svJoakcHG0iX6w3X5aYzFfur8bsUKGM1TTEA8vbyPp7-VRRS8nTSP7US9ohmg="
+   }
+  ],
+  "p3": [
+   0.495,
+   0.275,
+   0.23
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-26 23:58 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "艾維連奴近 5 場只得 1 勝且有 4 名球員傷缺，而祖雲斯塔比亞排名受扣 4 分壓低；但主隊有 Izzo 與 Faticanti 復出正選及逾 1.2 萬球迷坐鎮，客隊亦剛負曼圖亞終止不敗兼有兵源缺損，4.3 倍客勝與模型（22.3%）接近，未算明顯被低估。",
+   "m": "勝負",
+   "o": 4.3,
+   "ev": -0.0403,
+   "ps": 0.2232
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.515
+  },
+  "ou_why": "艾維連奴有 Favilli 及 Fila 等進攻球員缺陣，同時中後場主力 Izzo 及 Faticanti 復出正選有助收緊防守，下調了總入球上限；不過祖雲斯塔比亞防線亦有球員缺陣且上輪失 2 球，令總入球維持略偏大但接近五五波的走勢。",
+  "flags": [
+   {
+    "fact": "艾維連奴球員 Di Bitonto、Favilli、Fila、Missori 傷缺（2026-12-26 公佈）",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.25 球",
+    "tot": [
+     -0.25,
+     0.0
+    ],
+    "src": "Ottopagine",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "艾維連奴將傷癒的後衛 Izzo 及中場 Faticanti 輪換納入正選名單（2026-12-26 公佈）",
+    "side": "主",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.05
+    ],
+    "src": "TUTTOmercatoWEB",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "祖雲斯塔比亞球員 Douglas、Pietrangeli、Sandrucci 等缺陣（2026-12-26 公佈）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "tot": [
+     -0.15,
+     0.1
+    ],
+    "src": "Tuttocampo",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "祖雲斯塔比亞因被扣 4 分排第 17 位並已向 CONI 上訴求追回 2 分，實際戰力略高於聯賽排名所示（2026-12-22 公佈）",
+    "side": "客",
+    "impact": "小",
+    "rng": "主客各 ±0.05 球",
+    "tot": [
+     0.0,
+     0.0
+    ],
+    "src": "TUTTOmercatoWEB",
+    "date": "2026-12-22",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-26 23:56 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.87
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "艾維連奴有 Di Bitonto、Favilli、Fila、Missori 四名球員傷缺",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Ottopagine",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "祖雲斯塔比亞有 Douglas、Pietrangeli、Sandrucci 等球員缺陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Tuttocampo",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "兩隊均無球員停賽",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "TUTTOmercatoWEB",
+      "date": "2026-12-22",
+      "ok": true
+     },
+     {
+      "fact": "艾維連奴輪換傷癒的 Izzo 及 Faticanti 出任正選",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "TUTTOmercatoWEB",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "艾維連奴主場門票售罄，預計逾 1.2 萬主隊球迷入場",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Ottopagine",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-26 00:30 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "中",
+     "o": 1.87
+    }
+   ],
+   "p3": [
+    0.5,
+    0.27,
+    0.23
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.54
+   }
+  },
+  "first": {
+   "asof": "2026-12-26 00:30 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "中",
+     "o": 1.87
+    }
+   ],
+   "p3": [
+    0.5,
+    0.27,
+    0.23
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.54
+   }
+  },
+  "stage": "late"
  }
 }
