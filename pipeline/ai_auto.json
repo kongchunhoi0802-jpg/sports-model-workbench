@@ -69289,5 +69289,114 @@
    "asof": "2026-12-27 03:14 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-27T11:30:00Z|Modena|Palermo": {
+  "summary": "意乙榜首大戰由次席 Modena 主場對榜首 Palermo，兩隊僅差兩分。主隊有中場 Giuseppe Caso 因十字韌帶傷患缺陣，但 Brugman 解禁復出；客軍剛以 5-0 大勝但後衛 Magnani 有傷疑慮。融合模型與莊家賠率非常接近（主勝約 41%–41.7%，客勝約 28.2%–28.6%），盤口已大致反映雙方基本面，暫無明顯投注優勢。",
+  "risk": "榜首大戰臨場節奏難以預測，若 Magnani 最終缺陣或雙方早段出現入球，比賽有機會脫離謹慎格局。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Modena%20vs%20Palermo"
+   }
+  ],
+  "p3": [
+   0.415,
+   0.305,
+   0.28
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 04:28 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "Palermo 賠率達 3.3（交易所高見 3.6）且上仗大勝 5-0 攻力強橫，但融合模型客勝率 28.2% 與莊家隱含 28.6% 相若，加上防線主力 Magnani 存傷疑慮及主隊主場連勝強勢，未見明顯被低估。",
+   "m": "勝負",
+   "o": 3.3,
+   "ev": -0.0682,
+   "ps": 0.2824
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.515
+  },
+  "ou_why": "Palermo 上仗攻入 5 球加上後衛 Magnani 有傷疑慮令入球預期略升，但 Modena 缺少中場 Giuseppe Caso 而 Brugman 復出有助穩固中場，加上榜首大戰節奏或較謹慎，整體總入球只略高於五成而未算明顯偏大。",
+  "flags": [
+   {
+    "fact": "Modena 中場 Giuseppe Caso 因十字韌帶傷患缺陣（2026-12-26 公佈）",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "tot": [
+     -0.15,
+     0.0
+    ],
+    "src": "Flashscore.it",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "Modena 中場 Brugman 解禁復出，教練 Galloppa 或在 4-3-2-1 與 4-2-3-1 之間調整陣式（2026-12-26 公佈）",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "tot": [
+     0.0,
+     0.1
+    ],
+    "src": "Mediagol",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "Palermo 後衛 Magnani 賽前有傷疑慮，上陣成疑（2026-12-26 公佈）",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "tot": [
+     0.05,
+     0.15
+    ],
+    "src": "Mediagol",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "Palermo 門將 Manfredi Nespola 因手部創傷缺陣，預計由 Perin 把關（2026-12-26 公佈）",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 0 至 -0.05 球",
+    "tot": [
+     0.0,
+     0.05
+    ],
+    "src": "PalermoFC.com",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "此戰為意乙榜首大戰，第 2 位 Modena 對第 1 位 Palermo 僅差兩分（2026-12-26 公佈）",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "兩隊各 -0.05 至 +0.05 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Mediagol",
+    "date": "2026-12-26",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 04:28 HKT",
+   "odds": []
+  }
  }
 }
