@@ -43145,5 +43145,147 @@
   "v": 2,
   "ai": null,
   "ait": 3
+ },
+ "football|2026-12-26T16:15:00Z|Avellino|Juve Stabia": {
+  "sp": "football",
+  "utc": "2026-12-26T16:15:00Z",
+  "lg": "意乙",
+  "home": "Avellino",
+  "away": "Juve Stabia",
+  "res": [
+   6,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.833,
+    "ps": 0.506,
+    "pnl": 0.833,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 10 比 4，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.65,
+    "ps": 0.2708,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 10 比 4。打和本身就難估。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 4.3,
+    "ps": 0.2232,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 10，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.5396,
+    "pnl": 0.769,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 14 次，入咗 6 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.0,
+    "ps": 0.4604,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 14 次，比賽好開放，模型低估咗入球。模型估呢注有 46% 會中，即係本身都有 54% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.769,
+    "ps": 0.5184,
+    "pnl": 0.769,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 10 比 4，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.952,
+    "ps": 0.4816,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 4 比 10，對手表現好啲，模型高估咗呢邊。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "17",
+    "shotsOnTarget": "10",
+    "wonCorners": "3",
+    "possessionPct": "55.6",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "18",
+    "shotsOnTarget": "4",
+    "wonCorners": "5",
+    "possessionPct": "44.4",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "19'",
+    "Goal",
+    "Raffaele Russo (US Avellino) Goal at 19'"
+   ],
+   [
+    "36'",
+    "Goal",
+    "Walid Cheddira (US Avellino) Goal at 36'"
+   ],
+   [
+    "44'",
+    "Goal",
+    "Walid Cheddira (US Avellino) Goal at 44'"
+   ],
+   [
+    "73'",
+    "Goal",
+    "Raffaele Russo (US Avellino) Goal at 73'"
+   ],
+   [
+    "79'",
+    "Goal",
+    "Brando Moruzzi (US Avellino) Goal at 79'"
+   ],
+   [
+    "90'+1'",
+    "Goal",
+    "Luca Pandolfi (US Avellino) Goal at 90'+1'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
