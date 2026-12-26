@@ -67268,370 +67268,6 @@
   },
   "arena_asof": "2026-12-26 22:54 HKT"
  },
- "football|2026-12-26T17:30:00Z|Hull|Liverpool": {
-  "summary": "利物浦雖然在拆禮物日有 8 連勝往績且剛取兩連勝，但目前傷停與體能危機嚴重：Araujo 停賽，Gravenberch、Bradley、Ekitike、Endo 及 Jaros 傷缺，隊內更爆病菌令 Van Dijk 與 Jacquet 上陣成疑，11 日踢 4 場亦迫使後防輪換。侯城雖然同樣有 McBurnie 及 Coyle 等人缺陣，但今季英超主場保持不敗、近 5 場聯賽 3 勝 1 和 1 負且僅小負曼城 1-2。融合模型仍給予客讓 -1.5 達 47.0%（DraftKings 客勝 1.465），明顯高於 Bet365／Betfair 退盤至 -1.0 及客勝 1.57-1.59 的市場警覺，故需下調紅軍勝率。",
-  "risk": "正式首發尚未公佈，若 Van Dijk 與 Jacquet 最終克服病菌如期正選，利物浦防線穩定度將遠高於預期；另需防範尾段紅牌或高效率反擊拉開比數。",
-  "src": [
-   {
-    "t": "thisisanfield.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGUGRSCP_Qq5cvg0ByHG6pHUM6B5m45SkjDEFY_cpEU4tVG7NzYJPx7FGU0Z-6BQInExcl1uxbjOGyM_j-W1eUMT_9sdFMxukqybTF3ZaLzxwZzfhC24gwIc0zQB0OE4blyjoyKCiNnPRTKgNdNcuKznIhcICQMdSIiBAkOxjewY-BPlWOHFYJ7SLh0DW2gh9rMoXrlysu-tI="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYGnPcua7mD9bH7Dnzy8zlC1KH4HwFdbshK2ENxpFe_hoKuMmaMTZdV6-uhJCUmicLlPXLlZ3Z_64b739CXpOeIvcPSK4s7F592REhbYsszN9A7jHT6hAaciIlHU1skAi4ro8vvUgm3ndrgOZpF3KQFGGxNQkb_skHCNkUfAuf-xxJh93cnXVgGOVVwZR_BYLdpA2VgutJMZWV0pTg3io="
-   },
-   {
-    "t": "bolavip.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfBWHGpssInwzgMPgbkNM7LWJzrg50GR9dsaddLkD7M7Gk46GEogf7I7Q-Q0BBwbon3niOxemawJrsjSw8EN_hhS8ECUyfaQfxKlqlCmJ2nlzdXKKf-DQL8UiLtrWWjU75om0-9iTbzOimAeSTxYuHSpw9W7wJazm5Q0F3G2EQMLF7N2_S4oHEZfT_rqw8eHpbzrUf2FcJHI8VLy42XRHC3GSCbXHXg1kovmIe"
-   },
-   {
-    "t": "onefootball.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAT6mb06MwliqzicXDltHX7Pmzvfq_RWGNKw7y2MW0n9NjXLguwCgABx1eD-aF1OOqeAMyc260EE9RI36-4WPxcJmc1B23l7e8EGz8KBPG_d5tJyPUsScsKkmFxU2wHgMzrA33EwwDxyleKXxIxZ_IrIXSpDcdDg385kohnGyT0tXsq9OzOoVJtaBC5NK6Lr7C6tJqoKQNRdvW99sgKWbVk34cYC91kujuGaRY3kWh"
-   }
-  ],
-  "p3": [
-   0.161,
-   0.215,
-   0.624
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "主",
-    "conf": "低至中",
-    "o": 1.625
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-26 23:01 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "和",
-   "view": "不確定",
-   "why": "利物浦 11 日 4 賽且防線爆發傷病與病菌危機，侯城主場開季不敗極具韌力，和局（4.9 倍）或主勝（6.0 倍）具備一定抗衡條件；但侯城亦缺 McBurnie 等多名主力且紅軍前線仍有 Isak 及 Wirtz，暫不足以斷言獨贏或和局冷門值博。",
-   "m": "勝負",
-   "o": 4.9,
-   "ev": -0.0577,
-   "ps": 0.1923
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.61
-  },
-  "ou_why": "利物浦防線及防中多人傷停兼受病菌困擾，近兩場各賽事合共出現 9 個入球，防守穩健度下降令失球風險上升；惟侯城缺少前鋒 McBurnie 兼料排 5-4-1 陣式，加上紅軍賽程頻密，稍為限制雙方總入球上限。",
-  "flags": [
-   {
-    "fact": "利物浦隊內爆病菌致 Van Dijk 與 Jacquet 上陣成疑，加上 Araujo 停賽，以及 Gravenberch、Bradley、Ekitike、Endo 與 Jaros 傷缺（2026-12-26 公佈）。",
-    "side": "客",
-    "impact": "大",
-    "rng": "客 -0.2 至 -0.4 球；主 +0.2 至 +0.4 球",
-    "tot": [
-     0.1,
-     0.4
-    ],
-    "src": "This Is Anfield",
-    "date": "2026-12-26",
-    "ok": true
-   },
-   {
-    "fact": "利物浦 11 日踢 4 場賽程頻密，後防缺人料需輪換，傷癒的 Leoni 有望獲派上陣（2026-12-26 公佈）。",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球；主 +0.1 至 +0.2 球",
-    "tot": [
-     0.0,
-     0.2
-    ],
-    "src": "Liverpool Echo",
-    "date": "2026-12-26",
-    "ok": true
-   },
-   {
-    "fact": "侯城主力前鋒 McBurnie、Coyle（腦震盪）、Stroud、Targett、Iroegbunam 與 Morita 傷缺，Giles 上陣成疑（2026-12-26 公佈）。",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.3 球；客 +0.1 至 +0.2 球",
-    "tot": [
-     -0.2,
-     0.1
-    ],
-    "src": "Sportsgambler",
-    "date": "2026-12-26",
-    "ok": true
-   }
-  ],
-  "conflict": "Playmakerstats（2026-12-24）預計利物浦正選中堅有 Jacquet，但 This Is Anfield（2026-12-26）最新指隊內爆病菌致 Jacquet 與 Van Dijk 均上陣成疑，Liverpool Echo（2026-12-26）亦指後防缺人可能起用傷癒的 Leoni。",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-26 23:00 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 1.57
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "Araujo停賽；Gravenberch、Bradley、Ekitike、Endo、Jaros傷缺；隊內爆病菌致Van Dijk及Jacquet上陣成疑",
-      "side": "客",
-      "impact": "大",
-      "rng": "",
-      "tot": null,
-      "src": "This Is Anfield",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "McBurnie、Coyle（腦震盪）、Stroud、Targett、Iroegbunam、Morita等傷缺，Giles上陣成疑",
-      "side": "主",
-      "impact": "大",
-      "rng": "",
-      "tot": null,
-      "src": "Sportsgambler",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "11日踢4場考驗陣容深度，後防缺人料需輪換，傷癒嘅Leoni有望獲派上陣",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Liverpool Echo",
-      "date": "2026-12-26",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-26 08:25 HKT",
-   "lean": [],
-   "p3": [
-    0.138,
-    0.192,
-    0.67
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.638
-   }
-  },
-  "first": {
-   "asof": "2026-12-26 01:46 HKT",
-   "lean": [],
-   "p3": [
-    0.14,
-    0.19,
-    0.67
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.63
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.13,
-     0.21,
-     0.66
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低至中",
-      "o": 1.606
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "侯城有主場優勢，但缺少麥貝尼等球員；利物浦雖有後防及中場缺陣，近期狀態仍較佳，主勝估計13%低於6.0倍所需的16.7%。",
-     "m": "勝負",
-     "o": 6.0,
-     "ev": -0.1696,
-     "ps": 0.1384
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.6
-    },
-    "ou_why": "侯城缺少麥貝尼會削弱前場輸出，配合兩隊射門轉化率的不確定性，令大2.5未足以抵銷利物浦後防傷停可能帶來的失球增幅，總入球略偏細。",
-    "summary": "利物浦有雲迪克成疑、雲貝治避戰及阿拉奧祖停賽，侯城亦缺少高爾與麥貝尼，令客勝優勢仍在但防線與中場完整度下降。我的主勝機率為13%，比6.0倍的16.7%保本率低超過3個百分點，原因是侯城前場缺人而利物浦近期狀態較佳。主隊受讓1.5球機率估計69%，較1.606倍所需62.3%高約6.7個百分點，主要反映利物浦後防缺陣及密集賽程輪換。總入球估計偏向細，因侯城缺少麥貝尼，加上過往低轉化率風險抵銷利物浦後防傷停帶來的增幅。",
-    "flags": [
-     {
-      "fact": "利物浦隊長雲迪克膝傷成疑，仍需賽前評估，未能確認上陣。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "tot": [
-       0.1,
-       0.3
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-23",
-      "ok": true
-     },
-     {
-      "fact": "利物浦中場賴恩基雲貝治因腳踭受傷避戰。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.05 至 -0.15 球",
-      "tot": [
-       -0.05,
-       0.05
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-23",
-      "ok": true
-     },
-     {
-      "fact": "利物浦後衛朗奴艾拉奧祖需要停賽。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.2 球",
-      "tot": [
-       0.1,
-       0.25
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-23",
-      "ok": true
-     },
-     {
-      "fact": "侯城缺少利維高爾及奧利麥貝尼等球員，當中麥貝尼屬前場人選。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "tot": [
-       -0.2,
-       0.05
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-23",
-      "ok": true
-     },
-     {
-      "fact": "利物浦近期賽程頻密，球隊正在進行陣容調動，實際輪換名單未有正式首發資料確認。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.05 至 -0.2 球",
-      "tot": [
-       -0.1,
-       0.1
-      ],
-      "src": "Liverpool FC",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.12,
-     0.17,
-     0.71
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低至中",
-      "o": 1.476
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "不值博",
-     "why": "估計和局機率約 17%，低於 4.8 賠率約 20.8% 的保本率；現有資料亦未顯示利物浦有足以大幅削弱其勝面、令和局被低估的確證。",
-     "m": "勝負",
-     "o": 4.8,
-     "ev": -0.0769,
-     "ps": 0.1923
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.6
-    },
-    "ou_why": "利物浦有傷停及侯城亦有缺陣，但所給資料沒有近期入球、失球或射門轉化數據，無法支持大 2.5 的高把握估計；對總入球維持審慎偏低。",
-    "summary": "按你提供的 12 月 23 日資料，利物浦有雲迪克傷情待評估、基雲貝治缺陣及艾拉奧祖停賽，侯城亦有球員缺陣；未有可用的正式首發資料，不能確認輪換幅度。利物浦近況描述較佳，但其主勝估計約 71%，略高於客勝賠率的保本率約 67.7%；沒有足夠根據推高大 2.5 或利物浦讓球過關機率。侯城勝及和局估計均低於各自賠率保本率，冷門判斷是不值博。",
-    "flags": [
-     {
-      "fact": "利物浦 12 月 23 日公布雲迪克膝傷仍需評估，並指基雲貝治腳踭受傷避戰。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.4 球",
-      "tot": [
-       -0.3,
-       0.1
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-23",
-      "ok": true
-     },
-     {
-      "fact": "利物浦 12 月 23 日資料指侯城缺少利維高爾及奧利麥貝尼等球員；未提供完整傷停名單或個別影響細節。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.5 球",
-      "tot": [
-       -0.4,
-       0.1
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-23",
-      "ok": true
-     },
-     {
-      "fact": "利物浦 12 月 23 日資料指朗奴艾拉奧祖需停賽；所給資料沒有說明其預定位置或替補安排。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.0 至 -0.3 球",
-      "tot": [
-       -0.1,
-       0.3
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-23",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-26 08:25 HKT"
- },
  "football|2026-12-26T20:00:00Z|Newcastle|Man City": {
   "summary": "紐卡素近況強勢但主力 Wissa 停賽及後防有傷患隱憂；曼城雖然迎來 Haaland 復出，但聯賽作客四場不勝，市場對其勝出有保留，模型或高估了客隊優勢。",
   "risk": "曼城作客聯賽四場不勝的心理障礙及狀態陰霾，使其作為熱門的可靠性存疑。",
@@ -68793,5 +68429,395 @@
    "asof": "2026-12-27 00:11 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-26T17:30:00Z|Hull|Liverpool": {
+  "summary": "利物浦有多名主力如雲迪積克、格雲貝治與伊基迪基缺陣，且客場陣容進行了4人輪換，不過陣中仍有Isak與Mac Allister等球星壓陣。侯城主場戰績不俗且排在第9位，但麥般尼等多名球員傷缺。雙方陣容受損下，模型與市場對利物浦客勝及讓球客-0.5仍具一定信心。",
+  "risk": "利物浦後防不整且客場有多次輪換，防守穩定性成疑。",
+  "src": [
+   {
+    "t": "thisisanfield.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP715HLUpLU4NSWTEsIzYf6_cXxZozPo5O8hi5Py4iTwZyDjMX5Qac2ZwbtkCv5zAkeQv-P6jLayaX8_3CG4dGRXTMJfprxf6aDzefqqvoPjwBPK-aCNeuHGmN8mCi-2KMyy1hVQQ0AjGn6jRdF0-X_8g7A3_mQDQQOZISU94jeWyGdnNyyW69epA="
+   },
+   {
+    "t": "oddschecker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2ANkHXVSjb_TURgyQ6uYw4mx2fzYwX8Ba2AI1AR1omUJj-8omPUgVE4ke70vmtNLsA4LOrV4MdYCk3GVgrusnZ9jaav3h0bUwYIRb546f8MszJifCTuRUaqrwcefLuls9xRD9agiA1LybBPny39WdSifQcvsQ1HREfMwfe8HlOxuYmFrcTUpV2Kc8Ph47jzIetobJ7_ChD_PeU_cg2jyOkatJastRxbu7uPko-yBKo2k="
+   },
+   {
+    "t": "liverpool.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpa78ZGCiy5lLq9HNLJ7_HTiJiaS1xIvub3Cg4X4UtB8utaXg842TycxbQDVYm7Tox2nKiGIZ-0A8F3DTixJ7v0kUuCGO-EDmFKncRsYJdIFizLDYpyvf3PINlrB60cilKfq_urOw065nHryBjHApI5x_s230ORBYBkGpmc3EWKNDDPkNllCHRJPkFxDAIyh8MvpbuvZKT"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPoXmHoY7A5IM0TsqMyXg9JFF_gy7tU82RcLwc2bI-kOZ24ozxaF26FOJ8KOm8LPaQG5Xi3yr8Vs1B85Z6PH3m7jSkfz5wHwjS-eyMm9RPPygaDliVzLCPP-WsggyCYSZh8w8vnE1FF8OWUW5w7G10tFbaorMGG2eKmZ-RQAlOvSyrsJbRSNmKftGmi-GLLIpJb5_cR5upI9Y_e3DOnTRtyflsHbm8qDMfk3stf79cLJHs"
+   }
+  ],
+  "p3": [
+   0.15,
+   0.2,
+   0.65
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "中",
+    "o": 1.588
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-27 00:28 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "雖然利物浦有多名傷兵及輪換，但侯城陣容同樣受損且實力存有差距，客勝機率仍然較高。",
+   "m": "勝負",
+   "o": 5.25,
+   "ev": -0.2734,
+   "ps": 0.1384
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.62
+  },
+  "ou_why": "兩隊均有多名攻擊或防守球員缺陣，利物浦防線輪換且缺少雲迪積克，侯城主場有一定進攻能力，預期進球空間足夠。",
+  "flags": [
+   {
+    "fact": "利物浦雲迪積克、格雲貝治、伊基迪基、巴特利、遠藤航等多名主力與重要球員傷缺",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     -0.3,
+     0.2
+    ],
+    "src": "This Is Anfield / Oddschecker",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "侯城麥般尼、守田英正、泰基特等傷缺",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.2 至 -0.4 球",
+    "tot": [
+     -0.3,
+     0.2
+    ],
+    "src": "Oddschecker",
+    "date": "2026-12-26",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 00:26 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 1.588
+    },
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.57
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "利物浦雲迪積克傷缺，加普及巴高拿無入名單",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "This Is Anfield",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "利物浦阿勞祖停賽，格雲貝治、伊基迪基、巴特利、遠藤航傷缺",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Oddschecker",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "利物浦輪換4人（Gomez、Frimpong、Munoz、Ngumoha正選）",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "LFC Globe",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "利物浦已公佈正選起用Nyoni、Munoz、Ngumoha，Wirtz列後備",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "侯城麥般尼、守田英正、泰基特、史特勞德、馬達素、伊洛格布南傷缺",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Oddschecker",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "why": "利物浦多名球員傷停（雲迪積克、格雲貝治、伊基迪基、巴特利、遠藤航傷缺，阿勞祖停賽，加普及巴高拿無入名單）並輪換4人（Wirtz列後備），且近5場僅2勝1和2負；同時侯城排第9且主場不敗，明顯對客勝不利。"
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-26 23:01 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "主",
+     "conf": "低至中",
+     "o": 1.625
+    }
+   ],
+   "p3": [
+    0.161,
+    0.215,
+    0.624
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.61
+   }
+  },
+  "first": {
+   "asof": "2026-12-26 01:46 HKT",
+   "lean": [],
+   "p3": [
+    0.14,
+    0.19,
+    0.67
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.63
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.13,
+     0.21,
+     0.66
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低至中",
+      "o": 1.606
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "侯城有主場優勢，但缺少麥貝尼等球員；利物浦雖有後防及中場缺陣，近期狀態仍較佳，主勝估計13%低於6.0倍所需的16.7%。",
+     "m": "勝負",
+     "o": 6.0,
+     "ev": -0.1696,
+     "ps": 0.1384
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.6
+    },
+    "ou_why": "侯城缺少麥貝尼會削弱前場輸出，配合兩隊射門轉化率的不確定性，令大2.5未足以抵銷利物浦後防傷停可能帶來的失球增幅，總入球略偏細。",
+    "summary": "利物浦有雲迪克成疑、雲貝治避戰及阿拉奧祖停賽，侯城亦缺少高爾與麥貝尼，令客勝優勢仍在但防線與中場完整度下降。我的主勝機率為13%，比6.0倍的16.7%保本率低超過3個百分點，原因是侯城前場缺人而利物浦近期狀態較佳。主隊受讓1.5球機率估計69%，較1.606倍所需62.3%高約6.7個百分點，主要反映利物浦後防缺陣及密集賽程輪換。總入球估計偏向細，因侯城缺少麥貝尼，加上過往低轉化率風險抵銷利物浦後防傷停帶來的增幅。",
+    "flags": [
+     {
+      "fact": "利物浦隊長雲迪克膝傷成疑，仍需賽前評估，未能確認上陣。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "tot": [
+       0.1,
+       0.3
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-23",
+      "ok": true
+     },
+     {
+      "fact": "利物浦中場賴恩基雲貝治因腳踭受傷避戰。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.05 至 -0.15 球",
+      "tot": [
+       -0.05,
+       0.05
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-23",
+      "ok": true
+     },
+     {
+      "fact": "利物浦後衛朗奴艾拉奧祖需要停賽。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.2 球",
+      "tot": [
+       0.1,
+       0.25
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-23",
+      "ok": true
+     },
+     {
+      "fact": "侯城缺少利維高爾及奧利麥貝尼等球員，當中麥貝尼屬前場人選。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "tot": [
+       -0.2,
+       0.05
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-23",
+      "ok": true
+     },
+     {
+      "fact": "利物浦近期賽程頻密，球隊正在進行陣容調動，實際輪換名單未有正式首發資料確認。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.05 至 -0.2 球",
+      "tot": [
+       -0.1,
+       0.1
+      ],
+      "src": "Liverpool FC",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.12,
+     0.17,
+     0.71
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中",
+      "o": 1.476
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "估計和局機率約 17%，低於 4.8 賠率約 20.8% 的保本率；現有資料亦未顯示利物浦有足以大幅削弱其勝面、令和局被低估的確證。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": -0.0769,
+     "ps": 0.1923
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.6
+    },
+    "ou_why": "利物浦有傷停及侯城亦有缺陣，但所給資料沒有近期入球、失球或射門轉化數據，無法支持大 2.5 的高把握估計；對總入球維持審慎偏低。",
+    "summary": "按你提供的 12 月 23 日資料，利物浦有雲迪克傷情待評估、基雲貝治缺陣及艾拉奧祖停賽，侯城亦有球員缺陣；未有可用的正式首發資料，不能確認輪換幅度。利物浦近況描述較佳，但其主勝估計約 71%，略高於客勝賠率的保本率約 67.7%；沒有足夠根據推高大 2.5 或利物浦讓球過關機率。侯城勝及和局估計均低於各自賠率保本率，冷門判斷是不值博。",
+    "flags": [
+     {
+      "fact": "利物浦 12 月 23 日公布雲迪克膝傷仍需評估，並指基雲貝治腳踭受傷避戰。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.4 球",
+      "tot": [
+       -0.3,
+       0.1
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-23",
+      "ok": true
+     },
+     {
+      "fact": "利物浦 12 月 23 日資料指侯城缺少利維高爾及奧利麥貝尼等球員；未提供完整傷停名單或個別影響細節。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.5 球",
+      "tot": [
+       -0.4,
+       0.1
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-23",
+      "ok": true
+     },
+     {
+      "fact": "利物浦 12 月 23 日資料指朗奴艾拉奧祖需停賽；所給資料沒有說明其預定位置或替補安排。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.0 至 -0.3 球",
+      "tot": [
+       -0.1,
+       0.3
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-23",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-26 08:25 HKT"
  }
 }
