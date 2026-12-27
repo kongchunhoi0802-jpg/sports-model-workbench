@@ -69098,470 +69098,6 @@
   },
   "arena_asof": "2026-12-27 08:03 HKT"
  },
- "football|2026-12-27T12:30:00Z|Anderlecht|St Truiden": {
-  "summary": "安德列治近4場聯賽全勝兼零失球，主帥 Bruno 亦料不會大輪換，惟 Bentayeb 與中堅 Lucas Hey 傷缺、Camara 傷疑。聖圖爾登則無球員傷停並迎來 Musliu 停賽復出，上仗更大勝 5-1，但主帥 De Roeck 停賽無法臨場督師。融合模型（主勝 50.6%、和 25.0%、客勝 24.4%）與莊家隱含勝率（主勝 51.4%）非常接近，讓球及大小球盤口亦未見明顯價值分歧。",
-  "risk": "兩軍尚未公佈正式首發，Biancone 與 Camara 的上陣情況及安德列治能否繼續零封近況大勇的聖圖爾登鋒線存在變數。",
-  "src": [
-   {
-    "t": "bet365.nl",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1YeQGIvpDQlAS1dyBl7k3iOPVD2axuAVTWBcfoIfp_cjAtrjidCpvBeUHAeBVoj44W_bwicb4qNoTcsH8Jv2rbpTggm0kVEJhU4Vnk-8XQ4FQHgxSxKz8DHokw5LHINzuMdxZRYOD1W0osGD5lLN3s16xB1d6fxL4hJdLSYUoret72XseX0u5QXfi4xOyJQyzCZQMpQ97lDwsCufxxhQXpjNOYNzLcU9zGmXo4hx5"
-   },
-   {
-    "t": "anderlecht-online.be",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFln7teX4c7pPCRein5GM1LpLMdibGlC0ZkuFyUtcZkm81bKIAlFFUbnPwAQMrh0O10z8Bq0uTgheNThUH3UaxHqZ4fLGZJa50jLYDYs4T2KelA4pJa649addMid_tN8iTEq2DVw179ow=="
-   },
-   {
-    "t": "anderlecht-online.be",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSOWz8kNe-Uv9pNjXrUv8dkMoJxf9kp5oj3IryHNGfqn9zdGSFth4OFOU_akx0Ne9DeMUQYmhQArtIJ3dS3FjDQ-Pyu1nMQLBp2m_-QPjXljJIur90xR92YWGJOmu9ETzWoGep3l35"
-   },
-   {
-    "t": "circusdaily.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPpuT32LVUOu1czfCLOgEuAZ9P0lcKMkMiX-avnGS8S0rlBwPc4ltxwnbWZ-GwRpLfB0WuzAjU817mdrA5s2SAK6IA4vjKs9fP-_sW9JHLJfDAfo4a6YGJIBjb--SQeg2xN3LbeMNgWvVlfQWmNPJq3CVxZ5pCEeKu5sOKA9ekp5VY8pgezzhJM0-roZVKQDKI7EYyB1V8j8HuN-d9CwI6oBtbDnGRr-qDf_k="
-   }
-  ],
-  "p3": [
-   0.51,
-   0.245,
-   0.245
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-27 08:08 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "聖圖爾登雖無球員傷停及剛大勝 5-1，但主帥 De Roeck 停賽，加上融合模型（24.4%）與莊家隱含勝率（25.1%）幾乎一致，3.75 倍未見明顯被低估。",
-   "m": "勝負",
-   "o": 3.75,
-   "ev": -0.0848,
-   "ps": 0.244
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.61
-  },
-  "ou_why": "聖圖爾登陣容齊整且上仗攻入5球，加上安德列治有中堅 Lucas Hey 傷缺及 Camara 傷疑，令預期入球偏高；但安德列治近4場聯賽保持零失球且缺 Bentayeb，防守紀律略為制約總入球上限。",
-  "flags": [
-   {
-    "fact": "聖圖爾登主帥 De Roeck 停賽，今仗缺陣無法臨場督師。",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "tot": [
-     -0.1,
-     0.0
-    ],
-    "src": "Circus Daily",
-    "date": "2026-12-15",
-    "ok": true
-   },
-   {
-    "fact": "安德列治 Bentayeb 及中堅 Lucas Hey 傷缺，Camara 傷疑，Biancone 輕傷料無礙。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.15 球；客 +0.05 至 +0.1 球",
-    "tot": [
-     -0.1,
-     0.1
-    ],
-    "src": "bet365 Nieuws NL / Anderlecht Online",
-    "date": "2026-12-26",
-    "ok": true
-   },
-   {
-    "fact": "聖圖爾登球員無傷停，中堅 Musliu 停賽復出。",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 +0.05 至 +0.15 球（失球減 0.05 至 0.15）",
-    "tot": [
-     -0.1,
-     0.1
-    ],
-    "src": "Anderlecht Online",
-    "date": "2026-12-26",
-    "ok": true
-   },
-   {
-    "fact": "安德列治主帥 Bruno 料不大輪換，僅視 Biancone 狀況或微調防線。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 0 至 +0.05 球",
-    "tot": [
-     0.0,
-     0.0
-    ],
-    "src": "VoetbalNieuws.be",
-    "date": "2026-12-25",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-27 08:08 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-26 20:44 HKT",
-   "lean": [],
-   "p3": [
-    0.51,
-    0.25,
-    0.24
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.61
-   }
-  },
-  "first": {
-   "asof": "2026-12-26 20:44 HKT",
-   "lean": [],
-   "p3": [
-    0.51,
-    0.25,
-    0.24
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.61
-   }
-  },
-  "stage": "late",
-  "ch": "2026-12",
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.54,
-     0.25,
-     0.21
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客勝估計機率 21%，低於 3.75 賠率所需的約 26.7%；近期主隊聯賽防守表現較穩，現有資料未顯示足以支持客隊被低估的具體因素。",
-     "m": "勝負",
-     "o": 3.75,
-     "ev": -0.0848,
-     "ps": 0.244
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.58
-    },
-    "ou_why": "主隊近四場聯賽零失球，稍為壓低大球預期；客隊上仗攻入五球，而市場大 2.5 的保本率約 65.4%，我估計大球機率較低。",
-    "summary": "安德列治近五場各賽四勝一負，且近四場聯賽全勝零失球；聖圖爾登近五場兩勝兩和一負，上仗大勝哥積克。近期資料顯示主隊 Bentayeb、Lucas Hey 缺陣，Camara 存疑；客隊沒有傷停，Musliu停賽復出，預計首發尚未正式公布。我的主勝估計為 54%，比主勝賠率保本率約 54.5% 略低，和局、客勝估計亦低於各自保本率；沒有可納入 lean 的選項。冷門客勝估計 22%，低於賠率保本率約 26.7%，而主隊近期防守紀錄支持主隊略佔優，但不足以構成冷門價值。",
-    "flags": [
-     {
-      "fact": "安德列治 Bentayeb、Lucas Hey 傷缺；Camara 傷疑，Biancone 輕傷但預計無礙。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.4 球",
-      "tot": [
-       -0.3,
-       0.1
-      ],
-      "src": "bet365 Nieuws NL；Anderlecht Online",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "聖圖爾登球員沒有傷停，Musliu停賽復出。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 +0.0 至 +0.2 球",
-      "tot": [
-       -0.1,
-       0.2
-      ],
-      "src": "Anderlecht Online",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "安德列治近四場聯賽全勝兼零失球。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 +0.1 至 +0.3 球",
-      "tot": [
-       -0.3,
-       0.1
-      ],
-      "src": "VoetbalPrimeur",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "聖圖爾登上仗以 5-1 擊敗哥積克。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 +0.0 至 +0.2 球",
-      "tot": [
-       0.0,
-       0.3
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-20",
-      "ok": true
-     },
-     {
-      "fact": "兩軍未公布正式首發，資料所列為預計陣容；安德列治主帥Bruno預計不會大幅輪換，或因Biancone狀況微調防線。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "不作額外方向調整，約 -0.2 至 +0.2 球",
-      "tot": [
-       -0.2,
-       0.2
-      ],
-      "src": "VoetbalPrimeur；VoetbalNieuws.be",
-      "date": "2026-12-26",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.54,
-     0.24,
-     0.22
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客隊近五場各項賽事有兩場和局，輸得少唔等於作客贏面高。和局估計亦只得 24%，未到賠率 4.0 所需嘅 25%。",
-     "m": "勝負",
-     "o": 3.75,
-     "ev": -0.0848,
-     "ps": 0.244
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.59
-    },
-    "ou_why": "聖圖爾登上仗入五球，顯示有能力推高總入球；但安德列治聯賽連續四場零封，而且冇近期射正次數同節奏數據支持再現大比數，大 2.5 只屬輕微佔優。",
-    "summary": "安德列治聯賽四連勝兼四場不失球，賽前消息亦預期唔會大輪換；不過 Lucas Hey 同 Bentayeb 傷缺，我估主勝 54%，略低於指定賠率 1.833 嘅保本線 54.6%。聖圖爾登近五場各項賽事只輸一場，Musliu 亦可復出，和局要防；但單場贏 5–1 唔足以證明佢哋能夠持續攻破連續四場零封嘅防線，所以客勝只估 22%，低過賠率 3.75 嘅保本線 26.7%。同一道理，大 2.5 我估 59%，低過保本線 65.4%，但小 2.5 嘅 41% 亦未到賠率 2.4 所需嘅 41.7%，指定盤口全部唔揀。",
-    "flags": [
-     {
-      "fact": "Anderlecht Online 報道聖圖爾登嘅 Musliu 停賽期滿，可以候命；bet365 預計正選冇佢，唔應當成正選中堅回歸。",
-      "side": "客",
-      "impact": "小",
-      "rng": "主 -0.1 至 0 球",
-      "tot": [
-       -0.1,
-       0.0
-      ],
-      "src": "Anderlecht Online；bet365 Nieuws NL",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "VoetbalNieuws.be 報道安德列治主帥 Bruno 預計唔會大輪換，但可能因應 Biancone 狀況微調防線，並非正式名單。",
-      "side": "主",
-      "impact": "小",
-      "rng": "客 0 至 +0.1 球",
-      "tot": [
-       0.0,
-       0.1
-      ],
-      "src": "VoetbalNieuws.be",
-      "date": "2026-12-25",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "DeepSeek Pro": {
-    "p3": [
-     0.58,
-     0.22,
-     0.2
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 1.833
-     },
-     {
-      "m": "讓球",
-      "s": "主",
-      "conf": "低",
-      "o": 1.769
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.4
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "客軍主帥停賽、作客面對主隊四連勝零失球，客勝機會低於賠率所需。",
-     "m": "勝負",
-     "o": 3.75,
-     "ev": -0.0848,
-     "ps": 0.244
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.56
-    },
-    "ou_why": "安德列治防守近期極穩，但 Hey 缺陣可能稍削弱後場；聖圖爾登作客火力未算可靠。2.5 球大盤賠率偏低，綜合預期未足以支持咁高門檻。",
-    "summary": "安德列治聯賽四連勝兼零失球，主帥表明不大輪換，但 Bentayeb、Lucas Hey 缺陣，Camara 上陣成疑。聖圖爾登無傷停兼 Musliu 復出，不過主帥 De Roeck 停賽，作客表現料打折扣。主勝略優於市場；總入球方面市場大球偏熱，本分析稍向小球。",
-    "flags": [
-     {
-      "fact": "安德列治 Bentayeb、Lucas Hey 傷缺；Camara 傷疑；Biancone 輕傷料無礙",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "tot": [
-       -0.1,
-       0.2
-      ],
-      "src": "bet365 Nieuws NL / Anderlecht Online",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "聖圖爾登主帥 De Roeck 停賽缺陣",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "tot": [
-       0.0,
-       0.0
-      ],
-      "src": "Circus Daily",
-      "date": "2026-12-15",
-      "ok": true
-     },
-     {
-      "fact": "聖圖爾登球員無傷停，Musliu 停賽復出",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 +0.1 至 +0.2 球",
-      "tot": [
-       -0.1,
-       0.0
-      ],
-      "src": "Anderlecht Online",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "安德列治主帥料不大輪換，僅視 Biancone 狀況或微調防線",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 0 至 +0.1 球",
-      "tot": [
-       0.0,
-       0.0
-      ],
-      "src": "VoetbalNieuws.be",
-      "date": "2026-12-25",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.55,
-     0.25,
-     0.2
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "中",
-      "o": 2.4
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "聖圖爾登雖然上仗大勝，但安德列治近期防守滴水不漏，客場難以爆冷。",
-     "m": "勝負",
-     "o": 3.75,
-     "ev": -0.0848,
-     "ps": 0.244
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.55
-    },
-    "ou_why": "安德列治近期聯賽4連勝兼零失球，防守極度穩固；雖然聖圖爾登剛大勝，但面對主隊嚴密防線難以輕易取得入球，市場大球賠率過熱，預期入球偏少。",
-    "summary": "安德列治近期狀態大勇，聯賽取得4連勝兼保持零失球，防守表現極佳。聖圖爾登雖然上仗大勝，且陣容完整有主力復出，但作客面對堅固防線難佔甜頭。市場大球賠率偏熱，但考慮到主隊防守數據，入球數未必如預期多。",
-    "flags": [
-     {
-      "fact": "安德列治球員Bentayeb及Lucas Hey傷缺",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.1 至 -0.2 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "bet365 Nieuws NL",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "聖圖爾登主帥De Roeck停賽缺陣",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.1 至 -0.2 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "Circus Daily",
-      "date": "2026-12-15",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   }
-  },
-  "arena_asof": "2026-12-27 08:08 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-27（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：比甲　主隊 Anderlecht 對 客隊 St Truiden，開賽 UTC 2026-12-27T12:30:00Z\n本地模型預期入球：主 1.99　客 1.23\n- 勝負 主勝 ：賠率 1.833，莊家隱含 51.4%，融合模型 50.6%\n- 勝負 和 ：賠率 4.0，莊家隱含 23.5%，融合模型 25.0%\n- 勝負 客勝 ：賠率 3.75，莊家隱含 25.1%，融合模型 24.4%\n- 大小 大 2.5：賠率 1.53，莊家隱含 61.1%，融合模型 63.0%\n- 大小 小 2.5：賠率 2.4，莊家隱含 38.9%，融合模型 37.0%\n- 讓球 主 -0.5：賠率 1.769，莊家隱含 51.9%，融合模型 50.8%\n- 讓球 客 0.5：賠率 1.909，莊家隱含 48.1%，融合模型 49.2%\n本系統過往實盤（模型推介）：大小 實盤 170 注、回報 -6.9%；勝負 實盤 97 注、回報 -8.0%；讓球 實盤 70 注、回報 +5.1%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際射正次數同比賽節奏，射正太少嘅悶戰就唔好咁有信心捧大。 / 下次留意兩隊實際射中目標嘅能力，特別係客隊攻勢多但冇威脅，就唔好盲捧大波。 / 面對呢類主隊有控球優勢但射正效率偏低嘅對賽，下次要審慎啲計大球，唔好單靠主隊贏面去推高總入球預期。 / 就算場面一面倒，射門轉化率低同高讓球盤（-2.5）依然容易穿盤，下次要更留意把握力同盤口門檻，唔好淨靠控球優勢就當穩穿。\n莊家 DraftKings：ml [1.8333333333333335, 4.0, 3.75]；sp [-0.5, 1.7692307692307692, 1.9090909090909092]；tot [3.5, 2.3, 1.5882352941176472]\n莊家 Bet365：ml [1.9, 3.8, 3.5]；tot [2.5, 1.53, 2.4]；sp [-0.5, 1.85, 1.95]\n莊家 Bet&Win：ml [1.85, 3.9, 3.8]\n莊家 BetVictor：ml [1.8, 3.8, 3.7]\n莊家 Betfred：ml [1.8, 3.75, 3.6]\n莊家 Paddy Power：ml [1.75, 3.8, 3.7]\n莊家 Sky Bet：ml [1.75, 3.75, 3.6]\n莊家 Betfair 交易所：ml [1.86, 4.1, 3.8]；tot [2.5, 1.48, 2.52]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。另外每條事實都要喺 tot 寫對【兩隊合計總入球（NBA 係總分）】嘅影響 [最低,最高]，正數＝總數會多啲（偏大），負數＝總數會少啲（偏細）：前鋒缺陣通常係負數，後衛或門將缺陣通常係正數，因為對手會入多啲；影響唔到總數就寫 [0,0]。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"ou_why\":\"1-2 句，只講總入球／總分點解偏大或者偏細（攻防缺陣、節奏、近期入球失球），唔好講邊隊贏\",\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"tot\":[對總數影響最低,最高],\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Transfer rumors, news: Arsenal eye move for Brugge's Tresoldi\nESPN 新聞標題：Transfer rumors, news: Man United eye move for Brugge defender Seys\nESPN 新聞標題：Bafana's Relebohile Mofokeng is bossing Belgium, and proving Hugo Broos very wrong\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**\n[2026-12-26｜bet365 Nieuws NL] 安德列治：Bentayeb、Lucas Hey傷缺。\n[2026-12-26｜Anderlecht Online] 安德列治：Camara傷疑，Biancone輕傷料無礙，無停賽；聖圖爾登球員無傷停（Musliu停賽復出）。\n[2026-12-15｜Circus Daily] 聖圖爾登主帥De Roeck停賽缺陣。\n\n**已公佈或預計首發**\n[2026-12-26｜VoetbalPrimeur] 兩軍未公佈正式首發。\n[2026-12-26｜bet365 Nieuws NL] 安德列治預計：Coosemans、Maamar、Biancone、Pétrot、Augustinsson、Ambros、Stroeykens、Aasgaard、Winkler、Cvetkovic、Bertaccini；聖圖爾登預計：Kokubo、Vanwesemael、Taniguchi、Takai、Pupe、Sissako、Ishiwatari、Mbuku、Shinkawa、Sebaoui、Bazdar。\n\n**換教練或輪換**\n換教練：近期消息搵唔到。\n[2026-12-25｜VoetbalNieuws.be] 安德列治主帥Bruno料不大輪換，僅視Biancone狀況或微調防線。\n\n**最近5場成績同狀態**\n[2026-12-20｜Sports Mole] 安德列治各賽4勝1負；[2026-12-26｜VoetbalPrimeur] 聯賽4連勝兼零失球，狀態大勇。\n[2026-12-20｜Sports Mole] 聖圖爾登各賽2勝2和1負，上仗5-1大勝哥積克。\n\n**其他重要新聞**\n[2026-12-26｜VoetbalFocus] 安德列治射手Bertaccini倒戈舊主。\n[2026-12-26｜Anderlecht Online] 安德列治考慮提前退借中堅Omobamidele。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」23 次，中 11 次（48%），每注平均回報 +60%。 你信心「低」嘅傾向 30 注，平均回報 -32%。 你信心「低至中」嘅傾向 47 注，平均回報 +13%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 128 場嘅勝負機會率比市場準（平均 log loss 差 -0.002，負數代表好過市場）。你否決過 8 注精選，其中 2 注其實贏咗，如果照買 -4.2 注（負數代表你嘅否決幫到手）。"
- },
  "football|2026-12-27T14:00:00Z|Coventry|Chelsea": {
   "summary": "車路士有高維爾停賽，占士、夏圖、基頓斯、艾美加及安素明奴傷缺，但拿高斯傷癒可頂替防線空缺，彭馬遇竊後亦無礙復操；高雲地利則缺胡禮、阿禾尼伊及艾高斯，魯度尼上陣成疑但仍在預計首發，資料有輕微矛盾。近況方面車路士近5場2勝1和2負，高雲地利1勝1和3負且失13球。融合模型與莊家盤口極度接近（客勝約58%至60%、大2.5球約60%至62%），雙方各有傷停抵銷，暫無明顯投注價值。",
   "risk": "魯度尼在傷兵名單列為上陣成疑卻出現在預計首發，加上兩隊賽前正式正選未公佈，臨場陣容變動及射門把握力將直接影響戰果與總入球。",
@@ -70835,8 +70371,7 @@
     "ind": 1
    }
   },
-  "arena_asof": "2026-12-27 08:30 HKT",
-  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-27（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：蘇超　主隊 Hearts 對 客隊 Hibernian，開賽 UTC 2026-12-27T12:00:00Z\n本地模型預期入球：主 3.06　客 0.95\n- 勝負 主勝 ：賠率 1.588，莊家隱含 59.8%，融合模型 60.0%\n- 勝負 和 ：賠率 4.3，莊家隱含 22.1%，融合模型 22.5%\n- 勝負 客勝 ：賠率 5.25，莊家隱含 18.1%，融合模型 17.5%\n- 大小 大 2.5：賠率 1.606，莊家隱含 58.4%，融合模型 58.6%\n- 大小 小 2.5：賠率 2.25，莊家隱含 41.6%，融合模型 41.4%\n- 讓球 主 -0.5：賠率 1.541，莊家隱含 60.4%，融合模型 58.3%\n- 讓球 客 0.5：賠率 2.35，莊家隱含 39.6%，融合模型 41.7%\n本系統過往實盤（模型推介）：大小 實盤 170 注、回報 -6.9%；勝負 實盤 97 注、回報 -8.0%；讓球 實盤 70 注、回報 +5.1%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意兩隊實際射正次數同比賽節奏，射正太少嘅悶戰就唔好咁有信心捧大。 / 下次留意兩隊實際射中目標嘅能力，特別係客隊攻勢多但冇威脅，就唔好盲捧大波。 / 面對呢類主隊有控球優勢但射正效率偏低嘅對賽，下次要審慎啲計大球，唔好單靠主隊贏面去推高總入球預期。 / 就算場面一面倒，射門轉化率低同高讓球盤（-2.5）依然容易穿盤，下次要更留意把握力同盤口門檻，唔好淨靠控球優勢就當穩穿。\n莊家 DraftKings：ml [1.5882352941176472, 4.3, 5.25]；sp [-0.5, 1.5405405405405406, 2.35]；tot [2.5, 1.606060606060606, 2.25]\n莊家 Bet365：ml [1.57, 4.2, 5.25]；tot [2.5, 1.57, 2.38]；sp [-1.0, 1.98, 1.88]\n莊家 Bet&Win：ml [1.58, 4.2, 5.0]\n莊家 BetVictor：ml [1.53, 4.1, 5.25]\n莊家 Betfred：ml [1.53, 4.0, 5.0]\n莊家 Paddy Power：ml [1.53, 4.2, 5.0]\n莊家 Sky Bet：ml [1.55, 4.2, 5.0]\n莊家 Betfair 交易所：ml [1.59, 4.4, 5.8]；tot [2.5, 1.56, 2.38]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。另外每條事實都要喺 tot 寫對【兩隊合計總入球（NBA 係總分）】嘅影響 [最低,最高]，正數＝總數會多啲（偏大），負數＝總數會少啲（偏細）：前鋒缺陣通常係負數，後衛或門將缺陣通常係正數，因為對手會入多啲；影響唔到總數就寫 [0,0]。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"ou_why\":\"1-2 句，只講總入球／總分點解偏大或者偏細（攻防缺陣、節奏、近期入球失球），唔好講邊隊贏\",\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"tot\":[對總數影響最低,最高],\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Rangers issue statement after VAR audio explains why penalty appeal ignored\nESPN 新聞標題：Hearts lost the title to Celtic and their manager to Rangers. Can they contend again?\nESPN 新聞標題：Hearts fan arrested after alleged racist gesture towards Celtic's Yang Hyun-Jun\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵同停賽**\n[2026-12-26｜Edinburgh News] 赫斯傷兵：Milne、Halkett 缺陣；[2026-12-23｜Edinburgh News] Miller、Ageu 缺陣，Spittal、Kingsley 上陣成疑。\n[2026-12-26｜Sports Mole] 喜伯年傷兵：Bushiri、Lowe、Šuto、Megwa 缺陣；[2026-12-25｜Dave.Sport] Passlack 復操待定。停賽：搵唔到。\n\n**已公佈或預計首發**（官方未公佈）\n[2026-12-26｜Sports Mole] 赫斯預計：Reus；Altena、McCart、Findlay、Borchgrevink；Kerjota、Mendy、Kabashi、McPake；Braga、Kabore。喜伯年預計：Sallinger；Mulligan、Kerr、Ivezic、Obita；Chaiwa、Newell；Wright、McGrath、Boyle；Elding。\n\n**換教練或輪換**\n換教練：搵唔到。\n[2026-12-26｜Edinburgh News] 兩軍今仗正選料各調動2人。[2026-12-27｜WhoScored] 赫斯上輪輪換4人。\n\n**最近 5 場成績同狀態**\n[2026-12-20｜Dave.Sport] 赫斯近5場4勝1負（上輪1-4負流浪），排第3。\n[2026-12-19｜VAVEL] 喜伯年近5場1勝1和3負，近3場不勝（上輪2-2和聖約翰斯頓），排第10。\n\n**其他重要新聞**\n[2026-12-24｜STV News] 赫斯休戰一週回復體力迎打吡。\n[2026-12-23｜The Terrace] 喜伯年被逼和後開坦誠會議檢討。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」23 次，中 11 次（48%），每注平均回報 +60%。 你信心「低」嘅傾向 30 注，平均回報 -32%。 你信心「低至中」嘅傾向 47 注，平均回報 +13%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 128 場嘅勝負機會率比市場準（平均 log loss 差 -0.002，負數代表好過市場）。你否決過 8 注精選，其中 2 注其實贏咗，如果照買 -4.2 注（負數代表你嘅否決幫到手）。"
+  "arena_asof": "2026-12-27 08:30 HKT"
  },
  "football|2026-12-27T15:30:00Z|Santa Clara|Estrela": {
   "summary": "聖克拉拉雖高居第4位，但聯賽近3場不勝，今仗有Lucas Soares及MT傷缺，前鋒Gonçalo Paciência上陣成疑，幸隊長中堅Pedro Pacheco停賽復出穩固防線。客軍阿馬多拉排第14位且今季聯賽作客僅1勝，加上中場Eddy Doué停賽及Jeremy Arévalo等傷缺，縱然4日後有葡盃賽程但主帥Pepa表明不會大幅輪換。融合模型對主勝評估（46.5%）較莊家隱含勝率（49.7%）保守，讓球與大小盤口均與市場相當貼近，暫欠明顯價值邊際。",
@@ -72065,5 +71600,461 @@
    "asof": "2026-12-27 10:38 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-27T12:30:00Z|Anderlecht|St Truiden": {
+  "summary": "安德列治近期聯賽四連勝且全場零封，狀態極佳，主場迎戰表現反覆且缺少主力射手 Bazdar 的聖圖爾登。客軍主帥亦需停賽無法場邊督師，主勝穩健。",
+  "risk": "安德列治防線人手緊絀，若早段失球可能打亂部署。",
+  "src": [
+   {
+    "t": "headliner.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5N1hPRvIbBWF3bry2BOTGcNE2FIktPCd7L5GZjbX1l2HO-raoB1foq9q2DDmrpQ8mQXMhWXkZsWGI1MjOf2j-2uh0cz6Aou7fYqZfeMlSGrD7AxtA16GqIEWpAnnZ2mXU1T_GUSJm4aaJL7_jS9_B2wEqNxHmZ9wsgDjgxSAJsSehFkgv19JpO_rDZdIAO5OlTXyjVl8Egdfnoj0XIor7PLpyhiEhyuCq1Aw2xl2A_xhDqOrjgVw0EjSerG22f6FpMWhbrsii"
+   },
+   {
+    "t": "truiensnieuws.be",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpqHeF65xTCXNURSwMn9PN91z7BFbc_Gx0pH0fYYFfQjRea9IQoZcFswyk-mXOo1RhN4b37YOfIfmddpdHMZgiBOEXOtiF9u5db7NbyQ_DjuHqYOjldKO-eanmJxstg5p7NdUmrlj7Ut8BfKG4XSldC-mVynxkJDzF9ovLw_viDiUB0Oh3RDVWGMWUysfra1NwACfYSsgBTQ50do2CBqy3PUYgEYeB8UsHs7DdSHAicV3AcViT_bag7ONc_mMpSQ=="
+   },
+   {
+    "t": "voetbalprimeur.be",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENBDbUxQr0Ll8BXvtoo0gPvxtQRsFcY-negBLwnIaYe--VAw6JlfhkgUWHsJdbE9kolkYSZL63EihmvfcrCOqsF7Fuo6HcJHLlKCCWUUWBBQyOeQewNmDcybVy9YW4nVgZUR38yYDnbJBgw9WPqArI73oar4Zo7NyKNCKuO4YFfSUhjqf_p_ilnYEPnNNgx7oUMW87ywLRCNSBEbvbP6ik0CY1128N8QZ4cNh1nhNk-nDAGw=="
+   },
+   {
+    "t": "voetbalbelgie.be",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ7dF0Yfd4HljGez9akjp63gxo9FD0LcU8SdHTSrzxqyVLdSzgugMncsJL2_bQ8w6qtCW6751X7CamR21inD7Xo0F3tqcoPA3g-IPSMF6_IC48lEaNndbHAVv13UKnNYC98-hRqsVDpCMdtlbkDsR82PaHF_M31nLtv7ldNn31wheaKg=="
+   }
+  ],
+  "p3": [
+   0.51,
+   0.25,
+   0.24
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "中至高",
+    "o": 1.952
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-27 20:16 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客隊有主力射手缺陣兼主帥停賽，作客難以爆冷。",
+   "m": "勝負",
+   "o": 3.55,
+   "ev": -0.1336,
+   "ps": 0.244
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.62
+  },
+  "ou_why": "安德列治防守穩固且門將狀態大勇，聖圖爾登缺少主力射手 Bazdar 攻力受損，預期總入球偏向中等。",
+  "flags": [
+   {
+    "fact": "安德列治後衛 Biancone 傷缺，由 Barry 頂替",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.0 至 -0.1 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "Sporza/Headliner",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "聖圖爾登射手 Bazdar 輕傷缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.4,
+     -0.1
+    ],
+    "src": "Sporza/Headliner",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "聖圖爾登主帥 De Roeck 停賽無緣場邊督師",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "VoetbalPrimeur",
+    "date": "2026-12-26",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 20:16 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-27 08:08 HKT",
+   "lean": [],
+   "p3": [
+    0.51,
+    0.245,
+    0.245
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.61
+   }
+  },
+  "first": {
+   "asof": "2026-12-26 20:44 HKT",
+   "lean": [],
+   "p3": [
+    0.51,
+    0.25,
+    0.24
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.61
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.54,
+     0.25,
+     0.21
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客勝估計機率 21%，低於 3.75 賠率所需的約 26.7%；近期主隊聯賽防守表現較穩，現有資料未顯示足以支持客隊被低估的具體因素。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.0848,
+     "ps": 0.244
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.58
+    },
+    "ou_why": "主隊近四場聯賽零失球，稍為壓低大球預期；客隊上仗攻入五球，而市場大 2.5 的保本率約 65.4%，我估計大球機率較低。",
+    "summary": "安德列治近五場各賽四勝一負，且近四場聯賽全勝零失球；聖圖爾登近五場兩勝兩和一負，上仗大勝哥積克。近期資料顯示主隊 Bentayeb、Lucas Hey 缺陣，Camara 存疑；客隊沒有傷停，Musliu停賽復出，預計首發尚未正式公布。我的主勝估計為 54%，比主勝賠率保本率約 54.5% 略低，和局、客勝估計亦低於各自保本率；沒有可納入 lean 的選項。冷門客勝估計 22%，低於賠率保本率約 26.7%，而主隊近期防守紀錄支持主隊略佔優，但不足以構成冷門價值。",
+    "flags": [
+     {
+      "fact": "安德列治 Bentayeb、Lucas Hey 傷缺；Camara 傷疑，Biancone 輕傷但預計無礙。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.4 球",
+      "tot": [
+       -0.3,
+       0.1
+      ],
+      "src": "bet365 Nieuws NL；Anderlecht Online",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "聖圖爾登球員沒有傷停，Musliu停賽復出。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 +0.0 至 +0.2 球",
+      "tot": [
+       -0.1,
+       0.2
+      ],
+      "src": "Anderlecht Online",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "安德列治近四場聯賽全勝兼零失球。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.3 球",
+      "tot": [
+       -0.3,
+       0.1
+      ],
+      "src": "VoetbalPrimeur",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "聖圖爾登上仗以 5-1 擊敗哥積克。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 +0.0 至 +0.2 球",
+      "tot": [
+       0.0,
+       0.3
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-20",
+      "ok": true
+     },
+     {
+      "fact": "兩軍未公布正式首發，資料所列為預計陣容；安德列治主帥Bruno預計不會大幅輪換，或因Biancone狀況微調防線。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "不作額外方向調整，約 -0.2 至 +0.2 球",
+      "tot": [
+       -0.2,
+       0.2
+      ],
+      "src": "VoetbalPrimeur；VoetbalNieuws.be",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.54,
+     0.24,
+     0.22
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客隊近五場各項賽事有兩場和局，輸得少唔等於作客贏面高。和局估計亦只得 24%，未到賠率 4.0 所需嘅 25%。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.0848,
+     "ps": 0.244
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.59
+    },
+    "ou_why": "聖圖爾登上仗入五球，顯示有能力推高總入球；但安德列治聯賽連續四場零封，而且冇近期射正次數同節奏數據支持再現大比數，大 2.5 只屬輕微佔優。",
+    "summary": "安德列治聯賽四連勝兼四場不失球，賽前消息亦預期唔會大輪換；不過 Lucas Hey 同 Bentayeb 傷缺，我估主勝 54%，略低於指定賠率 1.833 嘅保本線 54.6%。聖圖爾登近五場各項賽事只輸一場，Musliu 亦可復出，和局要防；但單場贏 5–1 唔足以證明佢哋能夠持續攻破連續四場零封嘅防線，所以客勝只估 22%，低過賠率 3.75 嘅保本線 26.7%。同一道理，大 2.5 我估 59%，低過保本線 65.4%，但小 2.5 嘅 41% 亦未到賠率 2.4 所需嘅 41.7%，指定盤口全部唔揀。",
+    "flags": [
+     {
+      "fact": "Anderlecht Online 報道聖圖爾登嘅 Musliu 停賽期滿，可以候命；bet365 預計正選冇佢，唔應當成正選中堅回歸。",
+      "side": "客",
+      "impact": "小",
+      "rng": "主 -0.1 至 0 球",
+      "tot": [
+       -0.1,
+       0.0
+      ],
+      "src": "Anderlecht Online；bet365 Nieuws NL",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "VoetbalNieuws.be 報道安德列治主帥 Bruno 預計唔會大輪換，但可能因應 Biancone 狀況微調防線，並非正式名單。",
+      "side": "主",
+      "impact": "小",
+      "rng": "客 0 至 +0.1 球",
+      "tot": [
+       0.0,
+       0.1
+      ],
+      "src": "VoetbalNieuws.be",
+      "date": "2026-12-25",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "DeepSeek Pro": {
+    "p3": [
+     0.58,
+     0.22,
+     0.2
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 1.833
+     },
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 1.769
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.4
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "客軍主帥停賽、作客面對主隊四連勝零失球，客勝機會低於賠率所需。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.0848,
+     "ps": 0.244
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "ou_why": "安德列治防守近期極穩，但 Hey 缺陣可能稍削弱後場；聖圖爾登作客火力未算可靠。2.5 球大盤賠率偏低，綜合預期未足以支持咁高門檻。",
+    "summary": "安德列治聯賽四連勝兼零失球，主帥表明不大輪換，但 Bentayeb、Lucas Hey 缺陣，Camara 上陣成疑。聖圖爾登無傷停兼 Musliu 復出，不過主帥 De Roeck 停賽，作客表現料打折扣。主勝略優於市場；總入球方面市場大球偏熱，本分析稍向小球。",
+    "flags": [
+     {
+      "fact": "安德列治 Bentayeb、Lucas Hey 傷缺；Camara 傷疑；Biancone 輕傷料無礙",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "tot": [
+       -0.1,
+       0.2
+      ],
+      "src": "bet365 Nieuws NL / Anderlecht Online",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "聖圖爾登主帥 De Roeck 停賽缺陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "tot": [
+       0.0,
+       0.0
+      ],
+      "src": "Circus Daily",
+      "date": "2026-12-15",
+      "ok": true
+     },
+     {
+      "fact": "聖圖爾登球員無傷停，Musliu 停賽復出",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 +0.1 至 +0.2 球",
+      "tot": [
+       -0.1,
+       0.0
+      ],
+      "src": "Anderlecht Online",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "安德列治主帥料不大輪換，僅視 Biancone 狀況或微調防線",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 0 至 +0.1 球",
+      "tot": [
+       0.0,
+       0.0
+      ],
+      "src": "VoetbalNieuws.be",
+      "date": "2026-12-25",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.55,
+     0.25,
+     0.2
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "中",
+      "o": 2.4
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "聖圖爾登雖然上仗大勝，但安德列治近期防守滴水不漏，客場難以爆冷。",
+     "m": "勝負",
+     "o": 3.75,
+     "ev": -0.0848,
+     "ps": 0.244
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.55
+    },
+    "ou_why": "安德列治近期聯賽4連勝兼零失球，防守極度穩固；雖然聖圖爾登剛大勝，但面對主隊嚴密防線難以輕易取得入球，市場大球賠率過熱，預期入球偏少。",
+    "summary": "安德列治近期狀態大勇，聯賽取得4連勝兼保持零失球，防守表現極佳。聖圖爾登雖然上仗大勝，且陣容完整有主力復出，但作客面對堅固防線難佔甜頭。市場大球賠率偏熱，但考慮到主隊防守數據，入球數未必如預期多。",
+    "flags": [
+     {
+      "fact": "安德列治球員Bentayeb及Lucas Hey傷缺",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 -0.2 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "bet365 Nieuws NL",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "聖圖爾登主帥De Roeck停賽缺陣",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.1 至 -0.2 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "Circus Daily",
+      "date": "2026-12-15",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   }
+  },
+  "arena_asof": "2026-12-27 08:08 HKT"
  }
 }
