@@ -72858,5 +72858,94 @@
    "asof": "2026-12-28 04:55 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-28T18:45:00Z|Gil Vicente|Arouca": {
+  "summary": "基維辛迪主帥復出且近況回穩，阿羅卡則各賽事近六場不勝且有主力傷缺。模型與盤口對主勝略為看好，雙方近期攻守效率偏向保守，總入球預期偏向細盤。",
+  "risk": "主隊控球效率偏低，若遲遲未能打開局面隨時出現和局。",
+  "src": [
+   {
+    "t": "flashscore.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErW8dEYbh5ZWEvj7_-fV-LecmPJ1G0v4v3y6HfTdarVSR78K3HKRZH0c2WcyBKvGX_k3KrvNPnCugUIL-0eMArn7TDFWt4Qxd5e4IFs8eOn5z7aHqxen2jKW9kDE9p50D09Vj_YsASC8lF9_C6BmFMZ-fjJZyS4pbc3qblUqEQl-gkm4A_iQr2wqCnSFgze0y8jFPjxVx3YnBC80Q_tTwEYF6iR9E9lyopAekCQmlDC-OD_ZwquO8u3o6wVgX533Vk72wCOggPbws="
+   },
+   {
+    "t": "pressnet.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECthU8uEcfNlDJ70aCx0HWnenUha1p0-Zy42qMNhLDrKVZRIHZU87tt0BgzHRAxKvee3OZmoiqNJMan3nEyEjyyvYVZCLtEu7pkRRmFfqu9e2DWOROUv5WglQ9OIwXU5yNnMBcWS-WATExG1K8xR_Aq7H5hQ8JJgfgv_7IjEgDd2P9ht3JVRImHA1nC_nWIg_Mx8jHWbJc30lG"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEET1nXoM09m-4TlZk583vouZhJy6Lb9LUOxmE7b1XKPFr68rcqpFwr098mV8WBOQ5nNVLCOPs83V3fwk6C0fOKdfm4oT6cy2e0XGcOTfbBwc2aOnx7LIpZ02xnFJdXN1ZpsBKnjDuP1Kn_mcf4JoWhrXOssnLufIrYO6TVx4JGVEaQDZtOGtWWbs275jycE9l1pDzTGxbT9MWI"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEICiY0C-3YwwgF7KUEsQFNVn20Q9i1MIUosRxJIp4R9jbWIVr4yncQon6g3_y1Vl8nOZf2bje_Mk1C4L-B9LJwvkwATPkvmK5d-9xeiVEwXie7tXBfBTyd7E4p5jyBJLenxGqUU3Iv04UZZBeeiXx1cvTU45IlQcxsI88Tpsz5WXaeJBu1ANqntYgrRR6Vp7iLUyyrG-21PB-AREUKn5ELeGWm_jOr18utQJqXTyc="
+   }
+  ],
+  "p3": [
+   0.45,
+   0.29,
+   0.26
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低至中",
+    "o": 2.1
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-28 05:27 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "阿羅卡近六場不勝且作客攻力疲弱，冷門不宜高估。",
+   "m": "勝負",
+   "o": 3.55,
+   "ev": -0.0889,
+   "ps": 0.2567
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.476
+  },
+  "ou_why": "兩隊近期攻力有限且客隊狀態低迷，預期節奏較慢，總入球偏少。",
+  "flags": [
+   {
+    "fact": "基維辛迪 Elimbi、Tchaptchet 傷缺",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 0 至 -0.1 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Flashscore",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "阿羅卡 Pedro Santos、Puche 傷缺",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 0 至 -0.1 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "PressNET",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-28 05:27 HKT",
+   "odds": []
+  }
  }
 }
