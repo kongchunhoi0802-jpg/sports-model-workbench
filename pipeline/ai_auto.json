@@ -71387,324 +71387,6 @@
    "odds": []
   }
  },
- "football|2026-12-27T16:30:00Z|Man United|Nott'm Forest": {
-  "summary": "曼聯16戰僅得11分排榜尾兼連續19場失球，加上 Martínez、De Ligt、Yoro、Ugarte 及 Šeško 等多名中後場及鋒線主力傷缺，整體實力嚴重受損。相反諾定咸森林近5場2勝3和不敗，並迎來主力中堅 Murillo 停賽期滿復出。市場對曼聯主勝定價（隱含46.4%）比融合模型（48.3%）審慎，客軍受讓 +0.5 具備較高支持度。",
-  "risk": "諾定咸森林近6場作客僅得3和3負未能取勝，加上普捷天奴明言今仗非勝不可，主隊或憑背水一戰心態搶分。",
-  "src": [
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMsVgDCADhKLr55HOfV0IjUCTZbQhT9hjG-OpmQrOEy_99sM_TtjTSIOzkmi1He3S-DzeIqpGAFGdtPyC0jfzsqqtl3DpfDUVIr70PXpbmRK8-S9mIVPye3Tba-Y7CPCVb3o5DBPH3Gkh5ptXsSt_5MofpI7xpaCLuwcHzBiZlHqUHtEFRLwevS4ZRIUpu6tCag_OinRqowSZkKntsQrlByNfRwLpgzrJdB6cawSoxo8zERf0="
-   },
-   {
-    "t": "lastwordonsports.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHryW8dZgyrgszEkGRzqRl02dJUiZCZdlcUnzwkdYH8QwwSatVWCpbDVmXBarkLVKkTpNFj75KQQVmBEEPsp2XZRv0XC9tnP9tsV34TvqnKsubPHGStcmPnzbeHKicONRBNW-0LIWA0BJJRdaxqaC-4y8YWQKLIEPTid18TBaiMCVN7ksjIDEXRolkucuCH_SrI0DYui30cio9tFskWzmj"
-   },
-   {
-    "t": "standard.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERfjQI7kkXW9VBAu5EgFVKUrBJZvTYsblhd2oUOrowN1kxIz_M4-44_qutg07BgmMP2Zq_niYhNNjPk1trPbgbLk8fJukJuqRTm068AQHY15EtWzbQ8XlJp7oarVFbxRkJ221daES8eUlmGgy7J_9rgnyQw9BGLqd8XYwR3Zb7PinF0N3P7kzEgRGKUVr8uRsHUu7AujtAJbrPgQv_spFO4QaUY97xBcfNunq_UifnwIW6HrWssQQ0Qk0Liskhmgn41zJcwMizf05S1OL88OcwKgANsmif"
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt13KwO3vv58ytMUy3iwA1ff1LLVJEmMWQKkPaxp97k3DfO00BXYUvAa3UTVbv0evTHPXeLrmjyNJG1BpfR57tUqOJoxZTYXZukTaqIwC1zlYTEuYmFp7Xs0dbD_X8sJOGZhgYX3DNgdU0H9S_obfyDHk9d3iwgdKxycKAI-emp0r6buysBeXfxPWqcQnDbYmFP3h3e_nKzE8Lsfn7OdVT4Ui4mpYC5j5xNlXZ1Uh_u9QZ6Q=="
-   }
-  ],
-  "p3": [
-   0.445,
-   0.275,
-   0.28
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "客",
-    "conf": "低至中",
-    "o": 1.741
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-27 21:37 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟（優質）gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "值博",
-   "why": "曼聯排榜尾兼防線主力大面積傷缺，森林近5場不敗且迎回中堅 Murillo，客勝賠率 3.45（交易所達 3.7）明顯被低估。",
-   "m": "勝負",
-   "o": 3.45,
-   "ev": -0.1244,
-   "ps": 0.2538
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.585
-  },
-  "ou_why": "曼聯連續19場有失球且多名中堅及防中傷缺，令客隊有不少入球機會；但曼聯缺 Šeško 且 Mbeumo 存疑，加上森林缺前鋒 Wood 並迎回主力中堅 Murillo，總入球預期略受牽制。",
-  "flags": [
-   {
-    "fact": "普捷天奴確認中堅 Martínez 及 De Ligt 未趕及復出，連同 Yoro、Ugarte、Baleba 及 Šeško 均傷缺，Mbeumo 亦上陣成疑。",
-    "side": "主",
-    "impact": "大",
-    "rng": "主 -0.2 至 -0.4 球，客 +0.2 至 +0.3 球",
-    "tot": [
-     0.0,
-     0.2
-    ],
-    "src": "Last Word On Sports / Sportsgambler",
-    "date": "2026-12-27",
-    "ok": true
-   },
-   {
-    "fact": "曼聯擬作前線輪換，以 Cunha 取代 Mount 出任正選。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 +0.1 球",
-    "tot": [
-     0.0,
-     0.1
-    ],
-    "src": "Evening Standard",
-    "date": "2026-12-27",
-    "ok": true
-   },
-   {
-    "fact": "諾定咸森林主力中堅 Murillo 停賽期滿復出有望即時正選，但前鋒 Wood 及 Savona 繼續缺陣。",
-    "side": "客",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球，客 -0.1 至 -0.2 球",
-    "tot": [
-     -0.3,
-     -0.1
-    ],
-    "src": "Sportsgambler",
-    "date": "2026-12-27",
-    "ok": true
-   }
-  ],
-  "conflict": "['Mbeumo 喺 Sportsgambler 傷兵名單列為上陣成疑，但 Evening Standard 預計佢會正選上陣。']",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-27 21:37 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-27 08:37 HKT",
-   "lean": [
-    {
-     "m": "讓球",
-     "s": "客",
-     "conf": "低至中",
-     "o": 1.741
-    }
-   ],
-   "p3": [
-    0.44,
-    0.27,
-    0.29
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "first": {
-   "asof": "2026-12-27 00:42 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.59
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.44,
-     0.29,
-     0.27
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 3.7
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.35
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "值博",
-     "why": "曼聯後防缺員令森林有機會搶分，但活特缺陣限制客勝嘅吸引力。和局估 29%，略高過 3.70 賠率所需嘅 27.0%；客勝估 27%，低過 3.35 所需嘅 29.9%。",
-     "m": "勝負",
-     "o": 3.7,
-     "ev": -0.0254,
-     "ps": 0.2634
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.56
-    },
-    "ou_why": "施斯高同活特缺陣或削弱兩隊門前把握力，部分抵銷曼聯中堅缺員可能帶嚟嘅額外失球。冇近期射正同節奏數據支持再推高總入球預期，所以相對盤價略偏小。",
-    "summary": "據所附 12 月 26 日報道，曼聯有多名中堅同前鋒施斯高缺陣，森林就缺少活特；兩隊都未有正式首發，唔將預計輪換當成已落實。森林近五場錄得兩勝三和，曼聯嗰組近績就將對高雲地利列為聯賽，但賽事分類未核實，所以唔照單全收。曼聯後防缺員削弱主場優勢，但森林少咗活特，令我稍為偏向和局，多過直接博客勝。我估大 2.5 得 56%，比 DraftKings 賠率去水後約 60% 低近 4 個百分點：曼聯後防缺員有推高失球嘅可能，但雙方都有前鋒缺陣，亦冇近期射正同節奏數據支持高入球預期。",
-    "flags": [
-     {
-      "fact": "12 月 26 日報道指曼聯中堅馬天尼斯、迪列特同約羅同時缺陣，壓縮中堅配搭選擇；正式首發未公布。",
-      "side": "主",
-      "impact": "中",
-      "rng": "客 +0.05 至 +0.30 球",
-      "tot": [
-       0.05,
-       0.3
-      ],
-      "src": "Manchester Evening News",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "12 月 26 日報道指曼聯前鋒施斯高缺陣，減少中鋒選擇；未有正式首發確認由邊個頂上。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.20 至 0 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "Manchester Evening News",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "12 月 26 日報道指森林前鋒活特傷缺，減少中鋒選擇；未有正式首發確認由邊個頂上。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.20 至 0 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "['Sports Mole 指麥比奧莫上陣成疑，但 Evening Standard 將佢列入預計首發；兩者唔一定互相排斥，暫時唔當佢確定上陣或缺陣。', '所附 TNT Sports 摘要將曼聯對高雲地利嘅勝仗計入近五場聯賽，但未有賽事明細核實分類，因此唔採用「聯賽一勝四負」作定量依據。']",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.43,
-     0.24,
-     0.33
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低",
-      "o": 3.35
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.35
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "值博",
-     "why": "森林有機會利用曼聯中堅人腳短缺，3.35略有值博空間。和局估24%，低過3.70所需嘅27%，唔跟。",
-     "m": "勝負",
-     "o": 3.35,
-     "ev": -0.1498,
-     "ps": 0.2538
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.56
-    },
-    "ou_why": "曼聯三名中堅缺陣增加失球風險，但施斯高同森林嘅活特都缺陣，森林亦預計有梅里路復出。缺乏射正次數同節奏數據，未足以支持接近63%嘅大球保本線。",
-    "summary": "曼聯近五場聯賽四負，據報馬天尼斯、迪列特同約羅齊缺；即使有主場之利，我估主勝只得43%，比2.10嘅保本線低4.6個百分點。森林截至12月20日近五場兩勝三和，面對曼聯殘缺防線，客勝估33%，比3.35嘅保本線高3.1個百分點；但活特傷缺，優勢唔算厚。雙方都有攻擊手缺陣，亦冇近期射正數據支持快節奏對攻，所以大2.5只估56%，比1.588嘅保本線低約7個百分點。",
-    "flags": [
-     {
-      "fact": "12月26日報道指曼聯馬天尼斯、迪列特同約羅缺陣，限制中堅配搭。",
-      "side": "主",
-      "impact": "大",
-      "rng": "客 +0.1 至 +0.4 球",
-      "tot": [
-       0.1,
-       0.4
-      ],
-      "src": "Manchester Evening News",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "12月26日報道指曼聯前鋒施斯高缺陣。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.2 至 0 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "Manchester Evening News",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "12月26日報道指森林前鋒活特傷缺。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.2 至 0 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "12月26日報道指森林中堅梅里路復出，預計正選但未獲正式名單確認。",
-      "side": "客",
-      "impact": "小",
-      "rng": "主 -0.2 至 0 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "TNT Sports",
-      "date": "2026-12-26",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "['Sports Mole指麥比奧莫成疑，Evening Standard仍列佢入預計首發；兩者唔一定矛盾，但唔可以當佢已確認正選。', 'Evening Standard提到根夏、泰利文斯涉及輪換，但預計首發亦有兩人；摘要未交代係輪入定輪出。']",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-27 08:37 HKT"
- },
  "football|2026-12-27T17:30:00Z|Gent|Antwerp": {
   "summary": "根特排第5但近5場僅2勝1和2負，今仗仍有Burgess、Balikwisha、Ngom及De Vlieger傷缺，Van der Heyden與Goore亦不會冒險上陣。安特衛普排第15且作客6場不勝，加上Schelfhout及Hamdaoui等缺陣、新援Zinchenko未能候命，並由看守領隊Coen領軍。市場主勝賠率約1.62至1.72已充分反映客軍人腳與帥位動盪，融合模型與市場預期極為接近，盤口未見明顯偏差。",
   "risk": "根特本身亦有Burgess等數名球員缺陣及助教變動，加上安特衛普中場Vermeeren最終能否上陣存在消息矛盾，或影響兩隊中場控制力與實際場面節奏。",
@@ -72378,5 +72060,310 @@
    }
   },
   "stage": "late"
+ },
+ "football|2026-12-27T16:30:00Z|Man United|Nott'm Forest": {
+  "summary": "曼聯近況低迷近5場僅1勝，且後防傷兵嚴重（約羅、迪歷特、馬天尼斯等缺陣），但市場仍微幅看好主勝。諾定咸森林近態平穩但作客表現一般。",
+  "risk": "曼聯面臨巨大護級及換帥壓力，主場背水一戰或有反彈。",
+  "src": [
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBGNhRi1FmzjuWALqVH9TA2VjNIkB-lq0I0s63osNQhpHoOJJKIJtk8xH51JNcyA2b0abg_9bha3zJO3iSHZWSySNxe-QQhuHct8tH2Hg-w4T4S88-QLRPXTzaMWHAjFCUG1bjMmxQyeYgLecnvWkjT3jo3V90_FV5WLSHdnZ6J3MXuJJgaHsDUiVZ6p0JDblDuBci-M3FFRhXJdqCGTYTztOA1AUWOxCvgYMOGO_TU_UGJjE="
+   },
+   {
+    "t": "athlonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZIgKSQ_qqdR5tnR1f00Qi_mEm_vNER8m3EAjgVePktLYrG5L8yZl221Ei9937paXf7fEuKyAOwDYgXUyacuBrJJ-NnSS9sbKchyVBDIJ7Tcv8ZUNxJ1e1dF4XVYuYIMfiQJ94sK-qVlzShqxc1boOkAApqmkPax7DcSikbs8kv4fPekiFHw0ei8gIw4DHbShsjhlE9jpnTw=="
+   },
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqL__3bQ_GlPIN9nqFjhkrG9izrfEuxZ6R7FXAGvptjdwLKjMBm-iQlGJWyZB0LA4CDpmUcOKLdbx6nsKsnJb5BCrebH_SgJFLEkp-ZIERnTgEBeq9lRoEx5HqdfLrCwDf7hf2OCAGwGSLtj5I2wx_iTaHAcYfVRJg-s8EnKWYjCotlGhWU5eGcq5RpxJ4DB9y9lBevr-8MrcqLC9BUNLX"
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjJ99g7TMy2dp7iNWKMFD9MAEbAmvOOMVwjvVHu3TpZQ31H8nIXqviBal2kdQmOerRnJ-n6FoYbuje17fe67RvZf-84IsTLYaB64o1Guyuj3BSvMIcfhGg0_ZYWuR2nkqs6yze8tdVJuSyI5rbzvTLcq5muDwv6_T5ckYSQMCyFU0NtQxEMe-pz-ZsJ6lXna98BplBLuHdXjjxEVg32ktyO-g4Wb0_xOwUR-Yqn5Ch41qk2q0="
+   }
+  ],
+  "p3": [
+   0.48,
+   0.26,
+   0.26
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低",
+    "o": 3.45
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-27 23:21 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "曼聯後防傷兵滿營且近況極差，森林受讓及客勝賠率具值博空間。",
+   "m": "勝負",
+   "o": 3.45,
+   "ev": -0.1244,
+   "ps": 0.2538
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.58
+  },
+  "ou_why": "兩隊防守均有隱患且曼聯後防重組，預期創造較多入球機會，總入球傾向偏大。",
+  "flags": [
+   {
+    "fact": "曼聯後防嚴重缺陣（約羅、迪歷特、馬天尼斯等傷缺）",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.2 至 -0.4 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "Sportsgambler / Athlon Sports",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "森林前鋒基斯活特缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Sportsgambler",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 23:21 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-27 21:37 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低至中",
+     "o": 1.741
+    }
+   ],
+   "p3": [
+    0.445,
+    0.275,
+    0.28
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.585
+   }
+  },
+  "first": {
+   "asof": "2026-12-27 00:42 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.59
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.44,
+     0.29,
+     0.27
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.7
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.35
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "曼聯後防缺員令森林有機會搶分，但活特缺陣限制客勝嘅吸引力。和局估 29%，略高過 3.70 賠率所需嘅 27.0%；客勝估 27%，低過 3.35 所需嘅 29.9%。",
+     "m": "勝負",
+     "o": 3.7,
+     "ev": -0.0254,
+     "ps": 0.2634
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "ou_why": "施斯高同活特缺陣或削弱兩隊門前把握力，部分抵銷曼聯中堅缺員可能帶嚟嘅額外失球。冇近期射正同節奏數據支持再推高總入球預期，所以相對盤價略偏小。",
+    "summary": "據所附 12 月 26 日報道，曼聯有多名中堅同前鋒施斯高缺陣，森林就缺少活特；兩隊都未有正式首發，唔將預計輪換當成已落實。森林近五場錄得兩勝三和，曼聯嗰組近績就將對高雲地利列為聯賽，但賽事分類未核實，所以唔照單全收。曼聯後防缺員削弱主場優勢，但森林少咗活特，令我稍為偏向和局，多過直接博客勝。我估大 2.5 得 56%，比 DraftKings 賠率去水後約 60% 低近 4 個百分點：曼聯後防缺員有推高失球嘅可能，但雙方都有前鋒缺陣，亦冇近期射正同節奏數據支持高入球預期。",
+    "flags": [
+     {
+      "fact": "12 月 26 日報道指曼聯中堅馬天尼斯、迪列特同約羅同時缺陣，壓縮中堅配搭選擇；正式首發未公布。",
+      "side": "主",
+      "impact": "中",
+      "rng": "客 +0.05 至 +0.30 球",
+      "tot": [
+       0.05,
+       0.3
+      ],
+      "src": "Manchester Evening News",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "12 月 26 日報道指曼聯前鋒施斯高缺陣，減少中鋒選擇；未有正式首發確認由邊個頂上。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.20 至 0 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "Manchester Evening News",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "12 月 26 日報道指森林前鋒活特傷缺，減少中鋒選擇；未有正式首發確認由邊個頂上。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.20 至 0 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "['Sports Mole 指麥比奧莫上陣成疑，但 Evening Standard 將佢列入預計首發；兩者唔一定互相排斥，暫時唔當佢確定上陣或缺陣。', '所附 TNT Sports 摘要將曼聯對高雲地利嘅勝仗計入近五場聯賽，但未有賽事明細核實分類，因此唔採用「聯賽一勝四負」作定量依據。']",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.43,
+     0.24,
+     0.33
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 3.35
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.35
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "森林有機會利用曼聯中堅人腳短缺，3.35略有值博空間。和局估24%，低過3.70所需嘅27%，唔跟。",
+     "m": "勝負",
+     "o": 3.35,
+     "ev": -0.1498,
+     "ps": 0.2538
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "ou_why": "曼聯三名中堅缺陣增加失球風險，但施斯高同森林嘅活特都缺陣，森林亦預計有梅里路復出。缺乏射正次數同節奏數據，未足以支持接近63%嘅大球保本線。",
+    "summary": "曼聯近五場聯賽四負，據報馬天尼斯、迪列特同約羅齊缺；即使有主場之利，我估主勝只得43%，比2.10嘅保本線低4.6個百分點。森林截至12月20日近五場兩勝三和，面對曼聯殘缺防線，客勝估33%，比3.35嘅保本線高3.1個百分點；但活特傷缺，優勢唔算厚。雙方都有攻擊手缺陣，亦冇近期射正數據支持快節奏對攻，所以大2.5只估56%，比1.588嘅保本線低約7個百分點。",
+    "flags": [
+     {
+      "fact": "12月26日報道指曼聯馬天尼斯、迪列特同約羅缺陣，限制中堅配搭。",
+      "side": "主",
+      "impact": "大",
+      "rng": "客 +0.1 至 +0.4 球",
+      "tot": [
+       0.1,
+       0.4
+      ],
+      "src": "Manchester Evening News",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "12月26日報道指曼聯前鋒施斯高缺陣。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.2 至 0 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "Manchester Evening News",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "12月26日報道指森林前鋒活特傷缺。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 0 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "12月26日報道指森林中堅梅里路復出，預計正選但未獲正式名單確認。",
+      "side": "客",
+      "impact": "小",
+      "rng": "主 -0.2 至 0 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "TNT Sports",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "['Sports Mole指麥比奧莫成疑，Evening Standard仍列佢入預計首發；兩者唔一定矛盾，但唔可以當佢已確認正選。', 'Evening Standard提到根夏、泰利文斯涉及輪換，但預計首發亦有兩人；摘要未交代係輪入定輪出。']",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-27 08:37 HKT"
  }
 }
