@@ -71965,5 +71965,106 @@
    }
   },
   "stage": "late"
+ },
+ "football|2026-12-27T14:00:00Z|Arezzo|Vicenza": {
+  "summary": "主隊艾雷佐今仗陣容完整並無傷停，近 5 場取得 3 勝 1 和 1 負兼近 3 場不敗；客隊維琴察則陷入嚴重傷停潮及低潮，除 Valoti 停賽外亦有 6 名球員傷缺需徵召 4 名青年軍，近 5 場不勝且錄得 3 連敗兼聯賽失球最多（36 球）。雖然本地及融合模型對維琴察評價略高於 DraftKings（模型客勝 28.1% 對莊家 25.7%），但市場已大幅反映客隊殘陣及帥位危機，艾雷佐主勝賠率普遍壓低至 2.05 至 2.22，暫無明顯值博空間。",
+  "risk": "官方正選尚未公佈，且維琴察迎回 Sandon 及 Tsadjout 復出，加上打吡戰性質及 Cuomo 上陣成疑的資訊矛盾，臨場戰力仍有變數。",
+  "src": [
+   {
+    "t": "pianetaserieb.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMPCeJx1vF-OXQskrgXmbHc1YqKXzrI8OevNJJ0gPKwesJvMPb2nRBI6F1pF4W9zuOHiwfdf-feEsWu-ovSJ8BDCw4Q1Lgu7Y6qCm3HQDFKyDpzpY9b9zYMVudoe2dEswGKD_5tgeWsd2k4AqxgO-Y0XSZRTA0wkxOjcjcu-8Hc8LSsSxk5utuKXMBuaP0KTuXq5xY"
+   },
+   {
+    "t": "tuttomercatoweb.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVHmOGGxv-4dQp7f3C3l38wnX5KDG3maWQHX6fr1nHT_qMpwnNu-KfnO4-vTIX7C39edoQX3bKCGOQ10qfWYDvPceJK8ewgs6RdTpbbZNOxDvMIez7x6tJYPBLoBIDdCOsKZO_lfe33EgXFCvdzVPgQq-_IkcLTBQh6XD_udWVY1uMasxl1Z-CGg5Kt12wmdmabutFLtFlQ4TG9oyLu--w2FyCqNiI_VIai0lNQGSb"
+   },
+   {
+    "t": "sky.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp8bt3qm4lEUAXnRQc2qVCWXEzMOXmIzS0GSAqT7nE90TWRs4JPiRIs9i6gPNyGz9MkFofp5iUT7ERh9fIG_2XLn8qBE5oHHgr7GIzBCOPSVaBAGF_rU8vE2q1RUlICrlUF-T6YhkSFDp_KgrNiZSB_wmySNVMrEM7yOsPGicR4A=="
+   },
+   {
+    "t": "tuttocampo.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTAGX0aJ89O2gAYA85Vi6wlaytdn0wypc6DnNOiGxmOVaOdvTVSYYW-_awGgrUpwcN8a_4TSLz9XLSF2R6L4Q2jlKcExuhDB7tn0pgs22o99RfZCX-taMqV_zMYmy6lJAffyRMtxw64cRW9Sl48OPRlEgtG1RZ66IxyqmMJvGWWOLe8HWFMACYuynZfObhOuwLdpFaouoExA=="
+   }
+  ],
+  "p3": [
+   0.45,
+   0.3,
+   0.25
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 10:38 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "雖然 DraftKings 開出 3.70 賠率略高於融合模型評估，但維琴察主力 Valoti 停賽及多達 6 人傷缺，加上近 5 場僅得 2 分及 3 連敗，冷門勝算實際應低於模型估算。",
+   "m": "勝負",
+   "o": 3.7,
+   "ev": 0.0409,
+   "ps": 0.2813
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.43
+  },
+  "ou_why": "維琴察今季失 36 球為聯賽最多且多名防守球員缺陣，令失球風險偏高；但同時客隊前線亦缺 Morra 及 Merkaj 等主力，加上打吡戰及新帥 Dionigi 需力保不失免被辭退，比賽節奏或偏向謹慎，兩隊合計總入球預期維持於 2.5 球偏細。",
+  "flags": [
+   {
+    "fact": "維琴察中場 Valoti 停賽，另有 Alessio、Rada、Morra、Merkaj、Cuomo 及 Pellizzari 共 6 名球員傷缺；艾雷佐則無傷停。",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.1 至 -0.3 球（防守端失球亦可能 +0.1 至 +0.3 球）",
+    "tot": [
+     -0.2,
+     0.3
+    ],
+    "src": "Pianeta Serie B",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "維琴察 Sandon 停賽期滿解禁及前鋒 Tsadjout 傷癒復出，同時大軍徵召 4 名青年軍補充人腳。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.05 至 +0.15 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "TUTTOmercatoWEB",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "維琴察一個月前改聘 Dionigi 執教後 5 場僅得 2 分，消息指若今仗落敗將面臨下台危機。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "Notiziariocalcio",
+    "date": "2026-12-22",
+    "ok": true
+   }
+  ],
+  "conflict": "Pianeta Serie B（2026-12-26）及維琴察主帥均報稱後衛 Cuomo 傷缺，但 Tuttocampo（2026-12-26）仍將 Cuomo 列入維琴察預計正選陣容。",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "why": "融合模型給予維琴察客勝 28.1%（高於 DraftKings 隱含的 25.7%），但模型未充分計入客隊 Valoti 停賽及 6 名球員傷缺（需徵召 4 名青年軍），且主隊艾雷佐完全無傷停。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-27 10:38 HKT",
+   "odds": []
+  }
  }
 }
