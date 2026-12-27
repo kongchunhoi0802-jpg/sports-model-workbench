@@ -67186,114 +67186,6 @@
   },
   "arena_asof": "2026-12-26 22:54 HKT"
  },
- "football|2026-12-27T15:00:00Z|Genk|Lommel SK": {
-  "summary": "亨克近5場3勝排第6，今仗林堡打吡主帥施蒙斯倒戈，但射手杜洛辛美腿筋傷未癒上陣成疑（諾亞史坦堡早前亦報足踝輕傷惟仍入預計名單）。洛默爾近5場不勝排第10，中堅阿迪禾耶重傷長唞（雖仍見於上輪參考名單但已標註傷缺），加上主帥李莊遜已協議今仗後離隊。融合模型雖略高於市場對主勝（72.0% vs 68.6%）及大2.5（71.0% vs 67.3%）的評估，惟受賠率抽水後各盤口均無明顯正期望值，讓球-1.5亦接近均勢。",
-  "risk": "杜洛辛美若最終缺陣加上打吡戰節奏膠著，或削弱亨克轉化優勢及大球產出。",
-  "src": [
-   {
-    "t": "dongqiudi.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8ILjIEcdQCX_abk-QSh9q76qLktfk_7NWf3sZKXy3R8pIvNHGNmX38n7ZaM3V74A1pp6lm_B2UmT9ihZgyK9oCxJp5tm8Whh532AKhfS6u3DRRXExfLM01TF1UCw="
-   },
-   {
-    "t": "voetbalprimeur.be",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV3QWH_am9k42goWYgvLHy75KbU5XGWyPbkesSEt5dbYqZzhweU-7mfTphfZFmNkt7jSLVSi7q9G-EB-y19ltVet1O-pfZPrdI1t7J6KjeYpDyQhAFZMgBtQ3I4iwBZf_IZbZwkqMJ29MkzISE2JjpENCpsCZ8k9UCCMhIkxEnY7rPVR3UdJ1l6ld8aii-qSyt8nYqOHEgv3Sg4IjOqFn_alHgtq1jdHP4G4SnFXXBirw6SPRI"
-   },
-   {
-    "t": "voetbalprimeur.be",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyulIGc7K0V5PHBlaAqDtm3e2Wn_KhCAplJqUD70RY3Ipu2TTOWXHkoWC-epXYAslpEXgKkf_qy2D2aw0y-fIvCifISzMhSklC7DGJGeo6Hb4MmbqfAFf6zQcL4zx0paQTPYkiBsQe7ZHekDgz6ohoZhss72t2O-zedH8jZSUIG3dZ5Zy3ku1tcXRhz6VbVBN5ZcEiQK7ae3Kl_7oGrVs="
-   },
-   {
-    "t": "mylineups.app",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDEIfLo2b251lrauSQIYOKfkkK15F4OJB-mo1L8ghPGECa7N9w7a2BLHKbSa7SMqiIrpueLHYji6iwyGtO-mWDlBdVcZKFCtDzGAf5eSjRx_0oSFE2oldm2Wud_BLyl44TLXD6rpBCIGw8rbYMPOeiNDqB2GA49Ko="
-   }
-  ],
-  "p3": [
-   0.725,
-   0.165,
-   0.11
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-26 23:18 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "洛默爾近5場不勝兼失去主力中堅阿迪禾耶，主帥李莊遜亦將於賽後離隊，即使賠率達7.0（隱含13.4%）仍低於基本面支撐，不宜博冷。",
-   "m": "勝負",
-   "o": 7.0,
-   "ev": -0.2214,
-   "ps": 0.1112
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.715
-  },
-  "ou_why": "洛默爾主力中堅阿迪禾耶重傷缺陣且上輪與對手踢成3-3，亨克上輪亦以3-2取勝，兩隊近期防線均具失球風險；惟亨克射手杜洛辛美上陣成疑，令大球優勢僅略高於模型基準而未能形成明顯盤口價值。",
-  "flags": [
-   {
-    "fact": "洛默爾中堅阿迪禾耶重傷長唞（上輪參考名單已標註其傷缺）",
-    "side": "客",
-    "impact": "中",
-    "rng": "主 +0.1 至 +0.3 球（客隊防線受損）",
-    "tot": [
-     0.1,
-     0.3
-    ],
-    "src": "VoetbalPrimeur",
-    "date": "2026-12-22",
-    "ok": true
-   },
-   {
-    "fact": "亨克射手杜洛辛美腿筋傷未完全康復，上陣成疑（或由比保特頂替）",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.2 球",
-    "tot": [
-     -0.2,
-     0.0
-    ],
-    "src": "All Football",
-    "date": "2026-12-26",
-    "ok": true
-   },
-   {
-    "fact": "洛默爾主帥李莊遜已協議轉投紐約城，今仗為其離隊前最後一戰",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.1 至 +0.1 球（臨場及軍心具不確定性）",
-    "tot": [
-     -0.1,
-     0.2
-    ],
-    "src": "Lommel SK官網",
-    "date": "2026-12-18",
-    "ok": true
-   },
-   {
-    "fact": "亨克翼衛／中場諾亞史坦堡早前足踝輕傷，但仍列入預計正選陣容存在資訊差異",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 0 球",
-    "tot": [
-     -0.05,
-     0.0
-    ],
-    "src": "VoetbalPrimeur",
-    "date": "2026-12-20",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-26 23:18 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-26T16:15:00Z|Avellino|Juve Stabia": {
   "summary": "艾維連奴排第 5 但近 5 場僅 1 勝 2 和 2 負，今仗雖有 Di Bitonto、Favilli、Fila 及 Missori 傷缺，但傷癒的 Izzo 與 Faticanti 復出任正選穩固中後場；祖雲斯塔比亞排第 17（受扣 4 分影響），近 5 場 2 勝 1 和 2 負，亦有 Douglas、Pietrangeli、Sandrucci 等缺陣。融合模型與莊家開出的主勝（約 50.6% 至 51.5%）及讓球盤（-0.5）非常接近，加上主流外圍大球賠率已降至 1.80 左右，市場與模型之間並無明顯價值落差。",
   "risk": "艾維連奴近期贏波效率偏低且前線輪換深度受損，若未能在主場盡早打開紀錄，戰局容易陷入膠著或受尾段突發變數影響。",
@@ -72393,5 +72285,98 @@
    "asof": "2026-12-27 21:50 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-27T15:00:00Z|Genk|Lommel SK": {
+  "summary": "雙方未有公佈具體傷停名單，但對比Tips.GG賽前重點與ESPN公佈正選，亨克近4場入4球嘅主力前鋒Rafiu Durosinmi未列正選，由Aaron Bibout頂上，對主隊進攻把握力有影響；陣式亦由早前預計嘅3-4-3改為4-2-3-1。近況方面亨克近5場3勝狀態較穩，洛默爾則近5場聯賽不勝且防線不穩（上場3-3賽和拉路維亞）。盤口上主勝約1.34至1.39已充分反映兩隊差距，而模型看好大球（71.0% vs 市場67.3%）亦因Durosinmi缺陣正選而失去價值，整體未見明顯投注優勢。",
+  "risk": "主要風險在於亨克缺少近期腳風最順嘅Rafiu Durosinmi後，若替補鋒線把握力不足，主隊可能陷入有控球優勢但射門轉化率偏低嘅局面。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Genk%20vs%20Lommel%20SK"
+   }
+  ],
+  "p3": [
+   0.695,
+   0.18,
+   0.125
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 22:20 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "洛默爾近5場聯賽未嘗一勝且防守漏洞明顯，即使主隊缺少正選射手Durosinmi，客隊作客仍缺乏足夠搶分本錢。",
+   "m": "勝負",
+   "o": 7.5,
+   "ev": -0.1657,
+   "ps": 0.1112
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.675
+  },
+  "ou_why": "兩隊近期攻防節奏偏快，亨克上場入3球失2球、洛默爾上場亦入3球失3球且防線掙扎，令基本面偏大；但亨克近期腳風最順嘅前鋒Rafiu Durosinmi未列入正選陣容，令總入球預期由模型高估下調至貼近市場水平。",
+  "flags": [
+   {
+    "fact": "Tips.GG指亨克近4場入4球嘅主要得分點Rafiu Durosinmi，未列入ESPN公佈嘅正式正選名單（由Aaron Bibout正選）。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.15 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Tips.GG / ESPN",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "融合模型預期大2.5球達71.0%高於市場隱含67.3%，但Tips.GG（2026-12-27）指亨克近4場入4球嘅重要得分點Rafiu Durosinmi未列ESPN正選，解釋咗市場對總入球較模型保守嘅原因。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-27 22:20 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-26 23:18 HKT",
+   "lean": [],
+   "p3": [
+    0.725,
+    0.165,
+    0.11
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.715
+   }
+  },
+  "first": {
+   "asof": "2026-12-26 23:18 HKT",
+   "lean": [],
+   "p3": [
+    0.725,
+    0.165,
+    0.11
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.715
+   }
+  },
+  "stage": "late"
  }
 }
