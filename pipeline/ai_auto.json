@@ -68412,114 +68412,6 @@
   },
   "arena_asof": "2026-12-26 08:31 HKT"
  },
- "football|2026-12-27T16:15:00Z|Cesena|Pisa": {
-  "summary": "兩隊近況同樣低迷且各有傷兵隱憂，Cesena近4連敗僅入1球並缺少主力門將Klinsmann與後衛Mangraviti，僅左閘Frabotta停賽期滿復出；Pisa則錄得作客3連敗兼看守領隊Veloso隨時離任，另有Lusuardi傷缺及Tramoni、Scuffet上陣成疑。融合模型與莊家開盤高度一致，未見明顯價值偏差，宜採審慎觀望態度。",
-  "risk": "兩隊均可能起用副選門將兼近期防線不穩，一旦早段出現失誤或會徹底打破沉悶節奏。",
-  "src": [
-   {
-    "t": "pianetaserieb.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ9Ea9_FpPIeCfyaHHLHBcLsBIHdD1pYcdHbhKKDg7sfHa096I4PuS-DXySiuesh06kRDSprrqArBlkpBc7ReOSxtOQZ-O2ugawA2rUul3s3gfCN9gUDomQ4DvxXTzu0VadmUt8OaXlXLbzNn0T5Avi44ef9t1bZeS0mpEmQKgNqYgZoiVLOm5IQ=="
-   },
-   {
-    "t": "pianetaserieb.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ9Ea9_FpPIeCfyaHHLHBcLsBIHdD1pYcdHbhKKDg7sfHa096I4PuS-DXySiuesh06kRDSprrqArBlkpBc7ReOSxtOQZ-O2ugawA2rUul3s3gfCN9gUDomQ4DvxXTzu0VadmUt8OaXlXLbzNn0T5Avi44ef9t1bZeS0mpEmQKgNqYgZoiVLOm5IQ=="
-   },
-   {
-    "t": "calciomercato.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYpen5c584yJCEmgvrqN7waC0mPM1fK_1AQ54Af-bhbqV62KMwAMeVyFWEtxXaIGp3Qba22TcObZLLqCLNdjOyKzM-NtSbbRkBg5D2sET2m5K8lxVBUDDYq-FUYShweGKRykTS47jYmmubcPV-UwYQj00sJbp5ObJaZ1FrBVUHmUIKvvcwSgu5i-2zIMPpfhVtjpyKjhh7G1e-uWMilBs="
-   },
-   {
-    "t": "tuttocampo.it",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmUTughEkVsxvnH2_zDpy4mWFUSsW_tEi3UsEz4GcuxCxAGlR7a1nTX2vTBjY9eAUdmKuz8ZnRXETqz1KP0WwY5GHEdmk75jCbdeCiFvm4dH2Q3nED_zOKC-aA-BZFDEjNVY7SbRUPcdv9FMqdcqEpFleGEjLfZnWGkwwWgTijnYeXXnI0Mc8BaObUGIiBSUjBQC8="
-   }
-  ],
-  "p3": [
-   0.28,
-   0.29,
-   0.43
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-27 06:16 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不確定",
-   "why": "客隊Pisa正值換帥動盪兼多名主力傷疑，但主隊Cesena處於4連敗僅入1球且門將缺陣的困境，3.3倍主勝欠缺足夠把握。",
-   "m": "勝負",
-   "o": 3.3,
-   "ev": -0.0934,
-   "ps": 0.2747
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.52
-  },
-  "ou_why": "雙方皆面臨副選門將把關及後防傷兵問題（Cesena缺Klinsmann與Mangraviti，Pisa缺Lusuardi且Scuffet成疑），防守穩定性受壓；惟Cesena近4仗僅入1球而Pisa核心Tramoni亦成疑，攻力欠缺保證，總入球預期略低於市場開盤。",
-  "flags": [
-   {
-    "fact": "Cesena主力門將Klinsmann及後衛Mangraviti傷缺，預計由Siano把關（12月24日傷兵消息，26日預計正選）",
-    "side": "主",
-    "impact": "中",
-    "rng": "客 +0.1 至 +0.25 球",
-    "tot": [
-     0.1,
-     0.25
-    ],
-    "src": "PianetaSerieB / Tuttocampo",
-    "date": "2026-12-24",
-    "ok": true
-   },
-   {
-    "fact": "Cesena左閘Frabotta停賽期滿復出列陣（12月24日報道）",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 +0.05 至 +0.15 球",
-    "tot": [
-     -0.1,
-     0.0
-    ],
-    "src": "NerdyTips",
-    "date": "2026-12-24",
-    "ok": true
-   },
-   {
-    "fact": "Pisa後衛Lusuardi及L.Buffon傷缺，進攻主力Tramoni與門將Scuffet上陣成疑並未入預計正選，預計Confente把關（12月24日傷兵，26日預計正選）",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.25 球",
-    "tot": [
-     -0.15,
-     0.1
-    ],
-    "src": "PianetaSerieB / La Nazione",
-    "date": "2026-12-24",
-    "ok": true
-   },
-   {
-    "fact": "Pisa看守領隊Veloso今仗或為最後領軍，球會正物色新帥並以Ballardini為大熱（12月26日報道）",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.2 球",
-    "tot": [
-     -0.1,
-     0.1
-    ],
-    "src": "La Nazione",
-    "date": "2026-12-26",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-27 06:16 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-27T11:30:00Z|Modena|Palermo": {
   "summary": "半程榜首大戰由次席摩德納（39分）主場迎戰榜首巴勒莫（41分），主隊主場門票售罄且全員齊整，中場布魯文停賽期滿復出；客隊近6輪不敗兼攻入43球火力最強，但缺少柏達、尼斯普拿、巴尼及皮耶羅齊，中堅馬格蘭尼亦帶傷待定。融合模型與市場賠率高度吻合（主勝約41%至42%、客勝約28%），大細盤口亦只相差2個百分點，暫未見足夠水位優勢，今場宜觀望為主。",
   "risk": "巴勒莫上場大勝5比0且進攻火力極強，若馬格蘭尼趕及上陣穩住防線，客軍有機會打破摩德納主場防守格局。",
@@ -72364,5 +72256,162 @@
    }
   },
   "arena_asof": "2026-12-27 08:37 HKT"
+ },
+ "football|2026-12-27T16:15:00Z|Cesena|Pisa": {
+  "summary": "意乙中游大戰，主隊 Cesena 近 5 場僅 1 和 4 負陷入 4 連敗，門將 Klinsmann 及後衛 Mangraviti 等人傷缺，但 Frabotta 與 Bisoli 傷癒復出首發並由 Diamanti 輪換至少 4 人。客隊 Pisa 亦處 3 場不勝低潮，更剛辭退教練 Bianco 由 Veloso 暫代，加上 Tramoni、門將 Scuffet 等多名主力傷缺及改由 Loria 把關，需大輪換變陣 3-5-2。市場上 DraftKings 開客勝 2.55（37.1%）遠較融合模型（44.8%）及歐洲主流莊家保守，反映市場對 Pisa 換帥動盪及嚴重傷兵潮的戒心。",
+  "risk": "雙方同時面對大幅輪換、戰術變陣及起用副選門將（Siano 對 Loria），比賽隨機性與臨場失誤風險偏高。",
+  "src": [
+   {
+    "t": "infobetting.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7ox2zZWqQuRQOmYSjy2SKDoQroWI-YmlbZL2hbMNuyiTsUEI6PgnK46BDh2Byom8gKoC2zveWeJXREWjwgXQX1odp3Eur4gcogQcMWCt19ZsMFr05zpYwKmB-VaRyflO_A2iwT5DjcIo3UVE2gvJGtJ6l0QaBbEjEExR0WHQmcFLNcyhAAm1NFoLkkUxiG5350UxfF4yvFGn92w=="
+   },
+   {
+    "t": "ilrestodelcarlino.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE868-TCK3rDoFkfIckWoUzo1VfxkhBxs8BLz78K0Xz2PtzUU6UYzESl2xNSKuZGYBTOXVMCPhQi6taV_tzjkk1RzyZ9v5Is51WXsmvrWaQwR4Ko7HEnIjaPuSocNF265hz7gcdvxgIORmyfGyLLCfmcZtMRNFQkeYfzdDrgyp6uKeR8IY="
+   },
+   {
+    "t": "ilrestodelcarlino.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWAqQZZlLFn97mrcLkAi_uCuRim9rA2pKmVm0qXvusR9ZGYaWb-YOGvPjfLLncuMH3jDiCAB2vvmz5IpWSVhXbGqnda8F5SJIX219plhe3aucAU9Cv3ld54j2PYi0X-WfUAn_1aG-diSuhzD9DRHPjrAkFBX1vd_wfu0RhUKFanrG5Ozs="
+   },
+   {
+    "t": "lanazione.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtevZsjmMYQvXD-KovE1Oxb_F2PA7CC4jrIYFKFxZbC2j5xvH7YXST-HgDKHvxdsYWrA2-4zR0G0hBfRyUkIfR7H_4cg52I-s1ojeALSHeMtNkKCLwuHCN6DHRyl7B4_HfaSv9J63_cjA9Qb-f72wThA1eEPxrk_1IZqSZ4hk3m5b9SayE672vCyu_Fd3Ld1yt"
+   }
+  ],
+  "p3": [
+   0.3,
+   0.3,
+   0.4
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 23:53 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "主隊 DraftKings 賠率 2.80 遠低於 Bet365（3.40）等歐洲莊家，且 Cesena 正值 4 連敗、缺主力門將 Klinsmann 及作大幅輪換，賠率未見值博空間。",
+   "m": "勝負",
+   "o": 2.8,
+   "ev": -0.2308,
+   "ps": 0.2747
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.49
+  },
+  "ou_why": "兩隊近 5 場各僅有 1 場總入球超過 2.5 球，Cesena 近 5 場僅入 2 球、Pisa 則缺前場主力 Tramoni 與 Marras，進攻創造力受損；雖雙方均由副選門將 Siano 及 Loria 把關令防線存隱憂，但整體入球效率偏低，不宜高估大球。",
+  "flags": [
+   {
+    "fact": "Cesena 門將 Klinsmann 傷缺。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     0.1,
+     0.2
+    ],
+    "src": "InfoBetting",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "Cesena 後衛 Mangraviti 傷缺、Piacentini 肩傷、David 技術落選；Frabotta 停賽期滿及 Bisoli 傷癒復出正選。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球",
+    "tot": [
+     0.0,
+     0.1
+    ],
+    "src": "il Resto del Carlino",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "Cesena 由 Diamanti 領軍，轉回 4-3-3 並作至少 4 處輪換，且傳前鋒 Shpendi 或踢告別戰。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "Corriere Romagna",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "Pisa 爆傷兵潮：Tramoni 及門將 Scuffet 肌肉傷未癒、Marras 內收肌傷、Bozhinov 足踝扭傷、Correia 撞傷避戰。",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "La Nazione",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "Pisa 門將 Confente 列後備由 Loria 把關，連同後衛 Lusuardi 傷缺下被迫變陣 3-5-2 大輪換。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "Pisanews",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "why": "模型給予客勝 44.8% 未能反映 Pisa 臨場多項重大負面事實：包括辭退教練 Bianco 由 Veloso 暫代、Tramoni 與門將 Scuffet 等 6 名傷兵缺陣、門將改用 Loria 及被迫變陣 3-5-2 大輪換，市場（37.1%）明顯因此壓低對 Pisa 勝算的評估。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-27 23:53 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-27 06:16 HKT",
+   "lean": [],
+   "p3": [
+    0.28,
+    0.29,
+    0.43
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.52
+   }
+  },
+  "first": {
+   "asof": "2026-12-27 06:16 HKT",
+   "lean": [],
+   "p3": [
+    0.28,
+    0.29,
+    0.43
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.52
+   }
+  },
+  "stage": "late"
  }
 }
