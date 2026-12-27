@@ -1,237 +1,4 @@
 {
- "football|2026-12-13T20:30:00Z|Porto|Estrela": {
-  "sp": "football",
-  "utc": "2026-12-13T20:30:00Z",
-  "lg": "葡超",
-  "home": "Porto",
-  "away": "Estrela",
-  "res": [
-   3,
-   2
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 1.133,
-    "ps": 0.8539,
-    "pnl": 0.133,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 7 比 3，表現佔優。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 8.5,
-    "ps": 0.1023,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 7 比 3。打和本身就難估。模型估呢注有 10% 會中，即係本身都有 90% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 17.0,
-    "ps": 0.0438,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 4% 會中，即係本身都有 96% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 1.5,
-    "ps": 0.633,
-    "pnl": 0.5,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "兩隊合共射正 10 次，入咗 5 球，同模型估計一致。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 2.5,
-    "ps": 0.367,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "兩隊合共射正 10 次，入咗 5 球，屬於正常波動。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": -2.5,
-    "o": 2.3,
-    "ps": 0.3817,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "運氣",
-    "why": "射正 7 比 3，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": 2.5,
-    "o": 1.541,
-    "ps": 0.6183,
-    "pnl": 0.541,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "射正 3 比 7，對手其實唔差。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "20",
-    "shotsOnTarget": "7",
-    "wonCorners": "7",
-    "possessionPct": "65.1",
-    "saves": "1",
-    "redCards": "0"
-   },
-   "a": {
-    "totalShots": "9",
-    "shotsOnTarget": "3",
-    "wonCorners": "2",
-    "possessionPct": "34.9",
-    "saves": "4",
-    "redCards": "0"
-   }
-  },
-  "ev": [
-   [
-    "30'",
-    "Goal",
-    "Goal! FC Porto 0, Estrela 1. Kevin Höög Jansson (Estrela) left footed shot from the centre of the box to the b"
-   ],
-   [
-    "39'",
-    "Goal - Header",
-    "Goal! FC Porto 1, Estrela 1. Victor Froholdt (FC Porto) header from the centre of the box to the bottom right "
-   ],
-   [
-    "48'",
-    "Goal",
-    "Goal! FC Porto 2, Estrela 1. Victor Froholdt (FC Porto) right footed shot from very close range to the bottom "
-   ],
-   [
-    "67'",
-    "Goal",
-    "Goal! FC Porto 2, Estrela 2. Ianis Stoica (Estrela) right footed shot from the left side of the box to the bot"
-   ],
-   [
-    "85'",
-    "Goal",
-    "Goal! FC Porto 3, Estrela 2. Samu Aghehowa (FC Porto) left footed shot from the centre of the box to the centr"
-   ]
-  ],
-  "v": 2,
-  "ai": null
- },
- "nba|2026-12-13T20:30:00Z|Oklahoma City Thunder|Toronto Raptors": {
-  "sp": "nba",
-  "utc": "2026-12-13T20:30:00Z",
-  "lg": "NBA",
-  "home": "Oklahoma City Thunder",
-  "away": "Toronto Raptors",
-  "res": [
-   116,
-   110
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 1.617,
-    "ps": 0.5801,
-    "pnl": 0.617,
-    "rec": 0,
-    "tag": "中咗",
-    "why": "命中率 主 47.0% / 客 39.0%，三分 主 37.0% / 客 28.0%。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 2.36,
-    "ps": 0.4199,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "運氣",
-    "why": "命中率 主 47.0% / 客 39.0%，三分 主 37.0% / 客 28.0%。客隊三分手風異常（高過 42% 或低過 28%），呢類輸法多數係手風，唔係模型錯。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": -3.5,
-    "o": 1.87,
-    "ps": 0.5147,
-    "pnl": 0.87,
-    "rec": 0,
-    "tag": "中咗",
-    "why": "命中率 主 47.0% / 客 39.0%，三分 主 37.0% / 客 28.0%。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": 3.5,
-    "o": 1.952,
-    "ps": 0.4853,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "運氣",
-    "why": "命中率 主 47.0% / 客 39.0%，三分 主 37.0% / 客 28.0%。客隊三分手風異常（高過 42% 或低過 28%），呢類輸法多數係手風，唔係模型錯。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 222.5,
-    "o": 1.87,
-    "ps": 0.5157,
-    "pnl": 0.87,
-    "rec": 0,
-    "tag": "中咗",
-    "why": "命中率 主 47.0% / 客 39.0%，三分 主 37.0% / 客 28.0%。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 222.5,
-    "o": 1.952,
-    "ps": 0.4843,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "運氣",
-    "why": "命中率 主 47.0% / 客 39.0%，三分 主 37.0% / 客 28.0%。客隊三分手風異常（高過 42% 或低過 28%），呢類輸法多數係手風，唔係模型錯。"
-   }
-  ],
-  "st": {
-   "h": {
-    "fieldGoalPct": "47",
-    "threePointFieldGoalPct": "37",
-    "totalRebounds": "42",
-    "turnovers": "9"
-   },
-   "a": {
-    "fieldGoalPct": "39",
-    "threePointFieldGoalPct": "28",
-    "totalRebounds": "53",
-    "turnovers": "12"
-   }
-  },
-  "ev": [],
-  "v": 2,
-  "ai": null
- },
  "nba|2026-12-13T22:00:00Z|Indiana Pacers|Detroit Pistons": {
   "sp": "nba",
   "utc": "2026-12-13T22:00:00Z",
@@ -37546,5 +37313,142 @@
    "mdl": "deepseek-v4-flash"
   },
   "ai_day": "2026-12-28"
+ },
+ "football|2026-12-27T18:30:00Z|Sampdoria|Verona": {
+  "sp": "football",
+  "utc": "2026-12-27T18:30:00Z",
+  "lg": "意乙",
+  "home": "Sampdoria",
+  "away": "Verona",
+  "res": [
+   2,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.55,
+    "ps": 0.3144,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 31% 會中，即係本身都有 69% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.0,
+    "ps": 0.3069,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 8。打和本身就難估。模型估呢注有 31% 會中，即係本身都有 69% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.05,
+    "ps": 0.3787,
+    "pnl": 2.05,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 5，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.05,
+    "ps": 0.4601,
+    "pnl": 1.05,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 13 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.714,
+    "ps": 0.5399,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 13 次，比賽好開放，模型低估咗入球。模型估呢注有 54% 會中，即係本身都有 46% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.4,
+    "ps": 0.3707,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.513,
+    "ps": 0.6293,
+    "pnl": 0.513,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 5，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "17",
+    "shotsOnTarget": "5",
+    "wonCorners": "6",
+    "possessionPct": "56.4",
+    "saves": "5",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "20",
+    "shotsOnTarget": "8",
+    "wonCorners": "8",
+    "possessionPct": "43.6",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "42'",
+    "Goal",
+    "Gennaro Tutino (Sampdoria) Goal at 42'"
+   ],
+   [
+    "48'",
+    "Goal",
+    "Samuele Mulattieri (Hellas Verona) Goal at 48'"
+   ],
+   [
+    "59'",
+    "Goal",
+    "Gennaro Tutino (Sampdoria) Goal at 59'"
+   ],
+   [
+    "62'",
+    "Goal",
+    "Samuele Mulattieri (Hellas Verona) Goal at 62'"
+   ],
+   [
+    "67'",
+    "Goal",
+    "Amin Sarr (Hellas Verona) Goal at 67'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
