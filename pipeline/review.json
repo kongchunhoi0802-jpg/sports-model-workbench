@@ -1,126 +1,4 @@
 {
- "football|2026-12-13T18:30:00Z|Modena|Catanzaro": {
-  "sp": "football",
-  "utc": "2026-12-13T18:30:00Z",
-  "lg": "意乙",
-  "home": "Modena",
-  "away": "Catanzaro",
-  "res": [
-   1,
-   0
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 1.5,
-    "ps": 0.6531,
-    "pnl": 0.5,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "射正 2 比 5，對手其實唔差。另外有紅牌（52'），打亂咗比賽。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 4.3,
-    "ps": 0.2141,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 2 比 5。打和本身就難估。另外有紅牌（52'），打亂咗比賽。模型估呢注有 21% 會中，即係本身都有 79% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 6.0,
-    "ps": 0.1328,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "運氣",
-    "why": "射正 5 比 2，表現明顯佔優但冇贏到，屬於運氣唔好。另外有紅牌（52'），打亂咗比賽。模型估呢注有 13% 會中，即係本身都有 87% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 1.69,
-    "ps": 0.5758,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "運氣",
-    "why": "兩隊合共射門 32 次、射正 7 次，兩個門將救咗 6 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。另外有紅牌（52'），打亂咗比賽。模型估呢注有 58% 會中，即係本身都有 42% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 2.1,
-    "ps": 0.4242,
-    "pnl": 1.1,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "兩隊合共射正 7 次，入咗 1 球，同模型估計一致。另外有紅牌（52'），打亂咗比賽。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": -1.5,
-    "o": 2.35,
-    "ps": 0.3795,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 2 比 5，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。另外有紅牌（52'），打亂咗比賽。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": 1.5,
-    "o": 1.541,
-    "ps": 0.6205,
-    "pnl": 0.541,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 5 比 2，表現佔優。另外有紅牌（52'），打亂咗比賽。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "15",
-    "shotsOnTarget": "2",
-    "wonCorners": "2",
-    "possessionPct": "41.7",
-    "saves": "5",
-    "redCards": "1"
-   },
-   "a": {
-    "totalShots": "17",
-    "shotsOnTarget": "5",
-    "wonCorners": "5",
-    "possessionPct": "58.3",
-    "saves": "1",
-    "redCards": "0"
-   }
-  },
-  "ev": [
-   [
-    "25'",
-    "Goal",
-    "Giuseppe Ambrosino (Modena) Goal at 25'"
-   ],
-   [
-    "52'",
-    "Red Card",
-    "Gastón Brugman (Modena) Red Card at 52'"
-   ]
-  ],
-  "v": 2,
-  "ai": null
- },
  "football|2026-12-13T19:00:00Z|Ajax|Cambuur": {
   "sp": "football",
   "utc": "2026-12-13T19:00:00Z",
@@ -728,139 +606,6 @@
   "ev": [],
   "v": 2,
   "ai": null
- },
- "football|2026-12-13T18:30:00Z|Werder Bremen|Leverkusen": {
-  "sp": "football",
-  "utc": "2026-12-13T18:30:00Z",
-  "lg": "德甲",
-  "home": "Werder Bremen",
-  "away": "Leverkusen",
-  "res": [
-   0,
-   3
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 3.8,
-    "ps": 0.244,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。另外有紅牌（74'），打亂咗比賽。模型估呢注有 24% 會中，即係本身都有 76% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 3.8,
-    "ps": 0.2237,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 5。打和本身就難估。另外有紅牌（74'），打亂咗比賽。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 1.8,
-    "ps": 0.5323,
-    "pnl": 0.8,
-    "rec": 0,
-    "tag": "中得穩陣",
-    "why": "射正 5 比 3，表現佔優。另外有紅牌（74'），打亂咗比賽。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 1.36,
-    "ps": 0.7101,
-    "pnl": 0.36,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "兩隊合共只射正 8 次，但入咗 3 球。另外有紅牌（74'），打亂咗比賽。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 3.2,
-    "ps": 0.2899,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "兩隊合共射正 8 次，入咗 3 球，屬於正常波動。另外有紅牌（74'），打亂咗比賽。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": 0.5,
-    "o": 1.952,
-    "ps": 0.4591,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。另外有紅牌（74'），打亂咗比賽。模型估呢注有 46% 會中，即係本身都有 54% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": -0.5,
-    "o": 1.769,
-    "ps": 0.5409,
-    "pnl": 0.769,
-    "rec": 1,
-    "tag": "中得穩陣",
-    "why": "射正 5 比 3，表現佔優。另外有紅牌（74'），打亂咗比賽。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "10",
-    "shotsOnTarget": "3",
-    "wonCorners": "3",
-    "possessionPct": "39.4",
-    "saves": "2",
-    "redCards": "1"
-   },
-   "a": {
-    "totalShots": "18",
-    "shotsOnTarget": "5",
-    "wonCorners": "6",
-    "possessionPct": "60.6",
-    "saves": "3",
-    "redCards": "0"
-   }
-  },
-  "ev": [
-   [
-    "26'",
-    "Goal",
-    "Goal! Werder Bremen 0, Bayer 04 Leverkusen 1. Christian Kofane (Bayer 04 Leverkusen) right footed shot from th"
-   ],
-   [
-    "51'",
-    "Goal",
-    "Goal! Werder Bremen 0, Bayer 04 Leverkusen 2. Afonso Moreira (Bayer 04 Leverkusen) right footed shot from the "
-   ],
-   [
-    "74'",
-    "Red Card",
-    "Second yellow card to Marco Friedl (Werder Bremen) for a bad foul."
-   ],
-   [
-    "88'",
-    "Goal",
-    "Goal! Werder Bremen 0, Bayer 04 Leverkusen 3. Malik Tillman (Bayer 04 Leverkusen) right footed shot from the c"
-   ]
-  ],
-  "v": 2,
-  "ai": null,
-  "ait": 3
  },
  "football|2026-12-13T19:00:00Z|Crystal Palace|Man United": {
   "sp": "football",
@@ -38298,6 +38043,133 @@
   "ai": {
    "why": "呢場賽前推介大2.5，最終兩隊夾埋入得兩球，盤口輸咗。但睇返數據，兩隊合共27次射門、11次射正，兩個龍門總共救咗8球，其實創造到好多機會，只係把握唔到，屬典型運氣主導嘅輸法，模型方向冇錯。",
    "lesson": "呢場唔使改，單場輸波唔代表模型錯，長線回報先係重點。",
+   "mdl": "deepseek-v4-flash"
+  },
+  "ai_day": "2026-12-28"
+ },
+ "football|2026-12-27T16:30:00Z|Man United|Nott'm Forest": {
+  "sp": "football",
+  "utc": "2026-12-27T16:30:00Z",
+  "lg": "英超",
+  "home": "Man United",
+  "away": "Nott'm Forest",
+  "res": [
+   2,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.952,
+    "ps": 0.4828,
+    "pnl": 0.952,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.75,
+    "ps": 0.2634,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4。打和本身就難估。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.7,
+    "ps": 0.2538,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.606,
+    "ps": 0.5896,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "運氣",
+    "why": "兩隊合共射門 29 次、射正 7 次，兩個門將救咗 5 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 59% 會中，即係本身都有 41% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.3,
+    "ps": 0.4104,
+    "pnl": 1.3,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.87,
+    "ps": 0.4943,
+    "pnl": 0.87,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.833,
+    "ps": 0.5057,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。模型估呢注有 51% 會中，即係本身都有 49% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "16",
+    "shotsOnTarget": "3",
+    "wonCorners": "7",
+    "possessionPct": "55.1",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "13",
+    "shotsOnTarget": "4",
+    "wonCorners": "2",
+    "possessionPct": "44.9",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "47'",
+    "Goal",
+    "Goal! Manchester United 1, Nottingham Forest 0. Youri Tielemans (Manchester United) left footed shot from a di"
+   ],
+   [
+    "51'",
+    "Goal",
+    "Goal! Manchester United 2, Nottingham Forest 0. Marcus Rashford (Manchester United) right footed shot from out"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "兩隊夾埋射成29次，射正7次，門將救咗5球，機會係有，但就係入唔到波，最後得兩球，大2.5輸得算係運氣唔好，模型方向冇錯。",
+   "lesson": "呢場唔使改",
    "mdl": "deepseek-v4-flash"
   },
   "ai_day": "2026-12-28"
