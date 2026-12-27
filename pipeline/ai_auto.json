@@ -72603,5 +72603,178 @@
   },
   "stage": "late",
   "bed": 1
+ },
+ "football|2026-12-28T18:00:00Z|Maritimo|Sp Braga": {
+  "summary": "Maritimo 近期狀態低迷且聯賽表現不振，面對實力佔優但防線有傷兵隱憂的 Braga。市場普遍看好客勝，模型與盤口對勝負分歧不大，但模型對總入球傾向偏細，而客隊防線缺陣可能增添變數。",
+  "risk": "Braga 作客戰績欠佳且防線有傷兵輪換，若主隊防守反擊奏效可能打亂客勝格局。",
+  "src": [
+   {
+    "t": "flashscore.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgI_3FDJGIQSTLQNRH6MEa7uNeLMTU9R02O7byeAM1fF8q345W4aZhwUZvYb-xWdfX5mH0pJQzAWtlkXjaeQ4EwJ7N6g_fwPuWMUNJnlJWlqvw8yBxAecKC1mfZcQWKtEIB83vhiAwIBF2qKSZgT6bXQyy8hAi91C2-vDNJbyn7UA1Xz6thQxXyScbp4Aw16Awe98VY9IZeVyMqnb9U16BeGyKi0-ZbRCzC9VoqQb0hLUjM3C9ZUojECk="
+   },
+   {
+    "t": "flashscore.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ-twt_O_yhVPaEaqI9_28cwfKMN4ci856sOcNBJhNm88QluUMCK2bWbvuLPw-U1oQIGs5EIrMZ3hv1Aw6fAoQmuHCLXTLNV4fNIkKb1kTDSRGN9jDaoV-MB0wZaT1ieDLBb7rK9csqZO0Dy39DTb5DuCC0LPPud3jX_UatWWWOFBydX8e7sWhX8feQBjCfxti-FIZH_3xgBlOa-Y1FW5SEyU4qI7briU9GcAXX7AlCL8W7gNvtJgqCDnFVt8BCE2PGYIx"
+   },
+   {
+    "t": "ojogo.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG2J_9bPx8v3sPkp8yWcmmSW7MFTimP5nSlGussl_JAd9WqxQKUQjw_kjnxtaFMQNm7vOf2oiNaZmr4d07GceKNy5L0RiFG9ztYJPZu_eMDiv_WTT-7wjyHAR-PGZM9y_0QXo2yQp_mFiFs_p6zZPxacNdEaBW5vDLjVk66IGgrk3aONHtCXQev-DZTBJDf3n7qrqSXX3u-BwYN8GU6rCI84a1em0-qwVyJ318w6H68JV-QZsOqT-SwFQ_RA=="
+   },
+   {
+    "t": "flashscore.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF92-FjgqSZm002NrZ_Nj5EG81TxEs_meVkQctQyZlB7XKxyDVrNaRuNxzfS1TUBVncoFRIzoh6IyOxtH7w1Fzbu7dtcCZeGBO8ar6ZgeVCL6ANgF8uxm52d9wohKWRQyb_54XXmItxz7D57zdG1vumoeYMzrnRLRxi8ZChON8x8JwiTopCrwk3_uPqCpcxnjhlNJYhge4mXBYs-lJxCfgVCqupV6JnioYQBr4n9ns1NW11yoR1mZk9w5RXhKG3fTtW6lXgWmOfrdlADgR9"
+   }
+  ],
+  "p3": [
+   0.18,
+   0.24,
+   0.58
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "中至高",
+    "o": 1.741
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-28 02:10 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "和",
+   "view": "不值博",
+   "why": "雙方實力有差距，主隊勝率偏低，和局分擔風險有限。",
+   "m": "勝負",
+   "o": 3.75,
+   "ev": -0.0861,
+   "ps": 0.2437
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.47
+  },
+  "ou_why": "兩隊近期防線均有缺陣，但主隊攻力有限，客隊作客表現亦有隱憂，預期進球效率一般，總進球數偏向審慎。",
+  "flags": [
+   {
+    "fact": "Maritimo 守將 R. Andrade 停賽期滿復出，但 Alani 與 Y. Santiago 傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 0 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "Flashscore.pt",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "Braga 守將 Niakaté、Barisic 等多人傷缺，防線被迫輪換",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     0.1,
+     0.4
+    ],
+    "src": "O Jogo",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-28 02:09 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 1.741
+    },
+    {
+     "m": "大小",
+     "s": "小",
+     "line": 2.5,
+     "o": 1.909
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "Marítimo 有 Alani、Y. Santiago 傷缺，同時 R. Andrade 停賽期滿及 Guzzo 傷癒候命",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Flashscore.pt",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "Braga 有 Niakaté、Barisic、Tommy Marqués、Jonas Wind 傷缺，Lagerbielke 傷癒復出",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "O Jogo",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "Marítimo 早前易帥由 João Pereira 領軍",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Flashscore.pt",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "Braga 因傷病頻仍被迫輪換防線，主帥 Franclim Carvalho 憂防守穩定性",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "O Jogo",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "Braga 作客戰績差勁，主帥促球隊改善",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "A Bola",
+      "date": "2026-12-27",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "why": "[2026-12-27｜O Jogo] Braga 有 4 名球員（Niakaté、Barisic、Tommy Marqués、Jonas Wind）傷缺並被迫輪換防線，主帥亦憂慮防守穩定性；加上 [2026-12-27｜A Bola] 指出 Braga 作客戰績差勁，對客勝不利。"
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.177,
+     0.244,
+     0.579
+    ]
+   }
+  }
  }
 }
