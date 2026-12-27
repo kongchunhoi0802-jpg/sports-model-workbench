@@ -39782,7 +39782,7 @@
     "totalShots": "16",
     "shotsOnTarget": "7",
     "wonCorners": "5",
-    "possessionPct": "53.6",
+    "possessionPct": "53.4",
     "saves": "6",
     "redCards": "0"
    },
@@ -39790,7 +39790,7 @@
     "totalShots": "20",
     "shotsOnTarget": "7",
     "wonCorners": "4",
-    "possessionPct": "46.4",
+    "possessionPct": "46.6",
     "saves": "4",
     "redCards": "0"
    }
@@ -39819,6 +39819,6 @@
   ],
   "v": 2,
   "ai": null,
-  "ait": 1
+  "ait": 2
  }
 }
