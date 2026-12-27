@@ -72056,5 +72056,94 @@
    }
   },
   "arena_asof": "2026-12-27 08:08 HKT"
+ },
+ "football|2026-12-27T18:15:00Z|Mechelen|Waregem": {
+  "summary": "梅赫倫（Mechelen）正處於新帥 Hollerbach 帶隊的磨合期，且多名防守球員傷缺，聯賽排名墊底，狀態低迷。反觀華雷根（Waregem）近況平穩且進攻點多元，前鋒 Ementa 狀態大勇，模型數據傾向客隊表現，市場與模型分歧極小。",
+  "risk": "新帥上任後梅赫倫或有陣容戰術突變，可能導致比賽節奏出現不可預測的防守強度提升。",
+  "src": [
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwlP6UhF8T6NwWMgz8nDjI_fshQ51a_12HXpbd1yTdIqpwehSH4oKO76RhtBgjiJFH24NoTpO0yDH3Xa8kSj_gFpldfXnDwFmhdvMfbqSSBLSNpNAg5nEmFL_CeVdgTPa3dX3gmpUdS5q7b5I7TmcEEWLd-8ojMDKlOiENtC0JGq-agSfhv-UcooKSVrGXpfN1qB94Px2VnPWjJHEh8evqfxeOl4v3u-lV-geZaCS2nK8sOzPeY6Oj15Y-Cg=="
+   },
+   {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnhO1UXu1CsXbKR9MPf6plo1iu0Seku9RlJGgeS1rb6gTn6oL4Ot97QK993CLZDGZAmwk4VHCJJLhsPluLcwS81Mkyp8rQGzomA3zdhb_Rt-CMZBUakA5bPQZtZw=="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKfvVoY5Ea6zs97H_Wnv_BUNS94poG_K28kD5LjQfwbJHvfAMX5lVfQ_1pEhbQHagcSr7gj4Ug9xsH-4wLawoi0eKYdq3ck8xa5RdkOqiQ73N3MK0XvuhLFqYWCcnXSeRs5-nUqmUVdn6Rgxoxfi8_oNcIrj7jL16CD6BgpPJYUmLlrUosjtfUkG9jYAYcGDm81De0OqNiRrr-XZZnaGYf3anYKQh7pw=="
+   },
+   {
+    "t": "headliner.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp6p_rTUfFm37KSI-0gnvt75-sNJnniyGNRW3hDZF7eOqhL_VbiUagWB381hbK5lG7zUMtecfdlbDDbr8CjmWJHBcX8Wyn2E0i808xKBkl70vEEAoNrzF7dk7KsfsSivFCh5gxcV-97DvW1ftJaScYcnyOQFY0pXPKM-gtsXr4cHWWg8aSbTf6fMRHmoVEnpLRjaH-YyOYRKGCZUK19VlT5QZVCvJw_t0wn1jw81Ouoio3wmiDbv-3nMNrXayWroXYbGhsiw=="
+   }
+  ],
+  "p3": [
+   0.3,
+   0.28,
+   0.42
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "中",
+    "o": 1.833
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-27 20:32 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "梅赫倫陣容殘缺且排名墊底，儘管賠率高但缺乏勝出實據，不建議博冷。",
+   "m": "勝負",
+   "o": 3.0,
+   "ev": -0.0333,
+   "ps": 0.3222
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  },
+  "ou_why": "華雷根近期場均入球能力強，梅赫倫後防傷兵滿營，雙方防守漏洞較多，預期比賽節奏開放。",
+  "flags": [
+   {
+    "fact": "梅赫倫 Hjelde、Ayodele、Decherf 等防守球員傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.2 至 -0.4 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "Forebet",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "華雷根前鋒 Ementa 近 5 場貢獻 4 球 5 助攻",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 +0.2 至 +0.4 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "VoetbalNieuws.be",
+    "date": "2026-12-22",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 20:32 HKT",
+   "odds": []
+  }
  }
 }
