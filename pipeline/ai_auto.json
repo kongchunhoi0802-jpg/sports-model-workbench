@@ -72482,5 +72482,126 @@
   },
   "stage": "late",
   "bed": 1
+ },
+ "football|2026-12-27T18:30:00Z|Sampdoria|Verona": {
+  "summary": "森多利亞後衛 Gartenmann 停賽，Viti、Sekulov 及 Sinani 傷缺，傷癒的恩斯尼、Esposito 及 Verschaeren 亦僅列後備，但主場 8 戰 5 勝具備一定搶分能力。維羅納雖有 Sarr 及 Ekuban 復出，但缺少中場 Suslov 及 Bernede，且正選輪換門將 Perilli、Calabrese 及 Cerbone。DraftKings 客勝開 2.75 較其餘主流莊家（2.40 至 2.56）偏高，惟客軍輪換加上主隊主場強勢，盤口並無明顯單邊值博空間。",
+  "risk": "森多利亞後備席上的恩斯尼、Esposito 等主力下半場入替改變進攻效率，或維羅納輪換門將及後衛引發失球。",
+  "src": [
+   {
+    "t": "legab.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRp9zIISRl-2rVNQMxvjr6Mww32vZS_UCNzPZ1tnyEN9NyHgeg7vpcgSiQ-TNpCZhgPdcunmQzftkwT_vFhs52FrO2OXKO9_Pk7T9E0BoALp4EhNugLICiZsdpE6bPKFu9o5o35Ajw2J2SmOqT-d_Owh9nsltd0_xwzYTX_kxJv4m19iyEXMOKSG4="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwnWaB4cEeG_nXCkXVpRyGWi47HAsVi5V7dftaPkQ0Z144gxqMgg5JF4zHCOOGgaPWE31vEQXVM_qEEo9QZcDELJVuNqBNcexTaBDRkx9ZwKFgtg0pKTOwaxNnc_Xsi8Ko8va0vpy7bgrnB1zeM6FruOL-s9_I_J3B"
+   },
+   {
+    "t": "primocanale.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv77co68PJwGnTyuhB5HNZOedvBaQWxyIKr_ske0mgblxQhWOTdcVtawT3AYSR-a0AVwbQqDnuNXRfsNdXztZUDLrjlT9Uj0S0KEaSRNa0zHC-TWLS8oNZLwTwPm8YEepxEZ0cDhILxjk5U-QjtGHV9eCYwwWeuQ9HcLyfOQyKgEgjN_CL-xdWurtZpv9qTRu75y4pVv6LPaXu19asOuYhy-6LSJoGbLknqJ8="
+   },
+   {
+    "t": "clubdoria46.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9ByjFAhQhExErgbxAFlt5wHS_CyDo4qz84SbHe_5H6lhvHQamwqJSykSCbo9RpzR2WQDx1iGHSrAjEq1fZOsERSD2lBocw0A0UYdaicUnISH35MoVLu4yWZbgik8S69F3p2PbSp8LFNJPrHHnhwmej0JlKSK5pdFXHbmQL42Xn0894qSF3r8vzY4tI8MJcvmyNZZPUCVHN1zxhC3FrZbI52nWfLPvvs6PQA=="
+   }
+  ],
+  "p3": [
+   0.325,
+   0.315,
+   0.36
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-28 01:39 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "DraftKings 客勝 2.75（隱含 34.3%）明顯高於融合模型（37.9%）及 Bet365 等莊家，但維羅納缺少 Suslov、Bernede 並輪換三人作客主場強勢的森多利亞，實際值博度存疑。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": 0.0416,
+   "ps": 0.3787
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.45
+  },
+  "ou_why": "主隊正選缺乏恩斯尼等傷癒主力支援，客隊亦缺少 Suslov 及 Bernede，兩軍中前場組織力略有折扣；不過 Gartenmann 停賽配合客隊輪換門將與防線，加上客軍近 5 場曾三度踢成 2-2，攻防互有隱憂下預期總入球接近 2.4 球、略偏細盤。",
+  "flags": [
+   {
+    "fact": "森多利亞後衛 Gartenmann 停賽，球隊由 Meijer 頂替出任正選。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "tot": [
+     0.05,
+     0.15
+    ],
+    "src": "Lega Serie B",
+    "date": "2026-12-22",
+    "ok": true
+   },
+   {
+    "fact": "森多利亞 Sekulov、Viti 及 Sinani 傷缺，削弱防線及前場輪換人腳。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "tot": [
+     0.0,
+     0.1
+    ],
+    "src": "Forebet",
+    "date": "2026-12-21",
+    "ok": true
+   },
+   {
+    "fact": "森多利亞傷癒復出的恩斯尼（Insigne）、Esposito 及 Verschaeren 今仗僅列後備，並未正選披甲。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "tot": [
+     -0.15,
+     0.0
+    ],
+    "src": "Gianluca Di Marzio",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "維羅納中場 Suslov 及 Bernede 缺陣，雖然 Sarr 及 Ekuban 復出但仍削弱客軍中場創造力。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     -0.05
+    ],
+    "src": "Calcio Hellas",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "維羅納已公佈正選輪換門將 Perilli、後衛 Calabrese 及 Cerbone 上陣。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "tot": [
+     0.0,
+     0.2
+    ],
+    "src": "Gianluca Di Marzio",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-28 01:39 HKT",
+   "odds": []
+  }
  }
 }
