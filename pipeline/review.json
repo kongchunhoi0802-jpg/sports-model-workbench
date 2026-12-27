@@ -42302,6 +42302,139 @@
   "ev": [],
   "v": 2,
   "ai": null,
-  "ait": 2
+  "ait": 3
+ },
+ "football|2026-12-26T15:00:00Z|Fulham|Brighton": {
+  "sp": "football",
+  "utc": "2026-12-26T15:00:00Z",
+  "lg": "英超",
+  "home": "Fulham",
+  "away": "Brighton",
+  "res": [
+   0,
+   4
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 4.9,
+    "ps": 0.237,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 24% 會中，即係本身都有 76% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.75,
+    "ps": 0.2629,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 8。打和本身就難估。模型估呢注有 26% 會中，即係本身都有 74% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.741,
+    "ps": 0.5002,
+    "pnl": 0.7410000000000001,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 3，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.8,
+    "ps": 0.5581,
+    "pnl": 0.8,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.0,
+    "ps": 0.4419,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 2.1,
+    "ps": 0.4275,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 3 比 8，對手表現好啲，模型高估咗呢邊。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.667,
+    "ps": 0.5725,
+    "pnl": 0.667,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 3，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "4",
+    "shotsOnTarget": "3",
+    "wonCorners": "4",
+    "possessionPct": "49.9",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "21",
+    "shotsOnTarget": "8",
+    "wonCorners": "11",
+    "possessionPct": "50.1",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "6'",
+    "Goal",
+    "Goal! Fulham 0, Brighton and Hove Albion 1. Jack Hinshelwood (Brighton and Hove Albion) right footed shot from"
+   ],
+   [
+    "50'",
+    "Goal - Volley",
+    "Goal! Fulham 0, Brighton and Hove Albion 2. Jack Hinshelwood (Brighton and Hove Albion) right footed shot from"
+   ],
+   [
+    "57'",
+    "Goal - Volley",
+    "Goal! Fulham 0, Brighton and Hove Albion 3. Charalampos Kostoulas (Brighton and Hove Albion) right footed shot"
+   ],
+   [
+    "90'",
+    "Goal",
+    "Goal! Fulham 0, Brighton and Hove Albion 4. Yasin Ayari (Brighton and Hove Albion) right footed shot from very"
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
  }
 }
