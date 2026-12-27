@@ -72776,5 +72776,87 @@
     ]
    }
   }
+ },
+ "football|2026-12-28T20:45:00Z|Porto|Nacional": {
+  "summary": "波圖主場迎戰國民隊，主隊實力與模型預期優勢明顯，但近期防守失球較多。國民隊近期狀態回勇，客場未必大敗。",
+  "risk": "波圖近期防線不穩，且主帥提醒球員勿分心，可能影響防守集中度。",
+  "src": [
+   {
+    "t": "canoticias.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRe1YIedaOAjeQMXQtnbIc5gioBHLQ1_V2yOztYai1xIq23z-qkZdotHOx1pU7eQJDpNlA-fNPBSsbOzSf9gamQ8EYaovCKRtExBNKVL5kUYU1ra28AoBh4vB4_SD5At_0AeElcpI-DBGjP9XKeeNjNDl5NrwZHg=="
+   },
+   {
+    "t": "cdnacional.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHStLOgukJKB29Tee1BOcQR9fh2MMyeLRu6TFp-MI61300avz-iriPV4aEv370M7yrvzzNHc2B5dM4OqgtJJe2YkKYsp7hy9inlp9qHg09SJro5z7e2aXByDPr60S2B-grzpFqk4s_gEPrsmdnS67XoSBuLmk06jC_ZCTuyLJec7iBER6XUVe6t90K9A7J7Nd6_"
+   },
+   {
+    "t": "observador.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCO3fGT3QBUl-c0W_HZ-thcgDsu13r0sivJs6rPMdhZxYzKeQ4UTMk13di78pOFfWb-Yuqg3p4mSPrzY4uRerZ93TU2HEqF_ZNQ1QGGS8gecOnxKueJbO_tMZo3AWKJWAzv5pDx7J6x1yIUQshEKry2voqXeNXLt_303ZvYDOyPnaJfvDtgB72EzkhqblNczzpvpc="
+   },
+   {
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNA0oulCqjDUrvvG1UqLoMRKEOgrBOyED3_75QuSQVLrwEFqwbEffIkb9Ug9ARXhqev5OPQJdq6_7FpIdRKW36PFAGXoc6ICl8IUsg95Jq9FmbxHtyHQkW4JVP3VmG99RwqcSzivl8paKETy39ypr3kyMJtnc1DaEFotDsRwQcvQLn-5_9NoldOo2qQK1g7g=="
+   }
+  ],
+  "p3": [
+   0.89,
+   0.075,
+   0.035
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-28 04:55 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "雙方實力差距懸殊，主隊主場作賽穩操勝券，客勝分險極高。",
+   "m": "勝負",
+   "o": 19.0,
+   "ev": -0.4297,
+   "ps": 0.03
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.732
+  },
+  "ou_why": "主隊攻擊力強且失球不少，加上雙方近期賽事入球偏多，預期總入球數較高。",
+  "flags": [
+   {
+    "fact": "波圖後衛基文尼斯及華斯高蘇沙缺陣",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.0 至 -0.1 球",
+    "tot": [
+     0.0,
+     1.0
+    ],
+    "src": "CA Notícias",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "國民隊前鋒里奧山度士傷缺",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.0 至 -0.1 球",
+    "tot": [
+     -1.0,
+     0.0
+    ],
+    "src": "CD Nacional官網",
+    "date": "2026-12-26",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-28 04:55 HKT",
+   "odds": []
+  }
  }
 }
