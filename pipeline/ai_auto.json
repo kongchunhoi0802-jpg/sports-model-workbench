@@ -72298,5 +72298,100 @@
   },
   "stage": "bed",
   "bed": 1
+ },
+ "football|2026-12-27T14:00:00Z|Catanzaro|Empoli": {
+  "summary": "卡坦薩羅近 7 場聯賽取得 4 勝 2 和 1 負且主場門票售罄，雖然中場 F.Tchaouna 停賽並由 Mosti 頂替，加上 Pafundi 等人缺陣，但核心骨幹 Iemmello 及 Pigliacelli 仍悉數正選。排第 19 位嘅安玻里剛贏森多利亞終止 14 場不勝，惟 Bandinelli、Ceesay、Cauz 及 Magnino 傷缺，加上暫代主帥 Tonelli 豁免期滿賽後卸任，臨場穩定性存疑。現時融合模型（主勝 52.5%）與市場賠率（主勝 1.714 至 1.80）非常接近，盤口已充分反映雙方近況及陣容差距，暫未見明顯投注價值。",
+  "risk": "主隊缺 F.Tchaouna 後若邊路及中場推進受阻，面對安玻里死守反擊可能出現悶和或主隊僅勝一球而開細。",
+  "src": [
+   {
+    "t": "virgilio.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx9DLuvs4lFvIWzbPCP9iIBbZq4eCyck28ZKrdJ_IBQ1_aN-yQkCyZdHicFbXermh-8i84Tcj93ODgD9p36BAO561Er_FCcQmqRS1p3cbauVf19aBXmVu_fVxEnijuiHotzq3vA7oinedX9-k8WihCWyWIeurd6SdauQGIRmD6gdD58S2EoXpWOWFseko="
+   },
+   {
+    "t": "empolichannel.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn8YFSV6IwvlgYXPtSNbVfaI_pPWrPf6rFWog_lh3OwcAsYyKtGwWEFXKdL7JJzk0HkKvz_LttzGtl4BBx0jgJTp4kD1_HxuamuHnXlWX1yFsiKjUYvj6eOw6nYrXDNcj---2NbPpGyoFXBc7YhNSB4iNNz2-Qeg_EZzEwgaFuanBZVFeitZjtRPQepy2QYkc2M6lGzAZvvYo-3G5pbaGUwBfTim18qB8PSA2vCL7W"
+   },
+   {
+    "t": "lanazione.it",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFmk_BF2yCZ163bFqQ00XQWd7_hRKIooIdf-s8xnm7iGGGao6plFDHD6zZY6CbvZ8TrBWnEBW4_6robIL-2UHUcUaeKdQi8hL4xL4GH8ZBFeGNzF6V2uNg_QIzS0hmOJCjHja-H_kJl7kKkWVIliKhQqmJNS75jm9h7HMI3BHLKGe21VWHPg=="
+   },
+   {
+    "t": "uscatanzaro.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNZ0SEWq8tDT0rPBuWDDEaYn8nOjphGf45pteXsZJ8PTcc0I2cGIgKTyxofXnaD1fZtzZcm2eCu7oTfcfZrtjiLcoOvDldcExv7r33jKlt4Z-hrrO2C_RpnO_GHPS2egOgqw5IwMmKxCQtnAs5yGuXjiOCV9FIyWaU"
+   }
+  ],
+  "p3": [
+   0.54,
+   0.25,
+   0.21
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-27 21:50 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "安玻里雖然上場贏波止跌，但仍有四名中後場球員傷缺且暫代主帥賽後即卸任，在賠率與模型機率接近的情況下缺乏足夠冷門依據。",
+   "m": "勝負",
+   "o": 4.6,
+   "ev": -0.0068,
+   "ps": 0.2159
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  },
+  "ou_why": "兩隊近 5 場聯賽各自有 3 場開出 2 球或以下，加上主隊有 F.Tchaouna 停賽及 Pafundi 傷缺、客隊缺 Bandinelli 與 Ceesay 削弱組織及鋒線選擇，令入球轉化未必如預期入球數據般高；不過安玻里防線傷缺且曾有 3-4 及 2-2 等大波紀錄，總入球只輕微偏向 2.5 球大而未算穩陣。",
+  "flags": [
+   {
+    "fact": "卡坦薩羅中場 F.Tchaouna 停賽缺陣（由 Mosti 頂替正選），另有 Pafundi、Loubao、Postiglione 及 Arditi 缺陣。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Virgilio / UsCatanzaro.net",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "安玻里確定有 Bandinelli、Ceesay、Cauz 及 Magnino 四名球員傷缺。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "tot": [
+     -0.1,
+     0.15
+    ],
+    "src": "Virgilio",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "安玻里暫代主帥 Tonelli 無牌照豁免期滿，確認今場後卸任並由 Malfatti 日內接任，球隊處於換帥過渡期。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "La Nazione",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-27 21:50 HKT",
+   "odds": []
+  }
  }
 }
