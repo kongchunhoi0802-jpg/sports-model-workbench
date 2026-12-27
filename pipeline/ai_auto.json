@@ -70044,96 +70044,6 @@
   },
   "arena_asof": "2026-12-27 08:08 HKT"
  },
- "football|2026-12-27T18:15:00Z|Mechelen|Waregem": {
-  "summary": "梅赫倫（Mechelen）正處於新帥 Hollerbach 帶隊的磨合期，且多名防守球員傷缺，聯賽排名墊底，狀態低迷。反觀華雷根（Waregem）近況平穩且進攻點多元，前鋒 Ementa 狀態大勇，模型數據傾向客隊表現，市場與模型分歧極小。",
-  "risk": "新帥上任後梅赫倫或有陣容戰術突變，可能導致比賽節奏出現不可預測的防守強度提升。",
-  "src": [
-   {
-    "t": "forebet.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwlP6UhF8T6NwWMgz8nDjI_fshQ51a_12HXpbd1yTdIqpwehSH4oKO76RhtBgjiJFH24NoTpO0yDH3Xa8kSj_gFpldfXnDwFmhdvMfbqSSBLSNpNAg5nEmFL_CeVdgTPa3dX3gmpUdS5q7b5I7TmcEEWLd-8ojMDKlOiENtC0JGq-agSfhv-UcooKSVrGXpfN1qB94Px2VnPWjJHEh8evqfxeOl4v3u-lV-geZaCS2nK8sOzPeY6Oj15Y-Cg=="
-   },
-   {
-    "t": "dongqiudi.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnhO1UXu1CsXbKR9MPf6plo1iu0Seku9RlJGgeS1rb6gTn6oL4Ot97QK993CLZDGZAmwk4VHCJJLhsPluLcwS81Mkyp8rQGzomA3zdhb_Rt-CMZBUakA5bPQZtZw=="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKfvVoY5Ea6zs97H_Wnv_BUNS94poG_K28kD5LjQfwbJHvfAMX5lVfQ_1pEhbQHagcSr7gj4Ug9xsH-4wLawoi0eKYdq3ck8xa5RdkOqiQ73N3MK0XvuhLFqYWCcnXSeRs5-nUqmUVdn6Rgxoxfi8_oNcIrj7jL16CD6BgpPJYUmLlrUosjtfUkG9jYAYcGDm81De0OqNiRrr-XZZnaGYf3anYKQh7pw=="
-   },
-   {
-    "t": "headliner.nl",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp6p_rTUfFm37KSI-0gnvt75-sNJnniyGNRW3hDZF7eOqhL_VbiUagWB381hbK5lG7zUMtecfdlbDDbr8CjmWJHBcX8Wyn2E0i808xKBkl70vEEAoNrzF7dk7KsfsSivFCh5gxcV-97DvW1ftJaScYcnyOQFY0pXPKM-gtsXr4cHWWg8aSbTf6fMRHmoVEnpLRjaH-YyOYRKGCZUK19VlT5QZVCvJw_t0wn1jw81Ouoio3wmiDbv-3nMNrXayWroXYbGhsiw=="
-   }
-  ],
-  "p3": [
-   0.3,
-   0.28,
-   0.42
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "大小",
-    "s": "大",
-    "conf": "中",
-    "o": 1.833
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-27 20:32 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "梅赫倫陣容殘缺且排名墊底，儘管賠率高但缺乏勝出實據，不建議博冷。",
-   "m": "勝負",
-   "o": 3.0,
-   "ev": -0.0333,
-   "ps": 0.3222
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.55
-  },
-  "ou_why": "華雷根近期場均入球能力強，梅赫倫後防傷兵滿營，雙方防守漏洞較多，預期比賽節奏開放。",
-  "flags": [
-   {
-    "fact": "梅赫倫 Hjelde、Ayodele、Decherf 等防守球員傷缺",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.2 至 -0.4 球",
-    "tot": [
-     0.1,
-     0.3
-    ],
-    "src": "Forebet",
-    "date": "2026-12-27",
-    "ok": true
-   },
-   {
-    "fact": "華雷根前鋒 Ementa 近 5 場貢獻 4 球 5 助攻",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 +0.2 至 +0.4 球",
-    "tot": [
-     0.1,
-     0.3
-    ],
-    "src": "VoetbalNieuws.be",
-    "date": "2026-12-22",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-27 20:32 HKT",
-   "odds": []
-  },
-  "bed": 1
- },
  "football|2026-12-27T14:00:00Z|Coventry|Chelsea": {
   "summary": "車路士中堅高維停賽，占士、哈圖等後防傷缺，但主力彭馬雖寓所遭爆竊仍正常操練，連同剛傷癒的祖奧柏度有望復任正選；高雲地利近3場不勝兼有魯度尼上陣成疑。融合模型與盤口對客勝（約57%-60%）及2.5球大（約59%-62%）看法接近，兩邊皆缺乏足夠水位優勢。",
   "risk": "車路士近5場狀態反覆（2勝1和2負）且防線缺少停賽的高維，若客軍前線把握力不足或後防再失誤，客勝與大球均存在隱憂。",
@@ -72413,5 +72323,171 @@
    }
   },
   "stage": "late"
+ },
+ "football|2026-12-27T18:15:00Z|Mechelen|Waregem": {
+  "summary": "梅赫倫目前受嚴重傷停及人事變動困擾，合共8至9名球員缺陣（包括Hjelde、Ayodele、Corbanie、Decoene），加上門將Miras及翼鋒Van Brederode近日喪父分別避戰及上陣成疑，前鋒Raman亦已提前解約，近5場聯賽僅得1和4負並狂失15球。相反客隊華雷根陣容相當完整（僅Diakité輕傷），近5場取得2勝2和1負。盤口與融合模型分歧極小（客勝莊家隱含40.2%對模型39.1%，大2.5球51.0%對53.6%），考慮到梅赫倫新帥Hollerbach首秀預計改踢5-4-1加強防守，雙方目前均未見明顯投注價值。",
+  "risk": "梅赫倫賽前仍未公佈正式首發，加上新帥Hollerbach主場首秀或帶來短期換帥反彈效應，臨場排陣及士氣變數較大。",
+  "src": [
+   {
+    "t": "scoregpt.app",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7z9yKLAIv4mo_B0uCOnhUMSWB5RC9rB9U3io6ieSSwu1tZ5xF0_4i7xPxL0p1_H-IIkLZKRZEQhxytR_iDVbvwkHah9zgmPNZdua8-3a1W3_8vem9TOkRtvWa4OKFb5E_OqiaxFAUvJDcrAbSzGYi4thpNbRmxgXhv2QOW3mBP3ScfsOngnN_SCvgCqLii9n0cwMoCahmGDJUJxc="
+   },
+   {
+    "t": "dongqiudi.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZKnGBInCaBFl622b1nfIhtdnG7fXEhMXRw9uStk-ePvTEw_iuO4lqejcV4BuRFBHVpr4w1QyCKbu6spJSd7-PEM9iZNROK0F5dPNKmvc-NdpU52DGtsLC-L4o"
+   },
+   {
+    "t": "vi.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzshrKGRN-zG8N4IMsGdp1IE6dbYRENzQZfNA8gKbQONrvvGer7Y_156_8x8Yem0oDI5_dR-Sft7Q7cpPrMVfCYhlkcTbX4YiMFtiPjfceaAYHfNkTQvKGWaWhdbNnmwBw4Tsg2Mty0VnCw28pwmmEaSudRqzW-hmpaldpm_b3nz9r5g=="
+   },
+   {
+    "t": "opstellingvandaag.nl",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO5agsqpKQ1z80Y2JmeCWyhyPbHEfAFaheUUO-9-eOHKBi4F4IJODJxUhBOX1GNEGzuhy6QKYZ-jRpcyVGyWlJB4szWo8dpROx3TLCR3X-7ueFXdOQj3ms-MpfxopaobRRNFhN37udHrQ8AN8jcY9LnK2gjfW8"
+   }
+  ],
+  "p3": [
+   0.29,
+   0.28,
+   0.43
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-28 01:08 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "梅赫倫雖有新帥主場首秀且賠率達3.0，但隊內合共8至9人缺陣、門將及前線主力亦受打擊，實力受損嚴重，未見被市場低估。",
+   "m": "勝負",
+   "o": 3.0,
+   "ev": -0.0333,
+   "ps": 0.3222
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  },
+  "ou_why": "梅赫倫起用後備門將De Wolf加上近5場失15球，客隊華雷根近5場亦入11球失11球，表面利好大球；但梅赫倫前線因Raman離隊及多人缺陣攻力大減（近5場僅入3球），加上新帥預計排5-4-1穩守，令總入球維持在2.5球邊緣。",
+  "flags": [
+   {
+    "fact": "梅赫倫報稱Corbanie及Decoene傷缺，合共8至9名球員缺陣。",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.2 至 -0.4 球",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "All Football",
+    "date": "2026-12-19",
+    "ok": true
+   },
+   {
+    "fact": "梅赫倫確認Hjelde及Ayodele因傷缺陣。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.05 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.2
+    ],
+    "src": "ScoreGPT",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "梅赫倫門將位置暫由De Wolf代替近日喪父的Miras，而Van Brederode亦因喪父上陣成疑（2026-12-21報道）。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "tot": [
+     0.0,
+     0.3
+    ],
+    "src": "VoetbalNieuws.be",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "梅赫倫與前鋒Raman提前解約（其後涉賭波被捕），進一步削弱進攻人選。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "tot": [
+     -0.15,
+     -0.05
+    ],
+    "src": "Headliner.nl",
+    "date": "2026-12-14",
+    "ok": true
+   },
+   {
+    "fact": "梅赫倫新帥Hollerbach迎來主場首秀，預計改排較保守的5-4-1陣式。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 +0.15 球",
+    "tot": [
+     -0.25,
+     0.1
+    ],
+    "src": "Voetbalkrant.com",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-28 01:08 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-27 20:32 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "中",
+     "o": 1.833
+    }
+   ],
+   "p3": [
+    0.3,
+    0.28,
+    0.42
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.55
+   }
+  },
+  "first": {
+   "asof": "2026-12-27 20:32 HKT",
+   "lean": [
+    {
+     "m": "大小",
+     "s": "大",
+     "conf": "中",
+     "o": 1.833
+    }
+   ],
+   "p3": [
+    0.3,
+    0.28,
+    0.42
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.55
+   }
+  },
+  "stage": "late",
+  "bed": 1
  }
 }
