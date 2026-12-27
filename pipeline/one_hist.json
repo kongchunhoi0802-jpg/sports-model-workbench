@@ -339,7 +339,8 @@ false,
 "o_now": 1.92,
 "ai_now": null,
 "ck_now": null,
-"no": "而家冇賠率，核對唔到"
+"no": "而家冇賠率，核對唔到",
+"pnl": 0.92
 },
 "football|2026-12-27T14:00:00Z|Coventry|Chelsea": {
 "v": 2,
