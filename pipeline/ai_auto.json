@@ -76045,5 +76045,182 @@
    "asof": "2026-12-29 04:15 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-29T20:15:00Z|Everton|Man City": {
+  "summary": "愛華頓近 7 場聯賽不勝兼 3 連敗，今仗更有基亞利殊因借將條款避戰及諾加特傷缺，僅有加納停賽復出；曼城則僅高華錫傷缺，主帥馬利斯卡透露或以魯利輪換正選門將當拿隆馬。融合模型估計客勝 61.4% 與大球 60.5%，與莊家隱含勝率（客勝 58.7%、大 2.5 球 59.7%）十分接近，盤口未見明顯偏差。",
+  "risk": "曼城若在門將及中前場作出較大幅度輪換，或會影響開局節奏及防守專注度，增加失分或失球風險。",
+  "src": [
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdrOoEsYJBu0owMBVNB2S3qs6ttUsPU-KU4d_dfocyh-SmS4BjEKSesEqhpahiCsSzBY6gexsl5AtXb9WdGFaGKlA5qwhVSwY3RcI_J7HBZJ_5qZRzP_PWyjMkYqxhkxM66Xiir9ANsWzfrTJcmU2oxDsjoS9QOp4iDw=="
+   },
+   {
+    "t": "tntsports.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm6xC5FkTqzedScBzorXi9I4DSsiAvGck89Gu1dlzZvwBl_uCviVA128G4942wVL6ajQr1RuW4rbNnAAfcUI8cq2ZAAMnDL1Q8YXFZtY7uRb2wJks-LlWSr-XR8W-xnzd8g1xeeiZY5a3iV-MutHWW8dYj_uEVI08scHrQcisOVba6BInXMsX2dXLW9qlkJSsvxq5HtgdLvByNhIE="
+   },
+   {
+    "t": "standard.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbUi2jHnnZGLgCrjXvyDzQXLNaC3lWRrONdf1FCuaak6DDNFOU8gtBPe9gWBBZvKwSULTnQph9TOc1Q28PppEHpVbNxrPnUk4RYcR1Ucc9y__y1UAjOZlKS_6kdGOYl9gWirgUg5-z73DFQ8DYHZpw3dCIj_9qcb8A8-CxibtY-DWi2Akd9Fl6iLIm47nCtEgY_GtNSudxOtxHG5lxiYZOswO7ktqX1ZniXVMpy4BND3l1byk8-iCz"
+   },
+   {
+    "t": "football-fixtures.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExMKXVkDpvA8w_csISWr4WUtdhxHpbmyFj6TWes1neRdab6Yj0pUwlmzyNGBz5oTXYDHbfyPQxKAVhT2epfcGVDQntztpf_M8OFCyeBNV-Ug2Zl3sG8io0-BEu9vNeHJPN1uk9CDRvYmMmV-pvbscfyn11EpbpLfYp"
+   }
+  ],
+  "p3": [
+   0.17,
+   0.21,
+   0.62
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 04:31 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "愛華頓近 5 場聯賽僅得 1 分且近況低迷，今仗再缺基亞利殊及諾加特，面對近 3 戰全勝的曼城難以高估，5.0 倍主勝不值博。",
+   "m": "勝負",
+   "o": 5.0,
+   "ev": -0.1328,
+   "ps": 0.1734
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  },
+  "ou_why": "曼城進攻火力較強但或輪換門將及部分球員，防線穩定性略有變數；愛華頓缺少基亞利殊下創造力受損，總入球預期維持於 2.5 球偏大邊緣但優勢有限。",
+  "flags": [
+   {
+    "fact": "愛華頓中場諾加特傷缺，且借將基亞利殊因條款不能倒戈，加納則停賽復出。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "TNT Sports",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "曼城主帥馬利斯卡指門將當拿隆馬連場犯錯或休戰，由魯利頂上，奧拉利及卓基等亦有望輪換。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客失球 +0.05 至 +0.15 球",
+    "tot": [
+     0.0,
+     0.2
+    ],
+    "src": "Evening Standard",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 04:31 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-29T20:15:00Z|Southampton|West Ham": {
+  "summary": "修咸頓近5場僅1勝1和3負，但今季聯賽主場開季11場不敗，今仗有中場Downes及兩閘Bree、Welington傷缺。韋斯咸近3場2勝1和走勢較佳並與主隊同得35分，但核心Bowen與防中Álvarez確定缺陣，門將Areola、Walker-Peters及Solomon亦上陣成疑。盤口與融合模型分歧極微，雙方各有主力缺陣令勝負及盤路均未見明顯價值。",
+  "risk": "韋斯咸待評估球員Areola、Walker-Peters及Solomon的最終能否趕及復出，以及修咸頓臨時兩閘組合的防守穩定性，將直接影響比賽走向。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV5gNu7fMZ9uL9I2pWCTUSMc6M6W5Ctcl6hyQ8s1W7nXrJ24JrnVCa6JeeU8an7e-wBWN67hurTjDR39f2uURkqDr6_81JC7cO9BUP9Ov71cr0XlbrreyDi8OU4-hmYQrhKnZ7J46rfta2f05fHdnVIhAlVN3elqvr-0l8VopQT8mk56Rc7xG-qoedgdoEUuFcddcnjXuZoG_ODWHHEO78zwohDOl6ZL2wzQHC7iQT3g=="
+   },
+   {
+    "t": "whufc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgU_zECQ6s4yq-TLWtbOQraV-26faBOlpLhlsd5g5zDYjRyPAjd-BMgmzHiwk_uE8zPmeXWlhg28-Hj7h-EstGisKJcah4sOreLs97mYImampxcmVpNhYz_JNYwZVpdFqKdwC6c2baXQq_oDO_ec-aPy3l5Oz015vUWtGeBpfpD_C3IziSiNvvrz96VfwCh7Z_"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa9EboUWItxQ1yDJVJBEve1iMlQkDMpLaNvvcezJU5SoKLoytuSRHrMa9nTN33Sy47PkqHEPTYUDIaK9TSiKHDRF5MVv5eI3lZAu_f-ZpisLEyFgr0rsKURIXS0Qrdf6rXvlnDkpyRDBsxatzxF0bvjoLOag-QH_UxpDZuobYQkqmxiXgJe3DkFcKmh9XOgm8IqLZXT3RhJa27FQ=="
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLqM8VIFFMt6UPaDHqJ8D7L8mStnzLryMCrQL428hz3PkPjBOJn6Hsy-h6SyxOJJvGznIvzNlbk-b1vGqGaItiDV5VO2tAnm5vmqpyDk9zCZCoksvm0-6J6qBIOVGjF_zDnChi7ijiv7yVmHgKicqySC2LjJ_dr7JOTw=="
+   }
+  ],
+  "p3": [
+   0.36,
+   0.26,
+   0.38
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 04:34 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "修咸頓今季聯賽主場11場不敗，加上韋斯咸缺少Bowen及Álvarez兩名主力，主隊有搶分條件；但修咸頓近5場1勝1和3負且兩閘及Downes缺陣，2.6倍賠率與實際勝率相若，未見足夠值博空間。",
+   "m": "勝負",
+   "o": 2.6,
+   "ev": -0.0972,
+   "ps": 0.3472
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  },
+  "ou_why": "雙方均有重要防守球員缺陣（主隊兩閘Bree、Welington及中場Downes缺陣，客隊防中Álvarez缺陣且門將Areola成疑），有利製造入球機會；但韋斯咸缺少頭號進攻核心Bowen，削弱客隊反擊威脅，故大球預期略低於市場及模型。",
+  "flags": [
+   {
+    "fact": "韋斯咸進攻核心Bowen確定缺陣（2026-12-28公佈）",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     -0.4,
+     -0.1
+    ],
+    "src": "West Ham United FC",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "韋斯咸防中Álvarez、Austbø及Lamadrid缺陣，門將Areola、Walker-Peters及Solomon待評估（2026-12-28公佈）",
+    "side": "客",
+    "impact": "中",
+    "rng": "主 +0.1 至 +0.3 球",
+    "tot": [
+     0.0,
+     0.3
+    ],
+    "src": "West Ham United FC",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "修咸頓中場Downes及左右兩閘Bree、Welington傷缺，料由Roerslev與Manning頂上（2026-12-28公佈）",
+    "side": "主",
+    "impact": "中",
+    "rng": "客 +0.1 至 +0.3 球，主 -0.1 至 0.0 球",
+    "tot": [
+     0.0,
+     0.3
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 04:34 HKT",
+   "odds": []
+  }
  }
 }
