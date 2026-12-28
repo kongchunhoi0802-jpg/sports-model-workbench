@@ -72604,503 +72604,6 @@
   "stage": "late",
   "bed": 1
  },
- "football|2026-12-28T18:45:00Z|Gil Vicente|Arouca": {
-  "summary": "基維辛迪近5場3勝2負，上輪1-0擊敗艾華卡止跌，雖有中堅 Tchaptchet 及 Espigares 傷缺，但右閘 R. Esgaio 停賽復出、Elimbi 傷癒及主帥重返後備席可補回戰力。阿洛卡近6場各項賽事不勝，且有 Puche、P. Santos 傷缺及隊長 T. Esgaio 上陣成疑，但歷來對基維辛迪19場不敗。目前莊家賠率與融合模型高度一致，市場未見明顯定價偏差，同時本地模型預期總入球僅1.89球，大球不宜過份樂觀。",
-  "risk": "主隊雖有往績劣勢但迎回主力兼主場出擊，而中堅傷缺亦可能令防線臨場出現漏洞。",
-  "src": [
-   {
-    "t": "noticiasaominuto.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa-axWx7JJ8i9cm_9aludJj-xBIPYoNgH1nYNCSWAKLG2GLQ5BxZ7G9jti6SFc8y6kAExJG1pIkrzi3SfSBXYLgv6XXTlKvpAQ4M0MQF9KURYX9ZOueBuOSAvBrMUy-6y2QFhF5ODIzuQ_m2-eKQme8fFohsA7uwW7otNqx6pNeskHcQbh0NUzGDBy5z2gTzcovMn7njlQSyBP16Xjb10u9zht7eBWzrzi8pIDZ6wuPYHfoJc="
-   },
-   {
-    "t": "e24.pt",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTdPX_UZu5oJNLrlXaCfHeOJTJ9ok7udzFS6jPDU4lq-6dMoVXicHKsp7J3TuxACS_r-Do_5UQTnG1r_WJDBsQU5ak6yi1YcxTmJwTUEIM5LC74QxecQs8zZuYXjuLVPa_CsQTxBYO2BUIOg=="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu9Goy6V5xtphHhJUCVbxjHiofiKBcLJ3FAHVf6c_MAT12qYHb3aRxrSmPsR-0azvMUsWM5T1VTIUFM9LfSx7mFNHiUi--YTH0iMwYHYvkAJ2mIaER6WuL-fZTCB7yy6BqGTwF9LMLa5_CNzHO5_rgIf7NBcveaIse9horQCOAiFB7EiNdmLqyPE8HLgU7razJeJTiXMR2x-ZshnLSkyKNqTxwq6KZ7I4L7QaoTA=="
-   },
-   {
-    "t": "zerozero.pt",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoflC3JBBNwAN6ZdTedWxjsdEE5x0Huw9OZcD2TyzBECF4txnCz-wz2vDpIsQns8FaV3faOptKvuvYli4UE_2iDh9XANXCDj5lY-gTIR_bY5bBhFsCXBualWArrj9b7JEl5HzSj3hTSXKc7GxrzaNjCFSbbL7u35XE7_5zOPENcjxgziyTXXDKC-5iaZM6nQo_59nioLXnKXDxBbg="
-   }
-  ],
-  "p3": [
-   0.45,
-   0.29,
-   0.26
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-28 21:50 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "阿洛卡各項賽事6場不勝且有傷兵困擾，但對基維辛迪19場不敗的往績加上市場與模型勝率僅差0.6%，賠率3.75未算明顯被低估。",
-   "m": "勝負",
-   "o": 3.75,
-   "ev": -0.0375,
-   "ps": 0.2567
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.43
-  },
-  "ou_why": "本地模型預期總入球僅1.89球且兩隊近況入球不多；客隊有 Puche 及 P. Santos 傷缺削弱進攻，加上主隊迎回右閘 R. Esgaio 與後衛 Elimbi 穩固防線，令總入球預期偏細。",
-  "flags": [
-   {
-    "fact": "基維辛迪後衛 Tchaptchet 傷缺及 Espigares 恐長傷（球會正考慮簽入中堅頂替）",
-    "side": "主",
-    "impact": "小",
-    "rng": "客 +0.05 至 +0.15 球",
-    "tot": [
-     0.0,
-     0.2
-    ],
-    "src": "Notícias ao Minuto",
-    "date": "2026-12-27",
-    "ok": true
-   },
-   {
-    "fact": "基維辛迪右閘 R. Esgaio 停賽期滿復出，加上後衛 Elimbi 傷癒復出",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 +0.05 至 +0.15 球",
-    "tot": [
-     -0.1,
-     0.1
-    ],
-    "src": "ZeroZero / Notícias ao Minuto",
-    "date": "2026-12-27",
-    "ok": true
-   },
-   {
-    "fact": "阿洛卡球員 Puche 及 P. Santos 確定傷缺，隊長 T. Esgaio 亦上陣成疑",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "tot": [
-     -0.1,
-     0.1
-    ],
-    "src": "e24.pt / Sports Mole",
-    "date": "2026-12-28",
-    "ok": true
-   },
-   {
-    "fact": "基維辛迪主帥 Luís Pinto 停賽期滿重返後備席督師",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 +0.05 至 +0.10 球",
-    "tot": [
-     0.0,
-     0.1
-    ],
-    "src": "Record",
-    "date": "2026-12-16",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-28 21:50 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-28 08:20 HKT",
-   "lean": [],
-   "p3": [
-    0.45,
-    0.29,
-    0.26
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.44
-   }
-  },
-  "first": {
-   "asof": "2026-12-28 05:27 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "主勝",
-     "conf": "低至中",
-     "o": 2.1
-    }
-   ],
-   "p3": [
-    0.45,
-    0.29,
-    0.26
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.476
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.46,
-     0.3,
-     0.24
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "阿洛卡近五輪三和兩負，估計客勝 24%，未達 28.2% 保本門檻；另一個冷門選項和局估 30%，亦略低於 3.30 賠率嘅 30.3% 門檻。",
-     "m": "勝負",
-     "o": 3.55,
-     "ev": -0.0889,
-     "ps": 0.2567
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.46
-    },
-    "ou_why": "基維辛迪近五輪有三場總入球達三球，但另外兩場都只得一球；阿洛卡上輪踢成 1 比 1。近期比分訊號唔一致，又冇射正、節奏或正式首發佐證，總入球只輕微偏細。",
-    "summary": "12 月 26 日 Sports Mole 報道基維辛迪有 Elimbi 同 Tchaptchet 傷缺，R. Esgaio 停賽期滿；阿洛卡有 Pedro Santos 同 Puche 預計缺陣，兩隊都未有正式首發，未能確認有冇主力輪休。按 12 月 27 日 TuFutbolero 嘅資料，基維辛迪近五輪三勝兩負，阿洛卡三和兩負；我估客勝 24%，比 3.55 賠率嘅保本門檻 28.2% 低約 4.2 個百分點，主要係阿洛卡近期未能將和局變成勝仗，而唔係假設佢哋有額外主力缺陣。兩隊只差一分，交手摘要亦冇逐場日期證明屬今季近兩星期，所以唔用嚟加權，主勝只估 46%，未達主讓半球嘅 48.8% 保本門檻。勝負同大小維持暫停推介，讓球亦冇達標選項；現有資料未足以證明模型漏計咗足以否決嘅因素。",
-    "flags": [
-     {
-      "fact": "Sports Mole 於 12 月 26 日報道基維辛迪 R. Esgaio 停賽期滿復出，並將佢列入預計首發；是否正選仍未確認。",
-      "side": "主",
-      "impact": "小",
-      "rng": "客隊預期入球 -0.2 至 +0.1 球",
-      "tot": [
-       -0.2,
-       0.1
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "Diário de Coimbra 於 12 月 19 日報道，基維辛迪主帥 Luís Pinto 上輪已停賽期滿復出督師，唔係今場先回歸，亦唔係換帥。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主隊預期入球額外變動 0 球（相對上輪）",
-      "tot": [
-       0.0,
-       0.0
-      ],
-      "src": "Diário de Coimbra",
-      "date": "2026-12-19",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.46,
-     0.31,
-     0.23
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 3.3
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "值博",
-     "why": "兩隊只差一分，阿洛卡近五場聯賽三次守和，和局比客勝更值得考慮。不過估算優勢不足一個百分點，唔足以重開實盤。",
-     "m": "勝負",
-     "o": 3.3,
-     "ev": -0.0461,
-     "ps": 0.2891
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.47
-    },
-    "ou_why": "阿洛卡上輪踢成 1 比 1，今場略偏細，但基維辛迪近五場聯賽有三場至少出三球。未有近期射正數據確認節奏偏慢，細 2.5 嘅估值未到保本水平。",
-    "summary": "基維辛迪有主場之利，近五場聯賽三勝；阿洛卡同期三和兩負，未能將僵局變成勝仗，所以我估客勝得 23%，低過 3.55 對應嘅保本率 28.2%。不過，基維辛迪有 Elimbi 同 Tchaptchet 傷缺，R. Esgaio 解禁亦未確認正選，主勝估 46%，未到 2.10 所需嘅 47.6%。和局估 31%，只係略高過 3.30 所需嘅 30.3%；屬低信心傾向，勝負實盤維持暫停。",
-    "flags": [
-     {
-      "fact": "Sports Mole 報道基維辛迪嘅 R. Esgaio 停賽期滿，可以候選；唔等於已確認正選。",
-      "side": "主",
-      "impact": "小",
-      "rng": "客 -0.1 至 0 球",
-      "tot": [
-       -0.1,
-       0.0
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "DeepSeek Pro": {
-    "p3": [
-     0.42,
-     0.31,
-     0.27
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 3.3
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "值博",
-     "why": "近10次交手0勝6和4負，和局比例高；阿洛卡近況多和，3.3賠率略優於估算。",
-     "m": "勝負",
-     "o": 3.3,
-     "ev": -0.0461,
-     "ps": 0.2891
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.43
-    },
-    "ou_why": "阿洛卡近期不勝且攻力不穩，基維辛迪主場有入球但防守亦有傷兵；考慮近10次對賽多和局、節奏偏悶，總入球略低於2.5。",
-    "summary": "基維辛迪主場但近10次對阿洛卡0勝6和4負，客隊聯賽積分亦接近，因此主勝不宜高估。雙方都有若干傷病，但未見大規模首發輪換。和局賠率3.3相對略具值博，總入球則因阿洛卡攻力不穩及對賽偏悶而稍看低。",
-    "flags": [
-     {
-      "fact": "近10次交手基維辛迪0勝6和4負。",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "tot": [
-       0.0,
-       0.0
-      ],
-      "src": "ZeroZero",
-      "date": "2026-12-27",
-      "ok": true
-     },
-     {
-      "fact": "基維辛迪 Elimbi（肌肉）、Tchaptchet（腿筋）傷缺，Espigares（膝）成疑；R. Esgaio停賽期滿復出。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "tot": [
-       0.1,
-       0.3
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "阿洛卡 Pedro Santos、Puche預期缺陣，隊長Tiago Esgaio成疑。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "tot": [
-       -0.3,
-       -0.1
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "阿洛卡近5場聯賽3和2負，各賽事近6場不勝，上輪1-1和卡薩比亞。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.1 至 -0.2 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "TuFutbolero / ZeroZero",
-      "date": "2026-12-27",
-      "ok": true
-     },
-     {
-      "fact": "基維辛迪近5場聯賽3勝2負，合計14個入球，平均2.8球。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.1 至 +0.2 球",
-      "tot": [
-       0.1,
-       0.3
-      ],
-      "src": "TuFutbolero",
-      "date": "2026-12-27",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   },
-   "Grok": {
-    "p3": [
-     0.42,
-     0.33,
-     0.25
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 3.3
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "不值博",
-     "why": "阿洛卡各賽事近6場不勝、上輪只係1-1，作客面對近況勝率較高而且來源指曾以1-0擊敗過自己的基維辛迪，3.55未見被低估。",
-     "m": "勝負",
-     "o": 3.55,
-     "ev": -0.0889,
-     "ps": 0.2567
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.44
-    },
-    "ou_why": "主隊近5場既有4-1、0-4，亦有1-0、0-1，客隊上輪1-1且近期多和；兩邊都有缺陣但來源未列位置，合計入球只屬中性偏少，未高過大2.5保本線。",
-    "summary": "基維辛迪近5場聯賽3勝2負、積24分，阿洛卡近5場聯賽3和2負、積23分，且各賽事近6場不勝，主隊只係輕微優勢。主隊Elimbi（肌肉）、Tchaptchet（腿筋）傷缺、Espigares（膝）成疑，但R. Esgaio停賽期滿並料復任右閘；客隊Pedro Santos、Puche預期缺陣、隊長Tiago Esgaio成疑。正式首發未公佈，只有12月26日預計陣，上述缺陣者都未入預計首發。和局約33%，高過3.3隱含的約30%，因兩隊積分貼近、客隊近期難取勝而多和，且有1-0這類低比分；但TuFutbolero指主隊近5場曾1-0勝阿洛卡，與ZeroZero「近10次0勝」矛盾，歷史交鋒不能當硬事實。",
-    "flags": [
-     {
-      "fact": "基維辛迪Elimbi（肌肉）、Tchaptchet（腿筋）傷缺，Espigares（膝）成疑；12月26日預計首發未列入三人。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "tot": [
-       -0.25,
-       0.05
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "基維辛迪R. Esgaio停賽期滿復出，ZeroZero指料復任右閘，並已列入12月26日預計首發。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 +0.05 至 +0.2 球",
-      "tot": [
-       -0.15,
-       0.0
-      ],
-      "src": "ZeroZero",
-      "date": "2026-12-27",
-      "ok": true
-     },
-     {
-      "fact": "阿洛卡Pedro Santos、Puche預期缺陣，隊長Tiago Esgaio成疑；12月26日預計首發未列入三人。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.3 球",
-      "tot": [
-       -0.2,
-       0.1
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.44,
-     0.3,
-     0.26
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "客勝",
-     "view": "不確定",
-     "why": "阿洛卡雖然對賽往績佔優，但近期各項賽事6場不勝，狀態低迷，客勝風險較高。",
-     "m": "勝負",
-     "o": 3.55,
-     "ev": -0.0889,
-     "ps": 0.2567
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.43
-    },
-    "ou_why": "兩隊實力接近且阿洛卡近期爭勝力弱，客場料會先求穩守；基維辛迪有主力後衛復出，防線更完整，預期入球偏少。",
-    "summary": "基維辛迪近況較佳且有主力後衛復出，但阿洛卡對賽往績佔絕對優勢（近10次交手不敗）。兩隊積分接近，預計戰況膠著，入球偏少。",
-    "flags": [
-     {
-      "fact": "基維辛迪後衛 R. Esgaio 停賽期滿復出",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 +0.1 至 +0.2 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "阿洛卡隊長 Tiago Esgaio 上陣成疑",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.2 球",
-      "tot": [
-       0.0,
-       0.2
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   }
-  },
-  "arena_asof": "2026-12-28 08:20 HKT"
- },
  "football|2026-12-28T20:45:00Z|Porto|Nacional": {
   "summary": "波圖近況大勇錄得4連勝居榜首，大名單保持穩定且少輪換，僅 Giménez 及 Vasco Sousa 傷缺，Martim Fernandes 復出。國民隊近兩場不敗排第11，僅 Léo Santos 傷缺及 Baeza 復操，但作客攻力預期僅 0.57 球。融合模型與莊家賠率高度吻合，主勝、讓球（-2.5）及大小球（2.5）均未見明顯價值偏差。",
   "risk": "若波圖早段領先後為免 Bednarek 等主力再領黃牌停賽而收慢節奏，可能令全場總入球及淨勝球數低於預期。",
@@ -74733,5 +74236,495 @@
    }
   },
   "arena_asof": "2026-12-28 08:16 HKT"
+ },
+ "football|2026-12-28T18:45:00Z|Gil Vicente|Arouca": {
+  "summary": "基維辛迪近5場3勝2負剛1-0贏波，雖有Espigares及Tchaptchet傷缺，但右閘R. Esgaio停賽期滿復出兼Elimbi傷癒，防線有所回穩；阿洛卡近6場不勝兼有Pedro Santos與Puche傷缺，僅靠對賽19場不敗紀錄支撐。盤口方面，莊家與融合模型對勝負分歧不大（主勝約44%-45%），但市場明顯睇淡大球（大2.5僅41.6% vs 模型47.6%），與本地模型僅1.89預期入球吻合。",
+  "risk": "阿洛卡對賽基維辛迪19場不敗（10勝9和），加上基維辛迪有Espigares及Tchaptchet傷缺，若客隊早段得手或迎來百場里程碑的門將Arruabarrena發揮出色，比賽走勢或偏離預期。",
+  "src": [
+   {
+    "t": "dailyfootball.org",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-Y0R7zIdGsRojpF3b9JMOPms9X_AeAqgUoEawopjtPyefLlQIOkF-89XxM_nh3VvpSqqSn67K9ihS6YySy6m2L-oLZCRLvAqKguH3mam94_AT2P-2Oh7VnG6MkobVGmQILMHTDeyIbpDMC6gUXm9P"
+   },
+   {
+    "t": "abola.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMAp13Ap8gXzb658FBQo7QKiRoqA0t51NUvzF8ISqnO9eElKMhmbdO2MNbVh0F4sTBDporTg7QrSzYkd4rUa14twlRPVxiQumj7wua-GvYiDtcnc03KV4W5jGRGx0IO8LKx0z4JIwBicvQ20QjwqlMp3mDqqBHfRCHtz93Ner9jY9jkRfxAk97Vg216yMo8D52FrYkqCqvLESoB-zGaThvFN1RskBa8qfJ9Ww0NU2zb-r4x-q86vQ="
+   },
+   {
+    "t": "ojogo.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKqO0y5DqhBCQ1JedTIt5XrEUsFCXyidTgTcEtZHAXc4cMIfYMQXiUd8mYvv1MCieWb85eXrKKHZZGuvG1b0UVXhbqTk6q5QdU-7afBCijCL03CPaxSLajDoOGm1Sd-gckERFlWcIACT6n6PJpYspjLgX_Qeu0s4QOtzSfqTwhkakcfj0vV-35bLZChxJO0iuaJ5_vaGBcE9Q="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMKx82KBgtQTRrrtCmSyT01aNvjU4OrDCb7bIf1f2gQTW5e29j2-QJUX7tPLTleiT8Jlsg8o6yBlvTHDanNe3nYrftE9SFwAK91ZOvsppDisalr3djrS4vYfWRfj3leiKu3sVYkzNjRcu2zaTa43dY895yK0ZS-XDjbEw5-kqFonwtxeIJJJSVOGm79x8iCFXcNvph_miqKhi2NzSoxNjm6m545gddpN2qC1wl83I="
+   }
+  ],
+  "p3": [
+   0.46,
+   0.29,
+   0.25
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 01:36 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "雖然阿洛卡對賽19場不敗且積分僅落後基維辛迪1分，但球隊近6場不勝兼缺Pedro Santos及Puche，賠率3.65反映約25.8%隱含勝率與模型相若，欠缺額外值博率。",
+   "m": "勝負",
+   "o": 3.65,
+   "ev": -0.0632,
+   "ps": 0.2567
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.43
+  },
+  "ou_why": "本地模型總預期入球僅1.89球，加上阿洛卡有Pedro Santos及Puche傷缺、T. Esgaio不適存疑削弱進攻選擇，而基維辛迪獲R. Esgaio停賽復出及Elimbi傷癒加強防守，兩隊上仗入球亦不多，整體節奏偏保守、總入球偏細。",
+  "flags": [
+   {
+    "fact": "基維辛迪Espigares膝傷長休及Tchaptchet傷缺（2026-12-28公佈）",
+    "side": "主",
+    "impact": "小",
+    "rng": "客 +0.05 至 +0.15 球",
+    "tot": [
+     0.05,
+     0.15
+    ],
+    "src": "Daily Football",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "基維辛迪R. Esgaio停賽期滿料復任正選右閘，Elimbi傷癒復出（2026-12-26至27公佈）",
+    "side": "主",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "tot": [
+     -0.15,
+     -0.05
+    ],
+    "src": "ZeroZero",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "阿洛卡Pedro Santos及Puche傷缺，T. Esgaio身體不適上陣存疑（2026-12-26至27公佈）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "tot": [
+     -0.25,
+     -0.05
+    ],
+    "src": "O JOGO",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "融合模型高估大2.5至47.6%，未充份反映阿洛卡Pedro Santos與Puche傷缺及T. Esgaio存疑對進攻的削弱，加上基維辛迪迎回R. Esgaio與Elimbi補強防守，配合本地模型僅1.89預期入球，市場僅開41.6%更合理。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-29 01:36 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-28 21:50 HKT",
+   "lean": [],
+   "p3": [
+    0.45,
+    0.29,
+    0.26
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.43
+   }
+  },
+  "first": {
+   "asof": "2026-12-28 05:27 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "低至中",
+     "o": 2.1
+    }
+   ],
+   "p3": [
+    0.45,
+    0.29,
+    0.26
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.476
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.46,
+     0.3,
+     0.24
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "阿洛卡近五輪三和兩負，估計客勝 24%，未達 28.2% 保本門檻；另一個冷門選項和局估 30%，亦略低於 3.30 賠率嘅 30.3% 門檻。",
+     "m": "勝負",
+     "o": 3.55,
+     "ev": -0.0889,
+     "ps": 0.2567
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "ou_why": "基維辛迪近五輪有三場總入球達三球，但另外兩場都只得一球；阿洛卡上輪踢成 1 比 1。近期比分訊號唔一致，又冇射正、節奏或正式首發佐證，總入球只輕微偏細。",
+    "summary": "12 月 26 日 Sports Mole 報道基維辛迪有 Elimbi 同 Tchaptchet 傷缺，R. Esgaio 停賽期滿；阿洛卡有 Pedro Santos 同 Puche 預計缺陣，兩隊都未有正式首發，未能確認有冇主力輪休。按 12 月 27 日 TuFutbolero 嘅資料，基維辛迪近五輪三勝兩負，阿洛卡三和兩負；我估客勝 24%，比 3.55 賠率嘅保本門檻 28.2% 低約 4.2 個百分點，主要係阿洛卡近期未能將和局變成勝仗，而唔係假設佢哋有額外主力缺陣。兩隊只差一分，交手摘要亦冇逐場日期證明屬今季近兩星期，所以唔用嚟加權，主勝只估 46%，未達主讓半球嘅 48.8% 保本門檻。勝負同大小維持暫停推介，讓球亦冇達標選項；現有資料未足以證明模型漏計咗足以否決嘅因素。",
+    "flags": [
+     {
+      "fact": "Sports Mole 於 12 月 26 日報道基維辛迪 R. Esgaio 停賽期滿復出，並將佢列入預計首發；是否正選仍未確認。",
+      "side": "主",
+      "impact": "小",
+      "rng": "客隊預期入球 -0.2 至 +0.1 球",
+      "tot": [
+       -0.2,
+       0.1
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "Diário de Coimbra 於 12 月 19 日報道，基維辛迪主帥 Luís Pinto 上輪已停賽期滿復出督師，唔係今場先回歸，亦唔係換帥。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球額外變動 0 球（相對上輪）",
+      "tot": [
+       0.0,
+       0.0
+      ],
+      "src": "Diário de Coimbra",
+      "date": "2026-12-19",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.46,
+     0.31,
+     0.23
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.3
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "兩隊只差一分，阿洛卡近五場聯賽三次守和，和局比客勝更值得考慮。不過估算優勢不足一個百分點，唔足以重開實盤。",
+     "m": "勝負",
+     "o": 3.3,
+     "ev": -0.0461,
+     "ps": 0.2891
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.47
+    },
+    "ou_why": "阿洛卡上輪踢成 1 比 1，今場略偏細，但基維辛迪近五場聯賽有三場至少出三球。未有近期射正數據確認節奏偏慢，細 2.5 嘅估值未到保本水平。",
+    "summary": "基維辛迪有主場之利，近五場聯賽三勝；阿洛卡同期三和兩負，未能將僵局變成勝仗，所以我估客勝得 23%，低過 3.55 對應嘅保本率 28.2%。不過，基維辛迪有 Elimbi 同 Tchaptchet 傷缺，R. Esgaio 解禁亦未確認正選，主勝估 46%，未到 2.10 所需嘅 47.6%。和局估 31%，只係略高過 3.30 所需嘅 30.3%；屬低信心傾向，勝負實盤維持暫停。",
+    "flags": [
+     {
+      "fact": "Sports Mole 報道基維辛迪嘅 R. Esgaio 停賽期滿，可以候選；唔等於已確認正選。",
+      "side": "主",
+      "impact": "小",
+      "rng": "客 -0.1 至 0 球",
+      "tot": [
+       -0.1,
+       0.0
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "DeepSeek Pro": {
+    "p3": [
+     0.42,
+     0.31,
+     0.27
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.3
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "近10次交手0勝6和4負，和局比例高；阿洛卡近況多和，3.3賠率略優於估算。",
+     "m": "勝負",
+     "o": 3.3,
+     "ev": -0.0461,
+     "ps": 0.2891
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.43
+    },
+    "ou_why": "阿洛卡近期不勝且攻力不穩，基維辛迪主場有入球但防守亦有傷兵；考慮近10次對賽多和局、節奏偏悶，總入球略低於2.5。",
+    "summary": "基維辛迪主場但近10次對阿洛卡0勝6和4負，客隊聯賽積分亦接近，因此主勝不宜高估。雙方都有若干傷病，但未見大規模首發輪換。和局賠率3.3相對略具值博，總入球則因阿洛卡攻力不穩及對賽偏悶而稍看低。",
+    "flags": [
+     {
+      "fact": "近10次交手基維辛迪0勝6和4負。",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "tot": [
+       0.0,
+       0.0
+      ],
+      "src": "ZeroZero",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "基維辛迪 Elimbi（肌肉）、Tchaptchet（腿筋）傷缺，Espigares（膝）成疑；R. Esgaio停賽期滿復出。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "tot": [
+       0.1,
+       0.3
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "阿洛卡 Pedro Santos、Puche預期缺陣，隊長Tiago Esgaio成疑。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "tot": [
+       -0.3,
+       -0.1
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "阿洛卡近5場聯賽3和2負，各賽事近6場不勝，上輪1-1和卡薩比亞。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.1 至 -0.2 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "TuFutbolero / ZeroZero",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "基維辛迪近5場聯賽3勝2負，合計14個入球，平均2.8球。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.1 至 +0.2 球",
+      "tot": [
+       0.1,
+       0.3
+      ],
+      "src": "TuFutbolero",
+      "date": "2026-12-27",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   },
+   "Grok": {
+    "p3": [
+     0.42,
+     0.33,
+     0.25
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.3
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "不值博",
+     "why": "阿洛卡各賽事近6場不勝、上輪只係1-1，作客面對近況勝率較高而且來源指曾以1-0擊敗過自己的基維辛迪，3.55未見被低估。",
+     "m": "勝負",
+     "o": 3.55,
+     "ev": -0.0889,
+     "ps": 0.2567
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.44
+    },
+    "ou_why": "主隊近5場既有4-1、0-4，亦有1-0、0-1，客隊上輪1-1且近期多和；兩邊都有缺陣但來源未列位置，合計入球只屬中性偏少，未高過大2.5保本線。",
+    "summary": "基維辛迪近5場聯賽3勝2負、積24分，阿洛卡近5場聯賽3和2負、積23分，且各賽事近6場不勝，主隊只係輕微優勢。主隊Elimbi（肌肉）、Tchaptchet（腿筋）傷缺、Espigares（膝）成疑，但R. Esgaio停賽期滿並料復任右閘；客隊Pedro Santos、Puche預期缺陣、隊長Tiago Esgaio成疑。正式首發未公佈，只有12月26日預計陣，上述缺陣者都未入預計首發。和局約33%，高過3.3隱含的約30%，因兩隊積分貼近、客隊近期難取勝而多和，且有1-0這類低比分；但TuFutbolero指主隊近5場曾1-0勝阿洛卡，與ZeroZero「近10次0勝」矛盾，歷史交鋒不能當硬事實。",
+    "flags": [
+     {
+      "fact": "基維辛迪Elimbi（肌肉）、Tchaptchet（腿筋）傷缺，Espigares（膝）成疑；12月26日預計首發未列入三人。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "tot": [
+       -0.25,
+       0.05
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "基維辛迪R. Esgaio停賽期滿復出，ZeroZero指料復任右閘，並已列入12月26日預計首發。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0.05 至 +0.2 球",
+      "tot": [
+       -0.15,
+       0.0
+      ],
+      "src": "ZeroZero",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "阿洛卡Pedro Santos、Puche預期缺陣，隊長Tiago Esgaio成疑；12月26日預計首發未列入三人。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "tot": [
+       -0.2,
+       0.1
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.44,
+     0.3,
+     0.26
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "客勝",
+     "view": "不確定",
+     "why": "阿洛卡雖然對賽往績佔優，但近期各項賽事6場不勝，狀態低迷，客勝風險較高。",
+     "m": "勝負",
+     "o": 3.55,
+     "ev": -0.0889,
+     "ps": 0.2567
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.43
+    },
+    "ou_why": "兩隊實力接近且阿洛卡近期爭勝力弱，客場料會先求穩守；基維辛迪有主力後衛復出，防線更完整，預期入球偏少。",
+    "summary": "基維辛迪近況較佳且有主力後衛復出，但阿洛卡對賽往績佔絕對優勢（近10次交手不敗）。兩隊積分接近，預計戰況膠著，入球偏少。",
+    "flags": [
+     {
+      "fact": "基維辛迪後衛 R. Esgaio 停賽期滿復出",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.2 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "阿洛卡隊長 Tiago Esgaio 上陣成疑",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.2 球",
+      "tot": [
+       0.0,
+       0.2
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   }
+  },
+  "arena_asof": "2026-12-28 08:20 HKT"
  }
 }
