@@ -76317,5 +76317,198 @@
    "asof": "2026-12-29 05:01 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-29T19:45:00Z|Watford|Wolves": {
+  "summary": "狼隊目前排第2位（43分）爭取登頂，但近3場不勝且面臨 Djiga、James、Jimenez 缺陣及 Krejci 料缺陣，領隊比索圖亦暗示輪換及 Fer Lopez 顯疲態。主隊屈福特排第20位僅高降班區1分，近期攻強守弱，亦有 Ngakia、Bola 等多名球員傷缺。市場與融合模型對大小球意見一致（約56.8%大），但模型對客勝（64.3%）比市場（60.6%）更樂觀，未充分反映狼隊的傷兵與輪換因素。",
+  "risk": "狼隊若輪換幅度大於預期或受疲態影響，客勝及讓球盤可能出現冷門賽果；反之屈福特防線漏洞亦可能令比賽早段失守。",
+  "src": [
+   {
+    "t": "expressandstar.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4eaLPnpRfKWdg6F3JDzoyU00voWS_D5_3jSYylALodJYVgfL95toDQEFYsrfRsOXqNSs77_QRJhYQoREX6zJCWClyCFUFGtbZluydYYk2MUctJJ3tVAo2XCrIZgFv3UfovcHu8XNMSky0Y6gmOo4Npv30XuLcg20bryZLCYAsXmGAZXbxIWL7iec_cNZF3d0dtZryAqH8a8cn7I7C_KQeEfw5uEaIfzFFVVKfyjWGPODs0jxfCxTDb4Y="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGC38SYGpmbX3IgCWMqmlu1uH0qsVUAEKQXpA-IktandR_LZoOMaSjAkrFzTBPJiPe04_rn1JIP3GvtCASnibqBCPcI-eZcjvKxTCyonAwXazmRebqOwJdLKsfzCAXJHBownAPFL7M2L9nFF_kVN_HfdSJnnpRkR60z-7xAVIooThlsz_h124YRiGCfSuEeJIZRU8atzbHQ-avKQ2I9eKp6uQH5p0="
+   },
+   {
+    "t": "tipstop.co",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGexc6ue1gdFGLAUwNLZKvlEntNbvBpQBrUBsUO6BQENneymrQao9Ow3IkjPDrvVGOUmQjzseFcYNBIh_dIrDZ2VU6hEHeRduo9LrSDoE1RC9gstL3e5KcIvUUiQ3U_AsrxLXbSccfI97qA88kJuo7rm4xsusnPHxN29mQ="
+   },
+   {
+    "t": "financefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRDMng0dRiN8bhmqg7u4WCsELWdl14aSesPbztXE90cc63z-o46rF0QlMOY8qTimkUUirl45yANCVwAkIXTL1o3oJfTccpEwP3cVxOLW7ndr5GLbiCxGw9yvOpmvfLTAST1ldlgcWHWHjb8RIvMSyTgOgFFIA8Sv9AQwOgFfw1PdmBr5GQ5XxphSTz-GASDNm05FNT1CaQ"
+   }
+  ],
+  "p3": [
+   0.175,
+   0.225,
+   0.6
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 07:50 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "屈福特雖有主場之利且狼隊受輪換及傷兵困擾，但屈福特近況防守極不穩且自身亦有多名傷兵，5.5倍冷門主勝把握不足。",
+   "m": "勝負",
+   "o": 5.5,
+   "ev": -0.1718,
+   "ps": 0.1506
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.565
+  },
+  "ou_why": "屈福特近期攻強守弱（近仗4-4和樸茨茅夫、3-2勝保頓）且後防有 Ngakia、Bola 缺陣，而狼隊近兩仗亦共失5球並有守將傷缺，但狼隊輪換及疲態令進攻效率略有隱憂。",
+  "flags": [
+   {
+    "fact": "狼隊傷兵：Djiga、James、Jimenez 缺陣，Krejci 料缺陣（2026-12-27 公佈）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球，主 +0.1 至 +0.2 球",
+    "tot": [
+     -0.1,
+     0.2
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "狼隊領隊比索圖暗示輪換，Fer Lopez 顯疲態（2026-12-28 公佈）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "All Football",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "屈福特傷兵：Ngakia（腿筋缺數週）、Bola、Maamma、Coulibaly、Chikovani 傷缺（2026-12-27 至 2026-12-28 公佈）",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球，客 +0.1 至 +0.2 球",
+    "tot": [
+     0.0,
+     0.2
+    ],
+    "src": "Express and Star / Sports Mole / Tipstop",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "屈福特前鋒 Antonio 相隔753日上仗後備復出（2026-12-28 公佈）",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.0 至 +0.1 球",
+    "tot": [
+     0.0,
+     0.1
+    ],
+    "src": "Express and Star",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "why": "模型給予客勝 64.3% 高於市場 60.6%，但未計入狼隊 Djiga、James、Jimenez 缺陣及 Krejci 料缺陣，加上比索圖暗示輪換及 Fer Lopez 顯疲態。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "why": "模型給予狼隊讓半球 63.1% 高於市場 60.6%，但狼隊傷兵及輪換隱憂令客讓半球優勢不及模型預期。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-29 07:48 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 1.571
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "屈福特傷兵：Ngakia 腿筋受傷缺陣數週",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Express and Star",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "屈福特傷兵：Bola、Maamma 缺陣",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Sports Mole",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "屈福特傷兵：Coulibaly、Chikovani 傷缺",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Tipstop",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "狼隊傷兵：Djiga、James、Jimenez 缺陣，Krejci 料缺陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Sports Mole",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "狼隊比索圖暗示輪換，Fer Lopez 顯疲態",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "All Football",
+      "date": "2026-12-28",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "why": "狼隊有Djiga、James、Jimenez缺陣及Krejci料缺陣，加上比索圖暗示輪換且Fer Lopez顯疲態，而且狼隊近3場不勝，對低水客勝（1.571）不利。"
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
