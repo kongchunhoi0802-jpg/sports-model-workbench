@@ -72604,606 +72604,6 @@
   "stage": "late",
   "bed": 1
  },
- "football|2026-12-28T18:00:00Z|Maritimo|Sp Braga": {
-  "summary": "馬里迪莫聯賽已12場不勝排第17位，今仗有Alani及Santiago傷缺，但迎回Guzzo與Andrade復出，球會亦向會員送贈免費門票。布拉加近兩場全勝並由Horta及Pau Víctor等領銜正選，惟主帥Carvalho直言球隊作客戰績差，且有Niakaté及Barišić等4名球員傷缺，僅Lagerbielke復出。融合模型與市場對勝負及讓球盤口定價極為接近，未見明顯優勢，而大小球方面各莊家之間亦存在輕微分歧。",
-  "risk": "官方首發尚未公佈，加上布拉加作客表現不穩及馬里迪莫主場派發免費門票或提升主隊士氣，臨場陣容與比賽節奏變化可能影響預期。",
-  "src": [
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESr9O0IhQ4p19Aa8wc-jetjSO4J2-9zLpqy3gpf-fzegdD2A0KhWwVlZe3v1y2AamkNpiz3KgNl5nLXOcEEN11kgF9Ab1rlUSgK-PdDEmZkXMQ7lJGpBLqAf2ZigvIsFA3lmbJ-Bnc9nIC7Pwpcn-yvYvBzsuZ-11STaZbu18PMHKgIswq7P3kwJL2L26-WkZDPuwjEontozXkiDFPvvU="
-   },
-   {
-    "t": "flashscore.pt",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8nKVQl8J7ZdfyXLWp6supgAoZhpEXw5ps-4cYFg4rWqX0WvTYA8jpF4gLPU9jWfwULuhTERUblfLGTXbXdYQ6y0guC0jqZ2kOGD-byKEJ4Uph8IY6jjhT0OwaAMgoIsFzRgP56KuyC5JsCQu_aLbZWBobxD16UkjK1p0_REPvQZaiWO4M_ytpH5FB0GAYW0Hos5Ufd4AbBSsJp69N3qzUuJdocQPbkRrS9_R_HUcFNxNcTto6mnR-BzzJUEHUz3iwvCk="
-   },
-   {
-    "t": "flashscore.pt",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6_scGgaZDZ6Rew4Q4KLLgAWsgIHmHampAymbScIjgXWQRNW2TUztuED0tjEYgMzIYNF69s2_S5RJkRg1UQo9gE_rrrhL4HJLFljU7R80PVGa0b_1m4UDkvIYWYfyScpXcC5FVoHfy_Sxed9cbQLe9JyqOgyTJQ0CvO7tnSS41vCEWe8l_4T1chc1N2ZS_DGHnShjxTu57T15GOl2nCHjlMgFNIx-fQaKPKddYT_1kfyEmxlKRZPo4DZYg1YrA3A4IsqCQ"
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVY02OaDmQyBIf0aIKmwUAW9nO0G0gYeWObrqxDgNVHX8g-2RBwcAequFCnK-XDc8ptoqFJPJ9XYMh7MbTpug5qD8NwGRTQ0NUBlJTahem0d0xVD9JCch571XJ9VNcLeooUo6FWBTEKUhZ167xw2b58YhmKz1eFqRYxzBBc35UFSV2y0JBefk1xl5mzn6yYowE4ptxffh9JDNSQPlsxn6v1RwRvFnfxA=="
-   }
-  ],
-  "p3": [
-   0.18,
-   0.25,
-   0.57
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-28 21:47 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "馬里迪莫聯賽已12場不勝且排第17位，融合模型勝率（17.7%）與莊家隱含勝率（17.2%）幾乎一致，即使布拉加作客表現有隱憂，主勝5.5倍仍缺乏足夠價值。",
-   "m": "勝負",
-   "o": 5.5,
-   "ev": -0.0281,
-   "ps": 0.1767
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.49
-  },
-  "ou_why": "客隊有4名球員傷缺但迎回Lagerbielke且進攻主力料正選，主隊亦有2人缺陣及2人復出，在雙方各有陣容變動及不同莊家對2.5球定價分歧下，預期總入球處於2.5球邊緣略偏細。",
-  "flags": [
-   {
-    "fact": "馬里迪莫有Alani及Santiago傷缺，Guzzo及Andrade復出，雙方均無停賽。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 +0.1 球",
-    "tot": [
-     -0.1,
-     0.2
-    ],
-    "src": "Sportsgambler",
-    "date": "2026-12-28",
-    "ok": true
-   },
-   {
-    "fact": "布拉加有Niakaté、Barišić、Marqués及Wind傷缺，Lagerbielke復出。",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.2 至 +0.1 球",
-    "tot": [
-     -0.2,
-     0.2
-    ],
-    "src": "Sportsgambler",
-    "date": "2026-12-28",
-    "ok": true
-   },
-   {
-    "fact": "馬里迪莫宣佈向每位會員送贈本場免費門票。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 +0.0 至 +0.15 球",
-    "tot": [
-     0.0,
-     0.15
-    ],
-    "src": "CS Marítimo官網",
-    "date": "2026-12-23",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-28 21:45 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "小",
-     "line": 2.5,
-     "o": 1.952
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "Alani、Santiago傷缺，Guzzo及Andrade復出，無停賽",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Sportsgambler",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "Niakaté、Barišić、Marqués、Wind傷缺，Lagerbielke復出，無停賽",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Sportsgambler",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "主隊向每位會員送贈本場免費門票",
-      "side": "主",
-      "impact": "小",
-      "rng": "",
-      "tot": null,
-      "src": "CS Marítimo官網",
-      "date": "2026-12-23",
-      "ok": true
-     },
-     {
-      "fact": "布拉加主帥Carvalho直言球隊作客戰績差，須立即改善",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "tot": null,
-      "src": "Record",
-      "date": "2026-12-27",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-28 08:16 HKT",
-   "lean": [],
-   "p3": [
-    0.175,
-    0.245,
-    0.58
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.485
-   }
-  },
-  "first": {
-   "asof": "2026-12-28 02:10 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "conf": "中至高",
-     "o": 1.741
-    }
-   ],
-   "p3": [
-    0.18,
-    0.24,
-    0.58
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.47
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.2,
-     0.25,
-     0.55
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不確定",
-     "why": "布拉加主帥點名提醒作客表現，係冷門有可能出現嘅理由；但馬里迪莫聯賽近五場未贏，我估主勝約 20%，未過主報價 4.8 嘅 20.8% 保本線。Betfair 5.5 喺未計佣金時略高過估計公平價，但差距細，唔足以支持推介。",
-     "m": "勝負",
-     "o": 4.8,
-     "ev": -0.1518,
-     "ps": 0.1767
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.5
-    },
-    "ou_why": "布拉加最近兩場各項賽事分別踢成 4–2 同 3–2，但兩場樣本不足以推斷今場會延續高入球。所附資料冇近期射正或節奏數據，亦未有正式首發確認攻防缺陣嘅淨影響，所以大小各估五成。",
-    "summary": "按所附兩星期內有日期嘅報道，布拉加聯賽近五場三勝一和一負，馬里迪莫同期一和四負，客隊仍然佔優。布拉加有四名傷缺球員，但中堅 Lagerbielke 已復出候命；未有正式首發，未能確認有冇主力被輪休。客勝估 55%，比 DraftKings 賠率嘅保本門檻 58.3% 低 3.3 個百分點：作客表現係布拉加主帥點明嘅隱憂，而復出候命亦唔等於正選；若扣除莊家水位，市場客勝約 55.3%，同我嘅估計接近。細 2.5 喺 DraftKings 去水後約 49.0%，Bet365 就約 51.3%，未見市場一致反對細盤，亦冇足夠具體事實否決模型嘅細盤判斷。",
-    "flags": [
-     {
-      "fact": "12 月 26 日 Sports Mole 報道，馬里迪莫 Y. Santiago 傷缺，Andrade 停賽期滿復出；未有正式首發確認兩項變動對正選嘅影響。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.15 至 +0.10 球；客 -0.10 至 +0.10 球",
-      "tot": [
-       -0.25,
-       0.2
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "12 月 26 日 Sports Mole 列出布拉加 Niakaté、Wind、Marqués 同 Barišić 傷缺；所附資料未能確認有幾多名原定正選受影響，亦未知名單有冇已被模型計入。",
-      "side": "客",
-      "impact": "中",
-      "rng": "主 0 至 +0.25 球；客 -0.25 至 0 球",
-      "tot": [
-       -0.25,
-       0.25
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "12 月 27 日 A Bola 報道，布拉加中堅 Lagerbielke 已復出候命，但未確認會正選。",
-      "side": "客",
-      "impact": "小",
-      "rng": "主 -0.15 至 0 球，視乎佢有冇上陣",
-      "tot": [
-       -0.15,
-       0.0
-      ],
-      "src": "A Bola",
-      "date": "2026-12-27",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.2,
-     0.24,
-     0.56
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "和",
-     "view": "不值博",
-     "why": "布拉加作客表現欠佳，令主隊有搶分空間；但馬里迪莫聯賽近5場只得1和4負，主勝同和局估算仍低過各自20.8%同26.3%嘅保本門檻。",
-     "m": "勝負",
-     "o": 3.8,
-     "ev": -0.0739,
-     "ps": 0.2437
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.51
-    },
-    "ou_why": "布拉加近兩場分別踢成4比2同3比2，兩場都失兩球，總入球略偏大。不過樣本只有兩場，亦冇近期射正數據；按所列賠率去水後，DraftKings 同 Bet365 嘅細盤機率分別約49%同51%，市場對細盤並非一致睇淡。",
-    "summary": "馬里迪莫聯賽連續12場不勝，布拉加聯賽近5場有3勝1和1負，客隊係較合理嘅熱門。不過，布拉加主帥點出作客表現欠佳，中堅 Lagerbielke 亦只係復出候命，未確認正選。綜合兩點，客勝估計56%，未達1.714賠率所需嘅58.3%，唔追客。",
-    "flags": [
-     {
-      "fact": "A Bola 於12月27日報道，布拉加中堅 Lagerbielke 已復出候命，但未確認正選；相對繼續缺陣，客隊多一個中堅選擇。",
-      "side": "客",
-      "impact": "小",
-      "rng": "主 -0.10 至 0 球",
-      "tot": [
-       -0.1,
-       0.0
-      ],
-      "src": "A Bola",
-      "date": "2026-12-27",
-      "ok": true
-     },
-     {
-      "fact": "Sports Mole 於12月26日報道，馬里迪莫嘅 Andrade 停賽期滿，可以候選，但不在該報預計正選名單內。",
-      "side": "主",
-      "impact": "小",
-      "rng": "兩隊合計 -0.05 至 +0.05 球",
-      "tot": [
-       -0.05,
-       0.05
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "據 ZeroZero 摘要，João Pereira 於12月中旬接掌馬里迪莫；報道冇列發布日期，亦未確認有改陣。",
-      "side": "主",
-      "impact": "小",
-      "rng": "兩隊合計 -0.15 至 +0.15 球，方向未明",
-      "tot": [
-       -0.15,
-       0.15
-      ],
-      "src": "ZeroZero",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "DeepSeek Pro": {
-    "p3": [
-     0.19,
-     0.26,
-     0.55
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 1.909
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "不確定",
-     "why": "布拉加作客差兼有傷兵，但馬里迪莫聯賽12場不勝，主勝值博與否證據不足。",
-     "m": "勝負",
-     "o": 4.8,
-     "ev": -0.1518,
-     "ps": 0.1767
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.46
-    },
-    "ou_why": "布拉加傷兵較多且作客表現差，馬里迪莫攻力偏弱，預計總入球偏細。",
-    "summary": "布拉加近況較好但作客差，兼有Niakaté、Wind、Marqués等傷兵，客勝機會略低於賠率表面。馬里迪莫有Andrade復出，但Y.Santiago缺陣，聯賽12場不勝排第17，新帥João Pereira求主場反彈。雙方近期入球能力未必可靠，總入球稍看細。",
-    "flags": [
-     {
-      "fact": "布拉加Niakaté、Wind、Marqués、Barišić傷缺",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.2 至 -0.5 球",
-      "tot": [
-       -0.5,
-       -0.1
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "馬里迪莫Y.Santiago傷缺，Alani、Guzzo上陣存疑；Andrade停賽期滿復出",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "tot": [
-       -0.3,
-       0.0
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "布拉加中堅Lagerbielke已復出候命",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 0.0 至 +0.2 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "A Bola",
-      "date": "2026-12-27",
-      "ok": true
-     },
-     {
-      "fact": "布拉加主帥警告球隊作客戰績差，今仗切忌送禮",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 0.0 至 +0.1 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "A Bola",
-      "date": "2026-12-27",
-      "ok": true
-     },
-     {
-      "fact": "馬里迪莫12月中旬由新帥João Pereira接掌",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 +0.3 球",
-      "tot": [
-       -0.2,
-       0.2
-      ],
-      "src": "ZeroZero",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   },
-   "Grok": {
-    "p3": [
-     0.18,
-     0.26,
-     0.56
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "聯賽12場不勝同第17名顯示整體竞争力不足，即使布拉加有傷停同作客隱憂，主勝4.8仍難話值博。",
-     "m": "勝負",
-     "o": 4.8,
-     "ev": -0.1518,
-     "ps": 0.1767
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.51
-    },
-    "ou_why": "布拉加近兩場打出4-2同3-2、馬里迪莫盃賽4-1，近期節奏偏開放；但主隊聯賽長期難以取分，雙方都有多名傷停，總入球只係貼近2.5、略為偏大。",
-    "summary": "馬里迪莫聯賽12場不勝、近5場1和4負排第17，Y.Santiago傷缺，Alani、Guzzo上陣存疑，Andrade停賽期滿復出；新帥João Pereira於12月中接任，但資料冇發布日期。布拉加排第5、聯賽近5場3勝1和1負，近兩仗各項全勝但係4-2、3-2，惟Niakaté、Wind、Marqués、Barišić傷缺，中堅Lagerbielke已復出候命，主帥亦警告作客戰績差。客勝短賠大致反映實力差，我估客勝約56%，與賠率隱含相差不足3個百分點；正式首發未公佈，預計陣容未見傷停以外嘅大輪換。",
-    "flags": [
-     {
-      "fact": "布拉加Niakaté、Wind、Marqués、Barišić傷缺，預計首發未列入；停賽方面搵唔到。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.25 至 +0.25 球",
-      "tot": [
-       -0.25,
-       0.25
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "布拉加中堅Lagerbielke已復出候命。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 +0.05 至 +0.2 球",
-      "tot": [
-       -0.2,
-       -0.05
-      ],
-      "src": "A Bola",
-      "date": "2026-12-27",
-      "ok": true
-     },
-     {
-      "fact": "馬里迪莫Y.Santiago傷缺，Alani、Guzzo上陣存疑，預計首發未列入。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.2 至 +0.1 球",
-      "tot": [
-       -0.15,
-       0.15
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "馬里迪莫Andrade停賽期滿可以復出，但未列入預計首發。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 0 至 +0.15 球",
-      "tot": [
-       0.0,
-       0.1
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     },
-     {
-      "fact": "馬里迪莫12月中旬由新帥João Pereira接掌，布拉加換帥及兩隊輪換消息搵唔到。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.1 至 +0.2 球",
-      "tot": [
-       0.0,
-       0.0
-      ],
-      "src": "ZeroZero",
-      "date": "不明",
-      "ok": false
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   },
-   "Gemini Pro": {
-    "p3": [
-     0.18,
-     0.25,
-     0.57
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 3.8
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "值博",
-     "why": "馬里迪莫換帥後主場出擊，布拉加客場戰績不佳且防線有傷兵，和局賠率有一定吸引力。",
-     "m": "勝負",
-     "o": 3.8,
-     "ev": -0.0739,
-     "ps": 0.2437
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.52
-    },
-    "ou_why": "布拉加近期比賽入球及失球皆多（近兩場分別為4-2及3-2），且防線有主力傷缺，預期比賽節奏較快且容易出現入球。",
-    "summary": "馬里迪莫聯賽12場不勝狀態低迷，但12月中旬換帥或帶來新氣象。布拉加近期攻力強勁但防線不穩，且有防守主力傷缺，客場出戰有一定隱憂。",
-    "flags": [
-     {
-      "fact": "馬里迪莫12月中旬由新帥João Pereira接掌",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 +0.1 至 +0.3 球",
-      "tot": [
-       0.1,
-       0.3
-      ],
-      "src": "ZeroZero",
-      "date": "不明",
-      "ok": false
-     },
-     {
-      "fact": "布拉加防線球員Niakaté、Barišić傷缺",
-      "side": "客",
-      "impact": "中",
-      "rng": "客防守減弱，主 +0.1 至 +0.3 球",
-      "tot": [
-       0.1,
-       0.3
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1,
-    "obs": 1
-   }
-  },
-  "arena_asof": "2026-12-28 08:16 HKT"
- },
  "football|2026-12-28T18:45:00Z|Gil Vicente|Arouca": {
   "summary": "基維辛迪近5場3勝2負，上輪1-0擊敗艾華卡止跌，雖有中堅 Tchaptchet 及 Espigares 傷缺，但右閘 R. Esgaio 停賽復出、Elimbi 傷癒及主帥重返後備席可補回戰力。阿洛卡近6場各項賽事不勝，且有 Puche、P. Santos 傷缺及隊長 T. Esgaio 上陣成疑，但歷來對基維辛迪19場不敗。目前莊家賠率與融合模型高度一致，市場未見明顯定價偏差，同時本地模型預期總入球僅1.89球，大球不宜過份樂觀。",
   "risk": "主隊雖有往績劣勢但迎回主力兼主場出擊，而中堅傷缺亦可能令防線臨場出現漏洞。",
@@ -74691,5 +74091,647 @@
   },
   "arena_asof": "2026-12-29 00:08 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-29（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：NBA　主隊 Phoenix Suns 對 客隊 Golden State Warriors，開賽 UTC 2026-12-29T02:00:00Z\n本地模型（已計缺陣調整）：主隊淨勝 +4.7 分，總分 224.7\n- 勝負 主勝 ：賠率 1.269，莊家隱含 75.7%，融合模型 77.1%\n- 勝負 客勝 ：賠率 3.96，莊家隱含 24.3%，融合模型 22.9%\n- 讓球 主 -9.5：賠率 1.935，莊家隱含 49.4%，融合模型 46.0%\n- 讓球 客 9.5：賠率 1.885，莊家隱含 50.6%，融合模型 54.0%\n- 大小 大 219.5：賠率 1.917，莊家隱含 49.9%，融合模型 53.1%\n- 大小 小 219.5：賠率 1.909，莊家隱含 50.1%，融合模型 46.9%\nESPN 傷兵 Phoenix Suns：Dillon Brooks(Out)、Koa Peat(Out)、Mark Williams(Out)\nESPN 傷兵 Golden State Warriors：Draymond Green(Out)、De'Anthony Melton(Out)、Al Horford(Out)、Stephen Curry(Out)、Moses Moody(Out)、Jimmy Butler III(Out)、Kristaps Porzingis(Out)\n本地缺陣調整：模型讓分因傷病變動 +0.3 分（以主隊計）\n- Phoenix Suns 輪換球員 D. Brooks：價值 13.1，缺陣權重 1.0\n- Golden State Warriors 輪換球員 S. Curry：價值 20.9，缺陣權重 1.0\n- Golden State Warriors 輪換球員 D. Green：價值 5.2，缺陣權重 1.0\n- Golden State Warriors 輪換球員 A. Horford：價值 3.9，缺陣權重 1.0\n本系統過往實盤（模型推介）：勝負 實盤 89 注、回報 -2.7%；讓球 實盤 94 注、回報 -2.2%；大小 實盤 70 注、回報 +1.1%\n過往賽後檢討教訓（請參考，避免重犯）：下次遇到模型勝率得52%嘅近磅賽事，可以優先考慮讓球盤，唔好直接瞓勝負盤。 / 下次見到三分命中率咁極端（高過42%或低過28%），要小心大細盤受手風影響，唔好硬跟模型。 / 受讓盤除咗睇三分手風，都要留意球隊控制失誤同護框籃板嘅能力。 / 下次推深盤（例如 -8.5 以上）之前，要多啲計入籃板同失誤呢類球權因素，唔好淨係睇投射命中率。\n學習員筆記（由過往結果整理嘅規律，請參考）：觀察中：NBA 強隊客勝勝負盤（模型勝率 60% 以上）暫時 5 次全中，而且多數贏 10 分以上；但未經回測，唔好當成結論。\n莊家 DraftKings：ml [1.2688172043010753, 3.96]；sp [-9.5, 1.9345794392523366, 1.8849557522123894]；tot [219.5, 1.9174311926605505, 1.9090909090909092]\n莊家 888sport：ml [1.22, 4.2]；sp [-9.5, 1.91, 1.91]；tot [218.5, 1.91, 1.91]\n莊家 Codere (IT)：ml [1.23, 3.85]；tot [218.5, 1.81, 1.86]\n莊家 Unibet (FR)：ml [1.23, 3.8]\n莊家 Winamax (DE)：ml [1.25, 4.1]\n莊家 Winamax (FR)：ml [1.24, 3.9]\n莊家 William Hill：ml [1.22, 4.2]；sp [-9.5, 1.91, 1.91]；tot [218.5, 1.91, 1.91]\n莊家 Betclic (FR)：ml [1.23, 4.05]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。另外每條事實都要喺 tot 寫對【兩隊合計總入球（NBA 係總分）】嘅影響 [最低,最高]，正數＝總數會多啲（偏大），負數＝總數會少啲（偏細）：前鋒缺陣通常係負數，後衛或門將缺陣通常係正數，因為對手會入多啲；影響唔到總數就寫 [0,0]。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"ml\":[主勝,客勝]（兩個 0-1 小數，總和 1）,\"ou\":{\"line\":219.5,\"over\":大分機率},\"ou_why\":\"1-2 句，只講總入球／總分點解偏大或者偏細（攻防缺陣、節奏、近期入球失球），唔好講邊隊贏\",\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"tot\":[對總數影響最低,最高],\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**\n[2026-12-28｜Squawka] 太陽：Brooks（膝）、Peat（踝）、Williams（肩）缺陣；勇士：Curry（膝）、Green（休）、Horford（休）、Melton（膝）、Butler（膝）、Moody（膝）、Porzingis（未隨隊）缺陣。\n停賽：搵唔到。\n\n**已公佈或預計首發**（官方尚未公佈）\n[2026-12-28｜RotoWire] 太陽預計：Murray、Booker、Dunn、Bridges、Maluach；勇士預計：Podziemski、Leons、Santos、Lendeborg、Bassey。\n\n**換教練及輪換**\n換教練：搵唔到。\n[2026-12-28｜NBC Sports] 勇士多名主力缺陣，Bassey 料獲重用。\n[2026-12-28｜Arizona Sports] 太陽 Gillespie 上仗傷癒復出任後備。\n\n**最近 5 場成績及狀態**\n[2026-12-27｜StatMuse] 太陽 3勝2負（2連敗）：勝公鹿、灰熊、木狼，負溜馬、獨行俠。[2026-12-28｜ExpertPicks] Booker 近5場場均33.2分。\n[2026-12-27｜uxscoreboard] 勇士 2勝3負：勝公鹿，負獨行俠、快艇、金塊；[2026-12-28｜MPR News] 上仗105-104險勝木狼止敗，新秀 Lendeborg 攻入28分。\n\n**其他重要新聞**\n[2026-12-28｜Squawka] Curry 右膝過度伸展將照 MRI，勇士今季缺 Curry 作客0勝7負。\n[2026-12-27｜FOX Sports] 今仗為太陽5連主場揭幕戰。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」25 次，中 11 次（44%），每注平均回報 +47%。 你信心「低」嘅傾向 32 注，平均回報 -25%。 你信心「低至中」嘅傾向 48 注，平均回報 +11%。 你信心「中」嘅傾向 10 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 146 場嘅勝負機會率比市場差（平均 log loss 差 +0.000，負數代表好過市場）。你否決過 8 注精選，其中 2 注其實贏咗，如果照買 -4.2 注（負數代表你嘅否決幫到手）。"
+ },
+ "football|2026-12-28T18:00:00Z|Maritimo|Sp Braga": {
+  "summary": "布拉加雖有近兩場連勝及對賽實力優勢，但陣中多達五名球員傷缺（包括 Niakaté 缺陣引致防線輪換），加上主帥明言作客表現欠佳；馬里迪莫則聯賽 12 輪不勝且有 Alani 及 Yellu Santiago 傷缺，但獲 Andrade 停賽期滿及 Guzzo 傷癒復出，且主場門票售罄。整體上勝負盤口與融合模型相當接近，唯獨大小球方面市場對大 2.5 的支持明顯高於融合模型對小 2.5 的傾向。",
+  "risk": "",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbK7AG2V13c8fpCovWNAtoEULs-bqT6UfcU4x6rBfR_xM5hVx1_7s0NMONUINi0wr9qIGeCC7U-alvk7y7ZnOjnPyf1qeIcaoIOsESKTrEHhavYsM1T0Zwu_FaIy8838lNJzGhaAiSoNibfP4Tpk85LYhHeOg8HJNPChyroxj61LvNcDTfpMswbvG_9fg2PvfPuIED6vs="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUIcDBTCpLnoUCRVIL9KoF0kkv3NiIf657n4UjtKGMNJkZpVK14emGka5LC2kvr_zUyOSe2MDMXQX474vP2x6iPJ3aljNRSjGn1ZAJZqlExf-8OXaPXpoaoH4detgGcZ7HXWfMWlxplBGVKqU1EPKP-hlPlQHtvvlqP8dmmEiNPlCP6XSas9tzf40lBQFm7v20Rqo_CUL3nOuik8eqPpc="
+   },
+   {
+    "t": "abola.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq58xuatKshq_3momvPstoyV7RrmoCglIn0VZenxcmCa9oxlo2eEWtMbUGm5vojmv5WsC6x5vskbKhlcbJ1lQaVsnU9Vy4NSYUQ-x-YVIz_DNxiSQaEbSLtDuDXPj7FNuVqMrwlG_gvaayRadiPKyg4ParLK1M6ZaO_u4="
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoMj3jfnZJ8HLFI3kTGGQJa0VSExYIggY2drlZBrdD9EhPxbgvkTmdL6vkbJ5GKjqaQ6pDCuBRB8v3jLrx-l5nmUixf7I58stIWHqyO77F6WUUGGlguEf00x24mTbstipwLKd2yRg10WcZpBVY"
+   }
+  ],
+  "p3": [
+   0.185,
+   0.25,
+   0.565
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 00:56 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "馬里迪莫聯賽已連續 12 輪不勝且有 Alani 及 Yellu Santiago 傷缺，即使主場滿座兼布拉加防線有傷兵輪換，5.25 倍賠率僅大致反映其實力差距，欠缺明顯值博空間。",
+   "m": "勝負",
+   "o": 5.25,
+   "ev": -0.0723,
+   "ps": 0.1767
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.515
+  },
+  "ou_why": "布拉加受 Niakaté 等五人傷缺影響需維持防線輪換，防守穩定性下降，加上馬里迪莫迎來 Andrade 與 Guzzo 復出，且兩隊近 5 仗各有 4 場總入球達 3 球或以上，令總入球略傾向偏大 2.5 球。",
+  "flags": [
+   {
+    "fact": "布拉加傷缺五人：Niakaté、Barišić、Lagerbielke、Marqués、Wind。",
+    "side": "客",
+    "impact": "中",
+    "rng": "主 +0.1 至 +0.3 球，客 -0.1 至 -0.2 球",
+    "tot": [
+     0.0,
+     0.3
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "布拉加受 Niakaté 缺陣影響，預計維持防線輪換。",
+    "side": "客",
+    "impact": "中",
+    "rng": "主 +0.1 至 +0.25 球",
+    "tot": [
+     0.1,
+     0.25
+    ],
+    "src": "Forebet",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "馬里迪莫傷缺 Alani 及 Yellu Santiago。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "雙方無球員停賽；馬里迪莫 Andrade 停賽期滿復出、Guzzo 傷癒歸隊。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.2 球",
+    "tot": [
+     0.05,
+     0.2
+    ],
+    "src": "Sportsgambler",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "馬里迪莫宣佈今仗主場門票售罄。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.0 至 +0.1 球",
+    "tot": [
+     0.0,
+     0.1
+    ],
+    "src": "dnoticias.pt",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "小",
+    "why": "市場（DraftKings 1.769 倍大球）與融合模型看重小 2.5（53.1%）出現明顯分歧，因模型未充分計入布拉加五人傷缺及 Niakaté 缺陣導致防線輪換所帶來的失球風險，加上馬里迪莫有 Andrade 與 Guzzo 復出，均推高總入球預期。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-29 00:54 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "小",
+     "line": 2.5,
+     "o": 1.952
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "馬里迪莫傷缺：Alani、Yellu Santiago",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "布拉加傷缺：Niakaté、Barišić、Lagerbielke、Marqués、Wind",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "雙方無停賽；馬里迪莫Andrade停賽期滿復出、Guzzo傷癒歸隊",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Sportsgambler",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "布拉加受Niakaté缺陣影響，料維持防線輪換",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Forebet",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "馬里迪莫近5場（1-1、4-1、1-2、2-3、1-2）及布拉加近5場（3-2、4-2、2-3、0-1、3-2）各有4場總入球超過2.5球",
+      "side": "兩隊",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "FotMob",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-28 21:47 HKT",
+   "lean": [],
+   "p3": [
+    0.18,
+    0.25,
+    0.57
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.49
+   }
+  },
+  "first": {
+   "asof": "2026-12-28 02:10 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "中至高",
+     "o": 1.741
+    }
+   ],
+   "p3": [
+    0.18,
+    0.24,
+    0.58
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.47
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.2,
+     0.25,
+     0.55
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "布拉加主帥點名提醒作客表現，係冷門有可能出現嘅理由；但馬里迪莫聯賽近五場未贏，我估主勝約 20%，未過主報價 4.8 嘅 20.8% 保本線。Betfair 5.5 喺未計佣金時略高過估計公平價，但差距細，唔足以支持推介。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": -0.1518,
+     "ps": 0.1767
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    },
+    "ou_why": "布拉加最近兩場各項賽事分別踢成 4–2 同 3–2，但兩場樣本不足以推斷今場會延續高入球。所附資料冇近期射正或節奏數據，亦未有正式首發確認攻防缺陣嘅淨影響，所以大小各估五成。",
+    "summary": "按所附兩星期內有日期嘅報道，布拉加聯賽近五場三勝一和一負，馬里迪莫同期一和四負，客隊仍然佔優。布拉加有四名傷缺球員，但中堅 Lagerbielke 已復出候命；未有正式首發，未能確認有冇主力被輪休。客勝估 55%，比 DraftKings 賠率嘅保本門檻 58.3% 低 3.3 個百分點：作客表現係布拉加主帥點明嘅隱憂，而復出候命亦唔等於正選；若扣除莊家水位，市場客勝約 55.3%，同我嘅估計接近。細 2.5 喺 DraftKings 去水後約 49.0%，Bet365 就約 51.3%，未見市場一致反對細盤，亦冇足夠具體事實否決模型嘅細盤判斷。",
+    "flags": [
+     {
+      "fact": "12 月 26 日 Sports Mole 報道，馬里迪莫 Y. Santiago 傷缺，Andrade 停賽期滿復出；未有正式首發確認兩項變動對正選嘅影響。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.15 至 +0.10 球；客 -0.10 至 +0.10 球",
+      "tot": [
+       -0.25,
+       0.2
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "12 月 26 日 Sports Mole 列出布拉加 Niakaté、Wind、Marqués 同 Barišić 傷缺；所附資料未能確認有幾多名原定正選受影響，亦未知名單有冇已被模型計入。",
+      "side": "客",
+      "impact": "中",
+      "rng": "主 0 至 +0.25 球；客 -0.25 至 0 球",
+      "tot": [
+       -0.25,
+       0.25
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "12 月 27 日 A Bola 報道，布拉加中堅 Lagerbielke 已復出候命，但未確認會正選。",
+      "side": "客",
+      "impact": "小",
+      "rng": "主 -0.15 至 0 球，視乎佢有冇上陣",
+      "tot": [
+       -0.15,
+       0.0
+      ],
+      "src": "A Bola",
+      "date": "2026-12-27",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.2,
+     0.24,
+     0.56
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "布拉加作客表現欠佳，令主隊有搶分空間；但馬里迪莫聯賽近5場只得1和4負，主勝同和局估算仍低過各自20.8%同26.3%嘅保本門檻。",
+     "m": "勝負",
+     "o": 3.8,
+     "ev": -0.0739,
+     "ps": 0.2437
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.51
+    },
+    "ou_why": "布拉加近兩場分別踢成4比2同3比2，兩場都失兩球，總入球略偏大。不過樣本只有兩場，亦冇近期射正數據；按所列賠率去水後，DraftKings 同 Bet365 嘅細盤機率分別約49%同51%，市場對細盤並非一致睇淡。",
+    "summary": "馬里迪莫聯賽連續12場不勝，布拉加聯賽近5場有3勝1和1負，客隊係較合理嘅熱門。不過，布拉加主帥點出作客表現欠佳，中堅 Lagerbielke 亦只係復出候命，未確認正選。綜合兩點，客勝估計56%，未達1.714賠率所需嘅58.3%，唔追客。",
+    "flags": [
+     {
+      "fact": "A Bola 於12月27日報道，布拉加中堅 Lagerbielke 已復出候命，但未確認正選；相對繼續缺陣，客隊多一個中堅選擇。",
+      "side": "客",
+      "impact": "小",
+      "rng": "主 -0.10 至 0 球",
+      "tot": [
+       -0.1,
+       0.0
+      ],
+      "src": "A Bola",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "Sports Mole 於12月26日報道，馬里迪莫嘅 Andrade 停賽期滿，可以候選，但不在該報預計正選名單內。",
+      "side": "主",
+      "impact": "小",
+      "rng": "兩隊合計 -0.05 至 +0.05 球",
+      "tot": [
+       -0.05,
+       0.05
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "據 ZeroZero 摘要，João Pereira 於12月中旬接掌馬里迪莫；報道冇列發布日期，亦未確認有改陣。",
+      "side": "主",
+      "impact": "小",
+      "rng": "兩隊合計 -0.15 至 +0.15 球，方向未明",
+      "tot": [
+       -0.15,
+       0.15
+      ],
+      "src": "ZeroZero",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "DeepSeek Pro": {
+    "p3": [
+     0.19,
+     0.26,
+     0.55
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 1.909
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不確定",
+     "why": "布拉加作客差兼有傷兵，但馬里迪莫聯賽12場不勝，主勝值博與否證據不足。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": -0.1518,
+     "ps": 0.1767
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.46
+    },
+    "ou_why": "布拉加傷兵較多且作客表現差，馬里迪莫攻力偏弱，預計總入球偏細。",
+    "summary": "布拉加近況較好但作客差，兼有Niakaté、Wind、Marqués等傷兵，客勝機會略低於賠率表面。馬里迪莫有Andrade復出，但Y.Santiago缺陣，聯賽12場不勝排第17，新帥João Pereira求主場反彈。雙方近期入球能力未必可靠，總入球稍看細。",
+    "flags": [
+     {
+      "fact": "布拉加Niakaté、Wind、Marqués、Barišić傷缺",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.2 至 -0.5 球",
+      "tot": [
+       -0.5,
+       -0.1
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "馬里迪莫Y.Santiago傷缺，Alani、Guzzo上陣存疑；Andrade停賽期滿復出",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "tot": [
+       -0.3,
+       0.0
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "布拉加中堅Lagerbielke已復出候命",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 0.0 至 +0.2 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "A Bola",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "布拉加主帥警告球隊作客戰績差，今仗切忌送禮",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 0.0 至 +0.1 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "A Bola",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "馬里迪莫12月中旬由新帥João Pereira接掌",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 +0.3 球",
+      "tot": [
+       -0.2,
+       0.2
+      ],
+      "src": "ZeroZero",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   },
+   "Grok": {
+    "p3": [
+     0.18,
+     0.26,
+     0.56
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "聯賽12場不勝同第17名顯示整體竞争力不足，即使布拉加有傷停同作客隱憂，主勝4.8仍難話值博。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": -0.1518,
+     "ps": 0.1767
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.51
+    },
+    "ou_why": "布拉加近兩場打出4-2同3-2、馬里迪莫盃賽4-1，近期節奏偏開放；但主隊聯賽長期難以取分，雙方都有多名傷停，總入球只係貼近2.5、略為偏大。",
+    "summary": "馬里迪莫聯賽12場不勝、近5場1和4負排第17，Y.Santiago傷缺，Alani、Guzzo上陣存疑，Andrade停賽期滿復出；新帥João Pereira於12月中接任，但資料冇發布日期。布拉加排第5、聯賽近5場3勝1和1負，近兩仗各項全勝但係4-2、3-2，惟Niakaté、Wind、Marqués、Barišić傷缺，中堅Lagerbielke已復出候命，主帥亦警告作客戰績差。客勝短賠大致反映實力差，我估客勝約56%，與賠率隱含相差不足3個百分點；正式首發未公佈，預計陣容未見傷停以外嘅大輪換。",
+    "flags": [
+     {
+      "fact": "布拉加Niakaté、Wind、Marqués、Barišić傷缺，預計首發未列入；停賽方面搵唔到。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.25 至 +0.25 球",
+      "tot": [
+       -0.25,
+       0.25
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "布拉加中堅Lagerbielke已復出候命。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 +0.05 至 +0.2 球",
+      "tot": [
+       -0.2,
+       -0.05
+      ],
+      "src": "A Bola",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "馬里迪莫Y.Santiago傷缺，Alani、Guzzo上陣存疑，預計首發未列入。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.2 至 +0.1 球",
+      "tot": [
+       -0.15,
+       0.15
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "馬里迪莫Andrade停賽期滿可以復出，但未列入預計首發。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 0 至 +0.15 球",
+      "tot": [
+       0.0,
+       0.1
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "馬里迪莫12月中旬由新帥João Pereira接掌，布拉加換帥及兩隊輪換消息搵唔到。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.1 至 +0.2 球",
+      "tot": [
+       0.0,
+       0.0
+      ],
+      "src": "ZeroZero",
+      "date": "不明",
+      "ok": false
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   },
+   "Gemini Pro": {
+    "p3": [
+     0.18,
+     0.25,
+     0.57
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 3.8
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "馬里迪莫換帥後主場出擊，布拉加客場戰績不佳且防線有傷兵，和局賠率有一定吸引力。",
+     "m": "勝負",
+     "o": 3.8,
+     "ev": -0.0739,
+     "ps": 0.2437
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "ou_why": "布拉加近期比賽入球及失球皆多（近兩場分別為4-2及3-2），且防線有主力傷缺，預期比賽節奏較快且容易出現入球。",
+    "summary": "馬里迪莫聯賽12場不勝狀態低迷，但12月中旬換帥或帶來新氣象。布拉加近期攻力強勁但防線不穩，且有防守主力傷缺，客場出戰有一定隱憂。",
+    "flags": [
+     {
+      "fact": "馬里迪莫12月中旬由新帥João Pereira接掌",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.3 球",
+      "tot": [
+       0.1,
+       0.3
+      ],
+      "src": "ZeroZero",
+      "date": "不明",
+      "ok": false
+     },
+     {
+      "fact": "布拉加防線球員Niakaté、Barišić傷缺",
+      "side": "客",
+      "impact": "中",
+      "rng": "客防守減弱，主 +0.1 至 +0.3 球",
+      "tot": [
+       0.1,
+       0.3
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1,
+    "obs": 1
+   }
+  },
+  "arena_asof": "2026-12-28 08:16 HKT"
  }
 }
