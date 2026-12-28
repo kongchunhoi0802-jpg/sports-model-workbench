@@ -105,11 +105,19 @@ const AIREQ=new Set();
 // 賽程：有 AI 分析就顯示；冇就畀你自己撳掣要求（開波前 24 小時內、有賠率先得）
 function fxAI(sp,f,id){const m=(DATA.markets&&DATA.markets[sp]||[]).find(x=>x.utc===f.utc&&x.home===f.home&&x.away===f.away);
   if(m&&m.ai){m.sport=sp;const c=aiConsTxt(m);return `<div class="fx-ai"><p class="small"><b>AI 共識：</b>${esc(c||'冇 AI 有傾向')}</p><details class="fold"><summary>睇 AI 分析</summary>${aiBlock(m)}</details></div>`;}
-  const q=AIREQ.has(id)||((DATA.markets&&DATA.markets.ai_req)||[]).includes(id);
-  if(q)return '<p class="small mut fx-ai">已要求 AI 分析，大約 15–30 分鐘後重新整理就見到。</p>';
-  const h=(+hk(f.utc)-Date.now())/3600e3;
-  if(!m||!(m.mkts||[]).some(r=>r.o)||h<=0||h>24)return '';
-  return `<p class="fx-ai"><button type="button" class="more ai-req" data-k="${esc(id)}">要 AI 分析呢場</button> <span class="small mut">（每日最多 10 場）</span></p>`;}
+  return aiReqHTML(id,m,f.utc);}
+// 要求 AI 分析嘅掣：賽程、今日精選卡同詳情共用
+const AIREQ_OK='已要求 AI 分析，大約 15–30 分鐘後重新整理就見到。';
+function aiReqHTML(id,m,utc){
+  if(AIREQ.has(id)||((DATA.markets&&DATA.markets.ai_req)||[]).includes(id))return `<div class="ai-reqb small mut">${AIREQ_OK}</div>`;
+  const h=(+hk(utc)-Date.now())/3600e3;if(h<=0)return '';
+  if(h>24||!m||!(m.mkts||[]).some(r=>r.o))return `<div class="ai-reqb small mut">AI 分析：${h>24?'開賽前 24 小時內先可以要求':'未有賠率，暫時未可以要求'}</div>`;
+  return `<div class="ai-reqb"><button type="button" class="ai-req" data-k="${esc(id)}">要 AI 分析呢場</button><span class="small mut ai-req-s" role="status">每日最多 10 場</span></div>`;}
+document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('.ai-req');if(!b)return;e.stopPropagation();e.preventDefault();if(b.disabled)return;
+  const k=b.dataset.k,st=b.parentNode.querySelector('.ai-req-s');b.disabled=true;b.textContent='傳送中…';let r={};
+  try{r=await api('/api/ai_req',{method:'POST',body:JSON.stringify({k})});}catch(err){r={ok:false,msg:'傳送失敗，遲啲再試'};}
+  if(r.ok){AIREQ.add(k);$$('.ai-req').filter(x=>x.dataset.k===k).forEach(x=>{const w=x.parentNode;w.className='ai-reqb small mut';w.textContent=AIREQ_OK;});}
+  else{b.disabled=false;b.textContent='要 AI 分析呢場';st.className='small neg ai-req-s';st.textContent=r.msg||'傳送失敗，遲啲再試';}},true);
 function renderFixtures(){
   const sp=S.sport;let list=DATA[sp].fixtures.filter(f=>sp==='nba'||S.lg==='全部'||f.lg===S.lg);
   $('#fx-hint').innerHTML='<span class="fv-key go">綠＝建議落</span><span class="fv-key dog">黃＝冷門細注</span><span class="fv-key no">灰＝唔好落</span>撳一場睇原因。時間係香港時間。';
@@ -141,9 +149,6 @@ function renderFixtures(){
         <details class="fold"><summary>各模型勝率＋用自己見到嘅賠率計</summary>${bodyHTML(f,sp)}</details></div></div>`;
   });
   $('#fx-list').innerHTML=(sp==='football'?`<div class="legend"><span><i style="background:var(--home)"></i>主勝</span><span><i style="background:var(--draw)"></i>和</span><span><i style="background:var(--away)"></i>客勝</span></div>`:`<div class="legend"><span><i style="background:var(--home)"></i>主隊勝</span><span><i style="background:var(--away)"></i>客隊勝</span></div>`)+html;
-  $$('#fx-list .ai-req').forEach(b=>b.addEventListener('click',async e=>{e.stopPropagation();b.disabled=true;b.textContent='傳送中…';
-    let r={};try{r=await api('/api/ai_req',{method:'POST',body:JSON.stringify({k:b.dataset.k})});}catch(err){r={ok:false,msg:'傳送失敗，遲啲再試'};}
-    if(r.ok){AIREQ.add(b.dataset.k);b.parentNode.outerHTML='<p class="small mut fx-ai">已要求 AI 分析，大約 15–30 分鐘後重新整理就見到。</p>';}else{b.disabled=false;b.textContent='要 AI 分析呢場';alert(r.msg||'失敗');}}));
   $$('#fx-list .match').forEach(el=>{
     const items2=items;const it=items2[+el.dataset.i];
     const head=el.querySelector('.m-head');
@@ -709,19 +714,22 @@ function renderReviewHl(){
   s=`<div class="chart-box"><h3>每個盤口結論</h3><p class="small mut">只計符合精選條件嘅選項（分析時勝率 50% 以上、期望值正數）。夠 100 注就自動判斷：回報同 CLV 都係負數，呢個盤口會自動停止入精選；兩樣都係正數就係「有用」。對數損失：左邊模型、右邊莊家，越低越準，綠色即係模型準過莊家。</p><div class="table-wrap"><table class="mini"><thead><tr><th>盤口</th><th class="n">注數</th><th class="n">命中</th><th class="n">回報</th><th class="n">CLV</th><th class="n">對數損失</th><th>結論</th></tr></thead><tbody>${vr||'<tr><td colspan="7" class="mut">下次更新後會出現</td></tr>'}</tbody></table></div></div>`+s;
   $('#rv-list').innerHTML=s;
 }
+let RVP='all';
 function renderReviewPk(){
   ['#rv-model-wrap','#rv-mkt-wrap','#rv-lg-wrap','#rv-chart-box'].forEach(s=>{const e=$(s);if(e)e.style.display='none';});
   document.querySelectorAll('#tab-review .toolbar label').forEach(l=>{if(l.querySelector('#rv-res,#rv-band'))l.style.display='none';});$('#sport-seg2').style.display='none';
   $('#rv-hint').textContent='每晚曾經入過「今日精選」頭 6 名（勝率 50%+、期望值正數）嘅場次，用第一次入榜嗰陣嘅賠率計，每注 1 單位。「AI 同意」即係主分析加擂台多數 AI 認為呢個選項值博。';
-  const P=(DATA.track||{}).pkday||{},ds=Object.keys(P).sort().reverse();
-  if(!ds.length){$('#rv-cards').innerHTML='';$('#rv-list').innerHTML='<div class="empty">未有紀錄。</div>';return;}
+  const P0=(DATA.track||{}).pkday||{},P={};Object.keys(P0).forEach(d=>{const L=P0[d].filter(z=>RVP==='all'||z[0].startsWith(RVP+'|'));if(L.length)P[d]=L;});const ds=Object.keys(P).sort().reverse();
+  const seg=`<div class="seg rvp-seg">${[['all','全部'],['football','足球'],['nba','籃球']].map(([k,t])=>`<button type="button" data-rvp="${k}" class="${RVP===k?'on':''}">${t}</button>`).join('')}</div>`;
+  const bind=()=>$$('#rv-cards [data-rvp]').forEach(b=>b.addEventListener('click',()=>{RVP=b.dataset.rvp;renderReviewPk();}));
+  if(!ds.length){$('#rv-cards').innerHTML=seg;bind();$('#rv-list').innerHTML='<div class="empty">未有紀錄。</div>';return;}
   const ag=L=>{const g=L.filter(z=>z[7]!=null),w=g.filter(z=>z[7]>0).length,pr=g.reduce((t,z)=>t+z[7],0);return {n:g.length,w,hit:g.length?w/g.length:null,pr,roi:g.length?pr/g.length:null};};
   const all=ds.flatMap(d=>P[d]),G={yes:'AI 同意',no:'AI 唔同意',none:'未有 AI'};
   const card=(k,a)=>`<div class="card"><div class="k">${k}</div><div class="v">${a.n?a.w+' / '+a.n:'—'}</div><div class="s">命中率 ${a.n?pctS(a.hit):'—'} ・ 回報 ${a.n?`<span class="${a.roi>0?'pos':'neg'}">${sgn(a.roi)}</span>`:'—'}</div></div>`;
-  $('#rv-cards').innerHTML=card('全部精選',ag(all))+card('AI 同意',ag(all.filter(z=>z[8]==='yes')))+card('AI 唔同意',ag(all.filter(z=>z[8]==='no')));
+  $('#rv-cards').innerHTML=seg+card({all:'全部精選',football:'足球精選',nba:'籃球精選'}[RVP],ag(all))+(RVP==='all'?card('足球',ag(all.filter(z=>z[0].startsWith('football|'))))+card('籃球',ag(all.filter(z=>z[0].startsWith('nba|')))):'')+card('AI 同意',ag(all.filter(z=>z[8]==='yes')))+card('AI 唔同意',ag(all.filter(z=>z[8]==='no')));bind();
   const hf=a=>a.n?`${a.w}/${a.n}`:'—';
   $('#rv-daily').innerHTML='';
-  $('#rv-list').innerHTML=`<p class="hint small">樣本仲好少（只係幾日），而家睇唔出 AI 同意定唔同意邊個好；起碼要累積 100 注以上先有參考價值。撳日期可以睇返每一場。</p>`+ds.map(d=>{const L=P[d],a=ag(L),y=ag(L.filter(z=>z[8]==='yes')),n=ag(L.filter(z=>z[8]==='no'));
+  $('#rv-list').innerHTML=`<p class="hint small">一組未夠 100 注就未可以作準。撳日期可以睇返每一場。</p>`+ds.map(d=>{const L=P[d],a=ag(L),y=ag(L.filter(z=>z[8]==='yes')),n=ag(L.filter(z=>z[8]==='no'));
     const rows=L.map(z=>{const [sp,u,h,w]=z[0].split('|'),pl=z[7],lab=z[1]==='勝負'?(z[2]==='和'?'和':(z[2]==='主勝'?zh(h):zh(w))+' 勝'):z[1]==='大小'?z[2]+' '+z[3]:z[2]+' '+(z[3]>0?'+':'')+z[3];
       return `<div class="ps-row"><div><b>${esc(zh(h))} vs ${esc(zh(w))}</b><span>${hkTime(hk(u))}　${sp==='nba'?'NBA':'足球'}　${G[z[8]]}${z[10]?`（${z[9]}/${z[10]}）`:''}</span></div><div class="ps-bet"><b>${esc(lab)} @${(+z[4]).toFixed(2)}</b><span>勝率 ${fmtP(z[5])} ・ ${pl==null?'<span class="mut">待定</span>':pl>0?`<span class="pos">中 ${unit(pl)}</span>`:pl<0?`<span class="neg">輸 ${unit(pl)}</span>`:'走盤'}</span></div></div>`;}).join('');
     return `<details class="chart-box"><summary><b>${hkDay(new Date(d+'T04:00:00Z'))}</b>　${L.length} 場　命中 ${hf(a)}${a.n?`（${pctS(a.hit)}）　<span class="${a.pr>0?'pos':a.pr<0?'neg':''}">${unit(a.pr)}</span>`:''}<br><small class="mut">AI 同意 ${hf(y)}　AI 唔同意 ${hf(n)}</small></summary>${rows}</details>`;}).join('');
@@ -1141,12 +1149,13 @@ function aiVeto(m,r){const a=m.ai;if(!a||!('flags' in a))return null;const Q=aiD
   const F=[];E.forEach(([,v])=>(v.flags||[]).forEach(f=>{if(F.length<4&&!F.some(g=>g.fact===f.fact))F.push(f);}));
   const C=[];E.forEach(([n,v])=>{if(v.conflict&&C.length<2)C.push(n+'：'+v.conflict);});
   return {on,none:!E.length,n:H.length,t:E.length,why:w?w.why:'',flags:F,late:a.stage==='late'||a.lu,D:Q.D,N:Q.N,C};}
+const aiKey=m=>[m.sport,m.utc,m.home,m.away].join('|');
 function aiShort(m,r){const X=aiVeto(m,r);
   if(X){if(X.none)return '<div class="pk-ai mut">AI：今次冇分析</div>';if(X.on)return `<div class="pk-ai"><b class="neg">AI 否決：建議唔買</b> <span class="small">${esc(X.why)}（${X.n}/${X.t} 個 AI）</span></div>`;
     if(r.m==='大小'){const P=ouAIs(m,r).filter(x=>!x.obs).map(x=>x.p);if(P.length){const be=ouBE(r),lo=Math.min(...P),hi=Math.max(...P),y=P.filter(p=>p>be).length;return `<div class="pk-ai"><b class="${2*y>P.length?'pos':2*y<P.length?'neg':'mut'}">AI 估「${esc(recLabel(m,r))}」${fmtP(lo)}${hi-lo>.001?' 至 '+fmtP(hi):''}</b><span class="small mut">，打和要 ${fmtP(be)}</span></div>`;}}
     if(X.flags.length)return `<div class="pk-ai"><b class="amber">AI 發現：</b><span class="small">${esc(X.flags[0].fact)}</span>${X.flags.length>1?`<span class="small mut">（另有 ${X.flags.length-1} 項）</span>`:''}</div>`;
     return '<div class="pk-ai mut">AI 檢查：冇發現模型漏咗嘢</div>';}
-const v=aiVotes(m,r);if(!v)return `<div class="pk-ai mut">AI：未分析${m.sport==='nba'?'（NBA 要你撳掣先分析）':''}</div>`;const k=v.y+v.n;
+const v=aiVotes(m,r);if(!v)return m.sport==='nba'?aiReqHTML(aiKey(m),m,m.utc):'<div class="pk-ai mut">AI：未分析</div>';const k=v.y+v.n;
   if(!k)return '<div class="pk-ai mut">AI：冇獨立意見</div>';const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut';const g=aiChg(m);return `<div class="pk-ai"><b class="${c}">AI：${v.y} 同意、${v.n} 唔同意</b>${v.c?`<span class="small mut">（${v.c} 個冇講呢個盤）</span>`:''}${g&&!g.same?` <span class="amber small">${m.ai.stage==='bed'?'瞓前':'臨場'}改口</span>`:''}</div>`;}
 function pkWhy1(x){const t=pkWhy(x),i=t.indexOf('。');return i>0?t.slice(0,i+1):t;}
 // 幾個 AI 講同一單新聞：中文字兩兩一組，同之前某條重疊 60% 以上就當重複
@@ -1176,7 +1185,7 @@ function ouBox(m,r){const nba=m.sport==='nba',be=ouBE(r),A=ouAIs(m,r),t=nba?(m.p
 function aiVoteHTML(m,r){const ou=r.m==='大小';const X=aiVeto(m,r);const ck=X?`<div class="pk-ai"><b class="${X.on?'neg':X.flags.length?'amber':'mut'}">${X.on?'AI 否決：建議唔買呢注':X.none?'AI：今次冇分析':X.flags.length?'AI 發現模型可能漏咗：':'AI 檢查：冇發現模型漏咗嘢'}</b>${X.on&&X.why?`<br><span class="small">${esc(X.why)}（${X.n}/${X.t} 個 AI 否決）</span>`:''}${X.flags.length?(ou?ouFlagSum(m,X.flags):aiFlagSum(m,X.flags)):''}${X.flags.length||X.C.length||X.D.length||X.N.length?`<details class="fold"><summary>AI 消息 ${aiFlagDedup(X.flags).length} 條（撳睇）</summary>`:''}${X.flags.length?'<ul class="small">'+aiFlagDedup(X.flags).map(f=>`<li>${esc(f.fact)}（${ou?(ouTot(f)?`${ouDir(...ouTot(f),m.sport==='nba')}：總${m.sport==='nba'?'分':'入球'} ${ouF(f.tot[0])} 至 ${ouF(f.tot[1])}`:'未有大細影響'):`${esc(f.side)}，影響${esc(f.impact)}${f.rng?'：'+esc(f.rng):''}`}${f.src?'，'+esc(f.src):''}${f.date&&f.date!=='不明'?'，'+esc(f.date):''}）${f.ok===false?' <span class="amber">冇日期或太舊，唔計否決</span>':''}</li>`).join('')+'</ul>':''}${X.C.length?`<div class="small amber">資料有矛盾：${X.C.map(esc).join('；')}</div>`:''}${X.D.length?`<div class="small mut">${X.D.map(([a,b])=>esc(a)+' 同 '+esc(b)).join('、')} 概率完全一樣，當一票計。</div>`:''}${X.N.length?`<div class="small mut">${X.N.map(esc).join('、')} 話資料不足，唔計票。</div>`:''}${X.flags.length||X.C.length||X.D.length||X.N.length?'</details>':''}<span class="small mut">${X.late?'開波前臨場分析（有首發）':'早段分析，未有首發，開波前 1 小時會再查'}。AI 只會叫你唔買，唔會叫你加注。</span></div>`:'';
   if(ou)return ouBox(m,r)+ck;
   return X?ck+`<details class="fold"><summary>各 AI 估嘅勝率（只供參考，唔好跟）</summary>${aiVoteOld(m,r)}</details>`:aiVoteOld(m,r);}
-function aiVoteOld(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析（足球精選同冷門會自動分析；NBA 要你喺賽程撳「要 AI 分析呢場」）</div>';
+function aiVoteOld(m,r){const v=aiVotes(m,r);if(!v)return '<div class="pk-ai mut">AI：未分析</div>';
   const c=v.y>v.n?'pos':v.n>v.y?'neg':'mut',t=v.y+v.n===0?'AI 冇獨立意見':v.y>v.n?'AI 多數同意':v.n>v.y?'AI 多數唔同意':'AI 意見一半半';
   const who=v.W.map(([nm,k,p])=>`${esc(nm)} ${k==='y'?'同意':k==='n'?'唔同意':'跟模型'}${p!=null?' '+(p*100).toFixed(1)+'%':''}`).join('、');
   return `<div class="pk-ai"><b class="${c}">${t}</b>：${v.y} 個同意、${v.n} 個唔同意${v.c?`、${v.c} 個跟模型`:''}<br><span class="small mut">${who}（保本要 ${r.o?(100/r.o).toFixed(1):'—'}%）</span></div>`;}
@@ -1324,7 +1333,7 @@ function pkDetail(x,i){const {m,main:r}=x,box=$('#pk-modal'),ouOk=z=>z&&(r.m!=='
    ${i==null?'':`<div class="pk-n">第 ${i+1} 場</div>`}<h2>${esc(zh(m.home))} vs ${esc(zh(m.away))}</h2><div class="pk-meta">${m.sport==='nba'?'NBA':esc(m.lg)}｜${pkTime(m)} 香港時間</div>
    <div class="pk-tags"><span class="pkc ${pkCC(x.conf)}">${x.conf}</span><span class="pks">${pkStyle(m,r)}</span></div>
    <div class="pk-main big"><div><small>主推</small><b>${esc(pkLab(m,r))}</b><small class="${x.veto?'neg':x.stake?'pos':'mut'}">${x.veto?'AI 否決，唔好買':x.stake?'建議落':(r.ev>0?'優勢太細，唔建議':'不建議落注')}</small></div><div class="pk-o"><small>賠率</small><b class="mono">${r.o.toFixed(2)}</b></div></div>
-   <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>${moveHTML(r,1)}${aiVoteHTML(m,r)}${m.ai?(r.m==='大小'?`<details class="fold"><summary>主客隊分析（同呢注冇直接關係）</summary>${aiBlock(m)}</details>`:aiBlock(m)):''}
+   <h3>為什麼這樣揀</h3><p>${esc(pkWhy(x))}</p>${moveHTML(r,1)}${aiVoteHTML(m,r)}${!m.ai&&m.sport==='nba'?aiReqHTML(aiKey(m),m,m.utc):''}${m.ai?(r.m==='大小'?`<details class="fold"><summary>主客隊分析（同呢注冇直接關係）</summary>${aiBlock(m)}</details>`:aiBlock(m)):''}
    <div class="pkm-box"><h4>重點數據</h4><ul>${pkPoints(x).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
    ${alt?`<div class="pkm-box"><h4 class="b">次選　${esc(pkLab(m,alt))} @${alt.o.toFixed(2)}</h4><p class="small mut">融合勝率 ${fmtP(alt.ps)}，期望值 ${(alt.ev>0?'+':'')+(alt.ev*100).toFixed(1)}%。</p></div>`:''}
    ${avoid?`<div class="pkm-box"><h4 class="r">避開　${esc(pkLab(m,avoid))}${avoid.o>=2.5?' 高賠':''}</h4><p class="small mut">融合勝率 ${fmtP(avoid.ps)}，期望值 ${(avoid.ev*100).toFixed(1)}%，是本場最差的選項。${avoid.o>=2.5?'高賠不等於值博。':''}</p></div>`:''}
