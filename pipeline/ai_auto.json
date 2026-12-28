@@ -75943,5 +75943,107 @@
    "asof": "2026-12-29 04:08 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-29T20:00:00Z|Birmingham|Cardiff": {
+  "summary": "伯明翰主場迎戰卡迪夫城，主隊有Laird與Leonard缺陣且Neumann上陣成疑，而客隊陣容亦有Ng、Fish等傷兵兼主帥Barry-Murphy因流感上陣成疑。融合模型與市場數據顯示主勝熱門但差距不大，客隊近期作客對賽往績佔優。",
+  "risk": "伯明翰主場雖有優勢但近期主場勝率欠穩，卡迪夫城作客往績佳隨時製造變數。",
+  "src": [
+   {
+    "t": "squawka.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVdde5l2he2bUO-9rR273XFhyMwGfIQqWI0u2C7dMVa7qwFKIl1KoD8MFlZDS-MNRe3r4vqXdeAdqnHQWXYU5Bnur30wNfIRa4WYFl0UZswoYsqrQkmIoLylbHhPYtwfEEtoNQaqBvfhErYIOnjhM7HpmMk_KJFS0vOjvqStWg8FsZzRUlUbkn_WluiP4vkrXFbxEQ8hQ="
+   },
+   {
+    "t": "walesonline.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgqAsVFeSpvI8lf8vxrnbG7ySfNCcMDIr84luGHhkxOCeGElkyJu4FvO0EZztgTErrz1xpOSCOf4ZmXjYzsWmtm39R9oQWSPb-uqHBYCgRrV-PRdMviS9s6uIAWuyF5Sh4XWYDlXIYoBMDeE66vpn8BVprwBh8fIhm-IbxzDumlNYZUQ1LVlHG52Hp5dS7isxwgmUi326NMmlfjiM="
+   },
+   {
+    "t": "walesonline.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1UQNpl_HHzGm9Z2XcdTBfoelrG0aXkcm-lV7ctMx7wxjjBH2DqT1a6a-miB3ulKy7CFTCo92ifFS4heXahBVcIM9Uou68L-RDd5U4m-hbRtO6B-DZPbUmGDj8U3R2Zz-Jn8IgOsXCpMfwJ82hjVD6pI264tn32xqgSQ3jCon43hxPU1Odv4LxeyuE8Dugi5Ds_r_pmPH41TqzHA=="
+   },
+   {
+    "t": "walesonline.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1UQNpl_HHzGm9Z2XcdTBfoelrG0aXkcm-lV7ctMx7wxjjBH2DqT1a6a-miB3ulKy7CFTCo92ifFS4heXahBVcIM9Uou68L-RDd5U4m-hbRtO6B-DZPbUmGDj8U3R2Zz-Jn8IgOsXCpMfwJ82hjVD6pI264tn32xqgSQ3jCon43hxPU1Odv4LxeyuE8Dugi5Ds_r_pmPH41TqzHA=="
+   }
+  ],
+  "p3": [
+   0.51,
+   0.24,
+   0.25
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低至中",
+    "o": 1.909
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 04:15 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "卡迪夫城近三次作客伯明翰全勝且首循環曾擊敗對手，客隊受讓具一定分頭與值博空間。",
+   "m": "勝負",
+   "o": 3.65,
+   "ev": -0.1245,
+   "ps": 0.2399
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.667
+  },
+  "ou_why": "兩隊近期防守表現及傷停情況令入球預期稍具支持，總入球大盤在融合模型中保持一定機會。",
+  "flags": [
+   {
+    "fact": "伯明翰 Laird、Leonard 傷缺，Neumann 上陣成疑",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Squawka",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "卡迪夫城 Ng、Fish、Lawlor、Osho、Chambers 傷缺，Robinson 缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.3,
+     0.0
+    ],
+    "src": "WalesOnline",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "卡迪夫城主帥 Barry-Murphy 患流感能否領軍待定，或由助教帶隊",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.0 至 -0.1 球",
+    "tot": [
+     -0.1,
+     0.0
+    ],
+    "src": "WalesOnline",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 04:15 HKT",
+   "odds": []
+  }
  }
 }
