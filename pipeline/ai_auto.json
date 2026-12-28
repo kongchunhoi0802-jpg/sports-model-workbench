@@ -76222,5 +76222,100 @@
    "asof": "2026-12-29 04:34 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-29T20:45:00Z|Benfica|Sp Lisbon": {
+  "summary": "賓菲加近期主場5連勝兼聯賽次席，陣容齊整兼有主力復出；士砵亭雖狀態不俗但客場讓球盤及模型偏向主隊。雙方交手預期入球偏高，大球及主勝有支持。",
+  "risk": "主客雙方交手形勢緊湊，若士砵亭加強防守可能出現小勝或悶局。",
+  "src": [
+   {
+    "t": "iol.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHab68kVNDqbtI-4T3889iUcAJhht-zkM85ZXayVO5MFKYNzCDkXB_vmUVljnI9LM3VOngDFlqIREroUVBgVOrf4RnSemiK_ruU2THRR1J5hZRn5x6RuE3oAI7JNK_qQY134ExWgt_TNPuog-F4i3Or1_Y-OnicOMvhC9Tot1XS8Tj73t-1kMX71UCjqIejdvHBbZmfZS3VzxXQfL6NOoo="
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSjZRCjv6wkUWMiwM8RQV26DU82clWYKHY4oPuRZjv8oAQKo3s2yKKGsHm6ytzRlE1YzuUApzgGdFInigF7AIWeWEzoATsRFsQStvOPrLwWK8zk5LRzY7R3PzYOgAq2utMI9b0SfzQGAfbmXnrGeqH-RZirrrASrqkVSrD2r2FPf2cPj-uIH-Bt629x5PeYu-PRaodHLDlsOMEPi0LH323"
+   },
+   {
+    "t": "flashscore.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG37ZLAr8TJs_eQ6VedKK9I4X7kAlDoSwr3TY4GQ1qzKuUCCmLxsEwhaHQD-qnsKtejDkh54sI8XDmk_fzWqLnGBuhRh7vaj5QamE6loIQ0qymhBXN4lPgHJozHn2tDToiD--E9xVqKjLJgljjabvWVOa8o-xwnSJ02ZhXZ443TqDkE_pfn7nsffXtufv3ltto79wgOVXO8rKXZYrRcAD48cjp7rdn2QhxtgBvyB3U0j9bDwkPObByXmUsUE-3Gv9QmuPc="
+   },
+   {
+    "t": "khelnow.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrBIitFkmODpk2pn8zK6eQ8Nk_YAxwT-g92cm0zo00jGFBxPD5eSCV3eUiGrM8_7USespi9ZV3cz5Cp02Mkwp09J-55nAkNkjm-Jmvcv_d3fvagVifdjzTw2n__P1yoKkbvVF-ywGut9Ja1vpxwzeLvgiNjhkMqx11lSbllJqtFVEDF9qYfw=="
+   }
+  ],
+  "p3": [
+   0.58,
+   0.23,
+   0.19
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "中至高",
+    "o": 1.645
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "conf": "中",
+    "o": 1.58
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 05:01 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "賓菲加近期主場氣勢強勁且陣容完整，客軍士砵亭作客要爆冷搶三分難度極高。",
+   "m": "勝負",
+   "o": 4.8,
+   "ev": -0.1347,
+   "ps": 0.1803
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.58
+  },
+  "ou_why": "兩隊近期火力強勁且無嚴重傷兵缺陣，主客對攻下大盤預期較高。",
+  "flags": [
+   {
+    "fact": "賓菲加無傷兵，杜蘭、拉法施華及巴雷路復出候命",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 +0.1 至 +0.3 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "Maisfutebol",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "士砵亭無傷兵，馬斯阿拿奧祖停賽期滿復出",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 +0.1 至 +0.2 球",
+    "tot": [
+     0.1,
+     0.2
+    ],
+    "src": "Sportsgambler",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 05:01 HKT",
+   "odds": []
+  }
  }
 }
