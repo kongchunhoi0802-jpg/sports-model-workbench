@@ -74821,5 +74821,100 @@
    "asof": "2026-12-29 02:05 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-29T18:45:00Z|Casa Pia|Famalicao": {
+  "summary": "Casa Pia 近 5 場僅得 0 勝 3 和 2 負且今季聯賽主場仍未開齋，門將 André Gomes 續因康復缺陣並由 Sequeira 把關，其餘並無傷停；Famalicão 近 5 場 2 勝 1 和 2 負且共失 11 球，賽前有 Paulo Moreira、Leny Meyer 及 van Breemen 缺操，主帥亦稱保留輪換空間。融合模型與莊家賠率高度吻合，各選項勝率及讓球、大小分歧均不足 1%，市場與模型均未見明顯錯價。",
+  "risk": "Famalicão 近 5 場失 11 球且存在輪換及 3 名球員缺操變數，若客隊防線續現漏洞，入球數及戰局可能偏離預期。",
+  "src": [
+   {
+    "t": "ojogo.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExtvwnmNWfJnjWyR3v_vufrqA-iS_1YJTHb-ApxyHHC0pTo4t-ysD6wII6ntvfNK_vx97yyw0n6cI-RE4uj-IkRyQW419WSXatr1z4LtIp7zyuyO6hTf46yTWGVQORditKhraTcWM4iMs_vWUvYE0jvkWxvIi-h6h6OjNmymtOTI9wBtcGGfhJRJYgeYG6YIoJOIHBlqnDBN3kQ0pRpBl0a0D_8SsaoFZ9epSVZaVoWxuB_tsdQtyvMFZhQYrwZZubEafeew=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVwzkJAujBAbkQkPxcGXAipNue8ztxk96X3PXT-IBWPreskNnttnMueRRQVVnCr7PKId5ssbfzi723TECIh8PTIMLj5HKegej7hdLsuhaHiP3MeXNDHDhYEac6_q79Zuhl29Z-augYtfz9RYf0YycgFA7h_ShKwD6bTQWDepF7U5LZIf6v413Ia0QLDm6k4MehLMsjDnmsXDSluymZjUydmYFS3bkD4gX77MKB"
+   },
+   {
+    "t": "quemjoga.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbtgGRw4KGzDnBdet-WsUpYdhW2ySzi6qpZ3MaOpCzV-76gouz4XgrkrMYzXDXimI9sM_xSFY0KnpX5axdlcLHrctN-kh7mzaiexHUuUBQXWGOj3gjDfmSkeRc723mtrde3rSDoRvBNRNXulQ7S_rBPOeZJKfg08r07MXrtsI="
+   },
+   {
+    "t": "abola.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs2pjKOSrLSPOlT6-Yw9uw5lzeMNAkfBrcYHZEERPRpHj5LIZWyNUbUWCe6S6OeN0jDUI6b9uWc8oYvEmHYfNnTWc18it2waXgnu10-fENNZvrzgYKIzKLKfY4K4KxzTmfDV8WLOSalYeBPEe-KZrLMEPJ"
+   }
+  ],
+  "p3": [
+   0.335,
+   0.3,
+   0.365
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 02:50 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "Casa Pia 今季聯賽主場未開齋且近況欠佳（0 勝 3 和 2 負），即使客軍有 3 名球員缺操，主勝 2.85 賠率相較模型評估（約 33.5%）仍缺乏價值。",
+   "m": "勝負",
+   "o": 2.85,
+   "ev": -0.0391,
+   "ps": 0.3372
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.445
+  },
+  "ou_why": "Casa Pia 近 5 場僅入 4 球，進攻轉化能力偏低；雖然 Famalicão 近 5 場共失 11 球，但賽前強調必須改善防守「止血」兼有潛在輪換，配合本地總預期入球僅 2.51 球，整體入球偏細機會較高。",
+  "flags": [
+   {
+    "fact": "Famalicão 球員 Paulo Moreira、Leny Meyer 及 van Breemen 缺席訓練，削弱陣容深度及調動空間。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "tot": [
+     -0.15,
+     0.1
+    ],
+    "src": "QuemJoga",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "Famalicão 主帥表示陣中無「必然正選」，保留輪換空間，增加客軍臨場陣容不確定性。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 +0.1 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "O Jogo",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "Casa Pia 門將 André Gomes 仍處康復期未能上陣，續派 Sequeira 把關。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 0 至 -0.1 球",
+    "tot": [
+     0.0,
+     0.1
+    ],
+    "src": "O Jogo",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 02:50 HKT",
+   "odds": []
+  }
  }
 }
