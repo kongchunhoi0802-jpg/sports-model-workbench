@@ -75042,5 +75042,906 @@
     ]
    }
   }
+ },
+ "football|2026-12-29T19:45:00Z|Burnley|Lincoln": {
+  "summary": "般尼近期戰績低迷且有多名主力缺陣，林肯城則連續多場保持不敗，客隊具備一定抗衡能力。盤口上主隊讓球半球受到市場一定保留，總入球預期在雙方近況及陣容變動下偏向審慎。",
+  "risk": "般尼力圖擺脫主場頹勢，主場戰意可能成為變數。",
+  "src": [
+   {
+    "t": "btfnews.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuhtnbUrubwdqE5UNtC3NuoeHCMEnynI4eAOpr1J3duKz-z43yok4QS2gyzj9iEBNY96i8Ca-xfJE7eVOvOKWop9WEiXZjriay36LqVkNUPciXgB0S-vw-ua51S8HKdPLxmxZj5zFl3WgEwKN2sVZACz7x-EFL1Fv9GPrxGRANLw=="
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdD5OsOMLOmyqAvVkToHfVgt1mGf-rhbWkluWulCwR8NRHhgEWwPpTvv2EGx5u6vZc7VDD5VHJsfFe6YltrtH-uwaEtoWy3akDvWPksSj6cythTHRUSNeIV5mAIWFAKUDyQvrS1_GFlOUZ1MS89N0u_X-AZbpmh37K"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUQvCnZBvIG7XI7qR_WRfer2Iq32FDuXtYvVyJ2JvQiX3cyPv8W2JKoq6R3HoLso5xHpiFvBPSox8NGw88qiIzbqLkSu4X5xzAstsOWtOBkP3iPT9QUXxWHDZLjTlfBOGMbbv2kzan8EyCBi7xiWzfVg7DVYer-1Gd6LSHW97xm4C2tMmhQa6DWyoSdM5NFu58SLoaWbAn7s6ev6uRhQUbODSDGKvBgA=="
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-n52CiWGIjWJ9SX2aWDqQsucpx40EHEdGIJ67DTU-IvPWpEmU7fVokgNDJLaywUf8QtvKrQuYiUQvjO1Nk2uXzSWPWG04XrW-U3_nSDAbFXYhy9sFhduW4BQjH661KVOZCSRClsbl9KGeoPXUP12RskZVzxxQGTB4EuDt"
+   }
+  ],
+  "p3": [
+   0.39,
+   0.3,
+   0.31
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低至中",
+    "o": 1.625
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 03:51 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "主隊近期狀態平平且傷兵不少，客隊林肯城近況相對穩定，受讓半球下值博率較高。",
+   "m": "勝負",
+   "o": 3.15,
+   "ev": -0.0464,
+   "ps": 0.3027
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.48
+  },
+  "ou_why": "雙方近期攻守表現平穩，加上般尼有多名傷兵及潛在輪換，預計入球數字不會過高。",
+  "flags": [
+   {
+    "fact": "般尼有多名主力如 Reo Hatate、Kyle Walker、Mejbri 等傷缺，實力受損",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "BTFNews",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 03:51 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-29T19:45:00Z|Middlesbrough|Bolton": {
+  "summary": "米堡近期狀態強勢高居榜首，但有主力如 Lankshear、Peart-Harris 等傷缺及 Strelec 避戰；保頓近況亦不俗錄得四勝一負。模型預期總入球偏高，但面對陣容調整及客隊近期穩健走勢，大盤須審慎。",
+  "risk": "米堡陣容有多處傷停及輪換，主勝賠率過低缺乏分頭。",
+  "src": [
+   {
+    "t": "gazettelive.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENldFcGycRkICW_7gmYyDfiRn36ESx8-VbWnSqoQqQbRhKDmqDsz2-QCvZ21iy-rfkwXu1U9ynNLcCHaHlhLEhdeNtK66WKAB0CKO4plBievbMlOYxeCv7J_c-dm5RFbHjFrOZCtCHFOucdYWmKIThm6M4Aa08_6JNpGokpiQD3lvj6W6BVWHn5OYh-6EcH1Faxg-tJkphVeGCVXEy9i8="
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0Yi1TuTa8KmlWoHRoJU52yUyvCVRLVSbYZzU6LEbB1nz9XI_AX4MOwH92TAek4sPtIoRQaaEPANYxyhb1itGrRjK494aFJ36jPaeY_n6zk2kQ9ZBqohnM5Nul2_OQTZTz4dBo5Afa3Mrta-dyWDeZXwfnZFimXpL0RUYNbts="
+   },
+   {
+    "t": "theboltonnews.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFeY5j7Gxv6eejUzcEdiSUqXw82xydkfVo6f-sO2UeJ-s-YxB8BQvwu-vWpZnouRgTDNmSchuAypB2ZrVgqcPRMU7O2hVXodUHsAcfIgcZrQFthD49OTSxURkNftnC29367lqPeifinTriyi80PFtpyWuegCOLD22HTV7iHHCGLGTbD9QAcaScW_X9NNIWqIy9zrQVStgHz9YKlRng7HaV"
+   },
+   {
+    "t": "theboltonnews.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH059ZURkiFbXiRxzm5p7GdMQe9s1wDmNBI1Xs3K6S_aQdFjvKm_wlG8PHKcajWGYSR7m_vm-obehDWX32jKvs8Q08reyZ2Voj-9-6bN7VkZ74W1vliyMsNWJhioMReFjkrm_GQp_BeIZ92KBer-76fVbg4gwQfGUjY2DsMIVEZwu-eYzSD5XclZRPaSJ1H73eD9txwUfdFD7O_LCbYc8Dl"
+   }
+  ],
+  "p3": [
+   0.71,
+   0.17,
+   0.12
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低",
+    "o": 7.0
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 03:54 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客隊雖近況佳，但作客榜首米堡難度極高，隱含勝率與模型相若，未見明顯低估。",
+   "m": "勝負",
+   "o": 7.0,
+   "ev": -0.2305,
+   "ps": 0.1099
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.68
+  },
+  "ou_why": "主隊近期攻力強勁，但由於有多名主力缺陣及輪換，加上保頓近期防守尚算穩健，總入球預期稍受制約。",
+  "flags": [
+   {
+    "fact": "米堡：Lankshear、Peart-Harris、Pukstas、Barron 傷缺，Strelec 避戰，McGree 陣傷上陣成疑。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Teesside Live",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "保頓：Famewo、McAtee 傷缺，Larrazabal 停賽期滿。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 0.0 至 -0.1 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "The Bolton News",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 03:53 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "line": null,
+     "o": 1.385
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "米堡 Lankshear、Peart-Harris、Pukstas、Barron 傷缺，Strelec 避戰，McGree 腳傷上陣成疑",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Teesside Live",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "米堡接納柏辛域陀尼亞對前鋒 Strelec 報價，准其傾談轉會",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "bet365 News UK",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "米堡預計輪換兩人（未正式公佈）",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Teesside Live",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "米堡主帥料減少聯賽輪換，留待足總盃才大幅調動",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "The Northern Echo",
+      "date": "2026-12-23",
+      "ok": true
+     },
+     {
+      "fact": "米堡近5場3勝1和1負，榜首領先2分",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "AiScore",
+      "date": "2026-12-28",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "why": "米堡有 Lankshear、Peart-Harris、Pukstas、Barron 傷缺，前鋒 Strelec 因獲准傾談轉會而避戰，McGree 腳傷上陣成疑（Teesside Live 2026-12-28；bet365 News UK 2026-12-27）；同時客隊保頓近5場4勝1負（近6場5勝）且 Larrazabal 停賽期滿（APIfootball 2026-12-27；The Bo"
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
+ },
+ "football|2026-12-29T19:45:00Z|Norwich|Charlton": {
+  "summary": "諾域治近期聯賽 12 場不敗，主帥 Clement 因病由 Tomasson 接任迎來主場首秀，陣中 McLean 與 Kvistgaarden 等有不同情況；查爾頓則有多名主力和 Rankin-Costello 缺陣，作客表現稍弱。融合模型與莊家隱含數據顯示主勝熱門較獲看好。",
+  "risk": "諾域治剛經歷換帥（Tomasson 接任主場首秀），陣容磨合及戰術執行可能存在變數。",
+  "src": [
+   {
+    "t": "charltonafc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx-eiy0hJHwhZ8UhhkKCS9QxwZGBa7ZMZU7_Iuz97dQ4UtJQkMMynGTXqFgV5mPklGMHM6TNC9wsOPi5VI_4GVArhyqgsWM1uBszqlP1V4ostmag8zWlWuQ1_HdfakkeYDtP19tcsJP9uR9mgPJDA_2v7H10kEyToQ5d7RFxs="
+   },
+   {
+    "t": "canaries.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpINyUvwrSR08IzO7VsAhyTVHumJQCXLFJidT4awc7d4ag2rapY8PdS_f7esrXefGjopeB6vxLJcznjktdOGGC4rrYFJh8WD0HvxbNaD-HcGcYTKhKMBh6Q6JwNxSpc3T9cbQbI3DHuSUVbQm-UMiXlbHb"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzIX9RYBaBugeeYcCsbHtn55cxQBQBsWiCGnXu3dtqO1bJ-Tbe9M-miBeJKv3SkZElKaiKrFIPW6A2H8vgWxldYH8Q81A3tOmy2jFA2GjXDy29ZMeH_BvjqXholi1pjI7qdtw1BdAp4_JhHFNAZX_qB06hl-exzTSsrGQtS3w8OCve0KA-HTO4iMbBdZqmdlAThQ9tlYs2vNwtu-xLzknusWwCD1smk8zjUnyHmQ=="
+   },
+   {
+    "t": "thestatszone.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBMjLq6cBC7rCj6NauDW3U3q6l-BjG5IksnkZXy94IM9NWaZreL4UIkDgbKsUlcQWk5FSxnmo4Icij2_rxDWCKmB0nVww_uuaT_Fzkj2YD4rZJl1LvaP1mPIE36usYkpIZ0uI101dszxTlyI9ilUXEODA9-ZygQEETQ_4AsR9tAvBflSpsrq-E7-U="
+   }
+  ],
+  "p3": [
+   0.64,
+   0.21,
+   0.15
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 03:56 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客隊查爾頓有多名傷兵且作客成績僅得 1 勝，面對近況穩定兼有主場優勢的諾域治，爆冷機會較微。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.1548,
+   "ps": 0.1409
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  },
+  "ou_why": "主隊諾域治預期入球偏高且主場攻力不俗，加上查爾頓有防守球員缺陣，預料產生一定數量的總入球。",
+  "flags": [
+   {
+    "fact": "諾域治主帥 Clement 暫離，由 Tomasson 接任至季尾並迎來主場首秀",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "The Guardian",
+    "date": "2026-12-24",
+    "ok": true
+   },
+   {
+    "fact": "查爾頓後衛 Rankin-Costello 肌肉受傷缺陣，多名球員如 Mannion 等傷缺",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 03:56 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-29T19:45:00Z|West Brom|Preston": {
+  "summary": "西布朗主場戰績強悍且具爭奪榜首戰意，近況雖有一定平局但整體效率高於客隊；普雷斯頓防線傷兵嚴重且客場墊底，但近況有頑強作客不敗屬性。模型與市場高度認同主勝，主隊攻勢明顯優於客隊，總入球預期溫和。",
+  "risk": "普雷斯頓近期作客防守韌性可能令主隊久攻不下，西布朗自身人腳緊絀亦增添變數。",
+  "src": [
+   {
+    "t": "squawka.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeN1q_5veH-L5Izd-DLz--pikq5Wpkx1HGleYcpFgL61VXRC0aldISTPMNzTJ34ShqTMgua6t0mKshdHbUALmUXAQfcRuH1oxHAQCzoJTlQ8wbsWXsr6SWvMSnRuXnHjCk0TX-tSFRtAwi7e9zcDevZNCnRJAc9sK0uw_qTF6Czoim8AZAJ7yh9XqtvyNOZxJqI_OnHA=="
+   },
+   {
+    "t": "expressandstar.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBGp_nHWvF-apu-PMLlHXUrPOerEvbomCay2F8INfEULoUXp3TdJRu9OINMMYZzik7y0O043LecdWUrG0saUR8k7gTzlFJsuYJqEUT1Nz9Zr2vSQcRtlYUHfdGEosBG1yDHDHGg4shTsSq9hn4PO98V2hO2f0g-2Z15tNobN0fdtrGgKQwoq04MAebuRo1QyfwX1vtFkSoCrBqKCkv-t-iqUZCT96i2T607uZQbh1-XNa8H1jses0jqKp5AM6f2EuFKw=="
+   },
+   {
+    "t": "lep.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV8gVxSX-2QtUe2J61T_sIAbpXXG9s6kkduVIsCYcIK8HQXheBjM4pt92diFSp1r2ostA-WPETY-R2sJzmMtYtXyRXbHluPWyMUAQSkuU8BOEPQ_BDAKk0TIbNE420mS67mydVtx0OTr_8TuNvWgr7dphVf4ATjU5rJp3qavd-RB0brB8Cgc_j28IntCUQ8tMiY7s5t8LE-Lg8wZB9nRj2U78V_PZWHCjF0dFiwKmF"
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGko9fzual5Ji_oOysTxAsQENeXBwgd2RlYd-GZf8kzfDnCwhLCdUnq5UCUUPhLeOMsNApnfE5WD1nhSL4ZzBjKLKkvPF8_rrPbPmCdfAbyggDauCREkX1GSHs4eNLZjxs5yZXRmfbNM-4of9lPifE_77LfbVKCoMLEkKdqMtFVfaf7j99VilRpkL5FRVir_-6oT4zkBjLLSJ65styIapvZ7EETPx9B58wAwvpwMIV8sURdNj-HpHmeUnqp"
+   }
+  ],
+  "p3": [
+   0.7,
+   0.19,
+   0.11
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低",
+    "o": 7.5
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 03:58 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "普雷斯頓客場班底殘缺且聯賽包尾，面對爭標主隊難有爆冷本錢。",
+   "m": "勝負",
+   "o": 7.5,
+   "ev": -0.1685,
+   "ps": 0.1109
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  },
+  "ou_why": "西布朗主場進攻穩定但防守嚴密，普雷斯頓防線傷兵多但近況客場防守韌性足，雙方近期賽果偏向少失球。",
+  "flags": [
+   {
+    "fact": "西布朗中場Nzingoula停賽及Townsend等多名球員傷缺，陣容緊絀",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Squawka",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "普雷斯頓防線多達8人傷缺（包括Clarke、Lindsay、Hughes等主力防將）",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     0.2,
+     0.5
+    ],
+    "src": "Lancashire Evening Post",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 03:58 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-29T19:45:00Z|AFC Wimbledon|Luton": {
+  "summary": "溫布頓近期吞下聯賽三連敗且攻擊力疲弱，主場迎戰近況火熱、剛以5-0大勝的第四位盧頓；客隊陣容相對完整且前鋒Wells狀態正佳，市場與模型皆一致看好客勝及比賽開出大球。",
+  "risk": "主隊若採取極端死守戰術可能令客隊早段破門受阻，影響大球開出。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDg5RexFmjz1AIrLHJdgxT2-c2gy9ntNBQrgtw8TLNtqtKcXPDapNWFAfOwRzRcqhn7r9IVQ-jXylrq9I4_aEAZ-eQBpszuj_PWKCM9KouzpI45dXrjwJddDvg98pHNcDu2Jn7X21_iOFVI7ygZeMRdInKYI40KXYtFB-xVbOPcxYddKNtwBDf2U9qilqNlSpIuMvaZahm-jT4oQPVC3eRXHE1swHNe-Hjkkz4iaW3yck="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDg5RexFmjz1AIrLHJdgxT2-c2gy9ntNBQrgtw8TLNtqtKcXPDapNWFAfOwRzRcqhn7r9IVQ-jXylrq9I4_aEAZ-eQBpszuj_PWKCM9KouzpI45dXrjwJddDvg98pHNcDu2Jn7X21_iOFVI7ygZeMRdInKYI40KXYtFB-xVbOPcxYddKNtwBDf2U9qilqNlSpIuMvaZahm-jT4oQPVC3eRXHE1swHNe-Hjkkz4iaW3yck="
+   },
+   {
+    "t": "hattersnews.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwz6tctnpiIB_tnFaxM-TpKFaYMeiAb-XdTs8mXVmIG4E1peNRmzfooD8rm0QGSfJbGBTuupucSqpktrWjrAPJRg2ljrCF9omd6kfVGaBJQDOo8HdNbx_f7QPORPu98AVCpCEe"
+   },
+   {
+    "t": "footballpredictions.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3JC2cAXwVZgf0rjtLkIa-mYXciR44sYUViX4a547ZkzU9i5N31C2TqVAJph5IseS6wCk8-8tR6NIdcbZUN1-n2NzYcCgQ8gRF8TkfLDp95qjaz9IadD4AEh2izXSzmsQlQ1ceS03hslOu4WJQPCMhRkJHZr_W1-VjxFd5Eb93V3-ppRqFu8yOtw=="
+   }
+  ],
+  "p3": [
+   0.16,
+   0.194,
+   0.646
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "中至高",
+    "o": 1.541
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 04:00 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "溫布頓近況低迷且聯賽攻力最弱，面對前列的盧頓爆冷機會微乎其微。",
+   "m": "勝負",
+   "o": 5.25,
+   "ev": -0.1577,
+   "ps": 0.1604
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.616
+  },
+  "ou_why": "盧頓近況火力全開（上場大勝5球），配合客隊較強的入球預期與溫布頓防守隱憂，大盤機率偏高。",
+  "flags": [
+   {
+    "fact": "溫布頓主力Simmonds傷疑、Stevens與Browne傷缺至一月",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-27",
+    "ok": true
+   },
+   {
+    "fact": "盧頓Keeley膝手術休至季尾、Mengi與Baptiste傷缺",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 球",
+    "tot": [
+     0.1,
+     0.2
+    ],
+    "src": "The Lutonian / Football Predictions",
+    "date": "2026-12-16",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 04:00 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-29T19:45:00Z|Barnsley|Burton": {
+  "summary": "班士利近況略有起色但有主力停賽及傷兵缺陣，保頓陣容亦受傷兵困擾。兩隊近期防守不穩，大小球盤口偏向大球。融合模型與市場對主隊有一定信心，但客隊防線及陣容缺口亦為賽果增添變數。",
+  "risk": "主隊防線同樣不穩，隨時可能出現失球拉鋸。",
+  "src": [
+   {
+    "t": "btfnews.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbghNjCbLKhuNE3G1A1W2sC3J2wlZ8odH5L85LPoAzHjnOCbxU-QbUiAINj_ff15tpKGRBs5IytiDSQqyMzYvmQOick-9dqHhw3O0TFYwJAHnPm0R_35Exh5xH94VKOx_PCJtC6cuJBaUq8YYhJ4uOXq9En_A1GOl_ZazHP-4="
+   },
+   {
+    "t": "burtonfcnews.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyIxgIKlq_jSZ9LYXmnjMIeROCx5UsMamOTxZ6SE_qreSAhnILvXQ5O7p-DEfOs9mds9qsU0ybqEy42RGRSGuRWM47onEl2ApHLt7jF9jJynIexi2KNw3EdA=="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvjodQ30Noi2vhXrqEEGDuHkYYzmljzNt0pGVJBB9KMS7anZuqOzUiwp_hpjksq4na9VmKZ7-yV8DPBp7hVcqtKnoYF4a3omugId-038xgHZyahgm2IsOms4atYMJosN6t08RDzZXQCZ_3UWnw5A2BsFqe5mrfBQbx5TFMrUTZmlTvMHjkoHD7SmPUwFqciuW2eCZYzDD-BbPBcFMTOo7OZPagSZjot-i0zAtshT49"
+   },
+   {
+    "t": "barnsleychronicle.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnGynCyLalJmXFlBPxx2elwBxnuebXjT79MDSUjVwdORcB3zI-4kBMQUt699tIaTc-PFkFaJn-AiFKhV0x8wY8wxxmHEJk_WnMra3TAwJ33_J897CuZy8V0xkYiC8DCEvShmsFDbxouODs-EPS2DplFac5Kq4tJ9jp9KA48cFRhA_588a4WmT4zWspH22klrpyEIOIvp4xo7CA3g=="
+   }
+  ],
+  "p3": [
+   0.57,
+   0.22,
+   0.21
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 04:03 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "客隊近況平平且有多名球員傷缺，作客難以佔優。",
+   "m": "勝負",
+   "o": 4.1,
+   "ev": -0.1779,
+   "ps": 0.2005
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.63
+  },
+  "ou_why": "兩隊近期防線均有漏洞，失球數字偏高，加上主客雙方陣容有缺口影響防守效率，預期總入球偏向大球。",
+  "flags": [
+   {
+    "fact": "班士利：Brownlie停賽；Shepherd、Richards、Adeyemo、Johnson傷缺。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "BTFNews",
+    "date": "2026-12-26",
+    "ok": true
+   },
+   {
+    "fact": "保頓：Webster、Delap、Armer、Lewis、Collar傷缺。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "Brewers Tribune",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 04:01 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "line": null,
+     "o": 1.741
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "班士利有Brownlie停賽，以及Shepherd、Richards、Adeyemo、Johnson傷缺",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "BTFNews",
+      "date": "2026-12-26",
+      "ok": true
+     },
+     {
+      "fact": "保頓有Webster、Delap、Armer、Lewis、Collar傷缺",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Brewers Tribune",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "保頓Chauke傷疑，輪換上或用Rodrigues頂替",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Sports Mole",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "班士利輪換上有Cleary、Connell爭奪正選",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Sports Mole",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "兩隊無換帥，班士利主帥Stendel交罰款後可督師",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Barnsley Chronicle",
+      "date": "2026-12-25",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
+ },
+ "football|2026-12-29T19:45:00Z|Leyton Orient|Leicester": {
+  "summary": "奧連特近況低迷且有多名主力缺陣，李斯特城近期各項賽事發揮較佳，雖作客但陣容厚度足夠，融合模型與市場均看好客勝及大球發展。",
+  "risk": "主隊主場作賽或有頑強抵抗，且李城作客聯賽近況曾連敗。",
+  "src": [
+   {
+    "t": "the72.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHys8s47PNYPEHMWmEHcMo70vZXwaU3NlWYzvAfEmkIFY3DmVJqI4RP08LuNzEIe5-ov3A7eR2r9f6J7AqLOTkZ5o5U44QOKavcs4qAISXVywXIC9tPjb3q9Np2rC9AKqM7SLLcYcxFaASL0Z43wDwsTUCcbQIOFfgQRknrHbBiYQATZVWE-GtV8w=="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBxQbOf21GZW4PBdUQ4O9JLS0kVryuhGdu9PkqmIFzFz7LEDHJ-CJMie6kF1p3jn4FwJRhPLEpW6yXBs30yuP6gz9he7Wnp9mxJ3ajD3oVrv4_sg767lE7BTAmDW-Ef3AExKvw6HtwlsZouZmKobDosFQPGgfnB6-Q-SBHt3aHYmQ2huOUtJS3LzY_bWzNDDJ0exDhauvK1YXfExo="
+   },
+   {
+    "t": "dailysports.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Bfu4d11kvw-A9cvsI7tl5QSCa-Y3ZcHDASWaJ8Hjohw2nZR8PVfkHBziCkAF7cJC6VfiK01AFwm2WkdhcXbpbuFo1qE16WQDos0lwTZ3dLqKI7YXXcXK_jBynX7-oIB-ZpGXNGYMPcsq2pT7hmuKhd_agnU7EZ1XO4Ott_SZ4rn4Fpj2MlXpHGSVTlqtwlfPn-iUpZsnOg6aKvUVwILVBf6AFkYMtII0hurLyBMsnqWklw=="
+   },
+   {
+    "t": "whichbookie.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZxFMOByA16YOuX1d12-ekkXWYgzXZ6DWCmCFDs8efUKT0CRYMB3QLw9Uy6m6F3RvUdLvAbuDAkP3_ZjNjlywlpG13efw7n2-NUkvP7mGAOJlPjw3hZY9pLWn41rCIZoyy2Guyl3v7WxpPGwSRZDQdMNHGKHNbfQ2T0jYcdEpLEtShT0ZNZ6mL"
+   }
+  ],
+  "p3": [
+   0.23,
+   0.24,
+   0.53
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "中至高",
+    "o": 1.909
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 04:06 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "主隊近況不佳且傷兵較多，難以冷門爆冷。",
+   "m": "勝負",
+   "o": 3.6,
+   "ev": -0.1734,
+   "ps": 0.2296
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.633
+  },
+  "ou_why": "客隊近期進攻火力較強，主隊防線受傷兵影響且近期失球較多，預期總入球偏多。",
+  "flags": [
+   {
+    "fact": "李斯特城多名球員如McFarlane、Nelson、Stolarczyk、Thomas、Smallbone及De Cordova-Reid傷缺。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.2
+    ],
+    "src": "The72 / WhoScored",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "奧連特多名球員如Hayden、Chinedu、Oyekunle、Dovin、Archibald、O'Neill缺陣。",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.2 至 -0.4 球",
+    "tot": [
+     -0.2,
+     0.3
+    ],
+    "src": "Dailysports",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 04:05 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 1.909
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "李斯特城有McFarlane、Nelson、Stolarczyk、Thomas、Smallbone傷缺，無新停賽",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "The72",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "李斯特城Burns傷疑、De Cordova-Reid缺陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "李斯特城主帥Martin或輪換Page、Alves及Riis任正選",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "奧連特上仗缺Hayden、Chinedu、Oyekunle、Dovin、Archibald、O'Neill",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Dailysports",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "奧連特Stevens傷疑，料由Forrester頂替Stevens，其餘不變",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-28",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "why": "李斯特城傷兵眾多，McFarlane、Nelson、Stolarczyk、Thomas、Smallbone（2026-12-28 The72）及De Cordova-Reid缺陣、Burns傷疑（2026-12-28 WhoScored），加上主帥Martin或輪換Page、Alves及Riis任正選（2026-12-28 WhoScored）且聯賽作客兩連敗（2026-12-27 Sports "
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
+ },
+ "football|2026-12-29T19:45:00Z|Sheffield Weds|Mansfield": {
+  "summary": "錫周三多名球員受傷兼近況不佳，曼斯菲同樣飽受傷兵困擾且聯賽表現低迷。模型預期總入球偏低，雙方近期攻力有限。",
+  "risk": "主客雙方均受傷兵困擾且狀態欠佳，賽果難料。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDoTTZX28xcMa5idAp0b1hDREbzEyMrICKLO1z6vIwrleY0WgpYGAGlQwR5R2LJWy9au2tq8sJAn34_t4vVjM_wRmQyQmS2RUUY6fDZUufhPw9V_3XhvjXXzuPwZbRvdXpfUBYGU3zD8UpKOu1oxjNV8c9Fkhzl-dHQqOvFcATYeLkaa1qyHUqXx31dPeZ2QqSTVHfTAPVbu6VKbm8HDVReSRT0NpZofJbfeTOf0eldBUWaslcTD4IoA=="
+   },
+   {
+    "t": "thestar.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjQczPuVN-OdiAc-nw61fhUi3cBPLVWEBrCvKwq9ypzr9ACH_xWpV2FK1qM5p-qlgA32-m199DarNk5W8cN6sjXRU6JdDEbZ18H60IdhHtlR1I6CL3pTZMYScGnBTVxTpHsgaI_1bhU4MepLI9ekSXhNVCHY-IZHDHbXWv3pAUo_u_luTiAvUYGiqgj8O2u5DIaOz5wtrc63cd-4iZBB-dkL0yKYX1F1kTFvFdl4Ho89mF4j3FjC1jwNHuGw=="
+   },
+   {
+    "t": "thestar.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUgEietHoErh_vKAtHzWPGxOW0NNC_aq2l3JfngpeUGIeazlvUqv1kGeBips3iVmyHvmVLzGxcajKBrF2bFyXAtlLtrLQJnL4zhV-bX42Y_lMduSKjzEjXmREgnk3sP0gLFec1W5cD9UJ5s5m_FXE51fDmecE0vgX5NJQPrpKX2MaWUuZ1fw2OBD38j1aHNTYHdCDSdz-9SuroI6aqr5G111tQX9dSz9DjjCHgV99VA_EJhapoJDoz2d3J3yi2mNlS"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElm04qqDrUEVKjSdBZRW2C7C2VSjnaHi1E0pPg-UH4j_ZP-6mlu5YzF8zr93GSrqk2fqKs6wfK4Jp9EZvssKvbyR7xsk8AjVtGf9mFCS9ZU7zCrYMUBln-k2Ms7LvYE_ZZAlXO22F6qPXBWkMRDoHJWs_Ol_NbUJMSvaJXp3VQhxZJiSTzXyEBNQFnFVNjU8dSPA_YJyZOgL_2ZgFpVzOWrws="
+   }
+  ],
+  "p3": [
+   0.43,
+   0.26,
+   0.31
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低",
+    "o": 3.1
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 04:08 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客隊近況平平且傷兵不少，雖主隊同樣人手短缺，但讓球及勝負無明顯優勢。",
+   "m": "勝負",
+   "o": 3.1,
+   "ev": -0.0808,
+   "ps": 0.2965
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.609
+  },
+  "ou_why": "兩隊近期進攻火力一般且傷兵滿營，預期節奏偏慢，入球機會可能較少。",
+  "flags": [
+   {
+    "fact": "錫周三多名主力傷缺（如 Onyango、Bernard 等）",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "Sports Mole / The Star",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "曼斯菲後防及中場主力傷缺（如 Hewitt、Knoyle、Abbott 等）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "Sports Mole / WhoScored",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 04:08 HKT",
+   "odds": []
+  }
  }
 }
