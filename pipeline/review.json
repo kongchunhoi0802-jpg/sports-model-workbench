@@ -37484,5 +37484,142 @@
    "mdl": "deepseek-v4-flash"
   },
   "ai_day": "2026-12-29"
+ },
+ "football|2026-12-28T20:45:00Z|Porto|Nacional": {
+  "sp": "football",
+  "utc": "2026-12-28T20:45:00Z",
+  "lg": "葡超",
+  "home": "Porto",
+  "away": "Nacional",
+  "res": [
+   3,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.111,
+    "ps": 0.8949,
+    "pnl": 0.11099999999999999,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 2，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 10.0,
+    "ps": 0.0751,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 2。打和本身就難估。模型估呢注有 8% 會中，即係本身都有 92% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 19.0,
+    "ps": 0.03,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 4，雙方表現接近，細節決定勝負。模型估呢注有 3% 會中，即係本身都有 97% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.33,
+    "ps": 0.7318,
+    "pnl": 0.33,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 6 次，但入咗 4 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 3.4,
+    "ps": 0.2682,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 6 次，但入咗 4 球，入波效率異常地高。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -2.5,
+    "o": 1.952,
+    "ps": 0.4687,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 2，雙方表現接近，細節決定勝負。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.5313,
+    "pnl": 0.769,
+    "rec": 1,
+    "tag": "中得有啲運氣",
+    "why": "射正 2 比 4，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "4",
+    "wonCorners": "8",
+    "possessionPct": "70.7",
+    "saves": "0",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "7",
+    "shotsOnTarget": "2",
+    "wonCorners": "2",
+    "possessionPct": "29.3",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "12'",
+    "Goal",
+    "Goal! FC Porto 1, CD Nacional 0. Samu Aghehowa (FC Porto) right footed shot from the centre of the box to the "
+   ],
+   [
+    "20'",
+    "Goal - Header",
+    "Goal! FC Porto 1, CD Nacional 1. Abdel Njoya (CD Nacional) header from very close range to the bottom right co"
+   ],
+   [
+    "33'",
+    "Goal",
+    "Goal! FC Porto 2, CD Nacional 1. Borja Sainz (FC Porto) right footed shot from the left side of the six yard b"
+   ],
+   [
+    "49'",
+    "Goal - Header",
+    "Goal! FC Porto 3, CD Nacional 1. Jan Bednarek (FC Porto) header from the left side of the box to the top right"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "主勝推介贏得穩陣，因為波圖控球同射門全面佔優，射正4比2，勝負判斷正確；但讓球客+2.5嗰關就贏得有啲運氣，雖然波圖攻勢多，但只贏兩球，令到受讓嘅客隊贏盤，系統都話射正2比4，對手其實唔差，所以讓球盤過關係好彩。",
+   "lesson": "下次讓球盤要睇埋實際比數差距同射門效率，唔好以為強隊大勝就讓球一定贏。",
+   "mdl": "deepseek-v4-flash"
+  },
+  "ai_day": "2026-12-29"
  }
 }
