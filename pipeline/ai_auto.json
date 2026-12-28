@@ -72604,236 +72604,6 @@
   "stage": "late",
   "bed": 1
  },
- "football|2026-12-28T20:45:00Z|Porto|Nacional": {
-  "summary": "波圖近況大勇錄得4連勝居榜首，大名單保持穩定且少輪換，僅 Giménez 及 Vasco Sousa 傷缺，Martim Fernandes 復出。國民隊近兩場不敗排第11，僅 Léo Santos 傷缺及 Baeza 復操，但作客攻力預期僅 0.57 球。融合模型與莊家賠率高度吻合，主勝、讓球（-2.5）及大小球（2.5）均未見明顯價值偏差。",
-  "risk": "若波圖早段領先後為免 Bednarek 等主力再領黃牌停賽而收慢節奏，可能令全場總入球及淨勝球數低於預期。",
-  "src": [
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgn7NC-3-LB4yFlATm_l-r4uQy37zcMfNjEwb3Rv0td9VK5_NghFTheJLc-VIImDkA3UK7WWL34WB-KTyxu2sop0TAklANb1WnFacSuVXvhLeZ6uIjPM_Q1dZREcgNSVtIuEaZ0Opr5_ooDzI98g40TZ3-eAE9tYB3MO-DAk24IXTxUoz6kF1k6UpKc-564BaOEVfl34CVno8_77K2R00="
-   },
-   {
-    "t": "ojogo.pt",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFju_n43dOM3Sga9cT_5On18zsLXnygqf-GwIOaqPGjPoDdzWgatim3NNJRlSkMdDFj5n-Xd5zre96-EfY8QcvvXBPKVoxrbNtyP8TuIQEQ-gdA8h5QCvqKIEcAPhcPlsntDCXUGkf7zg8cswkesKGdQh8eIYQEjdv66DIgn_iNcr11TaTMqAZdCd4KH0dV29o9wBxuj_A-lFpDXMJ0Rawksy30dLg="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1DAIgCYu1yDLJIquqi08G2vePd0AElPlq_rVEsCnCSj1iYk_pAP7p6bWbe8c7BsQ1gUPQQUbzontKlhUuFJxIIl6MYQaixUb2FMqU8KCr4c8tcVZThs44SIkk3I_QutsjO1fjy7o3XoWF0izAtTwkbsL4MIW_4dxQQpwaR8PKoH39QcV7B52WVqZVCrkOldvEU-c8xns2fndkhfakLgT1oA37"
-   },
-   {
-    "t": "hoofoot.net",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk8-H5T_gCvkClPzetPqbh5LX-0ZUsJUZXBrYkdmOOwMRl9_P6Cd3cDALa-9OWR-fdn3OU8QzLG32iWmSwlFJe5AUfPlFp_wo5PHTCeVdIwUCG5_PBPEB_dW7Q809Gns5n4f6kIzyKH481YKwtnwz6JxaJK5Qxf89rZ4CeGvE0FmzhEWPTALnT921opXBEXuN64lA10tB3N7g="
-   }
-  ],
-  "p3": [
-   0.88,
-   0.08,
-   0.04
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-28 21:52 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "波圖主場大名單完整且近期4連勝狀態穩定，國民隊進攻預期入球僅 0.57 球且未見波圖有重大缺陣或輪換漏洞，冷門客勝缺乏基本面支持。",
-   "m": "勝負",
-   "o": 19.0,
-   "ev": -0.4297,
-   "ps": 0.03
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.72
-  },
-  "ou_why": "兩隊預期入球合計達 3.40 球，主要受惠於主隊強勁攻力及少輪換陣容，而客隊則有 Léo Santos 傷缺削弱防守。不過客隊自身進攻威脅有限，加上主隊邊路或微調由 William Gomes 頂替 Borja Sainz，大球傾向僅與市場定價相若。",
-  "flags": [
-   {
-    "fact": "O Jogo 報道波圖今仗大名單不變、料少輪換，僅 William Gomes 可能代替 Borja Sainz 任正選。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 +0.0 球",
-    "tot": [
-     -0.1,
-     0.0
-    ],
-    "src": "O Jogo",
-    "date": "2026-12-28",
-    "ok": true
-   },
-   {
-    "fact": "Sportsgambler 報道波圖有 Giménez 及 Vasco Sousa 傷缺、Martim Fernandes 復出；國民隊僅 Léo Santos 傷缺而 Baeza 復操，雙方均無停賽。",
-    "side": "兩隊",
-    "impact": "小",
-    "rng": "主 +0.0 至 +0.1 球、客 -0.1 至 +0.0 球",
-    "tot": [
-     -0.1,
-     0.1
-    ],
-    "src": "Sportsgambler",
-    "date": "2026-12-28",
-    "ok": true
-   },
-   {
-    "fact": "OneFootball 報道波圖中堅 Bednarek 再領黃牌即面臨停賽，領隊 Farioli 亦公開評論黃牌趨勢，後防動作或趨向謹慎。",
-    "side": "主",
-    "impact": "小",
-    "rng": "客 +0.0 至 +0.1 球",
-    "tot": [
-     0.0,
-     0.1
-    ],
-    "src": "OneFootball",
-    "date": "2026-12-28",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-28 21:52 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-28 08:26 HKT",
-   "lean": [],
-   "p3": [
-    0.87,
-    0.09,
-    0.04
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.73
-   }
-  },
-  "first": {
-   "asof": "2026-12-28 04:55 HKT",
-   "lean": [],
-   "p3": [
-    0.89,
-    0.075,
-    0.035
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.732
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.88,
-     0.08,
-     0.04
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "和",
-     "view": "不值博",
-     "why": "國民隊近5輪攞10分，加上波圖近期失球偏多，令和局有一定機會，但估計8%仍低過10.0賠率所需嘅10%。客勝估4%，亦低過19.0所需嘅約5.3%；小2.5估27%，同樣未達3.40所需嘅約29.4%。",
-     "m": "勝負",
-     "o": 10.0,
-     "ev": -0.249,
-     "ps": 0.0751
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.73
-    },
-    "ou_why": "波圖近3輪聯賽失7球，上輪踢成4比3，支持總入球偏向大2.5。不過國民隊上輪只踢成1比1，而所附資料冇近期射正或節奏數據，唔宜靠一場高比分再推高大球機率。",
-    "summary": "按所附12月24至27日嘅有日期消息，波圖近5場4勝1和、聯賽15輪不敗兼居榜首，主場仍然明顯佔優。不過波圖近3輪聯賽失7球，國民隊近5輪攞到10分，所以我對波圖贏三球或以上，比對佢哋單純贏波更審慎。S.基文尼斯同李奧山度士據報缺陣，但正式首發未公佈，暫時冇證據顯示波圖會大輪換。主勝估88%，低過1.10賠率約90.9%嘅保本線；勝負同大小維持暫停推介，讓球亦未見到足夠優勢。",
-    "flags": [
-     {
-      "fact": "ZeroZero於12月27日報道，波圖華斯高蘇沙只參與有限度操練，未確認缺陣，亦未有正式首發可核對。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主隊預期入球 -0.1 至 0 球；客隊預期入球 0 至 +0.1 球",
-      "tot": [
-       -0.1,
-       0.1
-      ],
-      "src": "ZeroZero",
-      "date": "2026-12-27",
-      "ok": true
-     },
-     {
-      "fact": "CNN Portugal於12月27日報道，波圖宣佈將中堅柏比治外借至利雲特至季尾；佢亦未列入所附預計首發，暫只視為中堅深度減少。",
-      "side": "主",
-      "impact": "小",
-      "rng": "客隊預期入球 0 至 +0.1 球",
-      "tot": [
-       0.0,
-       0.1
-      ],
-      "src": "CNN Portugal",
-      "date": "2026-12-27",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.86,
-     0.095,
-     0.045
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "和",
-     "view": "不值博",
-     "why": "國民隊近5輪攞10分，和局比客勝更值得留意，但兩者估算分別係9.5%同4.5%，未到各自10%同5.3%嘅保本線。小2.5估算27%，亦低過所需嘅29.4%。",
-     "m": "勝負",
-     "o": 10.0,
-     "ev": -0.249,
-     "ps": 0.0751
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.73
-    },
-    "ou_why": "波圖近3輪失7球令總入球偏大，但當中3個失球集中喺上輪4比3一仗；欠缺近期射正同節奏數據，唔宜將嗰場當成常態。大2.5估計有73%，未到1.33所需嘅75.2%。",
-    "summary": "按所附報道，波圖聯賽15輪不敗兼有主場之利，我估主勝86%，但低過1.10賠率所需嘅90.9%。主要折讓係波圖近3輪失7球，而國民隊近5輪攞10分；即使波圖贏，亦未必贏到3球。兩隊正式首發都未獲確認，暫時冇足夠依據判斷有大輪換，今場冇值博推介。",
-    "flags": [
-     {
-      "fact": "CNN Portugal報道波圖已宣佈將中堅柏比治外借至利雲特直至季尾；佢唔喺所附預計正選之內，影響主要係後備中堅選擇。",
-      "side": "主",
-      "impact": "小",
-      "rng": "客 +0 至 +0.1 球",
-      "tot": [
-       0.0,
-       0.1
-      ],
-      "src": "CNN Portugal",
-      "date": "2026-12-27",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-28 08:26 HKT"
- },
  "nba|2026-12-29T01:00:00Z|Boston Celtics|Cleveland Cavaliers": {
   "summary": "塞爾特人近期豪取11連勝、休足兩日兼主場極具優勢；相反騎士面臨背靠背作客及主將昨日出戰逾31分鐘的體能劣勢，加上缺少Jaylon Tyson等輪換戰力。融合模型與盤口雖看好塞爾特人深盤，但騎士近期4連勝狀態不俗，大分盤口受背靠背體能及防守強度影響。",
   "risk": "塞爾特人近期連勝氣勢如虹，深盤（-10.5）可能因路人追捧而有落空風險，且騎士球星個人能力隨時能咬住分差。",
@@ -74915,6 +74685,362 @@
   "xp": {
    "asof": "2026-12-29 02:50 HKT",
    "odds": []
+  }
+ },
+ "football|2026-12-28T20:45:00Z|Porto|Nacional": {
+  "summary": "波圖近期狀態大勇且主場戰績極佳，但近3場聯賽失7球防線有隱憂；國民隊近期表現回勇排第11位。實力懸殊下主勝極受追捧，大球盤口亦具一定支持。",
+  "risk": "波圖防線近仗偶有失球，若早段未能取得入球或增添變數。",
+  "src": [
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwwpNXH-EoopW0FwGH-Ovu0hF5gzjuIByfEGLwmOXBbLq2XMD1lR6hKL7aMN5PqJkyrDbaCvieRY7hOb0Dk5clITPP5VM5bD4HllY8u5Uf9ZomgYAHkJCrari-N6IYoMxtm-83kIFpdBXNiGbq11JBnBVNmkqsV0k396RRvwEYPUBaH6tG49oV0bXhaKf_KCY4NR02Qqv8dAprIKIXLA=="
+   },
+   {
+    "t": "cdnacional.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFffj02iaeYuyEimtxsjeRD-GPtXwPLjup_qVDlK9pg0OPzQWBlxDEEIn586UMHsOvUa2mK3aGWfUUV9m47lifAcVHy62aQNIawGE4Z9iFTOcaVA0we4W5LBp2f4S1l9AO7aW86enDpZWn5a39RgQ4tETOdLP81HnhBEyx63G074BMBo-EnN_em0u6ANPqq3xWt"
+   },
+   {
+    "t": "footboom1.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL3W3ALyHdvIu_hq62-A-2n1VhpBtxp8C9lpZikngbr-KiKDrfsGAevbMSRgWJ7rt9T5FTJA8b11RT2mtV4WTVdapnXrNVwFyVIJIk11Jg4k0pV5FJAGzlQcC-N0F8CRbxV3LRHPXFGLz4pQ16WhvygwIxMsAq-4B5Ddi0rwLPOUtUViRQeOzM_5c="
+   },
+   {
+    "t": "ojogo.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEwMbMZv2hFgSLgGE7O84-U88PICSWXeanFxm-ZiA7jgqCGROjxWvuLoxB78FwRUPsPU0Y_Taxb_ql2xH5uRBskLl_B_qXOA8UY9m05XW1XNGP3VdaznJ5a6ixW_mYQ9Ub_gRn-SsJZWm08YMEy83oaMwBRolSKwZVurQYErnSQ30QlVtfpYzFGkn1cZ_6TQdh5Bl7Zn10rzAfGEZos7qVNBPPUg=="
+   }
+  ],
+  "p3": [
+   0.885,
+   0.08,
+   0.035
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 03:35 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "主客實力懸殊，波圖主場形勢一面倒，客勝賠率雖高但機會極微。",
+   "m": "勝負",
+   "o": 19.0,
+   "ev": -0.4297,
+   "ps": 0.03
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.725
+  },
+  "ou_why": "雙方實力差距明顯，波圖主場火力強大但防線近期偶有失球，有利創造較多入球偏向大分。",
+  "flags": [
+   {
+    "fact": "波圖後防主力 Vasco Sousa 及 Giménez 傷缺，M.Fernandes 復出",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 +0.1 至 +0.2 球",
+    "tot": [
+     0.0,
+     0.3
+    ],
+    "src": "Sportsgambler",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "國民隊 Léo Santos 傷缺，Deivison 上陣成疑",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "CD Nacional / Footboom",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 03:35 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-28 21:52 HKT",
+   "lean": [],
+   "p3": [
+    0.88,
+    0.08,
+    0.04
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.72
+   }
+  },
+  "first": {
+   "asof": "2026-12-28 04:55 HKT",
+   "lean": [],
+   "p3": [
+    0.89,
+    0.075,
+    0.035
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.732
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.88,
+     0.08,
+     0.04
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "國民隊近5輪攞10分，加上波圖近期失球偏多，令和局有一定機會，但估計8%仍低過10.0賠率所需嘅10%。客勝估4%，亦低過19.0所需嘅約5.3%；小2.5估27%，同樣未達3.40所需嘅約29.4%。",
+     "m": "勝負",
+     "o": 10.0,
+     "ev": -0.249,
+     "ps": 0.0751
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.73
+    },
+    "ou_why": "波圖近3輪聯賽失7球，上輪踢成4比3，支持總入球偏向大2.5。不過國民隊上輪只踢成1比1，而所附資料冇近期射正或節奏數據，唔宜靠一場高比分再推高大球機率。",
+    "summary": "按所附12月24至27日嘅有日期消息，波圖近5場4勝1和、聯賽15輪不敗兼居榜首，主場仍然明顯佔優。不過波圖近3輪聯賽失7球，國民隊近5輪攞到10分，所以我對波圖贏三球或以上，比對佢哋單純贏波更審慎。S.基文尼斯同李奧山度士據報缺陣，但正式首發未公佈，暫時冇證據顯示波圖會大輪換。主勝估88%，低過1.10賠率約90.9%嘅保本線；勝負同大小維持暫停推介，讓球亦未見到足夠優勢。",
+    "flags": [
+     {
+      "fact": "ZeroZero於12月27日報道，波圖華斯高蘇沙只參與有限度操練，未確認缺陣，亦未有正式首發可核對。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主隊預期入球 -0.1 至 0 球；客隊預期入球 0 至 +0.1 球",
+      "tot": [
+       -0.1,
+       0.1
+      ],
+      "src": "ZeroZero",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "CNN Portugal於12月27日報道，波圖宣佈將中堅柏比治外借至利雲特至季尾；佢亦未列入所附預計首發，暫只視為中堅深度減少。",
+      "side": "主",
+      "impact": "小",
+      "rng": "客隊預期入球 0 至 +0.1 球",
+      "tot": [
+       0.0,
+       0.1
+      ],
+      "src": "CNN Portugal",
+      "date": "2026-12-27",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.86,
+     0.095,
+     0.045
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "國民隊近5輪攞10分，和局比客勝更值得留意，但兩者估算分別係9.5%同4.5%，未到各自10%同5.3%嘅保本線。小2.5估算27%，亦低過所需嘅29.4%。",
+     "m": "勝負",
+     "o": 10.0,
+     "ev": -0.249,
+     "ps": 0.0751
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.73
+    },
+    "ou_why": "波圖近3輪失7球令總入球偏大，但當中3個失球集中喺上輪4比3一仗；欠缺近期射正同節奏數據，唔宜將嗰場當成常態。大2.5估計有73%，未到1.33所需嘅75.2%。",
+    "summary": "按所附報道，波圖聯賽15輪不敗兼有主場之利，我估主勝86%，但低過1.10賠率所需嘅90.9%。主要折讓係波圖近3輪失7球，而國民隊近5輪攞10分；即使波圖贏，亦未必贏到3球。兩隊正式首發都未獲確認，暫時冇足夠依據判斷有大輪換，今場冇值博推介。",
+    "flags": [
+     {
+      "fact": "CNN Portugal報道波圖已宣佈將中堅柏比治外借至利雲特直至季尾；佢唔喺所附預計正選之內，影響主要係後備中堅選擇。",
+      "side": "主",
+      "impact": "小",
+      "rng": "客 +0 至 +0.1 球",
+      "tot": [
+       0.0,
+       0.1
+      ],
+      "src": "CNN Portugal",
+      "date": "2026-12-27",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-28 08:26 HKT"
+ },
+ "football|2026-12-29T19:30:00Z|Tottenham|Brighton": {
+  "summary": "熱刺陣容受傷兵困擾（沙維·西蒙斯、梅德里克及杜巴夫卡等缺陣），米迪臣需管理上陣時間料先任後備，近況平平且近5場僅入4球；相反白禮頓高居聯賽榜第3位，雖然有三笘薰與鄧克等傷兵，但整體走勢強勁，市場賠率亦稍為傾向客軍。",
+  "risk": "熱刺主場作戰仍具一定韌性，米迪臣後備上陣隨時可能改變戰局。",
+  "src": [
+   {
+    "t": "Google 搜尋（中轉站冇畀連結）",
+    "u": "https://www.google.com/search?q=Tottenham%20vs%20Brighton"
+   }
+  ],
+  "p3": [
+   0.32,
+   0.28,
+   0.4
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中",
+    "o": 2.45
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 03:37 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "白禮頓聯賽排名第3位勢頭極佳，熱刺主場缺少多名主力及攻擊手，客勝賠率2.45具備投資價值。",
+   "m": "勝負",
+   "o": 2.45,
+   "ev": -0.0673,
+   "ps": 0.3807
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  },
+  "ou_why": "主隊攻擊力受損且近況入球偏少，配合客隊穩健客場戰術，總入球預期傾向稍低或緊湊。",
+  "flags": [
+   {
+    "fact": "熱刺多名主力如沙維·西蒙斯、奧多贝尔、薩維奧、托辛、梅德里克及杜巴夫卡缺陣，米迪臣傷癒需管理上陣時間先任後備",
+    "side": "主",
+    "impact": "大",
+    "rng": "主 -0.2 至 -0.4 球",
+    "tot": [
+     -0.3,
+     0.1
+    ],
+    "src": "Evening Standard",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "白禮頓有鄧克、三笘薰、法格遜等主力受傷缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "Evening Standard",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 03:36 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.833
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "熱刺有沙維·西蒙斯、奧多贝尔、薩維奧、托辛、梅德里克及門將杜巴夫卡缺陣",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Evening Standard",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "白禮頓有鄧克、三笘薰、法格遜等受傷",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Evening Standard",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "熱刺主帥迪沙比透露米迪臣傷癒後仍需管理上陣時間，料先任後備；早前被棄用的奧馬·馬莫殊重返大軍名單",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Reddit",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "熱刺近 5 場聯賽僅入 4 球，狀態平平",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "TNT Sports",
+      "date": "2026-12-28",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.331,
+     0.288,
+     0.381
+    ]
+   }
   }
  }
 }
