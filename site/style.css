@@ -543,3 +543,11 @@ body.gated>header,body.gated>main,body.gated>footer,body.gated nav.dnav{display:
 .ai-req:disabled{opacity:.6}
 .rvp-seg{grid-column:1/-1;justify-self:start}
 .rvp-seg button{min-height:44px}
+
+.ai-spin{width:16px;height:16px;border:2px solid var(--border);border-top-color:var(--accent,#3ecf8e);border-radius:50%;animation:aispin 1s linear infinite;flex:none}
+@keyframes aispin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.ai-spin{animation-duration:4s}}
+#ai-reqs{border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin:0 0 14px;background:var(--surface)}
+#ai-reqs h3{margin:0 0 6px;font-size:1rem}
+.air+.air{border-top:1px solid var(--border);padding-top:8px}
+.ai-req-see{min-height:44px;padding:8px 16px;border:1px solid var(--border);border-radius:8px;background:none;color:inherit;font:inherit;cursor:pointer}

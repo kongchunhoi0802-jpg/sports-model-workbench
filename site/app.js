@@ -101,23 +101,41 @@ function fxVerdict(m,sp){
   if(nr)return {k:'near',t:`接近打和：${recLabel(m,nr)}`,s:`賠率 ${nr.o.toFixed(2)}，期望值 ${(nr.ev*100).toFixed(1)}%，賠率再升少少先抵，唔落都得`,ev:nr.ev,x:mk(nr,{stake:0})};
   const b=safe[0]||c.sort((a,b)=>b.ps-a.ps)[0];
   return {k:'no',t:'唔建議落：賠率唔抵',s:`最大機會係 ${recLabel(m,b)}（勝率 ${fmtP(b.ps)}），但賠率 ${b.o.toFixed(2)} 太低，要 ${(1.02/b.ps).toFixed(2)} 或以上先值得`,ev:b.ev,x:mk(b,{stake:0})};}
-const AIREQ=new Set();
+const AIREQ=new Map();  // 場次 → 幾時要求（伺服器有記，重新載入都仲喺度）
 // 賽程：有 AI 分析就顯示；冇就畀你自己撳掣要求（開波前 24 小時內、有賠率先得）
 function fxAI(sp,f,id){const m=(DATA.markets&&DATA.markets[sp]||[]).find(x=>x.utc===f.utc&&x.home===f.home&&x.away===f.away);
   if(m&&m.ai){m.sport=sp;const c=aiConsTxt(m);return `<div class="fx-ai"><p class="small"><b>AI 共識：</b>${esc(c||'冇 AI 有傾向')}</p><details class="fold"><summary>睇 AI 分析</summary>${aiBlock(m)}</details></div>`;}
   return aiReqHTML(id,m,f.utc);}
 document.addEventListener('click',e=>{if(!(e.target.closest&&e.target.closest('.dog-res')))return;RVK='dog';RVP='all';const v=$('#rv-view');if(v)v.value='pk';RV.view='pk';setTab('review');window.scrollTo(0,0);});
 // 要求 AI 分析嘅掣：賽程、今日精選卡同詳情共用
-const AIREQ_OK='已要求 AI 分析，大約 15–30 分鐘後重新整理就見到。';
+function aiWaitTxt(k){const t=AIREQ.get(k),n=t?Math.max(0,Math.floor((Date.now()-t)/60000)):null;
+  return n==null?'通常 15–30 分鐘有結果':n<1?'啱啱收到，通常 15–30 分鐘有結果':n<=45?`已等 ${n} 分鐘，通常 15–30 分鐘有結果`:`已等 ${n} 分鐘，比平時耐，系統會繼續試`;}
+const aiWaitIn=k=>`<span class="ai-spin" aria-hidden="true"></span><b>AI 分析中…</b><span class="small mut" data-wt="${esc(k)}">${aiWaitTxt(k)}</span>`;
+const aiFind=k=>{const [sp,utc,home,away]=k.split('|'),m=((DATA.markets||{})[sp]||[]).find(x=>x.utc===utc&&x.home===home&&x.away===away);if(m)m.sport=sp;return m||null;};
+const aiPend=()=>[...AIREQ.keys()].filter(k=>+hk(k.split('|')[1])>Date.now()&&!(aiFind(k)||{}).ai);
+// 今日精選最頂：你要求過、未開賽嘅場次，分析中定係有結果
+function aiReqBox(){const el=$('#ai-reqs');if(!el||!DATA)return;const L=[...AIREQ.keys()].filter(k=>+hk(k.split('|')[1])>Date.now());
+  el.hidden=!L.length;el.innerHTML=L.length?`<h3>你要求嘅 AI 分析</h3>`+L.map(k=>{const m=aiFind(k),[,,h,w]=k.split('|');
+    return `<div class="air"><b>${esc(zh(h))} vs ${esc(zh(w))}</b>${m&&m.ai?`<div class="ai-reqb"><span class="pos">有結果</span><button type="button" class="ai-req-see" data-k="${esc(k)}">睇結果</button></div>`:`<div class="ai-reqb">${aiWaitIn(k)}</div>`}</div>`;}).join(''):'';}
+function aiRedraw(){if(window.PKBUILD)window.PKBUILD();if($('#pk-body'))renderPick();renderFixtures();if(S.tab==='ai')renderAI();aiReqBox();}
+async function aiReqLoad(){try{const r=await api('/api/ai_req');(r.list||[]).forEach(x=>{if(x.k)AIREQ.set(x.k,x.t?Date.parse(x.t):AIREQ.get(x.k)||null);});}catch(e){return;}if(AIREQ.size)aiRedraw();}
+// 有場次等緊先會定時攞新數據；有新一輪就重畫，唔使自己重新整理
+let aiPolling=false;
+async function aiPoll(){$$('[data-wt]').forEach(e=>{e.textContent=aiWaitTxt(e.dataset.wt);});if(aiPolling||document.hidden||!aiPend().length)return;aiPolling=true;
+  try{const r=await fetch(DATA_URL+'?w=1',{cache:'no-cache'});if(r.ok){const D=await r.json();if(D.generated_at&&D.generated_at>(DATA.generated_at||'')){const was=aiPend();dataPrep(D);aiRedraw();
+    const mo=$('#pk-modal'),w=mo&&!mo.hidden&&mo.querySelector('[data-wt]'),k=w&&w.dataset.wt;if(k&&was.includes(k)&&(aiFind(k)||{}).ai)aiSee(k);}}}catch(e){}aiPolling=false;}
+function aiSee(k){const m=aiFind(k);if(!m)return;const x=(window._PK||[]).find(z=>z.m===m)||fxVerdict(m,m.sport).x;if(x)return pkDetail(x,null);setTab('fixtures');setSport(m.sport);openSet.add(k);renderFixtures();const e=$$('#fx-list .match').find(z=>z.dataset.id===k);if(e)e.scrollIntoView({block:'start'});}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.ai-req-see');if(b)aiSee(b.dataset.k);});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&DATA)aiPoll();});
 function aiReqHTML(id,m,utc){
-  if(AIREQ.has(id)||((DATA.markets&&DATA.markets.ai_req)||[]).includes(id))return `<div class="ai-reqb small mut">${AIREQ_OK}</div>`;
+  if(AIREQ.has(id)||((DATA.markets&&DATA.markets.ai_req)||[]).includes(id))return `<div class="ai-reqb">${aiWaitIn(id)}</div>`;
   const h=(+hk(utc)-Date.now())/3600e3;if(h<=0)return '';
   if(h>24||!m||!(m.mkts||[]).some(r=>r.o))return `<div class="ai-reqb small mut">AI 分析：${h>24?'開賽前 24 小時內先可以要求':'未有賠率，暫時未可以要求'}</div>`;
   return `<div class="ai-reqb"><button type="button" class="ai-req" data-k="${esc(id)}">要 AI 分析呢場</button><span class="small mut ai-req-s" role="status">每日最多 10 場</span></div>`;}
 document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('.ai-req');if(!b)return;e.stopPropagation();e.preventDefault();if(b.disabled)return;
   const k=b.dataset.k,st=b.parentNode.querySelector('.ai-req-s');b.disabled=true;b.textContent='傳送中…';let r={};
   try{r=await api('/api/ai_req',{method:'POST',body:JSON.stringify({k})});}catch(err){r={ok:false,msg:'傳送失敗，遲啲再試'};}
-  if(r.ok){AIREQ.add(k);$$('.ai-req').filter(x=>x.dataset.k===k).forEach(x=>{const w=x.parentNode;w.className='ai-reqb small mut';w.textContent=AIREQ_OK;});}
+  if(r.ok){if(!AIREQ.has(k))AIREQ.set(k,Date.now());$$('.ai-req').filter(x=>x.dataset.k===k).forEach(x=>{x.parentNode.innerHTML=aiWaitIn(k);});aiReqBox();}
   else{b.disabled=false;b.textContent='要 AI 分析呢場';st.className='small neg ai-req-s';st.textContent=r.msg||'傳送失敗，遲啲再試';}},true);
 function renderFixtures(){
   const sp=S.sport;let list=DATA[sp].fixtures.filter(f=>sp==='nba'||S.lg==='全部'||f.lg===S.lg);
@@ -1188,7 +1206,7 @@ function ouBox(m,r){const nba=m.sport==='nba',be=ouBE(r),A=ouAIs(m,r),t=nba?(m.p
   const why=A.filter(x=>x.why),row=(n,p,x)=>`<tr><td>${n}</td><td class="mono ${c(p)}">${fmtP(p)}</td><td class="${c(p)}">${p>be?'夠':'唔夠'}${x||''}</td></tr>`;
   return `<div class="pkm-box ou-box"><h4>大細重點</h4>${t!=null?`<p>模型預計總${nba?'分':'入球'} <b class="mono">${t.toFixed(nba?1:2)}</b>，盤口 <b class="mono">${r.line}</b></p>`:''}<p>打和要 <b class="mono amber">${fmtP(be)}</b></p>
   <table class="mini"><thead><tr><th></th><th>估「${esc(recLabel(m,r))}」</th><th>夠唔夠打和</th></tr></thead><tbody>${row('模型',r.ps)}${A.map(x=>row(esc(x.n),x.p,x.obs?' <span class="mut">觀察中</span>':'')).join('')}</tbody></table>
-  ${why.map(x=>`<p class="small"><b>${esc(x.n)}：</b>${esc(x.why)}</p>`).join('')}${m.ai?`<p class="small mut">${aiWhen(m,m.ai.asof||DATA.markets.ai_asof,m.ai.stage)}${why.length?'':'<br>AI 大細理由要下次分析先有。'}</p>`:'<p class="small mut">AI：未分析'+(nba?'（要你喺賽程撳「要 AI 分析呢場」）':'')+'</p>'}</div>`;}
+  ${why.map(x=>`<p class="small"><b>${esc(x.n)}：</b>${esc(x.why)}</p>`).join('')}${m.ai?`<p class="small mut">${aiWhen(m,m.ai.asof||DATA.markets.ai_asof,m.ai.stage)}${why.length?'':'<br>AI 大細理由要下次分析先有。'}</p>`:'<p class="small mut">AI：未分析'+(nba?'':'')+'</p>'}</div>`;}
 function aiVoteHTML(m,r){const ou=r.m==='大小';const X=aiVeto(m,r);const ck=X?`<div class="pk-ai"><b class="${X.on?'neg':X.flags.length?'amber':'mut'}">${X.on?'AI 否決：建議唔買呢注':X.none?'AI：今次冇分析':X.flags.length?'AI 發現模型可能漏咗：':'AI 檢查：冇發現模型漏咗嘢'}</b>${X.on&&X.why?`<br><span class="small">${esc(X.why)}（${X.n}/${X.t} 個 AI 否決）</span>`:''}${X.flags.length?(ou?ouFlagSum(m,X.flags):aiFlagSum(m,X.flags)):''}${X.flags.length||X.C.length||X.D.length||X.N.length?`<details class="fold"><summary>AI 消息 ${aiFlagDedup(X.flags).length} 條（撳睇）</summary>`:''}${X.flags.length?'<ul class="small">'+aiFlagDedup(X.flags).map(f=>`<li>${esc(f.fact)}（${ou?(ouTot(f)?`${ouDir(...ouTot(f),m.sport==='nba')}：總${m.sport==='nba'?'分':'入球'} ${ouF(f.tot[0])} 至 ${ouF(f.tot[1])}`:'未有大細影響'):`${esc(f.side)}，影響${esc(f.impact)}${f.rng?'：'+esc(f.rng):''}`}${f.src?'，'+esc(f.src):''}${f.date&&f.date!=='不明'?'，'+esc(f.date):''}）${f.ok===false?' <span class="amber">冇日期或太舊，唔計否決</span>':''}</li>`).join('')+'</ul>':''}${X.C.length?`<div class="small amber">資料有矛盾：${X.C.map(esc).join('；')}</div>`:''}${X.D.length?`<div class="small mut">${X.D.map(([a,b])=>esc(a)+' 同 '+esc(b)).join('、')} 概率完全一樣，當一票計。</div>`:''}${X.N.length?`<div class="small mut">${X.N.map(esc).join('、')} 話資料不足，唔計票。</div>`:''}${X.flags.length||X.C.length||X.D.length||X.N.length?'</details>':''}<span class="small mut">${X.late?'開波前臨場分析（有首發）':'早段分析，未有首發，開波前 1 小時會再查'}。AI 只會叫你唔買，唔會叫你加注。</span></div>`:'';
   if(ou)return ouBox(m,r)+ck;
   return X?ck+`<details class="fold"><summary>各 AI 估嘅勝率（只供參考，唔好跟）</summary>${aiVoteOld(m,r)}</details>`:aiVoteOld(m,r);}
@@ -1377,19 +1395,22 @@ function healthBar(){const el=$('#hlbar');if(!el||!DATA)return;const H=(DATA.mar
     if((H.miss||[]).length)P.push(`今日精選有 ${H.miss.length} 場 3 小時內開波但未有 AI 分析：${H.miss.map(z=>Array.isArray(z)?esc(zh(z[0]))+' vs '+esc(zh(z[1])):esc(z)).join('、')}。`);}
   if(H.n24>=3&&!H.o24)P.push('未來 24 小時嘅場次全部冇賠率，賠率來源可能出咗問題。');
   el.hidden=!P.length;el.innerHTML=P.length?'<b>系統提示</b>'+P.map(x=>x.startsWith('<details')?x:`<p>${x}</p>`).join(''):'';}
+const DATA_URL='https://raw.githubusercontent.com/kongchunhoi0802-jpg/sports-model-workbench/main/data/data.json';
+function dataPrep(D){DATA=D;
+  mktSanity();window.APPDATA=DATA;
+  {const OLD=new Set(['Qwen','Qwen Max','Claude','DeepSeek','GLM']);if(DATA.track&&DATA.track.arena)DATA.track.arena=DATA.track.arena.filter(a=>!OLD.has(a.name));
+   for(const sp of ['football','nba'])for(const m of ((DATA.markets||{})[sp]||[]))if(m.ai&&m.ai.arena)for(const n of Object.keys(m.ai.arena))if(OLD.has(n))delete m.ai.arena[n];}}
 async function init(){
-  const LIVE='https://raw.githubusercontent.com/kongchunhoi0802-jpg/sports-model-workbench/main/data/data.json';
+  const LIVE=DATA_URL;
   let live=false;
   try{const r=await fetch(LIVE+'?t='+Math.floor(Date.now()/600000),{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json();live=true;}
   catch(e){try{const r=await fetch('data.json');DATA=await r.json();}catch(e2){$('main').innerHTML='<div class="empty">數據載入失敗。</div>';return;}}
-  mktSanity();window.APPDATA=DATA;
-  {const OLD=new Set(['Qwen','Qwen Max','Claude','DeepSeek','GLM']);if(DATA.track&&DATA.track.arena)DATA.track.arena=DATA.track.arena.filter(a=>!OLD.has(a.name));
-   for(const sp of ['football','nba'])for(const m of ((DATA.markets||{})[sp]||[]))if(m.ai&&m.ai.arena)for(const n of Object.keys(m.ai.arena))if(OLD.has(n))delete m.ai.arena[n];}
+  dataPrep(DATA);
   const stamp=()=>{const e=$('#stamp');if(!e)return;if(!DATA.generated_at){e.textContent='數據快照 '+DATA.generated;return;}const t=hk(DATA.generated_at),mi=Math.max(0,Math.round((Date.now()-t)/60000));
     const ago=mi<1?'啱啱':mi<60?mi+' 分鐘前':Math.floor(mi/60)+' 小時 '+(mi%60)+' 分鐘前';e.className='stamp'+(mi>45?' old':'');
     e.textContent=`上次更新：${hkDate(t).slice(5).replace('-','月')}日 ${hkTime(t)}（${ago}）${live?'　每 15 分鐘自動更新':''}${mi>45?'　更新遲咗，可能 GitHub 排隊緊':''}`;};
   healthBar();
-  stamp();clearInterval(window._stT);window._stT=setInterval(()=>{stamp();healthBar();},60000);
+  stamp();clearInterval(window._stT);window._stT=setInterval(()=>{stamp();healthBar();aiPoll();},60000);setTimeout(async()=>{await aiReqLoad();aiPoll();},0);
   $$('#tabs button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));$$('.dnav button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.dt)));
   $$('#rec-seg button').forEach(b=>b.addEventListener('click',()=>{RS.sport=b.dataset.sport;$$('#rec-seg button').forEach(x=>x.classList.toggle('on',x===b));renderRec();}));
   $('#rec-mkt').addEventListener('change',e=>{RS.mkt=e.target.value;renderRec();});

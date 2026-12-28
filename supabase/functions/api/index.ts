@@ -121,18 +121,26 @@ Deno.serve(async (req) => {
       const { data: moved } = await sb.rpc("attach_visitor", { me_: me_, owner_: tgt });
       return J({ moved: moved || 0, linked: true, n: (count || 0) + (moved || 0) });
     }
+    if (p === "/ai_req" && req.method === "GET") { // 已要求嘅場次：重新載入之後都仲顯示「AI 分析中」
+      if (!(await V(vid)).startsWith("u:")) return J({ list: [] });
+      const y = new Date(Date.now() - 16 * 3600e3).toISOString().slice(0, 10);
+      const { data } = await sb.from("ai_req").select("k,t").gte("d", y);
+      return J({ list: data || [] });
+    }
     if (p === "/ai_req" && req.method === "POST") {
       const v = await V(vid);
       if (!v.startsWith("u:")) return J({ ok: false, msg: "請先登入" });
       const d = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10), k = String(body?.k || "");
       const { data: ex } = await sb.from("ai_req").select("k").eq("d", d);
-      if ((ex || []).some((x) => x.k === k)) return J({ ok: true, msg: "已經要求咗" });
+      const { data: dup } = await sb.from("ai_req").select("k").eq("k", k).limit(1);
+      if ((dup || []).length) return J({ ok: true, msg: "已經要求咗" });
       if ((ex || []).length >= 10) return J({ ok: false, msg: "今日已經要求咗 10 場，聽日再試" });
       try {
         const r = await fetch("https://ntfy.sh/" + (await cfg("ai_topic")), { method: "POST", body: JSON.stringify({ k }) });
         if (!r.ok) throw 0;
       } catch { return J({ ok: false, msg: "傳送失敗，遲啲再試" }); }
-      await sb.from("ai_req").insert({ d, k });
+      const { error } = await sb.from("ai_req").insert({ d, k });
+      if (error) console.error("ai_req insert", error.message);
       return J({ ok: true, msg: "已收到" });
     }
     return J({ err: "not found", p }, 404);
