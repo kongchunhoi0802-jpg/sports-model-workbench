@@ -78276,5 +78276,70 @@
    "asof": "2026-12-29 17:38 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-29T19:45:00Z|Millwall|Portsmouth": {
+  "summary": "米禾爾近5場取得2勝3和保持不敗，防守表現穩健，但陣中有Coburn及Luongo等多名傷兵缺陣，前線預計作出輪換。樸茨茅夫近3場不勝且防線漏洞大，惟歐洲部分莊家對米禾爾主勝賠率略有上調，盤口優勢未算極為顯著。",
+  "risk": "米禾爾陣中傷兵較多且前線鋒線作出輪換，進攻火力若受阻容易陷入悶戰和局。",
+  "src": [
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2OJdT74RPub3xM7__Pe9YY2iO63PHQyK4PmDBbiQhUbQHOGa1JD_bvPzYYzOBPOhwOZyai2uV1mZyZzXHWw5rk07cwntERdJgCVE7DmTgbqeOwcna0ZpRD_Xe-Lxui49ScKGG1DcqY1xoX3KKu5qWG0zAdxdKDWiMPbZlpSbse9q-fCKUvw=="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_4X1w_VKs4mxi5GDpYDHDoHjgrcJjZ_yacrL9nxaK7aL-73FRJLzb9VBDqdBIGNuDGDmdsAYxPzsdNe4EI_kqzbxbmG4syngwsjjMOYMfOLKaM-DjhPwk-_Flc6YtktTZfiKe79wZZJVehQ86anSOiEq1mt0PsY9MntQlMi6DvywoJN0xwfy9cKhskGa3T-ZPn-7idIIZU13j"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtlO5p1p6JcAkr_3BKGiKMAIiHr3XJndqI2pmlNDsbxP0sHVCllTjHg5xLfya4rKWVhq2tXz55zA63R88s3sjRDx1PSJOBOEvxe5gpQiENfFtFeJkxfRis3S88ADfZ61GnjVgaAel_KxiqMQEP7Inqs2dlWyAzSma9nhoiA_xq3hziimQFRtMYe9QI8n96tSWrjzB134-ciAYT"
+   }
+  ],
+  "p3": [
+   0.495,
+   0.28,
+   0.225
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 17:54 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "樸茨茅夫近5場錄得3負且防守表現極為鬆散，作客面對5場不敗的米禾爾難以全取三分。",
+   "m": "勝負",
+   "o": 4.1,
+   "ev": -0.092,
+   "ps": 0.2215
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.46
+  },
+  "ou_why": "米禾爾近況防守緊密且前線受傷病輪換影響入球爆發力，雖然樸茨茅夫防線失球偏多，但在作客環境下預計節奏偏向保守，總入球傾向2球以下的小球格局。",
+  "flags": [
+   {
+    "fact": "米禾爾有Josh Coburn、Daniel Kelly、Massimo Luongo及Caleb Taylor等缺陣，前鋒線改由Arconte擔正輪換",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-29",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 17:54 HKT",
+   "odds": []
+  }
  }
 }
