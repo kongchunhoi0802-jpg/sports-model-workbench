@@ -78187,5 +78187,94 @@
   },
   "arena_asof": "2026-12-29 17:08 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-29（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英甲　主隊 Leyton Orient 對 客隊 Leicester，開賽 UTC 2026-12-29T19:45:00Z\n本地模型預期入球：主 1.42　客 1.23\n- 勝負 主勝 ：賠率 4.0，莊家隱含 23.7%，融合模型 20.8%\n- 勝負 和 ：賠率 4.0，莊家隱含 23.7%，融合模型 23.6%\n- 勝負 客勝 ：賠率 1.8，莊家隱含 52.6%，融合模型 55.6%\n- 大小 大 2.5：賠率 1.57，莊家隱含 59.5%，融合模型 61.9%\n- 大小 小 2.5：賠率 2.31，莊家隱含 40.5%，融合模型 38.1%\n- 讓球 主 0.5：賠率 2.0，莊家隱含 46.5%，融合模型 43.4%\n- 讓球 客 -0.5：賠率 1.741，莊家隱含 53.5%，融合模型 56.6%\n本系統過往實盤（模型推介）：大小 實盤 181 注、回報 -8.6%（已暫停推介）；勝負 實盤 102 注、回報 -8.5%（已暫停推介）；讓球 實盤 76 注、回報 +5.9%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到預期入球唔算高、有機會出現紅牌嘅比賽，大球要保守啲。 / 下次要留意兩隊實際射正次數同比賽節奏，射正太少嘅悶戰就唔好咁有信心捧大。 / 下次留意兩隊實際射中目標嘅能力，特別係客隊攻勢多但冇威脅，就唔好盲捧大波。 / 面對呢類主隊有控球優勢但射正效率偏低嘅對賽，下次要審慎啲計大球，唔好單靠主隊贏面去推高總入球預期。\n莊家 DraftKings：ml [4.0, 4.0, 1.8]；sp [0.5, 2.0, 1.7407407407407407]；tot [3.5, 2.2, 1.625]\n莊家 LeoVegas (SE)：ml [3.45, 3.65, 1.9]；tot [3.5, 2.25, 1.55]\n莊家 Unibet (SE)：ml [3.9, 3.85, 1.83]；tot [2.5, 1.51, 2.33]\n莊家 Unibet (NL)：ml [3.9, 3.85, 1.83]；tot [2.5, 1.51, 2.33]\n莊家 Codere (IT)：ml [3.45, 3.55, 1.89]；tot [2.5, 1.54, 2.28]\n莊家 1xBet：ml [3.6, 3.72, 1.91]；tot [2.5, 1.57, 2.31]\n莊家 Betsson：ml [3.55, 3.6, 1.92]；tot [2.5, 1.55, 2.32]\n莊家 Nordic Bet：ml [3.55, 3.6, 1.92]；tot [2.5, 1.55, 2.32]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。另外每條事實都要喺 tot 寫對【兩隊合計總入球（NBA 係總分）】嘅影響 [最低,最高]，正數＝總數會多啲（偏大），負數＝總數會少啲（偏細）：前鋒缺陣通常係負數，後衛或門將缺陣通常係正數，因為對手會入多啲；影響唔到總數就寫 [0,0]。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"ou_why\":\"1-2 句，只講總入球／總分點解偏大或者偏細（攻防缺陣、節奏、近期入球失球），唔好講邊隊贏\",\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"tot\":[對總數影響最低,最高],\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Tiger attack victim to be honoured by the football club he supported\nESPN 新聞標題：EFL confirms manager challenge system, potential VAR alternative, trial in cup\nESPN 新聞標題：Goalkeeper stretchered off with suspected fractured cheekbone in EFL\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵同停賽**\n* [2026-12-27｜Sports Mole] 奧連特翼衛 Fin Stevens 上仗傷出成疑；李斯特城左閘 Luke Thomas 受傷缺陣。\n* [2026-12-28｜Numbers Game] 奧連特門將 Dovin 因肩傷缺陣。雙方停賽：搵唔到。\n\n**預計首發**\n* [2026-12-27｜Sports Mole] \n  * **奧連特**：Baxter；Olowu, Edmonds-Green, Gilchrist；Wellens, Gilbert, El Mizouni, Boniface；Scarlett, Connolly；Kabia。\n  * **李斯特城**：McCarthy；Aluko, Souttar, O'Hora；Alves, Lundstram, Braybrooke, Howell；Chaplin, Cullen；Jakobsen。\n\n**換教練或輪換**\n* [2026-12-27｜Sports Mole] 雙方無換教練（奧連特由 Richie Wellens 執教，李斯特城由 Russell Martin 領軍）。李斯特城 Jayden Joseph 預計退居後備，後備建功嘅 Jakobsen 與 Page 爭取輪換重返正選。\n\n**最近 5 場成績同狀態**\n* [2026-12-27｜Sports Mole] \n  * 奧連特：聯賽近 4 場不勝（1和3負，各項賽事近5場1勝1和3負），上輪 1-3 不敵米爾頓凱恩斯，狀態低迷。\n  * 李斯特城：各項賽事近 5 場 4 勝 1 負，上輪主場 4-1 大勝 AFC 溫布頓，狀態回勇。\n\n**其他重要新聞**\n* [2026-12-28｜Leicestershire Live] 李斯特城落實 1 月轉會窗計劃，重點物色新左閘及清洗冗員。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」25 次，中 11 次（44%），每注平均回報 +47%。 你信心「低」嘅傾向 33 注，平均回報 -27%。 你信心「低至中」嘅傾向 48 注，平均回報 +11%。 你信心「中」嘅傾向 10 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 151 場嘅勝負機會率比市場準（平均 log loss 差 -0.000，負數代表好過市場）。你否決過 10 注精選，其中 3 注其實贏咗，如果照買 -4.2 注（負數代表你嘅否決幫到手）。"
+ },
+ "football|2026-12-29T19:45:00Z|Swansea|QPR": {
+  "summary": "史雲斯近期走勢平平已連續 4 場不勝，且有前鋒 Adam Idah 等多名主力傷缺；客隊 QPR 亦受隊長 Jimmy Dunne 動手術及防線多員傷停困擾，近 7 場僅得 1 勝。雙方狀態皆未在最佳，史雲斯主讓半球讓步偏軟。",
+  "risk": "史雲斯換帥後若迅速改善戰術組織，面對 QPR 臨時拼湊的防線有機會打穿防守全取三分。",
+  "src": [
+   {
+    "t": "tipstop.co",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8ROFjDd3coyMQcRLcCR3VBHpcvEJZoByj0gx2LVoywNDvAintW5VdOOTVCbuSXwYWfcSnVoVCqMpRXWnVYzopwGcR8N99U9pERaUAd_oVhvexZpeJLiumOBeP5nCvbJAXL2id6a8b2UEln--c-iDv4ulHEz9N6gCiggD7bj_MMnc="
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6M2AvTW8THWXusItvW2dYkuyd83w0-VeXpWszpugvRerGj-Ff_w84KU0umNnUfKRV74PkO2XaZyNg3T0ms9Vfv3UMXd7JiYVOTza3rgfWJ-0GGss6ZWLHpQGN2QHgXg6QBXNPrhc1p_-8TwsXSpuFazwwHIhX9L-SEQNkOSltaqmGxtgR1QerMjtyO3EDlDOKFgf75jZGib1a5lVZLzQRDeI="
+   },
+   {
+    "t": "dave.sport",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo5lUzHjsGjpSztOArRF1bKmPY0I2pTHFPj6cGlOcWf2NpL_2eIhI-MGyFSnI0fUDi1J5knDj_5miGDihZbBt9JOOYDnr3aez2SQY4ROnUGJVYqT6os213UWd5cDsEec1o4X9cFGnLwxjokgJgiEFZWw=="
+   },
+   {
+    "t": "tipstop.co",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8ROFjDd3coyMQcRLcCR3VBHpcvEJZoByj0gx2LVoywNDvAintW5VdOOTVCbuSXwYWfcSnVoVCqMpRXWnVYzopwGcR8N99U9pERaUAd_oVhvexZpeJLiumOBeP5nCvbJAXL2id6a8b2UEln--c-iDv4ulHEz9N6gCiggD7bj_MMnc="
+   }
+  ],
+  "p3": [
+   0.45,
+   0.275,
+   0.275
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低",
+    "o": 1.769
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 17:38 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "QPR 防線殘缺且近 7 場聯賽僅取 1 勝，客場難有全取三分的把握，相較之下受讓更具防守價值。",
+   "m": "勝負",
+   "o": 3.45,
+   "ev": -0.0528,
+   "ps": 0.2746
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.58
+  },
+  "ou_why": "QPR 後防線失卻隊長 Dunne 及 Clarke-Salter 等主力防守力減弱，但史雲斯前鋒 Idah 同步缺陣，限制了主隊進攻把握力，總入球受防守破綻推動微偏大但存在變數。",
+  "flags": [
+   {
+    "fact": "QPR 隊長 Jimmy Dunne 剛動手術，聯同 Clarke-Salter、Cirkin 等多名防線主力受傷缺陣。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "Tipstop",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "史雲斯前鋒 Adam Idah 及中場 Jay Fulton、後衛 Cameron Burgess 等主力傷缺。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "Tipstop",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 17:38 HKT",
+   "odds": []
+  }
  }
 }
