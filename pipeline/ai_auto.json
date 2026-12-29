@@ -74497,101 +74497,6 @@
   },
   "arena_asof": "2026-12-28 08:20 HKT"
  },
- "football|2026-12-29T18:00:00Z|Wrexham|Blackburn": {
-  "summary": "域斯咸近 5 場錄得 3 勝 1 和 1 負兼近兩連勝，距離附加賽區僅差得失球，惟陣中 Windass、O'Hare 及 Sam Smith 等 6 將傷缺，後衛 Cleworth 亦上陣成疑。客隊布力般近 5 場不勝兼三連敗失 11 球，今仗更有隊長 Cantwell 停賽及 Tóth、Wharton 等多人傷缺，攻守均受重創。融合模型（主勝 54.4%）與莊家隱含勝率（53.2%）高度吻合，市場已充分反映兩軍近況與傷停，盤口未見明顯價值空間。",
-  "risk": "兩隊正選名單尚未公佈，域斯咸若同時缺少 Cleworth 並有多名攻擊手缺陣，或削弱主場破門效率。",
-  "src": [
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxNU4_jhvNO3SmRIHZ4kEehMcPtEyB-UOVvQzCxvfa2lwCzccjZGiz2AE1_6cs2rRF1GSSDh0DBctIaDJzKRbGPOxxvYi6ElUIZervHFOkMoDK4s12dTa-hcFm6xJmSwLVwGPZbTyO3HuYtYKROA_vwK1Ae7-ABZQPV-D1JrzcSMBZUmNZVFDKKPTwkpWIvU_FZhdzL1Lfm46vjeZlKAMkNAU60_-7nJEx"
-   },
-   {
-    "t": "dave.sport",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1ZYt1qyg8vNVyogh0guzBjp8tzn8ao8P0gQkY6YGGb46vwdxRA8ShxUwJ-u-jAnF-qz03_wSEBafM74eyt5WOE_Fcz5XlbYoztA94a5VygUKBd1Pt7-g8IEDhZOvQ87xcyjr7tURTxcYgFEclrcerZsBziAXDOQRebfA="
-   },
-   {
-    "t": "dave.sport",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNUdkTRmny5B9d4xVd5C2L4ilcLfVCRq3SNTmo1chBUbFCsK8JnwDRl6fA5jkcaN0PNFC1MvTpHticewNSOx_ynxwrSUrQ_wrcvhSDb6AxfLy_1uSd1vRuimck3ULUxuchYCAB5A0A2N-3ehftaAgwyw4tkgICsmY2VzdpYg=="
-   },
-   {
-    "t": "footboom1.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7-KfL2qiCinptgsWJXgUB-J612SWU8taTpwAYCL7cqtJ3MNaWcRARdDh0gzQEtk_hJA9wh7tIfDph7si-XAZVtDkJeOhBjufuBPTIA_5FElwTy9c2-oCT1nEfzGgDNvJWDoPv1RP4ZhVUmroWJ0VL2jX924FbSDz0VOV-etqUY-jYu3lvlTq10w1T"
-   }
-  ],
-  "p3": [
-   0.55,
-   0.26,
-   0.19
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-29 02:05 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "布力般近三連敗失 11 球兼近 5 場不勝，加上隊長 Cantwell 停賽及多名主力傷缺，客勝賠率 4.6 雖高但缺乏反彈基本面支持。",
-   "m": "勝負",
-   "o": 4.6,
-   "ev": -0.101,
-   "ps": 0.1954
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.47
-  },
-  "ou_why": "本地模型預期總入球僅 2.32 球，加上域斯咸缺少 Windass、O'Hare 等進攻主力，布力般亦欠缺停賽的創造核心 Cantwell；雖然客軍近三仗共失 11 球令防線存隱憂，但雙方前線缺陣限制入球上限，整體仍稍偏細 2.5 球。",
-  "flags": [
-   {
-    "fact": "布力般隊長 Cantwell 停賽缺陣，預計需由 Garrett 或 Gudjohnsen 填補中場空缺。",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.25 球",
-    "tot": [
-     -0.25,
-     -0.05
-    ],
-    "src": "Sports Mole",
-    "date": "2026-12-27",
-    "ok": true
-   },
-   {
-    "fact": "域斯咸多名進攻及防線球員傷缺（Windass、O'Hare、Sam Smith、Rathbone、Revan、Vyner），Cleworth（鼠蹊）亦上陣成疑，或由 Hyam 頂替。",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "tot": [
-     -0.15,
-     0.1
-    ],
-    "src": "Sports Mole",
-    "date": "2026-12-27",
-    "ok": true
-   },
-   {
-    "fact": "布力般傷兵問題嚴重，Tóth、Wharton、Alebiosu、Forshaw、Jørgensen 繼續傷缺，僅 Beyuku 及 L. Miller 傷癒復出。",
-    "side": "客",
-    "impact": "中",
-    "rng": "客防線預期失球 +0.1 至 +0.25 球",
-    "tot": [
-     0.05,
-     0.25
-    ],
-    "src": "Sports Mole",
-    "date": "2026-12-27",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-29 02:05 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-29T18:45:00Z|Casa Pia|Famalicao": {
   "summary": "Casa Pia 近 5 場僅得 0 勝 3 和 2 負且今季聯賽主場仍未開齋，門將 André Gomes 續因康復缺陣並由 Sequeira 把關，其餘並無傷停；Famalicão 近 5 場 2 勝 1 和 2 負且共失 11 球，賽前有 Paulo Moreira、Leny Meyer 及 van Breemen 缺操，主帥亦稱保留輪換空間。融合模型與莊家賠率高度吻合，各選項勝率及讓球、大小分歧均不足 1%，市場與模型均未見明顯錯價。",
   "risk": "Famalicão 近 5 場失 11 球且存在輪換及 3 名球員缺操變數，若客隊防線續現漏洞，入球數及戰局可能偏離預期。",
@@ -78878,5 +78783,104 @@
   },
   "stage": "bed",
   "bed": 1
+ },
+ "football|2026-12-29T18:00:00Z|Wrexham|Blackburn": {
+  "summary": "雷克斯漢姆近10場僅1負且剛取得連勝，今場更有莫亞（Kieffer Moore）及布羅德希德（Nathan Broadhead）正選掛帥；布力般流浪近況陷入低谷（近5場1和4負失11球），進攻核心簡威爾（Todd Cantwell）停賽兼由暫代領隊約翰遜帶領，攻守體系不整。盤口主讓半球合理反映雷克斯漢姆的主場優勢。",
+  "risk": "英冠聖誕新年快車期球員體能消耗大，雷克斯漢姆面對弱旅若久攻不下提早收縮防線，有被偷襲逼和的風險。",
+  "src": [
+   {
+    "t": "athlonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF686Tjxv8YH2ZJeTxrEXC5ete4NIAO6Va2SDnqqG9fj_G9ks-oW89fKi0SNhCzmh-E76vht3XWvvtDzCXHN_vBUPfToP_QsMilSmkINaBhzGvcvQN_h53vTIQUgaWwKzygN53XLY3y8TgYvaMbWD-5jWpnqzk86F8T_mSqMYX4prwLt1fzqN6tkUiPw=="
+   },
+   {
+    "t": "forebet.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKwkAs3dcIudH3126FTaKBHmnZKjHke29PGUqmecpafms7zJMIOBevoKDTqaq-IdaIaJvufnOQuwcuFZPvMv9hOnX5Yf_phenMdK5iCSVRamWxHvFnMG14xVMwzyBgHiUKDe96VjcNbwbQKT6Vn6d8i3TVdCuG365YlYI6Y53cdldiN4X6uavRBo-DIz0Gd6GIy0FCea0Mxidf9Dd-m1dUKM6-hFPqWHQQ4NeLq0I-6pQ="
+   },
+   {
+    "t": "onefootball.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJF-c2vT839g2DLJWvecTGuH3SCM3zjEuNIVbrc7uqlv7CiceTjJJL_wCNDqVVsgsC6-Bp69jdPXhBehcKfV_YdutV7pBYrIrr8K6PNzNvlFOdcuJLWU4FRFjI5QnIkZjx4rfVCPOXu2pRhBulvjB8vFAhkJ2aIgpbB8zUrWSipp9cXnM="
+   },
+   {
+    "t": "radiotimes.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaM_GxPVsrvBOeKNx7XawIkAA3H-2CfGx2o6C03m5PPM6NRZ_T2CS9rJ1dEnBaG5mIu0jOkd4q4-FvHN-NvZlS1-9fAi-sVNgc2M55Uy17GtRZCcP8uRdA7fmQ4AG_3pEEcYluEwulj8jALMpR1eJT4pwhVDKY-6tassyJK_036vN-NTYP7jmWC4BvY8E_dPKhAQ=="
+   }
+  ],
+  "p3": [
+   0.53,
+   0.27,
+   0.2
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-30 01:50 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "布力般近5場失11球且由暫代領隊領軍，主力簡威爾停賽重創創造力，作客難有勝算。",
+   "m": "勝負",
+   "o": 4.9,
+   "ev": 0.0136,
+   "ps": 0.2069
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.46
+  },
+  "ou_why": "布力般缺少策劃核心簡威爾令作客入球能力大打折扣，雷克斯漢姆後防主力坐鎮，比賽節奏預計偏向主隊控球慢打，總入球偏向2球或以內。",
+  "flags": [
+   {
+    "fact": "布力般主力中場 Cantwell 停賽，另有 Tóth、Wharton 等傷缺，並由暫代領隊 Damien Johnson 帶隊",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Athlon",
+    "date": "2026-12-29",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-30 01:50 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-29 02:05 HKT",
+   "lean": [],
+   "p3": [
+    0.55,
+    0.26,
+    0.19
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.47
+   }
+  },
+  "first": {
+   "asof": "2026-12-29 02:05 HKT",
+   "lean": [],
+   "p3": [
+    0.55,
+    0.26,
+    0.19
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.47
+   }
+  },
+  "stage": "late"
  }
 }
