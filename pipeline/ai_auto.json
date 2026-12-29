@@ -76449,341 +76449,6 @@
   },
   "bed": 1
  },
- "football|2026-12-29T19:30:00Z|Tottenham|Brighton": {
-  "summary": "熱刺近況低迷，近 5 場僅得 1 勝，陣中包括西蒙斯、沙維奧等多名進攻主力缺陣，麥迪臣亦預計先列後備；白禮頓近 5 場 3 勝 2 和保持不敗，但同樣有三笘薰及費格遜缺陣。雖然熱刺主場近 6 場英超不敗，但白禮頓防守表現穩健且門將費貝漢今季已錄 11 場零封，熱刺主場受讓仍面臨較大考驗。",
-  "risk": "熱刺聯賽主場近 6 場不敗且馬穆殊復出，若能把握主場氣勢提早入局，客隊未必能穩勝。",
-  "src": [
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzDq_OYftRA5lPtf5_9PRluSfkRgviDUAanUya81wj5Uzu3_59WvzVOk7rB_wxnXz2I-QxBtzaT7Ox-mT7gdT6m9EmwOsChnetUv0NQJaNYV5f1GhOJ7Tw8dSVpIoO8ex2UMJOe0xrKJb2YX7OJ0quJ9t1tampvUdpTn-OFKtHKAFRr6HKGkp146muRQImY85Wu72EqIciYJ7x_NO6JX5V62iX_62rdlyZG2wtSmE-pbp7a7vmziLWshtL5ishYA=="
-   },
-   {
-    "t": "standard.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqazz6WdfMGqCLNpD-f0QuhmJmabLA3pbLtremsbO7iiI9_KKL29cCw57D5cOpwzhQ7OMeSFC-tT94ma4G1CgM6GQOO2maQU98fmdd_3Jq5oQSlys5zVZz2AbTfD61dKkDYWF2cyK0SsDBQjbObBMLljX-MV02C5GfGdjJInyc57nwKEph5GXRy3JpT3oBX5_ZWGHnMRm8tfCyTMecQ9lk0uwK_VBfpKTkzkW9lKKdqbUIHua8lc9H53IiMRJsL-WuqczmuMJY420J8SCUGQ=="
-   },
-   {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfFCo0kXCaFlAkTrN-GNhuAO75aG5Kqx_CxoNai1v-WQ2iLgLvEewlAEa9cW0RcnAQVMN7D3KjEEWlrBDRI8B8pMXsc3p8UA62mQFQTHcKVXEcY4qC44_2Lso8EVn-gnXchbCQiaEZNpBT39vtP5PaeGVB3uEjij7lmN4Xbj-mOf6AWVa5Pp4y0yDyaWEsEjFMxvdNVhZsoKnCtsnAYZ0vWyhLEw=="
-   },
-   {
-    "t": "tufutbolero.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1-GC1XbJNYGsVRix7qfdqGxh-z6-1fb1m9KliCyJGAPImS_af1FmsPmuMqyca39WbpztAhs_fqqyMT0GNf9RV40bMs7dKJkcNbf0z-nUM2udx3ues3j7N9CnYMC_9RqkJcrdYGhnTxuB4jUtjzXssbQ_yMnCk1iSboqmY_-UvFS0rtlDVxWie1KDwEtoC_wzB5BsEaREnww=="
-   }
-  ],
-  "p3": [
-   0.3,
-   0.28,
-   0.42
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-29 21:45 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "熱刺近期勝率偏低且進攻多名主力傷缺，面對防守穩健、近 5 場不敗嘅白禮頓，主勝賠率 3.15 缺乏足夠贏波說服力與值博空間。",
-   "m": "勝負",
-   "o": 3.15,
-   "ev": -0.0493,
-   "ps": 0.3018
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.51
-  },
-  "ou_why": "兩隊合計預期入球僅約 2.01 球，加上白禮頓門將今季已有 11 場零封，以及雙方前線皆有主力缺陣（熱刺缺沙維奧／西蒙斯、白禮頓缺三笘薰／費格遜），入球節奏料受壓制。",
-  "flags": [
-   {
-    "fact": "白禮頓主力前鋒三笘薰、費格遜及後防主力鄧克傷缺",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "tot": [
-     -0.3,
-     -0.1
-    ],
-    "src": "Sports Mole",
-    "date": "2026-12-28",
-    "ok": true
-   },
-   {
-    "fact": "熱刺多名攻擊球員西蒙斯、沙維奧、梅迪歷、奧度拔傷缺，麥迪臣上陣時間受限料先列後備",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.3 球",
-    "tot": [
-     -0.3,
-     -0.1
-    ],
-    "src": "Evening Standard",
-    "date": "2026-12-29",
-    "ok": true
-   },
-   {
-    "fact": "白禮頓門將費貝漢本季英超已錄得 11 場零封，防線失球率低",
-    "side": "客",
-    "impact": "小",
-    "rng": "主 -0.1 至 -0.2 球",
-    "tot": [
-     -0.2,
-     0.0
-    ],
-    "src": "Flashscore.com",
-    "date": "2026-12-29",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-29 21:44 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 1.769
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "熱刺傷兵包括西蒙斯、奧度拔、沙維奧、艾達拉比奧尤、杜巴夫卡、梅迪歷；白禮頓傷兵包括鄧克、三笘薰、費格遜、耶古爾、約翰拿",
-      "side": "兩隊",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Sports Mole",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "熱刺進攻主力麥迪臣上陣時間受限預計先列後備，羅拔臣頂替烏度治出任左閘",
-      "side": "主",
-      "impact": "小",
-      "rng": "",
-      "tot": null,
-      "src": "Evening Standard",
-      "date": "2026-12-29",
-      "ok": true
-     },
-     {
-      "fact": "白禮頓門將費貝漢本季聯賽已錄得 11 場零封",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Flashscore.com",
-      "date": "2026-12-29",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": [
-     0.302,
-     0.285,
-     0.413
-    ]
-   }
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-29 08:04 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "conf": "低至中",
-     "o": 2.45
-    }
-   ],
-   "p3": [
-    0.33,
-    0.29,
-    0.38
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.53
-   }
-  },
-  "first": {
-   "asof": "2026-12-29 03:37 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "conf": "低至中",
-     "o": 2.45
-    }
-   ],
-   "p3": [
-    0.32,
-    0.28,
-    0.4
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.52
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.32,
-     0.29,
-     0.39
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "conf": "低",
-      "o": 2.45
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.0
-     }
-    ],
-    "dog": {
-     "s": "客勝",
-     "view": "值博",
-     "why": "估計客勝機率39%，高於2.45賠率約40.8%的保本門檻？實際未高於門檻，因此不具正期望；修正判斷為不值博。",
-     "m": "勝負",
-     "o": 2.45,
-     "ev": -0.0859,
-     "ps": 0.3731
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.49
-    },
-    "ou_why": "白禮頓近5場入球較多，但鄧克及三笘薰缺陣、熱刺亦有多名傷兵，進攻端與防守端影響互相抵銷。兩隊近期比賽入球分布不一，總入球估計接近2.5球，略偏小。",
-    "summary": "你提供嘅資料顯示，熱刺近5場只有1勝，白禮頓近5場3勝2和；白禮頓近況較佳，但鄧克、三笘薰等傷缺，熱刺亦有多名傷兵。首發尚未公佈，預計陣容顯示熱刺或輪換，麥迪臣及費南迪斯料列後備，故估計熱刺主場優勢有限。相較盤口，我將客勝估得較低、和局估得較高，主要考慮白禮頓近況與雙方傷缺；目前無已確認首發或其他具體事實足以支持否決。",
-    "flags": [
-     {
-      "fact": "白禮頓傷缺名單包括鄧克、三笘薰、費格遜、雅古耶及約翰拿，迪斯馬斯上陣成疑；Sports Mole於12月28日發布。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客 -0.1 至 -0.4 球",
-      "tot": [
-       -0.3,
-       0.2
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "熱刺或輪換，麥迪臣及費南迪斯料列後備；Evening Standard於12月28日發布。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.3 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "Evening Standard",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "熱刺傷缺名單包括西蒙斯、奧度拔、沙維奧、艾達拉比奧約、杜巴夫卡及梅迪歷；Sports Mole於12月28日發布。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 -0.1 至 -0.4 球",
-      "tot": [
-       -0.3,
-       0.2
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "熱刺近5場1勝2和2負；白禮頓近5場3勝2和，資料由Sports Mole於12月26日發布。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "主 -0.1 至 -0.2 球",
-      "tot": [
-       -0.2,
-       0.2
-      ],
-      "src": "Sports Mole",
-      "date": "2026-12-26",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.31,
-     0.29,
-     0.4
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "和",
-     "view": "不確定",
-     "why": "鄧克缺陣畀熱刺爭勝嘅空間，但主勝31%仍低過保本線。和局估計29%，同3.40所需嘅29.4%太接近，未見值博優勢。",
-     "m": "勝負",
-     "o": 3.4,
-     "ev": -0.0122,
-     "ps": 0.2905
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.5
-    },
-    "ou_why": "大2.5估計係50%，低過1.833嘅保本線54.6%：熱刺近五場有四場總入球不多於兩球，兩隊亦各有攻擊球員缺陣。不過白禮頓同期兩度贏4比0，今場又少咗中堅鄧克，未夠理據明顯偏細。",
-    "summary": "熱刺近五場只入四球；白禮頓同期三勝兩和，但當中有兩場係歐戰，唔宜將五場戰績直接當成英超對照。主勝估計係31%，比2.90嘅保本線34.5%低3.5個百分點：熱刺近期入球少，西蒙斯、古度斯以外嘅兩名進攻選擇奧度拔同沙維奧亦報缺陣，追分時可用嘅變招較少。白禮頓有三笘薰同鄧克缺陣，令客勝優勢收窄；按題首指定賠率，冇選項過到保本線。",
-    "flags": [
-     {
-      "fact": "12月28日賽前報道預計熱刺可能輪換，麥迪臣同費南迪斯料列後備；未有正式名單確認。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.2 至 0 球",
-      "tot": [
-       -0.2,
-       0.0
-      ],
-      "src": "Evening Standard",
-      "date": "2026-12-28",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-29 08:04 HKT"
- },
  "football|2026-12-29T19:45:00Z|Burnley|Lincoln": {
   "summary": "般尼目前排在聯賽第 23 位深陷降班區，且今季主場尚未開齋，近 5 場僅得 3 和 2 負；林肯城近 4 場保持不敗，整體狀態相對平穩。般尼受傷兵困擾且攻力疲弱，面對防守韌性不俗的林肯城難有穩勝把握，盤口主讓半球偏向吃力。",
   "risk": "般尼雖然主場未勝，但近 5 場有 3 場賽和強敵，若進攻端把握到定位球機會可能陷入悶和局面。",
@@ -78882,5 +78547,268 @@
    }
   },
   "stage": "late"
+ },
+ "football|2026-12-29T19:30:00Z|Tottenham|Brighton": {
+  "summary": "熱刺面臨多名常規主力傷缺，麥迪臣復出但上陣時間受限，進攻創造力受壓；白禮頓雖然客場作賽且有三笘薰與後防核心鄧克缺陣，但近期大勝富咸狀態正盛。盤口開出白禮頓作客讓半球，與兩隊攻守數據及預期入球吻合，客隊整體戰力仍稍佔上風。",
+  "risk": "迪沙比倒戈前東家熟悉白禮頓戰術體系，若熱刺主場成功限制白禮頓傳控節奏，恐拖慢比分並導致和局。",
+  "src": [
+   {
+    "t": "reddit.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYwpqqB4z6LxYL4YUZJInoCMV4ZPiIykyho6Ri40kaT7HZ5rd0VdmK_A9pI1G4Z-3vCV2SKr6Kurxwjkw1wil_rc2jMsNiM2me03tLYn-KDqzHpl1hS6rRMxlrj0WDuw1STrTG7M8mSw0iLxpSAsIoYoZb0nmIDpHisYrhFHHQF_au3pSP27L4BEIGotpxW7D86mg="
+   },
+   {
+    "t": "football365.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLhDB0lX4nH1CvlGhtUm7B3Tv__a1xCGEM5JbbtAToks5LR7Z77oItADQZRlzUQx1Y1aUen2DLPLIdR_bfltWKJLcbVF5eILRGqG-Uu40JDE8C-ZmrV-5qGcURLK8JyABxYa5Av4BpnUm-nyGNG6mxbNQrOhJMV-_Qpi7I_cn8g1G_G_NO_YqJ0TRDauoYZKtv8GqX9NYMREZ2eMAPuIyUF6DXAk0CNQLwp6ohMdTUlhU="
+   },
+   {
+    "t": "tottenhamhotspur.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhHIWpBJAMRJp45WZkiWwsJ1bedYzk__KxEP9hjB9fk9vrbk-dBVd16fms6PMax_wvzTmzqXHEea3-TLCeCkA6z6NX8T2cJXCYeRH_2IAOadtSEIY9W86jbEobeSfShs7iojdUt2uoBYPe2XaPLUKzDwauz6tObOTvxfd0_duoAWmUHz99FyWgGH35khGrpg=="
+   },
+   {
+    "t": "foxsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2uUKvOYgIOMLMbfoyU1WlA054CRkTJBexZQH_33x7Kwb8-LlrDXPkS0YYSyVQGMglRPiIQAusM31d4wDBsP9qo51biV2uyJXCEQQtrNZ2MGlYX-9iPU_SMtnuH4SSkygizSNSHwcv8FucX03wqnYnn4fugmAUM0m5wOZcLPP49ubM6_M9Jy2eg4a9v6_B07togusepofIFaRZfKeK4rXzBKladw=="
+   }
+  ],
+  "p3": [
+   0.29,
+   0.29,
+   0.42
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-30 02:21 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "熱刺進攻預期入球僅0.72球，且陣中傷兵偏多，即便白禮頓防線欠鄧克，熱刺主勝威脅仍未顯現足夠價值。",
+   "m": "勝負",
+   "o": 3.2,
+   "ev": -0.0342,
+   "ps": 0.3018
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.53
+  },
+  "ou_why": "兩隊預期總入球約2.01球偏低，且白禮頓缺少爆破核心三笘薰、熱刺沙維施蒙斯傷缺兼麥迪臣上陣受控，雙方邊路突破與轉化效率恐受削弱。",
+  "flags": [
+   {
+    "fact": "熱刺沙維施蒙斯、梅迪歷、沙維奧傷缺，麥迪臣剛傷癒出場時間受限",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "tot": [
+     -0.25,
+     -0.1
+    ],
+    "src": "Reddit",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "白禮頓主力翼鋒三笘薰及後防隊長鄧克傷缺",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "Reddit",
+    "date": "2026-12-28",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-30 02:21 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-29 21:45 HKT",
+   "lean": [],
+   "p3": [
+    0.3,
+    0.28,
+    0.42
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.51
+   }
+  },
+  "first": {
+   "asof": "2026-12-29 03:37 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "低至中",
+     "o": 2.45
+    }
+   ],
+   "p3": [
+    0.32,
+    0.28,
+    0.4
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.52
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.32,
+     0.29,
+     0.39
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低",
+      "o": 2.45
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.0
+     }
+    ],
+    "dog": {
+     "s": "客勝",
+     "view": "值博",
+     "why": "估計客勝機率39%，高於2.45賠率約40.8%的保本門檻？實際未高於門檻，因此不具正期望；修正判斷為不值博。",
+     "m": "勝負",
+     "o": 2.45,
+     "ev": -0.0859,
+     "ps": 0.3731
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.49
+    },
+    "ou_why": "白禮頓近5場入球較多，但鄧克及三笘薰缺陣、熱刺亦有多名傷兵，進攻端與防守端影響互相抵銷。兩隊近期比賽入球分布不一，總入球估計接近2.5球，略偏小。",
+    "summary": "你提供嘅資料顯示，熱刺近5場只有1勝，白禮頓近5場3勝2和；白禮頓近況較佳，但鄧克、三笘薰等傷缺，熱刺亦有多名傷兵。首發尚未公佈，預計陣容顯示熱刺或輪換，麥迪臣及費南迪斯料列後備，故估計熱刺主場優勢有限。相較盤口，我將客勝估得較低、和局估得較高，主要考慮白禮頓近況與雙方傷缺；目前無已確認首發或其他具體事實足以支持否決。",
+    "flags": [
+     {
+      "fact": "白禮頓傷缺名單包括鄧克、三笘薰、費格遜、雅古耶及約翰拿，迪斯馬斯上陣成疑；Sports Mole於12月28日發布。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.4 球",
+      "tot": [
+       -0.3,
+       0.2
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "熱刺或輪換，麥迪臣及費南迪斯料列後備；Evening Standard於12月28日發布。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "Evening Standard",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "熱刺傷缺名單包括西蒙斯、奧度拔、沙維奧、艾達拉比奧約、杜巴夫卡及梅迪歷；Sports Mole於12月28日發布。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.4 球",
+      "tot": [
+       -0.3,
+       0.2
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "熱刺近5場1勝2和2負；白禮頓近5場3勝2和，資料由Sports Mole於12月26日發布。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "主 -0.1 至 -0.2 球",
+      "tot": [
+       -0.2,
+       0.2
+      ],
+      "src": "Sports Mole",
+      "date": "2026-12-26",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.31,
+     0.29,
+     0.4
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不確定",
+     "why": "鄧克缺陣畀熱刺爭勝嘅空間，但主勝31%仍低過保本線。和局估計29%，同3.40所需嘅29.4%太接近，未見值博優勢。",
+     "m": "勝負",
+     "o": 3.4,
+     "ev": -0.0122,
+     "ps": 0.2905
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    },
+    "ou_why": "大2.5估計係50%，低過1.833嘅保本線54.6%：熱刺近五場有四場總入球不多於兩球，兩隊亦各有攻擊球員缺陣。不過白禮頓同期兩度贏4比0，今場又少咗中堅鄧克，未夠理據明顯偏細。",
+    "summary": "熱刺近五場只入四球；白禮頓同期三勝兩和，但當中有兩場係歐戰，唔宜將五場戰績直接當成英超對照。主勝估計係31%，比2.90嘅保本線34.5%低3.5個百分點：熱刺近期入球少，西蒙斯、古度斯以外嘅兩名進攻選擇奧度拔同沙維奧亦報缺陣，追分時可用嘅變招較少。白禮頓有三笘薰同鄧克缺陣，令客勝優勢收窄；按題首指定賠率，冇選項過到保本線。",
+    "flags": [
+     {
+      "fact": "12月28日賽前報道預計熱刺可能輪換，麥迪臣同費南迪斯料列後備；未有正式名單確認。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.2 至 0 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "Evening Standard",
+      "date": "2026-12-28",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-29 08:04 HKT"
  }
 }
