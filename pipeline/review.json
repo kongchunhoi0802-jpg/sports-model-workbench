@@ -36792,5 +36792,2665 @@
   ],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-29T19:45:00Z|Bristol City|Stoke": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英冠",
+  "home": "Bristol City",
+  "away": "Stoke",
+  "res": [
+   0,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.2,
+    "ps": 0.3055,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 0 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 31% 會中，即係本身都有 69% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.35,
+    "ps": 0.2924,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 0 比 7。打和本身就難估。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.3,
+    "ps": 0.4021,
+    "pnl": 1.2999999999999998,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 0，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.1,
+    "ps": 0.4603,
+    "pnl": 1.1,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 3 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.741,
+    "ps": 0.5397,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 3 球，入波效率異常地高。模型估呢注有 54% 會中，即係本身都有 46% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.625,
+    "ps": 0.5715,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 0 比 7，對手表現好啲，模型高估咗呢邊。模型估呢注有 57% 會中，即係本身都有 43% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.15,
+    "ps": 0.4285,
+    "pnl": 1.15,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 0，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "12",
+    "shotsOnTarget": "0",
+    "wonCorners": "6",
+    "possessionPct": "49.6",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "13",
+    "shotsOnTarget": "7",
+    "wonCorners": "4",
+    "possessionPct": "50.4",
+    "saves": "0",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "51'",
+    "Goal",
+    "Goal! Bristol City 0, Stoke City 1. Bae Jun-Ho (Stoke City) left footed shot from the left side of the box to "
+   ],
+   [
+    "69'",
+    "Goal - Header",
+    "Goal! Bristol City 0, Stoke City 2. Bosun Lawal (Stoke City) header from the right side of the six yard box to"
+   ],
+   [
+    "78'",
+    "Goal",
+    "Goal! Bristol City 0, Stoke City 3. Justin Devenny (Stoke City) left footed shot from the centre of the box to"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-29T19:45:00Z|Burnley|Lincoln": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英冠",
+  "home": "Burnley",
+  "away": "Lincoln",
+  "res": [
+   1,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.5,
+    "ps": 0.4133,
+    "pnl": 1.5,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。另外有紅牌（50'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.3,
+    "ps": 0.2952,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4。打和本身就難估。另外有紅牌（50'），打亂咗比賽。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.95,
+    "ps": 0.2915,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。另外有紅牌（50'），打亂咗比賽。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.0,
+    "ps": 0.4958,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共射門 29 次、射正 7 次，兩個門將救咗 6 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。另外有紅牌（50'），打亂咗比賽。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.5042,
+    "pnl": 0.769,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 1 球，同模型估計一致。另外有紅牌（50'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.35,
+    "ps": 0.3651,
+    "pnl": 1.35,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。另外有紅牌（50'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.526,
+    "ps": 0.6349,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。另外有紅牌（50'），打亂咗比賽。模型估呢注有 63% 會中，即係本身都有 37% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "3",
+    "wonCorners": "4",
+    "possessionPct": "51.6",
+    "saves": "4",
+    "redCards": "1"
+   },
+   "a": {
+    "totalShots": "16",
+    "shotsOnTarget": "4",
+    "wonCorners": "3",
+    "possessionPct": "48.4",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "50'",
+    "Red Card",
+    "Second yellow card to Josh Cullen (Burnley) for a bad foul."
+   ],
+   [
+    "66'",
+    "Goal",
+    "Goal! Burnley 1, Lincoln City 0. Max Alleyne (Burnley) right footed shot from the centre of the box to the cen"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-29T19:45:00Z|Derby|Sheffield United": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英冠",
+  "home": "Derby",
+  "away": "Sheffield United",
+  "res": [
+   2,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.0,
+    "ps": 0.2791,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 4，雙方表現接近，細節決定勝負。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.4,
+    "ps": 0.2849,
+    "pnl": 2.4,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 4，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.35,
+    "ps": 0.436,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 4，雙方表現接近，細節決定勝負。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.4769,
+    "pnl": 0.87,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 8 次，但入咗 4 球。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.909,
+    "ps": 0.5231,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 8 次，入咗 4 球，屬於正常波動。模型估呢注有 52% 會中，即係本身都有 48% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.571,
+    "ps": 0.5875,
+    "pnl": 0.571,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 4，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.25,
+    "ps": 0.4125,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 4，雙方表現接近，細節決定勝負。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "4",
+    "wonCorners": "3",
+    "possessionPct": "42.7",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "4",
+    "wonCorners": "5",
+    "possessionPct": "57.3",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "44'",
+    "Penalty - Scored",
+    "Goal! Derby County 1, Sheffield United 0. Carlton Morris (Derby County) converts the penalty with a right foot"
+   ],
+   [
+    "45'",
+    "Goal - Header",
+    "Goal! Derby County 2, Sheffield United 0. Lars-Jørgen Salvesen (Derby County) header from very close range to "
+   ],
+   [
+    "62'",
+    "Goal",
+    "Goal! Derby County 2, Sheffield United 1. Jordan Ayew (Sheffield United) right footed shot from outside the bo"
+   ],
+   [
+    "80'",
+    "Goal - Volley",
+    "Goal! Derby County 2, Sheffield United 2. Ben Brereton (Sheffield United) right footed shot from very close ra"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "兩隊全場合共起腳成 28 次且把握力極高，夾埋得 8 次射正就換到 4 個入球，包括上半場尾段嘅十二碼打破僵局。攻門轉化效率高過平時，加上本身預測勝率得 52%，屬於典型嘅正常運氣波動輸波。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|Millwall|Portsmouth": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英冠",
+  "home": "Millwall",
+  "away": "Portsmouth",
+  "res": [
+   4,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.8,
+    "ps": 0.5013,
+    "pnl": 0.8,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 4，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.65,
+    "ps": 0.2775,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 4。打和本身就難估。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 4.5,
+    "ps": 0.2212,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.4667,
+    "pnl": 0.952,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 6 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.833,
+    "ps": 0.5333,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.741,
+    "ps": 0.527,
+    "pnl": 0.741,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 4，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.952,
+    "ps": 0.473,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 4 比 7，對手表現好啲，模型高估咗呢邊。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "14",
+    "shotsOnTarget": "7",
+    "wonCorners": "4",
+    "possessionPct": "58.7",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "13",
+    "shotsOnTarget": "4",
+    "wonCorners": "9",
+    "possessionPct": "41.3",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "32'",
+    "Penalty - Scored",
+    "Goal! Millwall 0, Portsmouth 1. Tyrese Shade (Portsmouth) converts the penalty with a right footed shot to the"
+   ],
+   [
+    "40'",
+    "Goal - Header",
+    "Goal! Millwall 1, Portsmouth 1. Jake Cooper (Millwall) header from very close range to the bottom left corner."
+   ],
+   [
+    "51'",
+    "Goal",
+    "Goal! Millwall 1, Portsmouth 2. Eoin Kenny (Portsmouth) left footed shot from the centre of the box to the bot"
+   ],
+   [
+    "80'",
+    "Goal - Header",
+    "Goal! Millwall 2, Portsmouth 2. Jake Cooper (Millwall) header from very close range to the top right corner. A"
+   ],
+   [
+    "85'",
+    "Goal",
+    "Goal! Millwall 3, Portsmouth 2. Taïryk Arconte (Millwall) left footed shot from very close range to the bottom"
+   ],
+   [
+    "90'",
+    "Goal - Volley",
+    "Goal! Millwall 4, Portsmouth 2. Taïryk Arconte (Millwall) left footed shot from a difficult angle on the left "
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "米禾爾全場控球接近六成，射正次數亦以 7 比 4 佔優，創造出較多實質威脅。雖然防線失誤兩度落後，但尾段憑角球高空優勢同持續施壓連入三球反勝，整體實力優勢符合賽前判斷。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|Norwich|Charlton": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英冠",
+  "home": "Norwich",
+  "away": "Charlton",
+  "res": [
+   1,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.541,
+    "ps": 0.6255,
+    "pnl": 0.5409999999999999,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 3 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.4,
+    "ps": 0.2197,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 3。打和本身就難估。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 5.75,
+    "ps": 0.1547,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 3，雙方表現接近，細節決定勝負。模型估呢注有 15% 會中，即係本身都有 85% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.645,
+    "ps": 0.5927,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共射門 30 次、射正 6 次，兩個門將救咗 5 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 59% 會中，即係本身都有 41% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.2,
+    "ps": 0.4073,
+    "pnl": 1.2,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 6 次，入咗 1 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 2.3,
+    "ps": 0.385,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 3，雙方表現接近，細節決定勝負。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.541,
+    "ps": 0.615,
+    "pnl": 0.541,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 3 比 3，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "22",
+    "shotsOnTarget": "3",
+    "wonCorners": "8",
+    "possessionPct": "51.1",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "8",
+    "shotsOnTarget": "3",
+    "wonCorners": "6",
+    "possessionPct": "48.9",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "36'",
+    "Goal",
+    "Goal! Norwich City 1, Charlton Athletic 0. Anthony Musaba (Norwich City) right footed shot from the centre of "
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-29T19:45:00Z|Swansea|QPR": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英冠",
+  "home": "Swansea",
+  "away": "QPR",
+  "res": [
+   2,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.952,
+    "ps": 0.456,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 4，雙方表現接近，細節決定勝負。模型估呢注有 46% 會中，即係本身都有 54% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.7,
+    "ps": 0.266,
+    "pnl": 2.7,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 6，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.85,
+    "ps": 0.278,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 6，雙方表現接近，細節決定勝負。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.59,
+    "pnl": 0.769,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 10 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.05,
+    "ps": 0.41,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 10 次，入咗 4 球，屬於正常波動。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.87,
+    "ps": 0.481,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 4，雙方表現接近，細節決定勝負。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.833,
+    "ps": 0.519,
+    "pnl": 0.833,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 6，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "19",
+    "shotsOnTarget": "6",
+    "wonCorners": "8",
+    "possessionPct": "59.4",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "10",
+    "shotsOnTarget": "4",
+    "wonCorners": "3",
+    "possessionPct": "40.6",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "25'",
+    "Own Goal",
+    "Own Goal by Melker Widell, Swansea City. Swansea City 0, Queens Park Rangers 1."
+   ],
+   [
+    "38'",
+    "Goal",
+    "Goal! Swansea City 1, Queens Park Rangers 1. Joseph Opoku (Swansea City) right footed shot from the centre of "
+   ],
+   [
+    "83'",
+    "Goal",
+    "Goal! Swansea City 2, Queens Park Rangers 1. Eom Ji-Sung (Swansea City) right footed shot from outside the box"
+   ],
+   [
+    "90'+1'",
+    "Goal",
+    "Goal! Swansea City 2, Queens Park Rangers 2. Harvey Vale (Queens Park Rangers) right footed shot from outside "
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "呢場賽前判斷好準確，兩隊夾埋有成 29 次射門同 10 次中目標，比賽節奏相當開放。雖然早段靠烏龍波開紀錄有少少運氣，但雙方攻勢冇停過，合共攻入 4 球順利開出大波。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|Watford|Wolves": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英冠",
+  "home": "Watford",
+  "away": "Wolves",
+  "res": [
+   0,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 4.5,
+    "ps": 0.1773,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 3，雙方表現接近，細節決定勝負。另外有紅牌（81'），打亂咗比賽。模型估呢注有 18% 會中，即係本身都有 82% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.95,
+    "ps": 0.2227,
+    "pnl": 2.95,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 4，對手其實唔差。另外有紅牌（81'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.741,
+    "ps": 0.6,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。另外有紅牌（81'），打亂咗比賽。模型估呢注有 60% 會中，即係本身都有 40% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.741,
+    "ps": 0.5703,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 7 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。另外有紅牌（81'），打亂咗比賽。模型估呢注有 57% 會中，即係本身都有 43% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.1,
+    "ps": 0.4297,
+    "pnl": 1.1,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 0 球，同模型估計一致。另外有紅牌（81'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 2.05,
+    "ps": 0.4351,
+    "pnl": 1.05,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 3，表現佔優。另外有紅牌（81'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.69,
+    "ps": 0.5649,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 4，雙方表現接近，細節決定勝負。另外有紅牌（81'），打亂咗比賽。模型估呢注有 56% 會中，即係本身都有 44% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "12",
+    "shotsOnTarget": "4",
+    "wonCorners": "4",
+    "possessionPct": "42",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "3",
+    "wonCorners": "8",
+    "possessionPct": "58",
+    "saves": "4",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "81'",
+    "Red Card",
+    "Second yellow card to Adam Armstrong (Wolverhampton Wanderers) for a bad foul."
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "兩隊全場加埋得 7 次射正兼且把握力欠佳，臨門一腳完全交唔出功課搞到一球都冇。客隊雖然控球同射門佔優，但 81 分鐘食紅牌打少個直接打亂尾段爭勝節奏，兩注輸波都屬於運氣同戰局波動。",
+   "lesson": "呢場唔使改。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|West Brom|Preston": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英冠",
+  "home": "West Brom",
+  "away": "Preston",
+  "res": [
+   0,
+   6
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.5,
+    "ps": 0.6736,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "模型估錯",
+    "why": "射正 2 比 9，對手表現好啲，模型高估咗呢邊。模型估呢注有 67% 會中，即係本身都有 33% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.3,
+    "ps": 0.2036,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 9。打和本身就難估。模型估呢注有 20% 會中，即係本身都有 80% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 6.5,
+    "ps": 0.1228,
+    "pnl": 5.5,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 9 比 2，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.581,
+    "pnl": 0.952,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 6 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.8,
+    "ps": 0.419,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 2.35,
+    "ps": 0.3769,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 9，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.526,
+    "ps": 0.6231,
+    "pnl": 0.526,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 9 比 2，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "14",
+    "shotsOnTarget": "2",
+    "wonCorners": "8",
+    "possessionPct": "67",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "9",
+    "wonCorners": "7",
+    "possessionPct": "33",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "22'",
+    "Goal",
+    "Goal! West Bromwich Albion 0, Preston North End 1. Greg Docherty (Preston North End) left footed shot from the"
+   ],
+   [
+    "32'",
+    "Goal - Header",
+    "Goal! West Bromwich Albion 0, Preston North End 2. Lewis Gibson (Preston North End) header from very close ran"
+   ],
+   [
+    "36'",
+    "Goal",
+    "Goal! West Bromwich Albion 0, Preston North End 3. Alfie Devine (Preston North End) left footed shot from outs"
+   ],
+   [
+    "42'",
+    "Goal",
+    "Goal! West Bromwich Albion 0, Preston North End 4. Thierry Small (Preston North End) left footed shot from the"
+   ],
+   [
+    "57'",
+    "Goal",
+    "Goal! West Bromwich Albion 0, Preston North End 5. Delano Burgzorg (Preston North End) left footed shot from t"
+   ],
+   [
+    "75'",
+    "Goal",
+    "Goal! West Bromwich Albion 0, Preston North End 6. Jusef Erabi (Preston North End) left footed shot from the l"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "主勝輸波主要係賽前判斷高估咗西布朗，佢哋雖然空有 67% 控球但射正得 2 次，防線更被普雷斯頓 9 次射正入 6 球徹底打爆，並非單純運氣問題。而大波推介就中得好穩陣，普雷斯頓極高嘅把握力單邊已經輕鬆打穿 2.5 球門檻。",
+   "lesson": "下次要提防低水主隊嘅防守隱患，唔好單憑表面實力同主場優勢過度高估主勝機率。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|AFC Wimbledon|Luton": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "AFC Wimbledon",
+  "away": "Luton",
+  "res": [
+   1,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 6.0,
+    "ps": 0.1383,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 9，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 14% 會中，即係本身都有 86% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.9,
+    "ps": 0.1852,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 9。打和本身就難估。模型估呢注有 19% 會中，即係本身都有 81% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.455,
+    "ps": 0.6765,
+    "pnl": 0.45500000000000007,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 9 比 2，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.53,
+    "ps": 0.6423,
+    "pnl": 0.53,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.4,
+    "ps": 0.3577,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 36% 會中，即係本身都有 64% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 1.5,
+    "o": 1.645,
+    "ps": 0.5451,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 2 比 9，對手表現好啲，模型高估咗呢邊。模型估呢注有 55% 會中，即係本身都有 45% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -1.5,
+    "o": 2.1,
+    "ps": 0.4549,
+    "pnl": 1.1,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 9 比 2，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "8",
+    "shotsOnTarget": "2",
+    "wonCorners": "3",
+    "possessionPct": "39.9",
+    "saves": "6",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "9",
+    "wonCorners": "4",
+    "possessionPct": "60.1",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "7'",
+    "Goal",
+    "Nahki Wells (Luton Town) Goal at 7'"
+   ],
+   [
+    "42'",
+    "Goal",
+    "Nahki Wells (Luton Town) Goal at 42'"
+   ],
+   [
+    "61'",
+    "Goal",
+    "Nahki Wells (Luton Town) Goal at 61'"
+   ],
+   [
+    "68'",
+    "Goal",
+    "Harry Cornick (AFC Wimbledon) Goal at 68'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "盧頓成場波形勢佔盡上風，控球率達六成而且射正次數以 9 比 2 壓制對手。前鋒 Wells 開波早段就入波兼個人戴帽，兩隊夾埋錄得 11 次射正入咗 4 球，客勝同大波嘅預測都完全符合實力差距同賽事走勢。",
+   "lesson": "呢場唔使改。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|Blackpool|Bradford": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "Blackpool",
+  "away": "Bradford",
+  "res": [
+   0,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 4.4,
+    "ps": 0.2512,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。另外有紅牌（14'），打亂咗比賽。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.7,
+    "ps": 0.2666,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 8。打和本身就難估。另外有紅牌（14'），打亂咗比賽。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.769,
+    "ps": 0.4822,
+    "pnl": 0.7689999999999999,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 1，表現佔優。另外有紅牌（14'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.909,
+    "ps": 0.5578,
+    "pnl": 0.909,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 9 次，入咗 3 球，同模型估計一致。另外有紅牌（14'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.833,
+    "ps": 0.4422,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 9 次，入咗 3 球，屬於正常波動。另外有紅牌（14'），打亂咗比賽。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 2.0,
+    "ps": 0.4364,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 1 比 8，對手表現好啲，模型高估咗呢邊。另外有紅牌（14'），打亂咗比賽。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.714,
+    "ps": 0.5636,
+    "pnl": 0.714,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 1，表現佔優。另外有紅牌（14'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "4",
+    "shotsOnTarget": "1",
+    "wonCorners": "3",
+    "possessionPct": "34.6",
+    "saves": "5",
+    "redCards": "1"
+   },
+   "a": {
+    "totalShots": "22",
+    "shotsOnTarget": "8",
+    "wonCorners": "13",
+    "possessionPct": "65.4",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "14'",
+    "Red Card",
+    "Albie Morgan (Blackpool) Red Card at 14'"
+   ],
+   [
+    "22'",
+    "Goal",
+    "Callum Connolly (Bradford City) Goal at 22'"
+   ],
+   [
+    "45'",
+    "Goal",
+    "Stephen Humphrys (Bradford City) Goal at 45'"
+   ],
+   [
+    "67'",
+    "Goal",
+    "George Lapslie (Bradford City) Goal at 67'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "主隊開賽 14 分鐘就染紅少打一人，係左右比賽走勢嘅極大運氣因素。客隊喺多打一人下全面壓制，錄得 22 次射門同 8 次射正並攻入 3 球，帶動讓球客勝同大波順利過關。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|Bromley|Oxford": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "Bromley",
+  "away": "Oxford",
+  "res": [
+   2,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 5.0,
+    "ps": 0.1959,
+    "pnl": 4.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 5，表現佔優。另外有紅牌（78'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.2,
+    "ps": 0.2315,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 5。打和本身就難估。另外有紅牌（78'），打亂咗比賽。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.606,
+    "ps": 0.5726,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 5 比 5，雙方表現接近，細節決定勝負。另外有紅牌（78'），打亂咗比賽。模型估呢注有 57% 會中，即係本身都有 43% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.69,
+    "ps": 0.5588,
+    "pnl": 0.69,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 10 次，入咗 3 球，同模型估計一致。另外有紅牌（78'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.1,
+    "ps": 0.4412,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 10 次，入咗 3 球，屬於正常波動。另外有紅牌（78'），打亂咗比賽。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 2.25,
+    "ps": 0.3999,
+    "pnl": 1.25,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 5，表現佔優。另外有紅牌（78'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.571,
+    "ps": 0.6001,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 5，雙方表現接近，細節決定勝負。另外有紅牌（78'），打亂咗比賽。模型估呢注有 60% 會中，即係本身都有 40% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "17",
+    "shotsOnTarget": "5",
+    "wonCorners": "5",
+    "possessionPct": "37.6",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "5",
+    "wonCorners": "7",
+    "possessionPct": "62.4",
+    "saves": "3",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "30'",
+    "Goal",
+    "Tyler Goodrham (Oxford United) Goal at 30'"
+   ],
+   [
+    "76'",
+    "Goal",
+    "Michael Cheek (Bromley) Goal at 76'"
+   ],
+   [
+    "78'",
+    "Red Card",
+    "Mark Harris (Oxford United) Red Card at 78'"
+   ],
+   [
+    "90'+3'",
+    "Goal",
+    "Nicke Kabamba (Bromley) Goal at 90'+3'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "客隊雖然控球率過六成兼且先開紀錄，但布朗利全場射門仲多過牛津聯，雙方射正其實都係五五開。最致命係客隊喺被追平之後兩分鐘就食紅牌打少個，直接打亂局勢兼補時被絕殺，輸波好大程度係受突發紅牌嘅負面運氣影響。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|Cambridge|Doncaster": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "Cambridge",
+  "away": "Doncaster",
+  "res": [
+   1,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.15,
+    "ps": 0.4615,
+    "pnl": 1.15,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 5，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.35,
+    "ps": 0.288,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 5。打和本身就難估。模型估呢注有 29% 會中，即係本身都有 71% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.4,
+    "ps": 0.2505,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 6，雙方表現接近，細節決定勝負。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.0,
+    "ps": 0.4769,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共射門 25 次、射正 11 次，兩個門將救咗 10 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.741,
+    "ps": 0.5231,
+    "pnl": 0.741,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 11 次，但入咗 1 球。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.05,
+    "ps": 0.4441,
+    "pnl": 1.05,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 5，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.69,
+    "ps": 0.5559,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 6，雙方表現接近，細節決定勝負。模型估呢注有 56% 會中，即係本身都有 44% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "6",
+    "wonCorners": "6",
+    "possessionPct": "58.2",
+    "saves": "5",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "5",
+    "wonCorners": "2",
+    "possessionPct": "41.8",
+    "saves": "5",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "68'",
+    "Goal",
+    "Ben Knight (Cambridge United) Goal at 68'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-29T19:45:00Z|Leyton Orient|Leicester": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "Leyton Orient",
+  "away": "Leicester",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.7,
+    "ps": 0.2096,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 5，雙方表現接近，細節決定勝負。模型估呢注有 21% 會中，即係本身都有 79% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.85,
+    "ps": 0.2344,
+    "pnl": 2.85,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 5，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.909,
+    "ps": 0.556,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 5 比 5，雙方表現接近，細節決定勝負。模型估呢注有 56% 會中，即係本身都有 44% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.556,
+    "ps": 0.671,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "運氣",
+    "why": "兩隊合共射門 24 次、射正 10 次，兩個門將救咗 7 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 67% 會中，即係本身都有 33% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.35,
+    "ps": 0.329,
+    "pnl": 1.35,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 10 次，但入咗 2 球。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.87,
+    "ps": 0.4683,
+    "pnl": 0.87,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 5，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.833,
+    "ps": 0.5317,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 5，雙方表現接近，細節決定勝負。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "16",
+    "shotsOnTarget": "5",
+    "wonCorners": "8",
+    "possessionPct": "34.7",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "8",
+    "shotsOnTarget": "5",
+    "wonCorners": "2",
+    "possessionPct": "65.3",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "46'",
+    "Goal",
+    "Dane Scarlett (Leyton Orient) Goal at 46'"
+   ],
+   [
+    "90'",
+    "Goal",
+    "Jayden Joseph (Leicester City) Goal at 90'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "大波輸主要係運氣差，兩隊夾埋有 24 次射門兼 10 次射正，無奈兩邊門將合共救咗 7 球，把握力太低搞到開細。客勝輸就屬正常波動，李斯特城雖然控球超過六成半，但射正同對手一樣得 5 次，主隊攻勢甚至更多，客隊去到 90 分鐘先追和。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|Plymouth|Milton Keynes Dons": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "Plymouth",
+  "away": "Milton Keynes Dons",
+  "res": [
+   1,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.55,
+    "ps": 0.3914,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.6,
+    "ps": 0.2681,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 7。打和本身就難估。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.6,
+    "ps": 0.3405,
+    "pnl": 1.6,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 4，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.645,
+    "ps": 0.5747,
+    "pnl": 0.645,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 3 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.15,
+    "ps": 0.4253,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.5,
+    "ps": 0.6159,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 4 比 7，對手表現好啲，模型高估咗呢邊。模型估呢注有 62% 會中，即係本身都有 38% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.4,
+    "ps": 0.3841,
+    "pnl": 1.4,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 4，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "15",
+    "shotsOnTarget": "4",
+    "wonCorners": "9",
+    "possessionPct": "56",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "16",
+    "shotsOnTarget": "7",
+    "wonCorners": "5",
+    "possessionPct": "44",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "30'",
+    "Goal",
+    "Aaron Collins (Milton Keynes Dons) Goal at 30'"
+   ],
+   [
+    "36'",
+    "Goal",
+    "Aaron Collins (Milton Keynes Dons) Goal at 36'"
+   ],
+   [
+    "87'",
+    "Goal",
+    "Mathias Ross (Plymouth Argyle) Goal at 87'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-29T19:45:00Z|Sheffield Weds|Mansfield": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "Sheffield Weds",
+  "away": "Mansfield",
+  "res": [
+   5,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.15,
+    "ps": 0.3809,
+    "pnl": 1.15,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 9 比 7，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.7,
+    "ps": 0.2709,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 9 比 7。打和本身就難估。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.1,
+    "ps": 0.3483,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 9，雙方表現接近，細節決定勝負。模型估呢注有 35% 會中，即係本身都有 65% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.556,
+    "ps": 0.6408,
+    "pnl": 0.556,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 16 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.35,
+    "ps": 0.3592,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 16 次，比賽好開放，模型低估咗入球。模型估呢注有 36% 會中，即係本身都有 64% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.05,
+    "ps": 0.4332,
+    "pnl": 1.05,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 9 比 7，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.69,
+    "ps": 0.5668,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 9，雙方表現接近，細節決定勝負。模型估呢注有 57% 會中，即係本身都有 43% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "21",
+    "shotsOnTarget": "9",
+    "wonCorners": "4",
+    "possessionPct": "62.1",
+    "saves": "7",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "7",
+    "wonCorners": "6",
+    "possessionPct": "37.9",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "34'",
+    "Goal",
+    "Jordi Liongola (Sheffield Wednesday) Goal at 34'"
+   ],
+   [
+    "56'",
+    "Goal",
+    "Ricardo Santos (Sheffield Wednesday) Goal at 56'"
+   ],
+   [
+    "65'",
+    "Goal",
+    "Louie Barry (Sheffield Wednesday) Goal at 65'"
+   ],
+   [
+    "69'",
+    "Goal",
+    "Billy Mitchell (Sheffield Wednesday) Goal at 69'"
+   ],
+   [
+    "75'",
+    "Goal",
+    "Louie Barry (Sheffield Wednesday) Goal at 75'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "賽前判斷相當準確，兩隊全場合共錄得 36 次射門同 16 次射正，進攻節奏同交鋒意欲都好高。主隊把握力極佳單方面轟入 5 球，開出大波係實至名歸，並非單靠運氣。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|Stockport|Huddersfield": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "Stockport",
+  "away": "Huddersfield",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.1,
+    "ps": 0.4462,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 4，雙方表現接近，細節決定勝負。另外有紅牌（54'），打亂咗比賽。模型估呢注有 45% 會中，即係本身都有 55% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.55,
+    "ps": 0.2845,
+    "pnl": 2.55,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 2，表現佔優。另外有紅牌（54'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.3,
+    "ps": 0.2693,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 2，雙方表現接近，細節決定勝負。另外有紅牌（54'），打亂咗比賽。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.714,
+    "ps": 0.5099,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共只射正 6 次，比賽比預期悶，模型高估咗入球。另外有紅牌（54'），打亂咗比賽。模型估呢注有 51% 會中，即係本身都有 49% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.05,
+    "ps": 0.4901,
+    "pnl": 1.05,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 6 次，入咗 2 球，同模型估計一致。另外有紅牌（54'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.0,
+    "ps": 0.4438,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 4，雙方表現接近，細節決定勝負。另外有紅牌（54'），打亂咗比賽。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.714,
+    "ps": 0.5562,
+    "pnl": 0.714,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 2，表現佔優。另外有紅牌（54'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "6",
+    "shotsOnTarget": "2",
+    "wonCorners": "3",
+    "possessionPct": "53.4",
+    "saves": "3",
+    "redCards": "2"
+   },
+   "a": {
+    "totalShots": "14",
+    "shotsOnTarget": "4",
+    "wonCorners": "5",
+    "possessionPct": "46.6",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "36'",
+    "Goal",
+    "Jack Diamond (Stockport County) Goal at 36'"
+   ],
+   [
+    "54'",
+    "Red Card",
+    "Kyron Gordon (Stockport County) Red Card at 54'"
+   ],
+   [
+    "90'+3'",
+    "Goal",
+    "Joseph Taylor (Huddersfield Town) Goal at 90'+3'"
+   ],
+   [
+    "90'+6'",
+    "Red Card",
+    "Ryan Glover (Stockport County) Red Card at 90'+6'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-29T19:45:00Z|Wigan|Notts County": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "Wigan",
+  "away": "Notts County",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.1,
+    "ps": 0.3157,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 3，雙方表現接近，細節決定勝負。模型估呢注有 32% 會中，即係本身都有 68% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.15,
+    "ps": 0.2892,
+    "pnl": 2.15,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 3 比 2，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.4,
+    "ps": 0.3951,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 2，雙方表現接近，細節決定勝負。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 2.15,
+    "ps": 0.4848,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共只射正 5 次，比賽比預期悶，模型高估咗入球。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.645,
+    "ps": 0.5152,
+    "pnl": 0.645,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 5 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.571,
+    "ps": 0.585,
+    "pnl": 0.571,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 2 比 3，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.25,
+    "ps": 0.415,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 2，雙方表現接近，細節決定勝負。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "2",
+    "wonCorners": "4",
+    "possessionPct": "53.3",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "3",
+    "wonCorners": "6",
+    "possessionPct": "46.7",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "36'",
+    "Goal",
+    "Rory Finneran (Notts County) Goal at 36'"
+   ],
+   [
+    "90'+5'",
+    "Goal",
+    "Morgan Fox (Wigan Athletic) Goal at 90'+5'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
+ },
+ "football|2026-12-29T19:45:00Z|Wycombe|Stevenage": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "Wycombe",
+  "away": "Stevenage",
+  "res": [
+   4,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.714,
+    "ps": 0.5142,
+    "pnl": 0.714,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 1，表現佔優。另外有紅牌（44'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.85,
+    "ps": 0.2651,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 1。打和本身就難估。另外有紅牌（44'），打亂咗比賽。模型估呢注有 27% 會中，即係本身都有 73% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 4.7,
+    "ps": 0.2207,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 6，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。另外有紅牌（44'），打亂咗比賽。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.5153,
+    "pnl": 0.87,
+    "rec": 1,
+    "tag": "中得有啲運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 4 球。另外有紅牌（44'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.4847,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "兩隊合共只射正 7 次，但入咗 4 球，入波效率異常地高。另外有紅牌（44'），打亂咗比賽。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.645,
+    "ps": 0.5659,
+    "pnl": 0.645,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 1，表現佔優。另外有紅牌（44'），打亂咗比賽。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 2.1,
+    "ps": 0.4341,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 1 比 6，對手表現好啲，模型高估咗呢邊。另外有紅牌（44'），打亂咗比賽。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "18",
+    "shotsOnTarget": "6",
+    "wonCorners": "7",
+    "possessionPct": "54",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "2",
+    "shotsOnTarget": "1",
+    "wonCorners": "3",
+    "possessionPct": "46",
+    "saves": "2",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "44'",
+    "Red Card",
+    "Terry Taylor (Stevenage) Red Card at 44'"
+   ],
+   [
+    "45'+1'",
+    "Goal",
+    "Jayden Wareham (Wycombe Wanderers) Goal at 45'+1'"
+   ],
+   [
+    "52'",
+    "Goal",
+    "Emre Tezgel (Wycombe Wanderers) Goal at 52'"
+   ],
+   [
+    "75'",
+    "Goal",
+    "Jamie Mullins (Wycombe Wanderers) Goal at 75'"
+   ],
+   [
+    "79'",
+    "Goal",
+    "Daniel Harvie (Wycombe Wanderers) Goal at 79'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "賽前睇好主隊贏波同讓球判斷非常準確，Wycombe 全場射門 18 比 2 兼射正 6 比 1 完全壓制對手。不過客隊喺 44 分鐘食紅牌令局勢一面倒，加上兩隊合共得 7 次射正就入咗 4 球，令大 2.5 順利開出帶有唔少紅牌同把握力好嘅運氣成分。",
+   "lesson": "大波雖然收錢但兩隊合共射正次數偏少，下次分析大細要留意呢場係受紅牌影響打亂，唔好過分高估雙方真實攻力。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|Middlesbrough|Bolton": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英冠",
+  "home": "Middlesbrough",
+  "away": "Bolton",
+  "res": [
+   3,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.339,
+    "ps": 0.7099,
+    "pnl": 0.33899999999999997,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 4，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 5.5,
+    "ps": 0.1763,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 8 比 4。打和本身就難估。模型估呢注有 18% 會中，即係本身都有 82% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 8.0,
+    "ps": 0.1139,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 11% 會中，即係本身都有 89% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.5,
+    "ps": 0.6697,
+    "pnl": 0.5,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 12 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.63,
+    "ps": 0.3303,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 12 次，比賽好開放，模型低估咗入球。模型估呢注有 33% 會中，即係本身都有 67% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 1.833,
+    "ps": 0.5005,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 8 比 4，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.833,
+    "ps": 0.4995,
+    "pnl": 0.833,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 8，對手其實唔差。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "21",
+    "shotsOnTarget": "8",
+    "wonCorners": "5",
+    "possessionPct": "70.2",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "14",
+    "shotsOnTarget": "4",
+    "wonCorners": "6",
+    "possessionPct": "29.8",
+    "saves": "5",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "32'",
+    "Goal",
+    "Goal! Middlesbrough 1, Bolton Wanderers 0. Tommy Conway (Middlesbrough) right footed shot from the right side "
+   ],
+   [
+    "39'",
+    "Goal - Header",
+    "Goal! Middlesbrough 1, Bolton Wanderers 1. Chris Forino (Bolton Wanderers) header from very close range to the"
+   ],
+   [
+    "65'",
+    "Goal",
+    "Goal! Middlesbrough 2, Bolton Wanderers 1. Amario Cozier-Duberry (Middlesbrough) left footed shot from the cen"
+   ],
+   [
+    "68'",
+    "Goal",
+    "Goal! Middlesbrough 3, Bolton Wanderers 1. Sebastian Berhalter (Middlesbrough) right footed shot from very clo"
+   ],
+   [
+    "81'",
+    "Goal - Volley",
+    "Goal! Middlesbrough 3, Bolton Wanderers 2. Chris Forino (Bolton Wanderers) right footed shot from the centre o"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "米杜士堡全場控球率超過七成兼有 21 次射門，完全控制戰局，賽前睇好主勝同大波嘅判斷非常準確。兩隊夾埋錄得 12 次射正並合共攻入 5 球，進攻表現同數據完全吻合預期，係憑實力同推算穩陣贏出，絕非靠運。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T19:45:00Z|Barnsley|Burton": {
+  "sp": "football",
+  "utc": "2026-12-29T19:45:00Z",
+  "lg": "英甲",
+  "home": "Barnsley",
+  "away": "Burton",
+  "res": [
+   4,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.833,
+    "ps": 0.6012,
+    "pnl": 0.833,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 2，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.0,
+    "ps": 0.2196,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 2。打和本身就難估。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.85,
+    "ps": 0.1792,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 2 比 7，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 18% 會中，即係本身都有 82% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.57,
+    "ps": 0.6226,
+    "pnl": 0.57,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 9 次，入咗 5 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.35,
+    "ps": 0.3774,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 9 次，入咗 5 球，屬於正常波動。模型估呢注有 38% 會中，即係本身都有 62% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.769,
+    "ps": 0.5259,
+    "pnl": 0.769,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 2，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.952,
+    "ps": 0.4741,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 2 比 7，對手表現好啲，模型高估咗呢邊。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "16",
+    "shotsOnTarget": "7",
+    "wonCorners": "2",
+    "possessionPct": "56.4",
+    "saves": "1",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "5",
+    "shotsOnTarget": "2",
+    "wonCorners": "2",
+    "possessionPct": "43.6",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "7'",
+    "Goal",
+    "Mackenzie Kirk (Barnsley) Goal at 7'"
+   ],
+   [
+    "49'",
+    "Goal",
+    "Kyran Lofthouse (Burton Albion) Goal at 49'"
+   ],
+   [
+    "55'",
+    "Goal",
+    "Mackenzie Kirk (Barnsley) Goal at 55'"
+   ],
+   [
+    "71'",
+    "Goal",
+    "Cameron McGeehan (Barnsley) Goal at 71'"
+   ],
+   [
+    "90'+4'",
+    "Goal",
+    "Ziyad Larkeche (Barnsley) Goal at 90'+4'"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "賽前睇好主勝嘅判斷好準確，班士利全場壓住對手打，射門比率係懸殊嘅 16 比 5，射正亦有 7 比 2。雖然下半場初段一度被追和，但好快再入波拉開比數，成場掌控戰局，係純實力壓制嘅穩陣勝仗。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
  }
 }
