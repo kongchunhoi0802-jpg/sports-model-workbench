@@ -77733,101 +77733,6 @@
   "arena_asof": "2026-12-29 08:29 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-29（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英冠　主隊 Watford 對 客隊 Wolves，開賽 UTC 2026-12-29T19:45:00Z\n本地模型預期入球：主 1.3　客 1.88\n- 勝負 主勝 ：賠率 5.5，莊家隱含 17.3%，融合模型 15.1%\n- 勝負 和 ：賠率 4.3，莊家隱含 22.1%，融合模型 20.6%\n- 勝負 客勝 ：賠率 1.571，莊家隱含 60.6%，融合模型 64.3%\n- 大小 大 2.5：賠率 1.667，莊家隱含 56.9%，融合模型 56.8%\n- 大小 小 2.5：賠率 2.2，莊家隱含 43.1%，融合模型 43.2%\n- 讓球 主 0.5：賠率 2.35，莊家隱含 39.4%，融合模型 36.9%\n- 讓球 客 -0.5：賠率 1.526，莊家隱含 60.6%，融合模型 63.1%\n本系統過往實盤（模型推介）：大小 實盤 181 注、回報 -8.6%（已暫停推介）；勝負 實盤 102 注、回報 -8.5%（已暫停推介）；讓球 實盤 76 注、回報 +5.9%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到預期入球唔算高、有機會出現紅牌嘅比賽，大球要保守啲。 / 下次要留意兩隊實際射正次數同比賽節奏，射正太少嘅悶戰就唔好咁有信心捧大。 / 下次留意兩隊實際射中目標嘅能力，特別係客隊攻勢多但冇威脅，就唔好盲捧大波。 / 面對呢類主隊有控球優勢但射正效率偏低嘅對賽，下次要審慎啲計大球，唔好單靠主隊贏面去推高總入球預期。\n莊家 DraftKings：ml [5.5, 4.3, 1.5714285714285714]；sp [0.5, 2.35, 1.526315789473684]；tot [2.5, 1.6666666666666665, 2.2]\n莊家 Unibet (SE)：ml [5.8, 4.2, 1.51]；tot [2.5, 1.62, 2.18]\n莊家 LeoVegas (SE)：ml [6.1, 4.4, 1.55]；tot [2.5, 1.62, 2.18]\n莊家 Unibet (FR)：ml [5.4, 4.0, 1.42]\n莊家 PMU (FR)：ml [5.4, 3.95, 1.45]；tot [2.5, 1.54, 2.06]\n莊家 Unibet (NL)：ml [5.5, 4.0, 1.5]；tot [2.5, 1.62, 2.18]\n莊家 Betclic (FR)：ml [5.5, 4.1, 1.44]\n莊家 Codere (IT)：ml [6.0, 4.3, 1.51]；tot [2.5, 1.65, 2.06]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。另外每條事實都要喺 tot 寫對【兩隊合計總入球（NBA 係總分）】嘅影響 [最低,最高]，正數＝總數會多啲（偏大），負數＝總數會少啲（偏細）：前鋒缺陣通常係負數，後衛或門將缺陣通常係正數，因為對手會入多啲；影響唔到總數就寫 [0,0]。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"ou_why\":\"1-2 句，只講總入球／總分點解偏大或者偏細（攻防缺陣、節奏、近期入球失球），唔好講邊隊贏\",\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"tot\":[對總數影響最低,最高],\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Phil Parkinson heaps praise on his Wrexham side as they move closer to playoff places\nESPN 新聞標題：Wrexham boost playoff chances with battling 2-1 win over Stoke\nESPN 新聞標題：Burnley back under transfer embargo for late accounts\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵及停賽**\n[2026-12-28｜Shropshire Star] 屈福特傷兵：Ngakia、Zemura、Coulibaly、Maamma、Kjerrumgaard、Baah 缺陣（[2026-12-27｜Sports Mole] 另有 Bola 缺陣）；停賽：搵唔到。\n[2026-12-27｜Sports Mole] 狼隊傷兵：Djiga、Krejčí、Jordan James、Jiménez 缺陣（[2026-12-28｜ToffeeWeb] 另有 Konan 缺陣）；停賽：搵唔到。\n\n**已公佈或預計首發**\n[2026-12-28｜AllTimeScores] 已公佈首發：搵唔到（賽前約一小時公佈）。\n[2026-12-28｜Sportsgambler] 預計屈福特（5-4-1）：Ravaglia；Traoré、Keben、Pollock、Mlačić、Diatta；Vata、Bove、Kyprianou、Kayembe；Boadu。預計狼隊（4-2-3-1）：Sá；Tchatchoua、Mosquera、Toti、Bueno；Munetsi、André；Mané、Fer López、Saïd；Armstrong。\n\n**換教練或輪換**\n換教練：近兩星期搵唔到（無新變動）。\n[2026-12-28｜All Football] 狼隊主帥 Peixoto 表示將會輪換，因 Fer López 呈疲態。\n[2026-12-27｜Sports Mole] 屈福特或調整中場，Diatta 及 Payero 候命。\n\n**最近 5 場成績及狀態**\n[2026-12-28｜ToffeeWeb] 屈福特：近 5 場 1勝2和2負，上輪 4-4 和樸茨茅夫，暫排第20位。\n[2026-12-28｜World Football News] 狼隊：近 5 場 2勝2和1負，近 3 場不勝（上輪 2-2 和史雲斯），暫排第2位。\n\n**其他重要新聞**\n[2026-12-28｜Wolves 官網] 狼隊前鋒 Jiménez 傷癒重返草地恢復訓練。\n[2026-12-17｜Goal.com] 日本財團正深入洽購屈福特，傳或邀森保一執教。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」25 次，中 11 次（44%），每注平均回報 +47%。 你信心「低」嘅傾向 32 注，平均回報 -25%。 你信心「低至中」嘅傾向 48 注，平均回報 +11%。 你信心「中」嘅傾向 10 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 149 場嘅勝負機會率比市場差（平均 log loss 差 +0.000，負數代表好過市場）。你否決過 9 注精選，其中 3 注其實贏咗，如果照買 -3.2 注（負數代表你嘅否決幫到手）。"
  },
- "football|2026-12-29T19:45:00Z|Blackpool|Bradford": {
-  "summary": "黑池近 5 場不勝深陷降班區，雖有主力射手 Dion Charles 解禁復出提升攻力，但中場 T. Wright 依然傷缺。巴拉福特排名前列作客讓半球，近況穩定但作客攻力並不算突出，兩隊預期入球總和偏低。",
-  "risk": "黑池護級壓力極大且主帥賽前強調爭勝，前鋒 Charles 復出可能激活攻線，若早段破門或令比賽節奏失控。",
-  "src": [
-   {
-    "t": "forebet.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKh7bekIWfjKSeUZHC5xT5QSjVmC2GEXzB_yddtLeny9t35st2_t4wNIS2owprZpTTdy_249ieO5rjC1BO9VtXbc6lPrtzdeYBf6T87Gl7IDW4pyes01ZpnbbNsvpnAxLxve79_fhfF0SzVpHRq9XEaqikYFW3-jUcuTrId88id2o="
-   },
-   {
-    "t": "thetelegraphandargus.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdabjFDMAcmn1Fw7cfa_0w5zjXKX3vYgplJTuPPzQDlHCWAeknEz94JhHwAI9xfuMw4DZ3NqDDoYc7YJBfAc9UdmTuEMZq3XhfLlZJm-wMnCwtXGlgwviovzHK44Y-616wKVm5XsP32tiWpLykqivvNh6HzlVwNviDP_oj_UhUcrClKgYSpboZJZvtXEN-080vX0y9g7_F7cSZj4ob_jdksbA="
-   },
-   {
-    "t": "blackpoolgazette.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8WljxbyGJ7cULS_r9QUbxF1W-Pmt_M-_GHGayq3m_nf6kdWrazcvPs6CpUaRpOte0FXR9GTpv5fVhyeGnCdKGnfFVUAXa9wAhkSaCkxMnbmlt4DQbMTvYoX9Ms_inY3NhTualPJFEGNwWk1r4UBsyZc3qyNxIR4BDaFx8ZGEzeenCKYVzrIuxWvfFk-5lTpXKOWzJOEwBXCzQROLQsue_OlnmcRGnZczFUxKFMblpQe21"
-   },
-   {
-    "t": "theguardian.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4TknluB2rGuQTZ_YfkFmhyY5kfySap3eCiJGG1XRaOIrf_HZUiOFHxY3NVk7RsZzSsBnoTFUajNa-M3eSFMrq0038UxdFhjU47OxzudvX8Ji53wWWDCxMt8nFOkht59K5XAnuFhcAUz2B63dAcZ0-6qpFXGYdLKJ8Sc2PBAGmcbc="
-   }
-  ],
-  "p3": [
-   0.26,
-   0.27,
-   0.47
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-29 11:55 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "黑池近 5 場僅得 2 和 3 負狀態低迷，即使主力射手解禁復出，面對作客前六位穩健的巴拉福特，賠率 3.65 未見顯著值博空間。",
-   "m": "勝負",
-   "o": 3.65,
-   "ev": -0.1003,
-   "ps": 0.2465
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.485
-  },
-  "ou_why": "本地模型合計預期入球僅 1.72 球，加上雙方中場皆有傷損，客隊作客踢法傾向穩陣，入球數字偏向緊湊。",
-  "flags": [
-   {
-    "fact": "黑池射手 Dion Charles 避戰母會後解禁復出預計正選",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 +0.1 至 +0.2 球",
-    "tot": [
-     0.1,
-     0.2
-    ],
-    "src": "Blackpool Gazette",
-    "date": "2026-12-28",
-    "ok": true
-   },
-   {
-    "fact": "黑池中場 T. Wright 大腿肌肉撕裂缺陣",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.1 球",
-    "tot": [
-     -0.1,
-     -0.05
-    ],
-    "src": "Forebet",
-    "date": "2026-12-29",
-    "ok": true
-   },
-   {
-    "fact": "巴拉福特中場 B. Pointon 膝傷缺陣",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.1 球",
-    "tot": [
-     -0.1,
-     -0.05
-    ],
-    "src": "Forebet",
-    "date": "2026-12-29",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-29 11:55 HKT",
-   "odds": []
-  }
- },
  "football|2026-12-29T19:45:00Z|Bromley|Oxford": {
   "summary": "布羅姆利近 6 輪不勝深陷聯賽榜尾，攻守失衡；客隊牛津聯高居第 3 位，更迎來中場主力班拿根解禁復出。雙方實力存在明顯差距，盤口與融合模型高度吻合，客隊受熱程度合理但值博率不算突出。",
   "risk": "牛津聯新帥艾朗藍斯接任不久戰術仍待磨合，加上作客若未能及早打破僵局容易陷入悶局。",
@@ -78341,5 +78246,315 @@
    "asof": "2026-12-29 17:54 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-29T19:45:00Z|Blackpool|Bradford": {
+  "summary": "黑池近10場聯賽未嘗一勝深陷降班區，後防線遭遇毀滅性傷病潮，多名主力中後衛同邊衛缺陣；巴拉福特位列第6爭取升班，雖然中場Sarcevic停賽，但攻守整體性及近況遠勝主隊，作客讓平半至半球合理反映實力差距。",
+  "risk": "黑池前鋒Dion Charles解禁復出，若巴拉福特輪換球員未能及時入局，主隊有機會偷得入球死守搶分。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1oBzN0EKFdB28v2ilOw99MjYdXzMZkdwlAxeWBqjRic2-uxLFML2swmXrj-aArOaxXgc04YIRegquTOw4MfYG6Ie-baKWoWbcLBdxC8pcdmGJ9_dsUqLiTouHyjQl5da4lWKGf1HcH-K56GAE43C8EnBXDPrduZYz_r5t-nlbZSEICF07jpoDL63FZBmtgCR-GyiycsJE"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxMn960cjnIYkKnQcZsCXWZuwGWTmIpeXaph4vjXtiKDxVsaH5NqRyZtzXWYMmcM1ynLy90Bkgqm6alENCcipg7nTM0ynLf5v3kpHNxlz9X9ZqPf8tqnkTp8RTmHuZYMKLkEYnxJ_on5xflF0o-X8notiqAIpRnnG9d1wdOpQPl-B2VTA8MMlblSKTZSqgKERZZZgUnuZ31vE="
+   }
+  ],
+  "p3": [
+   0.24,
+   0.26,
+   0.5
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-29 18:10 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "黑池近10場聯賽不勝且後防多名絕對主力缺陣，面對排名前列的巴拉福特完全缺乏爆冷本錢。",
+   "m": "勝負",
+   "o": 3.6,
+   "ev": -0.095,
+   "ps": 0.2514
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  },
+  "ou_why": "黑池防線傷兵滿營失球風險極高，但本地模型預期入球合計僅1.72球，且巴拉福特亦缺少進攻主力Sarcevic及Wright，進攻轉化率存疑限制總入球爆發。",
+  "flags": [
+   {
+    "fact": "黑池後防遭遇嚴重傷病，Oliver Casey、Fraser Horsfall、Josh Earl、Michael Ihiekwe、Hayden Coulson確定缺陣",
+    "side": "主",
+    "impact": "大",
+    "rng": "客 +0.2 至 +0.4 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-29",
+    "ok": true
+   },
+   {
+    "fact": "巴拉福特主力中場Antoni Sarcevic停賽，Tyreik Wright、Bobby Pointon因傷缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     -0.1
+    ],
+    "src": "WhoScored",
+    "date": "2026-12-29",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 18:10 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.769
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "黑池多名球員缺陣，包括 Oliver Casey、Leighton Clarkson、Fraser Horsfall、Josh Earl、Michael Ihiekwe、Dale Taylor 及 Hayden Coulson，Josh Bowler 撞傷成疑",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     },
+     {
+      "fact": "巴拉福特 Antoni Sarcevic 執行停賽，Reece Welch、Tyreik Wright、Bobby Pointon 及 Kieran Morgan 因傷缺陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     },
+     {
+      "fact": "黑池前鋒 Dion Charles 復出候命；巴拉福特 Jake Beesley 與 Nick Powell 有望輪換重返正選",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     },
+     {
+      "fact": "黑池近 10 場聯賽未嘗一勝，積 15 分排第 22 位深陷降班區；巴拉福特積 34 分排第 6 位衝擊升班附加賽",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.255,
+     0.265,
+     0.48
+    ]
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-29 11:55 HKT",
+   "lean": [],
+   "p3": [
+    0.26,
+    0.27,
+    0.47
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.485
+   }
+  },
+  "first": {
+   "asof": "2026-12-29 11:55 HKT",
+   "lean": [],
+   "p3": [
+    0.26,
+    0.27,
+    0.47
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.485
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.25,
+     0.27,
+     0.48
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "主勝同和波分別估 25% 同 27%，低過現價約 27.8% 同 27.4% 嘅保本門檻。和波只差少少，但未有首發或其他具體證據支持上調。",
+     "m": "勝負",
+     "o": 3.65,
+     "ev": -0.0419,
+     "ps": 0.2625
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.52
+    },
+    "ou_why": "Charles 可復出令黑池多一個前鋒選擇，但未確定會踢幾多。巴拉福特有傷停，而提供嘅資料冇近期射正、預期入球或節奏數據，未有足夠證據將大球推到模型嘅 57.5%。",
+    "summary": "按你提供嘅 12 月 29 日 WhoScored 摘要，黑池有多名球員缺陣，Oliver Casey 上仗受傷後今場無緣上陣，但前鋒 Dion Charles 可以復出候命；巴拉福特有 Antoni Sarcevic 停賽同四名傷兵。黑池聯賽近 10 場未贏，巴拉福特排第 6，勝負仍稍偏客隊，但客隊亦有人腳損失，未足以支持按現價買客勝。未有正式或預計首發，唔能夠將傳聞中嘅輪換當成已落實。大 2.5 我估 52%，略低於 DraftKings 去水後約 53.1%，亦低過現價約 56.5% 嘅保本門檻；已知消息未能清楚解釋模型同市場嘅分歧，所以唔否決。",
+    "flags": [
+     {
+      "fact": "WhoScored 指 Oliver Casey 上仗受傷，今場確定缺陣；未有首發資料確認由邊個頂替。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.15 至 0 球；客 0 至 +0.2 球",
+      "tot": [
+       -0.15,
+       0.2
+      ],
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     },
+     {
+      "fact": "WhoScored 指 Antoni Sarcevic 今場要服四場停賽嘅最後一場；呢項缺陣唔係今場先出現。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.2 至 0 球",
+      "tot": [
+       -0.2,
+       0.0
+      ],
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     },
+     {
+      "fact": "WhoScored 指黑池前鋒 Dion Charles 上仗因避戰母會缺陣，今場可復出候命，但未確認正選。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 0 至 +0.2 球",
+      "tot": [
+       0.0,
+       0.2
+      ],
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.25,
+     0.27,
+     0.48
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "Charles 可候命唔等於會踢足；以黑池後防缺口，主勝估算 25%，未到 3.6 所需嘅 27.8%。和局較接近值博線，但估算 27% 仍略低於 3.65 所需嘅 27.4%。",
+     "m": "勝負",
+     "o": 3.65,
+     "ev": -0.0419,
+     "ps": 0.2625
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.5
+    },
+    "ou_why": "黑池後防缺人，Charles 亦可候命，兩者偏向增加總入球；但巴拉福特少咗 Sarcevic、Pointon 同 Wright。未有正式首發或近期射正數據支持快節奏，大小暫時睇成五五波。",
+    "summary": "據題內 12 月 29 日嘅 WhoScored 摘要，黑池近 10 場聯賽不勝，排第 22，兼有 Horsfall、Earl 同 Ihiekwe 缺陣；我估第 6 位嘅巴拉福特客勝機會最高，約 48%，但未到賠率 2.0 所需嘅 50%。黑池有 Dion Charles 復出候命，巴拉福特就有 Sarcevic 停賽，兩項消息都令我唔會再調高客勝估算。大 2.5 我估 50%，低過模型嘅 57.5%；客隊攻擊人手不整係偏細因素，但黑池後防亦有缺口，未有足夠理由否決大球。",
+    "flags": [
+     {
+      "fact": "WhoScored 指黑池嘅 Fraser Horsfall、Josh Earl 同 Michael Ihiekwe 今場均缺陣，後防選擇減少。",
+      "side": "主",
+      "impact": "中",
+      "rng": "客 +0.1 至 +0.4 球",
+      "tot": [
+       0.1,
+       0.4
+      ],
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     },
+     {
+      "fact": "黑池前鋒 Dion Charles 上仗因對母會避戰，今場可復出候命，但未確認正選。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 +0 至 +0.2 球",
+      "tot": [
+       0.0,
+       0.2
+      ],
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     },
+     {
+      "fact": "巴拉福特嘅 Antoni Sarcevic 今場執行四場停賽嘅最後一場；Bobby Pointon 同 Tyreik Wright 亦因傷缺陣，限制中前場調動。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.3 至 0 球",
+      "tot": [
+       -0.3,
+       0.0
+      ],
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-29 18:10 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-29（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英甲　主隊 Blackpool 對 客隊 Bradford，開賽 UTC 2026-12-29T19:45:00Z\n本地模型預期入球：主 0.74　客 0.98\n- 勝負 主勝 ：賠率 3.6，莊家隱含 26.4%，融合模型 25.1%\n- 勝負 和 ：賠率 3.65，莊家隱含 26.1%，融合模型 26.2%\n- 勝負 客勝 ：賠率 2.0，莊家隱含 47.5%，融合模型 48.6%\n- 大小 大 2.5：賠率 1.769，莊家隱含 53.1%，融合模型 57.5%\n- 大小 小 2.5：賠率 2.0，莊家隱含 46.9%，融合模型 42.5%\n- 讓球 主 0.5：賠率 1.8，莊家隱含 51.5%，融合模型 49.8%\n- 讓球 客 -0.5：賠率 1.909，莊家隱含 48.5%，融合模型 50.2%\n本系統過往實盤（模型推介）：大小 實盤 181 注、回報 -8.6%（已暫停推介）；勝負 實盤 102 注、回報 -8.5%（已暫停推介）；讓球 實盤 76 注、回報 +5.9%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到預期入球唔算高、有機會出現紅牌嘅比賽，大球要保守啲。 / 下次要留意兩隊實際射正次數同比賽節奏，射正太少嘅悶戰就唔好咁有信心捧大。 / 下次留意兩隊實際射中目標嘅能力，特別係客隊攻勢多但冇威脅，就唔好盲捧大波。 / 面對呢類主隊有控球優勢但射正效率偏低嘅對賽，下次要審慎啲計大球，唔好單靠主隊贏面去推高總入球預期。\n【模型比市場睇好得多嘅選項（最需要你查證點解市場唔同意）】大小 大 2.5：模型 57.5% vs 市場 53.1%\n莊家 DraftKings：ml [3.6, 3.65, 2.0]；sp [0.5, 1.8, 1.9090909090909092]；tot [2.5, 1.7692307692307692, 2.0]\n莊家 Unibet (NL)：ml [3.5, 3.45, 2.02]；tot [2.5, 1.81, 1.87]\n莊家 Unibet (SE)：ml [3.5, 3.45, 2.02]；tot [2.5, 1.81, 1.87]\n莊家 LeoVegas (SE)：ml [3.45, 3.4, 1.98]；tot [2.5, 1.88, 1.8]\n莊家 Codere (IT)：ml [3.45, 3.35, 1.95]；tot [2.5, 1.88, 1.79]\n莊家 1xBet：ml [3.5, 3.48, 2.01]；tot [2.5, 1.87, 1.87]\n莊家 Betsson：ml [3.55, 3.4, 1.98]；tot [2.5, 1.92, 1.82]\n莊家 Nordic Bet：ml [3.55, 3.4, 1.98]；tot [2.5, 1.92, 1.82]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。另外每條事實都要喺 tot 寫對【兩隊合計總入球（NBA 係總分）】嘅影響 [最低,最高]，正數＝總數會多啲（偏大），負數＝總數會少啲（偏細）：前鋒缺陣通常係負數，後衛或門將缺陣通常係正數，因為對手會入多啲；影響唔到總數就寫 [0,0]。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"ou_why\":\"1-2 句，只講總入球／總分點解偏大或者偏細（攻防缺陣、節奏、近期入球失球），唔好講邊隊贏\",\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"tot\":[對總數影響最低,最高],\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Tiger attack victim to be honoured by the football club he supported\nESPN 新聞標題：EFL confirms manager challenge system, potential VAR alternative, trial in cup\nESPN 新聞標題：Goalkeeper stretchered off with suspected fractured cheekbone in EFL\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵同停賽**\n[2026-12-29｜WhoScored] \n* 黑池：Oliver Casey 上仗受傷缺陣，Josh Bowler 撞傷成疑；Leighton Clarkson、Fraser Horsfall、Josh Earl、Michael Ihiekwe、Dale Taylor 及 Hayden Coulson 均無緣上陣。\n* 巴拉福特：Antoni Sarcevic 執行 4 場停賽的最後一場；Reece Welch、Tyreik Wright、Bobby Pointon 及 Kieran Morgan 因傷缺陣。\n\n**已公佈或預計首發**\n搵唔到。\n\n**換教練或輪換**\n[2026-12-29｜WhoScored] 黑池前鋒 Dion Charles 上仗因避戰母會缺陣，今仗可復出候命；巴拉福特 Jake Beesley 與 Nick Powell 有望輪換重返正選。換教練消息搵唔到。\n\n**最近 5 場成績同狀態**\n[2026-12-29｜WhoScored] 黑池近期狀態極度低迷，近 10 場聯賽未嘗一勝。兩隊近 5 場具體戰績搵唔到。\n\n**其他重要新聞**\n[2026-12-29｜WhoScored] 聯賽形勢方面，巴拉福特目前積 34 分排第 6 位衝擊升班附加賽；黑池僅得 15 分排第 22 位，深陷降班區。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」25 次，中 11 次（44%），每注平均回報 +47%。 你信心「低」嘅傾向 33 注，平均回報 -27%。 你信心「低至中」嘅傾向 48 注，平均回報 +11%。 你信心「中」嘅傾向 10 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 151 場嘅勝負機會率比市場準（平均 log loss 差 -0.000，負數代表好過市場）。你否決過 10 注精選，其中 3 注其實贏咗，如果照買 -4.2 注（負數代表你嘅否決幫到手）。"
  }
 }
