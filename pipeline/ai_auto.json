@@ -76238,232 +76238,6 @@
   },
   "arena_asof": "2026-12-29 08:06 HKT"
  },
- "football|2026-12-29T19:45:00Z|AFC Wimbledon|Luton": {
-  "summary": "盧頓近期作客保持 5 場不敗，且剛在聯賽以 5:0 大勝布羅姆利，進攻端火力全開；反觀 AFC 溫布頓近 4 場不勝兼防線不穩。主隊前線有 Dujuan Richards 及 Donnell McNeilly 缺陣，進攻受損，難以抵擋實力較高的盧頓。",
-  "risk": "盧頓後防亦有 Kal Naismith 傷缺及 Teden Mengi 成疑，作客一旦防守鬆懈或令分差收窄。",
-  "src": [
-   {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfeFS0I7cTRacIO7w_g-4EqAjRdIyTF7sJKHJOvuJdPaGiCXI1erkFyGFlO768GT1swcbN9uX0GmsVbf2g99defp0IR4QXqi_LxrwEF6J5c5vyyFT-Yk4Bnv85sxTi0w0_F1alpCrTVa0cAhdc7pyUwPeL-ZXbsvzsa6ANwy_sdMxLRpv9MA=="
-   }
-  ],
-  "p3": [
-   0.14,
-   0.18,
-   0.68
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-29 21:49 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "溫布頓近 4 戰不勝且後防屢現漏洞，前線亦有主力缺陣，面對氣勢正盛的盧頓爆冷條件不足。",
-   "m": "勝負",
-   "o": 6.0,
-   "ev": -0.1703,
-   "ps": 0.1383
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.63
-  },
-  "ou_why": "盧頓近期火力兇猛上仗攻入 5 球，而 AFC 溫布頓防線剛失 4 球且連續多場失球，預期節奏偏快將推高總入球。",
-  "flags": [
-   {
-    "fact": "AFC溫布頓前鋒 Dujuan Richards 因傷缺陣，Donnell McNeilly 亦無法上陣",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球",
-    "tot": [
-     -0.2,
-     -0.1
-    ],
-    "src": "Flashscore",
-    "date": "2026-12-29",
-    "ok": true
-   },
-   {
-    "fact": "盧頓後防 Kal Naismith 因傷缺陣，中堅 Teden Mengi 出戰成疑",
-    "side": "客",
-    "impact": "小",
-    "rng": "主 +0.1 至 +0.2 球",
-    "tot": [
-     0.0,
-     0.2
-    ],
-    "src": "Flashscore",
-    "date": "2026-12-29",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-29 21:49 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-29 08:13 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "conf": "中",
-     "o": 1.513
-    }
-   ],
-   "p3": [
-    0.14,
-    0.19,
-    0.67
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.61
-   }
-  },
-  "first": {
-   "asof": "2026-12-29 04:00 HKT",
-   "lean": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "conf": "中至高",
-     "o": 1.541
-    }
-   ],
-   "p3": [
-    0.16,
-    0.194,
-    0.646
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.616
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.14,
-     0.22,
-     0.64
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "和",
-      "conf": "低",
-      "o": 4.7
-     }
-    ],
-    "dog": {
-     "s": "和",
-     "view": "值博",
-     "why": "和局估計機會率約22%，略高於4.7賠率所需的約21.3%；但溫布頓連敗、盧頓近況較佳，優勢很薄。",
-     "m": "勝負",
-     "o": 4.7,
-     "ev": -0.1046,
-     "ps": 0.1905
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.59
-    },
-    "ou_why": "盧頓近況有5比0大勝，但現有資料未提供近期射正或節奏數據，不能據此推高總入球預期。兩隊都有傷缺，傷缺者位置及實際首發影響未完全確定，因此對大2.5保持保守。",
-    "summary": "盧頓近5場3勝1和1負，最近一仗5比0取勝，近15場僅1敗；溫布頓近5場1勝1和3負並連敗3場，排名只高降班區1分。傷兵名單中，盧頓有中堅Mengi自12月18日報道指小腿受傷缺陣逾月；溫布頓有多名球員傷缺，Simmonds則待評估，但目前只有預計首發，未能確認誰會落選。市場明顯看好盧頓，獨立估計客勝約66%，低於賠率保本率約66.1%，故不列入lean；冷門和局估計高於保本率約21.3%，但差距有限。大2.5估計約59%，低於保本率約63.7%；預計首發及近期比分不足以證明高射正或持續高節奏。",
-    "flags": [
-     {
-      "fact": "盧頓中堅Mengi小腿受傷，報道指缺陣逾月。",
-      "side": "客",
-      "impact": "中",
-      "rng": "客防守 -0.1 至 -0.3 球",
-      "tot": [
-       0.1,
-       0.3
-      ],
-      "src": "Luton Today",
-      "date": "2026-12-18",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.17,
-     0.22,
-     0.61
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "和",
-     "view": "不確定",
-     "why": "Mengi 缺陣令主隊有機會把握客軍防線空隙，但未足以抵銷主隊近3連敗嘅疑慮。主勝估17%，低過保本嘅18.2%；和局估22%，略高過21.3%，但差距細，而且勝負推介已暫停。",
-     "m": "勝負",
-     "o": 4.7,
-     "ev": -0.1046,
-     "ps": 0.1905
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.59
-    },
-    "ou_why": "盧頓上仗入5球，而中堅 Mengi 缺陣亦可能令溫布頓較易取得入球，所以總數略偏大。不過一場大勝唔等於持續製造到高質埋門，未足以支持大2.5嘅現價。",
-    "summary": "盧頓排第4、近15場僅1敗，對住近3連敗嘅溫布頓，客勝仍然係最可能賽果。盧頓中堅 Mengi 因小腿傷長唞，正式首發亦未公布；單憑上仗贏5比0，未足以將客勝估算由61%推到賠率1.513所需嘅66.1%。大2.5估59%，亦低過保本所需嘅63.6%：上仗大勝反映盧頓有入球能力，但缺乏近仗射正同節奏數據，唔宜當嗰場係常態。",
-    "flags": [
-     {
-      "fact": "12月18日 Luton Today 報道盧頓中堅 Mengi 小腿受傷，預計缺陣逾月，傷期涵蓋今仗。",
-      "side": "客",
-      "impact": "中",
-      "rng": "主 +0.0 至 +0.2 球",
-      "tot": [
-       0.0,
-       0.2
-      ],
-      "src": "Luton Today",
-      "date": "2026-12-18",
-      "ok": true
-     },
-     {
-      "fact": "12月29日 WhoScored 指盧頓門將 Shea 已復出，料繼續正選；相比需要應急門將嘅情境，門將位置較穩定。",
-      "side": "客",
-      "impact": "小",
-      "rng": "主 -0.1 至 0.0 球",
-      "tot": [
-       -0.1,
-       0.0
-      ],
-      "src": "WhoScored",
-      "date": "2026-12-29",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "['12月29日 WhoScored 指溫布頓可能重召 Tilley，但12月27日 Sports Mole 嘅預計首發冇佢；屬預測分歧，唔係已確認輪換。']",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-29 08:13 HKT"
- },
  "football|2026-12-29T18:00:00Z|Wrexham|Blackburn": {
   "summary": "雷克斯漢姆近10場僅1負且剛取得連勝，今場更有莫亞（Kieffer Moore）及布羅德希德（Nathan Broadhead）正選掛帥；布力般流浪近況陷入低谷（近5場1和4負失11球），進攻核心簡威爾（Todd Cantwell）停賽兼由暫代領隊約翰遜帶領，攻守體系不整。盤口主讓半球合理反映雷克斯漢姆的主場優勢。",
   "risk": "英冠聖誕新年快車期球員體能消耗大，雷克斯漢姆面對弱旅若久攻不下提早收縮防線，有被偷襲逼和的風險。",
@@ -78998,5 +78772,215 @@
    }
   },
   "arena_asof": "2026-12-29 08:18 HKT"
+ },
+ "football|2026-12-29T19:45:00Z|AFC Wimbledon|Luton": {
+  "summary": "AFC Wimbledon 擺出 5-3-2 防守陣式迎戰，球隊近 4 場聯賽不勝且上輪大敗，防線壓力沉重。Luton 近期走勢凌厲，客場保持 5 場不敗，且射手 Nahki Wells 近 5 戰轟入 6 球狀態大勇。盤口與模型均高度一致傾向 Luton 輕鬆取勝。",
+  "risk": "AFC Wimbledon 採用 5 後衛嚴防死守，若上半場成功抵擋客隊強攻，或令客隊只能小勝一球甚至悶和。",
+  "src": [
+   {
+    "t": "flashscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg5wXpHjkkmksAm6iuZnabrj4ZosFdcKEkiw_nKcLVuMz2AEJkUMqfzU-7sXhogR9cchpoU4aS4X0CUS25i2X6yjv7-_32mla6Qe-hV2LIGNsk72EPoy93U_YiWt8inT1T_CFfWmoC9ONsClAjd-HNFtwgVMrnDWEwqYWa2eMylPFLJ_VZ"
+   },
+   {
+    "t": "beinsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm-YYxFpltkwB9YoLxAM7zBpvWGnqgSdrQ5kbAz_cVFJ5ByXT6FzazKkXLjo7MbeTV-q3xN_7jDiYzTRYbUljuWGXcSRnRxXaN_bcknGFopeqhafkTznUV9S5yonpdf0VlcqsJbZGynC4IArTOsxwPlUZu5ynmnXuvSihfpSUe6BOsfkh59mXfPPIVoM1SPSo="
+   }
+  ],
+  "p3": [
+   0.14,
+   0.18,
+   0.68
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-30 03:35 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "主隊近 4 戰不勝狀態低迷，面對客戰強勢且前鋒火力全開的 Luton，冷門爆發條件不足。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.1703,
+   "ps": 0.1383
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.63
+  },
+  "ou_why": "Luton 鋒線主力 Nahki Wells 狀態火熱帶動球隊進攻效率，但主隊排正 5-3-2 陣式立足密集防守，或會減緩比賽行軍節奏，使總入球偏大程度略有受限。",
+  "flags": [
+   {
+    "fact": "Luton 前鋒 Nahki Wells 近 5 場攻入 6 球，本場正選掛帥，客隊前線把握力正值高峰",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 +0.2 至 +0.3 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "beIN SPORTS",
+    "date": "2026-12-29",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-30 03:35 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-29 21:49 HKT",
+   "lean": [],
+   "p3": [
+    0.14,
+    0.18,
+    0.68
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.63
+   }
+  },
+  "first": {
+   "asof": "2026-12-29 04:00 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "conf": "中至高",
+     "o": 1.541
+    }
+   ],
+   "p3": [
+    0.16,
+    0.194,
+    0.646
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.616
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.14,
+     0.22,
+     0.64
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "和",
+      "conf": "低",
+      "o": 4.7
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "和局估計機會率約22%，略高於4.7賠率所需的約21.3%；但溫布頓連敗、盧頓近況較佳，優勢很薄。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.1046,
+     "ps": 0.1905
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.59
+    },
+    "ou_why": "盧頓近況有5比0大勝，但現有資料未提供近期射正或節奏數據，不能據此推高總入球預期。兩隊都有傷缺，傷缺者位置及實際首發影響未完全確定，因此對大2.5保持保守。",
+    "summary": "盧頓近5場3勝1和1負，最近一仗5比0取勝，近15場僅1敗；溫布頓近5場1勝1和3負並連敗3場，排名只高降班區1分。傷兵名單中，盧頓有中堅Mengi自12月18日報道指小腿受傷缺陣逾月；溫布頓有多名球員傷缺，Simmonds則待評估，但目前只有預計首發，未能確認誰會落選。市場明顯看好盧頓，獨立估計客勝約66%，低於賠率保本率約66.1%，故不列入lean；冷門和局估計高於保本率約21.3%，但差距有限。大2.5估計約59%，低於保本率約63.7%；預計首發及近期比分不足以證明高射正或持續高節奏。",
+    "flags": [
+     {
+      "fact": "盧頓中堅Mengi小腿受傷，報道指缺陣逾月。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客防守 -0.1 至 -0.3 球",
+      "tot": [
+       0.1,
+       0.3
+      ],
+      "src": "Luton Today",
+      "date": "2026-12-18",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.17,
+     0.22,
+     0.61
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不確定",
+     "why": "Mengi 缺陣令主隊有機會把握客軍防線空隙，但未足以抵銷主隊近3連敗嘅疑慮。主勝估17%，低過保本嘅18.2%；和局估22%，略高過21.3%，但差距細，而且勝負推介已暫停。",
+     "m": "勝負",
+     "o": 4.7,
+     "ev": -0.1046,
+     "ps": 0.1905
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.59
+    },
+    "ou_why": "盧頓上仗入5球，而中堅 Mengi 缺陣亦可能令溫布頓較易取得入球，所以總數略偏大。不過一場大勝唔等於持續製造到高質埋門，未足以支持大2.5嘅現價。",
+    "summary": "盧頓排第4、近15場僅1敗，對住近3連敗嘅溫布頓，客勝仍然係最可能賽果。盧頓中堅 Mengi 因小腿傷長唞，正式首發亦未公布；單憑上仗贏5比0，未足以將客勝估算由61%推到賠率1.513所需嘅66.1%。大2.5估59%，亦低過保本所需嘅63.6%：上仗大勝反映盧頓有入球能力，但缺乏近仗射正同節奏數據，唔宜當嗰場係常態。",
+    "flags": [
+     {
+      "fact": "12月18日 Luton Today 報道盧頓中堅 Mengi 小腿受傷，預計缺陣逾月，傷期涵蓋今仗。",
+      "side": "客",
+      "impact": "中",
+      "rng": "主 +0.0 至 +0.2 球",
+      "tot": [
+       0.0,
+       0.2
+      ],
+      "src": "Luton Today",
+      "date": "2026-12-18",
+      "ok": true
+     },
+     {
+      "fact": "12月29日 WhoScored 指盧頓門將 Shea 已復出，料繼續正選；相比需要應急門將嘅情境，門將位置較穩定。",
+      "side": "客",
+      "impact": "小",
+      "rng": "主 -0.1 至 0.0 球",
+      "tot": [
+       -0.1,
+       0.0
+      ],
+      "src": "WhoScored",
+      "date": "2026-12-29",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "['12月29日 WhoScored 指溫布頓可能重召 Tilley，但12月27日 Sports Mole 嘅預計首發冇佢；屬預測分歧，唔係已確認輪換。']",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-29 08:13 HKT"
  }
 }
