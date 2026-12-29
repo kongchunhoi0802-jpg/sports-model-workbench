@@ -78645,5 +78645,67 @@
    "asof": "2026-12-29 18:40 HKT",
    "odds": []
   }
+ },
+ "football|2026-12-29T19:45:00Z|Stockport|Huddersfield": {
+  "summary": "英甲榜首大戰，兩隊賽前同積42分排名前兩位。Stockport近4場不敗且前鋒傷情無大礙，而Huddersfield近5場4勝1和且處於客場5連勝強勢，實力接近下主隊讓半球稍嫌吃緊。",
+  "risk": "Huddersfield 領隊 Drury 提及球隊受密集賽程傷患困擾，陣容深度與體能可能在比賽後段受考驗。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoeHrh0-FJEroihg1ylznVqQR8QgrCdq2MHZeeidOibT2eeFmBqlFJyJulyhAav8OlIng95jxiu5vi87U0Mr9QY0N8_hR9gDICMIwBBflV1Ea-v1ghS_Tg4ax1LAnE_qMCSFFZnXdsOEd3OSPTBRrQLMdsaiuUdwfEWn0w1FKg2eUv-kD2UJpw57SfGEPK_0M8s8v7xnCwGoiwxyAiKwIvtRw="
+   },
+   {
+    "t": "magzter.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9DQ99YueSj1rI3WJtlQq5j3ThLV-IPDQ--4zehuyb8a2pghoVyjKd3IUjPCQyexbvdIkCBPl_lo8kHb9ooB36Yyy5DZfedy8CZlwbFxDCuNNMQpEZ1cnCDclSp-0y6wKBrhbVDmEjI2r_MjCLPtQePaJ-xKmx_lp3wYzWgzAH_A8MRt8g7LWMLz05o0lmAndE3uZSyIoKEdSFRwBLacz9wUi0dEw92jZH390vbDOcs4rt"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEYyGeTHbj3twYbrgDEVh7oXni6tYzM3Ev9ASXcP1njbiyuVi64PmMIk7k7inMJj0V74j3_4JCy3PC-FXM8VPwd41G1g54Yaj_jhDOkXSJe0TgzZJKKMz95hMhk4WC_fOvWobEGL_pckrqvgyIkN8tyRCBFsgW921p0IwAwTQjASTIVrKy3fKkUE6kvckogFl4TuEQyydhTMFRXZSLXzfKzZieMXlOr0hEC-LhicPWp_CiS7RsXP56UP0OFvoVre9Bvtvt2NE-knTZbLXoG07XGI4="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF13_9FyATRFL1VPm6EED6BiguKW7aN4fORFVCwmc5fKK0OU0wbIVza6KbRXWE63wBoy7__KhiXzYlPkalIs7x7KymGyFCeFCwhM3yn6AtdLNjPY1AZ9MhLVeqXAfWR-j5bZbMoU1dfaZ9G6oTJpY4XrkgQngQX8a3fDfs2744l8O5vAutUqRe21ku9_kGe_pZe1SkwY8G61Crt7HL86_zqN7nvC3FmvF8iwDqPd1tEsGAqmkxcamN4otmTi1WBkmht4QSvwSk6aT4BJwit28N2eO4="
+   }
+  ],
+  "p3": [
+   0.44,
+   0.29,
+   0.27
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低至中",
+    "o": 1.741
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 19:26 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "Huddersfield 近期客場錄得5連勝，同為榜首競爭對手，獲超過3.3倍客勝賠率具一定博取價值。",
+   "m": "勝負",
+   "o": 3.4,
+   "ev": -0.0844,
+   "ps": 0.2693
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.5
+  },
+  "ou_why": "榜首雙雄正面交鋒戰意與防守專注度高，雖然各自進攻端表現不俗，但強強對話預期打法會相對審慎，大球並無顯著優勢。",
+  "flags": [],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 19:26 HKT",
+   "odds": []
+  }
  }
 }
