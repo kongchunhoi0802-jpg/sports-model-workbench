@@ -78424,138 +78424,6 @@
   "stage": "late",
   "bed": 1
  },
- "football|2026-12-29T19:45:00Z|Bromley|Oxford": {
-  "summary": "邦藍近期走勢極差且聯賽墊底，上輪更以 0:5 慘敗，防線飽受 Jackson 及 Watson 等多名傷兵困擾；牛津聯雖然主帥 Ramsey 因洽談新職位暫由看守領隊執教，但迎來核心隊長 Brannagan 停賽復出，整體實力與排名遠高於主隊，作客讓半球依然具備優勢。",
-  "risk": "牛津聯臨時由看守領隊指揮，若戰術部署混亂或作客慢熱，可能被急於搶分保級的主隊守和。",
-  "src": [
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8n_Q7Mbddj1JzY6bniq1ahE8sjiHKOEIbIF9Fw-6_lliwg9zSdHPAYV3y_AyGjdruui54iOdUK61oxrZ8EA3tSnIz2HXJhqo8Vd961tUv1pVUDaE1a1_KZCz_f1fXI2WvfaALxip2lE-id3QvHEGzTSyPCXZ-6aPatTjeWdxOcwPu4DGPBTOY30N04EwBdjXEFeWfoVA="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJLPuy2bKJ9F3h3lSk_sxclThCj91pcPFy3b5yzwklG09IxMLfrKl-eQwqf6N-tXjfjus4tV3b0daiDCt7miK9HFEgJrFVqqwwUwc3ruzp4do8qV3R2Gz_64-xQn-oh4ASZEDZllzaTJAlx5Q2GZcvxC4Lp12Chmrr1n3aKE31rDFx_9hvxm7JY0FuSdTsbLfbwygDnXkqLlkIBnbNfIQxH0O0Dw-RlErIRQ=="
-   },
-   {
-    "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7uy3HYAf208N2B5ITQCLSUI_yKb9SIfnliOS1niVEDOIi5h-jDQxYkftSa22EEcwxXzhUvYxY7F5s2lA5krOWiFgSSHUPNfuD9s6-7MsZGtBP-Aovwbmp1J13YfbEqbIq_G7ztjbEwPSNBCvyTfl_MiKiuxvPS2i9WJg4KZ-rGFO-Y5RrNiDzZNTyqyCW9wKoRH5Fzfh_Mm2Bgk5AAmg="
-   },
-   {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiMuNzP_bUmRezjexV92Q2vK4V9e49OFatkmkmevnJdTOPpDi-mrCRMxAho64P5e1m3zqfucNxQ-80ulk3nTRXbiA335Ax6oSaG8HHNe6C2yhFiy2OS3cYRf7ImJtd9_W5anrEKRNtQ1RTx8HAUGHp0NLLZcWdcy_xB6lgv7QTNhD2Dj3OSGI15Y-sDjDvMx1n8LV3K2f1bkrr9eZj2EdYc4lhBOVtq2jjdQtf"
-   }
-  ],
-  "p3": [
-   0.18,
-   0.23,
-   0.59
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "客",
-    "conf": "低至中",
-    "o": 1.526
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-30 02:51 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "邦藍聯賽6場不勝且防線主力大面積缺陣，剛吞5蛋士氣低落，面對聯賽前三球隊難有爆冷本錢。",
-   "m": "勝負",
-   "o": 5.25,
-   "ev": 0.0286,
-   "ps": 0.1959
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.56
-  },
-  "ou_why": "邦藍防線傷兵嚴重且近況穿窿，牛津聯亦有主力隊長復興進攻體系，但客隊剛換臨時看守領隊進攻發揮或有波動，大分機率維持五成中位。",
-  "flags": [
-   {
-    "fact": "牛津聯主帥 Aaron Ramsey 獲准與布里斯托城接洽，今仗由看守領隊帶隊",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球",
-    "tot": [
-     -0.2,
-     0.0
-    ],
-    "src": "Sportsgambler",
-    "date": "2026-12-29",
-    "ok": true
-   },
-   {
-    "fact": "牛津聯隊長 Cameron Brannagan 停賽兩場後復出首發",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 +0.2 至 +0.3 球",
-    "tot": [
-     0.1,
-     0.2
-    ],
-    "src": "WhoScored",
-    "date": "2026-12-28",
-    "ok": true
-   },
-   {
-    "fact": "邦藍防線傷兵嚴重（Charles、Patten、Watson、Jackson傷缺），近況慘吞5蛋",
-    "side": "主",
-    "impact": "大",
-    "rng": "主 -0.2 至 -0.3 球",
-    "tot": [
-     0.2,
-     0.4
-    ],
-    "src": "WhoScored",
-    "date": "2026-12-28",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "xp": {
-   "asof": "2026-12-30 02:51 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-29 17:07 HKT",
-   "lean": [],
-   "p3": [
-    0.19,
-    0.23,
-    0.58
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "first": {
-   "asof": "2026-12-29 17:07 HKT",
-   "lean": [],
-   "p3": [
-    0.19,
-    0.23,
-    0.58
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.56
-   }
-  },
-  "stage": "late"
- },
  "football|2026-12-29T19:45:00Z|Sheffield Weds|Mansfield": {
   "summary": "錫周三受多名防線及前線主力（如 Al-Hamadi、Palmer、Bernard）傷缺困擾，後防輪換受限且聯賽已連續 6 場不勝。曼斯菲雖然 9 場不勝近況低迷，但受腦震盪困擾的主力射手 McGoldrick 順利趕及正選復出，客隊攻擊線陣容相對齊整，盤口亦見主勝賠率有向上調整趨勢。",
   "risk": "兩隊近期勝率皆極低（主隊6場不勝、客隊9場不勝），戰局容易演變成低效率的互交白卷或僵局和波。",
@@ -78798,50 +78666,169 @@
   },
   "stage": "late"
  },
- "football|2026-12-29T20:00:00Z|Birmingham|Cardiff": {
-  "summary": "伯明翰上輪作客兩球擊敗布力般流浪升上聯賽第 5，陣容相對完整；卡迪夫城後防遭遇嚴重傷病潮，包括 Gabriel Osho、Calum Chambers 及 Perry Ng 等多名後防主力同時缺陣。雖然首循環卡迪夫城曾小勝 1:0，但在作客兼防線嚴重受創下，主隊在進攻端佔據明顯優勢，市場盤口亦全面開深總入球盤。",
-  "risk": "卡迪夫城前鋒 Jack Moylan 今季已轟入 16 球，若伯明翰久攻不下被突襲得手，有機會陷入落後甚至失分局面。",
+ "football|2026-12-29T19:45:00Z|Bromley|Oxford": {
+  "summary": "牛津聯位列聯賽前列，雖然主力前鋒 Mark Harris、Siriki Dembele 因傷缺陣且領隊面臨跳槽由助教暫代，但隊長 Brannagan 停賽復出穩住中場；布羅姆利深陷榜尾且近5場不勝場場失球，防線漏洞甚大，盤口維持力挺作客的牛津聯讓步。",
+  "risk": "牛津聯主教練 Ramsey 洽談轉投他隊由看守教練領軍，加上進攻端傷兵多，戰術執行力或受影響導致失分。",
   "src": [
    {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM3M-5UgJQRf3GyO1FS2p4yGNa9I26a2klhQdYvi4Q1BI2zZVa6r8RnLgJPSqTJIWb_nEvZN0kP2ho_aWX8dj-jjn3L5E0dzrdsCbZyvi0VcmpVHpze-NCJA7RdrIIL607eEAAR2lZlCvoPHzesMlq_nXPVOVTkaWyjLCg7t1rYUWdi2Y7u8WpDMK_TSTkJgF414s5K9uEgLGDXZBIOp6k6vVE4TYsx3p13GY19iA="
+   },
+   {
     "t": "sportsgambler.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs9FRU2dniP_YuAdbaiTNxqbGmAGsiHPqA0ysY0zrAB8W2lfInXVMAv_-HkL-mOJJ1QoRz_ElL-7h8OhPamwbH6WardsOG70TIWa_a0OjurXGKSmVSb5UgpFeH_dBy8gzrIbFgaAs0nwIs8_xC5bHHDyL7Il0qe9t6LKphuRfpLw6uyYszhCiDwBqNtw19bTPUYuw3_LSQApHmXoiW9GkCyDYX"
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkPRG0m3P6Y5SXqR2PQolVLAwyU23Sr62PX-lHC0_ycivzSA4vCNTRq0U7GO8_cM32v_9FVlT6XJ67h1wckgfnCpCbZRyzAlPNI2npeEP-Kvwo7WNJi_T4JEBErGp3HJ-3kXh1NSooTZSLeIGjaGjWF1JO6oSh8x0YeGRgv8hmjd5_Ys_91HvgoIh3m0uwsNSuIobwvrljvbuuJmshzg=="
    },
    {
-    "t": "whoscored.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFcnSm6Y_S-covT4GLmOSra-aPfuQfDZbI9AFp099tuWVmptz65tpcAMVtc9DfxDc4i_aIyYXfKOsYr1YG4MmIbQXe8PmesxTHLcA_5dsjFl1mo7ZDI05MP5Td0vJkiK6insNCI-cVs8qe2AjPLEDHqW2WL7LYDeXjrbAAT32pEbV0u7IFG7x6hmb8oE0BpI3iebG1HB7LoASqBuRGbIboMoblzKB2m12SO-h-PuPVg0vRMA9y"
+    "t": "oddschecker.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfRpxIbzgLR2Muvwkh_zRijBk6A7qbg9dBhLDL5Td0lQfHGh4us0uF2E_krPWu-t3BfHOIcCZMGeULE4YSQOupw2Rct9coDTV9lID08xpBreVYMpN1NBWFs3ot_yC6jXcFL0iKB_4J2jnOGRUXDi0feId67Rr04iGneaG1MMLMBByv3nM9N9OzAMdrs4WXQ6cYQStsaSTyXxgTJVKVaZ_QeqJ5V4Neg8SdAIZggiDqfkMv3tiDU8ihtJvNoYoR"
    },
    {
-    "t": "flashscore.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEht8NAeeo-d26AggjacMihVhv1A9__CH1UE4YsBK9SgThaSL2t5gjpQ-Si9uwq5a66_mgZfVTxYlAd0DapBZ5XtOQz42Pd_OUiL9U9sNFad1eiDjTYVFYopOZdKGo0n2fHTZZuu8FL2LZA6g0BUHggd5UkBXTepANvkh0weDNnG7Ii3o5n"
-   },
-   {
-    "t": "youtube.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3F2RFHUDUTB_yswDqf2K6Ttc9KoI7RrJvcbJ2VFCfrrJbalIj--dX-PToc3YlRWyK9WgUOLOC_qVwG8_RYVfu0ozSqbfJDWYfiGEuoCsVBQDMA2m70_h2m50Q91DTMRhE"
+    "t": "protipster.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjYHa9G3bYIb8K1r8dqljfAnKaOesFciiv24MryKngwle510GtcanF2eIXuXoEyEO9QuWN3mrefikOLmZ8iAS_V9bDMVBojEhCaYGLfEvdG9MMNcBi9B7sLKIonOHqeaiNrNW6LmDYNgbfNuekcEbNfH8zRc2wLjzE-oNXwcLXmg=="
    }
   ],
   "p3": [
-   0.51,
-   0.24,
-   0.25
+   0.18,
+   0.23,
+   0.59
   ],
   "ml": null,
   "lean": [
    {
     "m": "讓球",
-    "s": "主",
+    "s": "客",
     "conf": "低至中",
-    "o": 1.952
+    "o": 1.526
    }
   ],
   "auto": true,
-  "asof": "2026-12-30 02:54 HKT",
+  "asof": "2026-12-30 03:06 HKT",
   "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "布羅姆利近況持續低迷穩居榜尾，防線失球率極高，即使客隊陣前換帥亦難以支持冷門爆出。",
+   "m": "勝負",
+   "o": 5.25,
+   "ev": 0.0286,
+   "ps": 0.1959
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.56
+  },
+  "ou_why": "布羅姆利防線脆弱近況場場失球，但牛津聯兩名主力攻擊手 Harris 及 Dembele 同時缺陣，攻擊銳力打折扣，大球機會平穩未算過熱。",
+  "flags": [
+   {
+    "fact": "牛津聯主教練 Aaron Ramsey 獲准與布里斯托城洽談加盟，本仗由 Chris Hackett 與 Lewis Price 暫代領軍",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.25 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Sportsgambler",
+    "date": "2026-12-29",
+    "ok": true
+   },
+   {
+    "fact": "牛津聯攻擊主力 Siriki Dembele 及 Mark Harris 等人因傷缺陣，但隊長 Cameron Brannagan 停賽期滿復出",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-30 03:06 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-30 02:51 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低至中",
+     "o": 1.526
+    }
+   ],
+   "p3": [
+    0.18,
+    0.23,
+    0.59
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.56
+   }
+  },
+  "first": {
+   "asof": "2026-12-29 17:07 HKT",
+   "lean": [],
+   "p3": [
+    0.19,
+    0.23,
+    0.58
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.56
+   }
+  },
+  "stage": "late"
+ },
+ "football|2026-12-29T20:00:00Z|Birmingham|Cardiff": {
+  "summary": "伯明翰主場迎戰卡迪夫城，客隊正面臨嚴重後防傷兵潮，Calum Chambers 及 Perry Ng 等多名後衛缺陣，防線被迫改組。雖然卡迪夫城前鋒 Jack Moylan 狀態出色且作客往績佔優，但防守漏洞恐難抵擋伯明翰攻勢。盤口普遍傾向主隊讓平半至半球，與兩隊近況及攻守完整度相符。",
+  "risk": "卡迪夫城首席射手 Jack Moylan 今季已轟入 16 球，若客隊把握有限反擊先拔頭籌，主隊將面臨陷入苦戰的風險。",
+  "src": [
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAik-dnCJ1N7UHfDIAcC0Wk1hjQtrj90Xc9VKV7NrpXdPVnjw_XqTgsT1DQqiCW5MmeH8Ox5zcHCFwoR58WQfxWhmR2KdD-DucAM0-1YBW4gJfqZkecz7jckB6x6dnHnR5Vzgr5tlZLhBGarZGozfRQavdBrjbbF_sPMbgvQ3SJlIp9-9lbwXjCy6D4bRMaxQBYMFAiA9cTbK1Nhtkmwr_0dp5IURMSmxnV7YSm-yJWa-lQGPq"
+   },
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGslm3SvjTpq_KCJM4qlqV_CevcRLwEWy0Odwdv4CL90qkb5Enc2us2kAnFvmD75DKKnc_y0-24xvrxpdfSuzl6YDKAHsrXWeZo_VW1Co67QjrCZS600r6w5fKtFZMFdQ3PR6rTrhWwPdY5brf9aIqwa9fdK_5s5M5tnQgyfqRyMd1SBNSitC-RWOtYmjgDAtMrYJy174qp5zTKyOHXk2LzDTU9"
+   },
+   {
+    "t": "whoscored.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQbU9fnMtZLFKPtNhe7wuws6zkUSa41uvaRCULDM-Cn6DoXBW2bT02L0_4rluNrxRNBo4lQa02kLYYTbCzfLQQymbAdSRyYVy0gKwThgW5vIrZY4_jRQE-mH_dMpgYHTIzwwUt1YfsuV_AAhIQ_6pR3SMG2T90w_NrnbfU8fB96N4cIwtmjRcKhKJWvxQLGlC97alx9aNE6dKn0xqcvkPNr9SCuLbIH-CSrJg7IUzoEfXd"
+   },
+   {
+    "t": "tipstop.co",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaEPjLeh83GEaaAS1PBlJ_-X8Y_6PZSGOg6D3TYBrrXtJWqdMubWyEPXjLY9xKxCJvqdJPsD1U1Lg7rsnhGvX9WQ6t802uNWVB2A40Sm900plvBpoxgcfwPAFHzgMn5cfYiKZhqjQyfldzpjQR9Onmma5yyaB7Nuw="
+   }
+  ],
+  "p3": [
+   0.49,
+   0.25,
+   0.26
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-30 03:07 HKT",
+  "lu": true,
   "pv": "99499a",
   "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "卡迪夫城後防線大半主力傷缺，作客面對聯賽前列的伯明翰防守壓力極大，爭勝本錢不足。",
+   "why": "卡迪夫城雖然往績作客聖安德魯斯表現優異，但四名後防常規主力同告傷缺，作客防線隱患極大，受壓下難保不失。",
    "m": "勝負",
    "o": 3.2,
    "ev": -0.1789,
@@ -78849,28 +78836,28 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.72
+   "over": 0.71
   },
-  "ou_why": "卡迪夫城防線多達 5 名後防球員傷缺，防守漏洞大；同時客隊首席射手 Jack Moylan 具備極強反擊偷雞能力，極易演變成高比數賽事。",
+  "ou_why": "卡迪夫城多名後防主力傷缺導致防守穩定性大跌，加上射手 Jack Moylan 具備強大反擊破門能力，賽事節奏偏向開放，入球預期偏高。",
   "flags": [
    {
-    "fact": "卡迪夫城防線傷亡慘重，Dylan Lawlor、Gabriel Osho、Calum Chambers、Perry Ng 及 Will Fish 5 名守將同時缺陣",
+    "fact": "卡迪夫城後防主力 Calum Chambers、Perry Ng、Will Fish 及 Dylan Lawlor 同時因傷缺陣，防線被迫大幅重組",
     "side": "客",
-    "impact": "大",
+    "impact": "中",
     "rng": "主 +0.2 至 +0.4 球",
     "tot": [
      0.2,
      0.4
     ],
-    "src": "WhoScored.com",
-    "date": "2026-12-29",
-    "ok": true
+    "src": "WhoScored",
+    "date": "2026-12-30",
+    "ok": false
    }
   ],
   "conflict": "",
   "veto": [],
   "xp": {
-   "asof": "2026-12-30 02:53 HKT",
+   "asof": "2026-12-30 03:07 HKT",
    "odds": [
     {
      "m": "勝負",
@@ -78882,32 +78869,32 @@
    "news": {
     "flags": [
      {
-      "fact": "伯明翰有 Ethan Laird 及 Marc Leonard 傷缺，Phil Neumann 抱恙後有望復出",
+      "fact": "卡迪夫城有 Calum Chambers、Dylan Lawlor、Perry Ng、Will Fish 多名守將因傷缺陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "WhoScored",
+      "date": "2026-12-30",
+      "ok": false
+     },
+     {
+      "fact": "伯明翰有 Ethan Laird 及 Marc Leonard 因傷缺陣",
       "side": "主",
       "impact": "小",
       "rng": "",
       "tot": null,
-      "src": "WhoScored.com",
-      "date": "2026-12-29",
-      "ok": true
+      "src": "WhoScored",
+      "date": "2026-12-30",
+      "ok": false
      },
      {
-      "fact": "卡迪夫城有 Dylan Lawlor、Gabriel Osho、Calum Chambers、Perry Ng 及 Will Fish 傷缺，Callum Robinson 成疑",
+      "fact": "卡迪夫城近 3 次作客聖安德魯斯球場全勝，且前鋒 Jack Moylan 今季已射入 16 球狀態火熱",
       "side": "客",
-      "impact": "大",
+      "impact": "中",
       "rng": "",
       "tot": null,
-      "src": "WhoScored.com",
-      "date": "2026-12-29",
-      "ok": true
-     },
-     {
-      "fact": "卡迪夫城領隊 Brian Barry-Murphy 早前因流感避戰後有望重返場邊領軍",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "tot": null,
-      "src": "Forebet",
+      "src": "Birmingham City FC",
       "date": "2026-12-29",
       "ok": true
      }
@@ -78920,15 +78907,22 @@
     "veto": [],
     "p3": [
      0.49,
-     0.24,
-     0.27
+     0.25,
+     0.26
     ]
    }
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2026-12-29 21:55 HKT",
-   "lean": [],
+   "asof": "2026-12-30 02:54 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "主",
+     "conf": "低至中",
+     "o": 1.952
+    }
+   ],
    "p3": [
     0.51,
     0.24,
