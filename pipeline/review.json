@@ -39452,5 +39452,289 @@
    "mdl": "gemini-3.8-flash"
   },
   "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T20:00:00Z|Birmingham|Cardiff": {
+  "sp": "football",
+  "utc": "2026-12-29T20:00:00Z",
+  "lg": "英冠",
+  "home": "Birmingham",
+  "away": "Cardiff",
+  "res": [
+   3,
+   4
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.1,
+    "ps": 0.5026,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "射正 6 比 6，雙方表現接近，細節決定勝負。另外有紅牌（64'），打亂咗比賽。模型估呢注有 50% 會中，即係本身都有 50% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.0,
+    "ps": 0.2408,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 6。打和本身就難估。另外有紅牌（64'），打亂咗比賽。模型估呢注有 24% 會中，即係本身都有 76% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.05,
+    "ps": 0.2566,
+    "pnl": 2.05,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 6，表現佔優。另外有紅牌（64'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.36,
+    "ps": 0.7249,
+    "pnl": 0.36,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 12 次，入咗 7 球，同模型估計一致。另外有紅牌（64'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 3.2,
+    "ps": 0.2751,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 12 次，比賽好開放，模型低估咗入球。另外有紅牌（64'），打亂咗比賽。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.05,
+    "ps": 0.4282,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 6 比 6，雙方表現接近，細節決定勝負。另外有紅牌（64'），打亂咗比賽。模型估呢注有 43% 會中，即係本身都有 57% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.69,
+    "ps": 0.5718,
+    "pnl": 0.69,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 6，表現佔優。另外有紅牌（64'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "18",
+    "shotsOnTarget": "6",
+    "wonCorners": "6",
+    "possessionPct": "53.6",
+    "saves": "2",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "14",
+    "shotsOnTarget": "6",
+    "wonCorners": "2",
+    "possessionPct": "46.4",
+    "saves": "3",
+    "redCards": "1"
+   }
+  },
+  "ev": [
+   [
+    "26'",
+    "Goal",
+    "Goal! Birmingham City 0, Cardiff City 1. Jack Moylan (Cardiff City) right footed shot from the right side of t"
+   ],
+   [
+    "32'",
+    "Goal",
+    "Goal! Birmingham City 1, Cardiff City 1. Tomoki Iwata (Birmingham City) left footed shot from outside the box "
+   ],
+   [
+    "45'",
+    "Goal",
+    "Goal! Birmingham City 1, Cardiff City 2. Jack Moylan (Cardiff City) right footed shot from the centre of the b"
+   ],
+   [
+    "46'",
+    "Goal",
+    "Goal! Birmingham City 2, Cardiff City 2. Liam Millar (Birmingham City) right footed shot from the centre of th"
+   ],
+   [
+    "62'",
+    "Goal",
+    "Goal! Birmingham City 2, Cardiff City 3. Ollie Tanner (Cardiff City) left footed shot from outside the box to "
+   ],
+   [
+    "64'",
+    "Red Card",
+    "Yousef Salech (Cardiff City) is shown the red card for violent conduct."
+   ],
+   [
+    "69'",
+    "Goal",
+    "Goal! Birmingham City 2, Cardiff City 4. Jack Moylan (Cardiff City) left footed shot from the left side of the"
+   ],
+   [
+    "90'+2'",
+    "Goal",
+    "Goal! Birmingham City 3, Cardiff City 4. James Beadle (Birmingham City) right footed shot from very close rang"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "今場兩隊射正都係 6 次兼勢均力敵，但卡迪夫城把握力驚人入咗 4 球，就算 64 分鐘領紅牌打少個都仲入到波，令得五成機率嘅主勝失手。不過入球大同客隊受讓就完全順應賽局順利跑出，主勝失利偏向正常波動。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-30"
+ },
+ "football|2026-12-29T20:00:00Z|Reading|Peterboro": {
+  "sp": "football",
+  "utc": "2026-12-29T20:00:00Z",
+  "lg": "英甲",
+  "home": "Reading",
+  "away": "Peterboro",
+  "res": [
+   1,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.541,
+    "ps": 0.6177,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 7，雙方表現接近，細節決定勝負。模型估呢注有 62% 會中，即係本身都有 38% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.4,
+    "ps": 0.2168,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 7。打和本身就難估。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 5.5,
+    "ps": 0.1655,
+    "pnl": 4.5,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 7，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.57,
+    "ps": 0.6056,
+    "pnl": 0.57,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 14 次，入咗 3 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.35,
+    "ps": 0.3944,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 14 次，比賽好開放，模型低估咗入球。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 2.35,
+    "ps": 0.3634,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 7，雙方表現接近，細節決定勝負。模型估呢注有 36% 會中，即係本身都有 64% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.526,
+    "ps": 0.6366,
+    "pnl": 0.526,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 7 比 7，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "25",
+    "shotsOnTarget": "7",
+    "wonCorners": "5",
+    "possessionPct": "56.8",
+    "saves": "5",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "14",
+    "shotsOnTarget": "7",
+    "wonCorners": "5",
+    "possessionPct": "43.2",
+    "saves": "5",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "30'",
+    "Goal",
+    "Lewis Wing (Reading) Goal at 30'"
+   ],
+   [
+    "88'",
+    "Penalty - Scored",
+    "Harry Leonard (Peterborough United) Penalty - Scored at 88'"
+   ],
+   [
+    "89'",
+    "Goal",
+    "Harry Leonard (Peterborough United) Goal at 89'"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
