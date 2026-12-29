@@ -106,7 +106,7 @@ const AIREQ=new Map();  // 場次 → 幾時要求（伺服器有記，重新載
 function fxAI(sp,f,id){const m=(DATA.markets&&DATA.markets[sp]||[]).find(x=>x.utc===f.utc&&x.home===f.home&&x.away===f.away);
   if(m&&m.ai){m.sport=sp;const c=aiConsTxt(m);return `<div class="fx-ai"><p class="small"><b>AI 共識：</b>${esc(c||'冇 AI 有傾向')}</p><details class="fold"><summary>睇 AI 分析</summary>${aiBlock(m)}</details></div>`;}
   return aiReqHTML(id,m,f.utc);}
-document.addEventListener('click',e=>{if(!(e.target.closest&&e.target.closest('.dog-res')))return;RVK='dog';RVP='all';const v=$('#rv-view');if(v)v.value='pk';RV.view='pk';setTab('review');window.scrollTo(0,0);});
+document.addEventListener('click',e=>{if(!(e.target.closest&&e.target.closest('.dog-res')))return;RVK='dog';RVP='all';RVB='0-1.01';const v=$('#rv-view');if(v)v.value='pk';RV.view='pk';setTab('review');window.scrollTo(0,0);});
 // 要求 AI 分析嘅掣：賽程、今日精選卡同詳情共用
 function aiWaitTxt(k){const t=AIREQ.get(k),n=t?Math.max(0,Math.floor((Date.now()-t)/60000)):null;
   return n==null?'通常 15–30 分鐘有結果':n<1?'啱啱收到，通常 15–30 分鐘有結果':n<=45?`已等 ${n} 分鐘，通常 15–30 分鐘有結果`:`已等 ${n} 分鐘，比平時耐，系統會繼續試`;}
@@ -733,7 +733,7 @@ function renderReviewHl(){
   s=`<div class="chart-box"><h3>每個盤口結論</h3><p class="small mut">只計符合精選條件嘅選項（分析時勝率 50% 以上、期望值正數）。夠 100 注就自動判斷：回報同 CLV 都係負數，呢個盤口會自動停止入精選；兩樣都係正數就係「有用」。對數損失：左邊模型、右邊莊家，越低越準，綠色即係模型準過莊家。</p><div class="table-wrap"><table class="mini"><thead><tr><th>盤口</th><th class="n">注數</th><th class="n">命中</th><th class="n">回報</th><th class="n">CLV</th><th class="n">對數損失</th><th>結論</th></tr></thead><tbody>${vr||'<tr><td colspan="7" class="mut">下次更新後會出現</td></tr>'}</tbody></table></div></div>`+s;
   $('#rv-list').innerHTML=s;
 }
-let RVP='all',RVK='pick';
+let RVP='all',RVK='pick',RVB='0-1.01';  // RVB＝模型勝率範圍（下限-上限，唔包上限）
 // 冷門細注每注輸贏，轉成同精選一樣嘅格式，按香港日期分組
 function dogDays(){const o={};trackList('all').filter(x=>x.src==='冷門細注').forEach(x=>{const d=hkDate(hk(x.mt.utc));(o[d]=o[d]||[]).push([x.k,x.m,x.s,x.line,x.o,x.p,x.qev,x.pnl,x.conf==='值博'?'yes':x.conf==='不值博'||x.conf==='不確定'?'no':'none']);});Object.values(o).forEach(L=>L.sort((a,b)=>a[0].split('|')[1].localeCompare(b[0].split('|')[1])));return o;}
 function renderReviewPk(){
@@ -743,11 +743,13 @@ function renderReviewPk(){
   $('#rv-hint').textContent=DG?'賠率 2.5 或以上、期望值正數嘅冷門，用第一次符合條件嗰陣嘅賠率計，每注 1 單位。':'每晚曾經入過「今日精選」頭 6 名（勝率 50%+、期望值正數）嘅場次，用第一次入榜嗰陣嘅賠率計，每注 1 單位。「AI 同意」即係主分析加擂台多數 AI 認為呢個選項值博。';
   const P0=DG?dogDays():(DATA.track||{}).pkday||{},P={};
   const both=['football|','nba|'].every(t=>Object.values(P0).some(L=>L.some(z=>z[0].startsWith(t))));if(!both)RVP='all';  // 冷門暫時全部係足球，唔使分
-  Object.keys(P0).forEach(d=>{const L=P0[d].filter(z=>RVP==='all'||z[0].startsWith(RVP+'|'));if(L.length)P[d]=L;});const ds=Object.keys(P).sort().reverse();
-  const seg=`<div class="seg rvp-seg">${[['pick','精選'],['dog','冷門細注']].map(([k,t])=>`<button type="button" data-rvk="${k}" class="${RVK===k?'on':''}">${t}</button>`).join('')}</div>${both?`<div class="seg rvp-seg">${[['all','全部'],['football','足球'],['nba','籃球']].map(([k,t])=>`<button type="button" data-rvp="${k}" class="${RVP===k?'on':''}">${t}</button>`).join('')}</div>`:''}`;
+  const [b0,b1]=RVB.split('-').map(Number),BD=DG?[['0-0.25','25% 以下'],['0.25-0.35','25–35%'],['0.35-1.01','35% 或以上']]:[['0.5-0.55','50–55%'],['0.55-0.6','55–60%'],['0.6-0.7','60–70%'],['0.7-1.01','70% 或以上'],['0.55-1.01','55% 或以上（合計）'],['0.6-1.01','60% 或以上（合計）']];
+  Object.keys(P0).forEach(d=>{const L=P0[d].filter(z=>(RVP==='all'||z[0].startsWith(RVP+'|'))&&(RVB==='0-1.01'||(z[5]>=b0&&z[5]<b1)));if(L.length)P[d]=L;});const ds=Object.keys(P).sort().reverse();
+  const seg=`<div class="seg rvp-seg">${[['pick','精選'],['dog','冷門細注']].map(([k,t])=>`<button type="button" data-rvk="${k}" class="${RVK===k?'on':''}">${t}</button>`).join('')}</div>${both?`<div class="seg rvp-seg">${[['all','全部'],['football','足球'],['nba','籃球']].map(([k,t])=>`<button type="button" data-rvp="${k}" class="${RVP===k?'on':''}">${t}</button>`).join('')}</div>`:''}<label class="rvp-seg rvb">模型勝率<select id="rvb">${[['0-1.01','全部'],...BD].map(([k,t])=>`<option value="${k}"${RVB===k?' selected':''}>${t}</option>`).join('')}</select></label>`;
   const bind=()=>{$$('#rv-cards [data-rvp]').forEach(b=>b.addEventListener('click',()=>{RVP=b.dataset.rvp;renderReviewPk();}));
-  $$('#rv-cards [data-rvk]').forEach(b=>b.addEventListener('click',()=>{RVK=b.dataset.rvk;renderReviewPk();}));};
-  if(!ds.length){$('#rv-cards').innerHTML=seg;bind();$('#rv-list').innerHTML='<div class="empty">未有紀錄。</div>';return;}
+  $$('#rv-cards [data-rvk]').forEach(b=>b.addEventListener('click',()=>{RVK=b.dataset.rvk;RVB='0-1.01';renderReviewPk();}));
+  $('#rvb').addEventListener('change',e=>{RVB=e.target.value;renderReviewPk();});};
+  if(!ds.length){$('#rv-cards').innerHTML=seg;bind();$('#rv-daily').innerHTML='';$('#rv-list').innerHTML='<div class="empty">呢個範圍未有紀錄。</div>';return;}
   const ag=L=>{const g=L.filter(z=>z[7]!=null),w=g.filter(z=>z[7]>0).length,pr=g.reduce((t,z)=>t+z[7],0);return {n:g.length,w,hit:g.length?w/g.length:null,pr,roi:g.length?pr/g.length:null};};
   const all=ds.flatMap(d=>P[d]),G=DG?{yes:'AI 話值博',no:'AI 話唔值博',none:'未有 AI'}:{yes:'AI 同意',no:'AI 唔同意',none:'未有 AI'};
   const card=(k,a)=>`<div class="card"><div class="k">${k}</div><div class="v">${a.n?a.w+' / '+a.n:'—'}</div><div class="s">命中率 ${a.n?pctS(a.hit):'—'} ・ 回報 ${a.n?`<span class="${a.roi>0?'pos':'neg'}">${sgn(a.roi)}</span>`:'—'}</div></div>`;
