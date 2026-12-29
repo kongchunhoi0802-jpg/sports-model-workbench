@@ -75511,199 +75511,6 @@
    "odds": []
   }
  },
- "football|2026-12-29T19:45:00Z|Watford|Wolves": {
-  "summary": "狼隊目前排第2位（43分）爭取登頂，但近3場不勝且面臨 Djiga、James、Jimenez 缺陣及 Krejci 料缺陣，領隊比索圖亦暗示輪換及 Fer Lopez 顯疲態。主隊屈福特排第20位僅高降班區1分，近期攻強守弱，亦有 Ngakia、Bola 等多名球員傷缺。市場與融合模型對大小球意見一致（約56.8%大），但模型對客勝（64.3%）比市場（60.6%）更樂觀，未充分反映狼隊的傷兵與輪換因素。",
-  "risk": "狼隊若輪換幅度大於預期或受疲態影響，客勝及讓球盤可能出現冷門賽果；反之屈福特防線漏洞亦可能令比賽早段失守。",
-  "src": [
-   {
-    "t": "expressandstar.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4eaLPnpRfKWdg6F3JDzoyU00voWS_D5_3jSYylALodJYVgfL95toDQEFYsrfRsOXqNSs77_QRJhYQoREX6zJCWClyCFUFGtbZluydYYk2MUctJJ3tVAo2XCrIZgFv3UfovcHu8XNMSky0Y6gmOo4Npv30XuLcg20bryZLCYAsXmGAZXbxIWL7iec_cNZF3d0dtZryAqH8a8cn7I7C_KQeEfw5uEaIfzFFVVKfyjWGPODs0jxfCxTDb4Y="
-   },
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGC38SYGpmbX3IgCWMqmlu1uH0qsVUAEKQXpA-IktandR_LZoOMaSjAkrFzTBPJiPe04_rn1JIP3GvtCASnibqBCPcI-eZcjvKxTCyonAwXazmRebqOwJdLKsfzCAXJHBownAPFL7M2L9nFF_kVN_HfdSJnnpRkR60z-7xAVIooThlsz_h124YRiGCfSuEeJIZRU8atzbHQ-avKQ2I9eKp6uQH5p0="
-   },
-   {
-    "t": "tipstop.co",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGexc6ue1gdFGLAUwNLZKvlEntNbvBpQBrUBsUO6BQENneymrQao9Ow3IkjPDrvVGOUmQjzseFcYNBIh_dIrDZ2VU6hEHeRduo9LrSDoE1RC9gstL3e5KcIvUUiQ3U_AsrxLXbSccfI97qA88kJuo7rm4xsusnPHxN29mQ="
-   },
-   {
-    "t": "financefootball.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRDMng0dRiN8bhmqg7u4WCsELWdl14aSesPbztXE90cc63z-o46rF0QlMOY8qTimkUUirl45yANCVwAkIXTL1o3oJfTccpEwP3cVxOLW7ndr5GLbiCxGw9yvOpmvfLTAST1ldlgcWHWHjb8RIvMSyTgOgFFIA8Sv9AQwOgFfw1PdmBr5GQ5XxphSTz-GASDNm05FNT1CaQ"
-   }
-  ],
-  "p3": [
-   0.175,
-   0.225,
-   0.6
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-29 07:50 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不確定",
-   "why": "屈福特雖有主場之利且狼隊受輪換及傷兵困擾，但屈福特近況防守極不穩且自身亦有多名傷兵，5.5倍冷門主勝把握不足。",
-   "m": "勝負",
-   "o": 5.5,
-   "ev": -0.1718,
-   "ps": 0.1506
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.565
-  },
-  "ou_why": "屈福特近期攻強守弱（近仗4-4和樸茨茅夫、3-2勝保頓）且後防有 Ngakia、Bola 缺陣，而狼隊近兩仗亦共失5球並有守將傷缺，但狼隊輪換及疲態令進攻效率略有隱憂。",
-  "flags": [
-   {
-    "fact": "狼隊傷兵：Djiga、James、Jimenez 缺陣，Krejci 料缺陣（2026-12-27 公佈）",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球，主 +0.1 至 +0.2 球",
-    "tot": [
-     -0.1,
-     0.2
-    ],
-    "src": "Sports Mole",
-    "date": "2026-12-27",
-    "ok": true
-   },
-   {
-    "fact": "狼隊領隊比索圖暗示輪換，Fer Lopez 顯疲態（2026-12-28 公佈）",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.3 球",
-    "tot": [
-     -0.2,
-     0.0
-    ],
-    "src": "All Football",
-    "date": "2026-12-28",
-    "ok": true
-   },
-   {
-    "fact": "屈福特傷兵：Ngakia（腿筋缺數週）、Bola、Maamma、Coulibaly、Chikovani 傷缺（2026-12-27 至 2026-12-28 公佈）",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 -0.2 球，客 +0.1 至 +0.2 球",
-    "tot": [
-     0.0,
-     0.2
-    ],
-    "src": "Express and Star / Sports Mole / Tipstop",
-    "date": "2026-12-28",
-    "ok": true
-   },
-   {
-    "fact": "屈福特前鋒 Antonio 相隔753日上仗後備復出（2026-12-28 公佈）",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 +0.0 至 +0.1 球",
-    "tot": [
-     0.0,
-     0.1
-    ],
-    "src": "Express and Star",
-    "date": "2026-12-28",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "why": "模型給予客勝 64.3% 高於市場 60.6%，但未計入狼隊 Djiga、James、Jimenez 缺陣及 Krejci 料缺陣，加上比索圖暗示輪換及 Fer Lopez 顯疲態。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "why": "模型給予狼隊讓半球 63.1% 高於市場 60.6%，但狼隊傷兵及輪換隱憂令客讓半球優勢不及模型預期。"
-   }
-  ],
-  "xp": {
-   "asof": "2026-12-29 07:48 HKT",
-   "odds": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "line": null,
-     "o": 1.571
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "屈福特傷兵：Ngakia 腿筋受傷缺陣數週",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Express and Star",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "屈福特傷兵：Bola、Maamma 缺陣",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Sports Mole",
-      "date": "2026-12-27",
-      "ok": true
-     },
-     {
-      "fact": "屈福特傷兵：Coulibaly、Chikovani 傷缺",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Tipstop",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "狼隊傷兵：Djiga、James、Jimenez 缺陣，Krejci 料缺陣",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Sports Mole",
-      "date": "2026-12-27",
-      "ok": true
-     },
-     {
-      "fact": "狼隊比索圖暗示輪換，Fer Lopez 顯疲態",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "All Football",
-      "date": "2026-12-28",
-      "ok": true
-     }
-    ],
-    "veto": [
-     {
-      "m": "勝負",
-      "s": "客勝",
-      "why": "狼隊有Djiga、James、Jimenez缺陣及Krejci料缺陣，加上比索圖暗示輪換且Fer Lopez顯疲態，而且狼隊近3場不勝，對低水客勝（1.571）不利。"
-     }
-    ],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  }
- },
  "football|2026-12-29T19:30:00Z|Tottenham|Brighton": {
   "summary": "熱刺陣容受多名傷兵及輪換影響，近期狀態平平；白禮頓近況不俗但有三笘薰等主力缺陣。雙方實力接近，盤口傾向客隊方向，預期入球偏向中下游。",
   "risk": "熱刺主場作戰具一定韌性，防線傷停亦可能導致比賽節奏混亂。",
@@ -77718,5 +77525,375 @@
   },
   "arena_asof": "2026-12-29 08:20 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-29（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：葡超　主隊 Benfica 對 客隊 Sp Lisbon，開賽 UTC 2026-12-29T20:45:00Z\n本地模型預期入球：主 2.48　客 1.45\n- 勝負 主勝 ：賠率 1.606，莊家隱含 59.0%，融合模型 61.1%\n- 勝負 和 ：賠率 4.3，莊家隱含 22.0%，融合模型 21.9%\n- 勝負 客勝 ：賠率 5.0，莊家隱含 18.9%，融合模型 17.1%\n- 大小 大 2.5：賠率 1.58，莊家隱含 59.1%，融合模型 57.7%\n- 大小 小 2.5：賠率 2.28，莊家隱含 40.9%，融合模型 42.3%\n- 讓球 主 -0.5：賠率 1.556，莊家隱含 59.7%，融合模型 59.4%\n- 讓球 客 0.5：賠率 2.3，莊家隱含 40.4%，融合模型 40.6%\n本系統過往實盤（模型推介）：大小 實盤 181 注、回報 -8.6%（已暫停推介）；勝負 實盤 102 注、回報 -8.5%（已暫停推介）；讓球 實盤 76 注、回報 +5.9%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到預期入球唔算高、有機會出現紅牌嘅比賽，大球要保守啲。 / 下次要留意兩隊實際射正次數同比賽節奏，射正太少嘅悶戰就唔好咁有信心捧大。 / 下次留意兩隊實際射中目標嘅能力，特別係客隊攻勢多但冇威脅，就唔好盲捧大波。 / 面對呢類主隊有控球優勢但射正效率偏低嘅對賽，下次要審慎啲計大球，唔好單靠主隊贏面去推高總入球預期。\n莊家 DraftKings：ml [1.606060606060606, 4.3, 5.0]；sp [-0.5, 1.5555555555555556, 2.3]；tot [3.5, 2.2, 1.625]\n莊家 Winamax (FR)：ml [1.62, 3.95, 4.0]\n莊家 Marathon Bet：ml [1.69, 3.94, 4.35]；tot [3.5, 2.35, 1.55]\n莊家 PMU (FR)：ml [1.65, 3.7, 3.95]；tot [2.5, 1.43, 2.28]\n莊家 Tipico：ml [1.65, 4.0, 4.7]；tot [3.5, 2.3, 1.55]\n莊家 Nordic Bet：ml [1.68, 3.85, 4.4]；tot [2.5, 1.58, 2.28]\n莊家 William Hill：ml [1.7, 3.8, 4.4]\n莊家 Unibet (NL)：ml [1.68, 3.75, 4.0]；tot [2.5, 1.5, 2.38]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。另外每條事實都要喺 tot 寫對【兩隊合計總入球（NBA 係總分）】嘅影響 [最低,最高]，正數＝總數會多啲（偏大），負數＝總數會少啲（偏細）：前鋒缺陣通常係負數，後衛或門將缺陣通常係正數，因為對手會入多啲；影響唔到總數就寫 [0,0]。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"ou_why\":\"1-2 句，只講總入球／總分點解偏大或者偏細（攻防缺陣、節奏、近期入球失球），唔好講邊隊贏\",\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"tot\":[對總數影響最低,最高],\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Ogden: Time catches up with everyone, even Cristiano Ronaldo\nESPN 新聞標題：Source: Sporting agree buyout with Lyon for Fonseca to replace Borges\nESPN 新聞標題：Weekend predictions: Madrid derby heats up LaLiga, Brighton to stun Arsenal?\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵及停賽**\n- [2026-12-28｜DN] 賓菲加主帥馬高施華確認無傷兵，Rafa、Durán 及 Leandro Barreiro 均可候命。\n- [2026-12-28｜Sportsgambler] 士砵亭無傷兵，Maxi Araújo 停賽期滿復出；雙方均無球員停賽。\n\n**已公佈或預計首發**（官方首發未公佈）\n- [2026-12-28｜Observador] 預計賓菲加：Trubin；Bah、Tomás Araújo、Lenglet、Dahl；Palhinha、Aursnes；Prestianni、Echeverri、Schjelderup；Pavlidis。\n- [2026-12-28｜Observador] 預計士砵亭：Kaique；Fresneda、Felicíssimo、Inácio、Maxi Araújo；Altimira、Andersen；Luís Guilherme、Zalazar、Flávio Gonçalves；Luis Suárez。\n\n**換教練或輪換**\n- [2026-12-27｜Sports Mole] 近兩星期兩軍均無換帥。\n- [2026-12-28｜Notícias ao Minuto] 士砵亭主帥方辛卡稱防線可採四或五後衛；賓菲加今仗輪換消息搵唔到。\n\n**最近 5 場成績同狀態**\n- [2026-12-22｜BetMines] 賓菲加各項賽事近 5 場全勝（入21球失6球），上仗5-2勝里奧阿維；士砵亭近 5 場4勝1和（入17球失4球），[2026-12-28｜Sportskeeda] 錄得3連勝，上仗3-1反勝艾斯托里爾。\n\n**其他重要新聞**\n- [2026-12-28｜ZeroZero] 賽前賓菲加40分排第2、士砵亭33分排第3；球證為 Fábio Veríssimo。\n- [2026-12-28｜Record] 賽前球場周邊將加強警力及實施交通管制。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」25 次，中 11 次（44%），每注平均回報 +47%。 你信心「低」嘅傾向 32 注，平均回報 -25%。 你信心「低至中」嘅傾向 48 注，平均回報 +11%。 你信心「中」嘅傾向 10 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 149 場嘅勝負機會率比市場差（平均 log loss 差 +0.000，負數代表好過市場）。你否決過 9 注精選，其中 3 注其實贏咗，如果照買 -3.2 注（負數代表你嘅否決幫到手）。"
+ },
+ "football|2026-12-29T19:45:00Z|Watford|Wolves": {
+  "summary": "屈福特近期防線不穩但剛戰轟入4球，主場迎戰前列的狼隊；狼隊主帥預告因疲態輪換，加上雙方有多名傷兵缺陣，實力差距或被拉近。模型與盤口看好客勝，但客軍近況回落。",
+  "risk": "狼隊整體實力與排位仍佔優，主隊防線漏洞極大隨時崩盤。",
+  "src": [
+   {
+    "t": "shropshirestar.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRLJm6adgMBD_iPeLNVtNL4nKtC_dm0gBytbeJLSJDGY7QQZ2BZaWsGDKx3dgopoXJQ67gf_uPArk9qq3yewXUiaxk_xpAPMfYZ-J9bYA_JYMe58XJJpUMzPuupyTK9oyX6vhXIwaLr2GRMV5vJym_xYEnI0enptZcF1UUPPXtY5_jAlHMiKFyA81neQnQKFUrDEWFTtXLLcBOUWDv8HUbZtbJoYeJyVc1cpdPXmHXILa2HpYyANMnAYrr"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdV7NXM85muuN5e0nDyOJqV-gsUYYjGr13bn3sQtwKi4nmWYPcP77xxMN7oPuJWpVZlif5NokmuYGbOxYjtPEJvEzI38D4PDBGN4S3QTOG4f1kHEPNcpQodh-JpB-NUI3TQ2YSweN_JrzhApju9wFYMfZrQ5ZhOqY4lXR-cH4UDxFXE1pd3CyMD9MX0xTN5MUEV3P3xyOuUsNwlfDibhKDU_tXahU="
+   },
+   {
+    "t": "toffeeweb.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1guUWpvDolpkhdIIBHKcxZyH2sYB4v2xOIuoBe5urJJl5e-3FDkNdSdVPSFYv4FwZhjwVeXrdRdeuIgkYTLofKo8ki9qn1sygUfJzNHSW3grXMU4u38v8K7rpqofwUBDiL_o5KbfeM5WEJw9MrXmSFKLQvYwBonYZy1zWPfHvQrEbggvkpwM4ki3NFQ6qqxhZl3CNSbs="
+   },
+   {
+    "t": "alltimescores.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYtnb4u-HGR1wXBr7mxw8DWT9pPUgAhxiAKfIOqQ85NhergSX693bIk84FrLlCoQFPGPAcNF8_PAySVhf2vzFnmwKxhrwVJsmPFXqR6Tljebyhq1Fbik0VBrPEZAJS3nNohSUO2WIBHmOP2xWcykFwGjRNX3m_8ZxSQiMR7Qze179eMLT2pMOa3i8="
+   }
+  ],
+  "p3": [
+   0.14,
+   0.21,
+   0.65
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低",
+    "o": 5.5
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-29 08:29 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "值博",
+   "why": "屈福特主場雖處下風，但狼隊有主力疲態需輪換且近3場不勝，5.5倍冷門分頭吸引。",
+   "m": "勝負",
+   "o": 5.5,
+   "ev": -0.1718,
+   "ps": 0.1506
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.57
+  },
+  "ou_why": "兩隊近期防守皆有漏洞且失球不少，加上屈福特剛戰打出4-4大比數，預期今場入球數字有機會偏多。",
+  "flags": [
+   {
+    "fact": "狼隊主帥 Peixoto 表示將會輪換，因 Fer López 呈疲態",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "All Football",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "屈福特多名球員如 Ngakia、Zemura、Baah 等傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "Shropshire Star",
+    "date": "2026-12-28",
+    "ok": true
+   },
+   {
+    "fact": "狼隊有多名球員如 Djiga、Krejčí、Jiménez 等缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.2,
+     0.2
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-27",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-29 08:27 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 1.571
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "屈福特傷兵：Ngakia、Zemura、Coulibaly、Maamma、Kjerrumgaard、Baah 缺陣",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Shropshire Star",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "屈福特另有 Bola 缺陣",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Sports Mole",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "屈福特或調整中場，Diatta 及 Payero 候命",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Sports Mole",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "狼隊傷兵：Djiga、Krejčí、Jordan James、Jiménez 缺陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Sports Mole",
+      "date": "2026-12-27",
+      "ok": true
+     },
+     {
+      "fact": "狼隊另有 Konan 缺陣",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "ToffeeWeb",
+      "date": "2026-12-28",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "why": "狼隊多名球員缺陣（Djiga、Krejčí、Jordan James、Jiménez、Konan），且主帥 Peixoto 表示因 Fer López 呈疲態將會輪換（加上近 3 場不勝），對低水客勝不利。"
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2026-12-29 07:50 HKT",
+   "lean": [],
+   "p3": [
+    0.175,
+    0.225,
+    0.6
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.565
+   }
+  },
+  "first": {
+   "asof": "2026-12-29 07:50 HKT",
+   "lean": [],
+   "p3": [
+    0.175,
+    0.225,
+    0.6
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.565
+   }
+  },
+  "stage": "late",
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.13,
+     0.2,
+     0.67
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "客勝",
+      "conf": "低至中",
+      "o": 1.571
+     },
+     {
+      "m": "讓球",
+      "s": "客",
+      "conf": "低",
+      "o": 1.526
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "屈福特近 5 場只得 1 勝並排第 20，現有資料未見足以抵銷狼隊排名與整體近況優勢的具體利好。",
+     "m": "勝負",
+     "o": 5.5,
+     "ev": -0.1718,
+     "ps": 0.1506
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.57
+    },
+    "ou_why": "屈福特上輪 4-4、狼隊上輪 2-2，近期賽果支持總入球偏多；但兩隊都有前場缺陣或輪換因素，令大 2.5 的把握受限。",
+    "summary": "按所提供的近期資料，我估狼隊勝率 67%，高於 DraftKings 客勝約 63.6% 的保本率，主要考慮屈福特近 5 場只得 1 勝、排名第 20，而狼隊排第 2；兩者相差約 3.4 個百分點。狼隊近 3 場不勝，加上主帥稱會輪換、Fer López 顯疲態，令客勝估計仍有不確定性。屈福特多名傷兵，狼隊亦有多名傷缺，但 Jiménez 的傷缺報道與復操消息互相矛盾。近期雙方都有較多入球的賽果，但陣容缺席及輪換令大 2.5 的估計未達賠率保本率。",
+    "flags": [
+     {
+      "fact": "屈福特傷兵報道列出 Ngakia、Zemura、Coulibaly、Maamma、Kjerrumgaard、Baah 缺陣，另有 Bola 缺陣報道；傷兵名單可能削弱邊路及前場選擇。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.4 球",
+      "tot": [
+       -0.3,
+       0.1
+      ],
+      "src": "Shropshire Star、Sports Mole",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "狼隊傷兵報道列出 Djiga、Krejčí、Jordan James、Jiménez 缺陣，另有 Konan 缺陣報道；Wolves 官網同日稱 Jiménez 已重返草地恢復訓練，缺陣狀態存在矛盾。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.4 球",
+      "tot": [
+       -0.3,
+       0.1
+      ],
+      "src": "Sports Mole、ToffeeWeb、Wolves 官網",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "狼隊主帥 Peixoto 表示會輪換，原因包括 Fer López 顯疲態；預計首發仍列有 Fer López。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "tot": [
+       -0.2,
+       0.1
+      ],
+      "src": "All Football、Sportsgambler",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "屈福特近 5 場 1 勝 2 和 2 負，上輪 4-4 和樸茨茅夫，暫排第 20 位。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 -0.1 至 -0.3 球",
+      "tot": [
+       -0.1,
+       0.2
+      ],
+      "src": "ToffeeWeb",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "狼隊近 5 場 2 勝 2 和 1 負，近 3 場不勝，上輪 2-2 和史雲斯，暫排第 2 位。",
+      "side": "客",
+      "impact": "中",
+      "rng": "客 -0.1 至 -0.3 球",
+      "tot": [
+       -0.1,
+       0.2
+      ],
+      "src": "World Football News",
+      "date": "2026-12-28",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.18,
+     0.25,
+     0.57
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "讓球",
+      "s": "主",
+      "conf": "低",
+      "o": 2.35
+     }
+    ],
+    "dog": {
+     "s": "和",
+     "view": "值博",
+     "why": "和波估25%，略高過4.3嘅保本線23.3%；狼隊輪換令我對佢哋打破僵局嘅把握打折。只屬輕微價差，勝負實盤已暫停推介；主勝估18%，亦未過5.5嘅保本線。",
+     "m": "勝負",
+     "o": 4.3,
+     "ev": -0.1119,
+     "ps": 0.2065
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.54
+    },
+    "ou_why": "上輪兩場分別踢成4比4同2比2，加上兩隊後防都有缺員，總入球略偏大。不過屈福特前線亦有人缺陣，狼隊可能調整進攻人腳，唔宜將單場比分直接外推。",
+    "summary": "狼隊排第2，屈福特排第20兼有多名球員缺陣，客勝仍然最有可能。狼隊近3場不勝，主帥亦因 Fer López 疲態表明會輪換；我估客勝57%，低過客勝1.571嘅保本線63.7%，但唔代表屈福特有足夠贏面反客為主。屈福特受讓半球靠和波亦全贏，不敗估算43%只略高過保本線42.6%，優勢好薄。大2.5估54%，低過保本線60%；兩隊上輪雖然都有多個入球，但缺乏射正同節奏數據支持延續高比分。",
+    "flags": [
+     {
+      "fact": "All Football 引述狼隊主帥 Peixoto 表明會輪換，並提到 Fer López 有疲態；未確認佢會唔會退居後備。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.15 至 0 球",
+      "tot": [
+       -0.15,
+       0.0
+      ],
+      "src": "All Football",
+      "date": "2026-12-28",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "['Sportsgambler 預計 Fer López 正選；主帥提到佢有疲態同球隊會輪換，但冇指明會收起佢。兩項消息有張力，唔係已確認缺陣。', 'Sports Mole 指 Diatta 候命，Sportsgambler 翌日就將佢列入預計正選；兩者都唔係正式名單。', 'Sports Mole 列 Jiméne",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-29 08:29 HKT",
+  "ap0": "你是審慎的體育數據分析員。今日係 2026-12-29（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英冠　主隊 Watford 對 客隊 Wolves，開賽 UTC 2026-12-29T19:45:00Z\n本地模型預期入球：主 1.3　客 1.88\n- 勝負 主勝 ：賠率 5.5，莊家隱含 17.3%，融合模型 15.1%\n- 勝負 和 ：賠率 4.3，莊家隱含 22.1%，融合模型 20.6%\n- 勝負 客勝 ：賠率 1.571，莊家隱含 60.6%，融合模型 64.3%\n- 大小 大 2.5：賠率 1.667，莊家隱含 56.9%，融合模型 56.8%\n- 大小 小 2.5：賠率 2.2，莊家隱含 43.1%，融合模型 43.2%\n- 讓球 主 0.5：賠率 2.35，莊家隱含 39.4%，融合模型 36.9%\n- 讓球 客 -0.5：賠率 1.526，莊家隱含 60.6%，融合模型 63.1%\n本系統過往實盤（模型推介）：大小 實盤 181 注、回報 -8.6%（已暫停推介）；勝負 實盤 102 注、回報 -8.5%（已暫停推介）；讓球 實盤 76 注、回報 +5.9%\n過往賽後檢討教訓（請參考，避免重犯）：下次見到預期入球唔算高、有機會出現紅牌嘅比賽，大球要保守啲。 / 下次要留意兩隊實際射正次數同比賽節奏，射正太少嘅悶戰就唔好咁有信心捧大。 / 下次留意兩隊實際射中目標嘅能力，特別係客隊攻勢多但冇威脅，就唔好盲捧大波。 / 面對呢類主隊有控球優勢但射正效率偏低嘅對賽，下次要審慎啲計大球，唔好單靠主隊贏面去推高總入球預期。\n莊家 DraftKings：ml [5.5, 4.3, 1.5714285714285714]；sp [0.5, 2.35, 1.526315789473684]；tot [2.5, 1.6666666666666665, 2.2]\n莊家 Unibet (SE)：ml [5.8, 4.2, 1.51]；tot [2.5, 1.62, 2.18]\n莊家 LeoVegas (SE)：ml [6.1, 4.4, 1.55]；tot [2.5, 1.62, 2.18]\n莊家 Unibet (FR)：ml [5.4, 4.0, 1.42]\n莊家 PMU (FR)：ml [5.4, 3.95, 1.45]；tot [2.5, 1.54, 2.06]\n莊家 Unibet (NL)：ml [5.5, 4.0, 1.5]；tot [2.5, 1.62, 2.18]\n莊家 Betclic (FR)：ml [5.5, 4.1, 1.44]\n莊家 Codere (IT)：ml [6.0, 4.3, 1.51]；tot [2.5, 1.65, 2.06]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。另外每條事實都要喺 tot 寫對【兩隊合計總入球（NBA 係總分）】嘅影響 [最低,最高]，正數＝總數會多啲（偏大），負數＝總數會少啲（偏細）：前鋒缺陣通常係負數，後衛或門將缺陣通常係正數，因為對手會入多啲；影響唔到總數就寫 [0,0]。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"ou_why\":\"1-2 句，只講總入球／總分點解偏大或者偏細（攻防缺陣、節奏、近期入球失球），唔好講邊隊贏\",\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"tot\":[對總數影響最低,最高],\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Phil Parkinson heaps praise on his Wrexham side as they move closer to playoff places\nESPN 新聞標題：Wrexham boost playoff chances with battling 2-1 win over Stoke\nESPN 新聞標題：Burnley back under transfer embargo for late accounts\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**雙方傷兵及停賽**\n[2026-12-28｜Shropshire Star] 屈福特傷兵：Ngakia、Zemura、Coulibaly、Maamma、Kjerrumgaard、Baah 缺陣（[2026-12-27｜Sports Mole] 另有 Bola 缺陣）；停賽：搵唔到。\n[2026-12-27｜Sports Mole] 狼隊傷兵：Djiga、Krejčí、Jordan James、Jiménez 缺陣（[2026-12-28｜ToffeeWeb] 另有 Konan 缺陣）；停賽：搵唔到。\n\n**已公佈或預計首發**\n[2026-12-28｜AllTimeScores] 已公佈首發：搵唔到（賽前約一小時公佈）。\n[2026-12-28｜Sportsgambler] 預計屈福特（5-4-1）：Ravaglia；Traoré、Keben、Pollock、Mlačić、Diatta；Vata、Bove、Kyprianou、Kayembe；Boadu。預計狼隊（4-2-3-1）：Sá；Tchatchoua、Mosquera、Toti、Bueno；Munetsi、André；Mané、Fer López、Saïd；Armstrong。\n\n**換教練或輪換**\n換教練：近兩星期搵唔到（無新變動）。\n[2026-12-28｜All Football] 狼隊主帥 Peixoto 表示將會輪換，因 Fer López 呈疲態。\n[2026-12-27｜Sports Mole] 屈福特或調整中場，Diatta 及 Payero 候命。\n\n**最近 5 場成績及狀態**\n[2026-12-28｜ToffeeWeb] 屈福特：近 5 場 1勝2和2負，上輪 4-4 和樸茨茅夫，暫排第20位。\n[2026-12-28｜World Football News] 狼隊：近 5 場 2勝2和1負，近 3 場不勝（上輪 2-2 和史雲斯），暫排第2位。\n\n**其他重要新聞**\n[2026-12-28｜Wolves 官網] 狼隊前鋒 Jiménez 傷癒重返草地恢復訓練。\n[2026-12-17｜Goal.com] 日本財團正深入洽購屈福特，傳或邀森保一執教。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」25 次，中 11 次（44%），每注平均回報 +47%。 你信心「低」嘅傾向 32 注，平均回報 -25%。 你信心「低至中」嘅傾向 48 注，平均回報 +11%。 你信心「中」嘅傾向 10 注，平均回報 +0%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 149 場嘅勝負機會率比市場差（平均 log loss 差 +0.000，負數代表好過市場）。你否決過 9 注精選，其中 3 注其實贏咗，如果照買 -3.2 注（負數代表你嘅否決幫到手）。"
  }
 }
