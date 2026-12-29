@@ -440,7 +440,8 @@ true,
 "o_now": 1.7,
 "ai_now": null,
 "ck_now": null,
-"no": "而家冇賠率，核對唔到"
+"no": "而家冇賠率，核對唔到",
+"pnl": 0.75
 },
 "football|2026-12-29T20:15:00Z|Everton|Man City": {
 "v": 2,
