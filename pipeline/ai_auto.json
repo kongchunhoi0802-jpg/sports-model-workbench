@@ -79265,5 +79265,247 @@
     ]
    }
   }
+ },
+ "football|2026-12-30T19:30:00Z|Coventry|Brentford": {
+  "summary": "高雲地利近4場不勝且防守表現疲弱（失37球為聯賽第二差），加上主力鋒將 Awoniyi 及 Haji Wright 因傷缺陣，攻守皆受創。賓福特迎來主力門將 Kelleher 停賽復出，近期作客防守穩健，盤口全面傾向客隊符合基本面。",
+  "risk": "英超頻密賽程下兩隊或於下半場出現體能下滑，導致後段防線犯錯或比賽節奏失控。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoAbxmNkeSRLeAWniDK90AbaYScxIxhs8fcrm5EZzReymolbsxh91uW4dLNS76u1sAtFg3ISslQVlbBxkUAeT055ftBWqxwO01iev4waaTZFLzkbyy7eXVIH5mP4PtsLvWMOAUSdHFgiGUQ1q-2GmQGNyu9Sti2qIIqtXaI9oPaut8_zfj2prd1DONtN6FO3djIMQqA1_L11Cg6B8C4OfT50D0gJ0XSZ2Iky4lA44VLxOdvEuTzo1MlER97NwJpWuMF5Kxgpet"
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfqn_L8Fj2zlqFdy5jP-Z3fDqcF7Qn7Yi3PtEDvfby29nD7WZGaLR3nSgphsmFkSrrEU2fx4U5s3GwHj65KJPOFD6Q1DqlMDvlbv8A9MtadcxuVibW1qPGhJDFrl6Gy0lRdIWfbBq7E0sWogJ7JxkId2NwOrpP6C0uzppTuPNwjZNDlTc3Fq9tzRLhNPQq0-pHSS6nfyh63O7Ha6S6aqcLjVGh48XtXed5iOlF04HGNRU7kZ3e4dj04qI3jN1bG5lqlmI="
+   },
+   {
+    "t": "brentfordfc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCtyqFH3-tiFcvkYHi-4z16qCVt5-5np7VshhqlbRdw0epDbYkNxzPGWuOszUMUzpGMV9cxlfjT4d4UCdtkDJnQTh3O2NXYHZ9pH-ICx5cCes18LWmpzqnWXQFkeMSOzhLnN1LLlzpiQjJMqrC6BEPzV6pUm5dCsAfz4P49u7iAUDkmMqTrpP_gsEYn0JoMOa5sGsjD7CDOm52fTXsKg=="
+   },
+   {
+    "t": "rotowire.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExBkSlNmDKTy32E1-h69v6m1WdCZhFCv2B7Bn2pFAK_qgId--bjb0OzhPR-oDNvxxjIRXBPXgSroMJb4LN4_JCGGbb4nAy7H2OYSHFf5qzcwN3atCXIfDjvjj7i6TO5P5Y28-fyKe7UPk8v4ZOZY2kZ0D1jKCTPvp4byKm-pr93dXPS6QmaqFpG7K-y-6pbu4fvIUOGFLdOOI_DjirD7ML"
+   }
+  ],
+  "p3": [
+   0.21,
+   0.23,
+   0.56
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-30 04:21 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "高雲地利攻防核心缺陣且防線漏洞極大，面對作客防守穩健的賓福特缺乏爆冷本錢。",
+   "m": "勝負",
+   "o": 4.4,
+   "ev": -0.0488,
+   "ps": 0.2162
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.59
+  },
+  "ou_why": "高雲地利防線脆弱容易失守，但自身鋒線多名主力傷缺打擊把握力；賓福特防守穩健且門將復出，預期入球維持在大盤邊緣但未至於失控。",
+  "flags": [
+   {
+    "fact": "高雲地利前鋒 Awoniyi、Haji Wright 傷缺，Caleb Yirenkyi 停賽",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.2 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-29",
+    "ok": true
+   },
+   {
+    "fact": "賓福特門將 Kelleher 停賽期滿復出正選把關",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-29",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-30 04:21 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-30T19:30:00Z|Crystal Palace|Bournemouth": {
+  "summary": "水晶宮受嚴重傷兵潮困擾，包括前鋒馬迪達（Mateta）及多古利（Doucoure）等多名主力缺陣，但球隊韌性不俗近5場保持不敗。般尼茅夫近況低迷，近7場各項賽事未嘗一勝且近5場聯賽僅入2球，客勝開出不足2倍略為偏熱。",
+  "risk": "般尼茅夫正選前鋒伊雲尼臣（Evanilson）若及時找回射門鞋，水晶宮殘缺的防線恐難以抵擋客隊反彈。",
+  "src": [
+   {
+    "t": "squawka.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjFQNGqO0jhGZ43wusG9F_0odhIGMnScijzIslAkZoMmd8R7x-n3BvYu_zEvsxoezJG4yaC71vqe6jiVcTuSBpuzTReVgxjG6ShHxBZYIxaSWLwSjpNgELmHniHXFSKgRgpxH2ZzlpOi5NM3sXGHXi9T7qsDzSXttZlmwWeS3VnYtyK3neynsNca85EHLVHTBcWHHI_JuZdayj4qierekwjjLjvRxQ2-VL"
+   },
+   {
+    "t": "flashscoreusa.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWt-Vwt0HejVLbmtpoooWU39xUWpDGTVQHCMS5G7mHeRJ6t1yO5p-Kjb7-1aboMZ5NqVs8w4bDg0g7Lk735KHliKCQAsVXSYhYEkWvLXsH_sRsF-lFdOSJDnTh2Wm15R66pVbrhaTuPse2AGTFWWOUkV3Vblzd--EGl8i7uVWFSTBcNDEsp-q3mW1npjs="
+   },
+   {
+    "t": "flashscoreusa.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWt-Vwt0HejVLbmtpoooWU39xUWpDGTVQHCMS5G7mHeRJ6t1yO5p-Kjb7-1aboMZ5NqVs8w4bDg0g7Lk735KHliKCQAsVXSYhYEkWvLXsH_sRsF-lFdOSJDnTh2Wm15R66pVbrhaTuPse2AGTFWWOUkV3Vblzd--EGl8i7uVWFSTBcNDEsp-q3mW1npjs="
+   }
+  ],
+  "p3": [
+   0.26,
+   0.26,
+   0.48
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-30 04:22 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "水晶宮雖近5場不敗，但傷兵滿營嚴重削弱陣容深度，面對客勝低迷的般尼茅夫亦缺乏足夠贏波把握。",
+   "m": "勝負",
+   "o": 3.65,
+   "ev": -0.0764,
+   "ps": 0.253
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  },
+  "ou_why": "般尼茅夫近期攻力嚴重疲弱（5場僅入2球），水晶宮亦有正選箭頭馬迪達缺陣，加上往績檢討提防悶戰盲捧大球，總入球預期稍為調低。",
+  "flags": [
+   {
+    "fact": "水晶宮傷兵潮嚴重，Mateta、Riad、Timber、Chilwell、Sarr、Tomiyasu 及 Doucoure 確定缺陣",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.2 至 -0.4 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Squawka",
+    "date": "2026-12-29",
+    "ok": true
+   },
+   {
+    "fact": "般尼茅夫各項賽事近 7 場不勝，近 5 場聯賽進攻啞火僅攻入 2 球",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     -0.4,
+     -0.2
+    ],
+    "src": "Flashscore",
+    "date": "2026-12-29",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-30 04:22 HKT",
+   "odds": []
+  }
+ },
+ "football|2026-12-30T20:15:00Z|Aston Villa|Liverpool": {
+  "summary": "維拉近期走勢凌厲，近5場聯賽錄得4勝1和且連續3場保持零封，今場坐鎮主場力爭前四；利物浦近期受病潮侵襲，陣容不整且多名主力成疑，上輪僅和弱旅侯城。市場盤口開出平手盤微偏主隊，雙方勝負賠率極為接近。",
+  "risk": "利物浦攻擊中場韋斯病癒復出正選，若其與伊薩克在前場打出超水準反擊，維拉防線將面臨極大考驗。",
+  "src": [
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC1FmaUO8xgy49SRHoME53S1wld0ayOPzG0GVI1_Lmeo3DMp25vk8Ho6PLsbydiU1E4it_Xy-v9NvkGXs5kIQtBkc8UUCq7kCo_OAL1ZsKX5soJ9qzUCCLmM_t1yr56pzBu6d5NtT1Ru2yeR-PVMGxb184vyFikcJpJxSKXjfRMNGc3M4yip3qCmhGoSKk315C7FYW9Cw8sLDI7djDDWuW9krueQMljRSJ2qM8Za44Sv0KalYBjpJZKiZGo3ZI9HChFEahd6PTFA=="
+   },
+   {
+    "t": "thisisanfield.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_fu3ny7_y_0vGjxhE5cW0x8kDeJyCbQVY8UqnMNGnQF9OWiZ0BpcGJ-tx96tcj9SHaoGg_OT2n62cnu6zUQiREIQevu03QNvHeAqTGJ7k0ZsGd_mbYOtXTeGzH0ME-i9rU4mJOOEgPIJOnJia-zBzHMM76CTk4lnlFC8E-D0LMCNXr9behtVzF67s0kwDTSJUBahxqZM="
+   },
+   {
+    "t": "khelnow.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTPLcE2u687V0o1Iv2dwpmkTbafT19nd6Ofxgfq7PyV6nTrfqwF2FnLwUVUl-sMl24s-wnbKMlAsn4lg6GHBlIrC1UDRZ0fHPGoigkah4m01ti5EQFdvZ1SY67aSQgVSNbaFemcjqxpNBSa0GEwoz_YWJmPGLcpalmTP-zLNuGEW42PLF6Wil2gO4="
+   },
+   {
+    "t": "thisisanfield.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9ofvC0ApQG2Cvmk9zeotKRwobhOsuaaUBi1gmB0hypW_kF3z6-r6Fq_d4JoujaH61BRfXFHJGikG-Ww9fUyfO-4o0MRgy386Z-Bm39jNOQzW48mBLz4zZp32ios0hNZxNS5q5Eah9t1uhJpF41SIiHQmp2nxB1ItNf7NIg3qNQLt2jZdO0nxdZiPlmYGcvlBvPMoIRI9E"
+   }
+  ],
+  "p3": [
+   0.375,
+   0.255,
+   0.37
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-30 04:23 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "利物浦近期受病潮困擾，雲迪克及加普等多名核心成疑，作客面對3連勝零封兼近況極佳嘅維拉，作客贏波難度偏高。",
+   "m": "勝負",
+   "o": 2.55,
+   "ev": 0.0121,
+   "ps": 0.3969
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.64
+  },
+  "ou_why": "利物浦前線伊傑迪基缺陣且加普成疑，加上維拉近期防守穩健連續3場零封對手，雖然對攻節奏快，但總入球未必如盤口預期般容易爆大。",
+  "flags": [
+   {
+    "fact": "利物浦受病潮影響，雲迪克、加雲貝治、加普等主力成疑，前鋒伊傑迪基及後衛卡卡斯缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-29",
+    "ok": true
+   },
+   {
+    "fact": "維拉中場祖奧高美斯停賽，哥列斯卡及奧拿拿傷缺",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Sports Mole",
+    "date": "2026-12-29",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-30 04:23 HKT",
+   "odds": []
+  }
  }
 }
