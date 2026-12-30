@@ -40795,5 +40795,675 @@
   "v": 2,
   "ai": null,
   "ait": 3
+ },
+ "football|2026-12-30T19:30:00Z|Coventry|Brentford": {
+  "sp": "football",
+  "utc": "2026-12-30T19:30:00Z",
+  "lg": "英超",
+  "home": "Coventry",
+  "away": "Brentford",
+  "res": [
+   1,
+   3
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 4.2,
+    "ps": 0.2162,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。另外有紅牌（66'），打亂咗比賽。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.9,
+    "ps": 0.2348,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 8。打和本身就難估。另外有紅牌（66'），打亂咗比賽。模型估呢注有 23% 會中，即係本身都有 77% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.8,
+    "ps": 0.549,
+    "pnl": 0.8,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 5，表現佔優。另外有紅牌（66'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.645,
+    "ps": 0.6063,
+    "pnl": 0.645,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 13 次，入咗 4 球，同模型估計一致。另外有紅牌（66'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.25,
+    "ps": 0.3937,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 13 次，比賽好開放，模型低估咗入球。另外有紅牌（66'），打亂咗比賽。模型估呢注有 39% 會中，即係本身都有 61% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 2.0,
+    "ps": 0.4615,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 5 比 8，對手表現好啲，模型高估咗呢邊。另外有紅牌（66'），打亂咗比賽。模型估呢注有 46% 會中，即係本身都有 54% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.741,
+    "ps": 0.5385,
+    "pnl": 0.741,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 5，表現佔優。另外有紅牌（66'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "14",
+    "shotsOnTarget": "5",
+    "wonCorners": "2",
+    "possessionPct": "29.2",
+    "saves": "5",
+    "redCards": "1"
+   },
+   "a": {
+    "totalShots": "17",
+    "shotsOnTarget": "8",
+    "wonCorners": "9",
+    "possessionPct": "70.8",
+    "saves": "4",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "5'",
+    "Goal",
+    "Goal! Coventry City 0, Brentford 1. Jaidon Anthony (Brentford) right footed shot from the centre of the box to"
+   ],
+   [
+    "27'",
+    "Goal",
+    "Goal! Coventry City 1, Brentford 1. Jack Rudoni (Coventry City) right footed shot from the right side of the b"
+   ],
+   [
+    "45'",
+    "Penalty - Scored",
+    "Goal! Coventry City 1, Brentford 2. Igor Thiago (Brentford) converts the penalty with a right footed shot to t"
+   ],
+   [
+    "66'",
+    "Red Card",
+    "Second yellow card to Frank Onyeka (Coventry City) for a bad foul."
+   ],
+   [
+    "87'",
+    "Goal",
+    "Goal! Coventry City 1, Brentford 3. Fábio Carvalho (Brentford) right footed shot from very close range to the "
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "賽前睇好開大嘅判斷好準確，兩隊進攻交足功課，全場夾埋有成 31 次射門同 13 次射正。半場雙方就已經攻入 3 球直接收波，就算主隊下半場攞紅牌都完全冇影響大局。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-31"
+ },
+ "football|2026-12-30T19:30:00Z|Crystal Palace|Bournemouth": {
+  "sp": "football",
+  "utc": "2026-12-30T19:30:00Z",
+  "lg": "英超",
+  "home": "Crystal Palace",
+  "away": "Bournemouth",
+  "res": [
+   0,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.4,
+    "ps": 0.253,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 6，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.55,
+    "ps": 0.2473,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 6。打和本身就難估。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.1,
+    "ps": 0.4997,
+    "pnl": 1.1,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 1，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.8,
+    "ps": 0.5796,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "運氣",
+    "why": "兩隊合共射門 28 次、射正 7 次，兩個門將救咗 5 球，機會唔少，只係射唔入。呢類輸法多數係運氣，模型方向冇錯。模型估呢注有 58% 會中，即係本身都有 42% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.0,
+    "ps": 0.4204,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 7 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.714,
+    "ps": 0.532,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "模型估錯",
+    "why": "射正 1 比 6，對手表現好啲，模型高估咗呢邊。模型估呢注有 53% 會中，即係本身都有 47% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.0,
+    "ps": 0.468,
+    "pnl": 1.0,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 6 比 1，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "8",
+    "shotsOnTarget": "1",
+    "wonCorners": "3",
+    "possessionPct": "43.7",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "20",
+    "shotsOnTarget": "6",
+    "wonCorners": "7",
+    "possessionPct": "56.3",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "72'",
+    "Goal",
+    "Goal! Crystal Palace 0, Bournemouth 1. David Brooks (Bournemouth) left footed shot from the right side of the "
+   ],
+   [
+    "90'+2'",
+    "Penalty - Scored",
+    "Goal! Crystal Palace 0, Bournemouth 2. Justin Kluivert (Bournemouth) converts the penalty with a right footed "
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "大波輸主要係運氣差臨門一腳，兩隊夾埋有成 28 次射門但門將救咗 5 球，攻勢夠多只係把握唔到。不過讓球主隊就明顯係模型估錯，水晶宮全場只得 1 次射正，攻守數據全面被般尼茅夫壓制，賽前高估咗主隊戰力。",
+   "lesson": "下次要檢視模型係咪高估咗水晶宮嘅防守同抗衡力，至於大波方向有足夠攻勢創造就呢場唔使改。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-31"
+ },
+ "football|2026-12-30T19:30:00Z|Fulham|Arsenal": {
+  "sp": "football",
+  "utc": "2026-12-30T19:30:00Z",
+  "lg": "英超",
+  "home": "Fulham",
+  "away": "Arsenal",
+  "res": [
+   1,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 6.5,
+    "ps": 0.1355,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 14% 會中，即係本身都有 86% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.1,
+    "ps": 0.203,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 8。打和本身就難估。模型估呢注有 20% 會中，即係本身都有 80% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.541,
+    "ps": 0.6615,
+    "pnl": 0.5409999999999999,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 1，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.909,
+    "ps": 0.5596,
+    "pnl": 0.909,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 9 次，入咗 3 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.4404,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 9 次，入咗 3 球，屬於正常波動。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 2.45,
+    "ps": 0.3617,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 8，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 36% 會中，即係本身都有 64% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.5,
+    "ps": 0.6383,
+    "pnl": 0.5,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 1，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "8",
+    "shotsOnTarget": "1",
+    "wonCorners": "1",
+    "possessionPct": "44.7",
+    "saves": "5",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "8",
+    "wonCorners": "5",
+    "possessionPct": "55.3",
+    "saves": "0",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "12'",
+    "Goal",
+    "Goal! Fulham 1, Arsenal 0. Calvin Bassey (Fulham) left footed shot from very close range to the bottom left co"
+   ],
+   [
+    "20'",
+    "Goal",
+    "Goal! Fulham 1, Arsenal 1. Piero Hincapié (Arsenal) left footed shot from very close range to the bottom left "
+   ],
+   [
+    "41'",
+    "Goal",
+    "Goal! Fulham 1, Arsenal 2. Christos Tzolis (Arsenal) left footed shot from the left side of the six yard box t"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "賽前判斷相當準確，阿仙奴全場控球同攻勢全面佔優，射正次數以 8 比 1 壓倒對手，雖然早段先失守但好快反超，實力完全反映喺賽果度。兩隊全場合共產生 9 次射正兼上半場就入咗 3 球，令客勝同大波都係憑正路形勢穩陣收錢。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-31"
+ },
+ "football|2026-12-30T19:30:00Z|Man United|Sunderland": {
+  "sp": "football",
+  "utc": "2026-12-30T19:30:00Z",
+  "lg": "英超",
+  "home": "Man United",
+  "away": "Sunderland",
+  "res": [
+   2,
+   0
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.513,
+    "ps": 0.6412,
+    "pnl": 0.5129999999999999,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 0，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 4.4,
+    "ps": 0.2115,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 0。打和本身就難估。模型估呢注有 21% 會中，即係本身都有 79% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 6.5,
+    "ps": 0.1472,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 0 比 4，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 15% 會中，即係本身都有 85% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.645,
+    "ps": 0.5814,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "模型估錯",
+    "why": "兩隊合共只射正 4 次，比賽比預期悶，模型高估咗入球。模型估呢注有 58% 會中，即係本身都有 42% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.25,
+    "ps": 0.4186,
+    "pnl": 1.25,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 4 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -1.5,
+    "o": 2.3,
+    "ps": 0.4017,
+    "pnl": 1.3,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 0，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 1.5,
+    "o": 1.556,
+    "ps": 0.5983,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 0 比 4，對手表現好啲，模型高估咗呢邊。模型估呢注有 60% 會中，即係本身都有 40% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "9",
+    "shotsOnTarget": "4",
+    "wonCorners": "1",
+    "possessionPct": "58.9",
+    "saves": "0",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "6",
+    "shotsOnTarget": "0",
+    "wonCorners": "5",
+    "possessionPct": "41.1",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "2'",
+    "Goal",
+    "Goal! Manchester United 1, Sunderland 0. Marcus Rashford (Manchester United) left footed shot from the centre "
+   ],
+   [
+    "67'",
+    "Goal",
+    "Goal! Manchester United 2, Sunderland 0. Bruno Fernandes (Manchester United) right footed shot from the left s"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "主勝方面曼聯全場射正 4 比 0 完全壓制對手，贏得穩陣合理；但大波輸波就屬於賽前判斷出錯，兩隊加埋得 15 次射門同 4 次射正，新特蘭直頭零射正，整體比賽比預期沉悶好多而開唔出大球。",
+   "lesson": "下次推大波要更審慎評估弱隊進攻無力導致場面過分沉悶嘅風險。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-31"
+ },
+ "football|2026-12-30T19:30:00Z|Newcastle|Nott'm Forest": {
+  "sp": "football",
+  "utc": "2026-12-30T19:30:00Z",
+  "lg": "英超",
+  "home": "Newcastle",
+  "away": "Nott'm Forest",
+  "res": [
+   2,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 1.909,
+    "ps": 0.4435,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 7 比 10，對手表現好啲，模型高估咗呢邊。另外有紅牌（90'+3'），打亂咗比賽。模型估呢注有 44% 會中，即係本身都有 56% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.65,
+    "ps": 0.2792,
+    "pnl": 2.65,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 10 比 7，表現佔優。另外有紅牌（90'+3'），打亂咗比賽。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 3.9,
+    "ps": 0.2773,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 10 比 7，表現明顯佔優但冇贏到，屬於運氣唔好。另外有紅牌（90'+3'），打亂咗比賽。模型估呢注有 28% 會中，即係本身都有 72% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.5243,
+    "pnl": 0.769,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 17 次，入咗 4 球，同模型估計一致。另外有紅牌（90'+3'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.05,
+    "ps": 0.4757,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 17 次，比賽好開放，模型低估咗入球。另外有紅牌（90'+3'），打亂咗比賽。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 1.833,
+    "ps": 0.492,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 7 比 10，對手表現好啲，模型高估咗呢邊。另外有紅牌（90'+3'），打亂咗比賽。模型估呢注有 49% 會中，即係本身都有 51% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.87,
+    "ps": 0.508,
+    "pnl": 0.87,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 10 比 7，表現佔優。另外有紅牌（90'+3'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "12",
+    "shotsOnTarget": "7",
+    "wonCorners": "10",
+    "possessionPct": "50.3",
+    "saves": "8",
+    "redCards": "1"
+   },
+   "a": {
+    "totalShots": "22",
+    "shotsOnTarget": "10",
+    "wonCorners": "9",
+    "possessionPct": "49.7",
+    "saves": "5",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "10'",
+    "Goal",
+    "Goal! Newcastle United 1, Nottingham Forest 0. Harvey Barnes (Newcastle United) left footed shot from the cent"
+   ],
+   [
+    "20'",
+    "Goal - Header",
+    "Goal! Newcastle United 2, Nottingham Forest 0. Harvey Barnes (Newcastle United) header from the centre of the "
+   ],
+   [
+    "49'",
+    "Goal",
+    "Goal! Newcastle United 2, Nottingham Forest 1. Liam Delap (Nottingham Forest) right footed shot from the centr"
+   ],
+   [
+    "62'",
+    "Goal",
+    "Goal! Newcastle United 2, Nottingham Forest 2. Morgan Gibbs-White (Nottingham Forest) left footed shot from th"
+   ],
+   [
+    "90'+3'",
+    "Red Card",
+    "Dan Burn (Newcastle United) is shown the red card for violent conduct."
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "呢場開大完全反映賽前判斷準確，兩隊全場合共狂射 34 次兼有 17 次中目標，對攻節奏非常明快。賽事打到 49 分鐘就已經入咗第 3 球順利過關，補時階段嘅紅牌對勝負結果亦毫無影響。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-31"
  }
 }
