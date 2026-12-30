@@ -42226,5 +42226,421 @@
   "ev": [],
   "v": 2,
   "ai": null
+ },
+ "football|2026-12-30T20:15:00Z|Aston Villa|Liverpool": {
+  "sp": "football",
+  "utc": "2026-12-30T20:15:00Z",
+  "lg": "英超",
+  "home": "Aston Villa",
+  "away": "Liverpool",
+  "res": [
+   2,
+   5
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.6,
+    "ps": 0.3534,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 10，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。另外有紅牌（40'），打亂咗比賽。模型估呢注有 35% 會中，即係本身都有 65% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.7,
+    "ps": 0.2497,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 7 比 10。打和本身就難估。另外有紅牌（40'），打亂咗比賽。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.55,
+    "ps": 0.3969,
+    "pnl": 1.5499999999999998,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 10 比 7，表現佔優。另外有紅牌（40'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.44,
+    "ps": 0.6856,
+    "pnl": 0.44,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 17 次，入咗 7 球，同模型估計一致。另外有紅牌（40'），打亂咗比賽。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.75,
+    "ps": 0.3144,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 17 次，比賽好開放，模型低估咗入球。另外有紅牌（40'），打亂咗比賽。模型估呢注有 31% 會中，即係本身都有 69% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.513,
+    "ps": 0.603,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 7 比 10，對手表現好啲，模型高估咗呢邊。另外有紅牌（40'），打亂咗比賽。模型估呢注有 60% 會中，即係本身都有 40% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.4,
+    "ps": 0.397,
+    "pnl": 1.4,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 10 比 7，表現佔優。另外有紅牌（40'），打亂咗比賽。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "18",
+    "shotsOnTarget": "7",
+    "wonCorners": "9",
+    "possessionPct": "39.7",
+    "saves": "5",
+    "redCards": "1"
+   },
+   "a": {
+    "totalShots": "22",
+    "shotsOnTarget": "10",
+    "wonCorners": "5",
+    "possessionPct": "60.3",
+    "saves": "6",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "21'",
+    "Goal",
+    "Goal! Aston Villa 1, Liverpool 0. Pau Torres (Aston Villa) right footed shot from very close range to the bott"
+   ],
+   [
+    "26'",
+    "Penalty - Scored",
+    "Goal! Aston Villa 2, Liverpool 0. John McGinn (Aston Villa) converts the penalty with a left footed shot to th"
+   ],
+   [
+    "40'",
+    "Red Card",
+    "Tyrone Mings (Aston Villa) is shown the red card."
+   ],
+   [
+    "45'+8'",
+    "Goal",
+    "Goal! Aston Villa 2, Liverpool 1. Trey Nyoni (Liverpool) left footed shot from the left side of the box to the"
+   ],
+   [
+    "62'",
+    "Goal",
+    "Goal! Aston Villa 2, Liverpool 2. Alexis Mac Allister (Liverpool) right footed shot from very close range to t"
+   ],
+   [
+    "71'",
+    "Goal",
+    "Goal! Aston Villa 2, Liverpool 3. Federico Chiesa (Liverpool) right footed shot from the centre of the box to "
+   ],
+   [
+    "87'",
+    "Goal",
+    "Goal! Aston Villa 2, Liverpool 4. Lewis Koumas (Liverpool) right footed shot from very close range to the cent"
+   ],
+   [
+    "89'",
+    "Goal",
+    "Goal! Aston Villa 2, Liverpool 5. Florian Wirtz (Liverpool) right footed shot from the centre of the box to th"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "賽前判斷兩隊會對攻開大非常準確，全場合共出現 40 次射門同 17 次射正，進攻意欲極高。雖然維拉喺 40 分鐘有明斯食紅牌，但半場補時已經入到第 3 球提早過關，紅牌只係令利物浦下半場入得仲多。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-31"
+ },
+ "football|2026-12-30T20:15:00Z|Ipswich|Chelsea": {
+  "sp": "football",
+  "utc": "2026-12-30T20:15:00Z",
+  "lg": "英超",
+  "home": "Ipswich",
+  "away": "Chelsea",
+  "res": [
+   0,
+   4
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 5.0,
+    "ps": 0.1736,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 13，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 17% 會中，即係本身都有 83% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.95,
+    "ps": 0.2232,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 13。打和本身就難估。模型估呢注有 22% 會中，即係本身都有 78% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.69,
+    "ps": 0.6032,
+    "pnl": 0.69,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 13 比 1，表現佔優。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.8,
+    "ps": 0.5792,
+    "pnl": 0.8,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 14 次，入咗 4 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.0,
+    "ps": 0.4208,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 14 次，比賽好開放，模型低估咗入球。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 2.15,
+    "ps": 0.4162,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 1 比 13，對手表現好啲；不過呢注本身係冷門，模型都估輸面大過贏面，輸係預咗會有嘅結果。模型估呢注有 42% 會中，即係本身都有 58% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.625,
+    "ps": 0.5838,
+    "pnl": 0.625,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 13 比 1，表現佔優。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "4",
+    "shotsOnTarget": "1",
+    "wonCorners": "1",
+    "possessionPct": "34.3",
+    "saves": "9",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "22",
+    "shotsOnTarget": "13",
+    "wonCorners": "8",
+    "possessionPct": "65.7",
+    "saves": "1",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "37'",
+    "Goal - Header",
+    "Goal! Ipswich Town 0, Chelsea 1. Moisés Caicedo (Chelsea) header from the centre of the box to the bottom righ"
+   ],
+   [
+    "50'",
+    "Goal",
+    "Goal! Ipswich Town 0, Chelsea 2. Moisés Caicedo (Chelsea) right footed shot from the centre of the box to the "
+   ],
+   [
+    "78'",
+    "Goal",
+    "Goal! Ipswich Town 0, Chelsea 3. Morgan Rogers (Chelsea) right footed shot from the left side of the box to th"
+   ],
+   [
+    "83'",
+    "Goal - Header",
+    "Goal! Ipswich Town 0, Chelsea 4. João Pedro (Chelsea) header from the right side of the six yard box to the hi"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "車路士成場形勢一面倒，控球率超過六成半兼錄得 22 次射門同 13 次射正，完全掌控大局。賽前睇好客勝同大波嘅判斷非常準確，憑絕對實力狂攻入 4 球收全功，完全唔係靠運氣。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2026-12-31"
+ },
+ "football|2026-12-30T20:15:00Z|Estoril|Alverca": {
+  "sp": "football",
+  "utc": "2026-12-30T20:15:00Z",
+  "lg": "葡超",
+  "home": "Estoril",
+  "away": "Alverca",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.85,
+    "ps": 0.3726,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 4，雙方表現接近，細節決定勝負。模型估呢注有 37% 會中，即係本身都有 63% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.35,
+    "ps": 0.2859,
+    "pnl": 2.35,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 4，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.45,
+    "ps": 0.3414,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 4，雙方表現接近，細節決定勝負。模型估呢注有 34% 會中，即係本身都有 66% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.769,
+    "ps": 0.5136,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 8 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 51% 會中，即係本身都有 49% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.4864,
+    "pnl": 0.952,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 8 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.541,
+    "ps": 0.5998,
+    "pnl": 0.541,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 4 比 4，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.3,
+    "ps": 0.4002,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 4，雙方表現接近，細節決定勝負。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "13",
+    "shotsOnTarget": "4",
+    "wonCorners": "5",
+    "possessionPct": "50.8",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "12",
+    "shotsOnTarget": "4",
+    "wonCorners": "6",
+    "possessionPct": "49.2",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "3'",
+    "Goal",
+    "Goal! Estoril 1, Alverca 0. Yanis Begraoui (Estoril) right footed shot from the centre of the box to the botto"
+   ],
+   [
+    "60'",
+    "Goal - Header",
+    "Goal! Estoril 1, Alverca 1. Steven Baseya (Alverca) header from very close range to the bottom right corner. A"
+   ]
+  ],
+  "v": 2,
+  "ai": null
  }
 }
