@@ -40799,5 +40799,128 @@
   "v": 2,
   "ai": null,
   "ait": 3
+ },
+ "football|2026-12-29T19:30:00Z|Tottenham|Brighton": {
+  "sp": "football",
+  "utc": "2026-12-29T19:30:00Z",
+  "lg": "英超",
+  "home": "Tottenham",
+  "away": "Brighton",
+  "res": [
+   1,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.35,
+    "ps": 0.3018,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 3 比 5，雙方表現接近，細節決定勝負。模型估呢注有 30% 會中，即係本身都有 70% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.45,
+    "ps": 0.2854,
+    "pnl": 2.45,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 5 比 3，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.15,
+    "ps": 0.4128,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 3，雙方表現接近，細節決定勝負。模型估呢注有 41% 會中，即係本身都有 59% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.833,
+    "ps": 0.566,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "正常波動",
+    "why": "兩隊合共射正 8 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 57% 會中，即係本身都有 43% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.952,
+    "ps": 0.434,
+    "pnl": 0.952,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 8 次，入咗 2 球，同模型估計一致。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.667,
+    "ps": 0.5504,
+    "pnl": 0.667,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 3 比 5，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 2.05,
+    "ps": 0.4496,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 5 比 3，雙方表現接近，細節決定勝負。模型估呢注有 45% 會中，即係本身都有 55% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "11",
+    "shotsOnTarget": "3",
+    "wonCorners": "3",
+    "possessionPct": "53.5",
+    "saves": "4",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "15",
+    "shotsOnTarget": "5",
+    "wonCorners": "4",
+    "possessionPct": "46.5",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "4'",
+    "Goal",
+    "Goal! Tottenham Hotspur 1, Brighton and Hove Albion 0. Omar Marmoush (Tottenham Hotspur) left footed shot from"
+   ],
+   [
+    "33'",
+    "Goal - Volley",
+    "Goal! Tottenham Hotspur 1, Brighton and Hove Albion 1. Charalampos Kostoulas (Brighton and Hove Albion) right "
+   ]
+  ],
+  "v": 2,
+  "ai": null,
+  "ait": 1
  }
 }
