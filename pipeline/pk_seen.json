@@ -1,79 +1,4 @@
 {
- "football|2026-12-29T19:30:00Z|Tottenham|Brighton": {
-  "m": "大小",
-  "s": "大",
-  "line": 2.5,
-  "o": 1.93,
-  "ev": 0.0974,
-  "ps": 0.5686,
-  "t": "2026-12-28T19:37Z",
-  "out": "2026-12-29T19:35Z"
- },
- "football|2026-12-29T20:15:00Z|Everton|Man City": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.67,
-  "ev": 0.0296,
-  "ps": 0.6165,
-  "t": "2026-12-29T05:51Z",
-  "out": "2026-12-29T06:22Z"
- },
- "nba|2026-12-30T00:00:00Z|Charlotte Hornets|Orlando Magic": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 2.0,
-  "ev": 0.0565,
-  "ps": 0.5336,
-  "t": "2026-12-29T19:54Z"
- },
- "nba|2026-12-30T03:30:00Z|Los Angeles Lakers|Houston Rockets": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.8,
-  "ev": 0.0966,
-  "ps": 0.6092,
-  "t": "2026-12-29T23:55Z"
- },
- "nba|2026-12-30T03:00:00Z|Sacramento Kings|Philadelphia 76ers": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.33,
-  "ev": 0.0821,
-  "ps": 0.8136,
-  "t": "2026-12-29T19:54Z"
- },
- "nba|2026-12-30T01:00:00Z|Dallas Mavericks|Miami Heat": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.92,
-  "ev": 0.113,
-  "ps": 0.5797,
-  "t": "2026-12-29T19:54Z"
- },
- "nba|2026-12-30T03:00:00Z|Portland Trail Blazers|Brooklyn Nets": {
-  "m": "勝負",
-  "s": "主勝",
-  "line": null,
-  "o": 1.42,
-  "ev": 0.095,
-  "ps": 0.7711,
-  "t": "2026-12-29T17:34Z",
-  "out": "2026-12-29T23:39Z"
- },
- "nba|2026-12-30T00:00:00Z|Indiana Pacers|Los Angeles Clippers": {
-  "m": "勝負",
-  "s": "主勝",
-  "line": null,
-  "o": 1.4,
-  "ev": 0.0902,
-  "ps": 0.7787,
-  "t": "2026-12-29T18:04Z"
- },
  "football|2026-12-30T19:30:00Z|Man United|Sunderland": {
   "m": "勝負",
   "s": "主勝",
@@ -81,16 +6,51 @@
   "o": 1.62,
   "ev": 0.0387,
   "ps": 0.6412,
-  "t": "2026-12-29T20:05Z",
-  "out": "2026-12-29T23:55Z"
+  "t": "2026-12-30T00:26Z"
  },
- "nba|2026-12-30T01:00:00Z|Memphis Grizzlies|San Antonio Spurs": {
+ "football|2026-12-30T19:30:00Z|Fulham|Arsenal": {
+  "m": "大小",
+  "s": "大",
+  "line": 2.5,
+  "o": 1.84,
+  "ev": 0.0203,
+  "ps": 0.5596,
+  "t": "2026-12-30T00:26Z"
+ },
+ "football|2026-12-30T19:30:00Z|Crystal Palace|Bournemouth": {
+  "m": "讓球",
+  "s": "客",
+  "line": -0.5,
+  "o": 2.06,
+  "ev": 0.018,
+  "ps": 0.5072,
+  "t": "2026-12-30T00:26Z"
+ },
+ "football|2026-12-30T19:30:00Z|Coventry|Brentford": {
   "m": "勝負",
   "s": "客勝",
   "line": null,
-  "o": 1.6,
-  "ev": 0.056,
-  "ps": 0.66,
-  "t": "2026-12-29T23:39Z"
+  "o": 1.85,
+  "ev": 0.0157,
+  "ps": 0.549,
+  "t": "2026-12-30T00:26Z"
+ },
+ "football|2026-12-30T20:15:00Z|Aston Villa|Liverpool": {
+  "m": "大小",
+  "s": "大",
+  "line": 2.5,
+  "o": 1.5,
+  "ev": 0.0113,
+  "ps": 0.6856,
+  "t": "2026-12-30T00:26Z"
+ },
+ "football|2026-12-30T20:15:00Z|Ipswich|Chelsea": {
+  "m": "勝負",
+  "s": "客勝",
+  "line": null,
+  "o": 1.67,
+  "ev": 0.0073,
+  "ps": 0.6032,
+  "t": "2026-12-30T00:26Z"
  }
 }
