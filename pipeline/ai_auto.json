@@ -81557,5 +81557,107 @@
   },
   "arena_asof": "2026-12-30 11:33 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-30（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：英超　主隊 Ipswich 對 客隊 Chelsea，開賽 UTC 2026-12-30T20:15:00Z\n本地模型預期入球：主 1.35　客 2.24\n- 勝負 主勝 ：賠率 4.8，莊家隱含 19.9%，融合模型 17.4%\n- 勝負 和 ：賠率 4.2，莊家隱含 22.8%，融合模型 22.3%\n- 勝負 客勝 ：賠率 1.667，莊家隱含 57.3%，融合模型 60.3%\n- 大小 大 2.5：賠率 1.645，莊家隱含 57.8%，融合模型 57.9%\n- 大小 小 2.5：賠率 2.25，莊家隱含 42.2%，融合模型 42.1%\n- 讓球 主 0.5：賠率 2.15，莊家隱含 42.8%，融合模型 41.3%\n- 讓球 客 -0.5：賠率 1.606，莊家隱含 57.2%，融合模型 58.7%\n本系統過往實盤（模型推介）：大小 實盤 194 注、回報 -6.9%；勝負 實盤 113 注、回報 -10.2%（已暫停推介）；讓球 實盤 81 注、回報 +7.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意強隊作客進攻啞火嘅風險，唔好單憑名氣高估客隊攻力而盲目推大波。 / 下次要提防低水主隊嘅防守隱患，唔好單憑表面實力同主場優勢過度高估主勝機率。 / 下次見到預期入球唔算高、有機會出現紅牌嘅比賽，大球要保守啲。 / 下次要留意兩隊實際射正次數同比賽節奏，射正太少嘅悶戰就唔好咁有信心捧大。\n莊家 DraftKings：ml [4.8, 4.2, 1.6666666666666665]；sp [0.5, 2.15, 1.606060606060606]；tot [2.5, 1.6451612903225805, 2.25]\n莊家 Bet365：ml [5.25, 4.33, 1.6]；tot [2.5, 1.62, 2.3]；sp [1.0, 1.8, 2.05]\n莊家 Bet&Win：ml [5.0, 4.1, 1.63]\n莊家 BetVictor：ml [5.0, 4.2, 1.57]\n莊家 Betfred：ml [5.0, 4.0, 1.67]\n莊家 Paddy Power：ml [5.0, 4.2, 1.62]\n莊家 Sky Bet：ml [4.8, 4.2, 1.6]\n莊家 Betfair 交易所：ml [5.5, 4.5, 1.66]；tot [2.5, 1.67, 2.44]；sp [1.0, 1.86, 2.13]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。另外每條事實都要喺 tot 寫對【兩隊合計總入球（NBA 係總分）】嘅影響 [最低,最高]，正數＝總數會多啲（偏大），負數＝總數會少啲（偏細）：前鋒缺陣通常係負數，後衛或門將缺陣通常係正數，因為對手會入多啲；影響唔到總數就寫 [0,0]。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"ou_why\":\"1-2 句，只講總入球／總分點解偏大或者偏細（攻防缺陣、節奏、近期入球失球），唔好講邊隊贏\",\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"tot\":[對總數影響最低,最高],\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Man City's financial uncertainty puts pressure on Enzo Maresca to deliver\nESPN 新聞標題：Arteta: Max Dowman has a 'special talent' worth using\nESPN 新聞標題：Hislop: Spurs should have been prepared for quick Brighton free-kick\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n• **傷兵與停賽**：[2026-12-29｜Chelsea FC Official Site] 車路士翼鋒柏度·尼圖（Pedro Neto）距離累積黃牌停賽只差一面黃牌；雙方具體傷兵名單搵唔到。\n• **已公佈或預計首發**：搵唔到（官方僅回顧葉士域治上輪正選為 Walton、Ouattara、Diop 等）。\n• **換教練或輪換**：[2026-12-29｜Chelsea FC Official Site] 車路士領隊沙比·阿朗素（Xabi Alonso）賽前重點點名肯定摩根·羅渣士（Morgan Rogers）的活力與隊內定位；換教練消息搵唔到。\n• **最近 5 場成績與狀態**：[2026-12-29｜Sofascore] 葉士域治近 5 場不勝（1和4負：0-0賓福特、0-4白禮頓、0-3紐卡素、1-2列斯聯、0-2高雲地利，僅入1球）；[2026-12-29｜Telefootball.net] 車路士近 5 場錄得 2 勝 1 和 2 負（剛以 3-1 擊敗高雲地利）。\n• **其他重要新聞**：[2026-12-29｜Chelsea FC Official Site] 葉士域治目前於聯賽榜墊底，但主場聯賽對車路士已連續 6 場不敗（4和2負）；車路士自 1985 年後未曾在頂級聯賽客場戰勝過葉士域治。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」29 次，中 11 次（38%），每注平均回報 +27%。 你信心「低」嘅傾向 34 注，平均回報 -29%。 你信心「低至中」嘅傾向 55 注，平均回報 +6%。 你信心「中」嘅傾向 11 注，平均回報 +5%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 172 場嘅勝負機會率比市場差（平均 log loss 差 +0.003，負數代表好過市場）。你否決過 11 注精選，其中 4 注其實贏咗，如果照買 -3.2 注（負數代表你嘅否決幫到手）。"
+ },
+ "football|2026-12-30T19:30:00Z|Newcastle|Nott'm Forest": {
+  "summary": "紐卡素迎戰諾定咸森林，主隊有利夫拿文圖傷缺但韋沙停賽期滿復出，進攻火力維持；森林則有主力射手基斯活特等缺陣，作客攻力受削。莊家開出紐卡素讓半球，融合模型顯示主勝勝率略低於莊家預期，森林受讓具有一定防守抗衡力。",
+  "risk": "紐卡素主場火力若藉韋沙復出全面爆發，森林殘陣作客恐難以抵擋而輸多過一球。",
+  "src": [
+   {
+    "t": "thesportsbank.net",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD9aJxo5Ovg_8ZlEIn3w3f-gsusGq9fVYoVep523sKmykFQuk4fVt0ZbweVgJNjdtszqD8QIU9caKHublSH_v4cl1tBJd8Ndmj2mR4kMHxnfFFR6AkBjBbSJ1js6MghYivvgZYN60fGRmw3JPkmhl5BFHHuVhEd4uZgz3ACA=="
+   },
+   {
+    "t": "ajel.sa",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbM_gUodhMsgJH4GRFpyC6DQFFZn_UfEgMimGFK-Bh5RYPI1wcAieAMpr9Sg5NpjHVA7JORUh-YZs5vjpghUAziyxe8cDz5ayMt8A2Y07dTSIB9QRCKeoZB3kbPUDA"
+   },
+   {
+    "t": "lastwordonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcV_D8jovtx5wdoMPwo_dHOSyK8rKCeJKhpgv4X4L9P6Yu2-e92xcDzV_WDCOiLzrTFxFVWzWTCi5RC9Vs7RVkFXn4QTG6rc4Yak_CIl4lp2oFHRIpwiFM9xvy4vaTTTsFnUThvr2eDBeK5BExNyKKBz3_HZLMDnvl4CUXq0iN8QfrZsPh4O_qz371AEKOj2xR3QrsnOI7dLd7lEE="
+   },
+   {
+    "t": "sportsmole.co.uk",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAG-gTGSda6LeaOTO57jyG61iNwwFvZ01htOoP6Vm7eYylmXL8Fjqt0OGegQlqQANgUqD1KbLgInbPamgfNCHQwA8JxcwkaDejYBXxcv1iw8hxY4G38aczbI2i8gg_wh70tqLhZWWidINo3YrTrui6veCO7A8q7SgfuNVLmTGvzegA1QJlFg9LhxINsOmKyGFwbfO8E_TaExLeNelyHdCJ0V2rOH64TTtpT-Scx0YlA_950CaQJUfCA4EsdHBNCE7JwgMw3fSIjRqi68vSNZTMpjCu"
+   }
+  ],
+  "p3": [
+   0.45,
+   0.28,
+   0.27
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "客",
+    "conf": "低",
+    "o": 1.769
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-30 18:56 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "森林進攻端受基斯活特傷缺影響嚴重，近5場僅得1勝且上仗作客慘遭零封，作客獨贏賠率3.7難以支持直接爆冷。",
+   "m": "勝負",
+   "o": 3.7,
+   "ev": 0.026,
+   "ps": 0.2773
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  },
+  "ou_why": "森林主力前鋒基斯活特缺陣削弱其作客反擊入球能力，但紐卡素主場進攻有韋沙復出支援，預計總入球於兩至三球之間拉鋸。",
+  "flags": [
+   {
+    "fact": "森林射手基斯活特傷缺",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     -0.1
+    ],
+    "src": "Ajel News",
+    "date": "2026-12-30",
+    "ok": true
+   },
+   {
+    "fact": "紐卡素後衛利夫拿文圖傷缺",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 0.0 球",
+    "tot": [
+     0.0,
+     0.1
+    ],
+    "src": "The Sports Bank",
+    "date": "2026-12-29",
+    "ok": true
+   },
+   {
+    "fact": "紐卡素前鋒韋沙停賽期滿復出",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.1 至 +0.2 球",
+    "tot": [
+     0.1,
+     0.2
+    ],
+    "src": "The Sports Bank",
+    "date": "2026-12-29",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-30 18:56 HKT",
+   "odds": []
+  }
  }
 }
