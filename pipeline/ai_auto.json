@@ -81946,5 +81946,87 @@
    }
   },
   "arena_asof": "2026-12-30 11:33 HKT"
+ },
+ "football|2026-12-30T20:15:00Z|Estoril|Alverca": {
+  "summary": "榜尾的艾斯杜尼近 5 戰僅得 1 勝且防線主力 Ferro 停賽，防守隱患未除；作客的阿維卡排第 9 位，但同樣有中後場 Davy Gui 停賽及多名傷兵。主流莊家普遍開出平手盤，各方勝率相當接近，缺乏明顯優勢。",
+  "risk": "兩隊均有正選防守主力停賽，若早段出現失誤失球可能導致比賽節奏失控演變成互攻局。",
+  "src": [
+   {
+    "t": "sportsgambler.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEohmtznSN4RAH4gVNcbfSr7JtBaS_e8rj500G2HsX3W8SG7BKOad8FLOAE-7yK8OcVZ2orgfAYmS4EfHZQC1EZddwWFvxoOLic2aK_K3DIcYSIWSja7-YQw1uAG-6VXpjUe_tLJgIb5krRLXguKmeDX7d6_eupOes9Sn5xuduhQ3aISG8y8I3oUydVPzAAc7c32HmJXTvFZSm585_9p0cI"
+   },
+   {
+    "t": "fotmob.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT7YuASUuQGx-_elUZ1wR4BRZOM5cvpfQf21lBPnLbYJGi9dRS66jsveDTjtLvWRky60CMiYkxQqmVakT7n0pTZvhSXVcoio29NduROCcjK1fWY7fNxwTqvNNwJtS4143Qre5mb_1AtBQXLE_z"
+   },
+   {
+    "t": "flashscore.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5Z_VgFVN6OtPsR0Ksc6zxmRBr94EVjTN2FNe_gHFJjgqDQzenCTQxpmBJsSzEu-Me_D0lkFFjt1vrwDdOgecxlFL8SXeUs8b2Rfm3cdbUT_eimukdIjXlY5SDW5Hl2qm2KOGvHMXwDPmmcKBmnBJgIHU6SY9NMByfCbt3FHdf"
+   },
+   {
+    "t": "rtp.pt",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOuzQWaFlH8Q7jHmGDhFcPN4n0pqu8aniieYgDOOOG8_sDzeVxKLt1yUd5htq80bvQFAC64mh835-wKeKrYH20W0h2WMIfOxB5vAMMjkADT2kzxeZJIs_LZiLtSgy4mrvdmK00n8D1_xn9qfbGu7nOytLw_CoQdDBF8vItH0bbSR8kot7fjfwu-m1wsK8_xTXv"
+   }
+  ],
+  "p3": [
+   0.36,
+   0.29,
+   0.35
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-31 03:25 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "艾斯杜尼聯賽排第 18 位包尾，近 5 場吞下 3 敗，加上中堅 Ferro 停賽，即使 DraftKings 賠率達 2.75 亦難言有足夠值博率。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": 0.0247,
+   "ps": 0.3726
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  },
+  "ou_why": "雙方防線皆有停賽問題（Ferro 及 Davy Gui），但艾斯杜尼近況偏弱且射門轉化率不高，整體入球預期徘徊在二至三球之間。",
+  "flags": [
+   {
+    "fact": "艾斯杜尼後衛 Ferro 停賽，進攻球員 Fabricio Garcia 與 Isra Salazar 傷缺",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     0.0,
+     0.1
+    ],
+    "src": "Sportsgambler",
+    "date": "2026-12-30",
+    "ok": true
+   },
+   {
+    "fact": "阿維卡中場 Davy Gui 累積黃牌停賽，Nabil Touaizi 等 4 人傷缺",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "Sportsgambler",
+    "date": "2026-12-30",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-31 03:25 HKT",
+   "odds": []
+  }
  }
 }
