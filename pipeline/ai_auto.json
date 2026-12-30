@@ -79737,579 +79737,6 @@
   "arena_asof": "2026-12-30 08:23 HKT",
   "ap0": "你是審慎的體育數據分析員。今日係 2026-12-30（香港時間）。以下附上剛剛用 Google 搜尋到的最新嘅傷兵、停賽、已公佈或預計首發、換教練、輪換同近況，只採用今季、最近兩星期內嘅資料，再分析以下賽事。用香港繁體中文。\n賽事：蘇超　主隊 Rangers 對 客隊 Dundee，開賽 UTC 2026-12-30T19:45:00Z\n本地模型預期入球：主 3.28　客 0.73\n- 勝負 主勝 ：賠率 1.143，莊家隱含 82.7%，融合模型 86.2%\n- 勝負 和 ：賠率 9.0，莊家隱含 10.5%，融合模型 9.2%\n- 勝負 客勝 ：賠率 14.0，莊家隱含 6.8%，融合模型 4.6%\n- 大小 大 2.5：賠率 1.33，莊家隱含 71.9%，融合模型 73.3%\n- 大小 小 2.5：賠率 3.4，莊家隱含 28.1%，融合模型 26.7%\n- 讓球 主 -2.5：賠率 2.0，莊家隱含 46.2%，融合模型 44.7%\n- 讓球 客 2.5：賠率 1.714，莊家隱含 53.8%，融合模型 55.3%\n本系統過往實盤（模型推介）：大小 實盤 194 注、回報 -6.9%；勝負 實盤 113 注、回報 -10.2%（已暫停推介）；讓球 實盤 81 注、回報 +7.8%\n過往賽後檢討教訓（請參考，避免重犯）：下次要留意強隊作客進攻啞火嘅風險，唔好單憑名氣高估客隊攻力而盲目推大波。 / 下次要提防低水主隊嘅防守隱患，唔好單憑表面實力同主場優勢過度高估主勝機率。 / 下次見到預期入球唔算高、有機會出現紅牌嘅比賽，大球要保守啲。 / 下次要留意兩隊實際射正次數同比賽節奏，射正太少嘅悶戰就唔好咁有信心捧大。\n莊家 DraftKings：ml [1.1428571428571428, 9.0, 14.0]；sp [-2.5, 2.0, 1.7142857142857144]；tot [3.5, 1.8333333333333335, 1.9090909090909092]\n莊家 Bet365：ml [1.14, 7.5, 17.0]；tot [2.5, 1.33, 3.4]；sp [-2.25, 1.88, 1.98]\n莊家 Bet&Win：ml [1.16, 8.5, 13.0]\n莊家 BetVictor：ml [1.1, 8.0, 17.0]\n莊家 Betfred：ml [1.13, 7.5, 13.0]\n莊家 Paddy Power：ml [1.11, 9.5, 17.0]\n莊家 Sky Bet：ml [1.11, 8.0, 13.0]\n莊家 Betfair 交易所：ml [1.16, 9.8, 19.0]；tot [2.5, 1.33, 3.55]；sp [-2.25, 1.9, 1.99]\n\n要求：\n1. 只根據可查證的資料，不要編造球員或數據。資料互相矛盾（例如同一個球員又話傷缺、又喺預計首發）要寫入 conflict。如果完全搵唔到最近兩星期內、有日期嘅資料，nd 設為 true（資料不足），系統唔會計你呢場嘅概率同否決。\n2. 你的勝率應以融合模型和莊家隱含勝率為基礎，只在有具體理由時調整，通常不超過正負 5 個百分點。\n3. 特別評估冷門一方（賠率 2.5 或以上的選項）：不要因為賠率低就偏向熱門；如果資料顯示冷門被低估（例如熱門有重要缺陣、盤口與模型分歧大），可以把冷門放入 lean。dog 欄填你對冷門的判斷。\n4. 如果沒有明確優勢，lean 用空陣列。信心只可用「低」「低至中」「中」「中至高」「高」。\n5. 【最重要嘅任務：搵模型漏咗嘅事實】模型只識用過往入球／得分、賠率同 ESPN 傷兵表，唔知道：主力確定缺陣或停賽、正式首發嘅大輪換（例如歐戰／盃賽前休息主力）、換教練、已保級／已降班／冇嘢爭、球場或天氣、背靠背作賽等。請列出你搵到、而模型可能未計嘅具體事實（要有來源，冇就留空陣列），唔好寫一般性嘅「狀態」「士氣」「主場氣氛」。每條事實要寫 date（新聞發布日期 YYYY-MM-DD，搵唔到就寫「不明」）同 src（網站名）；冇日期或者超過 14 日嘅事實，系統唔會用嚟否決。每條事實要喺 range 寫影響範圍：足球寫預期入球（例如「主 -0.1 至 -0.3 球」），NBA 寫分差（例如「主 -2 至 -4 分」）；唔肯定就寫闊啲嘅範圍，唔好扮精確。另外每條事實都要喺 tot 寫對【兩隊合計總入球（NBA 係總分）】嘅影響 [最低,最高]，正數＝總數會多啲（偏大），負數＝總數會少啲（偏細）：前鋒缺陣通常係負數，後衛或門將缺陣通常係正數，因為對手會入多啲；影響唔到總數就寫 [0,0]。\n6. 【否決】如果某個「模型比市場睇好得多」嘅選項，市場唔同意嘅原因可以用上面嘅具體事實解釋（即係模型漏咗嘢），就放入 veto。冇具體事實就唔好否決；唔好因為近況或者感覺而否決。\n7. 只輸出一個 JSON 物件，不要其他文字：\n{\"summary\":\"2-4 句重點（傷兵、狀態、與盤口的關係）\",\"p3\":[主勝,和,客勝]（三個 0-1 小數，總和 1）,\"ou\":{\"line\":2.5,\"over\":大分機率},\"ou_why\":\"1-2 句，只講總入球／總分點解偏大或者偏細（攻防缺陣、節奏、近期入球失球），唔好講邊隊贏\",\"lean\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"主勝|和|客勝|主|客|大|小\",\"conf\":\"低\"}],\"dog\":{\"s\":\"冷門選項，例如 客勝\",\"view\":\"值博|不值博|不確定\",\"why\":\"一兩句理由\"},\"risk\":\"一句主要風險\",\"flags\":[{\"fact\":\"具體事實（邊個、點解、幾時公佈）\",\"side\":\"主|客|兩隊\",\"impact\":\"小|中|大\",\"range\":\"影響範圍，例如 主 -0.1 至 -0.3 球\",\"tot\":[對總數影響最低,最高],\"src\":\"網站名\",\"date\":\"YYYY-MM-DD 或 不明\"}],\"veto\":[{\"m\":\"勝負|讓球|大小\",\"s\":\"選項\",\"why\":\"用邊條事實解釋市場點解唔同意模型\"}],\"src\":[{\"t\":\"來源名稱\",\"u\":\"https://...\"}]}\n\nESPN 新聞標題：Rangers issue statement after VAR audio explains why penalty appeal ignored\nESPN 新聞標題：Hearts lost the title to Celtic and their manager to Rangers. Can they contend again?\nESPN 新聞標題：Hearts fan arrested after alleged racist gesture towards Celtic's Yang Hyun-Jun\n（如果首發已公佈，請比較同搜尋到嘅主力名單，指出邊個主力冇上，並據此調整。）\n\n剛剛用 Google 搜尋到的最新消息（只可以引用呢度同上面系統數據，唔好加其他）：\n**傷兵同停賽**：\n[2026-12-29｜The Stats Zone] 格拉斯哥流浪有 Chermiti、Dan Neil 傷缺，Nedeljkovic 上陣成疑；登地有 Murray、Astley、Robertson 等傷缺。停賽：搵唔到。\n\n**預計首發**（已公佈：搵唔到）：\n[2026-12-29｜Dave.Sport]\n流浪 (4-2-3-1)：Pandur；Sterling、Makhanya、Fernandez、Rommens；Raskin、Chukwuani；Bouanani、Kim、Gassama；Naderi。\n登地 (5-3-2)：Goodman；D. Wright、Astley、J. Wright、Odutayo、Samuels；Finnigan、Jones、Hamilton；Hay、Westley。\n\n**換教練或輪換**：\n[2026-12-29｜The Scotsman] 登地現時主教練懸空。\n[2026-12-29｜GlasgowWorld] 流浪主帥 McInnes 因應緊接嘅「老字號打吡」預計輪換陣容。\n\n**最近 5 場成績**：\n[2026-12-29｜FootyPulse] 流浪 5 戰全勝（累計各項賽事 10 連勝）；登地 2 勝 3 負。\n\n**其他重要新聞**：\n[2026-12-29｜GlasgowWorld] 流浪目前以 48 分位列蘇超榜首，領先些路迪 4 分。\n\n只輸出 JSON。\n\n你過去嘅實盤表現（系統自動統計，用嚟校準你嘅信心；表現差就要更保守，唔好為咗搵冷門而搵冷門）：你之前判斷「冷門值博」29 次，中 11 次（38%），每注平均回報 +27%。 你信心「低」嘅傾向 34 注，平均回報 -29%。 你信心「低至中」嘅傾向 55 注，平均回報 +6%。 你信心「中」嘅傾向 11 注，平均回報 +5%。\n你嘅個人成績（系統自動計，用嚟校準：否決錯得多就要更小心，冇具體事實唔好否決）：你過去 172 場嘅勝負機會率比市場差（平均 log loss 差 +0.003，負數代表好過市場）。你否決過 11 注精選，其中 4 注其實贏咗，如果照買 -3.2 注（負數代表你嘅否決幫到手）。"
  },
- "football|2026-12-30T20:15:00Z|Aston Villa|Liverpool": {
-  "summary": "阿士東維拉近5場聯賽取得4勝1和狀態火熱，雖有哥列斯卡傷缺但人腳相對完整。利物浦近期受流感潮及停賽影響，左閘基卡斯停賽且雲迪克、加雲伯治出戰成疑，近況5場僅1勝，作客面臨嚴峻考驗。雙方實力在盤口上極為接近，但利物浦陣容隱患較大。",
-  "risk": "維拉中場哥列斯卡缺陣可能削弱中場攔截力，若利物浦成疑主力趕及上陣，戰局隨時逆轉。",
-  "src": [
-   {
-    "t": "liverpoolfc.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQWO2_WUUHOJPKmFHURwFRSogu9RRMAfO2QUkovEmFsP5LB5EnX1OjWldqxWgQ1JuaYdxO9VPMolN7bWD9KVQdedV2t3udTxs_JUXd2tX_rirY4oBlV1oIbQQ63waJsAnbXC6Xeq-sXYX4mpFgKzwdWpEDRj-Vfv6XhX8ZQciKzTUtn6VHwISuWg=="
-   },
-   {
-    "t": "liverpool.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHLbfcCkFiUY6L2b46x0KDoxjFVWeIDBBI3P4wd7ZRaY8ladupimJ6WtVpOOgVhEuhzRn36JRL-xFdQEoL_j8zWZ0tNKuDZ221fvTgZC8Rk2zEpkV39ig5WqLa5XVhI-tvFuRS3o2JBT2JdPml31Y2zSauawHzd3vBE6VYFVv8bySYeu2udZPoY9QyYY7oDGi4lhZ5m8aC"
-   },
-   {
-    "t": "ground.news",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhpLTW6_wOL8Svt4TexleULdGTdL2wa8rf776tiL3Klb6A8bugkjCL-1YM9dhImvOEOJorRPn_9__sWMCKCb0zNiqqHedtQXnczwIaPF7BSNQ05XJBD8g-EG8Jk0ZXs4ZeLzCEeMc0dY2gV9PL0zlpG1cCc6g7wXKzceFvFnDUa3ZWem8QMlHqUVK77sDrA8AMz-AXZ4VkP1_mmw=="
-   },
-   {
-    "t": "birminghammail.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXaCE2L_krHd0FlehsxFkUpH6iYTHH-MFMDiDTSMpzn-QnCaJHRPBqw3cK3otPw6stBhg-Zr1VFxwnD9OXiMnKo3iT3Ud64ut8CswwmiXiyN4Rnwkb4nspdpGg1skbss5M9opI9WfU8DrbX4uvC99jkXi6pvTqwnGbe7rxkrIjEmrJdqDd1fGSyAMKpb058P7J4TUTrGJ1-gWAxj8gZQ0="
-   }
-  ],
-  "p3": [
-   0.375,
-   0.26,
-   0.365
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2026-12-30 21:57 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "利物浦受流感潮侵襲且後防主力缺陣/成疑，近5場僅1勝，作客維拉公園球場難言穩勝。",
-   "m": "勝負",
-   "o": 2.55,
-   "ev": 0.0121,
-   "ps": 0.3969
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.66
-  },
-  "ou_why": "利物浦後防面臨停賽與病潮衝擊，防線穩定性存疑；維拉主場攻力平穩，但利物浦近期作客亦存在進攻啞火風險，令入球數字不至於極度誇張。",
-  "flags": [
-   {
-    "fact": "利物浦左閘基卡斯累積黃牌停賽，雲迪克及加雲伯治傷勢成疑，隊內多人受流感困擾需被動輪換",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.15 至 -0.3 球",
-    "tot": [
-     -0.1,
-     0.2
-    ],
-    "src": "Liverpool.com",
-    "date": "2026-12-29",
-    "ok": true
-   },
-   {
-    "fact": "阿士東維拉中場哥列斯卡傷缺",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.05 至 -0.15 球",
-    "tot": [
-     -0.1,
-     0.0
-    ],
-    "src": "Birmingham Live",
-    "date": "2026-12-29",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "why": "利物浦隊內出現流感潮且基卡斯停賽、雲迪克成疑，模型未完全反映陣容削弱情況，故市場對客勝信心保守。"
-   }
-  ],
-  "xp": {
-   "asof": "2026-12-30 21:57 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-30 08:24 HKT",
-   "lean": [],
-   "p3": [
-    0.365,
-    0.255,
-    0.38
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.66
-   }
-  },
-  "first": {
-   "asof": "2026-12-30 04:23 HKT",
-   "lean": [],
-   "p3": [
-    0.375,
-    0.255,
-    0.37
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.64
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.41,
-     0.27,
-     0.32
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 2.5
-     },
-     {
-      "m": "大小",
-      "s": "小",
-      "conf": "低",
-      "o": 2.75
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "主勝賠率 2.5 只需 40% 保本，我估維拉有 41%；十三場聯賽不敗及利物浦後衛 Kerkez 停賽提供輕微支持，但優勢有限。",
-     "m": "勝負",
-     "o": 2.5,
-     "ev": -0.1165,
-     "ps": 0.3534
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.62
-    },
-    "ou_why": "利物浦後衛 Kerkez 停賽會增加維拉入球空間，但維拉中場 João Gomes 停賽，加上兩隊近期資料未顯示明顯高節奏入球走勢，因此總入球傾向接近盤口以下。",
-    "summary": "維拉近五場四勝一和並錄得十三場聯賽不敗，主場加上利物浦後衛 Kerkez 停賽，令我把主勝估到 41%。我把客勝估為 32%，較 2.55 賠率的 39.2% 保本率低逾 7 個百分點，原因是利物浦近期只得兩勝兩和一負，而維拉近期走勢較佳。大 2.5 只估 62%，較 1.44 賠率的 69.4% 保本率低逾 7 個百分點；雖然 Kerkez 停賽增加失球風險，但 João Gomes 停賽及缺乏完整傷兵資料限制了對高入球的信心。",
-    "flags": [
-     {
-      "fact": "利物浦後衛 Milos Kerkez 於 2026-12-28 被確認停賽，預計首發亦沒有列出他。",
-      "side": "客",
-      "impact": "中",
-      "rng": "主 +0.1 至 +0.3 球",
-      "tot": [
-       0.1,
-       0.3
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "維拉中場 João Gomes 於 2026-12-28 被確認停賽，預計首發沒有列出他。",
-      "side": "主",
-      "impact": "小",
-      "rng": "主 -0.05 至 -0.2 球",
-      "tot": [
-       -0.2,
-       -0.05
-      ],
-      "src": "YouTube",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "維拉近五場取得四勝一和，並保持十三場聯賽不敗。",
-      "side": "主",
-      "impact": "中",
-      "rng": "主 +0.1 至 +0.25 球",
-      "tot": [
-       0.0,
-       0.0
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "利物浦近五場取得兩勝兩和一負，上輪作客以 1:1 賽和侯城。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 -0.05 至 -0.2 球",
-      "tot": [
-       -0.1,
-       0.0
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-28",
-      "ok": true
-     },
-     {
-      "fact": "維拉排名第五得 28 分，利物浦排名第四得 30 分；維拉若取勝將反超升上前四。",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "主 +0.05 至 +0.15 球",
-      "tot": [
-       0.0,
-       0.05
-      ],
-      "src": "Goal.com India",
-      "date": "2026-12-29",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.41,
-     0.25,
-     0.34
-    ],
-    "ml": null,
-    "lean": [
-     {
-      "m": "勝負",
-      "s": "主勝",
-      "conf": "低",
-      "o": 2.5
-     }
-    ],
-    "dog": {
-     "s": "主勝",
-     "view": "值博",
-     "why": "維拉主場出戰，近期賽果較穩，亦有機會受惠於客隊左閘停賽。不過估算優勢只有一個百分點，唔宜視為強推介。",
-     "m": "勝負",
-     "o": 2.5,
-     "ev": -0.1165,
-     "ps": 0.3534
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.65
-    },
-    "ou_why": "Kerkez 停賽令維拉喺利物浦左路製造機會嘅空間可能增加，總入球略偏大。不過利物浦上輪作客只入一球，亦冇近期射正或節奏數據支持持續對攻，所以大 2.5 估 65%，低過 1.44 所需嘅 69.4%。",
-    "summary": "按利物浦官網摘要，維拉近五場四勝一和、聯賽連續十三場不敗；利物浦近五場兩勝兩和一負，今場作客有後衛 Milos Kerkez 停賽。兩邊獨贏接近同價，我稍為睇好維拉，但未有正式首發，維拉中場 João Gomes 停賽亦只有 YouTube 單一來源。主勝估 41%，略高於 2.50 所需嘅 40%，但同一賽果買主讓半球只得 2.35，未夠值博。",
-    "flags": [
-     {
-      "fact": "據 12 月 28 日利物浦官網摘要，後衛 Milos Kerkez 今場停賽；替補人選未獲正式確認。",
-      "side": "客",
-      "impact": "小",
-      "rng": "主 0 至 +0.15 球",
-      "tot": [
-       0.0,
-       0.15
-      ],
-      "src": "Liverpool FC",
-      "date": "2026-12-28",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-30 08:24 HKT"
- },
- "football|2026-12-30T20:15:00Z|Ipswich|Chelsea": {
-  "summary": "葉士域治近5場僅得1和4負排榜尾並剛辭退領隊加利奧尼爾，士氣低迷且由艾路高暫代；車路士雖有高維爾停賽及多名後防傷兵、祖奧柏度輕傷出戰成疑，但整體戰力仍明顯高於主隊，客勝賠率合理反映實力差距。",
-  "risk": "車路士作客偶有攻力啞火問題，且後防陣容不整若先失球容易陷入被動。",
-  "src": [
-   {
-    "t": "sportsmole.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPItlVTcA2AXRuBn88WkwUY7S__iXyTMjSvlmg1pZed5kfaA3Nmis3pITzpu0l4dFb5lHDmaQKt9u2asVsIWjqR7TZViJVCduv8iWUUqEcCoXHmJ0vx1nZvgXXqiH6JBx7HVny8_f1lVygQQ_q_cdYid7-p9D0zZUKh8wG4V2T4D0kGZK_OaPySrn7LZeKoGo3TNJUxWVxp42u7zFTo39a7ky5ZI6SlRPYRLII4JnZI17tepQlR8XYQba8HaRjNaEtRnk="
-   },
-   {
-    "t": "tips.gg",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPknOa2ofTBKzhisEp8BexQEPZ0mcaenyq5uOkKa563f0Cqr4nTamPef-OolxjnxBVPCJC8JkRoaUNJfXc_ijujKVaMxdH4OXKaQyMNpFQuMC45XGA-m3yQZ04Q80XF15oFI6UCSlCj-6XhL3B7eGRzsS87sVg4erDMMGga95-2xNSncdi"
-   },
-   {
-    "t": "chelseafc.com",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQYBd8yvgzDW-8MGe92ZCcSwtsDYmCbXYDTCLc8YSSygXl6gPV7hAScCKMMPQxYyTfFZSog7yvaUzf9BBrPb8SsBL8fK_ha1Ll2XIX5wkw-w01w5bVwhreqkfy1JR1ac5_-tR2YtWdA9kaXbUbTM_MrgqXnYkmo1qeEfCrpzjV2sv9IhWP6O1en2bf_A=="
-   },
-   {
-    "t": "standard.co.uk",
-    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRwAJv0h1lkmIuDQLi9R61D6vlJMmoHRnQfR79y8ZRFcuZ5kC01wJ2cT4pE9dp9yfTcNAB3rZnhvCQB2IOXNVe7ADmVQeBRjBTqp2c8zulo7KxSWeP6aecV2DVb180ITecUp5cuWrnI15tXxxxgnXbkQDgChkAP0rZQhs5ICkSvlfYGDOX1EeXUhUFFQivY8543Y-KVwlZ2oc9tkG-Gc1dvkuBzVv91LWL60xgHgHr2-gz84-JcYGf0dje3uNCe89P1F0QhQ3NoGELa1g3p2vbzJK1L3odHmkh"
-   }
-  ],
-  "p3": [
-   0.17,
-   0.23,
-   0.6
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "讓球",
-    "s": "客",
-    "conf": "低",
-    "o": 1.625
-   }
-  ],
-  "auto": true,
-  "asof": "2026-12-30 21:59 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不值博",
-   "why": "葉士域治深陷降班泥沼且正處換帥震盪期，面對前列球隊缺乏足夠爆冷本錢。",
-   "m": "勝負",
-   "o": 5.0,
-   "ev": -0.1319,
-   "ps": 0.1736
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.55
-  },
-  "ou_why": "車路士後防有多名主力傷停（高維爾、列斯占士），防線有漏洞；但客隊前線祖奧柏度成疑，加上葉士域治換帥初期或傾向先扎穩防守，減低極端大波機會。",
-  "flags": [
-   {
-    "fact": "車路士後衛高維爾停賽，列斯占士及哈圖傷缺（Sports Mole 預計名單誤列高維爾首發，與停賽資訊矛盾，應以停賽為準）",
-    "side": "客",
-    "impact": "中",
-    "rng": "主 +0.1 至 +0.25 球",
-    "tot": [
-     0.1,
-     0.25
-    ],
-    "src": "Sports Mole",
-    "date": "2026-12-29",
-    "ok": true
-   },
-   {
-    "fact": "車路士前鋒祖奧柏度受輕傷成疑，領隊或作輪休；前鋒伊美加亦傷缺",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.1 至 -0.25 球",
-    "tot": [
-     -0.25,
-     -0.05
-    ],
-    "src": "Chelsea FC",
-    "date": "2026-12-30",
-    "ok": true
-   },
-   {
-    "fact": "葉士域治辭退領隊加利奧尼爾，由艾路高暫代主教練職務",
-    "side": "主",
-    "impact": "中",
-    "rng": "主 -0.1 至 +0.1 球",
-    "tot": [
-     -0.1,
-     0.1
-    ],
-    "src": "Chelsea FC",
-    "date": "2026-12-30",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [
-   {
-    "m": "大小",
-    "s": "大",
-    "why": "車路士前線祖奧柏度輕傷或輪休，加上葉士域治易帥後首戰通常加強收縮防守，客隊作客進攻啞火風險增加，支持市場對大2.5的審慎態度。"
-   }
-  ],
-  "xp": {
-   "asof": "2026-12-30 21:58 HKT",
-   "odds": [
-    {
-     "m": "勝負",
-     "s": "客勝",
-     "line": null,
-     "o": 1.69
-    },
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 1.8
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "葉士域治傷停：Emersonn 傷缺，Furlong 及 Palacios 出戰成疑",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Sports Mole",
-      "date": "2026-12-29",
-      "ok": true
-     },
-     {
-      "fact": "車路士傷停：列斯占士、哈圖、安素文奴、伊美加傷缺，高維爾停賽，祖奧柏度受輕傷成疑",
-      "side": "客",
-      "impact": "大",
-      "rng": "",
-      "tot": null,
-      "src": "Sports Mole",
-      "date": "2026-12-29",
-      "ok": true
-     },
-     {
-      "fact": "葉士域治辭退加利奧尼爾，由艾路高暫代主教練",
-      "side": "主",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Chelsea FC",
-      "date": "2026-12-30",
-      "ok": true
-     },
-     {
-      "fact": "車路士或輪休剛有輕傷的祖奧柏度",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "tot": null,
-      "src": "Chelsea FC",
-      "date": "2026-12-30",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": [
-     0.18,
-     0.23,
-     0.59
-    ]
-   }
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-30 11:33 HKT",
-   "lean": [],
-   "p3": [
-    0.18,
-    0.23,
-    0.59
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.58
-   }
-  },
-  "first": {
-   "asof": "2026-12-30 08:25 HKT",
-   "lean": [
-    {
-     "m": "讓球",
-     "s": "客",
-     "conf": "低至中",
-     "o": 1.588
-    }
-   ],
-   "p3": [
-    0.18,
-    0.22,
-    0.6
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.58
-   }
-  },
-  "stage": "bed",
-  "bed": 1,
-  "arena": {
-   "GPT": {
-    "p3": [
-     0.205,
-     0.235,
-     0.56
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "主勝",
-     "view": "不值博",
-     "why": "主勝估 20.5%，低過 4.8 賠率約 20.8% 嘅保本線；和局估 23.5%，亦低過 4.2 賠率約 23.8% 嘅保本線。兩者都接近門檻，但冇已確認嘅客隊重要缺陣或輪換支持上調。",
-     "m": "勝負",
-     "o": 4.8,
-     "ev": -0.1667,
-     "ps": 0.1736
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.56
-    },
-    "ou_why": "葉士域治近五場有三場總入球達三球或以上，失球風險令大球略佔先，但佢哋同期只入一球。冇近期射正、節奏或已確認攻防缺陣資料，唔足以將大球推到賠率要求嘅水平。",
-    "summary": "按你提供嘅 12 月 29 日摘要，葉士域治近五場不勝、只入一球；車路士近五場兩勝一和兩負，雖然上仗贏 3–1，但單場表現不足以支持更高嘅作客勝率。柏度·尼圖只係差一張黃牌先停賽，唔等於今場缺陣；雙方傷兵同正式首發未有確認。客勝估 56%，比所列賠率約 60.0% 嘅保本線低約 4 個百分點，主因係車路士近期勝績唔穩，亦冇陣容證據支持再上調。大 2.5 估 56%，比約 60.8% 嘅保本線低約 4.8 個百分點：葉士域治近五場有四場冇入波，大球較依賴車路士作客入到三球。",
-    "flags": [],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "['車路士官方摘要指葉士域治主場聯賽對車路士連續六場不敗，但括號列「4和2負」，兩者按同一球隊視角解讀並不相符；未能確認括號採用邊隊視角，故不採用呢項對賽數據。']",
-    "nd": null,
-    "ind": 1
-   },
-   "GPT Astra": {
-    "p3": [
-     0.18,
-     0.235,
-     0.585
-    ],
-    "ml": null,
-    "lean": [],
-    "dog": {
-     "s": "和",
-     "view": "不值博",
-     "why": "和局較值得留意，但估計 23.5% 只係貼近 4.2 嘅保本線 23.8%，未見優勢。葉士域治近五場只入一球，亦不足以支持主勝估值高過 4.8 嘅保本線 20.8%。",
-     "m": "勝負",
-     "o": 4.2,
-     "ev": -0.0625,
-     "ps": 0.2232
-    },
-    "ou": {
-     "line": 2.5,
-     "over": 0.56
-    },
-    "ou_why": "葉士域治近五場失十一球，令總入球略偏大；但同期四場交白卷，如果今場再冇入波，大 2.5 就要靠另一邊至少入三球。",
-    "summary": "葉士域治近五場一和四負，合計入一球、失十一球；車路士同期兩勝一和兩負，客勝較可取，但估計機會率 58.5% 仍低過 1.667 嘅保本線。葉士域治五場有四場冇入波，而車路士上仗贏 3 比 1 唔代表今仗作客都能夠單靠自己攻入三球，因此大 2.5 估計為 56%，比保本線 60.8% 低約 4.8 個百分點。雙方今場正選同具體傷兵名單未有資料確認，尼圖亦唔係因累積黃牌而要喺今場停賽。",
-    "flags": [
-     {
-      "fact": "車路士官網賽前資料指，翼鋒柏度·尼圖仲差一面黃牌先達到累積停賽門檻，唔應據此將佢列作今場缺陣。",
-      "side": "客",
-      "impact": "小",
-      "rng": "客 0 至 0 球（未觸發停賽，不作調整）",
-      "tot": [
-       0.0,
-       0.0
-      ],
-      "src": "Chelsea FC Official Site",
-      "date": "2026-12-29",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "pv": "99499a",
-    "conflict": "['所附摘要指葉士域治主場聯賽對車路士「連續六場不敗」，但括號寫「四和兩負」，未交代是否改用車路士角度；呢組往績亦唔屬今季近況，冇用作估算。']",
-    "nd": null,
-    "ind": 1
-   }
-  },
-  "arena_asof": "2026-12-30 11:33 HKT"
- },
  "football|2026-12-30T19:30:00Z|Crystal Palace|Bournemouth": {
   "summary": "水晶宮各項賽事近6場不敗（剛逼和榜首阿仙奴），但前線受到馬迪達及沙亞等傷兵潮重創，入球能力有所削弱；般尼茅夫各項賽事7場不勝且有主力左閘杜法特停賽，客隊讓半球過熱，水晶宮主場具搶分條件。",
   "risk": "般尼茅夫若把握水晶宮陣容殘缺並及時反彈，客隊實力仍具威脅。",
@@ -81966,5 +81393,558 @@
    }
   },
   "arena_asof": "2026-12-30 08:21 HKT"
+ },
+ "football|2026-12-30T20:15:00Z|Aston Villa|Liverpool": {
+  "summary": "阿士東維拉近期主場防守穩健且接連取勝，陣中雖有中後場傷兵但主力框架完整；利物浦面臨包括雲迪克在內多達7名球員缺陣的嚴重傷患潮，防線隱患極大。市場開出平手盤極度接近，考慮到客隊防守殘缺，主隊維拉稍佔上風。",
+  "risk": "過往教訓提示強隊作客有啞火風險，利物浦近仗進攻起伏或導致入球數不及預期。",
+  "src": [
+   {
+    "t": "worldsoccertalk.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-TzuO24YgUB33MGSkQFydb1lljORjEXowjlFZam0dyU2r1b96Vk2imWKwmmdxtk4NW-wo1C8kYAbIARl9lhX9p5mWCRMdJfbok6PvGJ5WPRUyUcRCmbwZXr44ORco6UUhPBv2IE31RUXQg6nr-6_58J7hrZtzP1JKeh7weCgIPhzhs6kvVrgFVE8nLicW19YtfHpbseKFFiugkhs6"
+   },
+   {
+    "t": "theguardian.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDAcnqcl2Mf_DGghHkdWaBoiiXu0uENBrev_vx0bp8cfxWd2E1e-2uvRuFEHgT8CM113EJVTVW4IcEOG3Lb3bfIyGkVIRXvkEUNpQQhMPrrtcrM-AY1QczvIQBKI-LB76ls3sBV3BG18u05wooltoWxGBH1QOVAEEA2VEWeWosN0n3cJLlI8LG7sZ3QjjQJ8o8yw3EgSPGRX9ix47gGnoOgc2cinU="
+   }
+  ],
+  "p3": [
+   0.38,
+   0.25,
+   0.37
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "讓球",
+    "s": "主",
+    "conf": "低至中",
+    "o": 2.4
+   }
+  ],
+  "auto": true,
+  "asof": "2026-12-31 03:09 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "值博",
+   "why": "利物浦後防陣容殘缺且作客出戰，維拉主場攻力穩定，2.60主勝賠率具博取價值。",
+   "m": "勝負",
+   "o": 2.6,
+   "ev": -0.0812,
+   "ps": 0.3534
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.67
+  },
+  "ou_why": "利物浦後防核心雲迪克等多人缺陣導致防守漏洞擴大，而兩隊過往交鋒交出極高入球數字，雙方前鋒線主力均在陣，有利開出大球。",
+  "flags": [
+   {
+    "fact": "利物浦後防核心雲迪克及多名主力（加雲貝治、巴特利、基卻斯等7人）因傷缺陣",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "Projected Lineups",
+    "date": "2026-12-30",
+    "ok": true
+   },
+   {
+    "fact": "維拉中後場有連迪路夫、哥列斯卡、奧拿拿等缺陣",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.2 球",
+    "tot": [
+     0.0,
+     0.2
+    ],
+    "src": "Projected Lineups",
+    "date": "2026-12-30",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2026-12-31 03:09 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-30 21:57 HKT",
+   "lean": [],
+   "p3": [
+    0.375,
+    0.26,
+    0.365
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.66
+   }
+  },
+  "first": {
+   "asof": "2026-12-30 04:23 HKT",
+   "lean": [],
+   "p3": [
+    0.375,
+    0.255,
+    0.37
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.64
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.41,
+     0.27,
+     0.32
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.5
+     },
+     {
+      "m": "大小",
+      "s": "小",
+      "conf": "低",
+      "o": 2.75
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "主勝賠率 2.5 只需 40% 保本，我估維拉有 41%；十三場聯賽不敗及利物浦後衛 Kerkez 停賽提供輕微支持，但優勢有限。",
+     "m": "勝負",
+     "o": 2.5,
+     "ev": -0.1165,
+     "ps": 0.3534
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.62
+    },
+    "ou_why": "利物浦後衛 Kerkez 停賽會增加維拉入球空間，但維拉中場 João Gomes 停賽，加上兩隊近期資料未顯示明顯高節奏入球走勢，因此總入球傾向接近盤口以下。",
+    "summary": "維拉近五場四勝一和並錄得十三場聯賽不敗，主場加上利物浦後衛 Kerkez 停賽，令我把主勝估到 41%。我把客勝估為 32%，較 2.55 賠率的 39.2% 保本率低逾 7 個百分點，原因是利物浦近期只得兩勝兩和一負，而維拉近期走勢較佳。大 2.5 只估 62%，較 1.44 賠率的 69.4% 保本率低逾 7 個百分點；雖然 Kerkez 停賽增加失球風險，但 João Gomes 停賽及缺乏完整傷兵資料限制了對高入球的信心。",
+    "flags": [
+     {
+      "fact": "利物浦後衛 Milos Kerkez 於 2026-12-28 被確認停賽，預計首發亦沒有列出他。",
+      "side": "客",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.3 球",
+      "tot": [
+       0.1,
+       0.3
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "維拉中場 João Gomes 於 2026-12-28 被確認停賽，預計首發沒有列出他。",
+      "side": "主",
+      "impact": "小",
+      "rng": "主 -0.05 至 -0.2 球",
+      "tot": [
+       -0.2,
+       -0.05
+      ],
+      "src": "YouTube",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "維拉近五場取得四勝一和，並保持十三場聯賽不敗。",
+      "side": "主",
+      "impact": "中",
+      "rng": "主 +0.1 至 +0.25 球",
+      "tot": [
+       0.0,
+       0.0
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "利物浦近五場取得兩勝兩和一負，上輪作客以 1:1 賽和侯城。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 -0.05 至 -0.2 球",
+      "tot": [
+       -0.1,
+       0.0
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-28",
+      "ok": true
+     },
+     {
+      "fact": "維拉排名第五得 28 分，利物浦排名第四得 30 分；維拉若取勝將反超升上前四。",
+      "side": "兩隊",
+      "impact": "小",
+      "rng": "主 +0.05 至 +0.15 球",
+      "tot": [
+       0.0,
+       0.05
+      ],
+      "src": "Goal.com India",
+      "date": "2026-12-29",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.41,
+     0.25,
+     0.34
+    ],
+    "ml": null,
+    "lean": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "conf": "低",
+      "o": 2.5
+     }
+    ],
+    "dog": {
+     "s": "主勝",
+     "view": "值博",
+     "why": "維拉主場出戰，近期賽果較穩，亦有機會受惠於客隊左閘停賽。不過估算優勢只有一個百分點，唔宜視為強推介。",
+     "m": "勝負",
+     "o": 2.5,
+     "ev": -0.1165,
+     "ps": 0.3534
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.65
+    },
+    "ou_why": "Kerkez 停賽令維拉喺利物浦左路製造機會嘅空間可能增加，總入球略偏大。不過利物浦上輪作客只入一球，亦冇近期射正或節奏數據支持持續對攻，所以大 2.5 估 65%，低過 1.44 所需嘅 69.4%。",
+    "summary": "按利物浦官網摘要，維拉近五場四勝一和、聯賽連續十三場不敗；利物浦近五場兩勝兩和一負，今場作客有後衛 Milos Kerkez 停賽。兩邊獨贏接近同價，我稍為睇好維拉，但未有正式首發，維拉中場 João Gomes 停賽亦只有 YouTube 單一來源。主勝估 41%，略高於 2.50 所需嘅 40%，但同一賽果買主讓半球只得 2.35，未夠值博。",
+    "flags": [
+     {
+      "fact": "據 12 月 28 日利物浦官網摘要，後衛 Milos Kerkez 今場停賽；替補人選未獲正式確認。",
+      "side": "客",
+      "impact": "小",
+      "rng": "主 0 至 +0.15 球",
+      "tot": [
+       0.0,
+       0.15
+      ],
+      "src": "Liverpool FC",
+      "date": "2026-12-28",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-30 08:24 HKT"
+ },
+ "football|2026-12-30T20:15:00Z|Ipswich|Chelsea": {
+  "summary": "伊普斯威奇近11場聯賽不勝深陷榜尾，早前解僱領隊加利奧尼爾改由看守領隊艾路高領軍；車路士雖剛以3-1贏波，但面臨76小時內兩戰的體能輪換，加上祖奧柏度等多人傷疑或缺陣，客勝賠率略微受壓。",
+  "risk": "車路士在密集賽程下進行輪換，加上歷史上作客伊普斯威奇近6次未嘗勝績（4和2負），作客攻力可能啞火。",
+  "src": [
+   {
+    "t": "athlonsports.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECU7fIaiD9Oqnld1RRw-oNh1j_gLlZhBBm2__y6A7Cqc55KIaOXGzrKNgA_agihJERUmuDknSMtpCSdg_MGqaZ82_FnHFKnoHRbmwnDEHGiKV__n74r4u8B95otSjKhRB925Rh6qo5hleccb3lRnVPYRF4Q79yMOLQ-bEDxDPaeQRfCtCN0RYtQy2ywht-J7S8"
+   },
+   {
+    "t": "bolavip.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuGAr-uUeHMDQeaEXTTlRRDKEJemoan8zbKrCjGPuZWZBgfqXf5DMU83aoV4x5B5i1SQN7yiM5mNXSU8_ONJu7bd2_JxNWBOxyT-Xl04gY9WxLseOkhxpaUcbfXsO2ETIUFNB3Wq01xR754zzfEQZs6To6eJA2rQYHSTbcyiEG_pLNNv1Q5wjNPBBoGs6eKQUOnY69KNiYpdClU_B2mrLoLshhzzZvBK99uNPhg5Q="
+   },
+   {
+    "t": "chelseafc.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5WUbSSR2xrmgxh9XMORLe0wqKABlB1WGKn9VPU1_5Wev2DxbidnzdJtaYdPF6Baz0jB13Mryiq9eAWd-zAY_UffnG4-UQ7xc4ceJ9wptqdovwNC3IEh22vivALtN-p1Fl5dGawlPK8mjNCgvMEYt0VtU5uC9E0dzZ2XoZMBCVDS0VcN3RrZZvKXyKjcQ="
+   },
+   {
+    "t": "aiscore.com",
+    "u": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyQ7hBsdVuow7oDDOirB4TKlajxRqzE1n4sIO3ohWm4Xkn3LJr1EFHasSH5ODlk68hoFxLhcFnU3ia9Ryc9imA8O6S9VcOhlY98_BVROeV2D-DiIyZFbiiKvyFoetdwW1VeV7aJdqb_anD40fvzeNxTsaDG3FGrg=="
+   }
+  ],
+  "p3": [
+   0.19,
+   0.24,
+   0.57
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2026-12-31 03:11 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "伊普斯威奇連續11場聯賽不勝且近5戰吞4敗，換帥後首戰仍難以抗衡實力明顯佔優的車路士。",
+   "m": "勝負",
+   "o": 4.9,
+   "ev": -0.1493,
+   "ps": 0.1736
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  },
+  "ou_why": "伊普斯威奇防守脆弱近期屢遭大比數落敗，而車路士火力不俗但作客兼輪換疲勞，入球預期稍高於標準線。",
+  "flags": [
+   {
+    "fact": "車路士主帥沙比阿朗素面臨76小時內連戰兩場的輪換考驗，前鋒祖奧柏度膝傷成疑，列斯占士等多名球員缺陣",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Chelsea FC",
+    "date": "2026-12-30",
+    "ok": true
+   },
+   {
+    "fact": "伊普斯威奇解僱加利奧尼爾，由看守領隊艾路高暫代掌舵，近11場聯賽不勝",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 +0.1 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "Chelsea FC",
+    "date": "2026-12-30",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "why": "車路士76小時內兩戰輪換疲勞且有多名主力缺陣（包括祖奧柏度成疑），加上歷年作客伊普斯威奇6場不勝，解釋了市場對客勝信心比模型保守。"
+   }
+  ],
+  "xp": {
+   "asof": "2026-12-31 03:10 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "客勝",
+     "line": null,
+     "o": 1.714
+    },
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.769
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "車路士多名球員缺陣（列斯占士、賀圖、艾美加、柏利斯查及安素米奴缺陣，祖奧柏度膝傷上陣成疑），後衛高維爾停賽期滿復出；伊普斯威奇則有柏拉斯奧斯、科朗傷缺，艾馬臣傷癒復操",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Athlon Sports",
+      "date": "2026-12-30",
+      "ok": true
+     },
+     {
+      "fact": "伊普斯威奇早前解僱領隊加利奧尼爾，現由看守領隊艾路高暫代掌舵；車路士因76小時內連戰兩場正面臨輪換考驗",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Chelsea FC",
+      "date": "2026-12-30",
+      "ok": true
+     },
+     {
+      "fact": "伊普斯威奇近5場1和4負、聯賽連續11場不勝位列榜尾；車路士近5場聯賽2勝1和2負，剛戰以3-1擊敗高雲地利排第8",
+      "side": "兩隊",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "AiScore",
+      "date": "2026-12-30",
+      "ok": true
+     },
+     {
+      "fact": "車路士過去6次作客伊普斯威奇未嘗一勝（4和2負）",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Chelsea FC",
+      "date": "2026-12-30",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": [
+     0.174,
+     0.223,
+     0.603
+    ]
+   }
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2026-12-30 21:59 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低",
+     "o": 1.625
+    }
+   ],
+   "p3": [
+    0.17,
+    0.23,
+    0.6
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.55
+   }
+  },
+  "first": {
+   "asof": "2026-12-30 08:25 HKT",
+   "lean": [
+    {
+     "m": "讓球",
+     "s": "客",
+     "conf": "低至中",
+     "o": 1.588
+    }
+   ],
+   "p3": [
+    0.18,
+    0.22,
+    0.6
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.58
+   }
+  },
+  "stage": "late",
+  "bed": 1,
+  "arena": {
+   "GPT": {
+    "p3": [
+     0.205,
+     0.235,
+     0.56
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "主勝",
+     "view": "不值博",
+     "why": "主勝估 20.5%，低過 4.8 賠率約 20.8% 嘅保本線；和局估 23.5%，亦低過 4.2 賠率約 23.8% 嘅保本線。兩者都接近門檻，但冇已確認嘅客隊重要缺陣或輪換支持上調。",
+     "m": "勝負",
+     "o": 4.8,
+     "ev": -0.1667,
+     "ps": 0.1736
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "ou_why": "葉士域治近五場有三場總入球達三球或以上，失球風險令大球略佔先，但佢哋同期只入一球。冇近期射正、節奏或已確認攻防缺陣資料，唔足以將大球推到賠率要求嘅水平。",
+    "summary": "按你提供嘅 12 月 29 日摘要，葉士域治近五場不勝、只入一球；車路士近五場兩勝一和兩負，雖然上仗贏 3–1，但單場表現不足以支持更高嘅作客勝率。柏度·尼圖只係差一張黃牌先停賽，唔等於今場缺陣；雙方傷兵同正式首發未有確認。客勝估 56%，比所列賠率約 60.0% 嘅保本線低約 4 個百分點，主因係車路士近期勝績唔穩，亦冇陣容證據支持再上調。大 2.5 估 56%，比約 60.8% 嘅保本線低約 4.8 個百分點：葉士域治近五場有四場冇入波，大球較依賴車路士作客入到三球。",
+    "flags": [],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "['車路士官方摘要指葉士域治主場聯賽對車路士連續六場不敗，但括號列「4和2負」，兩者按同一球隊視角解讀並不相符；未能確認括號採用邊隊視角，故不採用呢項對賽數據。']",
+    "nd": null,
+    "ind": 1
+   },
+   "GPT Astra": {
+    "p3": [
+     0.18,
+     0.235,
+     0.585
+    ],
+    "ml": null,
+    "lean": [],
+    "dog": {
+     "s": "和",
+     "view": "不值博",
+     "why": "和局較值得留意，但估計 23.5% 只係貼近 4.2 嘅保本線 23.8%，未見優勢。葉士域治近五場只入一球，亦不足以支持主勝估值高過 4.8 嘅保本線 20.8%。",
+     "m": "勝負",
+     "o": 4.2,
+     "ev": -0.0625,
+     "ps": 0.2232
+    },
+    "ou": {
+     "line": 2.5,
+     "over": 0.56
+    },
+    "ou_why": "葉士域治近五場失十一球，令總入球略偏大；但同期四場交白卷，如果今場再冇入波，大 2.5 就要靠另一邊至少入三球。",
+    "summary": "葉士域治近五場一和四負，合計入一球、失十一球；車路士同期兩勝一和兩負，客勝較可取，但估計機會率 58.5% 仍低過 1.667 嘅保本線。葉士域治五場有四場冇入波，而車路士上仗贏 3 比 1 唔代表今仗作客都能夠單靠自己攻入三球，因此大 2.5 估計為 56%，比保本線 60.8% 低約 4.8 個百分點。雙方今場正選同具體傷兵名單未有資料確認，尼圖亦唔係因累積黃牌而要喺今場停賽。",
+    "flags": [
+     {
+      "fact": "車路士官網賽前資料指，翼鋒柏度·尼圖仲差一面黃牌先達到累積停賽門檻，唔應據此將佢列作今場缺陣。",
+      "side": "客",
+      "impact": "小",
+      "rng": "客 0 至 0 球（未觸發停賽，不作調整）",
+      "tot": [
+       0.0,
+       0.0
+      ],
+      "src": "Chelsea FC Official Site",
+      "date": "2026-12-29",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "pv": "99499a",
+    "conflict": "['所附摘要指葉士域治主場聯賽對車路士「連續六場不敗」，但括號寫「四和兩負」，未交代是否改用車路士角度；呢組往績亦唔屬今季近況，冇用作估算。']",
+    "nd": null,
+    "ind": 1
+   }
+  },
+  "arena_asof": "2026-12-30 11:33 HKT"
  }
 }
