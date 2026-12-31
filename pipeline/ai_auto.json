@@ -82589,5 +82589,57 @@
    "asof": "2027-01-01 04:00 HKT",
    "odds": []
   }
+ },
+ "football|2027-01-01T15:00:00Z|Bristol City|West Ham": {
+  "summary": "缺乏最近兩星期內關於 Bristol City 對 West Ham 的傷兵、停賽、首發陣容或近況等可查證資料，因此標記為資料不足。盤口與融合模型高度一致，客勝（58.2%）及大 2.5 球（52.3%）略被看好，但缺乏基本面資訊支撐額外調整。",
+  "risk": "完全缺乏賽前兩星期內的傷兵、輪換及近況資料，基本面存在高度不確定性。",
+  "src": [
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "用 translation in English | Chinese-Engli",
+    "u": "https://dictionary.reverso.net/chinese-english/%E7%94%A8"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-01 04:46 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "主勝賠率 5.0 屬冷門，但完全缺乏雙方近期傷停及首發資訊，無法判斷冷門是否被市場低估。",
+   "m": "勝負",
+   "o": 5.0,
+   "ev": -0.0735,
+   "ps": 0.1853
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.523
+  },
+  "ou_why": "本地模型預期總入球為 2.85 球（主 0.82、客 2.03），略傾向大 2.5 球，但缺乏最新攻防陣容及傷停消息確認實際入球能力。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-01 04:46 HKT",
+   "odds": []
+  }
  }
 }
