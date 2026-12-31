@@ -1,14 +1,4 @@
 {
- "nba|2026-12-31T21:00:00Z|Minnesota Timberwolves|Denver Nuggets": {
-  "m": "勝負",
-  "s": "客勝",
-  "line": null,
-  "o": 1.82,
-  "ev": 0.048,
-  "ps": 0.5758,
-  "t": "2026-12-31T00:28Z",
-  "out": "2026-12-31T21:01Z"
- },
  "nba|2027-01-01T01:00:00Z|New Orleans Pelicans|Los Angeles Lakers": {
   "m": "勝負",
   "s": "客勝",
