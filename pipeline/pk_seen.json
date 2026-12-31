@@ -4,17 +4,17 @@
   "s": "客勝",
   "line": null,
   "o": 1.275,
-  "ev": 0.0201,
-  "ps": 0.8001,
+  "ev": 0.0203,
+  "ps": 0.8002,
   "t": "2026-12-31T00:12Z"
  },
  "nba|2026-12-31T21:00:00Z|Minnesota Timberwolves|Denver Nuggets": {
   "m": "勝負",
   "s": "客勝",
   "line": null,
-  "o": 1.806,
-  "ev": 0.0171,
-  "ps": 0.5632,
+  "o": 1.769,
+  "ev": 0.0193,
+  "ps": 0.5762,
   "t": "2026-12-31T00:28Z"
  },
  "nba|2027-01-01T01:00:00Z|New Orleans Pelicans|Los Angeles Lakers": {
