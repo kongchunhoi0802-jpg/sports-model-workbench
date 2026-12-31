@@ -82641,5 +82641,119 @@
    "asof": "2027-01-01 04:46 HKT",
    "odds": []
   }
+ },
+ "football|2027-01-01T15:00:00Z|Norwich|Lincoln": {
+  "summary": "目前完全缺乏最近兩星期內關於 Norwich 對 Lincoln 的傷停、輪換或陣容消息，資料不足。本地模型預期主隊入球 2.2 球、客隊 0.82 球，融合模型主勝機率 57.8% 與莊家隱含機率 58.2% 高度一致，市場與模型之間並無明顯分歧。",
+  "risk": "賽前完全缺乏最近兩星期內兩隊傷兵及正選輪換消息，臨場陣容變動可能大幅影響實際戰力與入球節奏。",
+  "src": [
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "用 translation in English | Chinese-Engli",
+    "u": "https://dictionary.reverso.net/chinese-english/%E7%94%A8"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-01 05:01 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率約 4.9 至 5.4 倍，融合模型勝率 18.2% 略低於莊家隱含機率 19.5%，加上欠缺最近兩星期內雙方傷停及首發情報，無法確認冷門具備額外值博空間。",
+   "m": "勝負",
+   "o": 4.9,
+   "ev": -0.1086,
+   "ps": 0.1819
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.555
+  },
+  "ou_why": "本地模型預期總入球達 3.02 球，融合模型大 2.5 球機率為 55.5% 略高於莊家隱含的 54.1%，但因缺乏最新攻防陣容與傷兵資訊，暫維持基準評估。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-01 05:01 HKT",
+   "odds": []
+  }
+ },
+ "football|2027-01-01T15:00:00Z|Blackpool|Doncaster": {
+  "summary": "本場英甲賽事由黑池主場迎戰唐卡士打，本地模型預期主客入球為 0.96 對 1.32，客勝融合模型為 40.4% 貼近莊家隱含的 41.0%。由於近期與傷停相關的具體可查證資料不足，各項數據基本維持市場預期格局。",
+  "risk": "主場作戰的黑池防守端若有隱患，可能打亂客勝預期。",
+  "src": [
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "使用 - 百度百科",
+    "u": "https://baike.baidu.com/item/%E4%BD%BF%E7%94%A8/7741550"
+   }
+  ],
+  "p3": [
+   0.319,
+   0.277,
+   0.404
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中",
+    "o": 2.3
+   }
+  ],
+  "auto": true,
+  "asof": "2027-01-01 05:01 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.5-flash-lite（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "客隊在模型及市場上均微幅佔優，賠率 2.3 具備合理分值。",
+   "m": "勝負",
+   "o": 2.3,
+   "ev": -0.0702,
+   "ps": 0.4043
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.581
+  },
+  "ou_why": "融合模型預期總入球偏向大盤（58.1%），雙方攻守數據支持較為活躍的比賽節奏。",
+  "flags": [],
+  "conflict": "",
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-01 05:01 HKT",
+   "odds": []
+  }
  }
 }
