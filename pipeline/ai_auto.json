@@ -82104,58 +82104,6 @@
    "odds": []
   }
  },
- "football|2027-01-01T15:00:00Z|Barnsley|Notts County": {
-  "summary": "未能搜尋到最近兩星期內關於巴恩斯利對諾士郡的傷兵、停賽、換帥或首發陣容消息，屬於資料不足。目前本地融合模型與主流莊家在勝負（主 36.2% vs 35.8%，客 36.5% vs 37.2%）及讓球盤口上高度吻合，僅大 2.5 球模型略高於莊家 2.1 個百分點，在缺乏基本面數據支持下不宜盲目出擊。",
-  "risk": "賽前完全缺乏最近兩星期內的傷停與首發名單資料，存在未知主力缺陣或大幅輪換的高風險。",
-  "src": [
-   {
-    "t": "用（汉语汉字）_百度百科",
-    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
-   },
-   {
-    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
-    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
-   },
-   {
-    "t": "用 - Wiktionary, the free dictionary",
-    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
-   },
-   {
-    "t": "使用 - 百度百科",
-    "u": "https://baike.baidu.com/item/%E4%BD%BF%E7%94%A8/7741550"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2027-01-01 07:02 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
-  "dog": {
-   "s": "主勝",
-   "view": "不確定",
-   "why": "主勝賠率 2.65 屬高賠選項，但融合模型勝率（36.2%）僅比莊家隱含勝率（35.8%）高 0.4%，且缺乏客隊傷停或主隊陣容利好消息佐證，未能確認值博率。",
-   "m": "勝負",
-   "o": 2.65,
-   "ev": -0.0406,
-   "ps": 0.362
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.565
-  },
-  "ou_why": "本地模型預期總入球為 2.59 球（主 1.17 球、客 1.42 球）略為偏大，但因完全欠缺雙方近期攻防數據及陣容傷停情報，無法評估實際入球能力。",
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": {
-   "asof": "2027-01-01 07:02 HKT",
-   "odds": []
-  }
- },
  "football|2027-01-01T15:00:00Z|Norwich|Lincoln": {
   "summary": "過去兩星期內完全搵唔到關於Norwich對Lincoln嘅最新傷停、首發或近況資料，屬於資料不足。盤口方面，融合模型預測主勝57.8%與莊家隱含勝率58.2%高度一致，大小球2.5球大波模型（55.5%）亦與市場（54.1%）接近，未見明顯盤口偏差。",
   "risk": "完全缺乏賽前兩星期內嘅陣容及傷停消息，臨場輪換或主力缺陣可能導致實際表現大幅偏離模型預期。",
@@ -83590,80 +83538,6 @@
   },
   "arena_asof": "2027-01-01 08:08 HKT"
  },
- "football|2027-01-01T15:00:00Z|Birmingham|Portsmouth": {
-  "summary": "目前未能搜尋到最近兩星期內關於伯明翰（Birmingham）對樸茨茅夫（Portsmouth）的具體傷兵、停賽、換帥或預計首發資料，屬資料不足。從數據面看，融合模型對主勝（54.4%）、和局（26.3%）及客勝（19.4%）的評估與莊家隱含機率（56.3%、24.7%、19.0%）相當接近，盤口並未出現明顯分歧。在缺乏臨場陣容情報下，宜保持審慎並緊貼市場定價。",
-  "risk": "完全缺乏賽前兩星期內的傷停、輪換及官方首發名單資訊，臨場陣容變動可能令實際戰力與模型預期出現落差。",
-  "src": [
-   {
-    "t": "用（汉语汉字）_百度百科",
-    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
-   },
-   {
-    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
-    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
-   },
-   {
-    "t": "用 - Wiktionary, the free dictionary",
-    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
-   },
-   {
-    "t": "使用 - 百度百科",
-    "u": "https://baike.baidu.com/item/%E4%BD%BF%E7%94%A8/7741550"
-   }
-  ],
-  "p3": null,
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2027-01-01 21:57 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "客勝賠率雖達 5.0，但融合模型勝率（19.4%）與莊家隱含機率（19.0%）幾乎一致，且缺乏主隊主力缺陣或輪換等具體情報支持冷門被低估。",
-   "m": "勝負",
-   "o": 5.0,
-   "ev": -0.0316,
-   "ps": 0.1937
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.475
-  },
-  "ou_why": "雖然本地模型預期兩隊合計入球達 2.84 球，但融合模型（細 2.5 達 53.2%）及多家主流莊家（如 Bet365 及 Betfair 細波賠率低至 1.8 至 1.88）均傾向入球偏細。由於缺乏近期傷停及進攻線人腳消息，加上客隊預期入球僅 1.05 球，整體入球偏細機率略高。",
-  "flags": [],
-  "conflict": "",
-  "nd": true,
-  "veto": [],
-  "xp": {
-   "asof": "2027-01-01 21:57 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2026-12-31 23:12 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.46
-   }
-  },
-  "first": {
-   "asof": "2026-12-31 23:12 HKT",
-   "lean": [],
-   "p3": null,
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.46
-   }
-  },
-  "stage": "late"
- },
  "football|2027-01-01T15:00:00Z|Bristol City|West Ham": {
   "summary": "目前未能搜尋到 Bristol City 與 West Ham 最近兩星期內關於傷兵、停賽、首發陣容或近況的有效新聞資料，因此資料不足。盤口方面，客勝賠率約 1.61（莊家隱含勝率 59.4%），與融合模型（57.9%）相當接近；大小球 2.5 球盤口亦與模型預期入球（主 0.82、客 2.03）大致吻合。在缺乏最新陣容消息下，不宜對模型概率作大幅調整。",
   "risk": "缺乏賽前兩星期內傷兵、停賽及首發陣容資訊，臨場名單變動可能導致實際戰力與模型預期出現落差。",
@@ -84006,5 +83880,222 @@
    }
   },
   "stage": "late"
+ },
+ "football|2027-01-01T15:00:00Z|Birmingham|Portsmouth": {
+  "summary": "Birmingham 已透過 ESPN 公佈 4-2-3-1 正選陣容，Jay Stansfield、Liam Millar 及 Patrick Roberts 悉數在陣，但客隊 Portsmouth 嘅正選名單及雙方近兩星期傷停、近況均欠奉。盤口方面，主勝由 DraftKings 嘅 1.667 升至 Betfair 交易所嘅 1.83，大細盤亦由 1.87 升水至 2.10，市場對主隊大勝及入球偏多趨向審慎。由於缺乏最近兩星期有明確日期嘅賽前傷停與客隊陣容資料，本場資訊不足，維持模型基準機率。",
+  "risk": "缺乏客隊 Portsmouth 正選名單及雙方近兩星期傷停情報，臨場陣容變數極大。",
+  "src": [
+   {
+    "t": "Time in Alabama, United States",
+    "u": "https://www.timeanddate.com/worldclock/usa/alabama"
+   },
+   {
+    "t": "Current time in Alabama, United States",
+    "u": "https://24timezones.com/Alabama/time"
+   },
+   {
+    "t": "Time in Alabama, United States now",
+    "u": "https://time.is/Alabama"
+   },
+   {
+    "t": "Time Zones in Alabama, United States - t",
+    "u": "https://www.timeanddate.com/time/zone/usa/alabama"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-01 22:12 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "Portsmouth 客勝賠率高達 4.50 至 5.25，雖有主流莊家下調客勝賠率，但因完全缺乏客隊正選陣容及雙方傷停資料，難以判斷冷門是否被低估。",
+   "m": "勝負",
+   "o": 5.25,
+   "ev": 0.0168,
+   "ps": 0.1937
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.468
+  },
+  "ou_why": "融合模型預期總入球偏細（大 2.5 僅 46.8%），且主流莊家及 Betfair 交易所大球賠率顯著升水至 2.00 至 2.10，反映市場預期客隊作客攻力有限並傾向小球格局。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-01 22:12 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "小",
+     "line": 2.5,
+     "o": 1.909
+    }
+   ],
+   "news": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2027-01-01 21:57 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.475
+   }
+  },
+  "first": {
+   "asof": "2026-12-31 23:12 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.46
+   }
+  },
+  "stage": "late"
+ },
+ "football|2027-01-01T15:00:00Z|Barnsley|Notts County": {
+  "summary": "雙方已透過 ESPN 公佈正選陣容，但近兩星期內的傷停、停賽、輪換及近期狀態搜尋均無具體結果，屬資料不足。盤口方面，DraftKings 開出主勝 3.0（隱含勝率 31.5%）明顯高於融合模型（36.2%）及 Bet365、Betfair 等主流莊家（2.50 至 2.70），但因缺乏最新隊伍消息核實陣容完整度，暫不宜對模型分歧作過度解讀。",
+  "risk": "近兩星期傷兵、停賽及近況資料完全從缺，難以判斷正選名單是否已大幅輪換或受主力缺陣影響。",
+  "src": [
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "使用 - 百度百科",
+    "u": "https://baike.baidu.com/item/%E4%BD%BF%E7%94%A8/7741550"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-01 22:12 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "DraftKings 主勝賠率 3.0 明顯高於其他主流莊家（2.50 至 2.70）及融合模型評估（36.2%），表面具備賠率優勢，但因缺乏近兩星期傷停及主力輪換資料，無法排除主隊有未公佈的陣容隱患。",
+   "m": "勝負",
+   "o": 3.0,
+   "ev": 0.0861,
+   "ps": 0.362
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.575
+  },
+  "ou_why": "本地模型預期總入球達 2.59 球（主 1.17、客 1.42），融合模型亦評估大 2.5 球機率達 57.5%，略高於莊家隱含的 55.4%，惟缺乏近期攻守傷兵數據作進一步微調。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-01 22:12 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2027-01-01 07:02 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.565
+   }
+  },
+  "first": {
+   "asof": "2027-01-01 07:02 HKT",
+   "lean": [],
+   "p3": null,
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.565
+   }
+  },
+  "stage": "late"
+ },
+ "football|2027-01-02T14:00:00Z|Fiorentina|Lazio": {
+  "summary": "由於未能搜尋到最近兩星期內關於費倫天拿對拉素的任何傷停、預計首發或近況報導，本場屬於資料不足。融合模型與莊家盤口高度一致，客隊拉素被看高一線（勝率約 48.1%），大小球盤口開 2.5 球且大球賠率偏低（1.588 至 1.64）。在缺乏最新陣容消息下，維持模型與市場基準機率，不作額外調整。",
+  "risk": "完全缺乏賽前兩星期內的傷停及首發資訊，臨場主力缺陣或輪換風險極高，且需防範客隊作客進攻啞火拖累大球。",
+  "src": [
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "使用 - 百度百科",
+    "u": "https://baike.baidu.com/item/%E4%BD%BF%E7%94%A8/7741550"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-01 22:13 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "費倫天拿主勝賠率達 3.3 至 3.8，但因完全缺乏雙方最新傷停與輪換消息，無法判斷冷門是否被低估。",
+   "m": "勝負",
+   "o": 3.3,
+   "ev": -0.108,
+   "ps": 0.2703
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.597
+  },
+  "ou_why": "本地模型預期總入球達 3.49 球（主 1.13、客 2.36），且各大莊家大 2.5 球隱含機率均接近六成，數據面傾向多入球，但缺乏最新傷停確認雙方攻防陣容是否完整。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-01 22:13 HKT",
+   "odds": []
+  }
  }
 }
