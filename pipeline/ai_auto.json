@@ -83602,5 +83602,57 @@
    "asof": "2027-01-01 15:07 HKT",
    "odds": []
   }
+ },
+ "football|2027-01-01T15:00:00Z|Wycombe|Leicester": {
+  "summary": "過去兩星期內完全搵唔到有關 Wycombe 同 Leicester 嘅傷兵、停賽、首發陣容或近況等有日期可查證資料。盤口方面，莊家普遍睇好客隊 Leicester（客勝賠率約 2.15 至 2.36，隱含勝率 41.0%），融合模型亦略為傾向客勝（44.3%）及大 2.5 球（60.0%）。由於缺乏最新球隊消息支持，現階段維持貼近市場與融合模型基準嘅概率評估，唔作激進調整。",
+  "risk": "完全缺乏最近兩星期嘅傷兵、停賽同首發資訊，難以排除臨場主力缺陣或大幅輪換嘅變數，同時亦需提防強隊作客進攻啞火嘅風險。",
+  "src": [
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "English translation of 用 ( yong / yòng )",
+    "u": "https://dictionary.hantrainerpro.com/chinese-english/translation-yong_use.htm"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-01 15:24 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-4-hydrogen（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "主勝賠率達 2.75 至 3.10 屬冷門一方，但融合模型勝率（29.2%）低於莊家隱含勝率（34.2%），加上完全缺乏雙方傷停及輪換資訊，無法判斷客隊有冇主力缺陣或主隊防守係咪穩健，暫時唔具備明確值博依據。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.1968,
+   "ps": 0.2921
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.595
+  },
+  "ou_why": "本地模型預期總入球達 3.38 球（主 1.93、客 1.45），莊家與融合模型對大 2.5 球嘅評估亦集中喺 59% 至 60% 左右，但因欠缺雙方攻防傷停同首發名單，未能確認實際進攻銳利度或防線缺口。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-01 15:24 HKT",
+   "odds": []
+  }
  }
 }
