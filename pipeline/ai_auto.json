@@ -84918,5 +84918,230 @@
     "p3": null
    }
   }
+ },
+ "football|2027-01-02T20:00:00Z|Lorient|Auxerre": {
+  "summary": "未能搜尋到最近兩星期內有關羅連安特對歐塞爾的傷停、輪換或首發消息，賽前資訊不足。數據面上，本地模型預期主隊入球 1.48 球、客隊 0.83 球，融合模型與莊家隱含勝率高度一致，均睇好主勝（約 56.8% 至 58.9%）。大小球 2.5 球盤口則略為傾向細波（約 52.6% 至 53.1%），市場與模型未見明顯分歧。",
+  "risk": "賽前缺乏最近兩星期的傷停及首發名單更新，若主力臨場缺陣或輪換將直接影響攻守表現。",
+  "src": [
+   {
+    "t": "Sign On",
+    "u": "https://us.astfinancial.com/ShareHolder/GeneralAccountInformation"
+   },
+   {
+    "t": "AST",
+    "u": "https://us.astfinancial.com/ShareHolderRegistration/ShOIMRegistration1"
+   },
+   {
+    "t": "Sign On - issuercentral.astfinancial.com",
+    "u": "https://issuercentral.astfinancial.com/isp"
+   },
+   {
+    "t": "Employee Central",
+    "u": "https://usplans.astfinancial.com/total-wealth-reg/reg/register_registrationLandingPage.do?prompt=none"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-02 04:02 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "缺少最近兩星期雙方傷兵、停賽及首發陣容資料，無法確認客隊或和局是否存在被市場低估的具體因素，且模型與莊家對客勝機率評估相當接近（16.6% 至 17.4%）。",
+   "m": "勝負",
+   "o": 5.75,
+   "ev": 0.0016,
+   "ps": 0.1742
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.472
+  },
+  "ou_why": "本地模型預期兩隊合計入球僅 2.31 球（主 1.48 球、客 0.83 球），低於 2.5 球分界線，加上融合模型與市場均評估細波機率約 53%，整體入球預期略偏保守。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-02 04:02 HKT",
+   "odds": []
+  }
+ },
+ "football|2027-01-02T20:00:00Z|Monaco|Nice": {
+  "summary": "是役法甲由摩納哥主場迎戰尼斯，但賽前並無搵到最近兩星期內關於雙方傷停、首發名單或近期戰績嘅可查證新聞資料，資料明顯不足。數據層面上，融合模型預期主勝率為 48.7%、和局 26.3%、客勝 25.0%，與莊家隱含概率高度吻合，盤口未見明顯偏差。",
+  "risk": "賽前完全缺乏近兩星期內雙方傷兵、停賽及正選陣容消息，臨場變數極大。",
+  "src": [
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "使用 - 百度百科",
+    "u": "https://baike.baidu.com/item/%E4%BD%BF%E7%94%A8/7741550"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-02 04:02 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率 3.65 對應莊家隱含勝率 26.1%，與融合模型 25.0% 幾乎一致，加上缺乏最新傷停或輪換資訊，冷門一方未見明顯值博空間。",
+   "m": "勝負",
+   "o": 3.65,
+   "ev": -0.089,
+   "ps": 0.2496
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.584
+  },
+  "ou_why": "本地模型預期主客入球分別為 1.83 球及 1.25 球，合計達 3.08 球，加上大 2.5 球融合模型概率達 58.4%，整體入球預期偏大，惟缺乏最新攻防陣容消息作進一步核實。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-02 04:02 HKT",
+   "odds": []
+  }
+ },
+ "football|2027-01-02T20:00:00Z|Toulouse|Angers": {
+  "summary": "是役法甲由圖盧茲主場迎戰昂熱，惟賽前未能搜尋到最近兩星期內關於兩隊傷停、預計首發及近期狀態的可查證新聞資料。盤口方面，主流莊家開出主勝約 1.44 至 1.52（隱含勝率約 63.4%），與融合模型估算的 66.0% 相當接近；大小球 2.5 球盤口中，模型看好大球（61.8%）略高於市場隱含機率（57.2%）。鑑於缺乏最新陣容與臨場資訊，整體數據評估宜保持審慎。",
+  "risk": "賽前缺乏最近兩星期內的傷兵、停賽及首發名單資料，臨場主力變動可能導致實際戰力與模型預期出現落差。",
+  "src": [
+   {
+    "t": "Microsoft – AI, Cloud, Productivity, Com",
+    "u": "https://www.microsoft.com/en-us?msockid=113c84acced5686e0c8a9cedcf6169b6"
+   },
+   {
+    "t": "Microsoft account | Sign In or Create Yo",
+    "u": "https://account.microsoft.com/account"
+   },
+   {
+    "t": "My Account",
+    "u": "https://myaccount.microsoft.com/login"
+   },
+   {
+    "t": "Sign in to your account",
+    "u": "https://myaccount.microsoft.com/"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-02 04:03 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "昂熱客勝賠率高達 6.0 至 6.8，模型隱含勝率僅 13.5%，加上完全缺乏兩隊最新傷停與輪換消息，難以判斷冷門是否存在被低估的空間。",
+   "m": "勝負",
+   "o": 6.0,
+   "ev": -0.1882,
+   "ps": 0.1353
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.595
+  },
+  "ou_why": "本地模型預期主隊入球 1.84 球、客隊 0.73 球，合計預期入球達 2.57 球，加上大球模型機率（61.8%）高於市場隱含值，數據上略為傾向大 2.5 球，但因欠缺最新攻防傷停資訊，入球節奏仍存變數。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-02 04:02 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.645
+    }
+   ],
+   "news": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
+ },
+ "football|2027-01-02T20:00:00Z|Granada|Almeria": {
+  "summary": "最近兩星期內未能搜尋到 Granada 對 Almeria 的傷兵、停賽、預計首發或近況等可查證賽前資料，屬資料不足。盤口方面，各大莊家對勝負開出均勢賠率（主勝約 2.50–2.66、客勝約 2.60–2.90），與融合模型預測（主 35.3%、和 30.1%、客 34.6%）高度吻合，暫未見明顯偏差。",
+  "risk": "賽前完全缺乏兩隊近兩星期的傷兵、停賽及首發名單資訊，臨場陣容變動可能令模型基準出現偏差。",
+  "src": [
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "使用 - 百度百科",
+    "u": "https://baike.baidu.com/item/%E4%BD%BF%E7%94%A8/7741550"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-02 04:03 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率達 2.90，融合模型勝率（34.6%）略高於莊家隱含機率（32.6%），但因完全缺乏雙方近期傷停及首發資訊，難以確認客隊是否具備足夠優勢。",
+   "m": "勝負",
+   "o": 2.9,
+   "ev": 0.0025,
+   "ps": 0.3457
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.455
+  },
+  "ou_why": "本地模型預期主客入球分別為 1.27 及 1.24 球，總預期入球僅 2.51 球，加上莊家細 2.5 賠率低見 1.70 至 1.77，且缺乏攻防陣容異動資料支持入球飆升，整體走勢略偏向細球。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-02 04:03 HKT",
+   "odds": []
+  }
  }
 }
