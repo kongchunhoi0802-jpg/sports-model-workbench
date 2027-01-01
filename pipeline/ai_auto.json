@@ -84641,5 +84641,161 @@
    "asof": "2027-01-02 01:31 HKT",
    "odds": []
   }
+ },
+ "football|2027-01-02T18:00:00Z|Clermont|Pau FC": {
+  "summary": "最近兩星期內未能搜尋到克萊蒙特（Clermont）對波城（Pau FC）嘅最新傷兵、停賽、首發陣容或換教練等具日期嘅消息，資料嚴重不足。數據層面上，融合模型給予客勝 44.1% 勝率，高於 DraftKings 隱含嘅 37.8%，但與 Bet365、Betfair 等主流莊家開出約 2.15 至 2.26 嘅客勝賠率走勢一致。鑑於缺乏最新基本面資訊，維持模型基準概率並保持觀望。",
+  "risk": "缺乏賽前兩星期內嘅最新傷停及首發名單消息，臨場陣容變動可能大幅影響賽果。",
+  "src": [
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "使用 - 百度百科",
+    "u": "https://baike.baidu.com/item/%E4%BD%BF%E7%94%A8/7741550"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-02 02:01 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "各間莊家主勝賠率普遍達 2.75 至 3.30，但融合模型僅給予主勝 27.2% 勝率（低於莊家隱含），加上缺乏最新陣容與傷停消息支持，暫不具備足夠值博理據。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.251,
+   "ps": 0.2724
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.462
+  },
+  "ou_why": "雖然本地模型預期雙方各入 1.63 球，但融合模型評估大 2.5 球機率僅為 46.2%（低於莊家隱含嘅 49.0%），且目前缺乏兩隊近期射門轉化率及攻防傷停資訊，入球預期存在較大不確定性。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-02 02:01 HKT",
+   "odds": []
+  }
+ },
+ "football|2027-01-02T18:00:00Z|Dunkerque|Boulogne": {
+  "summary": "未能搜尋到最近兩星期內關於法乙 Dunkerque 對 Boulogne 嘅傷兵、停賽、首發或近況資料，資料不足。本地模型預期入球為主隊 1.83 球對客隊 1.23 球，但融合模型評估勝負格局相當接近（主勝 35.5%、和 29.2%、客勝 35.3%），與主流莊家開出主讓平半至半球嘅盤口存在一定分歧。由於缺乏實質陣容消息支持，暫不作任何投注傾向建議。",
+  "risk": "賽前完全缺乏近兩星期嘅傷兵、停賽及首發陣容資訊，臨場輪換或主力缺陣變數極高。",
+  "src": [
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "使用 - 百度百科",
+    "u": "https://baike.baidu.com/item/%E4%BD%BF%E7%94%A8/7741550"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-02 02:01 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率達 2.75 且融合模型勝率（35.3%）略高於莊家隱含（34.2%），但因完全缺乏最近兩星期嘅傷停與陣容資料，無法確認冷門具備實質值博空間。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.0292,
+   "ps": 0.353
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.5
+  },
+  "ou_why": "雖然本地模型預期兩隊合計入球達 3.06 球，但融合模型與莊家對 2.5 球大細盤均評估為五五波（50.0%），加上缺乏雙方攻防主力傷停及首發資訊，難以確認比賽節奏偏大或偏細。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-02 02:01 HKT",
+   "odds": []
+  }
+ },
+ "football|2027-01-02T18:00:00Z|Montpellier|Guingamp": {
+  "summary": "本場法乙由蒙彼利埃（Montpellier）主場迎戰甘岡（Guingamp），但搜尋結果完全未能提供最近兩星期內有明確日期的傷兵、停賽、首發陣容及近期賽績資料，屬資料不足。從盤口與模型數據觀察，融合模型評估主勝機率為 46.3%，略低於莊家隱含的 47.5%，而和局（28.1% 對 26.4%）及客勝受讓 +0.5（53.4% 對 51.5%）則略高於市場預期。在缺乏最新基本面消息核實的情況下，不宜對模型概率作大幅度調整。",
+  "risk": "完全缺乏賽前兩星期內的可查證傷停及首發名單資料，若主隊突發主力缺陣或大幅輪換將直接影響賽果與入球預期。",
+  "src": [
+   {
+    "t": "141 Mermaidman and Barnacleboy II | Vide",
+    "u": "https://vimeo.com/149993411?msockid=0c37b62c880864220f9aae6d898d65e9"
+   },
+   {
+    "t": "Mermaid Man and Barnacle Boy II-clip1 - ",
+    "u": "https://www.youtube.com/watch?v=c6VuGc8qQO0"
+   },
+   {
+    "t": "Mermaid Man and Barnacle Boy II Part 1 -",
+    "u": "https://www.youtube.com/watch?v=wCY72RG_rhs"
+   },
+   {
+    "t": "SpongeBob SquarePants - S01E41 - Mermaid",
+    "u": "https://www.dailymotion.com/video/x6v06i6"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-02 02:02 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "欠缺雙方近兩星期傷停、輪換及近況資訊，融合模型評估客勝機率（25.6%）亦略低於莊家隱含（26.1%），暫無足夠理據支持冷門值博。",
+   "m": "勝負",
+   "o": 3.65,
+   "ev": -0.0657,
+   "ps": 0.256
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.538
+  },
+  "ou_why": "本地模型預期總入球為 2.22 球（主 1.54 球、客 0.68 球），融合模型大 2.5 球機率（55.1%）僅略高於莊家隱含（52.5%），在缺乏雙方近期攻防狀態與陣容完整度資料下，入球走勢趨向五五波。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-02 02:02 HKT",
+   "odds": []
+  }
  }
 }
