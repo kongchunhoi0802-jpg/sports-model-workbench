@@ -87632,5 +87632,165 @@
    "asof": "2027-01-03 01:17 HKT",
    "odds": []
   }
+ },
+ "football|2027-01-02T18:00:00Z|Rodez|Red Star": {
+  "summary": "主隊羅德茲（Rodez）後防主力洛尼羅倫特（Loni Laurent）停賽缺陣，由莫哈末施拿（Mohamed Sylla）首度正選上陣頂替，防線穩定性存疑，加上球隊近5場各項賽事輸足4場。雖然羅德茲主帥辛天尼（Didier Santini）今仗重返後備席督師，且前鋒杜賀（Mathis Touho）歇冬前梅開二度狀態回勇，但作客排第7的紅星（Red Star）具一定抗衡力，客勝賠率2.70略見值博空間。",
+  "risk": "主帥辛天尼重返教練席加上歇冬期後首戰體能恢復，羅德茲主場表現或較歇冬前反彈。",
+  "src": [
+   {
+    "t": "Centre Presse Aveyron：Football : pour la reprise de la Ligue",
+    "u": "https://www.centrepresseaveyron.fr/2027/01/02/football-pour-la-reprise-de-la-ligue-2-ce-soir-contre-le-red-star-rodez-en-quete-dun-nouveau-depart-13727409.php"
+   },
+   {
+    "t": "GOAL：Watch Rodez vs Red Star live today: Who is broadcasting",
+    "u": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-rodez-v-red-star/blt94d37ed0b37f96d7"
+   },
+   {
+    "t": "Centre Presse Aveyron：Ligue 2 : Rodez - Red Star, à quelle h",
+    "u": "https://www.centrepresseaveyron.fr/2027/01/02/ligue-2-rodez-red-star-a-quelle-heure-et-sur-quelle-chaine-suivre-le-match-ce-samedi-2-janvier-13728723.php"
+   },
+   {
+    "t": "Le Parisien：Rodez-Red Star : à quelle heure et sur quelle ch",
+    "u": "https://www.leparisien.fr/sports/football/rodez-red-star-a-quelle-heure-et-sur-quelle-chaine-tv-voir-le-match-de-ligue-2-02-01-2027-DZEKSAJJNBG2RMYGK7BXTBRWKQ.php"
+   }
+  ],
+  "p3": [
+   0.335,
+   0.28,
+   0.385
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中",
+    "o": 2.7
+   }
+  ],
+  "auto": true,
+  "asof": "2027-01-03 01:32 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "羅德茲近5仗4敗且後防有洛尼羅倫特停賽、起用首度正選中堅，融合模型亦評估客勝率達37.4%高於市場隱含概率，2.70賠率具備輕微正期望值。",
+   "m": "勝負",
+   "o": 2.7,
+   "ev": 0.0104,
+   "ps": 0.3742
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.595
+  },
+  "ou_why": "本地模型預期總入球達3.06球，加上主隊後衛洛尼羅倫特停賽、由首度正選的莫哈末施拿頂替，防線磨合有隱憂（近期亦曾2比3負於布洛涅），入球偏大機會較高。",
+  "flags": [
+   {
+    "fact": "羅德茲後衛洛尼羅倫特（Loni Laurent）停賽，由莫哈末施拿（Mohamed Sylla）迎來加盟後首次正選上陣（已獲ESPN正選名單確認）。",
+    "side": "主",
+    "impact": "中",
+    "rng": "主失球 +0.1 至 +0.25 球",
+    "tot": [
+     0.1,
+     0.25
+    ],
+    "src": "Centre Presse Aveyron",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "羅德茲主教練辛天尼（Didier Santini）今場重返後備席督師，且正選前鋒杜賀（Mathis Touho）於歇冬前對布洛涅梅開二度打破入球荒。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "tot": [
+     0.05,
+     0.15
+    ],
+    "src": "Centre Presse Aveyron",
+    "date": "2027-01-02",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 01:32 HKT",
+   "odds": []
+  }
+ },
+ "football|2027-01-03T17:30:00Z|Malaga|Elche": {
+  "summary": "馬拉加賽前傳出傷兵消息，中場 Dotor 及 Dani Lorenzo 確定缺陣，且陣中仍有六名傷兵，削弱主隊中前場組織與陣容深度。本地模型預期入球顯示客隊艾爾切佔優（客 1.52 對 主 1.03），但融合模型與莊家賠率對勝負評估極為接近，主勝（38.2% 對 38.4%）與客勝（33.9% 對 34.9%）均無明顯盤口偏差。考慮到主隊缺陣情況及模型與市場高度一致，本場缺乏明確投注優勢，宜採取觀望態度。",
+  "risk": "馬拉加六名傷兵的具體名單及位置未完全披露，若主要集中於防線或艾爾切作客轉化射門效率不足，將大幅影響實際入球走勢。",
+  "src": [
+   {
+    "t": "Málaga CF：Finishing touches to preparations for Elche's visi",
+    "u": "https://www.malagacf.com/en/news/el-equipo-ultima-la-visita-del-elche-a-la-rosaleda"
+   },
+   {
+    "t": "Sportsgambler：Málaga vs Elche Prediction, Betting Tips, Line",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaEtQS1JsdlJKWl9qRzlPUTBTVHNoOXdUWW0tU2plQU9oTlNfLUVBZms5R3BudTJKMDUwbW5sSWdVZ0Z4Q2ZMMGNBVXU3QktDaEZzeTJjVXRSclQwOEtRcEl0TGZBdlpiLUxwVzc2bmxTRFRxZGdHeXRTclZzTDc3LXFSZlNRZk9ab3pGNUJ6Y1FTUTFJOUZGSHFlSnhYeEttNFh6Njln?oc=5"
+   },
+   {
+    "t": "TheHardTackle.com：Malaga vs Elche Preview: Prediction, Proba",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXR6aWRMV0x4WjNaZzBzQndLOFVCbGJUTC1xdDZkcHlUTWZES0ZMbzA1TVVtSlozaWl1RWN2RTRNeFh6SkljNG44T3o5RnhQR0doNlZLb0pobzY4aDEzRGZ0cGhEeTI3LWRlV0dRclFCcmRKQTNwVWtFMlQtZTRpTDQzTnpIVVNwaF95eGtiQ1pIZkRQb3pYd1JDeTRrQUJOV0JxV3JGRGtyZW8yelRXb19MSEVMMFVNcUE3S2NmYU03TVEy?oc=5"
+   },
+   {
+    "t": "ToffeeWeb：Málaga v Elche: preview, betting tips and best odd",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4cXZmck9sYVpwRS1va1didF81X0ZKOTZRb2ZDTGo0X3hORWpOZ043eUppczdVWWxMckpVcDU2WXJkRUFjZXFyMDU1YWFwVl8zMVdrWnpMcE9IOHhoZExySHNLc3NYbF9WdWw3T3FjQi1GcXJ5SmZnWnMzMXo2Zw?oc=5"
+   }
+  ],
+  "p3": [
+   0.365,
+   0.28,
+   0.355
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-03 01:33 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "艾爾切客勝賠率達 2.75 且受惠於馬拉加多人傷缺及本地模型較高的預期入球，但融合模型勝率（33.9%）仍略低於莊家隱含機率（34.9%），未見明顯被低估的值博空間。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.0672,
+   "ps": 0.3392
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.55
+  },
+  "ou_why": "本地模型預期總入球達 2.55 球，配合莊家大 2.5 球低水賠率（1.714 至 1.78），顯示市場傾向入球偏多；惟馬拉加缺少 Dotor 與 Dani Lorenzo 等中前場主力，主隊進攻創造力受損，令大球優勢有所收窄。",
+  "flags": [
+   {
+    "fact": "馬拉加球員 Dotor 及 Dani Lorenzo 確定缺陣對艾爾切的西甲第 18 輪賽事，且隊內仍有六名傷兵未癒",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "懂球帝",
+    "date": "2027-01-02",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 01:33 HKT",
+   "odds": []
+  }
  }
 }
