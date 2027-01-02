@@ -267,7 +267,7 @@ import aiscore as _as
 def _live(x,nm,v):  # 計票用：唔計舊 AI、輪換挑戰（obs），同埋 12/15 起人手停用嘅 AI
     return nm not in OLD and not v.get('obs') and not (nm in _as.CUT and x['utc']>='2026-12-13T16:00:00Z')
 def votes(x,r):
-    a=x.get('ai') or {};E=([a] if a else [])+[v for nm,v in (a.get('arena') or {}).items() if _live(x,nm,v)];y=n=0
+    a=x.get('ai') or {};E=([a] if a else [])+[v for nm,v in (a.get('arena') or {}).items() if _live(x,nm,v)];E=[v for v in E if not v.get('nd')];y=n=0
     hv=lambda m:m in('勝負','讓球')
     for v in E:
         L=v.get('lean') or [];p=aip(x['sp'],v,r)
