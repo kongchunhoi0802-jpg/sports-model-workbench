@@ -86933,92 +86933,6 @@
    }
   }
  },
- "football|2027-01-02T18:00:00Z|Clermont|Pau FC": {
-  "summary": "賽前搜尋結果僅涵蓋對賽往績及一般預測，未見兩隊最新傷停、停賽或正式首發名單公佈。往績顯示Pau FC近5次交手贏出3次，且近6次對賽合共出現19球。盤口方面，DraftKings開出客勝2.5倍（隱含37.8%），明顯高於其他主流莊家的2.1至2.26倍，與融合模型睇好客勝（44.1%）的方向一致，但因缺乏陣容消息佐證，宜保持審慎。",
-  "risk": "賽前缺乏兩隊最新傷停與正選陣容資訊，可能存在模型未反映的突發主力缺陣或輪換風險。",
-  "src": [
-   {
-    "t": "Soccerway.com：Les jeux d’argent et de hasard peuvent être da",
-    "u": "https://www.soccerway.com/match/clermont-IRuMRua1/pau-6NOhR4cm/"
-   },
-   {
-    "t": "Goal.com：Clermont vs Pau: Where to Watch, Live Stream, TV Ch",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLWpqSndhQVBjbG1pRVc1cDNiemZEdGEzLVNGWGhaQ3lwWnZNNjBDelNjUnlnbUNNSWVuZ0RVM29hNTJrNEJpOUgydERRVHh5NWFJekkxaWk0bExPZzcyMHZHU19mVXpGVkN6VlZRc3pVMFJjS3pHUEdJRGhkcTZJM0hqME5xN3M3TnU2eGl1ckRmWUVjdXRwUGZrczBUbVBRcUNNOXhjbGg?oc=5"
-   },
-   {
-    "t": "Tu Futbolero：Clermont-Pau, Saturday in Ligue 2: Pau won 3 of",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSVc5dC1RRWJSTXJmQlpNU2R6UXVjVy02emJVcUtxSGQzTGp5UUFRSEFnQjdUck40TVpiczdXVElmNjBQRUFwbllmbkpxRWl2MlRSYkJOZlNQNnhQRVA4TjVWR1pCWlUwQktJTFd1SnlCakxzR3FIQ3ZSWUYzRlFZWXZHbm40RmplcWVaLTZ1Z3FRUVR3MEk1VWZRRTBOQ1JaQ0JoTnBB?oc=5"
-   },
-   {
-    "t": "Dailysports：Clermont Foot vs Pau prediction and betting tips",
-    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUdnRHBnTGk5ajQ3dE9VWlhJSjMySkFJM21XNXZ2YmZTRWJRTjZ5ZG5ZYlR6d1pLRF9MQUcyYW11ZnI1aHJlMlM1ekpvMHkzUW5Vel84NzF0azl2T3RzMVRsdVhra0tneHZXSzB5dGl6Y1E1RVN5dWkxajgybkc0OGt4U2ltYmJfUGVzb2hDbXZ0eVVneVgyeURjLTQ2WTRRdF90QWIwRkh3RV94eGlsOVNfMA?oc=5"
-   }
-  ],
-  "p3": [
-   0.272,
-   0.287,
-   0.441
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2027-01-03 00:45 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "融合模型評估客勝機率達44.1%且主流莊家普遍開2.1至2.26倍，DraftKings的2.5倍看似具價值，但欠缺兩隊最新傷兵及首發確認，未能排除市場掌握未公開陣容變動的風險。",
-   "m": "勝負",
-   "o": 2.5,
-   "ev": 0.1031,
-   "ps": 0.4412
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.465
-  },
-  "ou_why": "本地模型預期兩隊合計入球達3.26球，且近6次對賽有4場雙方入球並總計產生19球，但市場與融合模型均傾向2.5球細盤（約53.5%至53.8%），缺乏最新攻防陣容資訊下暫維持接近模型基準。",
-  "flags": [],
-  "conflict": "",
-  "veto": [],
-  "ns": 1,
-  "xp": {
-   "asof": "2027-01-03 00:45 HKT",
-   "odds": []
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2027-01-03 00:16 HKT",
-   "lean": [],
-   "p3": [
-    0.272,
-    0.286,
-    0.442
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.465
-   }
-  },
-  "first": {
-   "asof": "2027-01-03 00:16 HKT",
-   "lean": [],
-   "p3": [
-    0.272,
-    0.286,
-    0.442
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.465
-   }
-  },
-  "stage": "late"
- },
  "football|2027-01-02T18:00:00Z|Dijon|Nantes": {
   "summary": "南特近五場保持不敗且迎來索烏及加納高復出，但賽前傳出將正選門將杜比剔出大軍名單、主帥普瓦里耶停賽及陣容大幅輪換，加上董氏及塔蒂缺陣，削弱客軍穩定性。迪注入球預期較高，受惠於客軍防線及門將變動，市場對客勝取態較融合模型保守（35.5% vs 40.0%），主客勝同開 2.65 均勢盤口合理。",
   "risk": "南特傷兵潮緩和後迎來索烏與加納高復出，若副選門將表現穩健，客軍五場不敗走勢或能延續。",
@@ -87222,10 +87136,107 @@
   },
   "stage": "late"
  },
- "football|2027-01-02T18:00:00Z|Montpellier|Guingamp": {
-  "summary": "法乙歇冬三週後重開，排第3嘅蒙彼利埃主場迎戰甘岡。賽前最新消息指甘岡鋒線嚴重受創，除原有傷兵外再添臨場傷員，合共四名進攻球員缺陣。市場對大球2.5抱持保留（隱含51.0%），明顯低於融合模型嘅55.1%，反映莊家已消化客隊攻力削弱嘅因素，而模型並未計入此最新陣容變動。",
-  "risk": "蒙彼利埃下週有對尼姆嘅法國盃打吡，若主隊陣容因分心盃賽而保留實力或慢熱，可能影響主勝及入球節奏。",
+ "football|2027-01-02T18:00:00Z|Clermont|Pau FC": {
+  "summary": "今場法乙賽事並無最新傷停或正式首發名單流出，本地模型預期兩隊入球均為 1.63 球，但融合模型看好客隊 Pau FC 勝率達 44.1%。對比主流歐洲莊家（如 Bet365、BetVictor 及 Betfair 交易所將客勝壓低至 2.10 至 2.26），DraftKings 開出 2.50 客勝明顯偏高，形成較大價值空間；過往 5 次交手 Pau FC 亦贏出 3 次，支持客隊受低估的判斷。",
+  "risk": "搜尋結果未包含兩隊最新傷停及臨場首發名單，若 Pau FC 臨場有主力輪換或傷缺，將削弱客勝盤口優勢。",
   "src": [
+   {
+    "t": "Soccerway.com：Les jeux d’argent et de hasard peuvent être da",
+    "u": "https://www.soccerway.com/match/clermont-IRuMRua1/pau-6NOhR4cm/"
+   },
+   {
+    "t": "Goal.com：Clermont vs Pau: Where to Watch, Live Stream, TV Ch",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLWpqSndhQVBjbG1pRVc1cDNiemZEdGEzLVNGWGhaQ3lwWnZNNjBDelNjUnlnbUNNSWVuZ0RVM29hNTJrNEJpOUgydERRVHh5NWFJekkxaWk0bExPZzcyMHZHU19mVXpGVkN6VlZRc3pVMFJjS3pHUEdJRGhkcTZJM0hqME5xN3M3TnU2eGl1ckRmWUVjdXRwUGZrczBUbVBRcUNNOXhjbGg?oc=5"
+   },
+   {
+    "t": "Tu Futbolero：Clermont-Pau, Saturday in Ligue 2: Pau won 3 of",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSVc5dC1RRWJSTXJmQlpNU2R6UXVjVy02emJVcUtxSGQzTGp5UUFRSEFnQjdUck40TVpiczdXVElmNjBQRUFwbllmbkpxRWl2MlRSYkJOZlNQNnhQRVA4TjVWR1pCWlUwQktJTFd1SnlCakxzR3FIQ3ZSWUYzRlFZWXZHbm40RmplcWVaLTZ1Z3FRUVR3MEk1VWZRRTBOQ1JaQ0JoTnBB?oc=5"
+   },
+   {
+    "t": "Dailysports：Clermont Foot vs Pau prediction and betting tips",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUdnRHBnTGk5ajQ3dE9VWlhJSjMySkFJM21XNXZ2YmZTRWJRTjZ5ZG5ZYlR6d1pLRF9MQUcyYW11ZnI1aHJlMlM1ekpvMHkzUW5Vel84NzF0azl2T3RzMVRsdVhra0tneHZXSzB5dGl6Y1E1RVN5dWkxajgybkc0OGt4U2ltYmJfUGVzb2hDbXZ0eVVneVgyeURjLTQ2WTRRdF90QWIwRkh3RV94eGlsOVNfMA?oc=5"
+   }
+  ],
+  "p3": [
+   0.272,
+   0.286,
+   0.442
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "conf": "低至中",
+    "o": 2.5
+   }
+  ],
+  "auto": true,
+  "asof": "2027-01-03 01:01 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "客勝",
+   "view": "值博",
+   "why": "DraftKings 開出 2.50（隱含勝率 37.8%）遠高於主流歐盤 2.10 至 2.26 的定價，與融合模型 44.1% 勝率存在逾 6 個百分點的正向優勢，加上對賽往績佔優，具備值博空間。",
+   "m": "勝負",
+   "o": 2.5,
+   "ev": 0.1031,
+   "ps": 0.4412
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.462
+  },
+  "ou_why": "融合模型（大 46.2%／小 53.8%）與莊家盤口高度一致，加上缺乏兩隊最新攻防陣容缺陣資訊；雖然過往 6 次交鋒共產生 19 球且有 4 場雙方均有入球，但未有足夠理由偏離現有 2.5 球盤口定價。",
+  "flags": [],
+  "conflict": "",
+  "veto": [],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 01:01 HKT",
+   "odds": []
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2027-01-03 00:45 HKT",
+   "lean": [],
+   "p3": [
+    0.272,
+    0.287,
+    0.441
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.465
+   }
+  },
+  "first": {
+   "asof": "2027-01-03 00:16 HKT",
+   "lean": [],
+   "p3": [
+    0.272,
+    0.286,
+    0.442
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.465
+   }
+  },
+  "stage": "late"
+ },
+ "football|2027-01-02T18:00:00Z|Montpellier|Guingamp": {
+  "summary": "法乙第16輪由排名前列（第3/4位）的蒙彼利埃主場迎戰排第13位的甘岡，兩隊均剛結束約三星期冬歇期於1月2日重啟聯賽。搜尋資料未見兩隊有具體主力傷停名單公佈，蒙彼利埃主帥卡馬拉（Zoumana Camara）亦強調專注今仗、不提前分心一週後對尼姆的法國盃打吡。盤口方面，主勝賠率1.952（隱含48.5%）略高於融合模型（46.3%），而大2.5球模型（55.1%）較市場（51.0%）高出4.1個百分點，但缺乏具體陣容缺陣數據支持進一步追捧。",
+  "risk": "兩隊冬歇期後首場正式比賽狀態難料，若蒙彼利埃進攻端迅速入局並展現主場壓制力，總入球及主勝走勢或比預期一面倒。",
+  "src": [
+   {
+    "t": "Le Télégramme：DIRECT - Montpellier - Guingamp : les Guingamp",
+    "u": "https://www.letelegramme.fr/sports/football/guingamp/direct-montpellier-guingamp-les-guingampais-debuteraient-bien-lannee-2027-par-une-victoire-suivez-le-match-7187209.php"
+   },
    {
     "t": "Midi Libre：MHSC – Guingamp : \"Il nous a dit de remettre beau",
     "u": "https://www.midilibre.fr/2027/01/02/mhsc-guingamp-il-nous-a-dit-de-remettre-beaucoup-dintensite-zoumana-camara-attend-un-autre-visage-de-montpellier-13727336.php"
@@ -87237,28 +87248,24 @@
    {
     "t": "L'Équipe：Montpellier - Guingamp en direct",
     "u": "https://www.lequipe.fr/Football/match-direct/ligue-2/2026-2027/montpellier-guingamp-live/690706"
-   },
-   {
-    "t": "Ouest-France：Montpellier - Guingamp. « Retrouver l’énergie p",
-    "u": "https://www.ouest-france.fr/sport/football/ea-guingamp/montpellier-guingamp-retrouver-lenergie-pour-aller-dans-le-bon-sens-dans-lherault-une-bonne-resolution-a-tenir-pour-en-avant-d6ba7310-05c4-11f2-8d15-f9bf5d599aa3"
    }
   ],
   "p3": [
-   0.5,
-   0.27,
-   0.23
+   0.463,
+   0.281,
+   0.256
   ],
   "ml": null,
   "lean": [],
   "auto": true,
-  "asof": "2027-01-03 00:47 HKT",
+  "asof": "2027-01-03 01:02 HKT",
   "lu": false,
   "pv": "99499a",
   "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
   "dog": {
    "s": "客勝",
    "view": "不值博",
-   "why": "甘岡作客面對聯賽第3嘅蒙彼利埃，賽前更失去四名鋒線戰將導致後備進攻籌碼匱乏，即使賠率達3.75亦缺乏爆冷支撐。",
+   "why": "甘岡作客聯賽前列分子蒙彼利埃，預期入球僅0.68球，且融合模型勝率（25.6%）與莊家隱含勝率（25.2%）幾乎一致，加上未見主隊有主力缺陣消息，冷門缺乏足夠值博率。",
    "m": "勝負",
    "o": 3.75,
    "ev": -0.0401,
@@ -87266,48 +87273,29 @@
   },
   "ou": {
    "line": 2.5,
-   "over": 0.48
+   "over": 0.535
   },
-  "ou_why": "甘岡有多達四名進攻球員（Samoura、Sanchez、Bokangu 及臨場受傷嘅 Averlant）缺陣，大幅削弱客隊入球及反擊本錢，加上本地模型預期總入球僅2.22球，整體入球傾向偏細。",
+  "ou_why": "本地模型預期主隊入1.54球、客隊0.68球，融合模型看好大2.5球（55.1%），但兩隊剛經歷三星期冬歇期後首戰，比賽節奏與進攻銳利度或需時恢復，總入球偏大空間受限。",
   "flags": [
    {
-    "fact": "甘岡賽前公佈鋒線受創，Averlant 臨場受傷，連同 Samoura、Sanchez 及 Bokangu 合共四名進攻球員缺陣，後備席缺乏常規進攻選擇。",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.2 至 -0.4 球",
-    "tot": [
-     -0.4,
-     -0.2
-    ],
-    "src": "Le Télégramme",
-    "date": "2027-01-01",
-    "ok": true
-   },
-   {
-    "fact": "蒙彼利埃經歷三週歇冬後首戰，且一週後將出戰對尼姆嘅法國盃打吡，主帥 Zoumana Camara 賽前公開要求球員集中精神及提升比賽強度。",
-    "side": "主",
+    "fact": "法乙經歷約三星期冬歇期後於2027-01-02重啟第16輪賽事，兩隊久疏戰陣或影響開局節奏與進攻效率",
+    "side": "兩隊",
     "impact": "小",
-    "rng": "主 -0.1 至 0.0 球",
+    "rng": "兩隊合計 -0.1 至 -0.2 球",
     "tot": [
-     -0.1,
+     -0.2,
      0.0
     ],
-    "src": "Midi Libre",
+    "src": "Ouest-France on MSN",
     "date": "2027-01-02",
     "ok": true
    }
   ],
   "conflict": "",
-  "veto": [
-   {
-    "m": "大小",
-    "s": "大",
-    "why": "模型睇好大2.5（55.1% vs 市場51.0%），但模型未計入甘岡賽前失去 Samoura、Sanchez、Bokangu 及臨場傷缺嘅 Averlant 四名進攻主力，客隊攻力大幅受損正正解釋咗市場唔同意開大嘅原因。"
-   }
-  ],
+  "veto": [],
   "ns": 1,
   "xp": {
-   "asof": "2027-01-03 00:47 HKT",
+   "asof": "2027-01-03 01:01 HKT",
    "odds": [
     {
      "m": "大小",
@@ -87319,32 +87307,22 @@
    "news": {
     "flags": [
      {
-      "fact": "甘岡（Guingamp）出現臨場傷兵，Samoura、Sanchez、Bokangu 及 Averlant 四名進攻球員缺陣，球隊（尤其後備席）缺乏慣常進攻火力。",
-      "side": "客",
-      "impact": "大",
+      "fact": "法乙經歷三週休戰期後重開，兩隊久疏戰陣或影響比賽節奏",
+      "side": "兩隊",
+      "impact": "小",
       "rng": "",
       "tot": null,
-      "src": "Le Télégramme",
-      "date": "2027-01-01",
+      "src": "Ouest-France on MSN",
+      "date": "2027-01-02",
       "ok": true
      },
      {
-      "fact": "蒙彼利埃（Montpellier）主帥 Zoumana Camara 要求球隊提升比賽強度並展現新面貌，同時球隊一週後將迎戰對陣尼姆（Nîmes）的法國盃打吡，賽前強調不要分心想著尼姆。",
+      "fact": "蒙彼利埃一週後將出戰法國盃對尼姆的打吡戰，賽前強調需集中精神避免分心",
       "side": "主",
       "impact": "小",
       "rng": "",
       "tot": null,
       "src": "Midi Libre",
-      "date": "2027-01-02",
-      "ok": true
-     },
-     {
-      "fact": "甘岡希望藉今場比賽擺脫 2026 年的艱難表現，重拾能量走向正軌。",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "tot": null,
-      "src": "Ouest-France",
       "date": "2027-01-02",
       "ok": true
      }
@@ -87358,19 +87336,19 @@
     "p3": null
    }
   },
-  "lp": 1,
+  "lp": 2,
   "prev": {
-   "asof": "2027-01-03 00:18 HKT",
+   "asof": "2027-01-03 00:47 HKT",
    "lean": [],
    "p3": [
-    0.47,
-    0.275,
-    0.255
+    0.5,
+    0.27,
+    0.23
    ],
    "ml": null,
    "ou": {
     "line": 2.5,
-    "over": 0.53
+    "over": 0.48
    }
   },
   "first": {
@@ -87388,5 +87366,188 @@
    }
   },
   "stage": "late"
+ },
+ "football|2027-01-03T17:00:00Z|Parma|Napoli": {
+  "summary": "拿玻里中場主力奇雲迪布尼因足踝傷患及一月離隊傳聞預計缺陣，加上中堅邦佐奴繼續因膝傷長抖，削弱客軍組織力；反觀主隊帕爾馬迎來中場法比安停賽復出，後衛迪亞高卡路士及布列舒基亦傷癒候命。融合模型對客勝高達71.3%的評估明顯高於市場隱含的66.6%，主因模型未能充分反映迪布尼缺陣及主隊多名主力回歸的陣容變化。考慮到基本面利好主隊受讓一方，今場不宜盲目追捧過熱的客勝低水。",
+  "risk": "若拿玻里在沒有奇雲迪布尼的情況下仍能憑藉前場個人能力早段破門，比賽可能迅速演變成客軍主導的入球大戰。",
+  "src": [
+   {
+    "t": "Soccer News：Prediction: Parma vs Napoli",
+    "u": "https://www.soccernews.com/prediction-parma-vs-napoli/410946/"
+   },
+   {
+    "t": "ToffeeWeb：Parma v Napoli: preview, betting tips and best odd",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zU1JvaGM5Y2V2aGswVS1vVkJxLWdMR3JhYXRWTWs5bDg4aUhSVDdhSWtWZ1NMM3pSVU0zTjVCRzVYd2NpUGY4U3BJSXJFMEFlV1BibmxQY1NfZFhZdHFXZFZQUUtlVlFQbVFRdmJVcE1jNmtjbmdDZmp2X3I5QQ?oc=5"
+   },
+   {
+    "t": "懂球帝：Parma vs Napoli (3 Jan) Pre-Match Breakdown & Analysis: ",
+    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tMHA0Q2luSU1ldEhfeDVLVFZqcWlYbjRKTVVxVjU3WnFaUmtSRzB0b01JWVRKTHRTMzl3QzgtZm9oQnFhTUkzRDA3UV92MTVJMTFaYnNn?oc=5"
+   },
+   {
+    "t": "RatingBet：Parma vs Napoli prediction: teams form analysis, p",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1cxWG11V1A5ZzZNYnY2RjM1Yjh1bS1FcTJmVXZQM19vUm1Ddm5uRlJsNjFIMFJoYi1ZSXBtNVh4OE5fMFQtWXJmZjNvd0dlblhZUExiTmswaUZIZVNkbGo2Rl9qSlpzX0V6Q2pJZ2NZeFdqdi1BUm51TGd5NHVCc2dYZlhIS1JuUnhZNlJ4UHlPSGFORnBlU2dBT3JVVXFSVlRFWmdqLVN0RkNUTEZ0RVZPSFpCV00?oc=5"
+   }
+  ],
+  "p3": [
+   0.125,
+   0.195,
+   0.68
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-03 01:03 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "和",
+   "view": "不確定",
+   "why": "拿玻里缺少奇雲迪布尼且帕爾馬迎回多名主力，令爆冷搶分條件有所改善，但客軍整體實力仍佔上風，和局（賠率4.6）具備一定阻力惟缺乏足夠把握。",
+   "m": "勝負",
+   "o": 4.6,
+   "ev": -0.1857,
+   "ps": 0.177
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.585
+  },
+  "ou_why": "本地模型預期總入球僅2.11球，加上拿玻里缺少核心奇雲迪布尼影響前場創造力，而帕爾馬有迪亞高卡路士及布列舒基兩名守將復出鞏固防線，入球上限受一定制約；但融合模型與主流盤口仍對2.5球大盤給予近六成支持，反映兩隊開放對攻的潛在節奏。",
+  "flags": [
+   {
+    "fact": "拿玻里中場奇雲迪布尼（Kevin De Bruyne）因足踝傷患及預計一月離隊，今仗大機會缺陣。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.15 至 -0.3 球",
+    "tot": [
+     -0.3,
+     -0.1
+    ],
+    "src": "Soccer News",
+    "date": "2026-12-31",
+    "ok": true
+   },
+   {
+    "fact": "拿玻里意大利中堅邦佐奴（Alessandro Buongiorno）因長期膝傷繼續缺陣，今季尚未上陣。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客失球 +0.05 至 +0.15 球",
+    "tot": [
+     0.0,
+     0.15
+    ],
+    "src": "Soccer News",
+    "date": "2026-12-31",
+    "ok": true
+   },
+   {
+    "fact": "帕爾馬中場法比安（Giovanni Fabbian）結束兩場本地停賽，今仗復出進入大軍名單。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "tot": [
+     0.05,
+     0.15
+    ],
+    "src": "Soccer News",
+    "date": "2026-12-31",
+    "ok": true
+   },
+   {
+    "fact": "帕爾馬後衛迪亞高卡路士（Diego Carlos）克服上月肌肉傷患預計上陣，布列舒基（Britschgi）亦已復操並可於1月3日候命。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主失球 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     -0.05
+    ],
+    "src": "Soccer News / 懂球帝",
+    "date": "2027-01-01",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "why": "拿玻里核心奇雲迪布尼因足踝傷患及一月轉會傳聞預計缺陣，同時帕爾馬迎來法比安停賽復出以及迪亞高卡路士、布列舒基傷癒候命，具體陣容消長解釋了市場對客勝（66.6%）明顯較模型（71.3%）保守的原因。"
+   }
+  ],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 01:02 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.645
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "拿玻里中場 Kevin De Bruyne 因腳踝傷勢及預計一月離隊，今仗預計缺陣",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Soccer News",
+      "date": "2026-12-31",
+      "ok": true
+     },
+     {
+      "fact": "拿玻里後衛 Alessandro Buongiorno 因長期膝傷繼續缺陣，今季尚未上陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Soccer News",
+      "date": "2026-12-31",
+      "ok": true
+     },
+     {
+      "fact": "帕爾馬中堅 Diego Carlos 克服上月肌肉傷勢，預計週日晚上可以上陣",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Soccer News",
+      "date": "2026-12-31",
+      "ok": true
+     },
+     {
+      "fact": "帕爾馬中場 Giovanni Fabbian 結束兩場國內停賽復出進入大軍名單",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Soccer News",
+      "date": "2026-12-31",
+      "ok": true
+     },
+     {
+      "fact": "帕爾馬中場 Pontus Almqvist 冬歇前大腿受傷，球會期望他能即時復出",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Soccer News",
+      "date": "2026-12-31",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
