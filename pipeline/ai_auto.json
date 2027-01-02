@@ -87549,5 +87549,88 @@
     "p3": null
    }
   }
+ },
+ "football|2027-01-02T18:00:00Z|Grenoble|Sochaux": {
+  "summary": "法乙護級大戰，榜尾的 Grenoble 主場迎戰排第 15 位的 Sochaux，兩隊近 8 輪聯賽同樣僅得 3 分，Sochaux 更已 9 場不勝。陣容方面，Sochaux 獲 Nomel 復出但 Lobry 因狀態未足缺陣，而 N'Gatta、Cerri 及 Hoogewerf 亦上陣成疑。盤口方面，DraftKings 開出主客同為 2.75 的均勢賠率，但主流莊家普遍較傾向主勝（2.30 至 2.58），與融合模型評估主勝 37.1% 的方向一致。",
+  "risk": "護級大戰雙方戰意迫切，加上賽前多名疑兵的最終上陣情況未明，臨場陣容變動可能打破預期均勢。",
+  "src": [
+   {
+    "t": "L'Est Républicain：Football - Ligue 2 Nomel de retour, Lobry ",
+    "u": "https://www.estrepublicain.fr/sport/2027/01/02/nomel-de-retour-lobry-trop-court-le-groupe-du-fc-sochaux-qui-se-rend-a-grenoble-pour-la-reprise-de-ligue-2"
+   },
+   {
+    "t": "Sport.fr on MSN：Ligue 2 : compos probables pour Grenoble – S",
+    "u": "https://www.msn.com/fr-ch/actualite/other/ligue-2-compos-probables-pour-grenoble-sochaux-samedi-%C3%A0-19h-avec-n-gatta-cerri-et-hoogewerf-en-doute/ar-AA2kJk0n"
+   },
+   {
+    "t": "Plein Air：Ligue 2 : Sochaux lance son opération maintien à G",
+    "u": "https://pleinair.net/actualites/item/22884-ligue-2-sochaux-lance-son-operation-maintien-a-grenoble"
+   },
+   {
+    "t": "L'Est Républicain：Accueil Sport Sport franc-comtois Un match",
+    "u": "https://www.estrepublicain.fr/sport/2027/01/02/match-crucial-des-ce-2-janvier-pour-sochaux-a-grenoble-suivez-la-rencontre-en-direct-commente"
+   }
+  ],
+  "p3": [
+   0.365,
+   0.32,
+   0.315
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-03 01:17 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "多數主流莊家將客勝開至 2.80 至 3.00 的冷門水平，雖然 Sochaux 近 5 次對賽贏 4 次且有 Nomel 復出，但球隊已 9 場不勝兼缺 Lobry，缺乏足夠理據支持冷門值博。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.1312,
+   "ps": 0.3159
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.4
+  },
+  "ou_why": "兩隊本地模型預期入球僅為 1.0 及 0.88，加上雙方近 8 輪均只取 3 分、攻力疲弱，且多名球員上陣成疑或傷缺，預期入球偏細。",
+  "flags": [
+   {
+    "fact": "Sochaux 主帥 Vincent Hognon 公佈大名單，Nomel 傷癒復出，但 Lobry 因狀態未足（trop court）無緣隨隊出征。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 +0.05 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "L'Est Républicain",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "賽前預計首發消息指 N'Gatta、Cerri 及 Hoogewerf 均被列為上陣成疑（en doute）。",
+    "side": "兩隊",
+    "impact": "小",
+    "rng": "主 -0.1 至 0.0 球；客 -0.1 至 0.0 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Sport.fr on MSN",
+    "date": "2027-01-02",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 01:17 HKT",
+   "odds": []
+  }
  }
 }
