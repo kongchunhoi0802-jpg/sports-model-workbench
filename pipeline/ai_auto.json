@@ -87121,5 +87121,74 @@
    }
   },
   "arena_asof": "2027-01-02 08:10 HKT"
+ },
+ "football|2027-01-03T15:15:00Z|Real Madrid|Getafe": {
+  "summary": "暫時未搵到最近兩星期內關於皇家馬德里對基達菲嘅最新傷停、輪換或預計首發資料（資料不足）。從盤口同模型數據睇，主隊皇家馬德里實力明顯佔優，主勝賠率低至 1.083（融合模型勝率 90.4%），讓球盤開到主讓 2.5 球，市場亦預期總入球偏多（大 2.5 球賠率 1.33）。由於缺乏最新陣容消息，不宜過度偏離市場同模型基準。",
+  "risk": "賽前缺乏近兩星期內嘅最新傷兵及首發陣容資料，若主隊大幅輪換將直接影響入球數同讓球表現。",
+  "src": [
+   {
+    "t": "Book flights with confidence | Google Fl",
+    "u": "https://www.google.com/flights/"
+   },
+   {
+    "t": "Find Cheap Flights Worldwide & Book Your",
+    "u": "https://www.google.com/travel/flights/google"
+   },
+   {
+    "t": "Google",
+    "u": "https://www.google.com/travel/flights/flights-to-europe.html"
+   },
+   {
+    "t": "Find Cheap Flights from Melbourne - Goog",
+    "u": "https://www.google.com/travel/flights/flights-from-melbourne.html"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-02 23:32 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "客勝賠率高達 23.0 屬極冷門選項，但目前完全缺乏雙方近兩星期傷停及輪換情報，無法證實主隊有主力缺陣，暫時唔建議盲目博冷。",
+   "m": "勝負",
+   "o": 23.0,
+   "ev": -0.2632,
+   "ps": 0.032
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.744
+  },
+  "ou_why": "本地模型預期兩隊合計入球達 2.69 球，加上大 2.5 球賠率低見 1.33，數據上傾向開大，但因未有確認首發名單，進攻火力存在變數。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-02 23:31 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.33
+    }
+   ],
+   "news": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
  }
 }
