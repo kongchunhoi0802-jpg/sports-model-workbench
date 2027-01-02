@@ -85659,96 +85659,6 @@
    "odds": []
   }
  },
- "football|2027-01-02T17:30:00Z|Sociedad|Osasuna": {
-  "summary": "皇家蘇斯達近期聯賽近6戰5負狀態低迷，上仗更以0比3不敵巴塞隆拿，翼鋒巴倫尼特斯亞繼續因傷缺陣，但前鋒奧斯卡臣及中場卡路士蘇拿今仗可望復出支援進攻。客軍奧沙辛拿則以各項賽事三連敗結束2026年，今仗更有主力中堅保約莫及中場蒙卡約拿雙雙停賽，防線受損。融合模型予主勝60.6%略高於莊家隱含的57.9%，配合客軍中後場停賽因素，主隊在主場具備一定反彈條件。",
-  "risk": "皇家蘇斯達近6場聯賽輸足5場且巴倫尼特斯亞仍傷缺，破密集及把握力未必穩定。",
-  "src": [
-   {
-    "t": "OneFootball：Real Sociedad vs Osasuna – Prediction, where to ",
-    "u": "https://onefootball.com/en/betting/predictions/real-sociedad-vs-osasuna-02-01-2027"
-   },
-   {
-    "t": "Bleacher Nation：Real Sociedad vs. CA Osasuna Prediction, Pic",
-    "u": "https://www.bleachernation.com/picks/2027/01/02/real-sociedad-vs-ca-osasuna-prediction-picks-live-odds-jan-2/"
-   },
-   {
-    "t": "Sportskeeda：Real Sociedad vs Osasuna Prediction and Betting ",
-    "u": "https://www.sportskeeda.com/football/real-sociedad-vs-osasuna-prediction-betting-tips-january-2nd-2027"
-   },
-   {
-    "t": "Sportsgambler：Real Sociedad vs Osasuna Prediction, Betting T",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGlaUHhWY1p3LWl3VnNmTmRpQjZjUjNBT0J2enZHS3JqVmdrQ0gxVWtkaF96VUlSamV0bTIxZHhfbTlWMmZndjlRc3Nla0hxSjRCaHRMMXJNVTlXMGxpQTBsck90c25uRWNUZHV0V1ZscmU5TnlPaFpGQ3JKZmkwM3k4Z0xOOGN2SEZLemsySGt5WDJhcGE1ZjVwZlFOdjZHT1ZhVjJTY0h5N2I5RFZyRFlR?oc=5"
-   }
-  ],
-  "p3": [
-   0.615,
-   0.225,
-   0.16
-  ],
-  "ml": null,
-  "lean": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "conf": "低至中",
-    "o": 1.645
-   }
-  ],
-  "auto": true,
-  "asof": "2027-01-03 00:16 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "奧沙辛拿近3場全敗且防守端有主力中堅保約莫及中場蒙卡約拿停賽，面對近5次交手未嘗一勝的皇家蘇斯達難言有爆冷本錢。",
-   "m": "勝負",
-   "o": 4.9,
-   "ev": -0.188,
-   "ps": 0.1657
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.605
-  },
-  "ou_why": "客軍奧沙辛拿有主力中堅保約莫及中場蒙卡約拿停賽，防線與中場攔截力受削，加上兩隊上仗均失掉3球且主隊迎回奧斯卡臣及卡路士蘇拿增強攻力，總入球預期偏大。",
-  "flags": [
-   {
-    "fact": "奧沙辛拿主力中堅保約莫（Enzo Boyomo）因上仗對維拉利爾領紅牌停賽，中場蒙卡約拿（Jon Moncayola）亦因累積黃牌停賽，預計由靴蘭度及托路頂上。",
-    "side": "客",
-    "impact": "中",
-    "rng": "主 +0.15 至 +0.3 球",
-    "tot": [
-     0.1,
-     0.3
-    ],
-    "src": "OneFootball",
-    "date": "2027-01-02",
-    "ok": true
-   },
-   {
-    "fact": "皇家蘇斯達前鋒奧斯卡臣（Orri Óskarsson）及中場卡路士蘇拿（Carlos Soler）傷癒可候命復出，但翼鋒巴倫尼特斯亞（Ander Barrenetxea）繼續傷缺，Job Ochieng 上陣成疑。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 +0.05 至 +0.15 球",
-    "tot": [
-     0.0,
-     0.2
-    ],
-    "src": "OneFootball",
-    "date": "2027-01-02",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "ns": 1,
-  "xp": {
-   "asof": "2027-01-03 00:16 HKT",
-   "odds": []
-  }
- },
  "football|2027-01-02T18:00:00Z|Clermont|Pau FC": {
   "summary": "最近兩星期新聞未見兩隊有具體傷停或已公佈首發消息（搜尋結果中混雜了同名欖球賽事資訊，已排除）。數據上，融合模型評估客勝達 44.1%，與歐洲主流莊家（如 Bet365 開 2.15、Betfair 2.26）立場一致，唯獨 DraftKings 開出 2.50 高水；不過在缺乏最新陣容與傷兵確認下，不宜單憑盤口差異盲目重注。",
   "risk": "過去兩星期缺乏兩隊最新傷兵、停賽及正式首發名單資訊，若主力臨場缺陣或輪換將直接影響賽果與入球節奏。",
@@ -86822,6 +86732,506 @@
       "tot": null,
       "src": "懂球帝",
       "date": "2027-01-02",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  }
+ },
+ "football|2027-01-02T17:30:00Z|Sociedad|Osasuna": {
+  "summary": "已公佈首發顯示，皇家蘇斯達前鋒奧斯卡臣傷癒復出並與奧耶沙巴爾、久保建英聯袂正選，翼鋒巴倫尼特斯亞繼續因傷缺陣；奧沙辛拿則有中堅保約莫及中場蒙卡約拉雙雙停賽，由靴蘭度及托羅頂上。雖然主隊近6場聯賽錄得5敗，但多間主流莊家已將主勝賠率下調至1.57至1.62區間，DraftKings仍開出1.69具一定水位優勢。",
+  "risk": "皇家蘇斯達近6場聯賽輸足5場且上仗0比3大敗，冬歇期後球隊狀態與入球把握力仍存變數。",
+  "src": [
+   {
+    "t": "OneFootball：Real Sociedad vs Osasuna – Prediction, where to ",
+    "u": "https://onefootball.com/en/betting/predictions/real-sociedad-vs-osasuna-02-01-2027"
+   },
+   {
+    "t": "Bleacher Nation：Real Sociedad vs. CA Osasuna Prediction, Pic",
+    "u": "https://www.bleachernation.com/picks/2027/01/02/real-sociedad-vs-ca-osasuna-prediction-picks-live-odds-jan-2/"
+   },
+   {
+    "t": "Sportskeeda：Real Sociedad vs Osasuna Prediction and Betting ",
+    "u": "https://www.sportskeeda.com/football/real-sociedad-vs-osasuna-prediction-betting-tips-january-2nd-2027"
+   },
+   {
+    "t": "Oddschecker：Real Sociedad vs Osasuna: Confirmed Lineups & Ma",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQW5NVUJkWWJqMDNFRWR1Y2VCQWprSm5sdFF6ckZjcDV6eFR5cFpMV1p1dXNQT0JRc2xPbWRsRDg4MG9pVzVPYWc1bThWc1B3Z00zRVQ4VUVPUVNRRVlPbHFRczVPblFVV1NGMFloZFZ1d05xRWxFZU1CSDBENlJubWVPb29oWGl0cDdYNE9MZklkSWxlWHNzMWRtdDRXd0Z4REVyOS1VdnFtWGx1djVDMlNJUXF4WVhnTGk4MQ?oc=5"
+   }
+  ],
+  "p3": [
+   0.6,
+   0.23,
+   0.17
+  ],
+  "ml": null,
+  "lean": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "conf": "低至中",
+    "o": 1.69
+   }
+  ],
+  "auto": true,
+  "asof": "2027-01-03 00:32 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "奧沙辛拿以各項賽事三連敗結束2026年，今仗更有主力中堅保約莫及中場蒙卡約拉停賽缺陣，防線受創下作客4.80倍難言值博。",
+   "m": "勝負",
+   "o": 4.8,
+   "ev": -0.2046,
+   "ps": 0.1657
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.6
+  },
+  "ou_why": "奧沙辛拿主力中堅保約莫及防中蒙卡約拉同時停賽，防線中軸受損且上仗剛失3球；加上主隊迎回正印中鋒奧斯卡臣加強禁區終結力，兩隊近期防守均不穩，總入球偏向大2.5球。",
+  "flags": [
+   {
+    "fact": "奧沙辛拿主力中堅保約莫（Enzo Boyomo）因上仗對維拉利爾領紅牌今仗停賽，由靴蘭度頂替正選",
+    "side": "客",
+    "impact": "中",
+    "rng": "主 +0.1 至 +0.25 球",
+    "tot": [
+     0.1,
+     0.25
+    ],
+    "src": "OneFootball",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "奧沙辛拿主力中場蒙卡約拉（Jon Moncayola）因累積黃牌停賽，由盧卡斯托羅頂替正選",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "tot": [
+     0.0,
+     0.15
+    ],
+    "src": "OneFootball",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "皇家蘇斯達前鋒奧斯卡臣（Orri Óskarsson）傷癒復出並進入已公佈正選名單，蘇拿亦復出列後備",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "tot": [
+     0.0,
+     0.15
+    ],
+    "src": "OneFootball",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "皇家蘇斯達翼鋒巴倫尼特斯亞（Ander Barrenetxea）繼續因傷缺陣，未入大軍名單",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "tot": [
+     -0.15,
+     0.0
+    ],
+    "src": "OneFootball",
+    "date": "2027-01-02",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 00:32 HKT",
+   "odds": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "line": null,
+     "o": 1.69
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "Real Sociedad 的 Ander Barrenetxea 因傷繼續缺陣，Job Ochieng 上陣成疑",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "OneFootball",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "Real Sociedad 的 Orri Óskarsson 有望與 Oyarzabal 齊任正選，Carlos Soler 亦已復出候命",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "OneFootball",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "Osasuna 的 Enzo Boyomo 因上仗對 Villarreal 領紅停賽，Jon Moncayola 因累積黃牌停賽",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "OneFootball",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "Real Sociedad 近6場聯賽輸掉5場，上仗以 0-3 負於 FC Barcelona",
+      "side": "主",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "OneFootball / Bleacher Nation",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "Osasuna 以各項賽事三連敗結束 2026 年，上仗以 1-3 負於 Villarreal，且近5次對賽 Real Sociedad 保持不敗",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "OneFootball / Bleacher Nation",
+      "date": "2027-01-02",
+      "ok": true
+     }
+    ],
+    "veto": [
+     {
+      "m": "勝負",
+      "s": "主勝",
+      "why": "Real Sociedad 近6場聯賽輸掉5場（包括 0-3 負於 FC Barcelona），且 Ander Barrenetxea 因傷缺陣、Job Ochieng 上陣成疑，對主勝不利"
+     }
+    ],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2027-01-03 00:16 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "低至中",
+     "o": 1.645
+    }
+   ],
+   "p3": [
+    0.615,
+    0.225,
+    0.16
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.605
+   }
+  },
+  "first": {
+   "asof": "2027-01-03 00:16 HKT",
+   "lean": [
+    {
+     "m": "勝負",
+     "s": "主勝",
+     "conf": "低至中",
+     "o": 1.645
+    }
+   ],
+   "p3": [
+    0.615,
+    0.225,
+    0.16
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.605
+   }
+  },
+  "stage": "late"
+ },
+ "football|2027-01-03T16:15:00Z|Lille|Strasbourg": {
+  "summary": "融合模型（主勝 49.1%）與莊家隱含勝率（50.0%）高度一致，Lille 主讓半球盤口亦處於均勢水位。陣容方面，Lille 有 Tanguy Nianzou 及 Tiago Santos 等四名球員缺陣，而客隊 Strasbourg 亦有 Dário Essugo 及 Ismaël Doukouré 等四人缺席。雙方中後場均有傷兵相互抵銷，現時賠率未見明顯偏差或值博空間。",
+  "risk": "兩隊同時有多名中後場球員缺陣，臨場正選陣容變動可能令比賽節奏與防守表現偏離預期。",
+  "src": [
+   {
+    "t": "ToffeeWeb：LOSC Lille v Strasbourg: preview, betting tips and",
+    "u": "https://www.toffeeweb.com/losc-lille-v-strasbourg-betting-tips-ligue-1-03-01-2027/"
+   },
+   {
+    "t": "GOAL：Watch Lille vs Strasbourg live today: Who is broadcasti",
+    "u": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-lille-v-strasbourg/blt80594cb4232a3f3b"
+   },
+   {
+    "t": "Sportsgambler：Lille vs Strasbourg Prediction, Betting Tips, ",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1kbTAxWE5BNjVxdEs4YWpZNkxJQU03WG1EQ05PRU5rNnpFVndPQlVmbnozUURseThCNVA1SzV3anVJZVJuZFA2M0ZVcWZVeVVFQmtobDZHMzlOSWozY1QzalBmTWo3SkZIVVhwY1JtaVNkUU9rNXRWUXpkcWJCdFgtM0FxeG1XZmdlck9NSWx4NzM2Nkc1SFFwSW1ESkJDQ3E0UmRjRDBydnM?oc=5"
+   },
+   {
+    "t": "Sports Mole：Preview: Lille vs Strasbourg - prediction, team ",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVlBJdVZDNHVEeWhsLWRqU19lOWFrYks3anpITWV3eGk3aUJLQ3huR1FHOG9Bb3JpTzF6ZmZuYmdmWVB1REQwM0s0QUcwZXI0T1ctUGozb19EVG1DLTRaaWdLSkZOLXhSNTE0Qnk5SXFDLW1LcW45dlVXNmJpd2Y3Ui1JVmJoWHR5UDNBM25ZNGJPODltbFJoSnlhbGM3YmdKcXNld1V4SFZnWEtDR3JZNURn?oc=5"
+   }
+  ],
+  "p3": [
+   0.495,
+   0.273,
+   0.232
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-03 00:33 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "Strasbourg 客勝賠率約 4.0（隱含 23.9%）與融合模型（23.2%）基本吻合，加上球隊近期走勢下滑且有四名球員缺陣，冷門缺乏足夠基本面支持。",
+   "m": "勝負",
+   "o": 4.0,
+   "ev": -0.0727,
+   "ps": 0.2318
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.52
+  },
+  "ou_why": "本地模型預期兩隊合計入球為 2.47 球，融合模型略為偏大（51.5%）。兩隊均有多名後衛及防守中場缺陣（包括 Nianzou、Tiago Santos、Doukouré 及 Essugo），防線完整度受損或增加失球風險，總入球略偏大 2.5 球。",
+  "flags": [
+   {
+    "fact": "Lille 確定缺陣四名球員，包括後衛 Tanguy Nianzou、Tiago Santos，以及 Hamza Igamane 與門將 Marc-Aurèle Caillard（2027-01-02 賽前消息）。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主防守 -0.1 至 -0.2 球",
+    "tot": [
+     0.0,
+     0.2
+    ],
+    "src": "ToffeeWeb",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "Strasbourg 確定缺陣四名球員，包括中場 Dário Essugo、後衛 Ismaël Doukouré，以及 Fábio Baldé 與 Genesis Antwi（2027-01-02 賽前消息）。",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 +0.1 至 +0.2 球",
+    "tot": [
+     0.0,
+     0.2
+    ],
+    "src": "ToffeeWeb",
+    "date": "2027-01-02",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 00:33 HKT",
+   "odds": []
+  }
+ },
+ "football|2027-01-03T16:30:00Z|Man City|Tottenham": {
+  "summary": "曼城近8場聯賽不敗但多達5場和波（包括上輪0-0賽和愛華頓），今仗僅高華錫及馬莫殊缺陣，陣容相對完整；熱刺則傷兵滿營，沙維奧、沙維西蒙斯、奧度拔、梅迪克及艾達拉比奧約齊齊缺陣，東拿利及古杜斯亦上陣成疑。融合模型對大2.5球開出63.3%明顯高於市場的58.6%，主因模型未充分反映熱刺多名攻擊主力傷缺對入球能力的削弱。",
+  "risk": "曼城近期頻頻和波（近8場5和），若熱刺在迪沙比領軍下縮後死守，主隊攻堅效率不足或再失分。",
+  "src": [
+   {
+    "t": "Sporting Life：Man City vs Spurs Preview + £50 Sky Bet Sign-U",
+    "u": "https://www.sportinglife.com/free-bets/news/city-vs-spurs-sky-bet-sign-up-offer/941"
+   },
+   {
+    "t": "ToffeeWeb：Manchester City v Tottenham Hotspur: preview, bett",
+    "u": "https://www.toffeeweb.com/manchester-city-v-tottenham-hotspur-betting-tips-premier-league-03-01-2027/"
+   },
+   {
+    "t": "Khel Now：Manchester City vs Tottenham Preview, prediction, i",
+    "u": "https://khelnow.com/football/manchester-city-vs-tottenham-preview-premier-league-202701"
+   },
+   {
+    "t": "The Stats Zone：Man City vs Tottenham Preview: Team News & Pr",
+    "u": "https://www.thestatszone.com/man-city-vs-tottenham-preview-team-news-prediction-258206"
+   }
+  ],
+  "p3": [
+   0.585,
+   0.235,
+   0.18
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-03 00:34 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "熱刺近6場聯賽僅1勝且多達5名球員確定傷缺、2名主力上陣成疑，即使過往作客伊蒂哈德往績佔優，殘陣下客勝4.6倍仍欠缺支持。",
+   "m": "勝負",
+   "o": 4.6,
+   "ev": -0.1184,
+   "ps": 0.1916
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.59
+  },
+  "ou_why": "熱刺前線多名主力傷缺（沙維奧、沙維西蒙斯、奧度拔、梅迪克）且東拿利與古杜斯狀態存疑，客隊入球預期受壓；加上曼城近8場聯賽有5場和局及上輪互交白卷，總入球傾向較模型預期略為收斂。",
+  "flags": [
+   {
+    "fact": "熱刺攻擊及中後場主力沙維奧、沙維西蒙斯、奧度拔、梅迪克及艾達拉比奧約確定因傷缺陣",
+    "side": "客",
+    "impact": "大",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     -0.4,
+     -0.1
+    ],
+    "src": "Khel Now / The Stats Zone",
+    "date": "2027-01-01",
+    "ok": true
+   },
+   {
+    "fact": "熱刺中場東拿利及翼鋒古杜斯因體能狀態問題上陣成疑（另有消息指迪沙比確認雙重傷兵利好更新）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.1 至 -0.2 球",
+    "tot": [
+     -0.2,
+     0.0
+    ],
+    "src": "Khel Now / AOL.co.uk",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "曼城中場高華錫因小腿／肌肉傷患缺陣，馬莫殊亦不符合上陣資格",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.15 球",
+    "tot": [
+     -0.15,
+     0.0
+    ],
+    "src": "ToffeeWeb / The Stats Zone",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "曼城近8場英超雖不敗但有5場和局，上輪（12月29日）作客愛華頓0-0悶和，進攻轉化率低於預期",
+    "side": "主",
+    "impact": "中",
+    "rng": "主 -0.1 至 -0.25 球",
+    "tot": [
+     -0.25,
+     0.0
+    ],
+    "src": "Sporting Life / The Stats Zone",
+    "date": "2027-01-02",
+    "ok": true
+   }
+  ],
+  "conflict": "預計首發存在矛盾：Sporting Life指伊利文尼戴耶料難正選，但ToffeeWeb及The Stats Zone均將其列入曼城預計首發；Khel Now指熱刺東拿利及古杜斯因狀態不足或避戰，但The Stats Zone仍把兩人排入預計正選。",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "模型給予大2.5球63.3%（高於市場58.6%），但熱刺前場四大攻擊手沙維奧、沙維西蒙斯、奧度拔及梅迪克全數傷缺，東拿利與古杜斯亦上陣成疑，大幅削弱客隊入球能力，加上曼城近8場5和及上輪0-0賽和愛華頓，市場壓低大分機率具備充分事實依據。"
+   }
+  ],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 00:33 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.625
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "高華錫（Mateo Kovacic）因小腿及肌肉傷患缺陣",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "ToffeeWeb",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "馬穆殊（Marmoush）因不具上陣資格缺陣，杜巴夫卡（Dubravka）因傷缺陣",
+      "side": "主",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "The Stats Zone",
+      "date": "2026-12-30",
+      "ok": true
+     },
+     {
+      "fact": "尼高奧拉利（Nico O’Reilly）有機會被輪換出正選，伊利文尼戴耶（Iliman Ndiaye）似乎不大可能正選上陣",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Sporting Life",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "沙維奧（Savio）、沙維西蒙斯（Xavi Simons）、奧度拔（Wilson Odobert）、梅迪歷（Mykhaylo Mudryk）及艾達拉比奧約（Tosin Adarabioyo）因傷缺陣",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Khel Now",
+      "date": "2027-01-01",
+      "ok": true
+     },
+     {
+      "fact": "辛度東拿利（Sandro Tonali）及古度斯（Mohammed Kudus）因體能狀態不足可能缺陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Khel Now",
+      "date": "2027-01-01",
       "ok": true
      }
     ],
