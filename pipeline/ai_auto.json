@@ -85659,318 +85659,6 @@
    "odds": []
   }
  },
- "football|2027-01-02T18:00:00Z|Clermont|Pau FC": {
-  "summary": "最近兩星期新聞未見兩隊有具體傷停或已公佈首發消息（搜尋結果中混雜了同名欖球賽事資訊，已排除）。數據上，融合模型評估客勝達 44.1%，與歐洲主流莊家（如 Bet365 開 2.15、Betfair 2.26）立場一致，唯獨 DraftKings 開出 2.50 高水；不過在缺乏最新陣容與傷兵確認下，不宜單憑盤口差異盲目重注。",
-  "risk": "過去兩星期缺乏兩隊最新傷兵、停賽及正式首發名單資訊，若主力臨場缺陣或輪換將直接影響賽果與入球節奏。",
-  "src": [
-   {
-    "t": "Soccerway.com：Les jeux d’argent et de hasard peuvent être da",
-    "u": "https://www.soccerway.com/match/clermont-IRuMRua1/pau-6NOhR4cm/"
-   },
-   {
-    "t": "Goal.com：Clermont vs Pau: Where to Watch, Live Stream, TV Ch",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLWpqSndhQVBjbG1pRVc1cDNiemZEdGEzLVNGWGhaQ3lwWnZNNjBDelNjUnlnbUNNSWVuZ0RVM29hNTJrNEJpOUgydERRVHh5NWFJekkxaWk0bExPZzcyMHZHU19mVXpGVkN6VlZRc3pVMFJjS3pHUEdJRGhkcTZJM0hqME5xN3M3TnU2eGl1ckRmWUVjdXRwUGZrczBUbVBRcUNNOXhjbGg?oc=5"
-   },
-   {
-    "t": "Tu Futbolero：Clermont-Pau, Saturday in Ligue 2: Pau won 3 of",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSVc5dC1RRWJSTXJmQlpNU2R6UXVjVy02emJVcUtxSGQzTGp5UUFRSEFnQjdUck40TVpiczdXVElmNjBQRUFwbllmbkpxRWl2MlRSYkJOZlNQNnhQRVA4TjVWR1pCWlUwQktJTFd1SnlCakxzR3FIQ3ZSWUYzRlFZWXZHbm40RmplcWVaLTZ1Z3FRUVR3MEk1VWZRRTBOQ1JaQ0JoTnBB?oc=5"
-   },
-   {
-    "t": "Dailysports：Clermont Foot vs Pau prediction and betting tips",
-    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUdnRHBnTGk5ajQ3dE9VWlhJSjMySkFJM21XNXZ2YmZTRWJRTjZ5ZG5ZYlR6d1pLRF9MQUcyYW11ZnI1aHJlMlM1ekpvMHkzUW5Vel84NzF0azl2T3RzMVRsdVhra0tneHZXSzB5dGl6Y1E1RVN5dWkxajgybkc0OGt4U2ltYmJfUGVzb2hDbXZ0eVVneVgyeURjLTQ2WTRRdF90QWIwRkh3RV94eGlsOVNfMA?oc=5"
-   }
-  ],
-  "p3": [
-   0.272,
-   0.286,
-   0.442
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2027-01-03 00:16 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
-  "dog": {
-   "s": "客勝",
-   "view": "不確定",
-   "why": "Pau FC 在 DraftKings 賠率達 2.50（隱含勝率 37.8%），明顯高於融合模型（44.1%）及主流市場（2.10–2.26）且近 5 次交手贏 3 次，但因欠缺最近兩星期確切傷停與首發名單核實，無法排除莊家掌握未公開陣容變動之可能。",
-   "m": "勝負",
-   "o": 2.5,
-   "ev": 0.1031,
-   "ps": 0.4412
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.465
-  },
-  "ou_why": "本地模型預期總入球達 3.26 球（主 1.63、客 1.63），且近 6 次交手共產生 19 球（4 次雙方入球）；但融合模型與主流盤口對大 2.5 球僅給予約 46.2%–46.5% 機率，加上部分賽前預測傾向 1-1 均勢賽果，兩者訊號存在分歧。",
-  "flags": [],
-  "conflict": "",
-  "veto": [],
-  "ns": 1,
-  "xp": {
-   "asof": "2027-01-03 00:16 HKT",
-   "odds": []
-  }
- },
- "football|2027-01-02T18:00:00Z|Dijon|Nantes": {
-  "summary": "南特雖近五場不敗且迎回 Sow 及 Ganago 復出，但賽前出現重大人事震盪，包括門將 Maxime Dupé 因法國盃烏龍球被剔出大軍、主帥 Grégory Poirier 停賽，以及 Dong 與 Tylel Tati 缺陣。本地模型預計第戎主場預期入球達 1.51 球高於南特的 0.97 球，但融合模型卻給予客勝 40.0% 勝率，明顯高於 DraftKings 開出的 2.65 賠率（隱含 35.5%）。考慮到模型未消化南特臨場換門將及教練停賽的負面消息，客勝不宜高估，整體形勢趨向均勢。",
-  "risk": "南特近五場保持不敗且有 Sow 與 Ganago 傷癒復出，若副選門將表現穩健，客隊仍具備反擊取勝能力。",
-  "src": [
-   {
-    "t": "Sport.fr on MSN：Ligue 2 : compos probables pour Dijon – Nant",
-    "u": "https://www.msn.com/fr-ch/actualite/other/ligue-2-compos-probables-pour-dijon-nantes-%C3%A0-19h-avec-poirier-suspendu-et-dong-absent-jusqu-%C3%A0-la-mi-janvier/ar-AA2kJlZN"
-   },
-   {
-    "t": "Angers Maville：Loire Atlantique - Dijon - FC Nantes. Une min",
-    "u": "https://angers.maville.com/sport/detail_-loire-atlantique-dijon-fc-nantes-une-mini-revolution-et-plein-de-bonnes-resolutions-chez-les-canaris-pour-cette-nouvelle-annee-2027_fil-7631917_actu.Htm"
-   },
-   {
-    "t": "Ouest-France on MSN：Football. À quelle heure et sur quelle c",
-    "u": "https://www.msn.com/fr-fr/actualite/other/football-%C3%A0-quelle-heure-et-sur-quelle-cha%C3%AEne-suivre-le-match-entre-dijon-et-le-fc-nantes-en-ligue-2/ar-AA2kN4iz"
-   },
-   {
-    "t": "懂球帝：FC Nantes clear injury room before Dijon: only Tylel Tat",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05bDdTMHFkT3RuWWY2WVFsNENZVHRIMUtOamhnSnV5TUNhWHlTSGl3aXBVMzdObzhHZml6YS1aTDVveDdfZjRZemY4RGhySTQ?oc=5"
-   }
-  ],
-  "p3": [
-   0.335,
-   0.3,
-   0.365
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2027-01-03 00:17 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "雖然模型給予客勝 40.0% 勝率且 DraftKings 賠率達 2.65，但南特臨場棄用門將 Dupé 兼主帥 Poirier 停賽，陣容穩定性不足以支持博取客勝。",
-   "m": "勝負",
-   "o": 2.65,
-   "ev": 0.0595,
-   "ps": 0.3998
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.505
-  },
-  "ou_why": "兩隊本地預期入球合計 2.48 球處於 2.5 球分界線邊緣，南特臨時剔除門將 Dupé 並進行陣容整頓增加防守失誤風險，同時 Ganago 復出彌補了 Dong 缺陣的火力，令大球略佔微弱優勢。",
-  "flags": [
-   {
-    "fact": "南特門將 Maxime Dupé 因法國盃低級烏龍球被剔出作客第戎的大軍名單",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.25 球",
-    "tot": [
-     0.0,
-     1.0
-    ],
-    "src": "懂球帝 / Tu Futbolero",
-    "date": "2027-01-02",
-    "ok": true
-   },
-   {
-    "fact": "南特主教練 Grégory Poirier 本場停賽，並計劃在新年首戰整頓陣容剔除部分球員",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.1 至 -0.2 球",
-    "tot": [
-     -1.0,
-     0.0
-    ],
-    "src": "Sport.fr on MSN / Angers Maville",
-    "date": "2027-01-02",
-    "ok": true
-   },
-   {
-    "fact": "南特球員 Dong 缺陣至一月中旬，Tylel Tati 因半月板傷勢繼續缺陣",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "tot": [
-     -1.0,
-     0.0
-    ],
-    "src": "Sport.fr on MSN / 懂球帝",
-    "date": "2027-01-02",
-    "ok": true
-   },
-   {
-    "fact": "南特主帥確認 Sow 與前鋒 Ganago 傷癒復出可候命對陣第戎",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 +0.1 至 +0.2 球",
-    "tot": [
-     0.0,
-     1.0
-    ],
-    "src": "懂球帝",
-    "date": "2027-01-01",
-    "ok": true
-   }
-  ],
-  "conflict": "2026-12-31 Tu Futbolero 報道指 Sow 缺陣，惟 2027-01-01 懂球帝引述主帥 Poirier 確認 Sow 與 Ganago 復出並稱 Tati 為唯一缺陣者；至 2027-01-02 最新名單再確認門將 Maxime Dupé 被剔出大軍及 Dong 缺陣至一月中。",
-  "veto": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "why": "模型未計及南特賽前突發變動，包括門將 Maxime Dupé 被剔出大軍名單、主帥 Grégory Poirier 停賽，以及 Dong 與 Tylel Tati 缺陣和陣容整頓，解釋了為何市場對客勝有所保留。"
-   }
-  ],
-  "ns": 1,
-  "xp": {
-   "asof": "2027-01-03 00:17 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 2.0
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "南特主帥 Grégory Poirier 停賽，另外 Dong 缺陣至一月中旬",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Sport.fr on MSN",
-      "date": "2027-01-02",
-      "ok": true
-     },
-     {
-      "fact": "南特門將 Maxime Dupé 落選作客第戎大軍名單（被棄用）",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "懂球帝",
-      "date": "2027-01-02",
-      "ok": true
-     },
-     {
-      "fact": "南特主帥 Poirier 確認 Sow 及 Ganago 復出可戰第戎，僅 Tylel Tati 因半月板傷勢缺陣",
-      "side": "客",
-      "impact": "小",
-      "rng": "",
-      "tot": null,
-      "src": "懂球帝",
-      "date": "2027-01-01",
-      "ok": true
-     },
-     {
-      "fact": "兩隊經歷三星期聯賽休戰期，且南特剛於法國盃出局",
-      "side": "兩隊",
-      "impact": "小",
-      "rng": "",
-      "tot": null,
-      "src": "Ouest-France on MSN",
-      "date": "2027-01-02",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  }
- },
- "football|2027-01-02T18:00:00Z|Montpellier|Guingamp": {
-  "summary": "法乙經歷三星期冬歇期後於 1 月 2 日重燃戰火，排第 3 位的蒙彼利埃主場迎戰甘岡。賽前未見兩隊有具體主力傷停或正選輪換名單公布，僅知蒙彼利埃主帥 Zoumana Camara 要求球隊提升比賽強度，並需專注應付一星期後對尼姆的法國盃打吡。融合模型（主勝 46.3%）與莊家隱含勝率（48.5%）相當接近，盤口定價合理，暫未見明顯偏差。",
-  "risk": "兩隊經歷三星期冬歇期後首場正式比賽，臨場狀態及戰術執行力存在較大不確定性，且賽前未有完整傷停及正選名單披露。",
-  "src": [
-   {
-    "t": "Midi Libre：MHSC – Guingamp : \"Il nous a dit de remettre beau",
-    "u": "https://www.midilibre.fr/2027/01/02/mhsc-guingamp-il-nous-a-dit-de-remettre-beaucoup-dintensite-zoumana-camara-attend-un-autre-visage-de-montpellier-13727336.php"
-   },
-   {
-    "t": "Ouest-France on MSN：Football. À quelle heure et sur quelle c",
-    "u": "https://www.msn.com/fr-fr/actualite/other/football-%C3%A0-quelle-heure-et-sur-quelle-cha%C3%AEne-suivre-le-match-entre-montpellier-et-guingamp-en-ligue-2/ar-AA2kMoHd"
-   },
-   {
-    "t": "L'Équipe：Montpellier - Guingamp en direct",
-    "u": "https://www.lequipe.fr/Football/match-direct/ligue-2/2026-2027/montpellier-guingamp-live/690706"
-   },
-   {
-    "t": "Ouest-France：Montpellier - Guingamp. « Retrouver l’énergie p",
-    "u": "https://www.ouest-france.fr/sport/football/ea-guingamp/montpellier-guingamp-retrouver-lenergie-pour-aller-dans-le-bon-sens-dans-lherault-une-bonne-resolution-a-tenir-pour-en-avant-d6ba7310-05c4-11f2-8d15-f9bf5d599aa3"
-   }
-  ],
-  "p3": [
-   0.47,
-   0.275,
-   0.255
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2027-01-03 00:18 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "客勝賠率 3.75（隱含勝率 25.2%）與融合模型預測（25.6%）幾乎一致，且搜尋資料未顯示主隊蒙彼利埃有主力缺陣，冷門缺乏額外數據支撐。",
-   "m": "勝負",
-   "o": 3.75,
-   "ev": -0.0401,
-   "ps": 0.256
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.53
-  },
-  "ou_why": "融合模型預期大 2.5 球機率為 55.1%（莊家隱含 52.0%），但本地模型預期總入球僅 2.22 球（主 1.54、客 0.68），加上兩隊剛結束三星期冬歇期復賽，進攻節奏與把握力或需時重拾，總入球走勢趨向中性。",
-  "flags": [
-   {
-    "fact": "法乙經歷三星期冬歇期後於 2027-01-02 復賽，蒙彼利埃目前排聯賽第 3 位，主帥 Zoumana Camara 賽前強調球隊需提升比賽強度，且一星期後將迎戰對尼姆（Nîmes）的法國盃打吡戰。",
-    "side": "主",
-    "impact": "小",
-    "rng": "主 -0.1 至 +0.1 球",
-    "tot": [
-     -0.1,
-     0.1
-    ],
-    "src": "Midi Libre / Ouest-France on MSN",
-    "date": "2027-01-02",
-    "ok": true
-   },
-   {
-    "fact": "甘岡（EA Guingamp）已於賽前公佈作客蒙彼利埃的 19 人大軍名單，希望擺脫 2026 年的起伏表現。",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 0 至 0 球",
-    "tot": [
-     0.0,
-     0.0
-    ],
-    "src": "Tu Futbolero / Ouest-France",
-    "date": "2027-01-02",
-    "ok": true
-   }
-  ],
-  "conflict": "",
-  "veto": [],
-  "ns": 1,
-  "xp": {
-   "asof": "2027-01-03 00:18 HKT",
-   "odds": []
-  }
- },
  "football|2027-01-02T19:45:00Z|Monza|Milan": {
   "summary": "AC米蘭賽前傳出嚴重傷兵消息，中堅Mario Gila膝部手術收咧，連同Mattia Gabbia、Saelemaekers及Chukwueze等五人缺陣，主帥Amorim亦決定讓剛復操的Adrien Rabiot留力週二對費倫天拿。蒙沙在Ivan Juric帶領下近三戰全勝且前鋒Gustavo Varela今季已入13球，狀態火熱。雖然融合模型給予客勝57.6%高評價，但結合最新防線缺陣及DraftKings開出3.85主勝（遠低於Bet365的4.75），勝負盤分歧明顯，反而大球2.5在2.10倍下盤水位（Bet365大球低至1.73）更具支持度。",
   "risk": "AC米蘭前鋒Goncalo Ramos今季16場僅入3球把握力平平，若客隊前線繼續啞火或蒙沙領先後轉趨保守，可能拖慢入球節奏。",
@@ -87244,5 +86932,461 @@
     "p3": null
    }
   }
+ },
+ "football|2027-01-02T18:00:00Z|Clermont|Pau FC": {
+  "summary": "賽前搜尋結果僅涵蓋對賽往績及一般預測，未見兩隊最新傷停、停賽或正式首發名單公佈。往績顯示Pau FC近5次交手贏出3次，且近6次對賽合共出現19球。盤口方面，DraftKings開出客勝2.5倍（隱含37.8%），明顯高於其他主流莊家的2.1至2.26倍，與融合模型睇好客勝（44.1%）的方向一致，但因缺乏陣容消息佐證，宜保持審慎。",
+  "risk": "賽前缺乏兩隊最新傷停與正選陣容資訊，可能存在模型未反映的突發主力缺陣或輪換風險。",
+  "src": [
+   {
+    "t": "Soccerway.com：Les jeux d’argent et de hasard peuvent être da",
+    "u": "https://www.soccerway.com/match/clermont-IRuMRua1/pau-6NOhR4cm/"
+   },
+   {
+    "t": "Goal.com：Clermont vs Pau: Where to Watch, Live Stream, TV Ch",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLWpqSndhQVBjbG1pRVc1cDNiemZEdGEzLVNGWGhaQ3lwWnZNNjBDelNjUnlnbUNNSWVuZ0RVM29hNTJrNEJpOUgydERRVHh5NWFJekkxaWk0bExPZzcyMHZHU19mVXpGVkN6VlZRc3pVMFJjS3pHUEdJRGhkcTZJM0hqME5xN3M3TnU2eGl1ckRmWUVjdXRwUGZrczBUbVBRcUNNOXhjbGg?oc=5"
+   },
+   {
+    "t": "Tu Futbolero：Clermont-Pau, Saturday in Ligue 2: Pau won 3 of",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSVc5dC1RRWJSTXJmQlpNU2R6UXVjVy02emJVcUtxSGQzTGp5UUFRSEFnQjdUck40TVpiczdXVElmNjBQRUFwbllmbkpxRWl2MlRSYkJOZlNQNnhQRVA4TjVWR1pCWlUwQktJTFd1SnlCakxzR3FIQ3ZSWUYzRlFZWXZHbm40RmplcWVaLTZ1Z3FRUVR3MEk1VWZRRTBOQ1JaQ0JoTnBB?oc=5"
+   },
+   {
+    "t": "Dailysports：Clermont Foot vs Pau prediction and betting tips",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUdnRHBnTGk5ajQ3dE9VWlhJSjMySkFJM21XNXZ2YmZTRWJRTjZ5ZG5ZYlR6d1pLRF9MQUcyYW11ZnI1aHJlMlM1ekpvMHkzUW5Vel84NzF0azl2T3RzMVRsdVhra0tneHZXSzB5dGl6Y1E1RVN5dWkxajgybkc0OGt4U2ltYmJfUGVzb2hDbXZ0eVVneVgyeURjLTQ2WTRRdF90QWIwRkh3RV94eGlsOVNfMA?oc=5"
+   }
+  ],
+  "p3": [
+   0.272,
+   0.287,
+   0.441
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-03 00:45 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "融合模型評估客勝機率達44.1%且主流莊家普遍開2.1至2.26倍，DraftKings的2.5倍看似具價值，但欠缺兩隊最新傷兵及首發確認，未能排除市場掌握未公開陣容變動的風險。",
+   "m": "勝負",
+   "o": 2.5,
+   "ev": 0.1031,
+   "ps": 0.4412
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.465
+  },
+  "ou_why": "本地模型預期兩隊合計入球達3.26球，且近6次對賽有4場雙方入球並總計產生19球，但市場與融合模型均傾向2.5球細盤（約53.5%至53.8%），缺乏最新攻防陣容資訊下暫維持接近模型基準。",
+  "flags": [],
+  "conflict": "",
+  "veto": [],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 00:45 HKT",
+   "odds": []
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2027-01-03 00:16 HKT",
+   "lean": [],
+   "p3": [
+    0.272,
+    0.286,
+    0.442
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.465
+   }
+  },
+  "first": {
+   "asof": "2027-01-03 00:16 HKT",
+   "lean": [],
+   "p3": [
+    0.272,
+    0.286,
+    0.442
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.465
+   }
+  },
+  "stage": "late"
+ },
+ "football|2027-01-02T18:00:00Z|Dijon|Nantes": {
+  "summary": "南特近五場保持不敗且迎來索烏及加納高復出，但賽前傳出將正選門將杜比剔出大軍名單、主帥普瓦里耶停賽及陣容大幅輪換，加上董氏及塔蒂缺陣，削弱客軍穩定性。迪注入球預期較高，受惠於客軍防線及門將變動，市場對客勝取態較融合模型保守（35.5% vs 40.0%），主客勝同開 2.65 均勢盤口合理。",
+  "risk": "南特傷兵潮緩和後迎來索烏與加納高復出，若副選門將表現穩健，客軍五場不敗走勢或能延續。",
+  "src": [
+   {
+    "t": "Sport.fr on MSN：Ligue 2 : compos probables pour Dijon – Nant",
+    "u": "https://www.msn.com/fr-ch/actualite/other/ligue-2-compos-probables-pour-dijon-nantes-%C3%A0-19h-avec-poirier-suspendu-et-dong-absent-jusqu-%C3%A0-la-mi-janvier/ar-AA2kJlZN"
+   },
+   {
+    "t": "Angers Maville：Loire Atlantique - Dijon - FC Nantes. Une min",
+    "u": "https://angers.maville.com/sport/detail_-loire-atlantique-dijon-fc-nantes-une-mini-revolution-et-plein-de-bonnes-resolutions-chez-les-canaris-pour-cette-nouvelle-annee-2027_fil-7631917_actu.Htm"
+   },
+   {
+    "t": "Ouest-France on MSN：Football. À quelle heure et sur quelle c",
+    "u": "https://www.msn.com/fr-fr/actualite/other/football-%C3%A0-quelle-heure-et-sur-quelle-cha%C3%AEne-suivre-le-match-entre-dijon-et-le-fc-nantes-en-ligue-2/ar-AA2kN4iz"
+   },
+   {
+    "t": "懂球帝：FC Nantes clear injury room before Dijon: only Tylel Tat",
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05bDdTMHFkT3RuWWY2WVFsNENZVHRIMUtOamhnSnV5TUNhWHlTSGl3aXBVMzdObzhHZml6YS1aTDVveDdfZjRZemY4RGhySTQ?oc=5"
+   }
+  ],
+  "p3": [
+   0.35,
+   0.295,
+   0.355
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-03 00:46 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "雖然融合模型給予客勝 40.0% 較高評價，但南特臨場棄用正選門將杜比且主帥停賽並作人員變動，2.65 賠率未足以覆蓋不確定風險。",
+   "m": "勝負",
+   "o": 2.65,
+   "ev": 0.0595,
+   "ps": 0.3998
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.51
+  },
+  "ou_why": "南特棄用常規正選門將杜比並進行陣容輪換，防線穩定度存疑；同時客軍前鋒加納高傷癒復出配合迪注主場 1.51 預期入球火力，總入球略為偏大。",
+  "flags": [
+   {
+    "fact": "南特於法國盃出現烏龍球後，決定將正選門將馬克西姆·杜比（Maxime Dupé）剔出對迪注的大軍名單",
+    "side": "客",
+    "impact": "中",
+    "rng": "主 +0.10 至 +0.25 球",
+    "tot": [
+     0.1,
+     0.3
+    ],
+    "src": "懂球帝 / Tu Futbolero",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "南特主帥格雷戈里·普瓦里耶（Grégory Poirier）本場停賽，且賽前部署進行陣容小型革命（剔除部分常規球員）",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.10 至 -0.25 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "Sport.fr on MSN / Angers Maville",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "南特球員董氏（Dong）缺陣至一月中旬，以及泰萊爾·塔蒂（Tylel Tati）因半月板傷患缺陣",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "tot": [
+     -0.1,
+     0.1
+    ],
+    "src": "Sport.fr on MSN / 懂球帝",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "南特主帥確認索烏（Sow）及前鋒加納高（Ganago）傷癒復出可出戰迪注",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 +0.05 至 +0.15 球",
+    "tot": [
+     0.05,
+     0.2
+    ],
+    "src": "懂球帝",
+    "date": "2027-01-01",
+    "ok": true
+   }
+  ],
+  "conflict": "2026-12-31 報道指索烏（Sow）與塔蒂一同缺陣，但 2027-01-01 主帥普瓦里耶確認索烏及加納高已復出可候命，僅塔蒂因半月板傷患缺陣。",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "why": "南特賽前將正選門將杜比剔出名單、主帥普瓦里耶停賽並進行陣容輪換，加上董氏與塔蒂缺陣，解釋為何市場隱含勝率（35.5%）明顯低於模型（40.0%）。"
+   }
+  ],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 00:46 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 2.0
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "南特主帥 Grégory Poirier 停賽，以及 Dong 缺陣至一月中旬",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Sport.fr on MSN",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "南特門將 Maxime Dupé 因法國盃烏龍球被剔出作客第戎大軍名單",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "懂球帝",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "南特主帥 Poirier 確認 Sow 及 Ganago 傷癒復出，僅 Tylel Tati 因半月板傷勢缺陣",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "懂球帝",
+      "date": "2027-01-01",
+      "ok": true
+     },
+     {
+      "fact": "南特在經歷三週聯賽休戰及法國盃出局後，預計對陣容作出調整並棄用部分球員",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Angers Maville",
+      "date": "2027-01-02",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2027-01-03 00:17 HKT",
+   "lean": [],
+   "p3": [
+    0.335,
+    0.3,
+    0.365
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.505
+   }
+  },
+  "first": {
+   "asof": "2027-01-03 00:17 HKT",
+   "lean": [],
+   "p3": [
+    0.335,
+    0.3,
+    0.365
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.505
+   }
+  },
+  "stage": "late"
+ },
+ "football|2027-01-02T18:00:00Z|Montpellier|Guingamp": {
+  "summary": "法乙歇冬三週後重開，排第3嘅蒙彼利埃主場迎戰甘岡。賽前最新消息指甘岡鋒線嚴重受創，除原有傷兵外再添臨場傷員，合共四名進攻球員缺陣。市場對大球2.5抱持保留（隱含51.0%），明顯低於融合模型嘅55.1%，反映莊家已消化客隊攻力削弱嘅因素，而模型並未計入此最新陣容變動。",
+  "risk": "蒙彼利埃下週有對尼姆嘅法國盃打吡，若主隊陣容因分心盃賽而保留實力或慢熱，可能影響主勝及入球節奏。",
+  "src": [
+   {
+    "t": "Midi Libre：MHSC – Guingamp : \"Il nous a dit de remettre beau",
+    "u": "https://www.midilibre.fr/2027/01/02/mhsc-guingamp-il-nous-a-dit-de-remettre-beaucoup-dintensite-zoumana-camara-attend-un-autre-visage-de-montpellier-13727336.php"
+   },
+   {
+    "t": "Ouest-France on MSN：Football. À quelle heure et sur quelle c",
+    "u": "https://www.msn.com/fr-fr/actualite/other/football-%C3%A0-quelle-heure-et-sur-quelle-cha%C3%AEne-suivre-le-match-entre-montpellier-et-guingamp-en-ligue-2/ar-AA2kMoHd"
+   },
+   {
+    "t": "L'Équipe：Montpellier - Guingamp en direct",
+    "u": "https://www.lequipe.fr/Football/match-direct/ligue-2/2026-2027/montpellier-guingamp-live/690706"
+   },
+   {
+    "t": "Ouest-France：Montpellier - Guingamp. « Retrouver l’énergie p",
+    "u": "https://www.ouest-france.fr/sport/football/ea-guingamp/montpellier-guingamp-retrouver-lenergie-pour-aller-dans-le-bon-sens-dans-lherault-une-bonne-resolution-a-tenir-pour-en-avant-d6ba7310-05c4-11f2-8d15-f9bf5d599aa3"
+   }
+  ],
+  "p3": [
+   0.5,
+   0.27,
+   0.23
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-03 00:47 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "客勝",
+   "view": "不值博",
+   "why": "甘岡作客面對聯賽第3嘅蒙彼利埃，賽前更失去四名鋒線戰將導致後備進攻籌碼匱乏，即使賠率達3.75亦缺乏爆冷支撐。",
+   "m": "勝負",
+   "o": 3.75,
+   "ev": -0.0401,
+   "ps": 0.256
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.48
+  },
+  "ou_why": "甘岡有多達四名進攻球員（Samoura、Sanchez、Bokangu 及臨場受傷嘅 Averlant）缺陣，大幅削弱客隊入球及反擊本錢，加上本地模型預期總入球僅2.22球，整體入球傾向偏細。",
+  "flags": [
+   {
+    "fact": "甘岡賽前公佈鋒線受創，Averlant 臨場受傷，連同 Samoura、Sanchez 及 Bokangu 合共四名進攻球員缺陣，後備席缺乏常規進攻選擇。",
+    "side": "客",
+    "impact": "中",
+    "rng": "客 -0.2 至 -0.4 球",
+    "tot": [
+     -0.4,
+     -0.2
+    ],
+    "src": "Le Télégramme",
+    "date": "2027-01-01",
+    "ok": true
+   },
+   {
+    "fact": "蒙彼利埃經歷三週歇冬後首戰，且一週後將出戰對尼姆嘅法國盃打吡，主帥 Zoumana Camara 賽前公開要求球員集中精神及提升比賽強度。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.1 至 0.0 球",
+    "tot": [
+     -0.1,
+     0.0
+    ],
+    "src": "Midi Libre",
+    "date": "2027-01-02",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "大小",
+    "s": "大",
+    "why": "模型睇好大2.5（55.1% vs 市場51.0%），但模型未計入甘岡賽前失去 Samoura、Sanchez、Bokangu 及臨場傷缺嘅 Averlant 四名進攻主力，客隊攻力大幅受損正正解釋咗市場唔同意開大嘅原因。"
+   }
+  ],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 00:47 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 1.833
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "甘岡（Guingamp）出現臨場傷兵，Samoura、Sanchez、Bokangu 及 Averlant 四名進攻球員缺陣，球隊（尤其後備席）缺乏慣常進攻火力。",
+      "side": "客",
+      "impact": "大",
+      "rng": "",
+      "tot": null,
+      "src": "Le Télégramme",
+      "date": "2027-01-01",
+      "ok": true
+     },
+     {
+      "fact": "蒙彼利埃（Montpellier）主帥 Zoumana Camara 要求球隊提升比賽強度並展現新面貌，同時球隊一週後將迎戰對陣尼姆（Nîmes）的法國盃打吡，賽前強調不要分心想著尼姆。",
+      "side": "主",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Midi Libre",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "甘岡希望藉今場比賽擺脫 2026 年的艱難表現，重拾能量走向正軌。",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Ouest-France",
+      "date": "2027-01-02",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 1,
+  "prev": {
+   "asof": "2027-01-03 00:18 HKT",
+   "lean": [],
+   "p3": [
+    0.47,
+    0.275,
+    0.255
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.53
+   }
+  },
+  "first": {
+   "asof": "2027-01-03 00:18 HKT",
+   "lean": [],
+   "p3": [
+    0.47,
+    0.275,
+    0.255
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.53
+   }
+  },
+  "stage": "late"
  }
 }
