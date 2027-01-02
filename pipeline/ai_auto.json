@@ -87779,5 +87779,75 @@
    }
   },
   "stage": "late"
+ },
+ "football|2027-01-03T17:30:00Z|Santander|Ath Bilbao": {
+  "summary": "桑坦德賽前有四名傷兵正等待評估能否趕及在2027年首戰復出，陣容完整度存疑；畢爾包作客受讓0.5球盤口（客勝約1.69至1.74）與融合模型（58.0%）及莊家隱含勝率（56.5%）高度吻合。由於新聞未披露具體缺陣主力名單，市場與模型分歧極小，整體缺乏明顯價值偏差。",
+  "risk": "新聞僅提及主隊有四名傷兵待定而未公佈具體正選及傷缺名單，臨場陣容變動可能影響雙方攻守平衡。",
+  "src": [
+   {
+    "t": "GOAL：Watch Racing Santander vs Athletic Bilbao live today: W",
+    "u": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-racing-santander-v-athletic-bilbao/blt751cad6c58debb88"
+   },
+   {
+    "t": "TheHardTackle.com：Racing Santander vs Athletic Club Preview:",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON09lOEJ6bGdRNkZqVDlna2N0SndpVlFFRER2M0tJbm9CeHFzNUx5dEtHcmJOdmd4NUZQSFFpVkl6WFEzMVp5V0pCREdrSklOSXMteUxldVFwdXdNUXplZGxLY055STlKVHd0X2E5ekZnaUQ0NG5tMEJNMjdNOUM3bXQ5ODhLZlV5elZnYXdWVjRaWEdSZkR0QURnUXN3SjdSejJvT0hWU0tVZ0Q4SHR4SVR1eWxlZkc5aFpueVQyYjd4cjM3NU96TDBDcHdvZllqbkZiM0pORU5BRTNG?oc=5"
+   },
+   {
+    "t": "Football Whispers：Racing Santander vs Athletic Bilbao – pred",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMEM0QUdvcjFDalNtMS1HOUR5emtBdmlzalpUcGlTX1d1b3BUdUlkOUpRTnI3akJ2Vy0zUmluSmFnV1cwbEJRWVlGUlBEMmNZeUZOUURfLUJhSzY2bEdQTzNoWDQ5SlBhbE9Bc2s2SXl6cFc1dVBCdHJVbk03VGw4dXpUMkRUQmFIaW56YnJuamZUWm5vVUNV?oc=5"
+   },
+   {
+    "t": "Footboom：Racing Santander vs Ath Bilbao Stats, Live Score & ",
+    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeW85N2ZTdGdjeFo2YVg0TE1mcDlUVWdPTktyeEgxS2o4YlFIa3R3N0tJaS1nckZaanRlR0R4a0RHZk8wS3hJcmU1bVVYZjFRMWVqZ1FFN2VQb0FsN0txX2thXzRxNEFIYURqcV9BQm0wQ016M201d3lVV0RjUlh3SjBsQ2pRelRl?oc=5"
+   }
+  ],
+  "p3": [
+   0.195,
+   0.215,
+   0.59
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-03 02:02 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "主勝",
+   "view": "不值博",
+   "why": "主勝賠率雖達4.2倍，但融合模型勝率（20.1%）低於莊家隱含機率（22.7%），加上主隊賽前受四名傷兵困擾，冷門缺乏數據支撐。",
+   "m": "勝負",
+   "o": 4.2,
+   "ev": -0.1562,
+   "ps": 0.2009
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.665
+  },
+  "ou_why": "本地模型預期總入球達3.23球（主1.33球、客1.90球），大2.5球賠率低見1.44（隱含機率65.6%），反映兩隊進攻端預期入球偏高且盤口傾向開大。",
+  "flags": [
+   {
+    "fact": "桑坦德正等待四名受傷球員復出以應付2027年首場對陣畢爾包的聯賽，但報道未列出具體球員姓名。",
+    "side": "主",
+    "impact": "小",
+    "rng": "主 -0.05 至 -0.20 球",
+    "tot": [
+     -0.2,
+     0.1
+    ],
+    "src": "懂球帝",
+    "date": "2026-12-30",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 02:02 HKT",
+   "odds": []
+  }
  }
 }
