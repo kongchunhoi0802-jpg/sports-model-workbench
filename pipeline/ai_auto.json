@@ -86398,5 +86398,57 @@
    "asof": "2027-01-02 16:55 HKT",
    "odds": []
   }
+ },
+ "football|2027-01-02T15:00:00Z|Motherwell|St Johnstone": {
+  "summary": "完全搵唔到最近兩星期內關於 Motherwell 對 St Johnstone 嘅傷停、預計首發、換教練或近況資料（提供的 ESPN 標題均與本場無關），因此資料不足。本地模型預期主隊入 1.81 球、客隊 1.08 球，融合模型主勝 46.7% 略高於莊家隱含概率 45.1%，但喺缺乏基本面情報下不宜過度偏離市場。",
+  "risk": "賽前完全缺乏兩隊近兩星期傷停及正選名單資訊，臨場若有主力缺陣或大幅輪換將直接影響賽果。",
+  "src": [
+   {
+    "t": "用（汉语汉字）_百度百科",
+    "u": "https://baike.baidu.com/item/%E7%94%A8/5342956"
+   },
+   {
+    "t": "用（yòng）- 用的意思与解释 | 汉语国学",
+    "u": "https://www.hanyuguoxue.com/zidian/zi-29992"
+   },
+   {
+    "t": "用 - Wiktionary, the free dictionary",
+    "u": "https://en.wiktionary.org/wiki/%E7%94%A8"
+   },
+   {
+    "t": "使用 - 百度百科",
+    "u": "https://baike.baidu.com/item/%E4%BD%BF%E7%94%A8/7741550"
+   }
+  ],
+  "p3": null,
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-02 17:11 HKT",
+  "lu": false,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google 搜尋）",
+  "dog": {
+   "s": "客勝",
+   "view": "不確定",
+   "why": "目前完全缺乏最近兩星期內雙方傷停及輪換資訊，無法驗證客勝（賠率 3.45）或和局（賠率 3.45）係咪被市場低估。",
+   "m": "勝負",
+   "o": 3.45,
+   "ev": -0.1032,
+   "ps": 0.26
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.529
+  },
+  "ou_why": "本地模型預期總入球約 2.89 球（融合模型大 2.5 機率為 52.9%），但因缺乏兩隊近期射正轉化率同攻防陣容消息，五五波盤口下難以確認入球走勢。",
+  "flags": [],
+  "conflict": "",
+  "nd": true,
+  "veto": [],
+  "xp": {
+   "asof": "2027-01-02 17:11 HKT",
+   "odds": []
+  }
  }
 }
