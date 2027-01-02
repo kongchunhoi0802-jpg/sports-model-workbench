@@ -1,126 +1,4 @@
 {
- "football|2026-12-19T16:00:00Z|Galatasaray|Alanyaspor": {
-  "sp": "football",
-  "utc": "2026-12-19T16:00:00Z",
-  "lg": "土超",
-  "home": "Galatasaray",
-  "away": "Alanyaspor",
-  "res": [
-   1,
-   1
-  ],
-  "picks": [
-   {
-    "m": "勝負",
-    "s": "主勝",
-    "line": null,
-    "o": 1.211,
-    "ps": 0.8142,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 5 比 4，雙方表現接近，細節決定勝負。模型估呢注有 81% 會中，即係本身都有 19% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "勝負",
-    "s": "和",
-    "line": null,
-    "o": 7.0,
-    "ps": 0.1192,
-    "pnl": 6.0,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "射正 4 比 5，對手其實唔差。"
-   },
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "line": null,
-    "o": 11.0,
-    "ps": 0.0666,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 4 比 5，雙方表現接近，細節決定勝負。模型估呢注有 7% 會中，即係本身都有 93% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "大",
-    "line": 2.5,
-    "o": 1.36,
-    "ps": 0.7142,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "兩隊合共射正 9 次，屬於普通水平，入唔夠 2.5 球係模型本身估咗會有嘅輸面。模型估呢注有 71% 會中，即係本身都有 29% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "大小",
-    "s": "小",
-    "line": 2.5,
-    "o": 3.1,
-    "ps": 0.2858,
-    "pnl": 2.1,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "兩隊合共只射正 9 次，但入咗 2 球。"
-   },
-   {
-    "m": "讓球",
-    "s": "主",
-    "line": -1.5,
-    "o": 1.606,
-    "ps": 0.5638,
-    "pnl": -1.0,
-    "rec": 0,
-    "tag": "正常波動",
-    "why": "射正 5 比 4，雙方表現接近，細節決定勝負。模型估呢注有 56% 會中，即係本身都有 44% 機會輸；單場輸唔代表模型壞，要睇長期。"
-   },
-   {
-    "m": "讓球",
-    "s": "客",
-    "line": 1.5,
-    "o": 2.15,
-    "ps": 0.4362,
-    "pnl": 1.15,
-    "rec": 0,
-    "tag": "中得有啲運氣",
-    "why": "射正 4 比 5，對手其實唔差。"
-   }
-  ],
-  "st": {
-   "h": {
-    "totalShots": "17",
-    "shotsOnTarget": "5",
-    "wonCorners": "8",
-    "possessionPct": "54.9",
-    "saves": "2",
-    "redCards": "0"
-   },
-   "a": {
-    "totalShots": "10",
-    "shotsOnTarget": "4",
-    "wonCorners": "6",
-    "possessionPct": "45.1",
-    "saves": "4",
-    "redCards": "0"
-   }
-  },
-  "ev": [
-   [
-    "10'",
-    "Goal",
-    "Lucas Torreira (Galatasaray) Goal at 10'"
-   ],
-   [
-    "89'",
-    "Goal",
-    "Iván Cédric (Alanyaspor) Goal at 89'"
-   ]
-  ],
-  "v": 2,
-  "ai": null
- },
  "football|2026-12-19T16:15:00Z|Empoli|Sampdoria": {
   "sp": "football",
   "utc": "2026-12-19T16:15:00Z",
@@ -37026,5 +36904,289 @@
   "ev": [],
   "v": 2,
   "ai": null
+ },
+ "football|2027-01-02T14:00:00Z|Fiorentina|Lazio": {
+  "sp": "football",
+  "utc": "2027-01-02T14:00:00Z",
+  "lg": "意甲",
+  "home": "Fiorentina",
+  "away": "Lazio",
+  "res": [
+   5,
+   2
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 3.3,
+    "ps": 0.2703,
+    "pnl": 2.3,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 5，表現佔優。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.7,
+    "ps": 0.2487,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 8 比 5。打和本身就難估。模型估呢注有 25% 會中，即係本身都有 75% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 1.952,
+    "ps": 0.481,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 5 比 8，對手表現好啲，模型高估咗呢邊。模型估呢注有 48% 會中，即係本身都有 52% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.62,
+    "ps": 0.5967,
+    "pnl": 0.62,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 13 次，入咗 7 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 2.3,
+    "ps": 0.4033,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 13 次，比賽好開放，模型低估咗入球。模型估呢注有 40% 會中，即係本身都有 60% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": 0.5,
+    "o": 1.769,
+    "ps": 0.5261,
+    "pnl": 0.769,
+    "rec": 1,
+    "tag": "中得穩陣",
+    "why": "射正 8 比 5，表現佔優。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": -0.5,
+    "o": 1.909,
+    "ps": 0.4739,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "模型估錯",
+    "why": "射正 5 比 8，對手表現好啲，模型高估咗呢邊。模型估呢注有 47% 會中，即係本身都有 53% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "18",
+    "shotsOnTarget": "8",
+    "wonCorners": "11",
+    "possessionPct": "42.2",
+    "saves": "3",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "21",
+    "shotsOnTarget": "5",
+    "wonCorners": "4",
+    "possessionPct": "57.8",
+    "saves": "3",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "5'",
+    "Goal - Header",
+    "Goal! Fiorentina 1, Lazio 0. Mateo Pellegrino (Fiorentina) header from the centre of the box to the centre of "
+   ],
+   [
+    "12'",
+    "Goal",
+    "Goal! Fiorentina 2, Lazio 0. Wilfried Gnonto (Fiorentina) right footed shot from the centre of the box to the "
+   ],
+   [
+    "24'",
+    "Goal",
+    "Goal! Fiorentina 2, Lazio 1. Davide Frattesi (Lazio) left footed shot from the centre of the box to the top le"
+   ],
+   [
+    "49'",
+    "Goal",
+    "Goal! Fiorentina 3, Lazio 1. Mateo Pellegrino (Fiorentina) left footed shot from the left side of the box to t"
+   ],
+   [
+    "53'",
+    "Goal",
+    "Goal! Fiorentina 4, Lazio 1. Mateo Pellegrino (Fiorentina) left footed shot from the right side of the six yar"
+   ],
+   [
+    "64'",
+    "Goal",
+    "Goal! Fiorentina 5, Lazio 1. Cher Ndour (Fiorentina) left footed shot from the centre of the box to the top ri"
+   ],
+   [
+    "84'",
+    "Penalty - Scored",
+    "Goal! Fiorentina 5, Lazio 2. Kenneth Taylor (Lazio) converts the penalty with a left footed shot to the bottom"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "兩注推介都順利贏出，賽前判斷方向冇問題，兩隊全場合共起腳 39 次、射正 13 次兼創造 15 個角球，早喺 24 分鐘已經入到 3 球開出大 2.5，同模型預期一致。至於主 0.5 方面，費倫天拿雖然控球率（42.2%）同總射門（18 對 21）少過拉素，但射正（8 對 5）同角球（11 對 4）都佔優，實際威脅更大。全場冇紅牌或傷退變數，費倫天拿 8 次射正就入咗 5 球（雙方門將各得 3 次撲救），屬於賽前判斷準確之餘，主隊埋門手風亦相當順。",
+   "lesson": "呢場唔使改",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2027-01-03"
+ },
+ "football|2027-01-02T14:00:00Z|Torino|Venezia": {
+  "sp": "football",
+  "utc": "2027-01-02T14:00:00Z",
+  "lg": "意甲",
+  "home": "Torino",
+  "away": "Venezia",
+  "res": [
+   2,
+   1
+  ],
+  "picks": [
+   {
+    "m": "勝負",
+    "s": "主勝",
+    "line": null,
+    "o": 2.35,
+    "ps": 0.3879,
+    "pnl": 1.35,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 7，對手其實唔差。"
+   },
+   {
+    "m": "勝負",
+    "s": "和",
+    "line": null,
+    "o": 3.2,
+    "ps": 0.3067,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "正常波動",
+    "why": "射正 4 比 7。打和本身就難估。模型估呢注有 31% 會中，即係本身都有 69% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "line": null,
+    "o": 2.95,
+    "ps": 0.3054,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 7 比 4，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 31% 會中，即係本身都有 69% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "大小",
+    "s": "大",
+    "line": 2.5,
+    "o": 1.87,
+    "ps": 0.4789,
+    "pnl": 0.87,
+    "rec": 0,
+    "tag": "中得穩陣",
+    "why": "兩隊合共射正 11 次，入咗 3 球，同模型估計一致。"
+   },
+   {
+    "m": "大小",
+    "s": "小",
+    "line": 2.5,
+    "o": 1.909,
+    "ps": 0.5211,
+    "pnl": -1.0,
+    "rec": 1,
+    "tag": "模型估錯",
+    "why": "兩隊合共射正 11 次，比賽好開放，模型低估咗入球。模型估呢注有 52% 會中，即係本身都有 48% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   },
+   {
+    "m": "讓球",
+    "s": "主",
+    "line": -0.5,
+    "o": 2.25,
+    "ps": 0.3747,
+    "pnl": 1.25,
+    "rec": 0,
+    "tag": "中得有啲運氣",
+    "why": "射正 4 比 7，對手其實唔差。"
+   },
+   {
+    "m": "讓球",
+    "s": "客",
+    "line": 0.5,
+    "o": 1.571,
+    "ps": 0.6253,
+    "pnl": -1.0,
+    "rec": 0,
+    "tag": "運氣",
+    "why": "射正 7 比 4，表現明顯佔優但冇贏到，屬於運氣唔好。模型估呢注有 63% 會中，即係本身都有 37% 機會輸；單場輸唔代表模型壞，要睇長期。"
+   }
+  ],
+  "st": {
+   "h": {
+    "totalShots": "16",
+    "shotsOnTarget": "4",
+    "wonCorners": "4",
+    "possessionPct": "60.8",
+    "saves": "5",
+    "redCards": "0"
+   },
+   "a": {
+    "totalShots": "13",
+    "shotsOnTarget": "7",
+    "wonCorners": "3",
+    "possessionPct": "39.2",
+    "saves": "2",
+    "redCards": "0"
+   }
+  },
+  "ev": [
+   [
+    "7'",
+    "Goal - Header",
+    "Goal! Torino 1, Venezia 0. Cesare Casadei (Torino) header from very close range to the bottom right corner. As"
+   ],
+   [
+    "29'",
+    "Goal",
+    "Goal! Torino 1, Venezia 1. Kike Pérez (Venezia) left footed shot from outside the box to the bottom left corne"
+   ],
+   [
+    "86'",
+    "Goal - Header",
+    "Goal! Torino 2, Venezia 1. Ché Adams (Torino) header from the centre of the box to the bottom right corner. As"
+   ]
+  ],
+  "v": 2,
+  "ai": {
+   "why": "今場輸波屬於賽前判斷問題，模型明顯低估咗比賽嘅開放程度。兩隊全場合共製造咗 29 次射門兼有 11 次射正，而且開局 7 分鐘就閃電入波帶快節奏，咁多攻勢下開出大波好合理。",
+   "lesson": "下次面對攻門意欲高兼射正次數多嘅對賽組合，得 52% 呢類邊緣小波推介要更加審慎評估。",
+   "mdl": "gemini-3.8-flash"
+  },
+  "ai_day": "2027-01-03"
  }
 }
