@@ -86933,209 +86933,6 @@
    }
   }
  },
- "football|2027-01-02T18:00:00Z|Dijon|Nantes": {
-  "summary": "南特近五場保持不敗且迎來索烏及加納高復出，但賽前傳出將正選門將杜比剔出大軍名單、主帥普瓦里耶停賽及陣容大幅輪換，加上董氏及塔蒂缺陣，削弱客軍穩定性。迪注入球預期較高，受惠於客軍防線及門將變動，市場對客勝取態較融合模型保守（35.5% vs 40.0%），主客勝同開 2.65 均勢盤口合理。",
-  "risk": "南特傷兵潮緩和後迎來索烏與加納高復出，若副選門將表現穩健，客軍五場不敗走勢或能延續。",
-  "src": [
-   {
-    "t": "Sport.fr on MSN：Ligue 2 : compos probables pour Dijon – Nant",
-    "u": "https://www.msn.com/fr-ch/actualite/other/ligue-2-compos-probables-pour-dijon-nantes-%C3%A0-19h-avec-poirier-suspendu-et-dong-absent-jusqu-%C3%A0-la-mi-janvier/ar-AA2kJlZN"
-   },
-   {
-    "t": "Angers Maville：Loire Atlantique - Dijon - FC Nantes. Une min",
-    "u": "https://angers.maville.com/sport/detail_-loire-atlantique-dijon-fc-nantes-une-mini-revolution-et-plein-de-bonnes-resolutions-chez-les-canaris-pour-cette-nouvelle-annee-2027_fil-7631917_actu.Htm"
-   },
-   {
-    "t": "Ouest-France on MSN：Football. À quelle heure et sur quelle c",
-    "u": "https://www.msn.com/fr-fr/actualite/other/football-%C3%A0-quelle-heure-et-sur-quelle-cha%C3%AEne-suivre-le-match-entre-dijon-et-le-fc-nantes-en-ligue-2/ar-AA2kN4iz"
-   },
-   {
-    "t": "懂球帝：FC Nantes clear injury room before Dijon: only Tylel Tat",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05bDdTMHFkT3RuWWY2WVFsNENZVHRIMUtOamhnSnV5TUNhWHlTSGl3aXBVMzdObzhHZml6YS1aTDVveDdfZjRZemY4RGhySTQ?oc=5"
-   }
-  ],
-  "p3": [
-   0.35,
-   0.295,
-   0.355
-  ],
-  "ml": null,
-  "lean": [],
-  "auto": true,
-  "asof": "2027-01-03 00:46 HKT",
-  "lu": false,
-  "pv": "99499a",
-  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
-  "dog": {
-   "s": "客勝",
-   "view": "不值博",
-   "why": "雖然融合模型給予客勝 40.0% 較高評價，但南特臨場棄用正選門將杜比且主帥停賽並作人員變動，2.65 賠率未足以覆蓋不確定風險。",
-   "m": "勝負",
-   "o": 2.65,
-   "ev": 0.0595,
-   "ps": 0.3998
-  },
-  "ou": {
-   "line": 2.5,
-   "over": 0.51
-  },
-  "ou_why": "南特棄用常規正選門將杜比並進行陣容輪換，防線穩定度存疑；同時客軍前鋒加納高傷癒復出配合迪注主場 1.51 預期入球火力，總入球略為偏大。",
-  "flags": [
-   {
-    "fact": "南特於法國盃出現烏龍球後，決定將正選門將馬克西姆·杜比（Maxime Dupé）剔出對迪注的大軍名單",
-    "side": "客",
-    "impact": "中",
-    "rng": "主 +0.10 至 +0.25 球",
-    "tot": [
-     0.1,
-     0.3
-    ],
-    "src": "懂球帝 / Tu Futbolero",
-    "date": "2027-01-02",
-    "ok": true
-   },
-   {
-    "fact": "南特主帥格雷戈里·普瓦里耶（Grégory Poirier）本場停賽，且賽前部署進行陣容小型革命（剔除部分常規球員）",
-    "side": "客",
-    "impact": "中",
-    "rng": "客 -0.10 至 -0.25 球",
-    "tot": [
-     -0.1,
-     0.1
-    ],
-    "src": "Sport.fr on MSN / Angers Maville",
-    "date": "2027-01-02",
-    "ok": true
-   },
-   {
-    "fact": "南特球員董氏（Dong）缺陣至一月中旬，以及泰萊爾·塔蒂（Tylel Tati）因半月板傷患缺陣",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 -0.05 至 -0.15 球",
-    "tot": [
-     -0.1,
-     0.1
-    ],
-    "src": "Sport.fr on MSN / 懂球帝",
-    "date": "2027-01-02",
-    "ok": true
-   },
-   {
-    "fact": "南特主帥確認索烏（Sow）及前鋒加納高（Ganago）傷癒復出可出戰迪注",
-    "side": "客",
-    "impact": "小",
-    "rng": "客 +0.05 至 +0.15 球",
-    "tot": [
-     0.05,
-     0.2
-    ],
-    "src": "懂球帝",
-    "date": "2027-01-01",
-    "ok": true
-   }
-  ],
-  "conflict": "2026-12-31 報道指索烏（Sow）與塔蒂一同缺陣，但 2027-01-01 主帥普瓦里耶確認索烏及加納高已復出可候命，僅塔蒂因半月板傷患缺陣。",
-  "veto": [
-   {
-    "m": "勝負",
-    "s": "客勝",
-    "why": "南特賽前將正選門將杜比剔出名單、主帥普瓦里耶停賽並進行陣容輪換，加上董氏與塔蒂缺陣，解釋為何市場隱含勝率（35.5%）明顯低於模型（40.0%）。"
-   }
-  ],
-  "ns": 1,
-  "xp": {
-   "asof": "2027-01-03 00:46 HKT",
-   "odds": [
-    {
-     "m": "大小",
-     "s": "大",
-     "line": 2.5,
-     "o": 2.0
-    }
-   ],
-   "news": {
-    "flags": [
-     {
-      "fact": "南特主帥 Grégory Poirier 停賽，以及 Dong 缺陣至一月中旬",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Sport.fr on MSN",
-      "date": "2027-01-02",
-      "ok": true
-     },
-     {
-      "fact": "南特門將 Maxime Dupé 因法國盃烏龍球被剔出作客第戎大軍名單",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "懂球帝",
-      "date": "2027-01-02",
-      "ok": true
-     },
-     {
-      "fact": "南特主帥 Poirier 確認 Sow 及 Ganago 傷癒復出，僅 Tylel Tati 因半月板傷勢缺陣",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "懂球帝",
-      "date": "2027-01-01",
-      "ok": true
-     },
-     {
-      "fact": "南特在經歷三週聯賽休戰及法國盃出局後，預計對陣容作出調整並棄用部分球員",
-      "side": "客",
-      "impact": "中",
-      "rng": "",
-      "tot": null,
-      "src": "Angers Maville",
-      "date": "2027-01-02",
-      "ok": true
-     }
-    ],
-    "veto": [],
-    "p3": null
-   },
-   "data": {
-    "flags": [],
-    "veto": [],
-    "p3": null
-   }
-  },
-  "lp": 1,
-  "prev": {
-   "asof": "2027-01-03 00:17 HKT",
-   "lean": [],
-   "p3": [
-    0.335,
-    0.3,
-    0.365
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.505
-   }
-  },
-  "first": {
-   "asof": "2027-01-03 00:17 HKT",
-   "lean": [],
-   "p3": [
-    0.335,
-    0.3,
-    0.365
-   ],
-   "ml": null,
-   "ou": {
-    "line": 2.5,
-    "over": 0.505
-   }
-  },
-  "stage": "late"
- },
  "football|2027-01-02T18:00:00Z|Clermont|Pau FC": {
   "summary": "今場法乙賽事並無最新傷停或正式首發名單流出，本地模型預期兩隊入球均為 1.63 球，但融合模型看好客隊 Pau FC 勝率達 44.1%。對比主流歐洲莊家（如 Bet365、BetVictor 及 Betfair 交易所將客勝壓低至 2.10 至 2.26），DraftKings 開出 2.50 客勝明顯偏高，形成較大價值空間；過往 5 次交手 Pau FC 亦贏出 3 次，支持客隊受低估的判斷。",
   "risk": "搜尋結果未包含兩隊最新傷停及臨場首發名單，若 Pau FC 臨場有主力輪換或傷缺，將削弱客勝盤口優勢。",
@@ -87792,5 +87589,195 @@
    "asof": "2027-01-03 01:33 HKT",
    "odds": []
   }
+ },
+ "football|2027-01-02T18:00:00Z|Dijon|Nantes": {
+  "summary": "南特雖然近五場不敗且傷兵潮緩解，但賽前臨陣變動不少，包括門將杜佩（Maxime Dupé）因法國盃擺烏龍被剔出大軍改由卡爾格倫（Patrick Carlgren）把關、主帥普瓦里耶（Poirier）停賽，以及東（Dong）與塔蒂（Tylel Tati）缺陣。融合模型看高南特客勝（40.0% 對莊家 36.4%），但市場對客隊取態明顯較為審慎，主客賠率相當接近。",
+  "risk": "南特臨陣棄用正選門將並由卡爾格倫頂上，加上主帥停賽無法在場邊指揮，或影響客隊臨場防守穩定性與應變。",
+  "src": [
+   {
+    "t": "Ouest-France：DIRECT. Dijon - FC Nantes : les Canaris sont à ",
+    "u": "https://www.ouest-france.fr/sport/football/fc-nantes/direct-dijon-fc-nantes-les-canaris-sont-a-la-recherche-dun-nouveau-souffle-suivez-le-match-de-la-16e-journee-de-ligue-2-c406b5fb-2451-4194-a26b-b837750f7426"
+   },
+   {
+    "t": "Sport.fr on MSN：Ligue 2 : compos probables pour Dijon – Nant",
+    "u": "https://www.msn.com/fr-ch/actualite/other/ligue-2-compos-probables-pour-dijon-nantes-%C3%A0-19h-avec-poirier-suspendu-et-dong-absent-jusqu-%C3%A0-la-mi-janvier/ar-AA2kJlZN"
+   },
+   {
+    "t": "Ouest-France on MSN：Football. À quelle heure et sur quelle c",
+    "u": "https://www.msn.com/fr-fr/actualite/other/football-%C3%A0-quelle-heure-et-sur-quelle-cha%C3%AEne-suivre-le-match-entre-dijon-et-le-fc-nantes-en-ligue-2/ar-AA2kN4iz"
+   },
+   {
+    "t": "FootballPredictions.NET：Ligue 2 News: Dijon vs Nantes Confir",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpSGdTejdhRUprTXdVYVBxRnlXemRNdzgwLXk0X2ZmZjJvaUhhb0xTSkpGYXRWOExhaGpLUUMwbDFNbTRxc3lxMXliWGZtRklqa2pxMFZGa2c4cWtPTm1kVmt4WGNYemNVS3pKYXdiS1NiNDNrQUhDOEl0LXN5bHM?oc=5"
+   }
+  ],
+  "p3": [
+   0.32,
+   0.3,
+   0.38
+  ],
+  "ml": null,
+  "lean": [],
+  "auto": true,
+  "asof": "2027-01-03 01:47 HKT",
+  "lu": true,
+  "pv": "99499a",
+  "by": "詞元流墟 gemini-3.8-flash（Google／Bing 新聞）",
+  "dog": {
+   "s": "主勝",
+   "view": "不確定",
+   "why": "南特雖然更換門將且主帥停賽，但近五場保持不敗且前場人腳齊整；第戎雖有主場之利，但融合模型評估其勝率僅 30.7%，低於莊家隱含的 34.4%，值博率一般。",
+   "m": "勝負",
+   "o": 2.75,
+   "ev": -0.1565,
+   "ps": 0.3067
+  },
+  "ou": {
+   "line": 2.5,
+   "over": 0.49
+  },
+  "ou_why": "本地模型預期總入球為 2.48 球，但南特臨時更換正選門將並缺少中堅塔蒂，防線穩定性受考驗；不過兩隊剛經歷三週聯賽休戰期，比賽節奏或較慢熱，總入球走勢趨向中性。",
+  "flags": [
+   {
+    "fact": "南特正選門將杜佩（Maxime Dupé）因法國盃出現離奇烏龍球被剔出今仗大軍名單，已公佈首發改由卡爾格倫（Patrick Carlgren）把關。",
+    "side": "客",
+    "impact": "中",
+    "rng": "主 +0.1 至 +0.25 球",
+    "tot": [
+     0.1,
+     0.25
+    ],
+    "src": "懂球帝",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "南特主教練普瓦里耶（Poirier）今場停賽，同時球員東（Dong）缺陣至一月中旬。",
+    "side": "客",
+    "impact": "小",
+    "rng": "客 -0.05 至 -0.15 球",
+    "tot": [
+     -0.1,
+     0.05
+    ],
+    "src": "Sport.fr on MSN",
+    "date": "2027-01-02",
+    "ok": true
+   },
+   {
+    "fact": "南特後衛塔蒂（Tylel Tati）因半月板傷患繼續缺陣；索烏（Sow）與加納戈（Ganago）雖已復出但僅列後備，未入正選名單。",
+    "side": "客",
+    "impact": "小",
+    "rng": "主 +0.05 至 +0.15 球",
+    "tot": [
+     0.0,
+     0.15
+    ],
+    "src": "懂球帝",
+    "date": "2027-01-01",
+    "ok": true
+   }
+  ],
+  "conflict": "",
+  "veto": [
+   {
+    "m": "勝負",
+    "s": "客勝",
+    "why": "融合模型給予客勝 40.0% 高於市場隱含的 36.4%，但模型未計及南特賽前臨時棄用門將杜佩、主帥普瓦里耶停賽及塔蒂與東缺陣的負面因素，解釋了莊家對客勝取態保守的原因。"
+   }
+  ],
+  "ns": 1,
+  "xp": {
+   "asof": "2027-01-03 01:46 HKT",
+   "odds": [
+    {
+     "m": "大小",
+     "s": "大",
+     "line": 2.5,
+     "o": 2.0
+    }
+   ],
+   "news": {
+    "flags": [
+     {
+      "fact": "南特主帥 Poirier 停賽，另有球員 Dong 缺陣至一月中旬",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "Sport.fr on MSN",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "南特門將 Maxime Dupé 因法國盃離奇烏龍球被剔出今仗大名單（輪換）",
+      "side": "客",
+      "impact": "中",
+      "rng": "",
+      "tot": null,
+      "src": "懂球帝",
+      "date": "2027-01-02",
+      "ok": true
+     },
+     {
+      "fact": "南特傷兵潮好轉，Sow 及 Ganago 復出，僅剩 Tylel Tati 因半月板傷勢缺陣",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "懂球帝",
+      "date": "2027-01-01",
+      "ok": true
+     },
+     {
+      "fact": "南特經歷三週無聯賽及法國盃出局後力求反彈，且近五場保持不敗",
+      "side": "客",
+      "impact": "小",
+      "rng": "",
+      "tot": null,
+      "src": "Ouest-France on MSN",
+      "date": "2027-01-02",
+      "ok": true
+     }
+    ],
+    "veto": [],
+    "p3": null
+   },
+   "data": {
+    "flags": [],
+    "veto": [],
+    "p3": null
+   }
+  },
+  "lp": 2,
+  "prev": {
+   "asof": "2027-01-03 00:46 HKT",
+   "lean": [],
+   "p3": [
+    0.35,
+    0.295,
+    0.355
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.51
+   }
+  },
+  "first": {
+   "asof": "2027-01-03 00:17 HKT",
+   "lean": [],
+   "p3": [
+    0.335,
+    0.3,
+    0.365
+   ],
+   "ml": null,
+   "ou": {
+    "line": 2.5,
+    "over": 0.505
+   }
+  },
+  "stage": "late"
  }
 }
